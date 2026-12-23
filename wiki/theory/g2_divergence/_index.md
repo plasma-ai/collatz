@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-12-20T04:42:23Z
+updated: 2026-12-23T07:36:08Z
 ---
 
 # theory/g2_divergence
@@ -1393,6 +1393,325 @@ segment of distinct states. The blocks may have any length.
 [[theory/g2_divergence/L14153_natural_boundary_of_an_escaping_orbit/_index|L14153_natural_boundary_of_an_escaping_orbit/]]: For every escaping positive shortcut orbit, the power series
 whose coefficients are the successive states has a natural
 boundary at its radius of convergence, including radii below one.
+
+[[theory/g2_divergence/L14186_delayed_first_contact/_index|L14186_delayed_first_contact/]]: At fixed multiples from 1 to 87/59 of log_2 X shortcut steps,
+avoiding smaller visitors has the same exponent as avoiding descent.
+Many odd starts in [2^(.977m),2^(m+1)) avoid contact through
+1.586m shortcut steps and 1.005m odd returns, then descend.
+Visitor time is unrestricted.
+
+[[theory/g2_divergence/L14194_joint_multiplicities_with_bounded_corrections/_index|L14194_joint_multiplicities_with_bounded_corrections/]]: Count joint records of endpoint, odd count and finite state
+on any translated interval of 2^k integers. A common rule can
+make bounded corrections at every step. The bounds control
+multiplicities without forcing a smaller partner for each start.
+
+[[theory/g2_divergence/L14201_total_period_cost_of_distinct_departures/_index|L14201_total_period_cost_of_distinct_departures/]]: The initial binary height and the sum of periods of a fixed
+number of pieces bound the length of a parity word on distinct
+positive inputs. The periods can grow and the odd fractions can
+change across pieces. The estimate leaves escape open.
+
+[[theory/g2_divergence/L14203_disagreements_from_a_reduced_difference/_index|L14203_disagreements_from_a_reduced_difference/]]: Many nonzero cuts relative to the height of the reduced
+difference force many disagreements in the numbered odd
+departures of two shortcut paths. A finite test describes
+the exceptional rational differences. Integer starts
+admit a count lead under a unit condition.
+
+[[theory/g2_divergence/L14217_prescribed_parity_before_unrestricted_contact/_index|L14217_prescribed_parity_before_unrestricted_contact/]]: Any nonempty parity word can end a distinct segment on which
+exactly two positive starts through 4n/3 ever visit each site.
+Even with the same initial parities and window odd count, the
+sum of periods divided by window length can tend to zero or one.
+The starting integers vary.
+
+[[theory/g2_divergence/L14314_first_hits_of_exit_and_cycle_labels/_index|L14314_first_hits_of_exit_and_cycle_labels/]]: At every shortcut date from 2X onwards, reciprocal first-hit
+masses approximate the tilted-minimum allocation to exits and
+cycle minima from small starts. Each label retains almost all
+its allocation even below the total error. The first-hit sum
+requires no prior visit to [1,B].
+
+[[theory/g2_divergence/L14327_weighted_threshold_for_the_positive_inverse_price/_index|L14327_weighted_threshold_for_the_positive_inverse_price/]]: At the critical power of the positive inverse price, a sum over
+shortcut starts tests each logarithmic weight, including the
+boundary. The least cost of one start gives the exact supremum.
+The minimizing start may change with the duration.
+
+[[theory/g2_divergence/L14328_tail_oscillation_of_the_minus_inverse_price/_index|L14328_tail_oscillation_of_the_minus_inverse_price/]]: For the minus inverse price, the terms with representative one
+determine both extreme limits of the scaled tail. They differ
+by a factor of three halves. The remaining sum has a finite
+moment of order log_3 2. This concerns the minus sign alone.
+
+[[theory/g2_divergence/L14329_endpoint_slope_of_inverse_price_moments/_index|L14329_endpoint_slope_of_inverse_price_moments/]]: For positive inverse prices, the exponential rate at order
+log_2 3 tests a strict threshold for the uniform even-step
+floor. Up to that threshold the slope recovers the optimal
+coefficient, with no extra restriction on the source size.
+
+[[theory/g2_divergence/L14331_peak_cap_at_a_rational_ternary_limit/_index|L14331_peak_cap_at_a_rational_ternary_limit/]]: The least integer bound on the past maximum relative to a growing
+endpoint with prescribed rational ternary limit is determined by
+one lap of a signed cycle. The bound can depend on the phase.
+Varying positive starts that reach one suffice.
+
+[[theory/g2_divergence/L14334_binary_followers_on_shorter_intervals/_index|L14334_binary_followers_on_shorter_intervals/]]: An elementary Fourier estimate counts binary followers in
+intervals of relative length down to exp(-W), with W larger
+than every fixed sublinear power of the word length. It does
+not exclude a fixed start following binary digits forever.
+
+[[theory/g2_divergence/L14335_binary_followers_from_correlated_digits/_index|L14335_binary_followers_from_correlated_digits/]]: For a fixed irreducible finite Markov chain with positive
+binary output entropy rate, exponentially little mass admits a
+follower at 9/8 through a fixed proportion of extra steps.
+Two arbitrary choices per fixed length block also give an
+exponential saving. Isolated words can remain.
+
+[[theory/g2_divergence/L14336_fourier_magnitudes_and_binary_survival/_index|L14336_fourier_magnitudes_and_binary_survival/]]: Two integer systems change the map M + floor(M/8) at only
+logarithmically many dates. Every past and future residue test
+has the same Fourier magnitudes in both systems and in the
+original. Exactly one start survives forever in one system and
+none in the other. The changes depend on time.
+
+[[theory/g2_divergence/L14337_sparse_arrivals_at_ternary_pairs/_index|L14337_sparse_arrivals_at_ternary_pairs/]]: Only polynomially many pairs in a ternary band can receive
+both members of a source pair within a given time,
+uniformly over all source levels. At each fixed positive
+ternary valuation the meeting test is equivalent to full
+convergence, yet no tested pair admits any such arrival.
+
+[[theory/g2_divergence/L14340_ternary_precision_and_the_matching_past/_index|L14340_ternary_precision_and_the_matching_past/]]: Compare the ternary valuation of a return difference with the
+odd count in the matching past. For a fixed lag containing an
+odd step, large excess requires a fall into the matching past.
+At positive limiting growth
+the excess is sublinear even for a range of growing lags.
+
+[[theory/g2_divergence/L14344_factor_counts_without_a_growth_rate/_index|L14344_factor_counts_without_a_growth_rate/]]: On a fixed escape, count distinct parity factors wholly inside
+the first and second windows of N steps. Explicit linear bounds
+hold without a limiting odd frequency. They also bound prediction
+dimension at fixed total loss.
+
+[[theory/g2_divergence/L14345_parity_order_from_two_window_lengths/_index|L14345_parity_order_from_two_window_lengths/]]: The counts of complete parity windows of two consecutive lengths
+determine the entire word on a long segment of distinct departures
+from a start of sublinear binary height. The proof allows overlapping
+repetitions and requires no lower bound on growth.
+
+[[theory/g2_divergence/L14348_terminal_height_and_odd_gap_errors/_index|L14348_terminal_height_and_odd_gap_errors/]]: With bounded errors in predicting odd gaps from a single
+translated log phase, terminal height bounds the number
+of distinct odd departures. A fixed escape requires more
+than any constant times the square root of the length in
+errors. Long occupation of a band forces downward crossings
+nearby, counted one level at a time.
+
+[[theory/g2_divergence/L14349_rotation_offsets_from_crossings/_index|L14349_rotation_offsets_from_crossings/]]: Under sublinear upward variation on a fixed escape the counts of
+upward crossings at all translated binary log cuts recover the
+joint law of phases, odd gaps and fixed residues. Every offset
+law occurs after sparse swaps of outputs at odd inputs. These
+swaps change the exact odd landing.
+
+[[theory/g2_divergence/L14367_arc_energy_of_finite_misses/_index|L14367_arc_energy_of_finite_misses/]]: If one positive start never reaches one, the Fourier energy
+of starts missing one by a common deadline grows on every
+fixed open arc. The lower bound holds from three times the
+binary logarithm of the scale, with no upper limit on the
+deadline. It gives a sufficient test for convergence.
+
+[[theory/g2_divergence/L14368_even_counts_and_hankel_rank/_index|L14368_even_counts_and_hankel_rank/]]: For every large positive start of binary height m, the first
+2m rows of the Hankel matrix of 3^(even count) have at least
+floor(4m/15) independent columns. Regular growth gives nearly
+full rank on a square. Convergent starts can have high rank.
+
+[[theory/g2_divergence/L14369_rational_valuation_rank_in_short_intervals/_index|L14369_rational_valuation_rank_in_short_intervals/]]: On a fixed orbit missing one, shifted corrections at unit
+gaps have rational valuation rank of order N/sqrt(log N)
+in one short interval. Odd inputs leading to a large endpoint
+satisfy the analogous bound in terms of its binary height.
+The bounds do not establish the same ranks modulo each prime.
+
+[[theory/g2_divergence/L14380_collisions_for_edited_rotations/_index|L14380_collisions_for_edited_rotations/]]: At all large widths the block collision test at 9/8 passes
+for every rotation of a binary period in a fixed number of
+rows with boundedly many changes of column sums. Almost a
+full initial row may be edited. Every collision passes for
+a primitive base.
+The result assumes the rational Subspace Theorem and gives
+no effective threshold.
+
+[[theory/g2_divergence/L14381_collision_spread_on_edited_words/_index|L14381_collision_spread_on_edited_words/]]: Flip the first bit of a repeated binary word from a finite
+field. Every collision passes the evaluation test of L13773,
+yet their minimum spread tends to infinity, uniformly in the
+phase. In odd degree a growing interval of edits is allowed.
+The test on arbitrary words remains undecided.
+
+[[theory/g2_divergence/L14385_even_runs_and_sums_of_even_dates/_index|L14385_even_runs_and_sums_of_even_dates/]]: Bounded doubling of the odd counts at even run starts forces a
+linear number of runs on those prefixes at a fixed start. Even
+dates, or centers covering them, have a subset of squared
+logarithmic size giving nearly distinct sums with any prescribed
+small set. The growing doubling bounds count even departures.
+
+[[theory/g2_divergence/L14393_dense_visits_with_capped_corrections/_index|L14393_dense_visits_with_capped_corrections/]]: A positive fraction of visits through V on a list of distinct
+states forces length o(V^0.89926) if the separately capped
+correction cost is sublinear. A larger exponent also bounds
+rare visits without a term proportional to list length.
+
+[[theory/g2_divergence/L14394_first_hits_from_larger_generating_sets/_index|L14394_first_hits_from_larger_generating_sets/]]: Generate exit and cycle labels from starts through the
+square root of the box height. At one shortcut date the
+first hits recover the mass allocated by tilted minima
+up to a power error. At each generating start prime to
+three with a label, almost all strict arrivals avoid
+earlier labels.
+Decay of the largest exit mass remains open.
+
+[[theory/g2_divergence/L14395_first_same_time_meetings_on_two_clocks/_index|L14395_first_same_time_meetings_on_two_clocks/]]: For an explicit family of starts X=8^r a-5, the first
+same-time meeting with any smaller start occurs at step
+3r+8 on the shortcut map and 5r+11 on the ordinary map.
+Exponentially many smaller starts match the odd count at
+both first dates, before X descends.
+
+[[theory/g2_divergence/L14396_odd_excess_on_slowly_growing_paths/_index|L14396_odd_excess_on_slowly_growing_paths/]]: A smaller start can reach x itself, yet every smaller visitor
+needs more than D extra odd departures throughout N odd
+returns. The log multiplier can grow by 1/65536 bit per
+return up to a bounded error. A finite test gives the joint
+minimum of odd count and duration over lifts to the terminal
+site. The starts vary.
+
+[[theory/g2_divergence/L14402_factor_counts_and_initial_height/_index|L14402_factor_counts_and_initial_height/]]: On a segment of distinct integers, the initial height and
+the test length as fractions of the segment length bound the
+number of distinct parity factors at that length.
+
+[[theory/g2_divergence/L14403_bounded_excess_of_smaller_visitors/_index|L14403_bounded_excess_of_smaller_visitors/]]: On words built from 1, 110 and 111010, a smaller visitor to
+the trajectory of a multiple of 3^M needs at least M+1 extra
+odd departures. Bounded excess above M at arbitrarily large M
+detects a fixed escaping integer. A constrained affine merger
+gives the converse with explicit time and size bounds.
+
+[[theory/g2_divergence/L14404_sharp_duration_in_a_centered_arc/_index|L14404_sharp_duration_in_a_centered_arc/]]: For any reduced rational base p/q with p>q>=2, a real orbit
+starting at magnitude at least one needs initial magnitude
+q^(N-o(N)) or larger to stay in a fixed centered arc below the
+Thue-Morse threshold for N observations. The exponent is sharp
+even with a fixed number of exceptions.
+
+[[theory/g2_divergence/L14405_delayed_contact_without_extra_affine_congruences/_index|L14405_delayed_contact_without_extra_affine_congruences/]]: On growing finite paths the least visitor to the terminal
+can keep its entire prescribed word without a smaller visitor
+at any incoming time. Simultaneously, at every pair of odd
+sites the only small affine congruences in bases two and three
+come from the intervening word. The starting integers vary.
+
+[[theory/g2_divergence/L14408_first_contact_after_an_adjacent_exchange/_index|L14408_first_contact_after_an_adjacent_exchange/]]: Swapping two adjacent departure bits separates the first
+contact dates with smaller starts on a pair of translated
+progressions. Hiding the order forces an error rate of at
+least 49 percent even with the exact late site and odd count.
+The limiting estimate concerns this particular sampling law.
+
+[[theory/g2_divergence/L14409_shared_prefixes_and_complete_tails/_index|L14409_shared_prefixes_and_complete_tails/]]: For two fixed parity heads, count exponents M allowing smaller
+visitors at multiples of 3^M. Under escape many exponents
+permit a growing shared prefix at bounded odd excess. Complete
+agreement has strictly smaller order even at logarithmic excess.
+The starts can vary.
+
+[[theory/g2_divergence/L14418_single_shift_meetings/_index|L14418_single_shift_meetings/]]: A meeting after adding exactly 6^n detects an extra cycle
+with zero odd allowance. With distinct departures, unbounded
+dates at a fixed allowance detect escape. On an escaping
+path, sampled meeting fractions have summable suprema over
+odd count differences but a positive lower limit at each one.
+
+[[theory/g2_divergence/L14420_time_outside_two_short_returns/_index|L14420_time_outside_two_short_returns/]]: A weighted count of three residues has sharp endpoint error
+70. Two of the counts and the odd frequency estimate the
+time outside first returns of lengths three and eight, with
+sharp comparison factors. The estimate gives no bound on
+valuations after a gap.
+
+[[theory/g2_divergence/L14421_height_rises_and_gap_disagreements/_index|L14421_height_rises_and_gap_disagreements/]]: Bound the number of dyadic ranges of odd return lengths
+allowing few rises of the binary height of 3y+1. The same
+ranges cover all eligible starts and least integer laps.
+On a rational lap, few disagreements of cumulative gaps
+force a large denominator in the difference of the sites.
+
+[[theory/g2_divergence/L14423_first_visit_variation_by_minimum/_index|L14423_first_visit_variation_by_minimum/]]: For targets with subexponential fibers under shortcut iterates,
+the variation of reciprocal first visits is summable in powers
+below one even after splitting by the exact minimum. Two clocks
+admit the same bound after a shift. Even O(V^0.87) targets in
+every interval of length V can give divergent variation.
+
+[[theory/g2_divergence/L14426_dyadic_arc_energy_at_later_deadlines/_index|L14426_dyadic_arc_energy_at_later_deadlines/]]: Under a permanent miss, Fourier energy on each fixed arc
+has exponent at least 2401/3000 in the upper limit for
+dyadic deadlines at least 100k with bounded positive
+increments. At selected scales the lower bound has exponent
+2401/5401 without any condition on increments.
+
+[[theory/g2_divergence/L14428_odd_frequency_of_a_biased_companion/_index|L14428_odd_frequency_of_a_biased_companion/]]: With independent shortcut bits of odd probability 3/4, a
+prescribed affine companion almost surely merges at equal
+adjusted counts or has upper odd frequency below 5/8.
+Rational offsets of restricted height admit a uniform bound
+on finite prefixes. This gives no individual integer estimate.
+
+[[theory/g2_divergence/L14432_polynomial_prediction_of_sampled_states/_index|L14432_polynomial_prediction_of_sampled_states/]]: An explicit polynomial recurrence on one arithmetic progression
+of positive shortcut states forces eventual periodicity, even
+with polynomial dependence on time. A finite bound limits the
+number of predictions on distinct samples in terms of the
+order, degrees, sampling interval and first state.
+
+[[theory/g2_divergence/L14433_first_contact_after_repeated_110/_index|L14433_first_contact_after_repeated_110/]]: After k repetitions of 110, more than 19/20 of a specified
+progression have their first contact with a smaller positive
+start in the next six steps. The visitor has unlimited time.
+The progression can vary with the octave.
+
+[[theory/g2_divergence/L14434_powers_in_filtered_binary_digits/_index|L14434_powers_in_filtered_binary_digits/]]: In the two-block interval at 9/8, take any nonzero signed
+filter with coefficients of magnitude at most eight. Beyond
+a length threshold depending on its width, any decomposition
+of its output into a fixed number of word powers needs linear
+total base length. The threshold leaves full width untreated.
+
+[[theory/g2_divergence/L14435_rank_at_separated_digit_offsets/_index|L14435_rank_at_separated_digit_offsets/]]: At every sufficiently late date in M -> M + floor(M/8) from
+fixed M_0 >= 8, the offsets supporting short integer relations
+on the digit samples fit in 24k consecutive positions out of
+34k+1. Each remaining matrix has rank 20k - O(log k). This
+restriction does not exclude infinite binary digit sequences.
+
+[[theory/g2_divergence/L14436_rational_heights_of_critical_rotation_windows/_index|L14436_rational_heights_of_critical_rotation_windows/]]: Convergents determine the least signed rational height
+of critical rotation words up to a polynomial factor.
+The phase mass below a height cutoff oscillates. Both
+behaviors transfer at growing widths to a fixed distinct
+positive orbit with sublinear upward variation. The widths
+depend on the losses from clipping the running parity sum.
+
+[[theory/g2_divergence/L14443_synchronized_arrivals_on_periodic_tails/_index|L14443_synchronized_arrivals_on_periodic_tails/]]: For a fixed eventually periodic start, count synchronous
+arrivals with a prescribed odd count deficit below any fixed
+cutoff scaled by whole laps. The counts stabilize or are
+eventually quasipolynomial with explicit degree and leading
+term. A cutoff relative to the least unit also detects escape.
+
+[[theory/g2_divergence/L14444_low_visits_and_cycle_spread_with_two_tiles_per_run/_index|L14444_low_visits_and_cycle_spread_with_two_tiles_per_run/]]: Bound low visits on distinct shortcut departures partitioned
+into runs of two tiles of lengths three and five, or single
+bits. The exceptional set works at every height. A least
+integer lap of moderate odd spread needs linearly many runs.
+
+[[theory/g2_divergence/L14447_sharp_meeting_lag_at_a_middle_minimum/_index|L14447_sharp_meeting_lag_at_a_middle_minimum/]]: Nine is the least fixed lag before a middle minimum that
+admits a first simultaneous meeting from two odd starts
+at every retained minimum. A single ordered pair of
+branches controls the full reciprocal square even after
+fixing two central odd counts and two source residues.
+
+[[theory/g2_divergence/L14449_parity_prediction_and_moment_balance/_index|L14449_parity_prediction_and_moment_balance/]]: On a fixed escape, eventual exact parity prediction by a finite
+machine reading algebraic polynomial signs forces uniform expansion.
+Balance of all fixed orders of mixed moments on finite prefixes
+characterizes escapes without uniform expansion. Both tests use
+the same two real coordinates. No general predictor is supplied.
+
+[[theory/g2_divergence/L14450_unrestricted_first_contact_records/_index|L14450_unrestricted_first_contact_records/]]: A uniform total variation bound for the first date reached by
+a smaller start, the reference prefix and the shortest incoming
+word. Both dates are unrestricted. The error is absolute within
+each prescribed binary and ternary class.
+
+[[theory/g2_divergence/L14458_wiener_bounds_and_critical_bernoulli_moments/_index|L14458_wiener_bounds_and_critical_bernoulli_moments/]]: For Bernoulli convolutions at ratio 2/3, six biases admit
+pressure upper bounds on explicit moment intervals. Relative
+entropy gives the exact loss in the binary lower bound.
+Three conditional critical cutoffs require separate polynomial
+majorants. No exact fractional threshold follows.
+
+[[theory/g2_divergence/L14482_polynomial_measure_for_tschakaloff_values/_index|L14482_polynomial_measure_for_tschakaloff_values/]]: A polynomial irrationality measure at a finite place for
+Tschakaloff values at rational points. The exponent is below 5.54
+for each arithmetic ramp with fixed even gaps. The proof
+estimates all Taylor coefficients of a shifted Hankel
+determinant. It does not treat arbitrary schedules.
+
+[[theory/g2_divergence/L14483_linear_ramp_prefix_bound/_index|L14483_linear_ramp_prefix_bound/]]: For every positive integer x, the first L shortcut parities
+can match the sequence of odd runs of lengths 1,2,3,... with
+one even step between them only if 2^L <= (x+1)^7. No
+unspecified height cutoff or additive constant is needed.
+
+[[theory/g2_divergence/L14500_critical_current_nonattainment/_index|L14500_critical_current_nonattainment/]]: For a finite signed imbalance on the positive shortcut graph,
+the critical quadratic cost has a sharp leading coefficient.
+When a component has nonzero total, no single global current
+attains it, even along a subsequence of cutoffs.
 
 [[theory/g2_divergence/L393_exact_factorization/_index|L393_exact_factorization/]]: L393 (exact floor factorization): FLOOR <=> kill(DIV) AND
 kill(FD) by the R_p dichotomy; the fake-DIV cell (cofinally

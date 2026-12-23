@@ -11,7 +11,7 @@ tags:
 status: open
 claim: none
 created: 2026-10-07T04:31:28Z
-updated: 2026-11-05T19:33:26Z
+updated: 2026-12-23T04:56:43Z
 ---
 
 # Collatz's 1932 permutation: the cycle of 8
@@ -66,8 +66,10 @@ signed_schreier_geometry lead]] and
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/ambient_class_transposition_sandwich/_index|its
 ambient_class_transposition_sandwich lead]] place Kohl's Collatz group G_T
 inside the same ambient group and do not treat α; the fence lead names the
-dihedral model of α as the next thing to build beside them. No project claim
-card concerns α.
+dihedral model of α as the next thing to build beside them. The
+[[theory/models_computation/L14486_residue_mixing_and_valleys_of_the_1932_permutation/_index|residue and valley estimates]]
+give mixing on congruence classes and restrictions on cycles.
+They leave the orbit of 8 open.
 
 ## Sources
 

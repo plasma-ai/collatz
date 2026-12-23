@@ -1,6 +1,7 @@
 \section{Joint frequencies of digits and parities}\label{sec:joint_digits}
 
-The low digits of $13=1+4+8$ and its first four parities are
+For $13=1+4+8$, the binary digits in order of increasing
+significance and the first four parities are
 \[
  \begin{array}{c|cccc}
   i&0&1&2&3\\ \hline
@@ -9,16 +10,17 @@ The low digits of $13=1+4+8$ and its first four parities are
   E_i&1&0&0&1
  \end{array}.
 \]
-The block $10$ occurs in both rows at the first of three possible
-positions. Its joint frequency is $1/3$. At the first position
-the two letters always agree, whatever the integer. Yet for a
-uniform $N$-bit integer the joint frequency of these two blocks
-tends in probability to $1/16$. A product rule still holds when
-either row comes from a stationary ergodic source of positive entropy.
+Of the three possible starting positions, only the first gives the
+block $10$ in both rows, so its joint frequency is $1/3$. For every
+integer the first digit agrees with the first parity. For a uniformly
+chosen $N$-bit integer, however, the joint frequency of this block in
+the two rows tends in probability to $1/16$. A product rule also holds
+when either row comes from a stationary ergodic source of positive
+entropy.
 
 For each $N$ fix $c_N\in\Z_2$ and $m_N\in\Z_2^\times$. Given
-$X_N\in\{0,\ldots,2^N-1\}$, take $A$ to be its digits, low end
-first, and $E$ the shortcut parities of
+$X_N\in\{0,\ldots,2^N-1\}$, let $A$ be its binary digits in order
+of increasing significance and let $E$ be the shortcut parities of
 \[
                    Y_N=c_N+m_N X_N.
 \]
@@ -30,12 +32,13 @@ words. The affine map permutes these residues for every $2$-adic
 offset and unit slope. Hence either prefix determines the other.
 We can sample either row of length $N$ and recover $X_N$.
 
-Write $R$ for the sampled record and $W$ for the other one. For
-binary words $u,v$ of length $\ell\le N$, let $f_N(u,v)$ count
-their simultaneous occurrences in $R,W$, divided by $N-\ell+1$.
-We include overlaps. Write $f_N^R(u),f_N^W(v)$ for the corresponding
-frequencies in one row. Let $\beta_p$ be the law of independent
-bits of bias $p$ toward one and put $\beta=\beta_{1/2}$. We write
+Write $R$ for the sampled record and $W$ for the other record. For
+binary words $u,v$ of length $\ell\le N$, let $f_N(u,v)$ be the number
+of simultaneous occurrences of these words in $R,W$, respectively,
+divided by $N-\ell+1$. We count overlapping occurrences. Write
+$f_N^R(u),f_N^W(v)$ for the corresponding frequencies in the individual
+rows. Let $\beta_p$ be the law of independent bits, each equal to one
+with probability $p$, and put $\beta=\beta_{1/2}$. We write
 $\nu[u]$ for the mass of the cylinder beginning with $u$ under
 a law $\nu$. For a stationary law $\mu$ on a finite alphabet,
 with record $B$, the entropy rate in bits is
@@ -43,13 +46,14 @@ with record $B$, the entropy rate in bits is
        h(\mu)=\lim_{r\to\infty}\frac{\Ent_\mu(B^r)}r
              =\inf_{r\ge1}\frac{\Ent_\mu(B^r)}r .
 \]
-The chain rule and stationarity give subadditivity. We use
+The chain rule and stationarity make the block entropies subadditive. We use
 \cref{lem_probability_entropy} throughout.
 
 \begin{theorem}[One sampled record]\label{entropy_affine}
-Fix the sequence of coefficient pairs in advance. Choose either
-row and fill it at each length $N$ with the first $N$ letters of
-one stationary ergodic binary process of law $\nu$, with $h(\nu)>0$.
+Fix the sequence of coefficient pairs in advance and choose either
+row. At each length $N$, fill that row with the first $N$ letters of
+a single realization of a stationary ergodic binary process with law
+$\nu$ and $h(\nu)>0$.
 Almost surely, simultaneously for all lengths $\ell\ge1$ and words
 $u,v$ of length $\ell$,
 \[
@@ -63,25 +67,28 @@ The product law describes frequencies along the rows. Each finite
 row still has exactly the entropy of its partner. When $c_N,m_N$
 are fixed across lengths, the bijections are compatible under
 truncation, so we obtain two infinite records of a single experiment.
-For instance, with $c_N=0$, $m_N=1$ and independent digits of
-bias $1/3$, the blocks $11$ and $10$ in digits and parities
-have joint limiting frequency
-$(1/3)^2 2^{-2}=1/36$. If we prescribe the parities with that bias,
-the digits are normal almost surely although the frequency of odd
-steps tends to $1/3$. Thus normality of a given digit sequence
-alone cannot force normality of its parities.
+For example, take $c_N=0$, $m_N=1$ and independent digits of bias
+$1/3$. The digit block $11$ and the parity block $10$ have joint
+limiting frequency
+\[
+                    (1/3)^2 2^{-2}=1/36.
+\]
+If we prescribe independent parities with the same bias, the digits
+are normal almost surely although the frequency of odd steps tends
+to $1/3$. Thus normality of a digit sequence alone cannot force
+normality of its parities.
 
 For $Y_N=X_N$ with the parities prescribed, u/gaylord
-\cite[version~1, Theorem~2, (2)--(3)]{rstation393} gives this
-joint conclusion. We prove \cref{entropy_affine}, and hence
-\cref{theorem_l_joint_digits}\textup{(1)}, by bounding the number of
-prefixes that could have any other limiting frequencies. The bound
-comes from a statement for arbitrary laws on finite rows.
+\cite[version~1, Theorem~2, (2)--(3)]{rstation393} gives the same
+joint limit. We prove \cref{entropy_affine}, and hence
+\cref{theorem_l_joint_digits}\textup{(1)}, by counting prefixes whose
+joint frequencies lie near a different candidate limit. An entropy
+bound for arbitrary laws on finite rows controls this count.
 
 \subsection{Entropy of a finite row}
 
-For a record $B$ of single letters or pairs let $\mathsf s$ denote
-the left shift and put
+Let $B$ be a record of single letters or pairs and let $\mathsf s$
+denote the left shift. Define the empirical law by
 \[
        \widehat\mu_N(B)=\frac1N\sum_{i=0}^{N-1}
                    \boldsymbol\delta_{\mathsf s^i B}.
@@ -96,8 +103,11 @@ means convergence on all cylinders.
 \begin{proposition}[Entropy bound for arbitrary rows]\label{entropy_rows}
 Give $X_N$ any law on $\{0,\ldots,2^N-1\}$. If
 $\E\widehat\mu_N(A,E)\to\mu$ along a sequence $N\to\infty$, then $\mu$
-is stationary. In terms of its ergodic decomposition
-$\mu=\int\mu_\omega\,d\pi(\omega)$, along the same sequence
+is stationary. Write its ergodic decomposition as
+\[
+                   \mu=\int\mu_\omega\,d\pi(\omega).
+\]
+Along the same sequence we have
 \[
  \limsup_{N\to\infty}\frac{\Ent(X_N)}N
        \le \int \big(h(\mu_\omega)-1\big)_+\,d\pi(\omega),
@@ -105,31 +115,34 @@ $\mu=\int\mu_\omega\,d\pi(\omega)$, along the same sequence
 \]
 \end{proposition}
 
-The positive part must be taken separately on each component,
-as \cref{entropy_mixture} will show. The proof uses the affine
-relation between the unread rows at a typical position.
-The next two lemmas also apply to two parity records. The deduction
-of \cref{entropy_rows} from them uses the digit row. For a
-counterexample with two parity rows see \cref{reflection_blocks}.
+As \cref{entropy_mixture} shows, we must take the positive part
+separately on each component. The proof uses the affine relation
+between the unread parts of the rows at a typical position. The
+next two lemmas also apply to two parity records. The deduction of
+\cref{entropy_rows} from these lemmas requires a digit row. For a
+counterexample with two parity rows, see \cref{reflection_blocks}.
 
-For a binary sequence $u$ define $d(u)=\sum_{i\ge0}2^i u_i$.
+For a binary sequence $u$ define
+\[
+                         d(u)=\sum_{i\ge0}2^i u_i.
+\]
 Write $q(u)$ for the unique $2$-adic integer with parity record $u$.
 It exists by compatibility of the finite bijections in
 \cref{lemma_parity_bijection}. Thus the parity map of Lagarias
 \cite[Theorem~L]{lagarias1985} sends $q(u)$ to $d(u)$, and the
 inverse map $\Phi$ of Bernstein and Lagarias
 \cite[(1.5)--(1.6)]{bernstein1996} sends $d(u)$ to $q(u)$.
-For a word of length $r$ both decoders give residues modulo $2^r$.
+For a word of length $r$, both decoders give residues modulo $2^r$.
 If two words first differ at $j<r$, the difference of their values
-under either decoder has valuation $\nu_2$ equal to $j$. Indeed
-they agree modulo $2^j$ and differ modulo $2^{j+1}$.
+under either decoder has valuation $\nu_2$ equal to $j$. Indeed,
+the two residues agree modulo $2^j$ and differ modulo $2^{j+1}$.
 
 Consider a cut after $i$ letters. Write
 \[
  C_i=T^i\big(c_N+m_N[X_N]_{2^i}\big),\qquad
  M_i=m_N3^{J_i(Y_N)}.
 \]
-Both parameters are known from either past of length $i$. By the
+Either prefix of length $i$ determines both parameters. By the
 lifting identity in \cref{lemma_parity_bijection},
 \begin{equation}\label{entropy_state}
  \begin{aligned}
@@ -138,19 +151,21 @@ lifting identity in \cref{lemma_parity_bijection},
  2C_{i+1}=3^{E_i}(C_i+M_i A_i)+E_i .
  \end{aligned}
 \end{equation}
-The second line follows by writing
-$d(\mathsf s^i A)=A_i+2d(\mathsf s^{i+1} A)$ and applying $T$.
-For $13$ in our example the prefix $10$ of digits represents $1$,
-and $T^2(1)=1$. There was one odd step. Thus at the cut after
-two letters the current point is $10=1+3\cdot3$, with the last
-factor given by the unread digits $11$.
+To obtain the second line, substitute
+\[
+               d(\mathsf s^i A)=A_i+2d(\mathsf s^{i+1} A)
+\]
+in the first line and apply $T$. In the example of $13$, the digit
+prefix $10$ represents $1$, and $T^2(1)=1$. One of these two steps
+is odd, so the point at the cut is $10=1+3\cdot3$, where the last
+factor is the value of the unread digits $11$.
 
 \subsection{Entropy of the slope and of a projection}
 
-In \eqref{entropy_state} the slope changes only on odd departures.
-For two parity rows it can change by a factor $3$ or $1/3$.
-The following lemma separates the distribution at changes from
-the information about the slope available in the letters.
+In \eqref{entropy_state} the slope changes only at odd steps. For
+two parity rows it can change by a factor of $3$ or $1/3$. The next
+lemma relates the distribution of the slope at such changes to the
+information the letters give about the initial slope.
 
 \begin{lemma}[Conditioning on the slope]\label{entropy_slope}
 Let $(B_i,M_i)_{i\ge0}$ be stationary, with $B_i$ in a finite
@@ -160,7 +175,8 @@ For $U_r=[M_0]_{2^r}$,
 \[
            \Ent(U_r)-\Ent(U_r\mid B^r)=o(r).
 \]
-If almost surely $g(B_i)\ne0$ at some step and for a fixed $K$ we have
+Suppose further that almost surely $g(B_i)\ne0$ at some step. If
+there is a fixed $K$ such that
 \[
                 \Pr(g(B_0)\ne0,\ U_r=t)\le K2^{-r}
                       \qquad(r\ge3,\ 0\le t<2^r),
@@ -175,11 +191,12 @@ $\Ent(B^r\mid U_k)$ has summands
 \[
            \Ent(B_i\mid B^i,[M_i]_{2^k}),\qquad 0\le i<r.
 \]
-Dropping $B_0$ from the conditioning and using stationarity
-bounds each summand for $i\ge1$ by its predecessor. Their mean
-tends to the entropy rate $h$ of $B$, since the total loss from
-conditioning on $U_k$ is at most $k$ bits. Hence every summand
-is at least $h$ for every $k$. We can now take $k=r$ to get
+Omitting $B_0$ from the conditioning can only increase the summand
+for $i\ge1$. By stationarity the resulting entropy equals the
+preceding summand. The mean of the summands tends to the entropy
+rate $h$ of $B$, since conditioning on $U_k$ costs at most $k$ bits
+in total. Thus every summand is at least $h$ for every $k$. Taking
+$k=r$ gives
 \[
  \Ent(U_r)-\Ent(U_r\mid B^r)
        =\Ent(B^r)-\Ent(B^r\mid U_r)
@@ -193,34 +210,40 @@ Until the first change the slope is $M_0$. By stationarity
        \le\sum_{i<L}\Pr(g(B_i)\ne0,\ [M_i]_{2^r}=t)
        \le KL2^{-r}.
 \]
-Given a change before $L$, each mass is at most $KL2^{-r}/p_L$
-when $p_L>0$. Conditioning on the event indicator gives
-$\Ent(U_r)\ge p_L(r-\log_2(KL/p_L))$. Let $r$ tend to infinity
-and then $L$ tend to infinity. Since $p_L\to1$, this proves the
-second assertion.
+Given a change before $L$, each residue has conditional probability
+at most $KL2^{-r}/p_L$ when $p_L>0$. Conditioning on the indicator of
+this event gives
+\[
+                \Ent(U_r)\ge p_L(r-\log_2(KL/p_L)).
+\]
+Let $r$ tend to infinity and then let $L$ tend to infinity. Since
+$p_L\to1$, the first assertion now gives the second.
 \end{proof}
 
 Write $G=\overline{3^\Z}$ in $\Z_2^\times$. For $r\ge3$ the
-order of $3$ modulo $2^r$ is $2^{r-2}$. Indeed
+order of $3$ modulo $2^r$ is $2^{r-2}$. Indeed,
 $\nu_2(3^2-1)=3$ and every further squaring adds one to the
 valuation, since $3^{2^j}+1$ is twice an odd number for $j\ge1$.
-As the powers of $3$ are $1$ or $3$ modulo eight, their number
-exhausts those two classes at each precision. The two cosets
-$G,5G$ thus reduce to the cycles of multiplication by three,
-each of length $2^{r-2}$. A subprobability invariant under this
-multiplication has mass at most $4\cdot2^{-r}$ at any unit residue.
+The powers of $3$ are congruent to $1$ or $3$ modulo eight.
+By the order calculation they exhaust these two classes at each
+precision. Thus the cosets $G,5G$ reduce to the two cycles of
+multiplication by three, each of length $2^{r-2}$. An invariant
+subprobability assigns equal mass to all residues in a cycle,
+so each unit residue has mass at most $4\cdot2^{-r}$.
 
-We next estimate how much of a pair of words remains undetermined
-when both the slope and the intercept are given. We first average
-over all residues for the slope, including even residues. The
-conditional entropy of the actual slope controls the cost of
-using this average.
+We bound the conditional entropy of a pair of words given the slope
+and intercept. We first average uniformly over all slope residues,
+including even ones. The entropy of the actual slope conditional on
+the pair controls the error in using this uniform average.
 
 \begin{lemma}[Projection of a pair of words]\label{entropy_projection}
-Let $B=(A,E)$ be a stationary pair of binary records with law
-$\mu=\int\mu_\omega\,d\pi(\omega)$ decomposed into ergodic laws.
+Let $B=(A,E)$ be a stationary pair of binary records whose law has
+ergodic decomposition
+\[
+                     \mu=\int\mu_\omega\,d\pi(\omega).
+\]
 Allow $A$ to be either a digit row or a parity row, with decoder
-$\mathcal D=d$ or $\mathcal D=q$ respectively. Suppose
+$\mathcal D=d$ or $\mathcal D=q$, respectively. Suppose
 \[
          q(E)=C+M\mathcal D(A),\qquad C\in\Z_2,\quad
                                       M\in\Z_2^\times .
@@ -246,43 +269,50 @@ $r$ with positive mass, write $w^j$ for its first $j$ columns and set
  I_j(w)=-\log_2\mu_j(w^j),\qquad I_0=0,\qquad
  K_r(w)=\min_{0\le j\le r}\big(r-j+I_j(w)\big).
 \]
-For every residue $t$ modulo $2^r$, let $Q_t$ be the distribution
-under $\mu_r$ of
-$P_t(u,v)=[q(v)-t\mathcal D(u)]_{2^r}$. We have
+For each residue $t$ modulo $2^r$, let $Q_t$ be the law under $\mu_r$
+of the intercept
+\[
+                  P_t(u,v)=[q(v)-t\mathcal D(u)]_{2^r}.
+\]
+Averaging the mass of this intercept over the slopes gives
 \begin{equation}\label{entropy_collision}
  2^{-r}\sum_t Q_t(P_t(w))
    \le\sum_{j=0}^r 2^{j-r}\mu_j(w^j)
    \le (r+1)2^{-K_r(w)} .
 \end{equation}
-Indeed, for $w'=(u',v')$ to give the same intercept requires
+A second pair $w'=(u',v')$ gives the same intercept only if
 \[
        t\big(\mathcal D(u')-\mathcal D(u)\big)
                         \equiv q(v')-q(v)\pmod{2^r}.
 \]
 If $u',u$ first differ at position $j<r$, the coefficient of $t$
-has valuation $j$. Thus $v',v$ must agree through $j$ letters,
-so $w'$ shares the prefix $w^j$. There are at most $2^j$ choices
-of $t$ among \emph{all} $2^r$ residues. When $u'=u$, equality
-forces $v'=v$, which gives the term $j=r$.
+has valuation $j$. Thus $v',v$ must agree in their first $j$ letters,
+so $w'$ shares the prefix $w^j$. For each such pair at most $2^j$
+values of $t$ among \emph{all} $2^r$ residues satisfy the congruence.
+Summing the masses of these pairs gives at most the mass of their
+common prefix. When $u'=u$, equality forces $v'=v$, which gives the
+term $j=r$.
 
 \emph{The actual slope.}
-On $U_r=t,V_r=z$ the pair lies in the fiber $P_t(w)=z$.
-Compare its conditional law there with the probabilities
-$\mu_r(w)/Q_t(z)$ on the positive-mass part of this fiber.
-The comparison inequality in \cref{lem_probability_entropy} gives
+On the event $U_r=t,V_r=z$, the pair lies in the fiber $P_t(w)=z$.
+We compare its conditional law with the distribution that assigns
+mass $\mu_r(w)/Q_t(z)$ to each word pair of positive mass in this
+fiber. The comparison inequality in \cref{lem_probability_entropy}
+gives
 \[
        \Ent(B^r\mid U_r,V_r)
            \le \E\big[I_r(B^r)+\log_2 Q_{U_r}(V_r)\big].
 \]
-Given $B^r=w$ write $p_t=\Pr(U_r=t\mid B^r=w)$. Jensen's inequality
+Given $B^r=w$, write $p_t=\Pr(U_r=t\mid B^r=w)$. Jensen's inequality
 applied to $Q_t(P_t(w))/p_t$ with weights $p_t>0$ gives
 \begin{align*}
  \E\big[\log_2 Q_{U_r}(V_r)\mid B^r=w\big]
  &\le \log_2\sum_t Q_t(P_t(w))-\Ent(U_r\mid B^r=w)\\
  &\le \log_2(r+1)-K_r(w)+r-\Ent(U_r\mid B^r=w),
 \end{align*}
-where we used \eqref{entropy_collision} in the last line.
-Averaging leaves
+where the second inequality follows from \eqref{entropy_collision}.
+We average over the word pair and use the hypothesis on the
+conditional entropy of the slope to obtain
 \[
           \Ent(B^r\mid U_r,V_r)
                \le \E\big[I_r(B^r)-K_r(B^r)\big]+o(r).
@@ -291,67 +321,81 @@ Averaging leaves
 \emph{Component rates.}
 By the stationary Shannon--McMillan--Breiman theorem
 \cite[Theorem~3.1.1, (3.1)--(3.4)]{gray2023}, for $\pi$-almost
-every $\omega$ we have $I_j(B^j)/j\to s_\omega=h(\mu_\omega)$
-almost surely under $\mu_\omega$, in bits. Consequently
+every $\omega$ the information per letter in bits satisfies
+\[
+                 I_j(B^j)/j\to s_\omega=h(\mu_\omega)
+\]
+almost surely under $\mu_\omega$. Consequently
 \[
               \max_{0\le j\le r}|I_j(B^j)-js_\omega|=o(r)
                       \quad\text{almost surely}.
 \]
-Indeed the finitely many initial errors stay bounded, and all
-later errors are at most an arbitrarily small multiple of $j$.
-Hence $K_r(B^r)/r\to\min(1,s_\omega)$ almost surely. The difference
-$I_r-K_r$ lies between zero and $I_r$. There are at most $4^r$
-words, so $\Pr(I_r>rt)\le 2^{-r(t-2)}$ for $t>2$. This gives
-uniform integrability after division by $r$ and proves the claim.
+Indeed, the finitely many initial errors stay bounded, and all later
+errors are at most an arbitrarily small multiple of $j$. Minimizing
+the resulting linear approximation over the prefix length gives
+\[
+                    K_r(B^r)/r\to\min(1,s_\omega)
+\]
+almost surely. The difference $I_r-K_r$ lies between zero and $I_r$.
+There are at most $4^r$ word pairs, so
+\[
+                    \Pr(I_r>rt)\le 2^{-r(t-2)}
+\]
+for $t>2$. This tail bound gives uniform integrability of the
+difference after division by $r$. We can therefore pass to the limit
+in its expectation and integrate the component limits.
 \end{proof}
 
 \subsection{A uniform cut}
 
-For a row of length $N$ take $\iota$ uniform on $\{0,\ldots,N-1\}$
-independently of $X_N$, and keep
+For a row of length $N$, choose $\iota$ uniformly from $\{0,\ldots,N-1\}$
+independently of $X_N$. At this cut we observe
 \[
              \big(\mathsf s^\iota(A,E),C_\iota,M_\iota\big).
 \]
-The first coordinate has law $\E\widehat\mu_N(A,E)$. The space of the
-two records and the parameters in $\Z_2\times\Z_2^\times$ is
-compact, so these laws have weakly convergent subsequences. We
-use $(B,C,M)$ for a limit, writing $B=(A,E)$ in coordinates
-starting at the cut. As before put $U_r=[M]_{2^r}$, $V_r=[C]_{2^r}$.
+The first coordinate has law $\E\widehat\mu_N(A,E)$. The space of
+record pairs and parameters in $\Z_2\times\Z_2^\times$ is compact,
+so the joint laws have weakly convergent subsequences. Let $(B,C,M)$
+have any such limiting law, with $B=(A,E)$ indexed from the cut.
+As before, put $U_r=[M]_{2^r}$, $V_r=[C]_{2^r}$.
 
 \begin{lemma}[The slope at a uniform cut]\label{entropy_cut}
 Every such limit is stationary under \eqref{entropy_state}.
-The event $E\ne 0^\infty$ is invariant up to a null set. Under the
-law conditioned on this event, when it has positive probability,
+The event $E\ne 0^\infty$ is invariant up to a null set. If this event
+has positive probability, then under the law conditioned on it,
 \[
                     \Ent(U_r\mid B^r)=r-o(r).
 \]
 \end{lemma}
 
 \begin{proof}
-The relation $q(E)=C+Md(A)$ is closed. The update is continuous
-there, since division by two acts on an even numerator. Applying
-the update inside the average over $\iota$ replaces the initial term
-by the terminal term, changing the expectation of any continuous
-test $F$ by at most $2\|F\|_\infty/N$. This proves stationarity.
+The states satisfying $q(E)=C+Md(A)$ form a closed set. The update
+is continuous on this set because the numerator in the division by
+two is even. Applying the update in the average over $\iota$ replaces
+the initial term by the terminal term. The expectation of any
+continuous test function $F$ therefore changes by at most
+$2\|F\|_\infty/N$, which gives stationarity in the limit.
 The event $E=0^\infty$ lies in its own inverse image under the
 shift, and stationarity gives both events the same mass.
 
-On the normalized part with some odd step, the slope process
-therefore remains stationary. In the stationarity equation for
-the slope, the contributions with $E_0=0$ cancel. Thus
+Conditioning on the occurrence of at least one odd step therefore
+preserves stationarity of the slope process. In the stationarity
+equation for the slope, the contributions with $E_0=0$ cancel. Thus
 \[
         \Pr(U_r=t,\ E_0=1)=\Pr([3M]_{2^r}=t,\ E_0=1).
 \]
-The two cycles modulo $2^r$ give the upper bound $4\cdot2^{-r}$
-for $r\ge3$. Apply \cref{entropy_slope} with $g(A_i,E_i)=E_i$.
+These masses are invariant under multiplication by three. The two
+cycles modulo $2^r$ therefore bound each mass by $4\cdot2^{-r}$ for
+$r\ge3$. The result follows from \cref{entropy_slope} with
+$g(A_i,E_i)=E_i$.
 \end{proof}
 
 \begin{proof}[Proof of \cref{entropy_rows}]
-First take a subsequence attaining the entropy upper limit,
-then a further subsequence giving a limit at the cut. Its pair law
-is $\mu$ and is stationary by \cref{entropy_cut}. We compare the
-information in the row with that in $r$ letters after the cut,
-keeping $r$ fixed as $N$ grows.
+Choose a subsequence along which the entropy per letter tends to its
+upper limit, then a further subsequence along which the law at the cut
+converges. The limiting pair law is $\mu$, which is stationary by
+\cref{entropy_cut}. We compare the information in the row with that in
+the next $r$ letters after the cut, keeping $r$ fixed as $N$ grows.
 
 Given $\iota$ and the preceding digits $A^\iota$, the conditional entropy
 of the next $r$ digits is
@@ -359,11 +403,12 @@ of the next $r$ digits is
  \frac1N\sum_{j=0}^{N-1}\min(r,j+1)\Ent(A_j\mid A^j)
        \ge \frac rN\Ent(X_N)-\frac{r(r-1)}{2N}.
 \]
-Indeed the chain rule counts the term at $j$ once for each cut
-whose block contains $j$. Digits beyond the row are zero.
-Retaining only the two parameter residues determined by this past
-can only raise the conditional entropy. At fixed $r$ the joint
-table of the residues and the block converges, so
+The chain rule counts the term at $j$ once for each cut whose block
+contains $j$. Digits beyond the row are zero. The correction bounds
+the missing contributions at the start of the row by one bit each.
+Conditioning only on the two parameter residues determined by the
+past can only increase the entropy. For fixed $r$ the joint law of
+the residues and the block converges on a finite set, so
 \[
        \limsup_N \frac{\Ent(X_N)}N
            \le \frac1r\Ent(B^r\mid U_r,V_r)
@@ -375,11 +420,11 @@ right before division by $r$. On this event $C+Md(A)=0$, so
 $U_r,V_r$ fix the entire block and its conditional entropy is zero.
 Since only the digit row can vary, each component here has rate
 at most one and contributes zero to the integral.
-On the complementary part \cref{entropy_cut} gives
-the hypothesis of \cref{entropy_projection} with $\mathcal D=d$.
-The split is by an invariant event of the pair itself, hence
-separates whole ergodic components. Restoring the mass of each
-part and letting $r$ tend to infinity proves the bound.
+On the complementary event, \cref{entropy_cut} supplies the hypothesis
+of \cref{entropy_projection} with $\mathcal D=d$. The event used for
+the split is invariant and depends only on the pair, so it separates
+whole ergodic components. We weight each bound by the probability
+of its event and let $r$ tend to infinity to obtain the result.
 \end{proof}
 
 \subsection{From counts of prefixes to almost sure frequencies}
@@ -389,40 +434,46 @@ part and letting $r$ tend to infinity proves the bound.
 For a stationary pair $B=(R,W)$ of binary records,
 $\Ent(W^r\mid R^r)=r-o(r)$ implies
 $\mathcal L(B)=\mathcal L(R)\otimes\beta$.
-Equivalently this product is the only way for the pair rate to
-exceed the rate of $R$ by one. Also, if the rate of a stationary
+Equivalently, only this product law gives the pair an entropy rate
+one bit above that of $R$. Also, if the entropy rate of a stationary
 finite-alphabet process equals its one-letter entropy, its letters
 are independent and identically distributed.
 \end{lemma}
 
 \begin{proof}
 The chain rule and stationarity make $\Ent(W^r\mid R^r)$
-subadditive. Thus its ratio to $r$ has infimum one, forcing
-$\Ent(W^r\mid R^r)=r$ for each $r$. Given a block of $R$ of positive mass,
-the other block is uniform. This gives the product on cylinders of
-every length. The assertion about rates follows by subtracting
-block entropies. For the last claim the block entropy at each
-length must equal the sum of the individual entropies, giving
-independence by equality in the conditioning inequality.
+subadditive. Its ratio to $r$ thus has infimum one. Since each
+letter contributes at most one bit, $\Ent(W^r\mid R^r)=r$ for each
+$r$. Given any block of $R$ of positive mass, the other block is
+uniform. This gives the product on cylinders of every length.
+Subtracting the block entropies gives the assertion about rates.
+For the last claim, the block entropy at each length must equal
+the sum of the individual entropies. Equality in the conditioning
+inequality then gives independence.
 \end{proof}
 
 \begin{proof}[Proof of \cref{entropy_affine}]
-A nonproduct limit with the prescribed marginal would require a
-loss of entropy. We turn this strict loss for one candidate law
-into a bound on the number of prefixes near it.
+With the prescribed first marginal, any limit other than the stated
+product law would require a strict loss of entropy. We use this loss
+to bound the number of prefixes whose empirical laws lie near such a
+limit.
 
 \emph{Possible limits.}
 Write $h=h(\nu)>0$. By the ergodic theorem for the sampled record,
 almost surely every limit of $\widehat\mu_N(R,W)$ has first marginal $\nu$.
-Here the sampled row may be continued differently at each length,
-since only the last $\ell-1$ positions can be affected in a test
-of length $\ell$. Every limit is stationary by telescoping.
+The continuation of the sampled row may vary with the length.
+Only the last $\ell-1$ starting positions can depend on that
+continuation in a test of length $\ell$. Every limit is stationary,
+since shifting the empirical average changes only its endpoint terms.
 
 Take a stationary law $\mu$ with this first marginal. Almost every
-ergodic component has the same first marginal, since $\nu$ is
-extreme among stationary laws. Hence $h(\mu_\omega)\le h+1$ almost
-everywhere, with equality only for $\nu\otimes\beta$ by
-\cref{entropy_product}. Since $h>0$, if $\mu\ne\nu\otimes\beta$ then
+ergodic component has the same first marginal, since $\nu$ is an
+extreme point of the set of stationary laws. Hence
+$h(\mu_\omega)\le h+1$ almost everywhere, with equality only for
+$\nu\otimes\beta$ by \cref{entropy_product}. Since $h>0$, the
+positive part in the entropy bound is strictly less than the
+sampled entropy rate on almost every other component.
+If $\mu\ne\nu\otimes\beta$, these components have positive measure, so
 \[
                \int\big(h(\mu_\omega)-1\big)_+\,d\pi(\omega)<h.
 \]
@@ -431,33 +482,38 @@ preserves the component rates, and the sampled prefix is in
 bijection with $X_N$.
 
 \emph{Counting.}
-For each such nonproduct $\mu$ we claim that there is an open
-convex neighborhood $\mathcal U$ of $\mu$ such that for some
-$0<\eta<h$ and all sufficiently large $N$, at most $2^{(h-\eta)N}$
-sampled prefixes give $\widehat\mu_N(R,W)\in\mathcal U$. This bound holds
-for each choice of coefficients, with the same $\mathcal U$,
-$\eta$ and threshold. Indeed, use a decreasing neighborhood basis
-given by finitely many cylinder inequalities at each stage.
-If the bound failed, take $\eta\downarrow0$ and increasing lengths
-with a violating pair of coefficients and list of prefixes at each
-stage. Give each list the uniform law. Its mean empirical law lies
-in the chosen neighborhood by convexity and so tends to $\mu$.
-But the entropy per letter has lower limit at least $h$, in
-contradiction to \cref{entropy_rows}.
+For each such competing law $\mu$, there is an open convex
+neighborhood $\mathcal U$ of $\mu$ and a number $0<\eta<h$ with the
+following property. For all sufficiently large $N$, at most
+$2^{(h-\eta)N}$ sampled prefixes give
+$\widehat\mu_N(R,W)\in\mathcal U$. The same $\mathcal U$, $\eta$ and
+threshold work for every choice of coefficients.
+
+To prove the bound, choose a decreasing neighborhood basis, with
+each neighborhood defined by finitely many cylinder inequalities.
+If the bound failed, we could take $\eta\downarrow0$ and choose
+increasing lengths, one for each neighborhood, with coefficients
+and a list of prefixes violating the bound. Give each list the
+uniform law. By convexity its mean empirical law lies in the
+corresponding neighborhood and hence tends to $\mu$. The size of
+the lists gives a lower limit of at least $h$ for the entropy per
+letter, contradicting \cref{entropy_rows}.
 
 \emph{Sampling.}
-Use a countable subcover of the nonproduct candidates by these
-neighborhoods, possible since the space of laws is second countable.
-For one neighborhood, now with the prescribed coefficients, the
-probability of a listed prefix of mass at most $2^{-(h-\eta/2)N}$
-is at most $2^{-\eta N/2}$ for all large $N$. Almost surely the
-sampled prefix eventually satisfies this mass restriction by
-Shannon--McMillan--Breiman \cite[Theorem~3.1.1]{gray2023}.
-Borel--Cantelli therefore excludes infinitely many visits to this
-neighborhood. This holds simultaneously for the countable cover.
-By compactness the empirical laws tend to $\nu\otimes\beta$, as
-claimed. Taking ordinary integer coefficients gives
-\cref{theorem_l_joint_digits}\textup{(1)}.
+Since the space of laws is second countable, these neighborhoods
+have a countable subcover of the competing laws. Fix one
+neighborhood and use the prescribed coefficients. Among prefixes
+whose empirical laws lie in this neighborhood, those of individual
+mass at most $2^{-(h-\eta/2)N}$ have total mass at most $2^{-\eta N/2}$
+for all large $N$ by the counting bound. Almost surely the sampled
+prefix eventually satisfies this mass restriction by the
+Shannon--McMillan--Breiman theorem \cite[Theorem~3.1.1]{gray2023}.
+By Borel--Cantelli the empirical laws almost surely visit this
+neighborhood only finitely often. This holds simultaneously for each
+member of the countable subcover. A competing limit would lie in
+one of these open sets and force infinitely many visits to it.
+By compactness the empirical laws converge to $\nu\otimes\beta$. Taking ordinary
+integer coefficients gives \cref{theorem_l_joint_digits}\textup{(1)}.
 \end{proof}
 
 The exceptional null set can depend on the prescribed sequence of
@@ -467,20 +523,20 @@ also allows all-zero parity words, even with the predetermined
 choice $c_N=0$, $m_N=2^N$.
 
 \begin{example}[A mixture of two sources]\label{entropy_mixture}
-Take $Y_N=X_N$. With equal probabilities prescribe either all-zero
-digits or independent fair digits. The input entropy lies between
-$N/2$ and $N/2+1$, by conditioning on the choice. In the first
-case the parities are all zero. In the second case
-\cref{entropy_affine} gives limiting pair law $\beta\otimes\beta$.
-By bounded convergence the mean empirical law therefore tends to
-an equal mixture of two ergodic laws of rates $0$ and $2$.
+Take $Y_N=X_N$. With equal probabilities choose either all-zero
+digits or independent fair digits. Conditioning on this choice bounds
+the input entropy between $N/2$ and $N/2+1$. In the first case the
+parities are all zero. In the second, \cref{entropy_affine} gives the
+limiting pair law $\beta\otimes\beta$. By bounded convergence the mean
+empirical law tends to an equal mixture of two ergodic laws of rates
+$0$ and $2$.
 The right side of \cref{entropy_rows} is $1/2$, giving equality.
-The mixture itself has rate one by the same one-bit estimate,
-so taking the positive part after averaging the rates would give
-zero. The sampled process is stationary with positive rate but
-fails the normality conclusion with probability $1/2$.
-The zero component by itself also shows why positive entropy is
-needed even for an ergodic source.
+The limiting mixture has rate one by the same one-bit estimate, so
+taking the positive part after averaging the rates would give zero.
+The sampled process is stationary with positive entropy rate, but the
+other row fails to be normal with probability $1/2$. The all-zero
+component alone shows why even an ergodic source needs the positive
+entropy hypothesis.
 \end{example}
 
 Linear growth of prefix entropy cannot replace stationarity, even
@@ -492,58 +548,70 @@ by the bijection. The digit law is nonstationary. The first digit
 is fair and the second is always zero, since $T(2z)=z$ and
 $T(2z+1)=3z+2$ both have parity $z\bmod2$.
 
-To see normality, average the parity law and its shift with equal
-weights. The shift exchanges the two phases and its square is
-ergodic on each by independence of the fair bits. Thus the average
-is stationary and ergodic, of rate $1/2$ since revealing the phase
-costs at most one bit. Applying \cref{entropy_affine} to this
-parity source gives normal digits almost surely in each phase.
-Yet the frequency of odd steps tends almost surely to $1/4$.
+To prove normality of the digits, average the parity law and its shift
+with equal weights. The shift exchanges the two phases, and its square
+is ergodic on each phase by independence of the fair bits. The average
+is therefore stationary and ergodic. Its entropy rate is $1/2$ since
+revealing the phase costs at most one bit. By \cref{entropy_affine}
+the digits are normal almost surely in each phase. In both phases the
+frequency of odd steps tends almost surely to $1/4$.
 
 \begin{example}[Resampling at each length]\label{entropy_resampling}
 There is a stationary ergodic digit source of positive rate for
 which the first $N$ digits vanish with probability of order $1/N$.
-Take a chain on $\N$ which at state zero emits a one and jumps to
-a fresh state $K$ with
+Consider a chain on $\N$. At state zero it emits a one and jumps
+to a fresh state $K$ with
 \[
            \Pr(K\ge j)=(j+1)^{-2}\qquad(j\ge0).
 \]
-At a positive state it emits a zero and subtracts one from the state.
-Write $a_j=(j+1)^{-2}$ and $Z=\sum_{j\ge0}a_j$. Start the chain
-with masses $a_j/Z$. These are invariant since the mass arriving at
-$j$ is $(a_{j+1}+\Pr(K=j))/Z=a_j/Z$. The chain is irreducible,
-so its stationary output is ergodic. Indeed an invariant event can
-be tested after the first visit to zero, where it is invariant
-under shifting the independent successive excursions.
+At a positive state the chain emits a zero and decreases its state
+by one. Write $a_j=(j+1)^{-2}$ and
+\[
+                         Z=\sum_{j\ge0}a_j.
+\]
+Start the chain with masses $a_j/Z$. This distribution is invariant
+because the mass arriving at $j$ is
+\[
+                  (a_{j+1}+\Pr(K=j))/Z=a_j/Z.
+\]
+The chain is irreducible, so its stationary output is ergodic.
+Indeed, after the first visit to zero we can test any invariant event
+on the sequence of independent excursions. The event is invariant
+under the shift on this sequence.
 
-Immediately after a one the next digit has probability $3/4$ of
-being one, regardless of earlier digits. Each conditional entropy
-given the past from the second letter on is thus at least
-$H_2(3/4)/Z$. Yet the first $N$ digits vanish if and only if the
-initial state is at least $N$, of probability
-$Z^{-1}\sum_{j\ge N}a_j\sim 1/(ZN)$. With $Y_N=X_N$ these rows
-also have all-zero parities. This excludes a general exponential
-estimate for \cref{entropy_affine}. With independent samples at
-the different lengths, Borel--Cantelli gives such rows infinitely
-often almost surely.
+After a one, the next digit is one with probability $3/4$ regardless
+of the earlier digits. Weighting this case by the stationary mass
+of state zero gives a lower bound of $H_2(3/4)/Z$ for each digit's
+conditional entropy given its past, starting with the second digit. The first $N$
+digits vanish exactly when the initial state is at least $N$. This
+event has probability
+\[
+                  Z^{-1}\sum_{j\ge N}a_j\sim 1/(ZN).
+\]
+With $Y_N=X_N$ these rows also have all-zero parities. This rules out
+a general exponential estimate for \cref{entropy_affine}. With
+independent samples at different lengths, Borel--Cantelli implies
+that all-zero rows occur infinitely often almost surely.
 \end{example}
 
 \subsection{Two tests on finite rows}
 
-A lower bound for both values of each bit given the rest of the
-sampled row permits an exponential estimate, without stationarity.
-For independent biased digits, u/gaylord
+An exponential estimate holds without stationarity if both values of
+each bit have conditional probabilities bounded away from zero given
+the rest of the sampled row. For independent biased digits, u/gaylord,
+Chadwick and Claude
 \cite[version~2, Theorems~1--2, spacing one]{rstation301}
-gives normal parity frequencies and an exponential estimate for
-these marginal frequencies uniform in the offset. See also
-\cite[Theorem~8 and Corollary~12]{rstation301} for further independent
+give normal parity frequencies and an exponential estimate for these
+marginal frequencies, uniform in the offset. See also
+\cite[Theorem~8 and Corollary~12]{rstation301} for other independent
 inputs and certain Markov sources.
 
 \begin{theorem}[Conditional bit bounds]\label{entropy_tests}
 Fix $0<\alpha\le1/2$, an integer $\ell\ge1$ and $\epsilon>0$.
-Sample either row $R^N$ under any law such that for each $i<N$,
-given \emph{all} the other $N-1$ letters of $R^N$, each value
-of $R_i$ has conditional probability at least $\alpha$ almost surely.
+Sample either row $R^N$ under any law with the following property.
+For each $i<N$, given \emph{all} the other $N-1$ letters of $R^N$,
+both values of $R_i$ have conditional probability at least $\alpha$
+almost surely.
 There are $b>0$ and $N_0\ge\ell$ depending only on
 $\alpha,\ell,\epsilon$ such that for $N\ge N_0$, except with
 probability at most $e^{-bN}$,
@@ -557,17 +625,18 @@ simultaneously for all words $u,v$ of length $\ell$. The bounds
 are uniform over $c_N\in\Z_2$ and $m_N\in\Z_2^\times$.
 \end{theorem}
 
-The second test uses the \emph{observed} frequency of $u$. For
-example a mixture with equal weights on independent bits of
-biases $1/3$ and $2/3$ meets the hypothesis with $\alpha=1/3$.
-The frequency of ones in $R$ approaches the chosen bias, whereas
-its expectation is always $1/2$.
+The second test uses the \emph{observed} frequency of $u$. For example,
+choose between biases $1/3$ and $2/3$ with equal probabilities, then
+sample independent bits with the chosen bias. The resulting mixture
+satisfies the hypothesis with $\alpha=1/3$. The frequency of ones in
+$R$ approaches the chosen bias, whereas its expectation is always
+$1/2$.
 
-The proof has two steps. Changing one letter will show that both
-signed discrepancies have vanishing expectations on long blocks.
-A concentration argument then applies to successive blocks after
-conditioning on the preceding letters. We give it also for the
-convex sets of possible frequencies in \cref{sec:reflected_words}.
+By changing one letter, we show that the expectations of both signed
+discrepancies tend to zero on long blocks. We then apply a concentration
+bound to successive blocks conditional on the preceding letters. We
+state the bound for convex sets so that it also applies to the sets of
+possible frequencies in \cref{sec:reflected_words}.
 
 \begin{lemma}[Concentration of block averages]\label{entropy_concentration}
 Consider random finite records on a finite alphabet. For each
@@ -594,34 +663,40 @@ over the experiments, we may use any sufficiently large $L$.
 \end{lemma}
 
 \begin{proof}
-Take $k=\lfloor N/L\rfloor$ successive full pieces of length $L$.
-The average of their conditional expectations lies within
-$\epsilon/4$ of $K$ by convexity. Averaging their observed vectors
-gives equal weight to the retained windows. The fraction omitted is
+Divide the record into $k=\lfloor N/L\rfloor$ successive full pieces
+of length $L$ and a possible remainder. By convexity the average of
+the conditional expectations on the full pieces lies within
+$\epsilon/4$ of $K$. The average of the observed vectors gives equal
+weight to all windows contained in a full piece. The fraction of
+windows omitted is
 \[
        1-\frac{k(L-\ell+1)}{N-\ell+1}
            \le \frac LN+\frac{\ell-1}{L}\le\epsilon/4.
 \]
-This also bounds the change in each coordinate.
+Since each coordinate ranges over an interval of length at most one,
+this fraction also bounds the change in each coordinate.
 
 In a given coordinate, subtracting the conditional means gives
 martingale differences bounded in absolute value by one. The
 conditional exponential moment at $t$ is at most $e^{t^2/2}$ by
 the interval bound in the proof of \cref{lem_binomial_estimates}.
-Iterating and taking $t=\pm\epsilon/2$ bounds the chance that their
-average exceeds $\epsilon/2$ in absolute value by
-$2\exp(-k\epsilon^2/8)$. Sum over the $d$ coordinates and use
-$k\ge N/(2L)$.
+We iterate the moment bound with $t=\pm\epsilon/2$. The average
+of the differences then exceeds $\epsilon/2$ in absolute
+value with probability at most
+\[
+                         2\exp(-k\epsilon^2/8).
+\]
+A union bound over the $d$ coordinates and the inequality $k\ge N/(2L)$
+give the result.
 \end{proof}
 
-To see what a change of one letter reveals, return to the cut
-after two digits of $13$. Changing the unread digits from $11$
-to $01$ changes their value from $3$ to $2$. With the same
-intercept and slope, the current point changes from $10$ to $7$.
-The next two parities change from $01$ to $11$, since $10$ goes
-to $5$ and $7$ goes to $11$. Their decoded difference is
-$7-10\equiv1\bmod4$. Dividing by the digit difference $2-3$
-recovers the slope $3\bmod4$.
+Return to the cut after two digits of $13$. Flipping the first
+unread digit replaces $11$ by $01$, so the value of the unread digits
+falls from $3$ to $2$. With the same intercept and slope the current
+point moves from $10$ to $7$. The next two parities change from $01$
+to $11$, since $10$ goes to $5$ and $7$ goes to $11$. The difference
+between the decoded parity words is $7-10\equiv1\bmod4$. Dividing by
+the digit difference $2-3$ recovers the slope $3\bmod4$.
 
 \begin{lemma}[Changing the first letter]\label{entropy_flip}
 Under the hypotheses of \cref{entropy_projection}, write $R,W$
@@ -637,9 +712,9 @@ then $\mathcal L(R,W)=\mathcal L(R)\otimes\beta$.
 \end{lemma}
 
 \begin{proof}
-In the order of the projection write the new words as $A',E'$.
-Oddness of the slope makes both first letters change. Subtraction
-gives
+Write the new words in the order used for the projection as $A',E'$.
+Since the slope is odd, flipping one first letter changes the other.
+Subtracting the original congruence from the new one gives
 \[
     q(E')-q(E^r)
        \equiv U_r\big(\mathcal D(A')-\mathcal D(A^r)\big)\pmod{2^r}.
@@ -650,8 +725,9 @@ $R'$ is known from $B^r$. It follows that
       \Ent(W'\mid R')\ge\Ent(W'\mid B^r)
                     \ge\Ent(U_r\mid B^r)=r-o(r).
 \]
-The new law is a mixture with weight $a$ on the old one.
-Revealing the mixture index costs at most one bit, so
+By the domination hypothesis the new law is a mixture with weight
+$a$ on the original law. Revealing the mixture index costs at most
+one bit, so
 \[
       \Ent(W'\mid R')\le 1+a\Ent(W^r\mid R^r)+(1-a)r.
 \]
@@ -659,8 +735,8 @@ Hence $\Ent(W^r\mid R^r)=r-o(r)$ and \cref{entropy_product} applies.
 \end{proof}
 
 \begin{proof}[Proof of \cref{entropy_tests}]
-Take the vector of signed differences in the two tests over all
-words $u,v$ of length $\ell$.
+We consider the vector of signed discrepancies in the two tests for
+all words $u,v$ of length $\ell$.
 
 \emph{Bounds at the cut.}
 Fix $\alpha$ and $\ell$. We first show that as $N\to\infty$,
@@ -672,35 +748,38 @@ Both limits are uniform over the words $u,v$, all laws satisfying
 the conditional bit bounds, both choices of sampled row and all
 $c_N\in\Z_2$, $m_N\in\Z_2^\times$.
 
-In any sequence of rows fix the sampling direction by passing to a
-subsequence, and take a further subsequence with a limit as in
-\cref{entropy_cut}. For fixed $r$, consider the next $r$ columns
-given a cut with $\iota\le N-r$ and the past sampled letters. They
-fix the parameters in \eqref{entropy_state}. Each sampled letter
-in this block still has both conditional probabilities at least
-$\alpha$ given the others in the block and the past, by averaging
-over later letters. This holds also given only preceding letters.
-Zero parities in the block prescribe one sampled word, so have
-conditional probability at most $(1-\alpha)^r$.
+From any sequence of rows, choose a subsequence on which the sampled
+row is always of the same kind. Pass to a further subsequence with a
+limit as in \cref{entropy_cut}. For fixed $r$, consider the next $r$
+columns conditional on a cut with $\iota\le N-r$ and on the preceding
+sampled letters. The cut and these letters determine the parameters in
+\eqref{entropy_state}. Averaging over letters beyond the block leaves
+both conditional probabilities for each sampled bit at least $\alpha$
+given the other bits in the block and the past. Further averaging
+gives the same bound conditional on the preceding letters alone.
+An all-zero parity block determines a unique sampled word, so its
+conditional probability is at most $(1-\alpha)^r$.
 
-Furthermore the two possible first letters, given the other
-$r-1$, have probabilities in ratio between
-$a=\alpha/(1-\alpha)$ and $1/a$. Thus flipping the first letter
+Given the other $r-1$ sampled letters in the block, the ratio of
+the probabilities of the two possible first letters lies between
+$a=\alpha/(1-\alpha)$ and $1/a$. Flipping the first letter thus
 gives a law dominating $a$ times the original law. Recomputing the
-partner preserves this domination for the joint law, since both
-parameter residues are fixed by the past. Average over the past
-and the cut. The last $r-1$ cuts have vanishing mass, and the
-transformation depends only on the finite residue and word table.
-Consequently in the limit
+partner preserves this domination for the joint law, since the past
+fixes both parameter residues. We now average over the past and the
+cut. The last $r-1$ cuts have vanishing mass, and the transformation
+depends only on the parameter residues and the finite words.
+Consequently the limiting law satisfies
 \[
      \Pr(E^r=0^r)\le(1-\alpha)^r,\qquad
      \mathcal L(R',W')\ge a\,\mathcal L(R^r,W^r).
 \]
-This holds for every $r$. Some odd step therefore occurs almost
+Since the first bound holds for every $r$, an odd step occurs almost
 surely. By \cref{entropy_cut,entropy_flip} the limiting partner is
-fair and independent of the sampled record. This gives both limits
-along the subsequence since the complete-window error is $O(\ell/N)$.
-Any sequence violating uniformity would admit the same argument.
+fair and independent of the sampled record. Both limits follow along
+the subsequence, since restricting to complete windows introduces an
+error of $O(\ell/N)$. A sequence with deviations bounded away from
+zero would have a subsequence with the same convergence, a
+contradiction.
 
 \emph{Concentration.}
 Each signed test averages a function of $\ell$ columns. For the
@@ -709,43 +788,44 @@ joint test it is
             \ind_{\{R^\ell=u\}}
                 \big(\ind_{\{W^\ell=v\}}-2^{-\ell}\big)
 \]
-at the start of a window. Its range lies in an interval of length
-one, as does that of the marginal test. Conditional on the past,
-each piece of length $L$ is again an admissible experiment. Indeed
-the updated coefficients are known, the slope is odd and the bit
-bounds persist by averaging. Thus for all sufficiently large $L$
-the conditional mean of each signed test has absolute value at
-most $\epsilon/4$. Use
-\cref{entropy_concentration} with target $\{0\}$ and
-$d=2^\ell+4^\ell$, reducing $\epsilon$ to one if necessary.
-Absorbing the fixed prefactor for sufficiently large $N$ gives the
-claim.
+at the start of a window. The range of each test lies in an interval
+of length one. Conditional on the past, each piece of length $L$ is
+again an admissible experiment. The past determines the updated
+coefficients, the slope is odd and averaging preserves the bit bounds.
+By uniform convergence, for all sufficiently large $L$ the conditional
+mean of each signed test has absolute value at most $\epsilon/4$.
+We apply \cref{entropy_concentration} with target $\{0\}$ and
+$d=2^\ell+4^\ell$, reducing $\epsilon$ to one if necessary. For
+sufficiently large $N$ we can absorb the fixed prefactor into the
+exponential bound.
 \end{proof}
 
-The proof leaves the constants unspecified. One can search for a
-sufficient $L$ after reducing $\epsilon,\alpha$ to positive rationals.
-For each $L\ge8\ell/\epsilon$ enumerate the affine parameters
-modulo $2^L$ and both choices of the sampled row.
-The bit bounds are linear inequalities on word masses. For each
-pair of words differing in exactly one letter, each mass must be
-at least $\alpha$ times their sum. Thus the maximum of each signed
-expectation and its negative can be found by rational linear
-programming. Stop when the maxima are all at most $\epsilon/4$.
-Uniform convergence guarantees termination.
+The proof leaves the constants unspecified, but we can find a
+sufficient $L$ by first reducing $\epsilon,\alpha$ to positive
+rationals. For each $L\ge8\ell/\epsilon$, enumerate the affine
+parameters modulo $2^L$ and both choices of sampled row. The bit
+bounds are linear inequalities on word masses. For two words
+differing in exactly one letter, each mass must be at least $\alpha$
+times their sum. Rational linear programming therefore allows us to
+maximize each signed expectation and, separately, its negative.
+The search stops when all maxima are at most $\epsilon/4$. Uniform
+convergence guarantees termination.
 
 \begin{example}[Conditioning only on the past]\label{entropy_past}
-Suppose we required the lower bound for $R_i$ given only $R^i$.
-Generate the \emph{other} row $W^N$ by independent bits of bias
-$p\in(0,1)$ with $p\ne1/2$, and recover $R^N$ by the bijection.
+Suppose the lower bound on the probabilities for $R_i$ is required
+only given $R^i$. Generate the \emph{other} row $W^N$ from independent
+bits of bias $p\in(0,1)$ with $p\ne1/2$, and recover $R^N$ by the
+bijection.
 The two pasts determine one another. Modulo two,
 \eqref{entropy_state} gives $E_i\equiv C_i+A_i$, with $C_i$
 known from the past. Thus in either direction of sampling,
 \[
                  \Pr(R_i=1\mid R^i)\in\{p,1-p\}.
 \]
-Yet $f_N^W(1)$ tends in probability to $p$. The signed discrepancies
-in the joint test for $u=0,1$ and $v=1$ sum to the marginal
-discrepancy $f_N^W(1)-1/2$, so the joint estimate also fails.
+The marginal estimate fails because $f_N^W(1)$ tends in probability
+to $p$. The signed discrepancies in the joint test for $u=0,1$ and
+$v=1$ sum to the marginal discrepancy $f_N^W(1)-1/2$, so the joint
+estimate also fails.
 \end{example}
 
 Neither the bit bound nor the test length can vary freely with
@@ -756,9 +836,9 @@ sampling.
 
 \subsection{Rows with a prescribed count}
 
-Conditioning on the number of ones makes each letter known given
-the others. We can nevertheless use \cref{entropy_tests} before
-conditioning.
+Once the number of ones is fixed, each letter is determined by the
+others. We therefore apply \cref{entropy_tests} before conditioning
+on the count.
 
 \begin{corollary}[A fixed number of ones]\label{entropy_count}
 Fix $0<\delta\le1/2$, an integer $\ell\ge1$ and $\epsilon>0$.
@@ -776,23 +856,26 @@ The constants $K,b>0$ depend only on $\delta,\ell,\epsilon$.
 \end{corollary}
 
 \begin{proof}
-First use independent bits of bias $p$ for $R^N$. Apply
-\cref{entropy_tests} with $\alpha=\delta$ and tolerance
-$\epsilon/2$. To estimate $f_N^R(u)$, split the starting
-positions modulo $\ell$. Within each class the blocks are
-disjoint, so their indicators are independent with mean
-$\beta_p[u]=p^{|u|_1}(1-p)^{\ell-|u|_1}$. For $N\ge4\ell$
-each class has size at least $N/(2\ell)$. By
-\cref{lem_binomial_estimates}\textup{(iii)} and a union bound,
-all frequencies $f_N^R(u)$ are within $\epsilon/2$ of these
-means except with exponentially small probability. This gives
+First sample independent bits of bias $p$ for $R^N$ and apply
+\cref{entropy_tests} with $\alpha=\delta$ and tolerance $\epsilon/2$.
+To estimate $f_N^R(u)$, group the starting positions by their residue
+modulo $\ell$. Within each class the blocks are disjoint, so the
+indicators of occurrences are independent with common mean
+\[
+                    \beta_p[u]=p^{|u|_1}(1-p)^{\ell-|u|_1}.
+\]
+For $N\ge4\ell$ each class has size at least $N/(2\ell)$. By
+\cref{lem_binomial_estimates}\textup{(iii)} and a union bound over
+classes and words, all frequencies $f_N^R(u)$ are within $\epsilon/2$
+of their means except with exponentially small probability. This gives
 both estimates before conditioning.
 
-The count $j$ is a mode at bias $p=j/N$, so has probability
-at least $1/(N+1)$ by \cref{lem_binomial_estimates}\textup{(i)}.
-Conditioning gives the required uniform sample. Reduce the
-exponent to absorb $N+1$ and enlarge the prefactor to cover the
-bounded lengths.
+The count $j$ is a mode at bias $p=j/N$, so its probability is at
+least $1/(N+1)$ by \cref{lem_binomial_estimates}\textup{(i)}.
+Conditioning on this count gives the required uniform sample and
+increases the exceptional probability by at most a factor of $N+1$.
+A smaller exponent absorbs this factor, and a larger prefactor
+covers the bounded lengths.
 \end{proof}
 
 For instance, write $s_2(x)$ for the binary digit sum. With
@@ -804,9 +887,942 @@ $Y_N=X_N$ and $\ell=1$ we obtain
 The same bound holds with $s_2$ and $J_N$ interchanged. At count
 zero both rows are identically zero.
 
-For a fixed positive integer $x$, take $X_N=[x]_{2^N}$. Its digits
-are eventually zero, so each limiting component of the pair has rate
-at most one and \cref{entropy_rows} reads
-$0\le0$. Even the odd frequency $1/2$ for such a start would
-force a visit to one by \cref{lemma_odd_frequency}\textup{(1)}.
-After a visit the parities alternate, which precludes normality.
+For a fixed positive integer $x$, take $X_N=[x]_{2^N}$. The digits
+are eventually zero, so each limiting component of the pair has
+entropy rate at most one. Thus \cref{entropy_rows} gives only
+$0\le0$. For such a start, a limiting frequency of odd steps equal
+to $1/2$ would already force a visit to one by
+\cref{lemma_odd_frequency}\textup{(1)}. After that visit the parities
+alternate, which precludes normality.
+
+\subsection{One observation of a sparse input}
+
+When only one bit in every $\sigma$ is random, we study
+equidistribution at a prescribed time. The preceding results concern
+frequencies of blocks along a long word. We use the chain of
+\cite[Lemmas~2.2 and 2.3]{rstation293}. Write the state in $\Z_2^2$
+as $(r,a)$. At each step we draw a fresh fair bit $z$ and update
+the state by
+\[
+     x=r+3^a z,\qquad (r,a)\longmapsto(T^\sigma x,a+J_\sigma(x)).
+\]
+Here $J_l(x)$ counts odd terms before time $l$. The function
+$a\mapsto3^a$ extends continuously from the integers by
+\cref{late_parities_powers_of_three}. We call the coordinates
+the offset and the clock. Denote the state after $n$ blocks by
+$(R_n,A_n)$. When the chain starts at zero, the first coordinate
+gives the final site of the shortcut map and the second counts its
+odd steps. The input is a random integer whose only possible ones
+are in positions $0,\sigma,\ldots,\sigma(n-1)$.
+
+Product Haar probability $\Lambda$ is stationary. In fact, each
+fixed bit preserves it. Conditional on $a$, the input is Haar, and
+the $\sigma$ parity bits are fair and independent of $T^\sigma x$
+by \cref{lemma_parity_bijection}. See \cite[Theorem~2]{rstation296}
+for uniqueness at spacings two through six and
+\cite[Theorem~7]{rstation297} for all spacings. The question in
+\cite[\S11, Problem~3]{rstation296} concerns the law of the chain
+started at $(0,0)$ and observed at a single late time.
+
+Let $N=\sigma n$. Write $d_t$ for the number of odd steps among
+the first $t$ shortcut steps. Thus $A_n=a_0+d_N$ if the initial
+clock is $a_0$. Write $S_s$ for a binomial variable with $s$ trials
+and success probability $1/2$.
+
+\begin{theorem}[The block chain at one time]\label{block_chain_law}
+Fix an integer $\sigma\ge2$. There are $\eta,\rho>0$ depending
+only on $\sigma$ with the following property. Let $I$ be an
+interval of $L\ge1$ integers and $H=\min(L,\sqrt N)$.
+Uniformly in the starting state in $\Z_2^2$, in $I$, in
+integers $0\le j,e\le\eta\log_2 H$ and in all residues $u,v$,
+\begin{equation}\label{block_chain_cells}
+ \begin{split}
+ &\Pr(d_N\in I,\ R_n\equiv u\bmod 2^j,\ A_n\equiv v\bmod 2^e)\\
+ &\hspace{22mm}=2^{-j-e}\left(\Pr(S_N\in I)
+                     +O_\sigma(H^{1-\rho}/\sqrt N)\right).
+ \end{split}
+\end{equation}
+Moreover for every integer $q\ge1$,
+\begin{equation}\label{block_chain_residues}
+             \sup_b\Pr(d_N\equiv b\bmod q)
+                             \ll_\sigma q^{-1}+N^{-1/2}.
+\end{equation}
+\end{theorem}
+
+For $I=[0,N]$, this gives a power saving in the relative error on
+every cell at the indicated precisions. The law of the state
+converges weakly to $\Lambda$ even if the starting point is chosen
+anew for each $n$. At finite time the law is supported on at most
+$2^n$ points, so its total variation distance from $\Lambda$ on the
+full space is one.
+
+For an interval of $L$ integers in $[N/2-C\sqrt N,N/2+C\sqrt N]$
+with $C$ fixed, Stirling's formula gives a binomial mass comparable
+to $H/\sqrt N$. Thus the relative error tends to zero whenever $L$
+tends to infinity, however slowly. As we show at the end of the
+section, this conclusion can fail at bounded width even for a fixed
+offset test.
+
+We first compare the count with a binomial variable. The comparison
+holds for most offsets with respect to Haar measure, but the initial
+offset may be fixed. We use the digits already read to spread the
+distribution of the offset at the precision needed for the next
+comparison. If the current count prevents this, we shorten the next
+step. Comparing the rational approximations associated with two
+different counts bounds how often we must shorten a step. Once we
+have the count bound, a collision estimate recovers the joint law
+of the offset and the clock.
+
+\subsection{Comparing the clock with a binomial variable}
+
+We group $\ell$ shortcut steps into $\ell/\sigma$ blocks whenever
+$\sigma$ divides $\ell$. Write
+\[
+ K_\ell=\sum_{0\le i<\ell/\sigma}2^{\sigma i}z_i,\qquad
+ x=r+3^a K_\ell,\qquad d=J_\ell(x).
+\]
+Starting at $(r,a)$, the chain reaches $(T^\ell x,a+d)$ after these
+blocks. This follows by exposing the digits in order and using
+\[
+                   T^t(y+2^t w)=T^t y+3^{J_t(y)}w.
+\]
+We write the affine expansion as
+\begin{equation}\label{block_chain_affine}
+ 2^\ell T^\ell x=3^d r+3^{a+d}K_\ell+C_\ell,\qquad
+ E_\ell=C_\ell/2^\ell.
+\end{equation}
+Here $C_\ell$ is a nonnegative integer and $E_\ell$ is
+the real additive term $U_\ell(x)$ in the formula for the iterate,
+even for $2$-adic starts.
+
+\begin{lemma}[The additive term]\label{block_chain_error}
+For some $\alpha>0$ depending only on $\sigma$,
+\[
+                          \E E_\ell^\alpha\ll_\sigma1.
+\]
+For every $\epsilon>0$,
+\[
+       \Pr(|d-\ell/2|>\epsilon\ell)\ll_{\sigma,\epsilon}
+                    \exp(-c_{\sigma,\epsilon}\ell)
+\]
+with $c_{\sigma,\epsilon}>0$. Both estimates are uniform in the
+starting state.
+\end{lemma}
+
+\begin{proof}
+The deviation estimate is a case of \cite[Theorem~8]{rstation301}.
+To deduce it from \cref{entropy_affine,entropy_concentration}, shift
+all fair bits by the same uniformly chosen residue modulo $\sigma$,
+leaving all other digits zero. The resulting law is stationary and
+ergodic. The shift by $\sigma$ is Bernoulli on each phase, and a
+single shift cycles the phases. The entropy rate is $1/\sigma$ since
+conditioning on the phase costs at most $\log_2\sigma$ bits.
+The mean absolute deviation of the proportion of odd steps from one
+half tends to zero even conditional on phase zero, an event of fixed
+positive probability. This convergence is uniform in the offset and
+odd multiplier. Otherwise a sequence of coefficient pairs with
+deviations bounded away from zero along a subsequence would contradict
+\cref{entropy_affine}. At any aligned cut the remaining random digits
+are independent of the past, which determines the new offset and odd
+multiplier. We can therefore apply \cref{entropy_concentration} to
+single parity bits on sufficiently long pieces of fixed length
+divisible by $\sigma$.
+
+For the moment bound we use the suffix argument of
+\cite[(2)]{rstation298} and \cite[Lemma~3.2]{rstation302}.
+Choose $1/2<b_0<\log_3 2$. For each odd step, let $v$ count the
+remaining steps including that step and let $h$ count the odd steps
+strictly after it. This step contributes $2^{-v}3^h$ to $E_\ell$.
+Consider the first block of a suffix of $i$ blocks. Conditional on
+the past at the cut, the deviation estimate bounds each contribution
+by $2^\sigma(3^{b_0}/2)^{\sigma i}$ except on a set of probability
+$O_\sigma(\exp(-c_\sigma i))$. Even on this set each contribution
+is at most $2^\sigma(3/2)^{\sigma i}$. For sufficiently small
+$0<\alpha\le1$, the expected $\alpha$-power of the contribution of
+the first block is therefore $O_\sigma(\exp(-c'_\sigma i))$ for
+some $c'_\sigma>0$. Subadditivity of this power lets us sum the
+bounds over the suffixes.
+\end{proof}
+
+\begin{lemma}[Binomial comparison]\label{block_chain_comparison}
+For independent fair bits, let
+\[
+                       K=\sum_{i\ge0}2^{\sigma i}z_i.
+\]
+Write $D_j=J_j(r+3^a K)$ and let $S_s$ be binomial with parameters
+$s,1/2$. Fix $a\in\Z_2$ and a test $f\colon\Z\to[0,1]$. Write
+\[
+ \kappa=1/(16\sigma),\qquad g_s(v)=\ell^{-3}+\E f(v+S_s).
+\]
+For sufficiently large integers $\ell$, integers
+$\ell/2\le U\le\ell$ and $y\in\Z$,
+\begin{equation}\label{block_chain_relative}
+ \left|\E_K g_U(y+D_{\ell-U})-g_\ell(y)\right|
+                     \le U^{-\kappa}g_\ell(y)
+\end{equation}
+outside a set of offsets $r$ of Haar measure
+$O_\sigma(\exp(-c_\sigma U^\kappa))$, with $c_\sigma>0$.
+The set depends on the data but is determined by the lowest
+$\ell-U$ bits of $r$. All constants are uniform in $a,y,f$.
+\end{lemma}
+
+\begin{proof}
+Give $r$ Haar law. Let $\mathcal F_j$ be generated by $r\bmod 2^j$
+alone and put
+\[
+ G_j(d)=g_{\ell-j}(y+d),\quad
+ W_j(d)=\tfrac12(G_{j+1}(d)-G_{j+1}(d+1)),\quad
+ M_j=\E_K G_j(D_j).
+\]
+For each fixed sparse word, the current site is an affine function
+of the unread quotient of $r$ with odd slope. Thus the next parity
+is fair given the offset bits already read. The binomial recursion
+makes $M_j$ a positive martingale with
+\begin{equation}\label{block_chain_increment}
+ M_{j+1}-M_j=\E_K W_j(D_j)F_j(r+3^a K),\qquad
+ F_j(x)=(-1)^{T^j x\bmod 2}.
+\end{equation}
+We need cancellation in this average over sparse words.
+
+\emph{An average over clocks.}
+Let $\Psi_{s,c}(x)=\E_K F_s(x+3^c K)$. Its second moment under
+Haar probability is
+\[
+                  V_s(c)=\int|\Psi_{s,c}(x)|^2\,dx.
+\]
+For $s\ge2$, the function $V_s$ has period $q_s=2^{s-1}$, with
+\begin{equation}\label{block_chain_parseval}
+                 \sum_{c\bmod q_s}V_s(c)
+                        \le 2^{s-\lfloor s/\sigma\rfloor}.
+\end{equation}
+Work modulo $2^{s+1}$. Adding $2^s$ changes the sign of $F_s$, so
+only odd frequencies occur in its Fourier expansion. For each odd
+frequency $\xi$, the frequencies $3^c\xi$ are distinct over one
+period by \cref{late_parities_powers_of_three}. For the distribution
+$\mu$ of $K$ on this quotient,
+\[
+ V_s(c)=\sum_{\xi\ {\rm odd}}|\widehat F_s(\xi)|^2
+                             |\widehat\mu(3^c\xi)|^2 .
+\]
+By Parseval the first factors sum to one over the odd frequencies.
+The sum of the second factors over one period in $c$, for each
+$\xi$, is bounded by
+\[
+          \sum_\nu|\widehat\mu(\nu)|^2=2^{s+1}/2^{\lfloor s/\sigma\rfloor+1},
+\]
+since the denominator counts the equiprobable inputs.
+
+\emph{The weights change slowly.}
+Set $u=\sqrt{(\ln\ell)/\ell}$. For $\ell/2\le s\le\ell$
+the forward differences in the integer argument satisfy
+\begin{equation}\label{block_chain_differences}
+              |\Delta^b g_s(v)|\ll u^b g_s(v),\qquad b=1,2.
+\end{equation}
+Write $p_k=\Pr(S_s=k)$. In the range $|k-s/2|\le4\sqrt{s\ln\ell}$,
+we have
+\[
+                R_k=p_{k-1}/p_k=k/(s+1-k)=1+O(u)
+\]
+and $R_{k-1}-R_k=O(1/\ell)$. The kernel of the second difference
+divided by $p_k$ is $(R_k-1)^2+R_k(R_{k-1}-R_k)$. Outside this range,
+even allowing for two shifts, the sum of the absolute values of
+either kernel is $O(\ell^{-18})$ by the binomial tail bound.
+The lower bound $\ell^{-3}$ absorbs this error.
+
+Divide $[0,\ell-U)$ into pieces of length $H=\lfloor \ell^{1/4}\rfloor$
+with a possibly shorter last piece. For each piece $[i,i')$, the
+relative increment $Y=(M_{i'}-M_i)/M_i$ satisfies
+\begin{equation}\label{block_chain_variance}
+ |Y|\ll Hu,\qquad
+ \E[Y^2\mid\mathcal F_i]\ll_\sigma u^2 H^{1-1/\sigma}+H^3u^4 .
+\end{equation}
+By \eqref{block_chain_differences}, $|W_j|\ll uG_j$. Along each
+path, $G_j(D_j)$ changes by $\pm W_j(D_j)$ at the next step, so it
+stays within a factor $\exp(O(Hu))$ of $G_i(D_i)$. Averaging gives
+the first bound. The weights $W_j$ also satisfy the binomial recursion.
+Up to the last increment of the piece, each change in the weight
+along a path has magnitude
+\[
+                  |\Delta^2G_{j+2}(D_j)|/4\ll u^2G_i(D_i).
+\]
+Thus replacing $W_j(D_j)$ by $W_i(D_i)$ in \eqref{block_chain_increment}
+after division by $M_i$ gives an error of $O(Hu^2)$ per increment.
+For the second moment we first use conditional orthogonality of the
+original increments. We then bound each square by twice the sum of
+the squares of the main term and the error. The errors contribute
+$O(H^3u^4)$ in total.
+
+\emph{The main terms.}
+Write $b_i=G_i(D_i)/M_i$ and $\beta_i=W_i(D_i)/G_i(D_i)$. The main
+term in each normalized increment is
+\[
+                    \E_K b_i\beta_i F_j(r+3^a K),
+\]
+where $b_i\ge0$, $\E_K b_i=1$ and $|\beta_i|\ll u$. Each of the
+first $\lfloor\log_2 H\rfloor+\sigma$ positions contributes $O(u^2)$
+to the second moment. For each later $j$, choose
+$s\in[\lfloor\log_2 H\rfloor,\lfloor\log_2 H\rfloor+\sigma)$
+so that $t=j-s$ is divisible by $\sigma$. Then $t\ge i$. Averaging
+first over the sparse digits from $t$ onward replaces the sign by
+\[
+    \Psi_{s,a+D_t}\big(T^t(r+3^a K_t)\big).
+\]
+Apply Jensen's inequality with weights $b_i$ on the earlier digits.
+Conditional on those digits and $\mathcal F_t$, the site in the
+display has Haar law. Thus the conditional second moment at $i$ is
+at most
+\[
+          C u^2 \E_{r,K}[b_i V_s(a+D_t)\mid\mathcal F_i].
+\]
+To sum this bound for a fixed lag $s$, condition on the whole sparse
+word and $\mathcal F_i$. This fixes $b_i$. The unread offset bits
+make the subsequent parities independent fair bits. The expected
+number of visits to a given count is at most two, and the count
+passes through at most $1+H/q_s$ integers of any one residue class.
+Since $q_s\ge H/4$, \eqref{block_chain_parseval} bounds the sum
+for this lag by $O_\sigma(u^2H^{1-1/\sigma})$ after we average
+$b_i$ back to one. There are only $\sigma$ lags, and the initial
+positions satisfy the same bound in total. This proves
+\eqref{block_chain_variance}.
+
+\emph{Concentration.}
+The variance bounds in \eqref{block_chain_variance} sum to
+\[
+ \ll_\sigma(\ln\ell)\ell^{-1/(4\sigma)}+(\ln\ell)^2 \ell^{-1/2}
+ \ll_\sigma U^{-7\kappa/2}.
+\]
+Also $|Y|\ll U^{-1/4+\kappa/4}$ for large $\ell$.
+Stop $M/M_0$ at the first piece endpoint where its distance from
+one exceeds $U^{-\kappa}$. Each stopped increment $Z$ is $Y$ times
+a predictable factor in $[0,2]$. For $\lambda=U^{2\kappa}$ we have
+$\lambda|Z|\le1$ for large $\ell$. Since the increment is conditionally
+centered,
+\[
+       \E[\exp(\pm\lambda Z)\mid\mathcal F_i]\le
+                    \exp(2\lambda^2\E[Z^2\mid\mathcal F_i]).
+\]
+By iteration and Markov's inequality, the probability of crossing
+the threshold is at most
+\[
+                   2\exp(-U^\kappa+O_\sigma(U^{\kappa/2})).\qedhere
+\]
+\end{proof}
+
+\subsection{Which counts prevent the offset estimate?}
+
+From the initial state $(r,a)$, consider $W$ steps, where the length
+is a multiple of $\sigma$. To estimate the final offset at precision
+$B$, define for $X\in\Z_2^\times$
+\[
+ f_X(h)=\left|\E\,\mathrm e\left(\frac{h X K_W}{2^{W+B}}\right)\right|
+       =\prod_{i=1}^{W/\sigma}
+           \left|\cos\left(\frac{\pi h X}{2^{B+\sigma i}}\right)\right|.
+\]
+We use ordinary representatives modulo $2^{W+B}$ in these formulas
+and test whether
+\begin{equation}\label{block_chain_sum}
+                  \mathcal S_{W,B}(X)=\sum_{h=1}^{2^B} f_X(h)\le32.
+\end{equation}
+The left side is nonincreasing in $W$, by the product formula.
+
+At a specified count $d$ let $X=3^{a+d}$. If
+\eqref{block_chain_sum} holds, then for any $A\ge1$ and any
+offset residue $y$,
+\begin{equation}\label{block_chain_density}
+ \Pr(J_W(r+3^a K_W)=d,\ E_W\le A,\ R_{W/\sigma}\equiv y\bmod 2^B)
+                  \ll A2^{-B}.
+\end{equation}
+By \eqref{block_chain_affine}, the event requires $XK_W$ to lie in
+the interval from $2^W y-3^d r-A2^W$ to $2^W y-3^d r$ modulo
+$2^{W+B}$. We obtain the upper endpoint by reduction in $\Z_2$.
+To bound the probability of this interval we drop the count and
+error conditions while keeping $X$ fixed. After division by $2^{W+B}$
+the interval is covered by $\lceil A\rceil+1$ arcs of length $1/Q$
+for $Q=2^B$. Each arc has probability $O(1/Q)$ by
+\eqref{block_chain_sum}. Indeed, center the kernel
+\[
+                   Q^{-1}|\sum_{j=0}^{Q-1}\mathrm e(jx)|^2
+\]
+at the midpoint of the arc. On the arc the kernel is at least
+$4Q/\pi^2$, and its expectation is at most
+\[
+                         1+2\sum_{h=1}^{Q-1}f_X(h).
+\]
+
+\begin{lemma}[Rational approximations on runs of blocks]\label{block_chain_projection}
+If $\mathcal S_{W,B}(X)>32$ and $B\ge4$, we can mark at most
+$C_\sigma\ln B$ of the blocks
+\[
+         [w,w+5B)\subset[B,B+W),\qquad B\mid w.
+\]
+For this choice, each run of consecutive unmarked blocks with
+first and last starting positions $u,v$ admits a rational $p/q$
+with odd numerator and denominator such that
+\begin{equation}\label{block_chain_run}
+        0<|p|\le2^u,\qquad 1\le q\le2^B,\qquad
+                        \nu_2(X-p/q)\ge v+4B .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+We compare two frequencies on a block as in
+\cite[proof of C703]{rstation298} and \cite[\S5]{rstation302}.
+If $f_X(h)\ge2^{-2H}$, the binary digits of $h X$ change
+$O_\sigma(H)$ times in the positions $[B,B+W)$. For a change
+between positions $v,v+1$, take the least sampled index
+$l=B+\sigma i\ge v+2$. The first $\sigma+1$ binary places of
+the fractional part of $hX/2^l$ include both a zero and a one.
+The distance to an integer is therefore at least $2^{-\sigma-1}$.
+This bounds the corresponding cosine away from one in modulus.
+Each sample accounts for at most $\sigma$ changes.
+
+For some integer $4\le H\le B$, at least $2^H$ frequencies satisfy
+$f_X(h)\ge2^{-2H}$. Otherwise the frequencies with $f_X(h)\ge 2^{-8}$
+would contribute at most $16$ to the sum. For $5\le H\le B$, the band
+$2^{-2H}\le f_X(h)<2^{-2(H-1)}$ would contribute at most
+$2^H2^{-2(H-1)}$. The remaining frequencies contribute at most
+$2^{-B}$, so the total would contradict the hypothesis.
+
+Fix $2^H$ such frequencies. Leave a block unmarked if at
+least half the frequencies have at most
+\[
+                 t=\left\lfloor\frac H{8\log_2(5B)}\right\rfloor
+\]
+internal changes there. Each change lies in at most five blocks.
+Counting changes over all chosen frequencies therefore bounds the
+number of marked blocks by
+\[
+                   O_\sigma(H/(t+1))=O_\sigma(\ln B).
+\]
+An unmarked block admits at most $2(5B)^t<2^{H-1}$ patterns with
+at most $t$ changes. Each such pattern is determined by its first
+bit and the increasing list of change positions padded with zeros.
+Two of the chosen frequencies must therefore have the same pattern
+on this block. Subtracting the corresponding products gives
+\[
+ q_w X\equiv z_w\pmod{2^{w+5B}},\qquad
+          1\le q_w\le2^B,\quad |z_w|<2^w .
+\]
+Here $z_w\ne0$ and $\nu_2(z_w)=\nu_2(q_w)\le B$.
+Consecutive unmarked blocks give the same rational $z_w/q_w$,
+since the cross difference is divisible by $2^{w+5B}$ and smaller
+in absolute value than $2^B(2^w+2^{w+B})$. After reduction to
+lowest terms, the first block of a run bounds the numerator and
+the last gives the claimed valuation.
+\end{proof}
+
+For the initial clock $a_0$ of the chain define
+\[
+       \mathcal D_{T,h}=\{d\in\Z:
+                  \mathcal S_{T,h}(3^{a_0+d})>32\}.
+\]
+Here $T$ is a length divisible by $\sigma$ and $h$ is a positive
+integer. At an aligned time $t\ge T$, the count $d_t$ determines
+the multiplier $3^{a_0+d_t}$. If $d_t\notin\mathcal D_{T,h}$, then
+\eqref{block_chain_density} applies at precision $h$ to the entire
+prefix of length $t$ by monotonicity of the test sum. It also
+applies to the last $T$ steps given the history through $t-T$,
+since specifying $d_t$ then fixes the count on that segment.
+
+\begin{lemma}[Covering the exceptional counts]\label{block_chain_cover}
+If $h\le T/(\ln T)^4$, in any interval of length $2T$ the
+set $\mathcal D_{T,h}$ is covered by $T^{o(1)}$ intervals
+of length $100h$. The estimate is uniform in $h,a_0$ and
+the interval as $T$ tends to infinity.
+\end{lemma}
+
+\begin{proof}
+We may suppose $2^h>32$, since otherwise the exceptional set is
+empty. Choose $K=\lceil C_\sigma\ln T\rceil$ large enough to bound
+both the number of marks and the number of runs in
+\cref{block_chain_projection} with $W=T$, $B=h$.
+Fix $d_*\in\mathcal D_{T,h}$. List the runs in order as $[u_i,v_i]$,
+where the endpoints are the first and last block starts, and let
+$R_i=p_i/q_i$ be the rationals from \eqref{block_chain_run}.
+Adjoin $v_0=0$, $R_0=0/1$. The gaps then satisfy
+\[
+                         \sum_i(u_i-v_{i-1})\ll Kh,
+\]
+where the sum is over positive indices.
+
+Suppose $d_*-x\in\mathcal D_{T,h}$ with
+$50h\le x\le T/(\ln T)^4$. On every run of $d_*$ with
+$v_i-u_i\ge10Kx$,
+\begin{equation}\label{block_chain_divisibility}
+                          \nu_3(R_i)\ge x/2 .
+\end{equation}
+Indeed, within this run there is a subrun unmarked for both counts,
+with first and last starts $w,z$ at least $3x$ apart. The other
+count removes at most $K$ starts and leaves at most $K$ runs.
+Without such a subrun the total length would be at most
+$3Kx+O(Kh)$, allowing at most $2K$ extra spacings of length $h$.
+Let $p/q$ be the rational from \eqref{block_chain_run} for the
+other count on this subrun. The integer $p_i q-3^x p q_i$ is
+divisible by $2^{z+4h}$ and has absolute value at most
+\[
+                        2^{w+h}(1+3^x)<2^{z+4h}.
+\]
+It must therefore vanish. Thus $R_i=3^x p/q$, which proves
+\eqref{block_chain_divisibility} since $q\le2^h$.
+
+Keep the initial zero and the runs of length at least $10Kx$.
+Let $D(x)$ count changes of rational value in this ordered list.
+The longest run has length $\gg T/K$, so $1\le D(x)\le K$.
+If $x'\ge x(\ln T)^4$ is another distance in the same range
+to a smaller exceptional count, we claim that
+\[
+                             D(x)\ge2D(x').
+\]
+Each change in the shorter list for $x'$ spans at least one change
+in the list for $x$. If it spanned just one, the adjacent values
+$R_b,R_c$ at that change would equal the two endpoints of the
+change in the shorter list. Both values would have valuation at
+three at least $x'/2$, with $\nu_3(0)=+\infty$. The nonzero cross
+numerator $p_c q_b-p_b q_c$ is also divisible by $2^{v_b}$ since
+both values approximate $3^{a_0+d_*}$ to this precision.
+Comparing these divisibility bounds with the size of the numerator
+gives
+\[
+  \lfloor x'/2\rfloor\log_2 3\le u_c-v_b+h+1\ll Kh+K^2x .
+\]
+The last bound holds because every intervening run has length less
+than $10Kx$. This contradicts the assumed separation for large $T$.
+Thus each change in the shorter list spans at least two changes in
+the longer list, and distinct changes in the shorter list use
+disjoint sets of edges in the longer list.
+
+Consider a list of distances to earlier exceptional counts in the
+specified range. If successive distances increase by factors of at
+least $(\ln T)^4$, the list has length at most $1+\lfloor\log_2 K\rfloor$.
+To use this one-sided bound, start with a half-open interval of
+length $L\le T/(\ln T)^4$. At each nonempty node of length $l>100h$,
+let $b$ be its smallest exceptional count. Distribute the exceptional
+counts of the node between the two halves of $[b,b+l)$. Each point
+in the right half has an earlier point $b$ at a distance between
+$l/2$ and $l$. Along a path, the distances arising from right turns
+at depths in the same residue class modulo $\lceil4\log_2\ln T\rceil+2$
+have the required separation. Thus each path turns right only
+$O_\sigma((\ln\ln T)^2)$ times. Among $O(\ln T)$ levels the number
+of such paths is
+\[
+                   \exp(O_\sigma((\ln\ln T)^3))=T^{o(1)}.
+\]
+The leaves give the desired cover, since $O((\ln T)^4)$ initial
+intervals suffice.
+\end{proof}
+
+\subsection{Choosing the length of each comparison}
+
+For a set $\mathcal A\subset\Z$ put
+\[
+             p_X(d)=\Pr(d+S_X\in\mathcal A),\qquad
+             Z_t=p_{N-t}(d_t).
+\]
+The second quantity is the probability that the final count lies in
+the target set if we replace the remaining count by a binomial
+variable. We approximate this probability at times chosen from the
+observed counts. All observation times are multiples of $\sigma$.
+
+\begin{lemma}[One time interval]\label{block_chain_stage}
+Take aligned times $b<c$ and a positive multiple $W$ of
+$\sigma$ with
+\[
+ W\le b,\quad c-b\le W,\quad W\le4S,\qquad
+                   S\le N-c<N-b\le4S .
+\]
+Write $\mathcal H$ for the history through $b-W$ and
+$\mathcal E$ for the event that $\mathcal A$ meets
+$[d_{b-W},d_{b-W}+N-b+W]$. Then
+\begin{equation}\label{block_chain_stage_bound}
+ |\E[Z_c-Z_b\mid\mathcal H]|
+   \ll_\sigma S^{-\kappa/2}\E[Z_b\mid\mathcal H]
+                         +S^{-5/2}\ind_{\mathcal E}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+All $Z_t$ in this interval vanish outside $\mathcal E$, an event
+known at time $b-W$. Suppose $\mathcal E$ holds and $S$ is large.
+Let $t$ denote the current time, initially $b$. While $t<c$, choose
+the largest $h$ of the form $\sigma 2^i$, $i\ge0$, satisfying
+\[
+         h\le\min(c-t,W/(\ln W)^5),\qquad
+                      d_t\notin\mathcal D_{W,h}.
+\]
+If no such length is available, take a forced step of length $\sigma$.
+For $W$ below a sufficiently large fixed threshold depending only
+on $\sigma$, force every step. Advance by $h$ and repeat until time
+$c$. Each choice of length depends only on the past.
+
+\emph{The error of one step.}
+Here $\mathcal F_t$ denotes the history of the sparse bits up to
+time $t$, excluding position $t$. We claim that
+\begin{equation}\label{block_chain_one_step}
+ |\E[Z_{t+h}-Z_t\mid\mathcal F_t]|
+              \ll_\sigma S^{-\kappa}(Z_t+S^{-3})
+\end{equation}
+outside a single set of histories of conditional probability
+$O_\sigma(S^{-10})$ given $\mathcal H$. This set covers all failures
+in the interval. Put $X=N-t$. We have $h\le S$ and $X-h\ge S$,
+so $X-h\ge X/2$. At a forced step the values of
+$p_{X-h}(d_t+k)+X^{-3}$ for $0\le k\le\sigma$ agree up to a factor
+$1+O_\sigma(\sqrt{(\ln X)/X})$ by \eqref{block_chain_differences}.
+Their binomial average is $Z_t+X^{-3}$. This proves
+\eqref{block_chain_one_step} for any distribution of the count
+increment.
+
+For the remaining steps, apply \cref{block_chain_comparison} with
+$\ell=X$, $U=X-h$, $y=d_t$, starting clock $a_0+d_t$ and test
+$\ind_{\mathcal A}$. To bound the probability of exceptional offsets,
+fix a possible time $t$ and condition on the history through $t-W$.
+On the last $W$ steps before $t$, discard the event $E_W>S^D$ with
+$D\alpha>14$. The probability discarded is
+$O_\sigma(S^{-D\alpha})$ by \cref{block_chain_error}.
+For each of the at most $W+1$ possible counts at $t$ and each
+eligible length $h$, the exceptional offset test uses only $h$ bits.
+By \eqref{block_chain_density}, the remaining mass of exceptional
+offsets at that count is
+\[
+                    O_\sigma(S^D\exp(-c_\sigma S^\kappa)).
+\]
+Summing over lengths, counts and times gives the claimed bound.
+This sum includes all candidate times, so we need no conditioning
+on whether the procedure visits a given time.
+
+\emph{The number of steps.}
+Except on an event of conditional probability $O_\sigma(S^{-10})$,
+every aligned stretch in $[b,c]$ of length $l\ge C_\sigma\ln S$
+has a count increase of at least $l/(4\sigma)$. Indeed, the first
+parity in each block is fair given all preceding blocks because
+the fresh bit has an odd multiplier. These first parities are
+therefore independent. A binomial tail estimate and a union bound
+over $O(S^2)$ stretches give the result.
+
+When the stretch bound holds, the procedure takes at most $S^{o(1)}$
+steps. There are $O(\ln S)$ steps with $h>(c-t)/2$ and $O((\ln S)^5)$ with
+$h>W/(2(\ln W)^5)$. For bounded $W$ the total number of steps is
+bounded. Otherwise, each remaining step, forced or not, starts
+at a count in $\mathcal D_{W,2h}$, since the length $2h$ satisfies
+both size constraints but was not chosen. The visited counts lie in
+an interval of length at most $W$. For fixed $h$,
+\cref{block_chain_cover} covers the exceptional counts by $S^{o(1)}$
+intervals of length $200h$. For each such interval the stretch bound
+puts the earliest and latest starting times within
+$O_\sigma(h+\ln S)$ of one another. Starts of steps of length $h$
+are at least $h$ apart, so each interval accounts for
+$O_\sigma(1+\ln S)$ such steps. Summing over $O(\ln S)$ lengths
+proves the step bound.
+
+\emph{Iteration.}
+Run at most $\lceil S^{\kappa/4}\rceil$ steps, repeating the final
+value if the procedure reaches $c$ early. After each step take
+expectations conditional on $\mathcal H$. By
+\eqref{block_chain_one_step}, the new expectation equals the
+preceding one times a factor in the range $1\pm C_\sigma S^{-\kappa}$,
+up to an additive error of $O_\sigma(S^{-3})$. This error includes
+the contribution of the exceptional histories. Indeed, failures of
+\eqref{block_chain_one_step} are known at the current cut and the
+tests are bounded by one. This estimate requires no conditioning on
+future stretches. Replacing the final value of the procedure by
+$Z_c$ costs $O_\sigma(S^{-10})$, since for large $S$ the procedure
+can exceed the step limit only if the stretch bound fails. The
+product of the factors and the sum of the errors give
+\eqref{block_chain_stage_bound}.
+\end{proof}
+
+\begin{lemma}[The count on intervals]\label{block_chain_count}
+The bound \eqref{block_chain_residues} holds. For $I,L,H$
+as in \cref{block_chain_law} and some $\delta_\sigma>0$,
+\begin{equation}\label{block_chain_binomial}
+ \Pr(d_N\in I)=\Pr(S_N\in I)+O_\sigma(H^{1-\delta_\sigma}/\sqrt N).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+The additive error in \eqref{block_chain_stage_bound} must retain
+the factor $\ind_{\mathcal E}$. Without it, the errors in the last
+few comparisons could exceed the probability of a single count.
+
+For a residue class $I$ modulo $q$, set $w=q^{-1}+N^{-1/2}$,
+allowing $q=\infty$ for a single point. For an interval $I$, set
+$w=H/\sqrt N$. For residue classes we prove the bound $Aw$ by
+induction on $n$, simultaneously for all $q$ and all starting states.
+We choose the constant $A\ge1$ below. Assume the bound for each
+smaller positive length. For intervals we use the single-point case
+of the induction hypothesis.
+
+Let $V$ be a positive multiple of $\sigma$ between a sufficiently
+large constant and $\sqrt N$. We approximate the count up to time
+$N-V$ using $\mathcal A=I^{+V}$ or $I^{-V}$, where
+\[
+ I^{+V}=I+([-V,V]\cap\Z),\qquad
+ I^{-V}=\{d\in\Z:[d-V,d+V]\cap\Z\subset I\}.
+\]
+In the last $V$ steps, the actual and binomial increments both
+lie between zero and $V$. Thus $\E Z_{N-V}$ for the enlarged set
+bounds $\Pr(d_N\in I)$ from above, and the corresponding expectation
+for the smaller set bounds it from below.
+
+Consider the intervals $[N-2U,N-U]$ for $U=V,2V,4V,\ldots$
+up to the largest $U_*\le N/4$ in this list. On each interval take
+$S=W=U$ in \cref{block_chain_stage}. The event $\mathcal E$ requires
+$d_{N-3U}\in I^{+(3U+V)}$. Since $N-3U\ge N/4$, its probability
+is $O(AUw)$. For a residue class, sum the induction bound over
+the translates of the class. For an interval of length at most
+$\sqrt N$, sum the point bound over the enlarged interval. For
+longer intervals the trivial probability bound of one suffices.
+We obtain
+\begin{equation}\label{block_chain_iteration}
+ |\E Z_{N-U}-\E Z_{N-2U}|
+       \ll_\sigma U^{-\kappa/2}\E Z_{N-2U}+AwU^{-3/2}.
+\end{equation}
+
+For the earlier times, first advance by $\sigma$ using the bound
+for a forced step in \eqref{block_chain_one_step}. Starting at
+$b=\sigma$, double the time repeatedly, ending the last interval
+at $N-2U_*$. On each interval starting at $b$, take $W=b$, $S=N/4$
+in \cref{block_chain_stage}. These choices are valid since $2U_*>N/4$.
+Even with the bound of one for $\Pr(\mathcal E)$, the $O(\ln N)$
+comparisons have total additive error $O_\sigma(N^{-2})$. The product
+of their multiplicative factors lies in the range
+$1\pm O_\sigma(N^{-\kappa/2}\ln N)$.
+
+Apply \eqref{block_chain_iteration} in decreasing order of $U$.
+The errors sum geometrically, giving
+\begin{equation}\label{block_chain_sandwich}
+ |\E Z_{N-V}-\Pr(S_N\in\mathcal A)|
+       \ll_\sigma V^{-\kappa/2}\Pr(S_N\in\mathcal A)+Aw/V .
+\end{equation}
+For residue classes, $\Pr(S_N\in I)\ll w$. This follows from the
+binomial point bound for a single point and, for finite $q$, from
+the Fourier bound
+\[
+ q^{-1}\sum_{h=0}^{q-1}|\cos(\pi h/q)|^N
+   \le q^{-1}+O(N^{-1/2})
+\]
+obtained by comparison with a Gaussian. Enlarging the class costs
+a factor of at most $2V+1$ in this bound. First fix $V$ large enough
+that the last term in \eqref{block_chain_sandwich}, including its
+implicit constant, is at most $Aw/2$. Then choose $A$ large enough
+to absorb twice the remaining bound divided by $w$ and to cover
+the bounded initial range of $N$. This closes the induction.
+
+For intervals, choose $V$ to be a multiple of $\sigma$ nearest to
+$H^{1/4}$ when $H$ is large. Either modification of $I$ changes the binomial
+probability by $O(V/\sqrt N)$, and the probability of the enlarged
+interval is $O(w)$. The two bounds in \eqref{block_chain_sandwich}
+give \eqref{block_chain_binomial} with $\delta_\sigma=\kappa/8$.
+For bounded $H$ the point bound suffices.
+\end{proof}
+
+\subsection{Recovering both coordinates}
+
+\begin{proof}[Proof of \cref{block_chain_law}]
+The bound \eqref{block_chain_residues} follows from
+\cref{block_chain_count}. Set
+\[
+            w=H/\sqrt N,\qquad M=\lfloor(\log_2 H)/2\rfloor .
+\]
+We may suppose $H$ is large, since for bounded $H$ the point bound
+suffices. At each block time $l$ with $n/2\le l\le n$, restrict the
+law of the state to the event $d_{\sigma l}\in I$. The mass of each
+clock residue modulo $2^s$, $0\le s\le M$, under this restriction is
+\begin{equation}\label{block_chain_restricted}
+                             O_\sigma(w2^{-s}).
+\end{equation}
+For $L\le\sqrt N$, we sum the point bound over at most $1+L/2^s$
+counts in the given class. For longer intervals we use
+\eqref{block_chain_residues} without restricting the count. Moving
+the count test by $b$ block times within this range changes the
+probability by $O_\sigma(b/\sqrt N)$, since the count can cross
+an endpoint only if it starts within $\sigma b$ of that endpoint.
+
+Let $P$ be the one-block transition operator on test functions.
+Consider a test $|f|\le1$ depending on the lowest $j$ bits of the
+offset and the lowest $e$ bits of the clock. Assume that for each
+clock value the test has mean zero over the Haar offset. Write
+\[
+ m=\left\lfloor\frac M{2\sigma(1+\sigma)}\right\rfloor,\qquad
+ J=j+e+\sigma m,\qquad k=J,\qquad
+ m_0=\lceil\max(3,e+2)/\sigma\rceil.
+\]
+For $j,e$ at most a sufficiently small multiple of $\log_2 H$,
+we have $m_0\le m/8$ and $(1+\sigma)J\le3M/4$ for large $H$.
+The function $P^m f$ depends only on the lowest $J$ bits in
+each coordinate, by \eqref{block_chain_affine} and the order of
+three. We use the argument of \cite[Lemma~3.1 and \S\S5--6]{rstation296}
+with \eqref{block_chain_restricted}.
+
+\emph{Averaging at stationarity.}
+The second moment under the stationary law satisfies
+\begin{equation}\label{block_chain_stationary}
+                  \int|P^m f|^2\,d\Lambda\le 2^{m_0-1-m}.
+\end{equation}
+Expand the square using two independent length-$m$ strings of bits.
+Invariance under each bit allows us to discard their common prefix.
+If the remaining length is $h\ge m_0$, write $b=\sigma h$ and split
+the Haar input as $r=r_0+2^br_1$, $3^a=q_0+2^bq_1$ using ordinary
+low residues. By \cref{late_parities_powers_of_three}, $q_0$ determines
+$a$ modulo $2^e$ and, conditional on the low residues, the tails
+$r_1,q_1$ are independent Haar variables. Indeed, lifting the exponent
+by one bit gives each lift of the unit by one bit exactly once. For
+suffix integers $K,K'$, the outputs have fixed clock residues and
+offsets given by odd affine functions of $r_1+Kq_1,r_1+K'q_1$,
+respectively. The matrix of these two arguments has odd determinant
+$K'-K$ since the first suffix bits differ. Thus the arguments are
+independent Haar variables, and the cross term vanishes by the
+mean-zero hypothesis. The remaining pairs share at least $m-m_0+1$
+initial digits, proving \eqref{block_chain_stationary}.
+
+\emph{Two continuations from the same state.}
+Fix $3n/4\le l\le n$. At time $l-m-k$ start with the restricted
+law in \eqref{block_chain_restricted}. Run $k$ blocks and require
+$E\le2^{\gamma J}$ on every suffix of whole blocks, for a fixed small
+$\gamma>0$. By \cref{block_chain_error}, conditioning at each cut
+shows that the total mass discarded is at most
+\[
+                        O_\sigma(wk2^{-\alpha\gamma J}).
+\]
+Let $\theta(u,v)$ be the remaining mass of the cell at precision
+$J$ with the clock coordinate first and the offset second. Let $\Gamma$ be
+the mass, under the restricted initial measure, of the event that
+two independent $k$-block strings from the same state both pass the
+suffix tests, have equal total count increments and end at equal
+offsets modulo $2^J$. Then
+\begin{equation}\label{block_chain_collision}
+            \sum_{u,v}\theta(u,v)^2
+            \ll_\sigma(1+\sigma k)w2^{-J}\Gamma .
+\end{equation}
+Split each cell mass by the total increment $d$. Cauchy--Schwarz
+over the possible increments gives a factor of $1+\sigma k$.
+For fixed $d$, integrate the conditional success probability over
+the initial clock class $u-d$. By Cauchy--Schwarz the square of this
+integral is at most the class mass times the integral of the square.
+The latter integral counts two independent continuations from the
+same state. Summing with the class mass bound gives
+\eqref{block_chain_collision}.
+
+Equal strings contribute $O_\sigma(w2^{-k})$ to $\Gamma$.
+Consider a fixed pair of distinct strings with common prefix length
+$i<k$. Set $b=\sigma(k-i)$ and let $K,K'$ be the suffix integers,
+whose difference is odd. Write $a$ for the initial clock, $d_i$ for
+the count on the common prefix and $d'$ for the common remaining
+increment. The congruence on the offsets gives
+\[
+  3^{a+d_i+d'}(K-K')\equiv C'_b-C_b\pmod{2^{b+J}}
+\]
+by \eqref{block_chain_affine}, since the term containing the common
+offset cancels. The suffix tests allow $O_\sigma(k^2 2^{b+\gamma J})$
+choices of $d_i,d',C'_b-C_b$. By the order of three, each choice
+permits at most one initial clock residue modulo $2^{b+J-2}$.
+By the restricted mass bound, the contribution of this pair before
+weighting by the string probabilities is
+\[
+                     O_\sigma(wk^2 2^{-J+\gamma J}),
+\]
+since $b+J\le M$ here.
+
+Cauchy--Schwarz over the cells, together with
+\eqref{block_chain_stationary} and \eqref{block_chain_collision},
+gives
+\[
+ \left|\sum_{u,v}\theta(u,v)(P^m f)(v,u)\right|^2
+ \le 2^{2J+m_0-1-m}\sum_{u,v}\theta(u,v)^2
+ \ll_\sigma w^2 k^3 2^{-m+m_0+\gamma J}.
+\]
+We require $\gamma J\le m/8$, which holds for sufficiently small
+$\gamma$. Restoring the discarded paths costs
+$O_\sigma(wk2^{-\alpha\gamma J})$, and moving the count test to $l$
+costs $O_\sigma(w(m+k)/H)$. Since $m$ and $J$ are comparable to
+$\log_2 H$, the three bounds give, for some $0<\tau<1$ depending
+only on $\sigma$,
+\begin{equation}\label{block_chain_mixed}
+ \left|\E\big[f(R_l,A_l)\ind_{\{d_{\sigma l}\in I\}}\big]\right|
+                       \ll_\sigma w H^{-\tau}.
+\end{equation}
+
+\emph{The clock alone.}
+For $Q=2^e$ take $\psi(a)=\mathrm e(ha/Q)$ with $0<h<Q$.
+Averaging the one-step conditional expectation of $\psi$ over a
+Haar offset at fixed clock $a$ gives $\lambda_h\psi(a)$, where
+\[
+                      \lambda_h=((1+\psi(1))/2)^\sigma.
+\]
+The difference between the conditional expectation and this average
+depends on the lowest $\sigma$ offset bits and at most the lowest
+$\max(\sigma,e)$ clock bits. Put
+\[
+                 z_l=\E[\psi(A_l)\ind_{\{d_{\sigma l}\in I\}}].
+\]
+Dividing the centered difference by two gives a test bounded by one.
+We can therefore apply \eqref{block_chain_mixed} after reducing the
+range of precisions by a fixed factor. Moving the count test by one
+step costs $O_\sigma(w/H)$. Hence
+\[
+                  z_{l+1}=\lambda_h z_l+O_\sigma(wH^{-\tau}).
+\]
+For $d_h=\min(h,Q-h)$, we have $1-|\lambda_h|\gg_\sigma d_h^2/Q^2$.
+Iterating the recurrence over the last $\lfloor\sqrt H\rfloor$
+steps with initial bound $O_\sigma(w)$ gives
+\[
+             |z_n|\ll_\sigma w\left(\exp(-c_\sigma\sqrt H/Q^2)
+                               +(Q/d_h)^2 H^{-\tau}\right).
+\]
+Fourier inversion on the clock now gives
+\[
+ 2^e\Pr(A_n\equiv v\bmod 2^e,\ d_N\in I)
+   =\Pr(d_N\in I)+O_\sigma\!\left(
+              w(Q\exp(-c_\sigma\sqrt H/Q^2)+Q^2 H^{-\tau})\right)
+\]
+by summing $d_h^{-2}$. At $e=0$ the error is zero.
+
+To recover the offset as well, apply \eqref{block_chain_mixed} with
+\[
+       f(r,a)=(\ind_{\{r\equiv u\bmod 2^j\}}-2^{-j})
+                  \ind_{\{a\equiv v\bmod 2^e\}}.
+\]
+After multiplication by $2^{j+e}$, the additional error is
+$O_\sigma(w2^{j+e}H^{-\tau})$. For sufficiently small
+$\eta<\min(1/8,\tau/4)$, combining these estimates with
+\eqref{block_chain_binomial} proves \eqref{block_chain_cells}
+with $\rho=\min(\delta_\sigma,\tau/2)$.
+\end{proof}
+
+\begin{proposition}[The obstruction at fixed width]\label{block_chain_fixed}
+Fix $L\ge1$. Take $k=\lfloor N/2\rfloor$, $I=[k,k+L)\cap\Z$
+and start from $(0,-k)$. There is a fixed $j$ such that
+for all large $n$,
+\[
+ \Pr(d_N\in I,\ R_n\bmod 2^j\ge2^{j-1})
+                               \le\tfrac14\Pr(S_N\in I).
+\]
+Thus at this width one cannot obtain a relative error tending to
+zero uniformly in the initial state for every fixed offset cell.
+\end{proposition}
+
+\begin{proof}
+On $d_N\in I$, \eqref{block_chain_affine} expresses $R_n$ as a
+nonnegative rational with denominator a power of two. We have
+\[
+                R_n=3^{d_N-k}K_N/2^N+E_N<3^L+E_N
+\]
+and this rational belongs to $\Z_2$, so it is an ordinary integer.
+We claim that
+\[
+          \E[E_N^\alpha\ind_{\{d_N\in I\}}]\ll_{\sigma,L}N^{-1/2}.
+\]
+Consider the first block of the last $i$ blocks. Conditional on
+the earlier path, its contribution to $E_N$ has $\alpha$-moment
+$O_\sigma(\exp(-c_\sigma i))$ by the proof of
+\cref{block_chain_error}. For the final count to lie in the target
+interval, the earlier count must lie in $[k-\sigma i,k+L)$. For
+$i\le n/2$ the probability of this event is
+$O_\sigma((L+\sigma i)/\sqrt N)$ by the point bound in
+\cref{block_chain_count}. For longer suffixes the moment estimate
+alone suffices. Summing over the suffixes proves the claim.
+By Stirling's formula, $\Pr(S_N\in I)\gg_L N^{-1/2}$. A residue in
+the upper half forces the nonnegative offset to be at least half
+the modulus. Applying Markov's inequality to the moment bound
+therefore gives the result once $2^{j-1}$ is sufficiently large
+compared with $3^L$.
+\end{proof}

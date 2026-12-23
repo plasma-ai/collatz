@@ -1,89 +1,96 @@
 \section{Duration of optimal inverse paths}\label{sec:inverse_duration}
 
-In \cref{atom_leaders} we summed the probabilities of gap lists
-giving the same target class. We now fix a target $y$ in the set
-$U$ of positive integers prime to six and compare individual paths.
-At depth $n$ we take all positive odd sources $x$ with $S^nx=y$,
-allowing repeated visits. The duration $h=H_n(x)$ counts shortcut
-steps. We rank sources by increasing \emph{normalized value}
-$x2^{-h}$. By the product identity following
-\cref{def_state_offset_correction}, this orders the corrections
+In \cref{atom_leaders} we summed the probabilities of gap lists giving
+the same target class. We now compare individual paths to a fixed target
+$y$ in the set $U$ of positive integers prime to six. At depth $n$ we
+consider all positive odd sources $x$ with $S^nx=y$, allowing repeated
+visits. The duration $h=H_n(x)$ counts shortcut steps. We rank sources
+by increasing \emph{normalized value} $x2^{-h}$. By the product identity
+following \cref{def_state_offset_correction}, this is equivalent to
+ranking them by decreasing correction
 \[
  Q_n(x)=\prod_{i=0}^{n-1}f(S^ix)=\frac{2^hy}{3^nx},
- \qquad f(u)=1+\frac1{3u},
+ \qquad f(u)=1+\frac1{3u}.
 \]
-from largest to smallest. For unit sources write
+For unit sources write
 \[
  M_n^*(y)=\max_{\substack{x\in U\\ S^nx=y}}Q_n(x),
  \qquad a_n(y)=1/M_n^*(y).
 \]
-We prove attainment and the sharp duration bound of
-\cref{theorem_n_inverse_duration}\textup{(1)}. Only the number of
-odd returns is fixed. Even at depth one there are sources of
-arbitrarily long duration.
+We prove that the maximum is attained and establish the sharp duration
+bound in \cref{theorem_n_inverse_duration}\textup{(1)}. The
+depth specifies only the number of odd returns. Even at depth one there
+are sources of arbitrarily long duration.
 
 \subsection{Two minima}
 
-Read the gaps $g_1,\ldots,g_n$ in inverse order, starting at $y$.
-At the current site $u$ choose a positive integer $g_i$ for which
-the predecessor $(2^{g_i}u-1)/3$ is integral. It is then positive
-and odd. Every site except possibly the last must be a unit for
-the next inverse step to exist.
-Put $s_0=0$ and $s_i=g_1+\cdots+g_i$ for $i\ge1$. By
-\cref{ll_words_progressions} the offset $Y_n$ satisfies
+We read the gaps $g_1,\ldots,g_n$ in inverse order, starting at $y$.
+At a site $u$ the gap $g_i$ can be any positive integer for which the
+predecessor $(2^{g_i}u-1)/3$ is integral. The predecessor is then
+positive and odd. Every site except possibly the last must be a unit
+for the next inverse step to exist. Let $s_0=0$ and
+$s_i=g_1+\cdots+g_i$ for $i\ge1$. By \cref{ll_words_progressions}
+the offset $Y_n$ satisfies
 \begin{equation}\label{rank_offset}
  Y_n=\sum_{i=1}^n3^{i-1}2^{-s_i},\qquad
  y=Y_n+3^nx2^{-h},\qquad h=s_n .
 \end{equation}
 Since $s_i\ge i$, summing the geometric series gives
-$0\le Y_n\le(3/2)^n-1$. The list is admissible exactly when
-$y\equiv Y_n\pmod{3^n}$, and the source is a unit exactly when
-in addition
-$y\not\equiv Y_n\pmod{3^{n+1}}$. Thus the admissible unit lists
-and their order by decreasing offset depend only on the target
-modulo $3^{n+1}$.
+$0\le Y_n\le(3/2)^n-1$. A list is admissible exactly when
+$y\equiv Y_n\pmod{3^n}$. For an admissible list, the source is a unit
+exactly when $y\not\equiv Y_n\pmod{3^{n+1}}$. Thus the admissible
+unit lists and their order by decreasing offset depend only on the
+target modulo $3^{n+1}$.
 
 The covering problem in \cite[\S1 and Theorem~1]{rstation330}
-uses the least total number of divisions at a prescribed depth
-and target. Maximizing the offset can require a longer path.
+uses the minimum total number of divisions for a given depth and
+target.
+Maximizing the offset can require a longer path.
 
 \begin{example}[Three returns to 25]\label{rank_two_minima}
-Require a unit source. The gaps $4,4,4$ give in turn
-$133,709,3781$, with offset
+Suppose we require a unit source. The gaps $4,4,4$ give the successive
+sites $133,709,3781$, with offset
 \[
  2^{-4}+3\cdot2^{-8}+9\cdot2^{-12}=313/4096.
 \]
-At each of $25,133,709$ the gap must be even and gap two gives
-a multiple of three. If the first gap is at least six, the offset
-is at most $(1+3(5/4))/64=19/256$, since the last two gaps alone
-have offset at most $1/2+3/4=5/4$. If the first gap is four and
-the second at least six, the bound is
-$(1+3(5/2)/64)/16=143/2048$. Both are smaller than $313/4096$.
-After two fours the shortest allowed final gap maximizes the offset,
-so the optimum takes twelve steps. Yet the gaps $6,1,2$ give
-$533,355,473$ in nine steps. The resulting normalized value
-$473/512=3784/4096$ exceeds $3781/4096$.
+At each of $25,133,709$ the gap must be even, and gap two gives a
+multiple of three. If the first gap is at least six, the offset is
+at most
+\[
+ (1+3(5/4))/64=19/256,
+\]
+since the last two gaps alone have offset at most $1/2+3/4=5/4$.
+If the first gap is four and the second is at least six, the offset
+is at most
+\[
+ (1+3(5/2)/64)/16=143/2048.
+\]
+Both bounds are smaller than $313/4096$. When the first two gaps are
+four, the shortest allowed final gap maximizes the offset, so the
+optimum takes twelve steps. The shorter path with gaps $6,1,2$ gives
+$533,355,473$ in nine steps. Its normalized value $473/512=3784/4096$
+exceeds $3781/4096$.
 \end{example}
 
 \subsection{The order at finite ranks}
 
-For $n\ge1$ we may retain just the sources with
+For $n\ge1$ we may restrict attention to sources with
 $[x2^{-h}]_m\in A$, where $m=3^\ell$, $\ell\ge0$, and $A$ is any
-nonempty set of residues. We invert two modulo $m$. Taking $m=1$
-retains all odd sources, and taking both unit classes modulo three
-retains exactly the units. Rank one means the least normalized value
-among the retained sources.
+nonempty set of residues. We compute the normalized residue by
+inverting two modulo $m$. Taking $m=1$ retains all odd sources, and
+taking both unit classes modulo three retains exactly the units.
+The retained source of least normalized value has rank one.
 
 \begin{lemma}[Ordering and optimal prefixes]\label{rank_ordering}
 For every $n\ge0$ the maximum $M_n^*(y)$ is attained at a unique
 source $z_n=z_n(y)$. Put $h_n=H_n(z_n)$, so $z_0=y$ and $h_0=0$.
-Every forward prefix of this path is optimal at its own endpoint,
-that is, $z_i(S^iz_n)=z_n$ for $0\le i\le n$.
+Every forward prefix of this path is optimal at its own endpoint.
+Equivalently, $z_i(S^iz_n)=z_n$ for $0\le i\le n$.
 
 At depth $n\ge1$ write $v=z_{n-1}$, $H=h_{n-1}$ and
-$R=v/(3\cdot2^H)$. Every positive integer rank exists and is unique
-for every choice of $m,A$. The sources of finite rank are precisely
-the retained ones with $x2^{-h}<R$, and on this set duration increases
+$R=v/(3\cdot2^H)$. Each positive integer occurs exactly once as a
+rank for any fixed choice of $m,A$. A retained source has finite rank
+exactly when $x2^{-h}<R$. Among these sources, duration increases
 strictly with rank. Their reciprocal corrections $q=1/Q_n(x)$ satisfy
 \[
  \frac{a_{n-1}(y)}{f(x)}\le q<a_{n-1}(y),\qquad
@@ -93,8 +100,9 @@ In particular $a_n(y)<a_{n-1}(y)$.
 \end{lemma}
 
 \begin{proof}
-Induct from the sole depth-zero source $y$. Deleting the first
-return leaves a unit source $Sx$ at depth $n-1$. Hence
+We argue by induction on depth. At depth zero the only source is $y$.
+Deleting the first return leaves a unit source $Sx$ at depth $n-1$.
+By the induction hypothesis its normalized value satisfies
 \[
  v2^{-H}\le (Sx)2^{-h+g(x)}=(3x+1)2^{-h}.
 \]
@@ -102,10 +110,11 @@ For a source with $x2^{-h}<R$ this gives
 \begin{equation}\label{rank_window}
                  0<2^{h-H}v-3x\le1.
 \end{equation}
-The normalized value is within $2^{-h}/3$ of $R$. A larger one
-of duration at most $h$ would differ by at least $2^{-h}$, so
-could not be below $R$. Equal normalized values of odd integers
-force equal durations and equal sources.
+The normalized value is within $2^{-h}/3$ of $R$. A larger value
+of duration at most $h$ would differ by at least $2^{-h}$, since
+both values can be written over the denominator of the first.
+Thus the larger value could not lie below $R$. Equal normalized
+values of odd integers force equal durations and equal sources.
 
 If $h\ge H$, the middle expression in \eqref{rank_window} must
 equal one, and parity rules out $h=H$. These sources are exactly
@@ -122,46 +131,50 @@ leaves at most one candidate per duration, given by
  1\le d\le H-n,\qquad x=\left\lfloor\frac{v}{3\cdot2^d}\right\rfloor
  \ \text{odd},\qquad 0<v-3\cdot2^dx<2^d .
 \end{equation}
-One must still check $S^nx=y$ and $H_n(x)=H-d$.
+A candidate must also satisfy $S^nx=y$ and $H_n(x)=H-d$.
 
-In the direct list every $m$ consecutive entries give each
-normalized residue modulo $m$ once. Indeed $4$ has order $m$
-modulo $3m$, since successive cubing gives
-$\nu_3(4^{3^j}-1)=j+1$ for $j\ge0$. Thus $2^{-g}$ runs through
-all lifts of $v\bmod3$ modulo $3m$. Subtracting from $v$ and
-dividing by three gives all residues modulo $m$, and multiplication
-by $2^{-H}$ permutes them.
+In the direct list every $m$ consecutive entries give each normalized
+residue modulo $m$ once. Indeed $4$ has order $m$ modulo $3m$, since
+successive cubing gives
+\[
+ \nu_3(4^{3^j}-1)=j+1
+\]
+for $j\ge0$. Thus $2^{-g}$ runs through all lifts of $v\bmod3$
+modulo $3m$. Subtracting these lifts from $v$ and dividing by three
+gives all residues modulo $m$, and multiplication by $2^{-H}$
+permutes them.
 
-Consequently infinitely many direct entries survive in every
-allowed list. Preceded by the finitely many earlier entries, they
-give all finite ranks. Any source at or above $R$ has infinitely
-many predecessors in the ordering. This proves attainment and
-uniqueness, in particular for the units, completing the induction.
-The upper bound on $q$ is $x2^{-h}<R$ multiplied by $3^n/y$.
-The lower bounds follow by deleting the first factor and by unit
-optimality, respectively. Finally, replacing a forward prefix by
-a better unit path of the same depth to the same site would
-increase the full product, proving the prefix assertion.
+Every allowed list thus contains infinitely many direct entries.
+The finitely many earlier entries followed by these direct entries
+account for all finite ranks. Infinitely many retained sources precede
+any source with normalized value at or above $R$. This proves
+attainment and uniqueness, in particular for the units, and completes
+the induction. The upper bound on $q$ follows by multiplying
+$x2^{-h}<R$ by $3^n/y$.
+Deleting the first factor of the product gives the first lower bound.
+The second follows from optimality among unit sources. Finally,
+replacing a forward prefix by a better unit path of the same depth to
+the same site would increase the full product, proving the prefix
+assertion.
 \end{proof}
 
-For unit sources the reciprocal corrections therefore decrease
-strictly with depth at fixed $y$, even if the finite rank and
-the selected classes change at each depth.
+For unit sources of finite rank the reciprocal corrections therefore
+decrease strictly with depth at fixed $y$, even if the rank and the
+selected classes change at each depth.
 At $y=1$ the constant path attains the upper bound $(4/3)^n$
 on $Q_n$, so $z_n=1$ and $h_n=2n$. For the target $25$ in
 \cref{rank_two_minima} the direct list at depth one begins with
 $33,133$. The first reciprocal correction is $99/100$, below
-the unit minimum $a_1(25)=399/400$. Thus the unit restriction
-in the last lower bound matters.
+the unit minimum $a_1(25)=399/400$. Thus the last lower bound
+can fail for a nonunit.
 
-The prefix assertion concerns forward paths. On extending the
-depth at a fixed target, even the duration of the optimum can
-decrease. For instance at $y=19$ the first three unit optima
-are $25,133,709$ with durations $2,6,10$. Indeed the least
-unit gaps are $2,4,4$, and the only earlier candidate from
-\eqref{rank_early} occurs at depth three, where $d=2$ and
-$S^3(11)=5$. At depth four the sole earlier candidate has $d=2$
-and gives
+The prefix assertion concerns forward paths. If we increase the
+depth at a fixed target, the optimal duration can decrease. For
+instance, at $y=19$ the first three unit optima are $25,133,709$
+with durations $2,6,10$. The least gaps giving unit predecessors
+are $2,4,4$. The only earlier candidate from \eqref{rank_early}
+occurs at depth three, where $d=2$ and $S^3(11)=5$. At depth four
+the sole earlier candidate has $d=2$ and gives
 \[
  59\xrightarrow{1}89\xrightarrow{2}67\xrightarrow{1}101
       \xrightarrow{4}19 ,
@@ -176,32 +189,35 @@ For every $y\in U$ and $n\ge0$,
 \[
                        2H_n(z_n(y))\le5n+12 .
 \]
-At $y=1969$ and $n=8$ the optimum is $20139013$ of duration $26$,
-giving equality.
+At $y=1969$ and $n=8$ the optimal source is $20139013$. Its duration
+$26$ gives equality.
 \end{theorem}
 
 \begin{proof}
-We keep several competing paths to the same target. A large increase
-in optimal duration can give a competitor at the next depth that
-precludes another large increase. We record enough competitors in
-thirteen states to bound the sum of all increases and decreases.
+A large increase in optimal duration can produce a competing path
+to the same target at the next depth, ruling out another large
+increase. We use thirteen states to keep track of such competitors
+and bound the sum of the successive changes in duration.
 
 \smallskip
 \noindent\emph{Possible changes.}
-Write $\Delta_i=h_{i+1}-h_i$. For one step abbreviate
+Write $\Delta_i=h_{i+1}-h_i$. For a single step let
 \[
  z=z_i,\quad u=z_{i+1},\quad \Delta=\Delta_i,\quad
  t=[z]_3,\quad t'=[u]_3,\quad \beta=2^\Delta z-3u .
 \]
-Let $a$ be the least positive gap giving a unit predecessor of
-$z$. Comparing $u$ with this predecessor in \eqref{rank_direct}
-gives $3u2^{-h_{i+1}}\le(z-2^{-a})2^{-h_i}$. Together with
-\eqref{rank_window} this gives $2^{\Delta-a}\le\beta\le1$.
-Thus $\Delta\le a$. If $\Delta\ge0$, the step is direct,
-with $\beta=1$ and $\Delta=a$. The first gap giving an integral
-predecessor is $3-t$. If this predecessor $w$ is divisible by three, the
-next one is $4w+1\equiv1\pmod3$. Thus the direct possibilities
-for $(\Delta,t')$ are
+Let $a$ be the least positive gap giving a unit predecessor of $z$.
+Comparing the normalized value of $u$ with that of this predecessor
+in \eqref{rank_direct} gives
+\[
+ 3u2^{-h_{i+1}}\le(z-2^{-a})2^{-h_i}.
+\]
+Together with \eqref{rank_window}, this implies
+$2^{\Delta-a}\le\beta\le1$, so $\Delta\le a$. If $\Delta\ge0$, the
+step is direct, with $\beta=1$ and $\Delta=a$. The least gap giving
+an integral predecessor is $3-t$. If this predecessor $w$ is divisible
+by three, the next one is $4w+1\equiv1\pmod3$. Hence the possible
+values of $(\Delta,t')$ for direct steps are
 \[
                      (3-t,1),\quad(3-t,2),\quad(5-t,1).
 \]
@@ -213,45 +229,48 @@ positive, odd, prime to three and at most four. Hence
 
 \smallskip
 \noindent\emph{Passing a competitor to the next depth.}
-A pair $(q,c)$ at $z$ means that for some integer $b\ge q$ there
-is a unit source
+A pair $(q,c)$ at $z$ records a competitor. For some integer
+$b\ge q$ there is a unit source
 \[
  w=(z+c)2^{-b},\qquad S^iw=y,\qquad H_i(w)=h_i-b .
 \]
-Here $q$ is integral and $c$ is dyadic. Optimality forces $c\ge0$
-by comparing $(z+c)2^{-h_i}$ with $z2^{-h_i}$. At every depth
-we have $(0,0)$. At $i\ge1$ with $t=1$ we also have
-$(-2,1/4)$, since $4z+1$ is a unit and
-$3(4z+1)+1=4(3z+1)$ gives the same next odd site in two more steps.
+Here $q$ is integral and $c$ is dyadic. Optimality forces $c\ge0$,
+since the competitor's normalized value $(z+c)2^{-h_i}$ is at least
+$z2^{-h_i}$. The optimum itself gives $(0,0)$ at every depth.
+At $i\ge1$ with $t=1$, the pair $(-2,1/4)$ is also available.
+Indeed, $4z+1$ is a unit and $3(4z+1)+1=4(3z+1)$ shows that it
+reaches the same next odd site in two more steps.
 
-Given $(q,c)$ choose an integer $q'$ and set
+Given $(q,c)$, choose an integer $q'$ subject to the bound below
+and define the new offset by
 \begin{equation}\label{rank_transfer}
  q'\le q+\Delta-1,\qquad c'=\frac{2^\Delta c+\beta-2^{q'}}3 .
 \end{equation}
-If $c'$ is dyadic and $t'+c'\not\equiv0\pmod3$, we obtain
-$(q',c')$ at $u$. In fact prepend the positive gap $b+\Delta-q'$ to
-the path from $w$. Its proposed source satisfies
+If $c'$ is dyadic and $t'+c'\not\equiv0\pmod3$, we obtain $(q',c')$
+at $u$. To see this, prepend the positive gap $b+\Delta-q'$ to the
+path from $w$. The proposed source of the extended path satisfies
 \[
              \frac{2^{b+\Delta-q'}w-1}{3}=(u+c')2^{-q'} .
 \]
-The left side is positive with odd numerator over three, the
-right side dyadic. Thus the new source is an odd integer. The
-test modulo three makes it a unit, and its duration is
-$h_{i+1}-q'$. In particular a negative $c'$ passing both tests
-rules out the proposed step.
+The left side is a positive odd integer divided by three, and the
+right side is dyadic. Thus the new source is an odd integer. The
+test modulo three makes it a unit, and its duration is $h_{i+1}-q'$.
+If a negative $c'$ passes both tests, the new source contradicts
+optimality at the next depth and rules out the proposed step.
 
 \smallskip
 \noindent\emph{States for direct steps.}
-At depth one use $\mathtt X$ or $\mathtt Y$ according as $t=1$
-or $2$. Thereafter the current state and $(\Delta,t')$ determine
-the next state. For a direct step use the last three columns below.
-A dash rules out the step. After a decrease we reset the state by
-the rule given below.
+At depth one the state is $\mathtt X$ or $\mathtt Y$ according as
+$t=1$ or $2$. Thereafter the current state and $(\Delta,t')$
+determine the next state. The last three columns give the transitions
+for direct steps. A dash rules out the step. A separate rule resets
+the state after a decrease.
 
 At each depth $i\ge1$ the state specifies $t$, a potential
 $\Phi_i=\Phi$ and a list of pairs in addition to those always
 present. The list need not be exhaustive. A letter in the pairs
-column stands for all the pairs on its row, including inherited pairs.
+column stands for all the pairs in the corresponding row, including
+those inherited from other rows.
 \begin{equation}\label{rank_states}
 \begin{array}{cccl|ccc}
  &t&\Phi&\text{Required pairs}&(3-t,1)&(3-t,2)&(5-t,1)\\ \hline
@@ -270,21 +289,21 @@ column stands for all the pairs on its row, including inherited pairs.
  \mathtt N&1&0&\mathtt J,(8,79)&-&-&-
 \end{array}
 \end{equation}
-Here are the substitutions in \eqref{rank_transfer} with $\beta=1$.
-For example, in $\mathtt G\to\mathtt J$ the pair $(5,27)$
-permits $q'=6,4$, giving respectively
-$(108+1-64)/3=15$ and $(108+1-16)/3=31$ for $c'$.
-Both pass the test at $t'=1$.
+For direct steps we verify the table by substituting in
+\eqref{rank_transfer} with $\beta=1$. For example, in
+$\mathtt G\to\mathtt J$ the pair $(5,27)$ permits $q'=6,4$.
+These choices give $(108+1-64)/3=15$ and $(108+1-16)/3=31$ for
+$c'$, respectively. Both pass the test at $t'=1$.
 
-For the pairs in $\mathtt B$ and $\mathtt C$, the starting pairs
-$(-2,1/4)$ at $t=1$ and $(-1,1/2)$ at $t=2$ give the same
-outputs. With $\Delta=3-t$ they give $(-1,1/2)$ at $t'=2$, and with
-$\Delta=5-t$ they give both pairs of $\mathtt C$ at $t'=1$.
-At $\Delta=2$, $t'=1$ the pair $(1,1)$ or $(2,1)$ also gives both
-pairs of $\mathtt C$.
+To verify the pairs in $\mathtt B$ and $\mathtt C$, observe that the
+starting pairs $(-2,1/4)$ at $t=1$ and $(-1,1/2)$ at $t=2$ give the
+same outputs. With $\Delta=3-t$ they give $(-1,1/2)$ at $t'=2$.
+With $\Delta=5-t$ they give both pairs of $\mathtt C$ at $t'=1$.
+When $\Delta=2$ and $t'=1$, either $(1,1)$ or $(2,1)$ also gives
+both pairs of $\mathtt C$.
 
-For the remaining pairs the arrows below are labeled by $\Delta$.
-Use the first coordinate of each output for $q'$.
+For the remaining pairs each arrow is labeled by $\Delta$, and
+the first coordinate of its output gives $q'$.
 \[
 \begin{aligned}
  (1,1)&\xrightarrow{4}(3,3),&
@@ -303,63 +322,69 @@ Use the first coordinate of each output for $q'$.
 \]
 Each of $(2,3),(3,7),(4,15),(5,31)$ also gives itself at
 $\Delta=2$ when the residue test holds. In particular $(2,3)$
-persists at either $t'$. On $\mathtt F\to\mathtt D$ the pair
-$(4,3)$ suffices for $(3,3)$ because the first coordinate is a
-lower bound.
+persists for either value of $t'$. On $\mathtt F\to\mathtt D$
+the pair $(4,3)$ suffices for $(3,3)$ because the first coordinate
+bounds the difference between the optimal duration and the
+competitor's duration from below.
 
 The dashes in the last two columns follow from three substitutions.
-Use $(3,3)$ on rows $\mathtt D,\mathtt G,\mathtt M$, $(2,1)$
-on row $\mathtt H$ and $(6,15)$ on rows $\mathtt J,\mathtt N$.
-At $\Delta=2$ take $q'=4,3,6$, respectively. Each gives $c'=-1$ at
-$t'=2$. At $\Delta=4$ increase each $q'$ by two to obtain $c'=-5$
-at $t'=1$. Finally on row $\mathtt N$ at $(\Delta,t')=(2,1)$, the
-pair $(8,79)$ gives $(9,-65)$. All these negative offsets pass
-the unit test.
+The relevant pairs are $(3,3)$ on rows $\mathtt D,\mathtt G,\mathtt M$,
+$(2,1)$ on row $\mathtt H$ and $(6,15)$ on rows $\mathtt J,\mathtt N$.
+At $\Delta=2$ the corresponding choices $q'=4,3,6$ all give
+$c'=-1$ at $t'=2$. At $\Delta=4$ increasing each $q'$ by two gives
+$c'=-5$ at $t'=1$. The remaining dash is on row $\mathtt N$ at
+$(\Delta,t')=(2,1)$, where the pair $(8,79)$ gives $(9,-65)$.
+All these negative offsets pass the unit test.
 
 \smallskip
 \noindent\emph{Decreases and the potential.}
-For $\Delta<0$ use $\mathtt X$ or $\mathtt Y$ according as $t'=1$ or
-$2$, with one exception below. By \eqref{rank_short_decrease}
-only rows with $t=1$ allow $\Delta=-1,-2$. A pair $(2,7)$ or stronger
-at $c=7$ forces $z\equiv1\pmod4$, excluding $\Delta=-1$ since
-$6u+1\equiv3\pmod4$. Row $\mathtt N$ also excludes $\Delta=-2$,
-since $(6,15)$ forces $z\equiv1\pmod8$ whereas
+For $\Delta<0$ we reset the state to $\mathtt X$ or $\mathtt Y$
+according as $t'=1$ or $2$, with one exception.
+By \eqref{rank_short_decrease} only rows with $t=1$ allow
+$\Delta=-1,-2$. The pair $(2,7)$, or any pair with a larger first
+coordinate at $c=7$, forces $z\equiv1\pmod4$. This excludes
+$\Delta=-1$ since $6u+1\equiv3\pmod4$. Row $\mathtt N$ also excludes
+$\Delta=-2$, since $(6,15)$ forces $z\equiv1\pmod8$ whereas
 $12u+1\equiv5\pmod8$.
 
-The exception is $\Delta=-2$ from $\mathtt G$ or $\mathtt M$.
-Use $\mathtt H$ at $t'=1$ and $\mathtt B$ at $t'=2$.
-Indeed with $\beta=1/4$ the pairs $(5,27)$ and $(2,7)$ give
-$(2,1)$ and $(-1,1/2)$, respectively, by \eqref{rank_transfer}.
+The exception to the reset rule occurs when $\Delta=-2$ from
+$\mathtt G$ or $\mathtt M$. The new state is $\mathtt H$ at $t'=1$
+and $\mathtt B$ at $t'=2$. Indeed, with $\beta=1/4$ the pairs
+$(5,27)$ and $(2,7)$ give $(2,1)$ and $(-1,1/2)$, respectively,
+by \eqref{rank_transfer}.
 
 For every step from depth $i\ge1$ we now have
 \begin{equation}\label{rank_potential}
                     2\Delta_i-5+\Phi_{i+1}\le \Phi_i .
 \end{equation}
-For direct steps substitute the three column values of $\Delta$
-in \eqref{rank_states}. For $\Delta\le-3$ the left side is negative,
-since $0\le\Phi\le10$. At $\Delta=-1$ the only remaining rows are
-$\mathtt X,\mathtt C,\mathtt H$, with $\Phi_i\ge5$ and left side
-at most three. At $\Delta=-2$ the left side is at most one, and
-negative in the exceptional case, which covers both remaining
-rows with $\Phi_i\le1$. Thus all decreases give strict inequality.
+For direct steps the inequality follows by substituting the three
+column values of $\Delta$ in \eqref{rank_states}. For $\Delta\le-3$
+the left side is negative, since $0\le\Phi\le10$. At $\Delta=-1$
+only rows $\mathtt X,\mathtt C,\mathtt H$ remain. On these rows
+$\Phi_i\ge5$ and the left side is at most three. At $\Delta=-2$
+the left side is at most one. It is negative in the exceptional case,
+which covers both remaining rows with $\Phi_i\le1$. Thus the
+inequality is strict for every decrease.
 
 If $\Delta_0\ge3$, the initial state is $\mathtt X$. Hence
 $2\Delta_0-5+\Phi_1\le12$, with equality only for $\Delta_0=4$.
-Summing gives
+Adding this initial bound to the inequalities for subsequent steps
+gives
 \begin{equation}\label{rank_sum}
                      2h_n-5n+\Phi_n\le12\qquad(n\ge1).
 \end{equation}
-The duration bound follows, including the trivial case $n=0$.
+The duration bound follows since the potential is nonnegative.
+For $n=0$ the duration is zero.
 
 \smallskip
 \noindent\emph{Attainment.}
-Take $y=1969$. In each row use $v=z_{n-1}$ and $H=h_{n-1}$,
-starting with $v=1969$, $H=0$. The third column lists all
-candidates in \eqref{rank_early}, before imposing the unit test.
-For each $d$ in the displayed range, divide $v$ by $3\cdot2^d$,
-keeping odd quotients with remainder between $1$ and $2^d-1$.
-The third entry of each triple is obtained by taking the odd part
-of $3x+1$ successively $n$ times.
+For $y=1969$ each row uses $v=z_{n-1}$ and $H=h_{n-1}$, starting
+with $v=1969$, $H=0$. The third column lists all candidates in
+\eqref{rank_early} before the unit test. For each $d$ in the
+displayed range we divide $v$ by $3\cdot2^d$ and keep odd quotients
+with remainder between $1$ and $2^d-1$. To obtain the third entry
+of a triple, we replace the current value by the odd part of $3x+1$
+at each of $n$ successive returns.
 \begin{equation}\label{rank_1969}
 \begin{array}{crlrrr}
  n&H-n&(d,x,S^nx)&g&z_n&h_n\\ \hline
@@ -373,21 +398,21 @@ of $3x+1$ successively $n$ times.
  8&14&(6,19667,7877),(10,1229,17),(12,307,17)&4&20139013&26
 \end{array}
 \end{equation}
-The three earlier sources reaching $1969$ have durations $10,16,16$
-and all are multiples of three. Thus at each depth we take the
-first direct unit predecessor in \eqref{rank_direct}. Its gap $g$
-is four when $v\equiv7\pmod9$ and two when $v\equiv1\pmod9$,
-the only cases here. This proves the entries in the last two
-columns by induction. In particular $2h_8=52=5\cdot8+12$.
+The three earlier sources reaching $1969$ have durations $10,16,16$.
+All three sources are multiples of three. Thus at each depth the
+optimum is the first direct unit predecessor in \eqref{rank_direct}.
+Its gap $g$ is four when $v\equiv7\pmod9$ and two when
+$v\equiv1\pmod9$, the only cases here. This proves the entries in
+the last two columns by induction. In particular $2h_8=52=5\cdot8+12$.
 \end{proof}
 
 \subsection{Equality and the alternating gaps}
 
 \begin{corollary}[Rigidity at a fixed target]\label{rank_rigidity}
-Put $s=5n+12-2h_n$. The changes $\Delta_0,\ldots,\Delta_{n-1}$ split
-into at most $1+s$ consecutive groups. In each group all but
-at most twelve terms form a single block $(2,3)^k$, possibly
-empty. In particular
+Let $s=5n+12-2h_n$ be the deficit. The changes
+$\Delta_0,\ldots,\Delta_{n-1}$ split into at most $1+s$ consecutive
+groups. Each group contains a single block $(2,3)^k$, possibly empty,
+with at most twelve terms outside the block. In particular
 \[
  1+n+\log_2 y\le (1+\log_2 y)32^{1+s},\qquad
  s\ge\log_{32}\frac{1+n+\log_2 y}{1+\log_2 y}-1,
@@ -404,35 +429,37 @@ $y\equiv1969\pmod{3^9}$ in $U$.
 
 \begin{proof}
 Call an edge tight when \eqref{rank_potential} is an equality.
-Writing the two states of an edge in order, the tight edges in
-\eqref{rank_states} are
+We denote each edge by its initial and final states, in that order.
+The tight edges in \eqref{rank_states} are
 \[
  \mathtt{XC},\quad\mathtt{YX},\quad\mathtt{BC},\quad\mathtt{CB},\quad
  \mathtt{CD},\quad\mathtt{DE},\quad\mathtt{EG},\quad\mathtt{FB},\quad
  \mathtt{FD},\quad\mathtt{GJ},\quad\mathtt{HC},\quad\mathtt{JL},\quad
  \mathtt{LF},\quad\mathtt{LM}.
 \]
-Here $\mathtt{YX}$ is tight only at $\Delta=3$.
+The edge $\mathtt{YX}$ is tight only at $\Delta=3$.
 After $\mathtt{LF}$ the pair $(4,15)$ is still available by
 \eqref{rank_transfer} at $(\Delta,t')=(2,2)$. Along $\mathtt{FD}$
-it gives $(6,19)$, so $\mathtt{DE}$ would give $(7,-17)$.
-Along $\mathtt{FB}$ and then $\mathtt{BC}$ it gives $(4,5)$
-and $(5,3)$. The latter blocks both tight exits of $\mathtt C$,
-giving $(4,-1)$ on $\mathtt{CB}$ and $(6,-5)$ on $\mathtt{CD}$.
-In each case the negative offset passes the unit test. Thus
-$\mathtt{LF}$ and all tight steps immediately following it take
-at most three edges in total.
+this pair gives $(6,19)$, so $\mathtt{DE}$ would give $(7,-17)$.
+Along $\mathtt{FB}$ and then $\mathtt{BC}$ the successive pairs
+are $(4,5)$ and $(5,3)$. The pair at this last stage blocks both
+tight exits from $\mathtt C$, giving $(4,-1)$ on $\mathtt{CB}$
+and $(6,-5)$ on $\mathtt{CD}$. In each case the negative offset
+passes the unit test. Thus a run of tight edges beginning with
+$\mathtt{LF}$ has length at most three.
 
-Remove this terminal segment if present. In the remaining run
-of tight edges the only cycle is
-$\mathtt C\to\mathtt B\to\mathtt C$. The list shows at most two
-edges before the first $\mathtt C$ and at most six after the last.
-A run avoiding $\mathtt C$ has at most six edges. Start a group
-with the first step, and a new group at every strict step of
-\eqref{rank_potential}. The losses are integral, with sum at most
-$s$ by the telescoping argument for \eqref{rank_sum}. This gives
-at most $1+s$ groups and at most $1+2+6+3=12$ steps in each
-outside the repeated cycle.
+After we remove this terminal segment, if present, the only cycle in
+the remaining run of tight edges is $\mathtt C\to\mathtt B\to\mathtt C$.
+The list allows at most two edges before the first $\mathtt C$ and at
+most six after the last. A run avoiding $\mathtt C$ has at most six
+edges.
+
+We begin a group with the first step and a new group whenever
+\eqref{rank_potential} is strict. The difference between the right
+and left sides at each such step is a positive integer. These
+differences sum to at most $s$ by the telescoping argument for
+\eqref{rank_sum}. Thus there are at most $1+s$ groups, each with
+at most $1+2+6+3=12$ steps outside the repeated cycle.
 
 On this cycle the changes are $2,3$ and both steps are direct.
 Thus $9z_{i+2}=32z_i-11$. For $k$ repeats beginning at depth $i$,
@@ -446,15 +473,19 @@ and \cref{rank_duration},
  0<23z_i-11<2^{11+i}y .
 \]
 If the group starts at depth $j$, then $i\le j+12$. Since
-$\log_2 9>3$, this gives $2k<16(1+j+\log_2 y)$, also true for
-an empty block. Advancing by at most $12+2k$ steps multiplies
-$1+j+\log_2 y$ by at most $32$. Iterating proves the inequality.
+$\log_2 9>3$, the divisibility and the preceding upper bound give
+\[
+ 2k<16(1+j+\log_2 y).
+\]
+This also holds for an empty block. Advancing by at most $12+2k$
+steps multiplies $1+j+\log_2 y$ by at most $32$. Iterating over
+the groups proves the stated bound on the deficit.
 
-Equality in the duration bound requires $\Delta_0=4$, initial state
-$\mathtt X$, all subsequent edges tight and $\Phi_n=0$. Only
-$\mathtt M$ can end such a path, since the edge into $\mathtt N$
-is strict. The restriction on $\mathtt{LF}$ therefore forces
-the state sequence
+Equality in the duration bound requires $\Delta_0=4$ and initial
+state $\mathtt X$. Every subsequent edge must be tight and
+$\Phi_n=0$. The only possible final state is $\mathtt M$, since
+the edge into $\mathtt N$ is strict. The restriction on
+$\mathtt{LF}$ therefore forces the state sequence
 \[
               \mathtt X\,\mathtt C\,(\mathtt B\,\mathtt C)^k\,
               \mathtt D\,\mathtt E\,\mathtt G\,\mathtt J\,
@@ -468,8 +499,9 @@ and their order are unchanged.
 \end{proof}
 
 The two-step inverse map $z\mapsto(32z-11)/9$ fixes $11/23$.
-The intermediate site is $7/23$. These rational points explain
-why no smaller slope works uniformly over integer targets.
+The intermediate site is $7/23$. This rational cycle shows why
+the slope in the duration bound is sharp uniformly over integer
+targets.
 
 \begin{proposition}[The sharp slope]\label{rank_cycle}
 If $y\in U$ and $23y\equiv7\pmod{3^{n+1}}$, the optimal unit
@@ -479,8 +511,9 @@ $Q_n$ among all odd sources.
 \end{proposition}
 
 \begin{proof}
-Work first at target $7/23$. On numerators over $23$ a forward
-odd return takes the odd part of $3b+23$. The cycle is
+We first consider the target $7/23$. With denominator $23$, a forward
+odd return replaces the numerator by the odd part of $3b+23$. The
+numerators form the cycle
 \[
                 7\xrightarrow{2}11\xrightarrow{3}7 ,
 \]
@@ -488,51 +521,51 @@ since $3\cdot7+23=4\cdot11$ and $3\cdot11+23=8\cdot7$.
 Its shortcut word from $7/23$ is $10100$, with numerator $7$
 and denominator $2^5-3^2=23$ in \cref{lem_cycles_cycle_equation}.
 
-A proposed inverse gap $g$ at $b/23$ gives numerator
-$(2^gb-23)/3$. Start by imposing integrality and the unit tests
-on the numerators, allowing either sign. With these tests positivity
-follows starting at either cycle point. None of $1,3,9$ can reach
-the cycle, since the forward map preserves nonzero squares modulo
-$23$. Indeed
-$2\equiv5^2$ and $3\equiv7^2$, whereas $7^{11}\equiv-1\pmod{23}$.
-Also $5$ and $19$ form their own cycle. Thus any positive numerator
-feeding the cycle is $7$, $11$ or greater than $11$.
-The first negative numerator in inverse order could only come by
-gap one from $7$ or $11$, giving $-3$ or $-1/3$. The former fails
-the unit test and the latter fails integrality.
+An inverse gap $g$ at $b/23$ gives the numerator $(2^gb-23)/3$.
+We require the numerators to be integral and to pass the unit tests,
+initially allowing either sign. These conditions force positivity
+when we start at either point of the cycle. None of $1,3,9$ can
+reach the cycle, since the forward map preserves nonzero squares
+modulo $23$. Indeed, $2\equiv5^2$ and $3\equiv7^2$, whereas
+$7^{11}\equiv-1\pmod{23}$. Also $5$ and $19$ form their own cycle.
+Thus any positive numerator feeding the cycle is $7$, $11$ or
+greater than $11$. The first negative numerator in inverse order
+could only arise from a gap of one at $7$ or $11$. The resulting
+values are $-3$, which fails the unit test, and $-1/3$, which
+fails integrality.
 
-At target $7/23$ and even $n\ge2$ we can omit the unit test at the
-very last inverse step. The numerator at depth $n-1$ cannot be $7$, since
-it would have to return to $7$ in an odd number of steps.
+At target $7/23$ and even $n\ge2$ we can omit the unit test at
+the last inverse step. The numerator at depth $n-1$ cannot be $7$,
+since it would have to return to $7$ in an odd number of steps.
 This rules out the sole additional possibility $-3$.
 
-On the positive paths the product has factors $1+23/(3b)$.
-Every departure off the cycle contributes less than either cycle
-factor. Replacing the path before its first cycle visit by the
-same number of cycle steps ending there strictly improves every
-replaced factor. The path staying on the cycle therefore wins.
+On positive paths the product has factors $1+23/(3b)$. Each factor
+off the cycle is smaller than either cycle factor. Replacing the
+segment before the first visit to the cycle by the same number of
+cycle steps ending at that point strictly increases every replaced
+factor. Thus the path that stays on the cycle maximizes the product.
 
 For each gap list the inverse tests at $y$ and at $7/23$ agree.
-Indeed each inverse step preserves congruence with one fewer
-power of three, leaving a test modulo three even at depth $n$.
-All integral paths in the comparison have the required sign by
-the preceding argument. At either target $u$ the product is
-$u/(u-Y_n)$ by \eqref{rank_offset}, increasing in the same offset
-$Y_n$. Thus the optimal list transfers to $y$. Reading the cycle
-backwards from $7$ gives the stated gaps and duration.
+Each inverse step reduces the exponent in the modulus by one, so
+the sites remain congruent modulo three even at depth $n$.
+The preceding argument gives positivity for all integral paths in
+the comparison. At either target $u$ the product is $u/(u-Y_n)$
+by \eqref{rank_offset}. It increases with the offset $Y_n$, which
+depends only on the gap list. Thus the same list is optimal at $y$.
+Reading the cycle backward from $7$ gives the stated gaps and duration.
 \end{proof}
 
 For every $n$ the congruence admits positive odd integer targets.
-For instance at $n=2$ it includes $y=5$, and the path in
-\cref{ll_example_five} is optimal among all odd sources. The
-slope $5/2$ in the bound on $h_n$ therefore cannot decrease
-even if the additive constant is allowed to increase.
+For instance, at $n=2$ it includes $y=5$, and the path in
+\cref{ll_example_five} is optimal among all odd sources. Thus no
+increase in the additive constant can compensate for reducing the
+slope $5/2$ in the bound on $h_n$.
 
 \subsection{Every equality case}
 
 In an equality path the alternating pair in \cref{rank_rigidity}
-can occur any number of times. For each such number there is exactly one
-target class, and the classes for different numbers are disjoint.
+can occur any number of times. Each repetition count determines a
+unique target class, and distinct counts give disjoint classes.
 
 \begin{theorem}[Equality at every admissible depth]\label{rank_equality}
 For a unit target $y$, equality $2h_n=5n+12$ holds if and only if
@@ -542,90 +575,97 @@ $n=8+2k$ for an integer $k\ge0$ and
 \end{equation}
 In particular a fixed $y$ can attain equality at most once.
 
-At every target satisfying \eqref{rank_equality_class}, if we
-now admit all odd sources, the optimal list is obtained by
-changing just the last gap from four to two.
+At every target satisfying \eqref{rank_equality_class}, the optimal
+list among all odd sources differs from the optimal unit list only
+in the last gap, which changes from four to two.
 \end{theorem}
 
 \begin{proof}
-The possible list of inverse gaps is fixed by \cref{rank_rigidity}.
-Put
+The only possible list of inverse gaps is the one in
+\cref{rank_rigidity}. Let
 \[
  a=2+2k,\qquad H=8+5k,\qquad
  y_*=\frac{67}{736}.
 \]
-The first $a$ gaps on this list are $4,4,(2,3)^k$, of sum $H$.
-The last six are $4,2,4,2,2,4$. We compare the first $a$ steps
-at $y$ with the same steps at $y_*$. At this rational target the
-first two steps give $7/46$, then $11/23$. Each pair $2,3$
-returns to $11/23$.
+The first $a$ gaps are $4,4,(2,3)^k$ and sum to $H$. The last six
+are $4,2,4,2,2,4$. We compare the first $a$ steps at $y$ with the
+same steps at $y_*$. At this rational target the first two steps
+give $7/46$ and then $11/23$. Each pair $2,3$ returns to $11/23$.
 
 \smallskip
 \noindent\emph{The forced class.}
-By the proof of \cref{rank_rigidity} the source of an equality
-path is $1$ modulo three. Starting with this residue
-and applying the last six gaps in forward order gives the residue
-$u=1330$ modulo $3^7$ at depth $a$ in inverse order. Explicitly,
-from $w=1$ successively replace $w$ by $(3w+1)2^{-g}$ modulo $3^7$
-for $g=4,2,2,4,2,4$. The six steps multiply the initial ambiguity
-by $3^6$ times a unit modulo $3^7$. In particular,
+By the proof of \cref{rank_rigidity}, the source of an equality
+path is $1$ modulo three. Applying the last six gaps in forward
+order to this residue gives $u=1330$ modulo $3^7$ at inverse
+depth $a$. Starting with $w=1$, we replace $w$ by $(3w+1)2^{-g}$
+modulo $3^7$ for $g=4,2,2,4,2,4$ in succession. The six steps
+multiply the difference between any two representatives of the
+initial residue by $3^6$ times a unit modulo $3^7$. In particular,
 $23u-11\equiv-39\pmod{3^7}$.
+
 The first $a$ inverse steps send $y$ to
-$11/23+2^H(y-y_*)/3^a$. The required class is therefore
+\[
+ 11/23+2^H(y-y_*)/3^a.
+\]
+Comparing the two expressions for this site gives the required
+congruence
 \[
                23\cdot 2^H(y-y_*)\equiv-39\cdot 3^a
                                   \pmod{3^{a+7}},
 \]
-which is \eqref{rank_equality_class}. Conversely this class makes
-the entire list admissible with a unit source, by
+which is \eqref{rank_equality_class}. Conversely, for targets in
+this class the entire list is admissible with a unit source by
 \eqref{rank_offset}. The duration is $H+18$. Changing the last
-gap to two still gives an odd source. Indeed the site just
-before this gap is $(3\cdot 1+1)2^{-4}\equiv7$ modulo nine.
-Thus gap two gives a multiple of three. We prove optimality for
-both lists at once.
+gap to two still gives an odd source. The site just before this
+gap is $(3\cdot 1+1)2^{-4}\equiv7$ modulo nine, so gap two gives
+a multiple of three. We prove optimality for unit sources and for
+all odd sources together.
 
 \smallskip
 \noindent\emph{Reducing the initial segment to a cycle.}
-Take any competing odd source whose first $a$ inverse gaps
-$g_1,\ldots,g_a$ have sum $H+c$. Apply these gaps to $y_*$.
-The integrality and unit tests at three still hold, since
-$y-y_*$ is divisible by $3^{a+1}$ and each inverse step loses
-one power of three.
-The first gap must be even. Gap two gives $-39/184$, a nonunit.
-Gap four gives $7/46$, where the next gap must again be even
-and two again gives a nonunit, $-3/23$.
+Consider a competing odd source whose first $a$ inverse gaps
+$g_1,\ldots,g_a$ sum to $H+c$. When applied to $y_*$, these gaps
+still pass the integrality and unit tests at three, since $y-y_*$
+is divisible by $3^{a+1}$ and each inverse step loses one power of
+three. The first gap must be even. Gap two gives $-39/184$, a
+nonunit. Gap four gives $7/46$, where the next gap must again be
+even and gap two gives the nonunit $-3/23$.
 
-Now start instead at $11/23$. The following inverse lists give the
-same endpoint as the competing segment started at $y_*$.
+Starting at $11/23$, the inverse list in each case below reaches
+the same endpoint as the competing segment starting at $y_*$.
 \[
 \begin{array}{c|l}
  g_1=4    & 2,3,2,g_2-1,g_3,\ldots,g_a\\
  g_1\ge6  & 2,5,g_1-5,g_2,\ldots,g_a
 \end{array}
 \]
-The first row reaches $7/23$ in three steps. Subtracting one
-from the next gap compensates for the change from $7/46$.
-The second reaches $67/23$ in two steps, and subtracting five
-compensates for the change from $67/736$. The new lists have
-positive gaps and satisfy the tests at three. Their length is
-$a+2$ and their duration is $H+c+2=5(a+2)/2+c$.
+The first list reaches $7/23$ in three steps. Subtracting one
+from the next gap compensates for the change from $7/46$. The
+second list reaches $67/23$ in two steps, and subtracting five
+from the next gap compensates for the change from $67/736$.
+Both lists have positive gaps and satisfy the tests at three.
+Each has length $a+2$ and duration
+\[
+ H+c+2=5(a+2)/2+c.
+\]
 
-Write $G(b)$ for the odd part of $3b+23$, assigning a step the
-cost $\nu_2(3b+23)$. From an odd numerator $w$ over $23$ the
-next inverse step gives numerator $(2^g w-23)/3$, again an odd
-integer by integrality at three. By the sign argument in the
-proof of \cref{rank_cycle}, these numerators are positive units.
-Thus the endpoint is $b/23$ with $G^{a+2}b=11$.
+Write $G(b)$ for the odd part of $3b+23$. The cost of this step is
+$\nu_2(3b+23)$. From an odd numerator $w$ over $23$, an inverse step
+gives the numerator $(2^g w-23)/3$, again an odd integer by
+integrality at three. By the sign argument in the proof of
+\cref{rank_cycle}, these numerators are positive units. Thus the
+endpoint is $b/23$ with $G^{a+2}b=11$.
 
-Since $11$ returns to itself with period two at cost five,
-the first hit of $11$ is at some even time $j$, possibly zero.
-The cost to this first hit is $5j/2+c$, so $c$ is determined by $b$.
-Moreover
+Since $11$ returns to itself with period two at cost five, the
+first visit to $11$ occurs at an even time $j$, possibly zero.
+Subtracting the cost of the subsequent periods leaves $5j/2+c$
+as the cost up to the first visit. Thus $c$ is determined by $b$.
+We also have
 \[
                          b\ge11\cdot 2^c .
 \]
-Indeed, as in \cref{rank_cycle}, among paths of $j$ steps ending
-at $11$ the path on the cycle maximizes the product
+As in \cref{rank_cycle}, we compare paths of $j$ steps ending at
+$11$. Among these paths the one on the cycle maximizes the product
 \[
  \prod_{i=0}^{j-1}\left(1+\frac{23}{3G^i b}\right)
       =\frac{11\cdot2^{5j/2+c}}{3^jb}.
@@ -634,64 +674,78 @@ The value on the cycle is $2^{5j/2}/3^j$.
 
 \smallskip
 \noindent\emph{The last six gaps.}
-At the actual target $y$ the competitor has reached a site
-congruent to
+At the integer target $y$ the competitor's initial segment ends at
+a site congruent to
 \[
        v=\frac{b-39\cdot 2^c}{23}\pmod{3^7} .
 \]
-This follows by adding $2^{H+c}(y-y_*)/3^a$ to $b/23$.
-If $Y$ is the offset of its last six gaps, the offset $Y_n$
-of the entire list satisfies
+To obtain this residue, add $2^{H+c}(y-y_*)/3^a$ to $b/23$.
+If $Y$ is the offset of the competitor's last six gaps, the offset
+$Y_n$ of the entire list satisfies
 \[
           \frac{23\cdot2^H}{3^a}(y_*-Y_n)=2^{-c}(b-23Y),
 \]
 by splitting the sum in \eqref{rank_offset} after $a$ terms.
-We want the right hand side as small as possible. For the proposed
-unit list $b=11$, $c=0$ and $Y=34243/262144$, giving a
-value $8-1157/262144$. Shortening its last gap to two increases $Y$
-by $729/262144$, so this candidate for the unrestricted problem
-also gives a value below eight. As $Y\le (3/2)^6-1=665/64$,
-any list giving a value below eight must satisfy
+Maximizing the offset is equivalent to minimizing the right-hand
+side. For the proposed unit list we have $b=11$, $c=0$ and
+$Y=34243/262144$, so the right-hand side is $8-1157/262144$.
+Shortening the last gap to two increases $Y$ by $729/262144$.
+Thus the proposed unrestricted list also gives a value below eight.
+Since $Y\le (3/2)^6-1=665/64$, any list giving a value below eight
+must satisfy
 \[
               b<23\cdot\frac{665}{64}+8\cdot2^c
                 \le23\cdot\frac{665}{64}+\frac{8b}{11}.
 \]
 Thus $b<877$, independently of $k$.
 
-For $i\ge1$ let $L_i(v)$ be the greatest offset at a unit $v$
-modulo $3^{i+1}$ for $i$ inverse gaps from any odd source.
-Set $L_0(v)=0$ for every residue modulo three, including zero.
-By \eqref{rank_offset},
+For $i\ge1$ let $L_i(v)$ be the greatest offset for a unit target
+$v$ modulo $3^{i+1}$, over all lists of $i$ inverse gaps with an
+odd source. Set $L_0(v)=0$ for every residue modulo three, including
+zero. By \eqref{rank_offset},
 \[
  L_i(v)=\max_{g\ge1}\frac{1+3L_{i-1}(w)}{2^g},
  \qquad w=\frac{2^gv-1}{3},
 \]
 where $w$ must be integral and, for $i>1$, prime to three.
-Reduce $w$ modulo $3^i$. For the unit variant $L_i^*(v)$ keep
-the latter test also at $i=1$. Stop increasing $g$ once
-$2^{-g}(1+3((3/2)^{i-1}-1))$ is at most the best value found.
-This gives
+We reduce $w$ modulo $3^i$. For the unit variant $L_i^*(v)$ we
+require the predecessor to be prime to three also at $i=1$.
+The search over $g$ stops when the upper bound
+\[
+ 2^{-g}(1+3((3/2)^{i-1}-1))
+\]
+is at most the best value found. This gives
 \[
    L_6^*(1330)=\frac{34243}{262144},\qquad
    L_6(1330)=\frac{34972}{262144}.
 \]
 
-To enumerate the rows, drop the restriction $j\le a+2$. An even
-first hit gives $11\equiv3^j b\,2^{-5j/2-c}\equiv b\,2^{-c}\pmod{23}$
+To enumerate the possible numerators, we drop the restriction
+$j\le a+2$. A first visit at an even time gives
+\[
+ 11\equiv3^j b\,2^{-5j/2-c}\equiv b\,2^{-c}\pmod{23},
+\]
 since $3^2\equiv2^5\pmod{23}$. As in the proof of \cref{rank_cycle},
 $2$ is a square and $11$ a nonresidue modulo $23$. Thus $b$ is
-also a nonresidue, leaving $38$ odd units below $239$. For $239\le b<877$
-the bounds $11\cdot2^c\le b<15295/64+8\cdot2^c$ give $-8\le c\le6$.
-Together with $b\equiv11\cdot2^c\pmod{23}$ they leave just
-$241,245,251,295,337,421,467,727$.
+also a nonresidue, leaving $38$ odd units below $239$. For
+$239\le b<877$ the bounds
+\[
+ 11\cdot2^c\le b<15295/64+8\cdot2^c
+\]
+give $-8\le c\le6$. Imposing the congruence $b\equiv11\cdot2^c\pmod{23}$
+leaves eight possible numerators,
+\[
+ 241,245,251,295,337,421,467,727.
+\]
 
-For these $46$ candidates iterate $G$ until repetition or the
-first hit of $11$. Keep even hits, compute $c$ from the cost
-and check the bounds on $b$. As a check, iterating from all
-$292$ odd units $b<877$ takes at most $61$ steps per start.
-There are $172$ repetitions without a hit, $60$ hits at an odd
-time and $60$ hits at an even time. Only the following seventeen
-rows enter the comparison, with $d=\lceil16 L_6(v)\rceil$.
+For each of these $46$ candidates we iterate $G$ until a value
+repeats or we first reach $11$. We retain first visits at even
+times, compute $c$ from the cost and check the bounds on $b$.
+As a check, iterating from all $292$ odd units $b<877$ takes at
+most $61$ steps per starting value. There are $172$ repetitions
+without a visit, $60$ first visits at odd times and $60$ at even
+times. The comparison reduces to the following seventeen rows,
+where $d=\lceil16 L_6(v)\rceil$.
 \[
 \begin{array}{rrrr@{\qquad\qquad}rrrr}
  b & c & v & d & b & c & v & d\\ \hline
@@ -707,12 +761,15 @@ rows enter the comparison, with $d=\lceil16 L_6(v)\rceil$.
 \end{array}
 \]
 Every row except $b=11$ satisfies $b-23d/16\ge 8\cdot2^c$.
-The closest of these rows is $b=67$. At $v=947$ the gaps
-$1,2,2,3,2,2$ attain $L_6(947)=5735/4096$, giving
-$2^{-c}(b-23L_6(v))=142527/16384>8$.
-In the remaining row $b=11$ the two proposed lists attain
-the respective maxima $L_6^*(1330)$ and $L_6(1330)$.
-This proves both claims by \cref{rank_ordering}. Finally
+Thus none of these other rows can give a value below eight.
+The closest case is $b=67$. At $v=947$ the gaps $1,2,2,3,2,2$
+attain $L_6(947)=5735/4096$, giving
+\[
+ 2^{-c}(b-23L_6(v))=142527/16384>8.
+\]
+In the remaining row $b=11$ the two proposed lists attain the
+respective maxima $L_6^*(1330)$ and $L_6(1330)$. This proves both
+optimality claims by \cref{rank_ordering}. Finally,
 \eqref{rank_equality_class} forces $\nu_3(736y-67)=2k+3$,
 which determines $k$.
 \end{proof}
@@ -729,8 +786,8 @@ For $y\in U$ and $n\ge0$,
        \ge \frac{3^n}{y\,2^{\lfloor(5n+17)/2\rfloor}} .
 \]
 Equality holds exactly when $h_{n+1}=\lfloor(5n+17)/2\rfloor$.
-For odd $n$ these are precisely the targets and depths of
-\cref{rank_equality} with $n+1$ in place of $n$. The exponential
+For odd $n$ the equality cases are precisely the targets and depths
+in \cref{rank_equality} with $n+1$ in place of $n$. The exponential
 base $3/2^{5/2}$ is best possible for $y(a_n-a_{n+1})$ uniformly
 over $y$.
 \end{corollary}
@@ -741,16 +798,16 @@ By \cref{rank_ordering} the difference
  y(a_n-a_{n+1})=3^n\left(\frac{z_n}{2^{h_n}}
                   -\frac{3z_{n+1}}{2^{h_{n+1}}}\right)
 \]
-is positive. The parentheses are at least
-$2^{-\max(h_n,h_{n+1})}$, even if the duration falls. By
-\cref{rank_duration}, $h_n$ is strictly smaller than
-$\lfloor(5n+17)/2\rfloor$ and $h_{n+1}$ is at most this large.
-If $h_{n+1}$ attains this upper bound, the step is direct by
-\eqref{rank_direct} and the parentheses equal $2^{-h_{n+1}}$.
-Thus we have the stated criterion. Equality also occurs at even
-$n$, for instance at $y=1969$, $n=4$, since \eqref{rank_1969}
-gives $h_5=18=\lfloor37/2\rfloor$. Equality at arbitrarily
-large odd $n$ excludes a larger base.
+is positive. Writing the two fractions over a common denominator
+shows that their difference is at least $2^{-\max(h_n,h_{n+1})}$,
+even if the duration decreases. By \cref{rank_duration}, $h_n$ is strictly
+less than $\lfloor(5n+17)/2\rfloor$ and $h_{n+1}$ is at most this
+large. Thus equality requires $h_{n+1}$ to attain this upper bound.
+In that case the step is direct by \eqref{rank_direct} and the
+difference in parentheses equals $2^{-h_{n+1}}$, giving equality.
+Equality also occurs for even $n$, for instance at $y=1969$, $n=4$,
+since \eqref{rank_1969} gives $h_5=18=\lfloor37/2\rfloor$. Equality
+at arbitrarily large odd $n$ excludes a larger base.
 \end{proof}
 
 \subsection{Durations at every rank}
@@ -767,11 +824,13 @@ The duration $h$ at this rank satisfies
 \[
              2h\le5n+4K+4,\qquad K=(p+1)m-t .
 \]
-If $\ell\ge1$ and all classes in $A$ are units, one may take
-$K=(p+1)m-t-\lfloor t/2\rfloor$.
+If $\ell\ge1$ and all classes in $A$ are units, we may take
+\[
+ K=(p+1)m-t-\lfloor t/2\rfloor.
+\]
 
-Equality holds exactly under the following three conditions,
-using the corresponding value of $K$.
+For either choice of $K$, equality holds if and only if all three
+of the following conditions hold.
 \begin{enumerate}
 \item $n=8+2k$ for some integer $k\ge0$.
 \item The congruence \eqref{rank_equality_class} holds modulo
@@ -784,45 +843,53 @@ gap $2s$ in slot $s$. Select those with
 \]
 The $j$th selected slot is $K-pm$.
 \end{enumerate}
-Here the first two conditions imply $v\equiv1\pmod3$, so the
-division by three in the last condition is exact on clearing
-powers of two. One may first subtract modulo $3m$ and then
-divide by three. For the unit bound with $t$ odd, equality
-forces both slots $m-1,m$ to be units and hence requires
-\eqref{rank_equality_class} modulo $3^{n+1}$.
+The first two conditions imply $v\equiv1\pmod3$, so the division
+by three in the last condition is exact after clearing powers of
+two. One may first subtract modulo $3m$ and then divide by three.
+For the unit bound with $t$ odd, equality requires both slots
+$m-1,m$ to be units and thus forces \eqref{rank_equality_class}
+modulo $3^{n+1}$.
 
-At each such depth, for every $1\le c\le m$ one can choose
-a target and $A$ giving equality simultaneously at all ranks.
-For the unit bound this holds for $\ell\ge1$ and $1\le c\le2m/3$.
-For each fixed $A,r$ the coefficient of $n$ is best possible
-uniformly over targets.
+At each such depth and for every $1\le c\le m$, one can choose a
+target and $A$ giving equality simultaneously at all ranks. For the
+unit bound the same conclusion holds for $\ell\ge1$ and
+$1\le c\le2m/3$. For each fixed $A,r$ the coefficient of $n$ is
+best possible uniformly over targets.
 \end{theorem}
 
 \begin{proof}
-One period of direct predecessors determines the bound up to
-two steps. When the previous optimum has long duration, its
-competitors give the remaining saving.
+Counting direct predecessors in one period gives the bound to
+within two steps. When the previous optimal duration is large,
+we gain the remaining two steps by counting through the penultimate
+slot or by using a competing path.
+
 Write $v=z_{n-1}$ and $H=h_{n-1}$ as in \cref{rank_ordering}.
-Number the direct predecessors in \eqref{rank_direct} from one
+We number the direct predecessors in \eqref{rank_direct} from one
 in increasing order of $g$. Slot $s$ has gap $2s$ or $2s-1$.
 The selected slots repeat with period $m$, with $c$ in each period.
 
 \smallskip
 \noindent\emph{Counting from the end of a period.}
-Write $\sigma_1<\cdots<\sigma_c$ for the selected slots in the
-first period. There are $t$ selected slots after $\sigma_j$, so
+Let $\sigma_1<\cdots<\sigma_c$ be the selected slots in the first
+period. There are $t$ selected slots after $\sigma_j$, so
 $\sigma_j\le m-t$. Since $x_{g+2}=4x_g+1$, every three consecutive
 slots contain one nonunit. For unit classes this gives
-$\sigma_{i+2}\ge\sigma_i+3$ whenever $i+2\le c$. It follows that
-$\sigma_c-\sigma_j\ge t+\lfloor t/2\rfloor$, giving the improved
-$K$. In both cases at least $r$ direct entries have been selected
-by slot $K$. Earlier sources can only lower the duration at rank
-$r$, so $h\le H+2K$.
+$\sigma_{i+2}\ge\sigma_i+3$ whenever $i+2\le c$. Counting the
+remaining selected slots in pairs gives
+\[
+ \sigma_c-\sigma_j\ge t+\lfloor t/2\rfloor,
+\]
+which yields the improved value of $K$. In both cases at least $r$
+direct entries have been selected by slot $K$. Earlier sources can
+only lower the duration at rank $r$, so $h\le H+2K$.
 
-Put $e=2H-5(n-1)$. For $e\le9$ this proves the bound, since
-$2h\le5n+4K+e-5$. For $e\ge10$ we have $n\ge2$, and
-\eqref{rank_sum} gives $e\le12$ and $\Phi_{n-1}\le2$.
-We show that one fewer slot suffices in this case.
+Let $e=2H-5(n-1)$. For $e\le9$ the estimate suffices, since
+\[
+ 2h\le5n+4K+e-5.
+\]
+For $e\ge10$ we have $n\ge2$, and \eqref{rank_sum} gives $e\le12$
+and $\Phi_{n-1}\le2$. In this case we show that one fewer slot
+suffices.
 
 \smallskip
 \noindent\emph{The last slot.}
@@ -837,48 +904,50 @@ Suppose slot $m$ is selected. The state supplies a competitor
              w=(v+2^d-1)2^{-b},\qquad b>d,
              \qquad H_{n-1}(w)=H-b .
 \]
-Indeed use $(3,3)$ with $d=2$ in $\mathtt G,\mathtt M$ and
-$(6,15)$ with $d=4$ in $\mathtt J,\mathtt N$. Prepend gap $b-d$
-to this competitor. The result
+The pair $(3,3)$ gives such a competitor with $d=2$ in
+$\mathtt G,\mathtt M$, and $(6,15)$ gives one with $d=4$ in
+$\mathtt J,\mathtt N$. Prepending gap $b-d$ to the competing path
+gives the source
 \[
              x=\frac{2^{b-d}w-1}{3}=\frac{v-1}{3\cdot2^d}
 \]
-has a positive odd numerator over three. This numerator
-$(v-1)/2^d$ is divisible by three, so $x$ is an odd integer.
-Its duration is $H-d$. As $4^m\equiv1\pmod{3m}$,
+with positive odd numerator $(v-1)/2^d$ over three. This numerator
+is divisible by three, so $x$ is an odd integer. Its duration is
+$H-d$. Since $4^m\equiv1\pmod{3m}$,
 \[
  x2^{-(H-d)}=\frac{v-1}{3\cdot2^H}
       \equiv\frac{v-2^{-2m}}{3\cdot2^H}\pmod m .
 \]
-This is the class of slot $m$, so the new source is selected.
-It precedes the entire direct list. At least $r-1$ selected
-direct entries occur strictly before slot $K$. Together with
-this earlier source they give $h\le H+2K-2$, even for $r=1$.
-We obtain $2h\le5n+4K+e-9$, as required.
+The new source belongs to the class of slot $m$, so it is selected
+and precedes the entire direct list. At least $r-1$ selected direct
+entries occur strictly before slot $K$. Together with the earlier
+source they give $h\le H+2K-2$, even for $r=1$. We conclude that
+\[
+ 2h\le5n+4K+e-9.
+\]
 
 \smallskip
 \noindent\emph{Necessity of the target class.}
-The two bounds just proved force $e=9$ for equality, hence
-$\Phi_{n-1}\le3$. Of the six possible states, $\mathtt G,\mathtt J,
-\mathtt M,\mathtt N$ still give the one-slot saving just proved.
-The same holds for $\mathtt D$, since $v\equiv1\pmod3$ in
-that state and the pair $(3,3)$ is present. Only $\mathtt L$
-remains.
+The two bounds force $e=9$ for equality, hence $\Phi_{n-1}\le3$.
+Of the six possible states, $\mathtt G,\mathtt J,\mathtt M,\mathtt N$
+still allow us to reduce the slot count by one. The same argument
+applies to $\mathtt D$, since $v\equiv1\pmod3$ in that state and
+the pair $(3,3)$ is present. Only $\mathtt L$ remains.
 
-Now $\Phi_{n-1}=3$. Since $e+\Phi_{n-1}=12$, all the steps are tight
-and we must start at $\mathtt X$ after gap four. The argument
-of \cref{rank_rigidity} gives the state list there ending one
-step earlier, at $\mathtt L$. Indeed no tight continuation after
+Now $\Phi_{n-1}=3$. Since $e+\Phi_{n-1}=12$, all the steps are
+tight and we must start at $\mathtt X$ after gap four. The state
+sequence in the proof of \cref{rank_rigidity} must end one step
+earlier, at $\mathtt L$, since no tight continuation after
 $\mathtt{LF}$ can return to $\mathtt L$. The gaps are therefore
 \[
                 4,4,(2,3)^k,4,2,4,2,2 .
 \]
-In particular $n=8+2k$. Put $a=2+2k$ and $y_*=67/736$ as in the
-proof of \cref{rank_equality}. In forward order the last five
-gaps $2,2,4,2,4$ send $v\equiv1\pmod3$ to
-$37/256\equiv601\pmod{3^6}$ at depth $a$ in inverse order.
-Since $23\cdot601-11+39=19\cdot3^6$, comparing with the site
-$11/23+2^{8+5k}(y-y_*)/3^a$ gives
+In particular $n=8+2k$. Let $a=2+2k$ and $y_*=67/736$ as in the
+proof of \cref{rank_equality}. In forward order the last five gaps
+$2,2,4,2,4$ send $v\equiv1\pmod3$ to the residue
+$37/256\equiv601\pmod{3^6}$ at inverse depth $a$. Since
+$23\cdot601-11+39=19\cdot3^6$, comparison with the site
+$11/23+2^{8+5k}(y-y_*)/3^a$ reached in inverse order gives
 \[
  23\cdot2^{8+5k}(y-y_*)\equiv-39\cdot3^a\pmod{3^{a+6}} .
 \]
@@ -886,77 +955,80 @@ This is \eqref{rank_equality_class} modulo $3^n$.
 
 \smallskip
 \noindent\emph{All the ranks in this class.}
-Conversely suppose the first two conditions hold. Choose a positive
+Conversely, suppose the first two conditions hold. Choose a positive
 odd lift satisfying \eqref{rank_equality_class} modulo $3^{n+1}$.
-There $h_n=(5n+12)/2>h_{n-1}$ by \cref{rank_duration,rank_equality}.
-Thus the final gap four is direct by \eqref{rank_direct},
-so $H=(5n+4)/2$. The optimum over all odd sources has duration
-$H+2$ by \cref{rank_equality}. Both optimal lists descend to $y$
-because the admissible unit lists at depth $n-1$ and unrestricted
-lists at depth $n$, with their orders, depend only on $y\bmod3^n$
-by \eqref{rank_offset}. In particular $v\equiv1\pmod3$.
+At this lift $h_n=(5n+12)/2>h_{n-1}$ by
+\cref{rank_duration,rank_equality}. Thus the final gap of four is
+direct by \eqref{rank_direct}, so $H=(5n+4)/2$. The optimum over
+all odd sources has duration $H+2$ by \cref{rank_equality}.
+The same lists are optimal at $y$ for unit sources at depth $n-1$
+and for all odd sources at depth $n$. In both problems the
+admissible lists and their orders depend only on $y\bmod3^n$ by
+\eqref{rank_offset}. In particular $v\equiv1\pmod3$.
 
-Consequently no earlier candidate in \eqref{rank_early} passes
-both checks $S^nx=y$ and $H_n(x)=H-d$, even before we impose a
-residue condition. Every finite rank comes from the direct list,
-with gaps $2s$. The duration at rank $r$ is
+Since the unrestricted optimum is direct, no earlier candidate in
+\eqref{rank_early} passes both checks $S^nx=y$ and $H_n(x)=H-d$,
+even before we impose a residue condition. Every finite rank comes
+from the direct list, with gaps $2s$. The duration at rank $r$ is
 \[
                          h=H+2(pm+\sigma_j).
 \]
 Thus equality holds exactly when $pm+\sigma_j=K$.
 
-At the lift satisfying \eqref{rank_equality_class}, gap two gives
-a multiple of three, so $v\equiv7\pmod9$. This distinguishes the
-lift, since changing $y$ by $3^n d$ changes $v$ by $3\cdot2^H d$
-by \eqref{rank_offset}.
+At the lift satisfying \eqref{rank_equality_class}, gap two gives a
+multiple of three, so $v\equiv7\pmod9$. This residue distinguishes
+the lift, since changing $y$ by $3^n d$ changes $v$ by $3\cdot2^H d$,
+as follows from \eqref{rank_offset}.
 
 For equality in the unit bound, the lower bound on
-$\sigma_c-\sigma_j$ forces $\sigma_c=m$. When $t$ is odd,
-$\sigma_j=m-t-\lfloor t/2\rfloor$ is $m-1$ modulo three.
-Thus both slots $m-1,m$ are units,
-excluding $v\equiv4,1\pmod9$, respectively. This forces
-$v\equiv7\pmod9$. For even $t$ the lift with $v\equiv4\pmod9$
-can also give equality. For instance, with $m=9$ the slots
-$6,7,9$ are all units. Selecting just these gives $t=2$ and
-$K=6$ at rank one.
+$\sigma_c-\sigma_j$ forces $\sigma_c=m$. When $t$ is odd, the
+selected slot $\sigma_j=m-t-\lfloor t/2\rfloor$ is congruent to
+$m-1$ modulo three. Since the unit pattern repeats every three
+slots, both slots $m-1,m$ are units. They exclude
+$v\equiv4,1\pmod9$, respectively, forcing $v\equiv7\pmod9$.
+For even $t$ the lift with $v\equiv4\pmod9$ can also give equality.
+For instance, with $m=9$ the slots $6,7,9$ are all units. Selecting
+just these gives $t=2$ and $K=6$ at rank one.
 
 At $v\equiv7\pmod9$ exactly the slots $1\bmod3$ give nonunits.
-For the first bound take $A$ from the last $c$ slots of the first period,
-and for the second take the last $c$ unit slots.
-In the latter case the period ends in two unit slots, and
-reading backwards skips one nonunit after each pair.
+For the first bound we choose $A$ to consist of the residues in the
+last $c$ slots of the first period. For the second bound we use the
+last $c$ unit slots. In this case the period ends in two unit slots,
+and counting backward skips one nonunit after each pair.
 Both choices give equality at every rank.
 
-Finally take even $n$ and a target from \cref{rank_cycle}.
-The first source among all odds has duration $5n/2$.
-By \cref{rank_ordering} every retained finite rank is also below
-$R$, so its duration is at least this large.
+Finally, for even $n$ and a target from \cref{rank_cycle}, the
+unrestricted source of rank one has duration $5n/2$.
+By \cref{rank_ordering} every retained source of finite rank has
+normalized value below $R$, so its duration is at least this large.
+Hence no smaller coefficient of the depth works uniformly over
+all targets.
 \end{proof}
 
-How much of the target must be known to decide equality?
-The congruence modulo $3^n$ determines the odd lists and their
-order. For a fixed list, increasing $y$ by $3^n d$ increases
-$x2^{-h}$ by $d$ by \eqref{rank_offset}. Hence the filter only
-requires $y\bmod 3^{n+\ell}$. Even across all choices of $A$
-and $r$, a fixed $y$ can give exact equality at most at one
-depth, since the weaker congruence still gives
+The target modulo $3^n$ determines the admissible lists for odd
+sources and their order. For a fixed list, increasing $y$ by $3^n d$
+increases $x2^{-h}$ by $d$ according to \eqref{rank_offset}. Thus
+$y\bmod 3^{n+\ell}$ suffices to determine which lists pass the residue
+test.
+Even if $A$ and $r$ vary, there is at most one depth at which a
+fixed $y$ gives equality, since the weaker congruence still gives
 $\nu_3(736y-67)=2k+3$.
 
 For all odd sources without a residue condition we have $K=r$.
-Here a single residue class of targets modulo $3^n$ gives
-$2h=5n+4r+4$ simultaneously for every rank $r$ at every
-even depth $n\ge8$, and these are all the equality cases.
-At depth eight and target $1969$ the first source is
+A single residue class of targets modulo $3^n$ gives
+$2h=5n+4r+4$ simultaneously for every rank $r$. There is one such
+class at each even depth $n\ge8$, and these are all the equality
+cases. At depth eight and target $1969$ the source of rank one is
 $5034753$ with duration $24$. Keeping both unit classes modulo
 three gives $t=1$ and $K=2$ at rank one. This recovers
 \cref{rank_duration} and the modulus $3^{n+1}$ in \cref{rank_equality}.
 
 An odd source need not have finite rank. In the same example
-$x=10069507$ gives successive forward gaps $1,4,2,4,2,4,4,4$
-and also reaches $1969$ in eight returns. Its duration is $25$
-but $3x=8\cdot3776065+1$. Therefore $x2^{-25}$ lies just above
-the threshold $3776065/(3\cdot2^{22})$ in \cref{rank_ordering}.
-Infinitely many direct sources precede it.
+$x=10069507$ has successive forward gaps $1,4,2,4,2,4,4,4$ and
+also reaches $1969$ in eight returns. Its duration is $25$. Since
+$3x=8\cdot3776065+1$, the normalized value $x2^{-25}$ lies just
+above the threshold $3776065/(3\cdot2^{22})$ in
+\cref{rank_ordering}. Infinitely many direct sources precede it.
 
 The bounds concern paths of a given number of returns, including
 paths that visit the target earlier. We return to the distinction

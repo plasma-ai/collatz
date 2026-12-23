@@ -23,31 +23,30 @@ coalescence, arcsine law, predecessor trees, Subspace Theorem, automatic
 relations}
 
 \begin{abstract}
-The shortcut Collatz map halves even integers and takes odd $x$
-to $(3x+1)/2$. For a uniform start $x$ through $X$ and a fixed
-target $y$ prime to three we give the probability of a first visit
-at time $H$ with error $o((\log X)^{-1/2})$ uniform in $H$.
-A periodic factor multiplies the Gaussian main term. Given one
-central time, $x/X$ has a limit law exactly when the phase
-$H-\log_2(X/y)$ converges modulo $\log_2 3$. The law is singular
-with respect to length and has exact dimension one. A growing
-window gives the uniform law. The logarithmic correction modulo any
-fixed period almost surely determines the entire inverse path.
-Allow coprime nonnegative integer costs for even and odd steps.
-The closed support of a single limit law identifies these costs,
-the phase and the odd part of the target. At a fixed target we
-characterize the moment bounds with weight $2^P g(P)$, $P$ the
-clock period and $g$ positive nonincreasing, that identify countable
-mixtures of clocks and phases against arbitrary competitors.
-Bounds on both mixtures give a different threshold.
-On a common phase scale
-the shortcut profiles are linearly independent. Adjoining
-their translates by four steps enlarges their span by one dimension
-per site on cycles other than $1,2$. We give sharp bounds in
-terms of rational approximation for the rate of convergence of
-first entrance laws. We also count predecessors in prescribed
-classes, derive joint laws for related starts, and give restrictions
-on parity words, individual orbits and finite-state proofs.
+The shortcut Collatz map halves even integers and sends odd $x$ to
+$(3x+1)/2$. For uniform $x\le X$ and fixed $y$ prime to three, put
+$v=\log_2(X/y)$. The first-visit probability at step $H$ is a Gaussian
+term times a periodic profile, with error $o(v^{-1/2})$ uniform in $H$.
+For $H=v/(1-\tfrac12\log_2 3)+O(v^{1/2})$, the law of $x/X$ given a
+first visit at $H$ converges precisely when $H-v$ converges modulo
+$\log_2 3$. Each limit is singular of exact dimension one. A growing
+interval of such times gives the uniform law on $[0,1]$.
+In the limit, the logarithmic correction due to the additions of one,
+reduced modulo any fixed period, almost surely determines the inverse path.
+A clock assigns coprime nonnegative integer costs to even and odd steps.
+The support of a single-phase limit law determines the clock,
+phase and odd part of the target.
+For fixed $y$ we show when a finite $2^P g(P)$ moment suffices to
+recover a countably supported law of clocks and phases from its mixture.
+Here $P$ is the clock period and $g>0$ is nonincreasing. The test
+changes if competitors must have this moment.
+On a common phase scale the
+shortcut profiles are linearly independent. Their four-step translates
+add one dimension per periodic point outside the cycle $1,2$.
+Rational approximation gives the sharp uniform rate in total variation
+for first entrance into initial intervals. We count predecessors in
+prescribed classes, derive joint laws for related starts and constrain
+parity words, individual orbits and finite-state proofs.
 The Collatz conjecture remains open.
 \end{abstract}
 

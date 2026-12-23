@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T17:13:08Z
-updated: 2026-12-04T02:12:50Z
+updated: 2026-12-22T21:21:26Z
 ---
 
 # theory/g1_tower/L765_perron_schedule_seed_transcendence/evidence/verify
@@ -32,7 +32,9 @@ The [whole-conclusion review](report.md), examined on 2026-10-20, concludes
 **proof defective; statement unresolved** for the submitted L765 proof.
 The [separate contract grade](grade.md) is **PASS as an adverse examination**.
 It is not a whole-statement refutation-failed verdict, an acceptance of
-L765, or a tier promotion. L765 remains **open, with no tier**.
+L765, or a tier promotion. That submission left L765 **open, with no tier**.
+The [claim card](../../_index.md) gives the standing of the separate
+Subspace Theorem proof, which this examination does not cover.
 The reviewer and grader were distinct and independent, each using GPT-6 Astra
 in a fresh context, separate from authorship. Project mathematics is
 credited to Plasma AI.

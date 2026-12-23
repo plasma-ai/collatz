@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-12-20T04:42:23Z
+updated: 2026-12-23T07:34:55Z
 ---
 
 # theory/g0_cycles
@@ -84,7 +84,9 @@ updated: 2026-12-20T04:42:23Z
 
 [[theory/g0_cycles/L10344_minimum_support_pair_selector/_index|L10344_minimum_support_pair_selector/]]: A positive unit rational cycle refutes choosing a subunit pair only among rotations with minimum prefix disagreement.
 
-[[theory/g0_cycles/L10345_three_disagreement_pair_selector/_index|L10345_three_disagreement_pair_selector/]]: Open subunit-pair selector on positive primitive words with at most three prefix disagreements.
+[[theory/g0_cycles/L10345_three_disagreement_pair_selector/_index|L10345_three_disagreement_pair_selector/]]: Sharp bounds for the least pair core on positive rational cycles
+above one with at most three or four unequal prefix sums between
+some two rotations. The pair test can fail at five.
 
 [[theory/g0_cycles/L10346_sparse_pair_selector_classes/_index|L10346_sparse_pair_selector_classes/]]: Subunit pair certificates for bounded descents and sparse comparisons with large displacement gcd.
 
@@ -1129,6 +1131,77 @@ with the same sign of D gives a reduced denominator at least five.
 No rotation gives an integer return at the word length for either
 sign of the odd step.
 
+[[theory/g0_cycles/L14196_occupation_on_reduced_period_blocks/_index|L14196_occupation_on_reduced_period_blocks/]]: Assuming two analytic estimates, every block of q odd sites
+in a sufficiently long positive cycle has more than q/10^6 sites
+above 2.821 times the minimum. Here q is the reduced denominator
+of the mean halving count. Five lower thresholds give higher
+fractions. There is no numerical period cutoff.
+
+[[theory/g0_cycles/L14356_weighted_parity_order_on_a_least_lap/_index|L14356_weighted_parity_order_on_a_least_lap/]]: On a positive shortcut cycle the reduced denominator of the
+odd fraction divides the recurrence order of the infinite
+weighted parity sequence. A translated interval bound gives
+a power lower bound on this order in terms of the least period.
+
+[[theory/g0_cycles/L14357_total_period_at_one_complement_denominator/_index|L14357_total_period_at_one_complement_denominator/]]: Bound the sum of least shortcut periods of positive integer
+cycles whose bitwise complements have one reduced denominator.
+The estimate is uniform in the number of runs. A matching count
+for arbitrary numerators does not require periodicity.
+
+[[theory/g0_cycles/L14358_crossings_and_long_odd_gaps/_index|L14358_crossings_and_long_odd_gaps/]]: For odd spread at most 4096/81, every crossing has a long gap
+among the previous 44 gaps on at least one side. The number of
+crossings is at most six times the number of long gaps, forcing
+coprime periods when all gaps have length one or two.
+
+[[theory/g0_cycles/L14359_stationary_gaps_after_adjacent_swaps/_index|L14359_stationary_gaps_after_adjacent_swaps/]]: If one least lap of an extra positive cycle comes from disjoint
+adjacent swaps of mechanical odd gaps, both directions occur and
+strictly between 9.54% and 70.44% of the original ones stay put.
+The intermediate fractions remain open.
+
+[[theory/g0_cycles/L14412_odd_cycle_sites_outside_a_widened_octave/_index|L14412_odd_cycle_sites_outside_a_widened_octave/]]: In a positive odd cycle of growing least period p, the number
+of sites outside any octave widened by O(p^(-alpha)) in log
+width grows faster than sqrt(p). The strongest range starts
+strictly above 0.9186144125 under the stated inputs. The
+lower edge of the octave can move freely.
+
+[[theory/g0_cycles/L14456_critical_products_and_cancellation/_index|L14456_critical_products_and_cancellation/]]: At the critical weight, the number of bits in the reduced
+denominator of a mixed product of neighboring Christoffel
+words is at least a constant times sqrt(n). Primitive words
+attain this exponent and give the sharp moment rate for
+the common divisor.
+
+[[theory/g0_cycles/L14468_paired_window_walks_and_changed_tolls/_index|L14468_paired_window_walks_and_changed_tolls/]]: Simple paired walks have a uniform bound on their multiplicative
+correction. Native maximum lengths at depths seven and eight
+equal the depths. Four changes to the translations give acyclic
+graphs with longer walks than the proposed depth bound.
+
+[[theory/g0_cycles/L14470_ramified_cyclic_norms/_index|L14470_ramified_cyclic_norms/]]: A prime dividing the source gcd and K+1 contributes a
+forced extra power to the cyclic norm gcd if a power
+remains in the denominator. Four primitive words disprove
+exact equality even at minimum three. The strict size
+estimate remains open.
+
+[[theory/g0_cycles/L14471_binary_word_substitutions/_index|L14471_binary_word_substitutions/]]: Four slopes fixing one give nonbinary targets for binary
+words with at most three ones and for several languages
+of concatenations. At four ones this method can fail.
+Through length 23 every source has a target with exactly
+the same numerator gcd. General descent remains open.
+
+[[theory/g0_cycles/L14472_first_descent_cone_and_normalized_cofactors/_index|L14472_first_descent_cone_and_normalized_cofactors/]]: The first descent cone has just one row when the first
+run has length at most 2048 or the normalized cofactor is
+below 2^20. This proves the three-ascent bound on both
+slices. A separate conditional estimate uses four possible
+radical bounds.
+
+[[theory/g0_cycles/L14490_minimum_disagreement_exceptions/_index|L14490_minimum_disagreement_exceptions/]]: Exactly six cyclic exponent words with minimum disagreement at
+most three fail the pair test at that minimum. Four have minimum
+three. Twelve disagreements always suffice and can be necessary.
+
+[[theory/g0_cycles/L14495_odd_occupation_in_moving_bands/_index|L14495_odd_occupation_in_moving_bands/]]: On long odd paths staying at least M for large M, more than one
+millionth of the sites lie outside each band [X,2.821X] with
+M <= X <= M^1.00002. One exceptional set works for all bands
+on logarithmic windows. Repeated sites require two analytic
+estimates. This gives no upper bound on the peaks.
+
 [[theory/g0_cycles/L167_marf_no_decrease_certificate/_index|L167_marf_no_decrease_certificate/]]: L167 (MARF no-decrease certificate): the MARF potential class
 R(x) = alpha*log2 x + sum_j beta_j nu2(u_j(x)) + gamma_{x mod 2^m}
 admits NO delta-decrease certificate for the honest 2-branch map
@@ -1879,7 +1952,7 @@ inputs, consumed as printed. Proved; map: shortcut C.
 
 [[theory/g0_cycles/L2535_rank_guarded_reset_displacements/_index|L2535_rank_guarded_reset_displacements/]]: A source-height bound turns reset displacements into literal full-conductor maximum descent, conditional on one joint modular sum.
 
-[[theory/g0_cycles/L2536_height_guarded_placement_count/_index|L2536_height_guarded_placement_count/]]: Open nonvanishing of the full-conductor reset-displacement count inside bounds determined by one positive V source.
+[[theory/g0_cycles/L2536_height_guarded_placement_count/_index|L2536_height_guarded_placement_count/]]: For two primitive rational V sources, every displacement allowed by the height guard fails the full conductor congruence.
 
 [[theory/g0_cycles/L2537_monotone_height_edit_closure/_index|L2537_monotone_height_edit_closure/]]: Ordered literal dictionaries admit a finite forced-edit rule finding the least target below a source height, with exact whole-conductor extensions.
 

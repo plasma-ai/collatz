@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T02:50:00Z
-updated: 2026-10-20T02:50:00Z
+updated: 2026-12-22T21:20:15Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/restricted_mahler_candidates
@@ -17,9 +17,8 @@ These are provisional author arguments for the
 [[research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/mahler_import|unfinished
 Mahler import]], not inputs to
 [[theory/g1_tower/L765_perron_schedule_seed_transcendence/_index|L765's
-proposed direct value argument]]. Its functional part survives, but
-the required exact-unit arithmetic replacement remains unproved after
-the general analytic source inference fails. The stronger
+direct proof of value independence]]. That proof uses the finite-place
+Subspace Theorem on a tail and finitely many terms. The stronger
 objects below would matter only to a separate lifting proof.
 
 ## Lacunary specialization and the auxiliary ring
@@ -90,8 +89,9 @@ input for the base case. Its needed exact-unit zero-set conclusion
 must be justified independently of the failed general near-unit
 inference described in the
 [[research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/source_audit|source audit]].
-Conditional on that input, L765's height/contraction estimates and
-proper-coset calculation imply that a nonzero A_2 series has only
+Conditional on that input, the orbit height and contraction estimates
+in the source audit and L765's proper-coset calculation imply that
+a nonzero A_2 series has only
 finitely many zeros on this orbit: an infinite zero subsequence would
 give a finite coset cover and vanishing on the full torus. The
 common-scale counterexample does not itself refute this exact-unit

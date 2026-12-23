@@ -5,7 +5,7 @@ desc: |
   Kohl's problem 21.74 (Kourovka Notebook, 2026): is it decidable whether an
   element of CT(Z) permutes a nontrivial residue-class partition, has only
   finite cycles, or has none? Open; Plasma AI's card L977 claims (b) and (c)
-  undecidable, and (a) has no route.
+  undecidable, and the finite version of (a) remains open.
 tags:
 - collatz_computation
 status: open
@@ -15,7 +15,7 @@ parts:
 - finite_cycles
 - no_finite_cycles
 created: 2026-10-07T04:31:28Z
-updated: 2026-12-01T16:42:50Z
+updated: 2026-12-23T06:31:56Z
 ---
 
 # Kourovka 21.74: decidability of block systems and finite cycles in CT(Z)
@@ -77,7 +77,11 @@ into class transpositions through prime-exponent payloads and two interleaved
 copies, from Kari–Ollinger's Theorems 3 and 6.
 [[research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|The
 ct_cycle_finiteness_fence lead holds the prior-art check, the source-theorem
-pinning and the logical shape of (a), whose gap G3 has no route]].
+pinning and the logical shape of (a) for finite partitions]].
+If infinitely many blocks are allowed,
+[[theory/models_computation/L14474_two_prime_residue_partitions/_index|L14474]]
+proves Π^0_1-hardness even for moduli supported on two fixed primes.
+The reduction never produces a finite witness.
 [[research/models_computation/immortal_tag_configurations_l19/leads/hardness_frontier_register/_index|The
 hardness_frontier_register records L977 as its bijective fence, row (iv),
 beside the Conway and Kurtz–Simon fences on the non-injective family]].

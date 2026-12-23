@@ -1,10 +1,10 @@
 ---
 name: research/g0_cycles/higher_support_literal_descent/joint_placements
-desc: "Full-conductor counts need coupled choices; source-height reset bounds give a literal rank certificate and a live finite selection problem."
+desc: "Full-conductor counts need coupled choices. Reset height bounds certify rank descent but can exclude every solution on rational sources."
 tags: []
 sources: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T11:17:22Z
+updated: 2026-12-22T21:08:03Z
 ---
 
 # research/g0_cycles/higher_support_literal_descent/joint_placements
@@ -13,14 +13,13 @@ updated: 2026-10-27T11:17:22Z
 
 ***
 
-The full least-source target is unchanged: construct a nontrivial
-ordinary literal cycle below one fixed original rank, (primitive odd
-period, maximum). Full-conductor selection and arbitrary-source
-coverage remain open. The
+The least-source construction seeks a nontrivial ordinary literal
+cycle below one fixed original rank (primitive odd period, maximum).
+Full-conductor selection and arbitrary-source coverage remain open. The
 [[theory/g0_cycles/L2535_rank_guarded_reset_displacements/_index|reset displacement criterion]]
-supplies a maximum certificate before solving the conductor equation;
-the [[theory/g0_cycles/L2536_height_guarded_placement_count/_index|source-conditioned count]]
-is the remaining link for that construction.
+supplies a maximum certificate before solving the conductor equation.
+The [[theory/g0_cycles/L2536_height_guarded_placement_count/_index|guarded count]]
+can vanish for rational sources. Its ordinary restriction remains open.
 
 ## Why a single modular count is necessary
 
@@ -126,7 +125,7 @@ G is 215663, and its minimum is above 1,000. All 65536 binary
 vectors miss (5). Thus neither a large positive floor nor coprime
 primitive totals repairs this restricted dictionary.
 
-## The source-height repair survives its first tests
+## Where the height bounds succeed and fail
 
 A third displacement is permitted where $c^2Y_i<(7/6)Y_{\max}$,
 equivalently $Y_i<(224/243)Y_{\max}$. The reset may move further
@@ -157,20 +156,18 @@ of period 94, and has strictly smaller maximum. The
 reconstructs all source and target values, checks every literal edge,
 and counts every permitted vector.
 
-The next link is nonvanishing of (4) in the complete height boxes
-(3), or a counterexample after all such choices have been exhausted.
-The full source return relation supplies $7\sum B_i=0\pmod G$;
-that fact alone does not prove (5), as the high-floor guard shows.
-The larger count must also use the source-dependent boxes and their
-cyclic adjacency. A transfer recurrence tracks the previous
-displacement and the partial residue modulo G, keeping the cyclic
-boundary value fixed until the last step. It is an exact finite
-test, not a proof that every ordinary source supplies a path.
+For the [[theory/g0_cycles/L2536_height_guarded_placement_count/_refutation|two period-58 sources]]
+with $G=275863$, none of the 138240 vectors in either complete box
+(3) satisfies (4), even without the cyclic inequalities in (2).
+Thus the source return relation
+$7\sum B_i=0\pmod G$ does not ensure a solution inside the guard.
+The same unrestricted binary placement preserves the full conductor
+and lowers the original maximum for both sources.
 
-The repair therefore remains a live construction rather than a
-conclusion of impossibility. It retains the same original rank and
-all prime powers. Its source grammar, and hence arbitrary-source
-coverage for L526, remains independently restricted.
+At $G=D$ the count remains open. A transfer recurrence can test a
+given source by tracking the previous displacement and the partial
+residue modulo $G$, keeping the cyclic boundary value fixed until the
+last step. This leaves arbitrary-source coverage for L526 open.
 
 ## Integer carries and an actual forced-edit extension
 
@@ -234,5 +231,5 @@ are retained in the theorem's
 This is a source-height edit operation with a tested enlarged
 dictionary. It neither proves that the finite conductor filter is
 always nonempty on ordinary sources nor covers arbitrary source
-words. The reset-displacement count in L2536 and this forced-edit
-construction are live alternatives with those exact open inputs.
+words. The ordinary-source restriction of L2536 faces the same two
+obligations.

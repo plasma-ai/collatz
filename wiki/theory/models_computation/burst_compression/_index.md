@@ -5,7 +5,7 @@ desc: "Fixed-dimensional Subspace Theorem budgets, exact complete-burst products
 tags: []
 sources: []
 created: 2026-10-27T16:43:58Z
-updated: 2026-12-09T05:59:14Z
+updated: 2026-12-23T04:56:43Z
 ---
 
 # Burst compression and arithmetic source costs
@@ -187,6 +187,11 @@ Schlickewei slope 1/2); {110,101}^infty lim p_s(L)/L = infinity and morphic
 exclusion (Schlickewei 1977); growing-hole Toeplitz floor >= log_9 8 =
 0.946394...; 0^1 1^2 0^3 1^4...; block-Toeplitz (J = 100 / 50); 19 slopes
 via Phi_b(9,8) and Theta(L^(1+1/j)).
+
+[[theory/models_computation/burst_compression/L14469_one_bit_interior_minima/_index|L14469_one_bit_interior_minima/]]: A single bit at 6n+2 changes one entry of the interior matrix.
+The content times the first n−2 minima has binary logarithm
+−(log₂ 3)n² + O(n log n). This limits how far the uniform
+lower bound in L12757 can be strengthened.
 
 [[theory/models_computation/burst_compression/L4460_distinguished_subsum_budget/_index|L4460_distinguished_subsum_budget/]]: A coordinate-basis exchange argument excludes all small-product exceptional subspaces unless a zero subsum contains the source.
 

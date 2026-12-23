@@ -1,23 +1,24 @@
 \section{Marks on geometric progressions}
 \label{sec:geometric_progressions}
 
-Choose a multiplier $t>0$ once and use it at every index $k$. For a
-ratio $q>1$ and a mark $f$ put
+Fix a multiplier $t>0$ for all indices $k$. For a ratio $q>1$ and a
+mark $f$, define
 \[
  \bar f_N(t)=\frac1N\sum_{k=1}^N f(\lfloor tq^k\rfloor),\qquad
  a_q=\log_2 q .
 \]
 Recall that $f$ is bounded, $f(Tx)=f(x)$ above a fixed cutoff, and
 $f(0)=0$. Write $\Pr_J,\E_J$ for normalized Lebesgue measure and
-expectation on $J=[a,b)$, $0\le a<b<\infty$. At a single index,
+expectation on $J=[a,b)$, $0\le a<b<\infty$. For an individual summand,
 \[
  \E_J f(\lfloor tq^k\rfloor)
   =\frac{1}{(b-a)q^k}\int_{a q^k}^{b q^k} f(\lfloor x\rfloor)\,dx
   \longrightarrow d(f).
 \]
-Indeed, subtract the sums up to the two endpoints, allowing a
-bounded error for rounding, and use \cref{landing_law}\textup{(d)}.
-Thus $\E_J\bar f_N\to d(f)$ for every $q>1$.
+Up to a bounded rounding error, the integral is the difference of
+the partial sums at the two endpoints. Applying
+\cref{landing_law}\textup{(d)} and averaging over the indices gives
+$\E_J\bar f_N\to d(f)$ for every $q>1$.
 
 For example, let $f$ indicate passage through $5$. Its mean $d(5)$
 lies strictly between zero and one by \cref{mark_five_mean}.
@@ -31,10 +32,10 @@ For Lebesgue almost every $t>0$ the lower and upper frequencies are
  \end{array}
 \]
 These are two cases of \cref{theorem_d_mark_at_related_starts}\textup{(6)}.
-For either ratio the integer parts are equidistributed modulo
-every fixed positive integer for almost every $t$
-(\cref{sec:related_work}). The second row shows that no such
-residue determines passage through $5$.
+For either ratio and almost every $t$, the integer parts are
+equidistributed modulo every fixed positive integer
+(\cref{sec:related_work}). If the residue determined passage
+through $5$, the frequency would converge, contrary to the second row.
 
 For $q=2^r3^s>1$ with $r,s\in\Q$ write
 \[
@@ -43,16 +44,17 @@ For $q=2^r3^s>1$ with $r,s\in\Q$ write
 where $\theta=\log_2 3$ and $2\gamma=2-\theta=\log_2(4/3)$.
 For $3/2$ we have $(r,s)=(-1,1)$ and $D_q=1$. When $D_q\ne0$,
 we use the shift $D_q\theta$ to prove convergence for each fixed
-mark. The case $D_q=0$ consists of the positive rational powers
-of $4/3$. For averages over consecutive indices we treat the positive
-integer powers and make no assertion for the other rational powers.
+mark. The ratios with $D_q=0$ are precisely the positive rational
+powers of $4/3$. For averages over consecutive indices we treat
+the positive integer powers and make no assertion for the other
+rational powers.
 
 For $4/3$ we have $(r,s)=(2,-1)$ and $D_q=0$. Two shortcut
 steps with one odd departure have multiplier $3/4$, exactly
-canceling one factor of $4/3$. We use this identity to find entire
-blocks of indices with the same mark. At this ratio the set of averaging
-lengths must be fixed in advance, but the mark and the indices
-sampled may be chosen after $t$ under the conditions of
+canceling one factor of $4/3$. This cancellation gives entire blocks
+of indices with the same mark. At this ratio we must fix the set of
+averaging lengths in advance. We may choose the mark and the sampled
+indices after observing $t$ under the hypotheses of
 \cref{geometric_progressions_simultaneous}.
 
 \subsection{Values of positive density}
@@ -68,8 +70,8 @@ countable family of tests. For each positive integer $y$ put
 \[
  \mathcal G_y=\{x\in P(y):T^i x>y\text{ for }0\le i<t_y(x)\}.
 \]
-This includes $y$ itself. Requiring all sites before the visit to
-exceed $y$ ensures that none is a defect if the cutoff is below $y$.
+The set contains $y$ itself. If the cutoff lies below $y$, every
+site before the visit exceeds $y$ and hence avoids the defects.
 
 \begin{lemma}[Marks of zero variance]\label{lem_zero_variance_marks}
 Suppose $f(Tx)=f(x)$ for $x>B$, with $B$ a nonnegative integer. Then
@@ -88,37 +90,43 @@ then for $X\ge1$
 Membership in $\mathcal G_y$ is unchanged by $T$ for $x>y$, so its
 indicator is a mark. Its density exists by \cref{landing_law}.
 If $3\nmid y$, \cref{predecessor_density_bound}\textup{(b)} gives
-at least $cX/y$ starts in $(X/2,X]$ for every $X\ge y$ with
-$T^ix>2^{(t_y(x)-i)/16}y$ before the visit. They all belong to
-$\mathcal G_y$, so $d(\mathcal G_y)\ge c/y$. This uses the
-unrestricted case $j=0$, $q=1$ of \cref{eng_first_visit_supply},
-so the modulus after the prefix is $Q=1$. The sampling proof
-needs neither the general class comparison nor the Subspace Theorem.
+at least $cX/y$ starts in $(X/2,X]$ for every $X\ge y$. These starts
+satisfy
+\[
+ T^ix>2^{(t_y(x)-i)/16}y
+\]
+before the visit. They all lie in $\mathcal G_y$, so
+$d(\mathcal G_y)\ge c/y$. We use the unrestricted case $j=0$,
+$q=1$ of \cref{eng_first_visit_supply}, for which the modulus
+after the prefix is $Q=1$. The sampling proof requires neither
+the general class comparison nor the Subspace Theorem.
 
-For $y>B$ the mark equals $f(y)$ throughout $\mathcal G_y$, which
-proves one inclusion. For the other, an odd multiple of three above
-$B$ maps to a larger integer prime to three. Halving an even multiple
-of three down to its odd part therefore gives a value on the right
-whenever that part exceeds $B$.
-The remaining sites through $X$, including those at most $B$, number
-at most $B+B(1+\log_2 X)$. They cannot support a value of positive
-mass. This proves the equality, and zero variance gives $S_f=\{d(f)\}$.
+For $y>B$ the mark equals $f(y)$ throughout $\mathcal G_y$.
+Thus every value on the right belongs to the left. Conversely,
+an odd multiple of three above $B$ maps to a larger integer
+prime to three. If the odd part of an even multiple of three
+exceeds $B$, halving down to that part preserves the mark, so
+its value also occurs on the right.
+The remaining sites up to $X$, including those at most $B$,
+number at most $B+B(1+\log_2 X)$. These sites have density zero,
+which proves the equality. Zero variance then gives $S_f=\{d(f)\}$.
 \end{proof}
 
 Fix $q>1$. On $0<t\le b$ the set where $\lfloor tq^k\rfloor$ is zero
 or has odd part at most $B$ has measure $O_{B,b,q}((1+k)q^{-k})$.
-Indeed each of $O_{B,b,q}(1+k)$ integers accounts for an interval
-of length at most $q^{-k}$. Summing over $k$ and intersecting the
-full-measure sets for positive integers $B,b$, we obtain the
-following conclusion. For almost every $t>0$, for every mark $f$,
-the sampled values eventually belong to $S_f$. In particular,
-zero variance gives eventual equality with $d(f)$.
+Indeed, each of $O_{B,b,q}(1+k)$ integers accounts for an interval of
+length at most $q^{-k}$. The measures are summable over $k$, so almost
+every multiplier belongs to only finitely many exceptional sets.
+Intersecting the sets of full measure for all positive integers $B,b$
+shows that for almost every $t>0$ and every mark $f$, the sampled
+values eventually belong to $S_f$. In particular, zero variance gives
+eventual equality with $d(f)$.
 
 \subsection{Averaging over shifts in height}
 
-First take a binary mark $f$, with values in $\{0,1\}$, and put
-$p=d(f)$. As in \cref{tracks_rows_and_cells}, on $[0,1)$ with
-Lebesgue measure put
+First let $f$ be a binary mark with values in $\{0,1\}$ and mean
+$p=d(f)$. As in \cref{tracks_rows_and_cells}, equip $[0,1)$ with
+Lebesgue measure and define
 \[
  F_v(u)=f(\lfloor 2^v u\rfloor),\qquad
  \mathcal V_v(j)=\Var(\mathcal P_j F_v),
@@ -133,20 +141,23 @@ For large real $v$ and integers $|m|\le v/20$,
  \|F_{v+2\gamma m}-F_v\|_1\ll_f\sqrt{(1+|m|)/v}.
 \]
 For each fixed integer $i$ we have
-$\|F_{v+i\theta}-F_v\|_1\ll_{f,i}v^{-1/2}$.
+\[
+ \|F_{v+i\theta}-F_v\|_1\ll_{f,i}v^{-1/2}.
+\]
 \end{lemma}
 
 \begin{proof}
 Put $b=\max(v,v+2\gamma m)$, $h=|m|$ and $w=b-2h\ge0.9v$.
 The two heights are $w+2h$ and $w+\theta h$. Write $2^wu=y+z$
-with integral part $y$. Discarding the last partial unit interval
-costs $O(2^{-w})$ and makes $z$ uniform on $[0,1)$ independently
-of the uniform integer $0\le y<\lfloor 2^w\rfloor$.
+with integer part $y$. Discarding the last partial unit interval
+costs $O(2^{-w})$. On the remaining interval, $z$ is uniform on
+$[0,1)$ and independent of the uniform integer
+$0\le y<\lfloor 2^w\rfloor$.
 
-Run the higher row for $2h$ steps. Since the start is at least
-$2^{2h}y$ and $Tx\ge x/2$, all sites through those steps are at
-least $y$. Thus its mark is preserved except on mass $O_f(2^{-w})$.
-The two arguments now are
+Follow the start in the higher row for $2h$ steps. The start is
+at least $2^{2h}y$ and $Tx\ge x/2$, so all sites through these
+steps are at least $y$. The mark can therefore change only on a
+set of measure $O_f(2^{-w})$. The two arguments are now
 \[
  3^J y+T^{2h}\lfloor 2^{2h}z\rfloor,\qquad
  3^h y+\lfloor3^h z\rfloor ,
@@ -157,11 +168,14 @@ $2h,1/2$ as $z$ varies. Both intercepts are below
 $3^{2h}\le2^{w/2}$ since $T(x)+1\le3(x+1)/2$ for $x\ge0$.
 At fixed $z$ the initial count gap in the pair relation is
 $d=|J-h|$ and the intercept satisfies $|I|/(1+3^d)\le3^{2h}$.
-Apply \cref{tracks_interval_absorption} with $\lfloor w/2\rfloor$
-bits, allowing $O(2^{-w})$ to restore the full integer interval.
-The conditional cost is $O_f((1+d+\sqrt h)/\sqrt w)$. Average in
-$z$ and use $\E d\le\sqrt{h/2}$. The second assertion follows
-from \cref{tracks_row_shifts}\textup{(1)}.
+Applying \cref{tracks_interval_absorption} with $\lfloor w/2\rfloor$
+bits and allowing $O(2^{-w})$ to restore the full integer interval
+bounds the conditional probability of disagreement by
+\[
+ O_f((1+d+\sqrt h)/\sqrt w).
+\]
+Averaging over $z$ and using $\E d\le\sqrt{h/2}$ gives the first
+assertion. The second follows from \cref{tracks_row_shifts}\textup{(1)}.
 \end{proof}
 
 Suppose now that $r,s\in\Z$, $q=2^r3^s>1$ and $D_q\ne0$. For
@@ -182,9 +196,9 @@ For integral $l\asymp\sqrt N$, uniformly in $\xi$,
 \end{lemma}
 
 \begin{proof}
-We first average one row over a random shift by an integral
-multiple of $\theta$. We then show that this averaging changes
-very little in each sufficiently long block of the progression.
+We first average a single row over a random shift by an integer
+multiple of $\theta$. We then bound the change in each sufficiently
+long block average when we replace every row by its shifted average.
 
 \emph{A binomial shift.}
 For $v\asymp N$ choose $n$ to be a nearest even integer to
@@ -193,16 +207,16 @@ $N^{1/0.98}/\gamma$. Set
  b=v+\gamma n,\qquad j=\lceil b^{0.99}\rceil,\qquad
  M_v(u)=\E F_{v+\theta Z}(u),
 \]
-where $Z$ is a binomial count of $n$ fair bits minus $n/2$.
-We estimate $M_v$ by comparing the variance lost at ranks $j$
-and $l$ on the higher row $F_b$.
+where $Z$ is the number of ones in $n$ fair bits minus $n/2$.
+We estimate $M_v$ by comparing the losses of variance at ranks
+$j$ and $l$ on the higher row $F_b$.
 
-Use \cref{tracks_two_sample_coupling}\textup{(1)} with
-$\eta=1/2$. Indeed $v/b^{0.98}$ stays in a compact subinterval of
-$(0,\infty)$ and $b^{0.99}\le j\le b/2$ for large $N$. The interval
-on which the independent counts must avoid a tie starts at time
-$\asymp b$ and has length $O(j)$ since $v=o(j)$. Dropping this
-condition costs $O(\sqrt{j/b})=O(b^{-0.005})$ by
+We apply \cref{tracks_two_sample_coupling}\textup{(1)} with
+$\eta=1/2$. The ratio $v/b^{0.98}$ stays in a compact subinterval
+of $(0,\infty)$, and $b^{0.99}\le j\le b/2$ for large $N$. The
+interval on which the independent counts must avoid a tie starts
+at time $\asymp b$ and has length $O(j)$ since $v=o(j)$. Dropping
+the restriction on ties costs $O(\sqrt{j/b})=O(b^{-0.005})$ by
 \cref{tracks_short_hit}. Given $u$, the values from two independent
 shifts are independent Bernoulli variables of mean $M_v(u)$.
 Half their mean squared difference is $M_v(u)(1-M_v(u))$, so
@@ -212,22 +226,27 @@ Half their mean squared difference is $M_v(u)(1-M_v(u))$, so
 \]
 For the other rank, fix a dyadic cell $I$ of length $2^{-l}$.
 Apply the one-track formula of \cref{tracks_restart_labels} to
-the mark on $2^b I$, using floors of uniform real points. After
-$i$ fair steps the rescaled interval is $2^{b-\gamma i+\theta Z_i}I$,
-where $Z_i$ is the centered count so far. Its log length is
-$w=b-l-\gamma i+\theta Z_i$. Through $n$ steps the deterministic
-part is at least $v-l$, so $w$ stays above $v/2$ except on mass
+the mark on $2^b I$, taking integer parts of uniform real points.
+After $i$ fair steps the rescaled interval is $2^{b-\gamma i+\theta Z_i}I$,
+where $Z_i$ is the centered count of odd steps so far. Its log length is
+\[
+ w=b-l-\gamma i+\theta Z_i.
+\]
+Through $n$ steps the deterministic part is at least $v-l$. Thus
+$w$ stays above $v/2$ except with probability
 $O(n\exp(-c v^2/n))$ by \cref{lem_binomial_estimates}\textup{(iii)}.
-This is smaller than every inverse power of $b$. The accumulated
-restart error is $O(nv^{-4})=O(b^{-2})$. The terminal interval is
-$2^{v+\theta Z}I$, giving
+This probability is smaller than every inverse power of $b$. The
+accumulated restart error is $O(nv^{-4})=O(b^{-2})$. Since the
+terminal interval is $2^{v+\theta Z}I$, we have
 \[
  \mathcal P_l F_b=\mathcal P_l M_v+O(b^{-2})
 \]
-uniformly, and also agreement of the means to that accuracy.
-Subtract the formula at rank $j$ from
-$\Var(F_b)-\mathcal V_b(l)=\int_0^1 F_b-\|\mathcal P_l F_b\|_2^2$
-to obtain
+uniformly over the cells. The means also agree to this accuracy.
+We subtract the variance formula at rank $j$ from the identity
+\[
+ \Var(F_b)-\mathcal V_b(l)=\int_0^1 F_b-\|\mathcal P_l F_b\|_2^2.
+\]
+The difference gives
 \[
  \begin{aligned}
  \|(\mathrm{id}-\mathcal P_l)M_v\|_2^2
@@ -241,35 +260,38 @@ rank. Each starting rank is below $j=o(b)$ as required by
 \cref{tracks_short_prefixes}.
 
 \emph{Consecutive shifts.}
-Split the indices into blocks of length $H=\lfloor N^{0.7}\rfloor$,
-dropping a remainder at cost $O(H/N)$. Within a block separate the
-two parities of $k$. If $v$ is the first height of one part, then
+Divide the indices into blocks of length $H=\lfloor N^{0.7}\rfloor$
+and discard the remainder at cost $O(H/N)$. Within each block, split
+the indices by the parity of $k$. If $v$ is the first height in one
+class, then
 \[
  v+2ia_q=v+iD_q\theta+2\gamma ir .
 \]
-Replace $F_{v+2ia_q}$ by $F_{v+iD_q\theta}$. The first bound of
-\cref{lem_row_shifts} costs $O(\sqrt{H/N})$ in first norm since
-$|ir|=O(H)$. Replace each resulting row by the average of $|D_q|$
-consecutive rows starting there with step
-$\operatorname{sgn}(D_q)\theta$. The second bound costs
-$O(N^{-1/2})$ in first norm. By boundedness both errors are
-$O(N^{-c_0})$ in second norm.
+To replace $F_{v+2ia_q}$ by $F_{v+iD_q\theta}$, we use the first
+bound of \cref{lem_row_shifts}. The error is $O(\sqrt{H/N})$ in first
+norm since $|ir|=O(H)$. Starting at each resulting row, we average
+$|D_q|$ consecutive rows with step $\operatorname{sgn}(D_q)\theta$.
+The second bound gives an error of $O(N^{-1/2})$ in first norm.
+By boundedness, both errors are $O(N^{-c_0})$ in second norm.
 
-In this average of $\asymp H$ successive shifts use the \emph{same}
-$Z$ at every height $w$. Shifting the whole list by $\theta Z$
-changes at most $2|Z|$ terms at its ends. Thus replacing every
-$F_w$ by $M_w$ costs $O(\E|Z|/H)=O(\sqrt n/H)$ pointwise.
-This too is $O(N^{-c_0})$. Since $w\asymp N$ throughout the list,
-the estimate for $M_w$ and the contraction of
-$\mathrm{id}-\mathcal P_l$ in second norm prove the lemma.
+For these $\asymp H$ successive shifts, use the \emph{same} random
+variable $Z$ at every height $w$. Shifting the list by $\theta Z$ changes at
+most $2|Z|$ terms at the ends. Thus replacing each $F_w$ by $M_w$
+changes the average pointwise by
+\[
+ O(\E|Z|/H)=O(\sqrt n/H).
+\]
+This error is also $O(N^{-c_0})$. Since $w\asymp N$ throughout the
+list, the estimate for $M_w$ applies uniformly. The result follows
+because $\mathrm{id}-\mathcal P_l$ is a contraction in second norm.
 \end{proof}
 
 \subsection{Convergence for \texorpdfstring{$r+2s\ne0$}{nonzero r + 2s}}
 
-The row estimate allows us to average over a short interval
-of multipliers starting at $t$. To pass from this shrinking interval
-to a fixed one we use the following maximal inequality for the
-rotations by $\theta$ and $-\theta$ modulo one.
+The row estimate lets us average over a short interval of multipliers
+starting at $t$. To compare this shrinking interval with a fixed one,
+we apply the following maximal inequality to the rotations by $\theta$
+and $-\theta$ modulo one.
 
 \begin{lemma}[A maximal inequality for a rotation]
 \label{lem_rotation_maximal}
@@ -284,24 +306,27 @@ Then
 \begin{proof}
 We follow Garsia's proof of Hopf's maximal ergodic theorem
 \cite[p.~381, (2)]{garsia1965}.
-Let $\mathcal M_K$ denote the maximum up to $K$.
+Let $\mathcal M_K$ be the maximum of the first $K$ averages.
 For $z>0$ put
 \[
  L_K=\max_{0\le n\le K}\sum_{i=0}^{n-1}(G-z)\circ U^i.
 \]
 On $E_z=\{\mathcal M_K>z\}=\{L_K>0\}$ we have
 $L_K\le G-z+L_K\circ U$. Since $L_K=0$ elsewhere and $U$ preserves
-measure, integration gives $z\Pr(E_z)\le\int_{E_z}G$.
-Integrating in $z$ gives $\|\mathcal M_K\|_2^2\le2\int G\mathcal M_K$.
-Apply Cauchy--Schwarz and let $K\to\infty$.
+measure, integrating over the space gives $z\Pr(E_z)\le\int_{E_z}G$.
+Integration in $z$ then yields
+\[
+ \|\mathcal M_K\|_2^2\le2\int G\mathcal M_K.
+\]
+Cauchy--Schwarz and passage to the limit as $K\to\infty$ give the result.
 \end{proof}
 
 \begin{proof}[Proof of \cref{theorem_d_mark_at_related_starts}\textup{(6)}
 for $D_q\ne0$]
-Keep the binary mark and integral exponents for now. It suffices
-to take $t=2^\tau$ with $-a_q\le\tau\le0$, since the dilates
-of $[1/q,1]$ by integral powers of $q$ cover $(0,\infty)$ and
-dilation by $q$ shifts the sequence by one place. Write
+We first assume that the mark is binary and the exponents are
+integers. It suffices to consider $t=2^\tau$ with $-a_q\le\tau\le0$.
+The dilates of $[1/q,1]$ by integer powers of $q$ cover $(0,\infty)$,
+and dilation by $q$ shifts the sequence by one place. Write
 \[
  h(w)=f(\lfloor 2^w\rfloor),\qquad
  h_j(w)=2^j\int_1^{1+2^{-j}}h(w+\log_2 y)\,dy .
@@ -316,11 +341,14 @@ Let $J$ be the power of two in $[\sqrt N,2\sqrt N)$. Then
  \|\mathcal A_N(h-h_J)(a_q k+\tau)\|_{L^2[-a_q,0]}
        \ll N^{-c_0}.
 \end{equation}
-Indeed, $h(a_q k+\tau+\log_2 y)=F_{a_q k+1}(2^{\tau-1}y)$.
-Apply \cref{lem_progression_rows} at rank $J/2$ to the two
-arguments $2^{\tau-1}$ and $2^{\tau-1}y$, $1\le y\le1+2^{-J}$.
-Both range over a fixed compact subinterval of $(0,1)$ for large
-$N$ and have bounded inverse Jacobians. The projected averages
+The change of variables is
+\[
+ h(a_q k+\tau+\log_2 y)=F_{a_q k+1}(2^{\tau-1}y).
+\]
+We apply \cref{lem_progression_rows} at rank $J/2$ to the arguments
+$2^{\tau-1}$ and $2^{\tau-1}y$ for $1\le y\le1+2^{-J}$. Both range
+over a fixed compact subinterval of $(0,1)$ for large $N$ and have
+bounded inverse Jacobians. The projected averages
 agree unless $2^{\tau-1}$ lies within $O(2^{-J})$ of a cell end.
 These neighborhoods have total length $O(2^{-J/2})$, giving
 \eqref{geometric_progressions_local} on averaging in $y$.
@@ -331,13 +359,14 @@ $g_j=h_{2j}-h_j$. We have
 \begin{equation}\label{geometric_progressions_band}
  \|g_j\|_{L^2(R'-1,R']}\ll j^{-c_0}.
 \end{equation}
-Indeed the two averages integrate $F_{R'+1}$ over intervals with
-left end $z=2^{w-R'-1}\in[1/4,1/2]$ and lengths $z2^{-2j},z2^{-j}$.
-The contribution of $\mathcal P_{j/2}$ is exponentially small in
-norm by the cell argument above. The residual after $\mathcal P_{4j}$
-averages to $O(2^{-2j})$ even over length $z2^{-2j}$, by cancellation
-on complete cells. By change of variables and Jensen's inequality
-the remaining squared norm is bounded by a constant times
+Both averages are means of $F_{R'+1}$ over intervals with common
+left endpoint $z=2^{w-R'-1}\in[1/4,1/2]$ and lengths $z2^{-2j},z2^{-j}$.
+By the cell argument above, the contribution of $\mathcal P_{j/2}$
+is exponentially small in norm. The residual after $\mathcal P_{4j}$
+integrates to zero on complete cells. Its average is therefore
+$O(2^{-2j})$ even on the shorter interval of length $z2^{-2j}$.
+A change of variables and Jensen's inequality bound the remaining
+squared norm by a constant times
 \[
  \mathcal V_{R'+1}(4j)-\mathcal V_{R'+1}(j/2)
        \ll\sqrt{j/R'}+j^{-0.005},
@@ -353,22 +382,25 @@ gives
 \[
  g_j(w)=\tfrac12\big(g_j(w-1)+g_j(w+\theta-1)\big)+O(w^{-3}).
 \]
-Run the fair walk with these steps to the first height at most $R'$.
-Its drift is $-\gamma$, so this stop is almost surely finite. The
-expected occupation of each unit interval is bounded uniformly by
-\cref{walk_averaging}\textup{(a)}. Thus $g_j(w)$ is the mean of $g_j$
-at the final height up to an error $O(\sum_{i\ge0}(R'+i)^{-3})
-=O((R')^{-2})$. This follows first with a cap on the stopping time,
-then by bounded convergence. The final height lies in $(R'-1,R']$.
-Extend $|g_j|$ on this interval with period one and call the extension
-$G_j$.
+Run the fair walk with these steps until its height first falls to
+or below $R'$. Its drift is $-\gamma$, so the stopping time is almost
+surely finite. By \cref{walk_averaging}\textup{(a)}, the expected
+time spent in each unit interval is uniformly bounded. Thus $g_j(w)$
+equals the mean of $g_j$ at the final height up to an error of
+\[
+ O(\sum_{i\ge0}(R'+i)^{-3})=O((R')^{-2}).
+\]
+We first apply the estimate with a bounded stopping time and then
+remove the bound by bounded convergence. The final height lies in
+$(R'-1,R']$. Denote the extension of $|g_j|$ from this interval
+with period one by $G_j$.
 
 \emph{Summing over indices.}
-Start at $a_q k+\tau$, $N\le k<2N$, with $R'\le a_q N/2$.
-The stopping time $n$ is $\gg N$ since the drop per step is at most
-one. It is $O(N)$ outside a set of probability $O(e^{-c'N})$ by the
-negative drift and the binomial bound. If $u$ steps are upward, the
-final height is
+Start the walk at $a_q k+\tau$, $N\le k<2N$, with $R'\le a_q N/2$.
+The stopping time $n$ is $\gg N$ since each step decreases the height
+by at most one. By the negative drift and the binomial bound, the
+stopping time is $O(N)$ outside a set of probability $O(e^{-c'N})$.
+If $u$ steps are upward, the final height is
 \[
  \tau+m\theta+rk-n,\qquad m=sk+u,\qquad |m|\ll N
 \]
@@ -383,32 +415,33 @@ binomial mass at $u$ in $n$ trials. Since $n\asymp N$,
 \[
  O\bigl(N^{-1/2}\exp(-c'(2m-d'-D_q k)^2/N)\bigr)
 \]
-after decreasing $c'>0$ if necessary. Here the condition $D_q\ne0$
-ensures that the arguments $2m-d'-D_q k$ are distinct integers.
-The bounds sum to $O(1)$ over $k$ for each $m,\tau$, by summing
-the Gaussian over all integers. Thus each term
-$G_j(\tau+m\theta)$ carries weight $O(1/N)$ in the average, giving
+after decreasing $c'>0$ if necessary. Since $D_q\ne0$, the integers
+$2m-d'-D_q k$ are distinct as the index varies. Summing the normalized
+Gaussian over all integers thus gives a bound of $O(1)$ for the sum
+over $k$ at fixed $m,\tau$. Each term $G_j(\tau+m\theta)$ therefore
+has weight $O(1/N)$ in the average, and we obtain
 \[
  \mathcal A_N |g_j(a_q k+\tau)|
  \ll \sup_{L\ge1}\frac1{2L+1}\sum_{|m|\le L}G_j(\tau+m\theta)
              +(R')^{-2}+e^{-c'N},
 \]
-with integral $L$. The supremum is bounded by the sum of the one-sided
-maximal functions for rotation by $\pm\theta$ modulo one. By
-\cref{lem_rotation_maximal} and \eqref{geometric_progressions_band}
-its second norm on a period is $O(j^{-c_0})$.
+where $L$ ranges over integers. The supremum is bounded by the sum
+of the one-sided maximal functions for the rotations by $\pm\theta$
+modulo one. By \cref{lem_rotation_maximal} and
+\eqref{geometric_progressions_band}, the supremum has second norm
+$O(j^{-c_0})$ on each period.
 
 \emph{Removing the local average.}
-Take $N$ through powers of two. For each rational $\xi$ the error in
-\eqref{geometric_progressions_local} tends to zero almost everywhere
-by summability of its squared norms. Telescope $h_J$ down to $h_{j_0}$
-for a fixed large power of two $j_0$. The intervening $R'$ are
-$O(N^{1/1.98})$, hence at most $a_q N/2$ for large $N$. The maximal
-functions and $(R')^{-2}$ are summable in first norm over dyadic
-$j$, hence summable almost everywhere. Their tail from $j_0$ bounds
-the error of this telescoping up to exponential errors totaling
-$o(1)$. For fixed $j_0$ we already know $h_{j_0}(w)\to p$.
-Letting $j_0$ increase gives
+Let $N$ run through powers of two. For each rational $\xi$ the squared
+norms of the error in \eqref{geometric_progressions_local} are summable,
+so the error tends to zero almost everywhere. Telescope from $h_J$ to
+$h_{j_0}$ for a fixed large power of two $j_0$. All intervening values
+of $R'$ are $O(N^{1/1.98})$, hence at most $a_q N/2$ for large $N$.
+The maximal functions and $(R')^{-2}$ are summable in first norm over
+dyadic $j$, hence summable almost everywhere. Their tail from $j_0$
+bounds the contribution of the telescoping differences, up to
+exponential errors totaling $o(1)$. For fixed $j_0$ we have
+$h_{j_0}(w)\to p$. Letting $j_0$ increase gives
 \[
        \mathcal A_N h(a_q k+\tau)\longrightarrow(\xi-1)p
 \]
@@ -421,28 +454,30 @@ preserves null sets.
 
 \emph{Rational exponents and real marks.}
 For rational $r,s$ with $D_q\ne0$, split the indices modulo a common
-positive denominator $d$. Each class uses ratio $q^d$ with integral
-exponents and $D_{q^d}=dD_q\ne0$, and a fixed dilation of $t$.
-Intersect the $d$ sets of full measure. The class means all tend to
-$p$, so the full average does too. Finally, partition the range
-of a bounded real mark on the positive integers into finitely many
-short intervals. Their inverse images give binary marks, extended
-by zero at zero, with defects only among those of $f$. Approximate
-$f$ uniformly by taking one value per interval. Intersect the sets
-of full measure for a sequence of such approximations with errors
-tending to zero. Each error bounds both the change in the sampled
-averages and the change in the natural mean.
+positive denominator $d$. Each class has ratio $q^d$ with integer
+exponents and $D_{q^d}=dD_q\ne0$. The starting residue determines
+a fixed dilation of $t$. On the intersection of the $d$ sets of full
+measure, the class means all tend to $p$, so the full average does too.
+
+For a bounded real mark, partition its range on the positive integers
+into finitely many short intervals. The indicators of the inverse
+images, extended by zero at zero, are binary marks with defects only
+among those of $f$. Choosing one value per interval gives a uniform
+approximation to $f$. Intersect the sets of full measure for a sequence
+of such approximations with errors tending to zero. Each uniform error
+bounds both the change in the sampled averages and the change in the
+natural mean.
 \end{proof}
 
-For each such $q$ the convergence holds simultaneously for all
-marks. Indeed, for a fixed finite $F$ intersect the sets of full
-measure for the indicators of the countably many completed labels
-in \cref{tracks_label,tracks_labels_and_marks}. Their limiting
-masses sum to one by \cref{tracks_label_densities}. Restricting to
-a finite set of labels of total mass arbitrarily close to one gives
-convergence of the empirical label law in total variation. Hence
-the means converge for every mark with defects in $F$. Intersect
-over the countably many finite sets $F$.
+For each such $q$ the convergence holds simultaneously for all marks.
+For a fixed finite $F$, intersect the sets of full measure for the
+indicators of the countably many completed labels in
+\cref{tracks_label,tracks_labels_and_marks}. The limiting label masses
+sum to one by \cref{tracks_label_densities}. Restricting to a finite
+set of labels of total mass arbitrarily close to one gives convergence
+of the empirical label law in total variation. The means therefore
+converge for every mark with defects in $F$. We can now intersect over
+the countably many finite sets $F$.
 
 \subsection{Two steps per index at ratio \texorpdfstring{$4/3$}{4/3}}
 
@@ -462,31 +497,33 @@ $x_{k+1}=4m+j$ with $j=\lfloor4u/3\rfloor$. The four cases give
  J_2(x_{k+1})&0&1&1&2
  \end{array}
 \]
-Relative to $x_k$, the coefficient of $m$ has changed by a factor
-$3^{J_2-1}$. Even when this factor is one, the sites may differ.
-For instance, $3/4\le u<1$ gives $T^2x_{k+1}=3m+1$ and $x_k=3m$.
+From $x_k$ to the second iterate of the next start, the coefficient
+of $m$ changes by a factor of $3^{J_2-1}$. Even when this factor is
+one, the sites may differ. For instance, $3/4\le u<1$ gives
+$T^2x_{k+1}=3m+1$ and $x_k=3m$.
 
 We call the exponent $y$ in $X(k,y)$ the position at index $k$.
-To pass from $k+D'$ to $k$ run $2D'$ steps of $T$. The change in
-position is $J_{2D'}-D'$ since
+To pass from $k+D'$ to $k$, we run $2D'$ steps of $T$. These steps
+change the position by $J_{2D'}-D'$ because
 \[
  3^{J_{2D'}}2^{-2D'}q_0^{k+D'}=3^{J_{2D'}-D'}q_0^k .
 \]
 The example shows why we must also control the additive error.
 
 \emph{Common bits.}
-For a nonnegative real $V_0$, at each integer time $s$ write
-$2^{-s}V_0=v_s+u_s$ with integral part $v_s$ and $0\le u_s<1$.
+Fix a nonnegative real $V_0$. At each integer time $s$, write
+$2^{-s}V_0=v_s+u_s$ with integer part $v_s$ and $0\le u_s<1$.
 Let $b_s=v_s\bmod 2$. Then
 \[
         v_s=2v_{s+1}+b_s,\qquad u_{s+1}=(b_s+u_s)/2 .
 \]
 Thus $u_s$ determines all earlier fractional parts and bits.
 In the \emph{fair model through $s_1$}, $V_0$ is uniform on
-$[0,m_0 2^{s_1})$ with $m_0,s_1$ integers and $m_0>0$. For every
-$s<s_1$, given $u_s$, the low $s_1-s$ bits of $v_s$ are uniform.
-Indeed $2^{-s}V_0$ is uniform on $m_0$ complete intervals of length
-$2^{s_1-s}$. All paths at time $s$ read the same next bit $b_s$.
+$[0,m_0 2^{s_1})$, where $m_0,s_1$ are integers and $m_0>0$.
+For every $s<s_1$, conditional on $u_s$, the low $s_1-s$ bits of
+$v_s$ are uniform. Indeed, $2^{-s}V_0$ is uniform on the union of
+$m_0$ complete intervals of length $2^{s_1-s}$. All paths present
+at time $s$ read the same next bit $b_s$.
 
 Start a path at time $s$ from $\lfloor 3^P 2^{-s}V_0\rfloor$ with
 $P$ a nonnegative integer. Its site is an affine function $3^P v_s+c$
@@ -496,10 +533,10 @@ parity $e=(b_s+c)\bmod2$, substitution in $T$ gives
  P'=P+e,\qquad c'=\frac{3^e(3^P b_s+c)+e}{2},\qquad
  \Delta'=\frac{3^e\Delta+e}{2}.
 \]
-The new site is $3^{P'}v_{s+1}+c'$. At every cut $s$, the
-current $P,c,\Delta$ are known from $u_s$. In the fair model each
-individual path has independent fair increments $\pm1/2$ in its
-centered position
+The new site is $3^{P'}v_{s+1}+c'$. At every cut $s$, the values
+of $P,c,\Delta$ are determined by $u_s$. In the fair model, each
+path has independent fair increments $\pm1/2$ in its centered
+position
 \[
                        z=P-P_*-s/2
 \]
@@ -509,10 +546,12 @@ For each path we also have
 \begin{equation}\label{geometric_progressions_error}
  \E\sqrt{|\Delta|}\ll1
 \end{equation}
-uniformly in the path and time, since initially $|\Delta|\le1$ and
-the conditional mean at the next step is at most
-$\kappa_0\sqrt{|\Delta|}+1$ with
-$\kappa_0=(1+\sqrt3)/(2\sqrt2)<1$.
+uniformly in the path and time. Indeed, initially $|\Delta|\le1$,
+and the conditional mean of the square root at the next step is at
+most $\kappa_0\sqrt{|\Delta|}+1$, where
+\[
+ \kappa_0=(1+\sqrt3)/(2\sqrt2)<1.
+\]
 
 \emph{Coalescence.}
 For a pair ordered by decreasing exponent at time $s$, put
@@ -530,8 +569,9 @@ because its coefficient is odd. By
 \end{equation}
 Here coalescence means agreement of sites and exponents, hence
 equality of the two affine functions. The bound also holds at a
-stopping time for this information when $r$ bits remain, by
-partitioning according to the time of the stop.
+stopping time determined by the fractional parts observed so far,
+provided $r$ bits remain. To see this, partition according to the
+time of the stop.
 
 \begin{lemma}[Many paths from common bits]\label{lem_many_paths_common_bits}
 In the fair model introduce paths at distinct deterministic times in
@@ -553,26 +593,29 @@ absolute implied constants,
 
 \begin{proof}
 We bound the number of paths still distinct after $b$ steps in
-terms of $R_4=\|\bar U\|_4$. Applying this bound just before each
-interval of $b$ steps lets us control $R_4$ itself.
+terms of $R_4=\|\bar U\|_4$. Applying this bound to the $b$ steps
+preceding each interval of interest gives an inequality for $R_4$
+itself.
 
 \emph{Counting distinct functions.}
-On any deterministic segment of $b\ge(D')^{1/3}$ steps consider
-just the paths present at its start.
-We claim that their expected number of distinct functions at its end is
+On a deterministic segment of $b\ge(D')^{1/3}$ steps, consider only
+the paths present at its start. We claim that the expected number of
+distinct affine functions among these paths at the end is
 \begin{equation}\label{geometric_progressions_few}
  O(1+R_4/\sqrt b).
 \end{equation}
-For large $D'$ divide the segment into twelve pieces of comparable
-length. At a piece start order the $n$ distinct functions by exponent,
-breaking ties by index. At the next cut there are at most one plus the
-number of adjacent pairs that failed to coalesce. The gaps at the
-piece start sum to at most twice the current maximum of $|z|$, hence
-to at most $2R_4$ in expectation. By \eqref{geometric_progressions_error},
-the probability that any $\sqrt{|\Delta|}>(D')^6$ at the piece start
-is $O((D')^{-5})$, at cost $O((D')^{-4})$ in expected count.
-On the other histories use \eqref{geometric_progressions_coalesce}.
-The next expected count is at most
+For large $D'$, divide the segment into twelve pieces of comparable
+length. At the start of each piece, order the $n$ distinct functions
+by exponent, breaking ties by index. At the next cut the number of
+distinct functions is at most one plus the number of adjacent pairs
+that failed to coalesce. At the start of the piece, the exponent
+gaps sum to at most twice the current maximum of $|z|$, hence to at
+most $2R_4$ in expectation. By \eqref{geometric_progressions_error},
+the probability that any path has $\sqrt{|\Delta|}>(D')^6$ at the
+start of the piece is $O((D')^{-5})$. These histories contribute
+$O((D')^{-4})$ to the expected count. On the remaining histories
+we use \eqref{geometric_progressions_coalesce}. The expected count
+at the next cut is therefore at most
 \[
  1+K_0 R_4/\sqrt b+
  K_0\sqrt{(\log_2 D')/b}\,\E n+O((D')^{-4})
@@ -589,24 +632,25 @@ $D'$.
 \emph{Maximal displacement.}
 Number the cuts from zero. For each dyadic $b\ge(D')^{1/3}$ take all
 intervals $[i,i+b]$ inside the span with $b\mid i$ and $i\ge b$.
-Let $M_b$ be the maximum of $|z(i+b)-z(i)|$ on these intervals
-over paths present at $i-b$, or zero for an empty list.
-At $i$ this group has $O(1+R_4/\sqrt b)$ representatives in
-expectation by \eqref{geometric_progressions_few}. Given the history
-at $i$, each has fourth moment of displacement $(3b^2-2b)/16$ by
-expanding the fourth power of a sum of $b$ fair signs divided by
-two. Sum the moments over representatives and $O(D'/b)$ intervals
-to obtain
+Let $M_b$ be the maximum of $|z(i+b)-z(i)|$ over these intervals and
+the paths present at $i-b$, with maximum zero for an empty list.
+At $i$ the expected number of representatives of these paths is
+$O(1+R_4/\sqrt b)$ by \eqref{geometric_progressions_few}. Conditional
+on the history at $i$, each representative has displacement with
+fourth moment $(3b^2-2b)/16$. This follows by expanding the fourth
+power of half the sum of $b$ fair signs. Summing these moments over
+the representatives and the $O(D'/b)$ intervals gives
 \[
  \E M_b^4\ll D'b(1+R_4/\sqrt b).
 \]
-For a path introduced at $i_0$, cover its steps up to any cut, except
-the first step, by maximal aligned dyadic intervals $[i,i+b]$ in the
-segment satisfying $i-b\ge i_0$. Unit intervals give coverage.
-There are $O(1)$ intervals of each size. Indeed each doubled parent
+For a path introduced at $i_0$, cover its steps up to any cut,
+apart from the first step, by maximal aligned dyadic intervals
+$[i,i+b]$ in this segment satisfying $i-b\ge i_0$. Such a cover
+exists since every unit interval after the first step qualifies.
+There are $O(1)$ intervals of each size, since each doubled parent
 either starts within $2b$ of $i_0$ or extends past the right end.
-Lengths below $(D')^{1/3}$ together cost $O((D')^{1/3})$ in
-displacement. The triangle inequality in fourth norm gives
+Intervals of length below $(D')^{1/3}$ contribute a total displacement
+of $O((D')^{1/3})$. The triangle inequality in fourth norm gives
 \[
  \begin{aligned}
  R_4&\ll (D')^{1/3}+\sum_b(D'b)^{1/4}(1+R_4/\sqrt b)^{1/4}\\
@@ -616,12 +660,13 @@ displacement. The triangle inequality in fourth norm gives
 by geometric summation. Hence $R_4\ll\sqrt{D'}$.
 
 \emph{The final count.}
-Group the paths by their age at the end in $[r,2r)$ for dyadic $r$.
-For one group the preceding argument on a span of at most $2r$ steps
-gives fourth norm $O(\sqrt r)$. All its paths are present for the
-last $r$ steps, so \eqref{geometric_progressions_few} gives $O(1)$
-representatives in expectation. There are $O(\log_2(2D'))$ such
-groups, and age zero adds at most one.
+Group the paths by their ages at the final cut, using the intervals
+$[r,2r)$ for dyadic $r$. For each group, the preceding argument on a
+span of at most $2r$ steps bounds the fourth norm of the maximal
+displacement by $O(\sqrt r)$. All paths in the group are present
+for the last $r$ steps, so \eqref{geometric_progressions_few} gives
+$O(1)$ representatives in expectation. There are $O(\log_2(2D'))$
+such groups and at most one path of age zero.
 \end{proof}
 
 \subsection{Persistence on a whole block of indices}
@@ -638,33 +683,33 @@ and $x_k(t)=\lfloor t(4/3)^k\rfloor$,
 
 \begin{proof}
 We work downward from $CN$ to $N$ in blocks. At the upper index of
-each block we have an interval of positions. We follow the paths
-from its two ends to obtain a new interval at the lower index.
-It must account for both the old interval and the starts at position
-zero introduced at the intervening indices. With the error in
-\eqref{geometric_progressions_block}, if every site in the new
+each block, we follow the paths from the endpoints of an interval of
+positions to obtain a new interval at the lower index. The new interval
+must account for the entire old interval and for the starts at position
+zero introduced at the intervening indices. Except on the set estimated
+in \eqref{geometric_progressions_block}, if every site in the new
 interval has mark one, then so do all these starts.
 
 We seek a lower bound of order $p/C$ for the probability that the
-final interval at $N$ fits inside an interval marked one.
-The same $t$ determines every update and the final marks. To use
-independent normal increments we need two estimates. The law of an
-update on each full cell of multipliers satisfies
+final interval at $N$ lies inside an interval marked one. The same
+$t$ determines every update and the final marks. Two estimates let
+us compare the updates with independent normal increments. On each
+full cell of multipliers the law of an update satisfies
 \eqref{geometric_progressions_transition}. Redrawing the multiplier
-inside its cell leaves the remaining updates and the final test
-unchanged with high probability. Together these estimates give
-\eqref{geometric_progressions_reduction}. Reflection then gives the
-factor $1/C$.
+within its cell preserves the remaining updates and the final test
+with high probability. Together these estimates give
+\eqref{geometric_progressions_reduction}. Reflection accounts for
+the factor $1/C$.
 
 \emph{1. The grid of positions.}
 Fix a large integer $m$, put $\delta=(C-1)/m$, and take
 \[
  k_j=N+\lfloor j\delta N\rfloor,\qquad 0\le j\le m .
 \]
-Require $(3+\theta)\delta<b_0/4$. In each block write $k=k_{j-1}$
-and $D'=k_j-k$, so $D'/N\to\delta$. First let $N\to\infty$ with
-$C,m$ and all grid parameters fixed. All $o(1)$ terms in this proof
-may depend on these choices.
+Choose the number of blocks so that $(3+\theta)\delta<b_0/4$. In
+each block write $k=k_{j-1}$ and $D'=k_j-k$, so $D'/N\to\delta$.
+We first let $N\to\infty$ with $C,m$ and all grid parameters fixed.
+All $o(1)$ terms in this proof may depend on these choices.
 
 Measure distances in units of $\sqrt N$. Use the finite grid
 $a_*+i h_*\le a^*$, $i=0,1,\ldots$, for fixed $a_*,h_*>0$ and
@@ -674,12 +719,12 @@ an interval of integer positions with ends
  y_-=-\lceil a_-\sqrt N\rceil,\qquad
  y_+=\lceil a_+\sqrt N\rceil,\qquad |y_\pm|\le M_*=\lceil a^*\sqrt N\rceil .
 \]
-Start at $(a_*,a_*)$ at $CN$ and run through $j=m,\ldots,1$.
-For an incoming pair at $k+D'$ put
+Start with the pair $(a_*,a_*)$ at index $CN$ and process the blocks
+in the order $j=m,\ldots,1$. For an incoming pair at $k+D'$, define
 \[
  Y_\pm=y_\pm+J_{2D'}(X(k+D',y_\pm))-D' .
 \]
-For the new distances at $k$ take the smallest grid values
+For the two distances at $k$, choose the smallest grid values
 greater than or equal to
 \begin{equation}\label{geometric_progressions_round}
  \max(a_*,-Y_-/\sqrt N)+h_*,
@@ -688,9 +733,9 @@ greater than or equal to
 respectively. Declare failure if either value is unavailable.
 
 \emph{2. From the new interval back to all starts.}
-For a given block we claim the following implication simultaneously
-for all incoming pairs whose update succeeds. If $f(X(k,y))=1$
-throughout the new interval, then
+Fix a block. The following implication holds simultaneously for all
+incoming pairs whose update succeeds, apart from the exceptional set
+specified below. If $f(X(k,y))=1$ throughout the new interval, then
 \[
  \begin{aligned}
  f(X(k+D',y))&=1 &&(y_-\le y\le y_+),\\
@@ -703,23 +748,24 @@ The set of $t$ where any of these implications fails has measure
 \end{equation}
 with an absolute constant in the first term, independent of the grid.
 
-To put all paths on common bits take $P_*=D'+M_*$ and
+To make all paths read the same bits, set $P_*=D'+M_*$ and
 $V_0=3^{-P_*}q_0^k t$. Introduce the path from $X(k+i,y)$ at
 time $s=-2i$ with exponent $P=P_*-i+y\ge0$. Indeed,
 \[
               3^P2^{2i}V_0=3^y q_0^{k+i}t .
 \]
-Its centered position starts at $y$ and ends at time zero at
-$y+J_{2i}-i$. The fair model holds through time $D'$ after
-discarding the last partial period of length $2^{D'}$ in $V_0$.
-The discarded mass is at most
-$2^{(1+\theta)D'+\theta M_*-b_0k}$, exponentially small in $N$.
-Outside $t\le2^{-b_0 N/4}$, every start used here, including
-$X(k,y)$ for $|y|\le M_*$, stays above the defects of $f$ for
-$3D'$ steps. Indeed $Tx\ge x/2$ and
-$3b_0N/4-\theta M_*-3D'\gg N$ by our choice of $\delta$.
-We bound the exceptional probabilities under the full fair law,
-charging the small values of $t$ separately.
+The centered position starts at $y$ and reaches $y+J_{2i}-i$ at time
+zero. The fair model holds through time $D'$ once we discard the last
+partial period of length $2^{D'}$ in $V_0$. The discarded mass is at
+most $2^{(1+\theta)D'+\theta M_*-b_0k}$, exponentially small in $N$.
+Outside $t\le2^{-b_0 N/4}$, every start used here, including $X(k,y)$
+for $|y|\le M_*$, stays above the defects of $f$ for $3D'$ steps.
+Indeed, $Tx\ge x/2$ and
+\[
+ 3b_0N/4-\theta M_*-3D'\gg N
+\]
+by our choice of $\delta$. We estimate exceptional probabilities under
+the full fair law and account separately for the small values of $t$.
 
 For the new starts at $0\le i<D'$ with $y=0$ all initial centered
 positions are zero, and the introduction times are distinct.
@@ -728,35 +774,36 @@ By \cref{lem_many_paths_common_bits},
  \Pr\{\bar U>a_*\sqrt N\}
       \ll \frac{(D')^2}{a_*^4 N^2}=O(\delta^2/a_*^4)+o(1).
 \]
-Outside this single event the final positions lie within
-$a_*\sqrt N$ of zero, thus inside every new interval.
+Outside this single event, every final position is within
+$a_*\sqrt N$ of zero and hence belongs to every new interval.
 
 \emph{3. The old interval.}
 Introduce all integer positions in $[-M_*,M_*]$ at time $-2D'$.
 For $1\le b\le2D'$ the expected number of distinct functions after
-$b$ steps is $O(1+M_*/\sqrt b)$ by \eqref{geometric_progressions_coalesce}
-on adjacent initial positions, which have gap one and $|\Delta|\le1$.
-We can also bound $|\Delta|$ by $N^{12}$ throughout the block for
-all old and new paths. The probability of a violation is $o(1)$ by
-\eqref{geometric_progressions_error}, since there are $O(N^2)$
-path and time pairs and the cost at each is $O(N^{-6})$.
+$b$ steps is $O(1+M_*/\sqrt b)$. This follows from
+\eqref{geometric_progressions_coalesce} applied to adjacent initial
+positions, which have gap one and $|\Delta|\le1$. For all old and
+new paths, $|\Delta|$ stays at most $N^{12}$ throughout the block
+except with probability $o(1)$. Indeed, \eqref{geometric_progressions_error}
+bounds the probability of a violation at each of the $O(N^2)$
+path and time pairs by $O(N^{-6})$.
 
-Fix one incoming pair. Put $b=\lceil N^{1/3}\rceil$ and
+For a fixed incoming pair, let $b=\lceil N^{1/3}\rceil$ and
 $l=\lceil N^{0.85}\rceil$. A path starting in $[y_-,y_+]$ more than
-$b$ from both ends stays between the two end paths through step
+$b$ from both ends stays between the two endpoint paths through step
 $b$, since exponent differences change by at most one per step.
-At that cut take one representative per distinct function among
-these paths. Follow the $O(b)$ paths nearer the ends individually
-from their introduction, including the ends themselves.
+At that cut, retain one representative of each distinct function
+among these paths. Follow the $O(b)$ paths nearer the ends individually
+from their introduction, including both endpoint paths.
 
-A path can cross an end only by tying its exponent. At the first
-tie with each end through elapsed time $2D'-l$,
-if the two errors there are at most $N^{12}$ in absolute value,
-the conditional probability of failing to coalesce within $l$ further
+A path can cross an endpoint path only by tying its exponent.
+For each end, consider the first such tie by elapsed time $2D'-l$.
+If both errors at the tie are at most $N^{12}$ in absolute value,
+the conditional probability of failing to coalesce within $l$ more
 steps is $O(\sqrt{(\log_2 N)/l})$ by
-\eqref{geometric_progressions_coalesce}. We use only information
-at the tie. Summing over the paths retained at their respective
-cuts gives total cost
+\eqref{geometric_progressions_coalesce}. The conditioning uses only
+information available at the tie. Summing over the paths retained
+at their respective cuts gives a total bound of
 \[
  O\big((1+b+M_*/\sqrt b)\sqrt{(\log_2 N)/l}\big)+o(1)=o(1).
 \]
@@ -766,58 +813,59 @@ For a first tie during the last $l$ steps use instead
 \]
 This holds for all old paths with probability $1-o(1)$ by
 the marginal binomial tails and a union bound, since
-$2(0.46)>0.85$. A path below the left end at time zero, for
-example, either tied it early and failed to coalesce or was
-at least as high at time $-l$. Thus outside the errors every path
-from the old interval ends between $Y_--2N^{0.46}$ and
-$Y_++2N^{0.46}$. The estimate holds for the finite list of incoming
-pairs together, and the margin $h_*\sqrt N$ absorbs these errors.
+$2(0.46)>0.85$. For example, a path below the left endpoint path
+at time zero either tied it early and failed to coalesce or was
+at least as high at time $-l$. Outside the exceptional events,
+every path from the old interval therefore ends between
+$Y_--2N^{0.46}$ and $Y_++2N^{0.46}$. This estimate holds
+simultaneously for the finitely many incoming pairs, and the
+margin $h_*\sqrt N$ absorbs the two errors.
 
 \emph{4. Replacing sites at the cut.}
 At time zero the old positions give $O(1+M_*/\sqrt{D'})$ distinct
 functions in expectation. The new starts give $O(\log_2(2D'))$ by
 \cref{lem_many_paths_common_bits}. For each representative with
-final position $y'$ in $[-M_*,M_*]$ compare its site with $X(k,y')$.
-Both functions of $v_0$ have coefficient $3^{P_*+y'}$, and their
-intercepts differ by at most $1+|\Delta|$, since the latter has
-intercept $\lfloor3^{P_*+y'}u_0\rfloor$. These data are known at
-the cut. When $|\Delta|\le N^{12}$ the next $\lfloor\sqrt{D'}\rfloor$
-bits suffice for coalescence except on conditional probability
+final position $y'$ in $[-M_*,M_*]$, compare its site with $X(k,y')$.
+Both functions of $v_0$ have coefficient $3^{P_*+y'}$. Their intercepts
+differ by at most $1+|\Delta|$, since the reference site has intercept
+$\lfloor3^{P_*+y'}u_0\rfloor$. These data are known at the cut.
+When $|\Delta|\le N^{12}$, the conditional probability that the next
+$\lfloor\sqrt{D'}\rfloor$ bits fail to give coalescence is
 $O((D')^{-1/4}\sqrt{\log_2 N})$ per representative by
 \eqref{geometric_progressions_coalesce}. Multiplying by the expected
-count gives $o(1)$. Both paths avoid the defects up to coalescence
-outside the exceptional set already counted, since
+number of representatives gives $o(1)$. Outside the exceptional set
+already counted, both paths avoid the defects up to coalescence since
 $2D'+\lfloor\sqrt{D'}\rfloor\le3D'$. All required marks therefore
-agree with those of their rows at $k$, proving
+agree with the corresponding marks at index $k$, proving
 \eqref{geometric_progressions_block}.
-The extra comparison steps may overlap another block. We have bounded
-the exceptional sets in the original space of $t$, so their measures
-can be summed.
+The extra comparison steps may overlap another block. Since all the
+exceptional sets lie in the original space of $t$, the sum of their
+measures still bounds the measure of their union.
 
 \emph{5. A transition on one cell.}
 For the block ending at $k$ divide $[0,1)$ into cells of length
 \begin{equation}\label{geometric_progressions_cell}
  2^{l_0} q_0^{-k},\qquad l_0=\lceil N^{0.95}\rceil ,
 \end{equation}
-discarding a final incomplete cell of negligible length. Fix one
-incoming pair. With $t$ uniform on any full cell we claim that
-the law of the rounded update, including failure, is within
+discarding a final incomplete cell of negligible length. Fix an
+incoming pair and take $t$ uniform on any full cell. We claim that
+the law of the rounded update, including failure, lies within
 \begin{equation}\label{geometric_progressions_transition}
  O(\delta^2/a_*^4)+o(1)
 \end{equation}
 in total variation of the following law. Add independent centered
-normals of variance $\delta/2$ to the two incoming distances, take
-the maximum with $a_*$ on each side, add $h_*$ and round up as in
-\eqref{geometric_progressions_round}. Again the first implied constant
-is absolute. We fix the input pair to this map. We have made no
-restriction on the updates that would lead to that pair.
+normal increments of variance $\delta/2$ to the incoming distances.
+On each side take the maximum with $a_*$, add $h_*$ and round up as
+in \eqref{geometric_progressions_round}. The first implied constant
+is absolute. We fix the input pair without conditioning on the
+preceding updates that would lead to it.
 
 \emph{6. The two terminal counts.}
-Put $d_0=y_+-y_-$. On this cell $3^{y_-}q_0^{k+D'}t$ is uniform
-on an interval of log length $l_0+b_0D'+\theta y_-$. Discard
-the two partial unit intervals at exponentially small cost.
-Write $w_0=l_0+b_0D'+\theta y_-+o(1)$ for the new log length.
-Given the fractional part $u$, the two starts in order $-,+$ are
+Put $d_0=y_+-y_-$. On this cell $3^{y_-}q_0^{k+D'}t$ is uniform on
+an interval of log length $l_0+b_0D'+\theta y_-$. Discarding the partial
+unit intervals at the two ends costs exponentially little. The
+remaining interval has log length $w_0=l_0+b_0D'+\theta y_-+o(1)$.
+Given the fractional part $u$, the two starts in the order $-,+$ are
 \[
           x,\quad 3^{d_0}x+I_0,\qquad I_0=\lfloor3^{d_0}u\rfloor,
 \]
@@ -825,12 +873,12 @@ with $x$ uniform on the integers of the remaining interval.
 We compare the joint law of the two counts at time $2D'$ with
 that of the fair pair with this intercept and initial counts $0,d_0$.
 
-To apply \cref{tracks_restart}, generate the parities of the lower
-track by fresh fair bits. The state determines the other parity
-from each such bit. At a generated history the comparison uses a
-fresh uniform integer for the track with smaller adjusted count,
-using track two for this integer at a tie. After $r$ steps the
-interval has log length
+To apply \cref{tracks_restart}, we generate the parities of the lower
+track using fresh fair bits. Each bit and the current state determine
+the other parity. For each generated history, the track with smaller
+adjusted count receives a fresh uniform integer in the comparison.
+At a tie we use the second track. After $r$ steps the interval has
+log length
 \[
  w_r=w_0-r+\theta\min(h_-,d_0+h_+),
 \]
@@ -838,47 +886,46 @@ where $h_-,h_+$ are the odd counts since the start. Indeed, the
 exponent of three in each rescaling in \eqref{several_tracks_step}
 is the increment of the minimum adjusted count, even when the
 order changes.
-By \cref{lem_binomial_estimates}, with probability $1-o(1)$ in the
-generated law we have $|h_\pm-r/2|\le N^{0.54}$ on both tracks
-throughout $2D'$ steps.
-The initial $\Gamma=\sqrt{|I_0|/(1+3^{d_0})}$ is at most one.
-The drift in \cref{eng_pair_chain} bounds $\E\Gamma$ uniformly,
-so the probability that $\Gamma$ ever exceeds $N^6$ in these steps
-is $O(N^{-5})$. With $v=2D'-r$ steps remaining, the
-identity $b_0=2\gamma$ now gives
+By \cref{lem_binomial_estimates}, with probability $1-o(1)$ under
+the generated law, both tracks satisfy $|h_\pm-r/2|\le N^{0.54}$
+throughout the $2D'$ steps. Initially
+$\Gamma=\sqrt{|I_0|/(1+3^{d_0})}$ is at most one. The drift estimate in
+\cref{eng_pair_chain} bounds $\E\Gamma$ uniformly, so the probability
+that $\Gamma$ ever exceeds $N^6$ during these steps is $O(N^{-5})$.
+Outside these exceptional events, with $v=2D'-r$ steps remaining,
+the identity $b_0=2\gamma$ gives
 \[
  w_r=l_0+\gamma v+O_{a^*}(N^{0.54}),\qquad
  d+\log_2(2+|I|)=O_{a^*}(N^{0.54}).
 \]
-At $v>l_0$ take delay $n=\lfloor w_r/4\rfloor$. Since
-$w_r/v\le1+\gamma+o(1)$, we have $n\le v-1$, and also
-$2n\le w_r-1$ for large $N$. The size bound is
-less than $n^{7/10}$ for the state and both children, since
-$d'\le d+1$, $|I'|\ll 3^{d+1}(1+|I|)$ after one step and
-$0.95\cdot 0.7>0.54$. Thus \cref{tracks_restart} applies to any
-test of the two terminal sites and counts, by continuing
-deterministically after the delay. In
-\eqref{several_tracks_restart_cost} the translation error
-$(1+|I|)2^{-w_r}$ is exponentially small in $l_0$.
+When $v>l_0$, choose the delay $n=\lfloor w_r/4\rfloor$. Since
+$w_r/v\le1+\gamma+o(1)$, we have $n\le v-1$ and $2n\le w_r-1$
+for large $N$. The state and both children have size less than
+$n^{7/10}$, since after one step $d'\le d+1$ and
+$|I'|\ll 3^{d+1}(1+|I|)$, and $0.95\cdot 0.7>0.54$. Thus
+\cref{tracks_restart} applies to any test of the two terminal
+sites and counts if we continue deterministically after the delay.
+The translation error in \eqref{several_tracks_restart_cost} is
+$(1+|I|)2^{-w_r}$, exponentially small in $l_0$.
 
-Telescope expectations of a $[0,1]$-valued test over the generated
-histories, charging a bad history at its first violation. The
-total cost is $O(Nl_0^{-4})+o(1)$. At $v=l_0$ we have
-$w_r-l_0\ge\gamma l_0/2$. Counting full periods makes the remaining
-$l_0$ low bits fair up to exponentially small error. These bits
-determine the remaining counts. Thus the total variation error
-for the two terminal counts is $o(1)$ uniformly in $u$. The
+We telescope the expectations of a $[0,1]$-valued test over the
+generated histories, counting each exceptional history at its first
+violation. The total error is $O(Nl_0^{-4})+o(1)$. At $v=l_0$ we
+have $w_r-l_0\ge\gamma l_0/2$. Counting full periods shows that the
+remaining $l_0$ low bits are fair up to an exponentially small error.
+These bits determine the remaining counts. Thus the total variation
+error for the two terminal counts is $o(1)$ uniformly in $u$. The
 restrictions on intermediate states apply only in the generated law.
 
 \emph{7. The two counts on fair bits.}
-The gap starts at least $2a_*\sqrt N$. The probability that it falls
-to $N^{0.3}$ or below in $2D'$ steps is $O(\delta^2/a_*^4)+o(1)$.
-Indeed reflection on each side bounds the upper tail of the
-maximum absolute centered count by four times the corresponding
-one-sided tail at the last step
-(\cref{lem_reflection_zeros}\textup{(i)}). Its fourth moment
-is therefore $O((D')^2)$. Reaching that gap requires at least
-one of the two maxima to exceed $a_*\sqrt N/2$ for large $N$.
+The initial gap is at least $2a_*\sqrt N$. The probability that it
+falls to $N^{0.3}$ or below in $2D'$ steps is $O(\delta^2/a_*^4)+o(1)$.
+Indeed, on each side reflection bounds the upper tail of the maximum
+absolute centered count by four times the corresponding one-sided
+tail at the last step (\cref{lem_reflection_zeros}\textup{(i)}).
+The fourth moment of each maximum is therefore $O((D')^2)$. To reach
+such a small gap, at least one of the maxima must exceed
+$a_*\sqrt N/2$ for large $N$.
 
 Apply \cref{tracks_clock} with scale $N$, initial gap at most
 $2M_*=O_{a^*}(\sqrt N)$ and initial $\Gamma\le1$. Write $n_*$
@@ -888,11 +935,11 @@ $-,+$ the two independent fair sign walks $\zeta,\varsigma$ give
  h_-+h_+-2D'=\zeta_{2D'-n_*},\qquad
  h_--h_+=\varsigma_{n_*}
 \]
-at the end of the block. Outside the small-gap event and an additional
-set of probability $o(1)$, $|n_*-D'|\ll N^{0.95}$ and replacing both
-walk indices by $D'$ costs $O(N^{0.48})$. This uses the clock
-bound only up to the first small gap. Solving for the two counts
-and measuring both displacements outward gives
+at the end of the block. Outside the small-gap event and a further
+set of probability $o(1)$, we have $|n_*-D'|\ll N^{0.95}$. We may
+then replace both walk indices by $D'$ with error $O(N^{0.48})$.
+This argument uses the clock bound only up to the first small gap.
+Solving for the two counts and measuring both displacements outward gives
 \[
  \frac1{\sqrt N}
  \begin{pmatrix}D'-h_-\\h_+-D'\end{pmatrix}
@@ -903,22 +950,22 @@ and measuring both displacements outward gives
 \]
 The unrestricted sums $\zeta_{D'},\varsigma_{D'}$ divided by $\sqrt N$
 converge jointly to independent centered normals of variance $\delta$
-by \cref{lem_binomial_estimates}. The linear combinations on the
-right therefore have independent normal limits, since the limiting
-covariance is zero and both limiting variances are $\delta/2$.
-This calculation uses the walks at deterministic times without
-conditioning on avoidance of a small gap. We count the probability
-of a small gap once in the comparison.
+by \cref{lem_binomial_estimates}. The linear combinations on the right
+thus have a joint normal limit with zero covariance and both variances
+equal to $\delta/2$. The limiting variables are therefore independent.
+We evaluate the walks at deterministic times without conditioning on
+avoidance of a small gap. The probability of a small gap enters the
+comparison only once.
 
 The other perturbations, including rounding the incoming positions,
-are $o(1)$ on this scale. As a function of the two displacements
-before taking maxima, the grid decision changes only across a
-finite set of lines of limiting probability zero. In particular
-the entire range below $a_*$ on either side gives the same output
-on that side. Convergence of the probabilities of the finitely
-many rounded outcomes, including failure, now gives
-\eqref{geometric_progressions_transition}. The comparison in total
-variation is on this finite grid.
+are $o(1)$ on this scale. In the plane of displacements before taking
+maxima, the rounded outcome changes only across finitely many lines
+of limiting probability zero. In particular, on either side all values
+below $a_*$ give the same output on that side. For the unrestricted
+walks the probabilities of the finitely many rounded outcomes, including
+failure, therefore converge. Including the small-gap error gives
+\eqref{geometric_progressions_transition}. The total variation
+comparison concerns this finite grid.
 
 \emph{8. A marked interval at index $N$.}
 Fix a small absolute $\lambda'>0$ and put
@@ -927,8 +974,8 @@ Fix a small absolute $\lambda'>0$ and put
  \qquad l_*=\lfloor3b_0N/8\rfloor .
 \]
 Let $\mathcal E$ be the event that the two paths from $X(N,\pm A_*)$
-have coalesced by time $l_*$, with initial exponents $0,2A_*$ in
-order from left to right, and their common site then has mark one.
+have coalesced by time $l_*$ and that their common site at that time
+has mark one. The initial exponents are $0,2A_*$ from left to right.
 We claim
 \begin{equation}\label{geometric_progressions_final}
  \begin{aligned}
@@ -937,61 +984,65 @@ We claim
  \end{aligned}
 \end{equation}
 
-Here $t$ again has the uniform law on $[0,1)$. For the first bound
-test both sites and counts at time $l_*$, restarting only through
-$s_*$ steps. Discard the final partial unit interval in
-$3^{-A_*}q_0^Nt$. Given its fractional part, the initial integer
-interval starts at zero and has log length $w_0=b_0 N-\theta A_*+o(1)$.
-The initial $\Gamma$ is at most one. As above, with probability
-$1-o(1)$ the generated states through $s_*$ have size
-$d+\log_2(2+|I|)=O(N^{0.54})$. All log lengths are between $w_0-s_*$ and
-$w_0+\theta s_*$. Since $5/16>(1+\theta/16)/4$,
-$l_*-s_*>(w_0+\theta s_*)/4$ for large $N$. Thus even the last
-restart has enough delay and the same child bounds apply. The total
-error is $o(1)$.
+Here $t$ is again uniform on $[0,1)$. For the first bound we test
+both sites and counts at time $l_*$ but restart only during the first
+$s_*$ steps. Discard the final partial unit interval in $3^{-A_*}q_0^Nt$.
+Given the fractional part, the initial integer interval starts at zero
+and has log length $w_0=b_0 N-\theta A_*+o(1)$. The initial $\Gamma$
+is at most one. As above, with probability $1-o(1)$ the generated
+states through $s_*$ have size $d+\log_2(2+|I|)=O(N^{0.54})$. The log
+lengths lie between $w_0-s_*$ and $w_0+\theta s_*$. Since
+$5/16>(1+\theta/16)/4$, we have
+\[
+ l_*-s_*>(w_0+\theta s_*)/4
+\]
+for large $N$. Thus even the last restart allows enough delay, and the
+same bounds apply to both children. The total error is $o(1)$.
 
-By \cref{eng_pair_lemma}, the probability that the fair pair
-has yet to coalesce at $s_*$ is
-$O((1+2A_*)/\sqrt{s_*})=O(\lambda')+o(1)$. Choose $\lambda'$
-so small that this is at most $1/2$ for large $N$. On a generated
-history with coalescence by $s_*$ the fresh sites coincide and the
-adjusted counts agree. The new interval still starts at zero and
-has log length at least $w_0-s_*$. Its mean mark is $p+o(1)$
-uniformly by \cref{landing_law}. In the remaining $l_*-s_*$ steps
-the mark can change only from starts of size $O_f(2^{l_*-s_*})$,
-a proportion $O_f(2^{l_*-w_0})=o(1)$. Keeping just these histories
-proves the first bound. On the original pair only the test at
-$l_*$ was made.
+By \cref{eng_pair_lemma}, the probability that the fair pair has
+yet to coalesce at $s_*$ is
+\[
+ O((1+2A_*)/\sqrt{s_*})=O(\lambda')+o(1).
+\]
+Choose $\lambda'$ small enough that this probability is at most
+$1/2$ for large $N$. On a generated history with coalescence by
+$s_*$, the fresh sites coincide and the adjusted counts agree. The
+new interval still starts at zero and has log length at least
+$w_0-s_*$. Its mean mark is $p+o(1)$ uniformly by \cref{landing_law}.
+During the remaining $l_*-s_*$ steps the mark can change only for
+starts of size $O_f(2^{l_*-s_*})$. Their proportion is
+$O_f(2^{l_*-w_0})=o(1)$. Restricting to these coalesced histories
+proves the first bound. For the original pair we test only at
+$l_*$.
 
 For the second bound take $V_0=3^{-A_*}q_0^Nt$ and introduce all
 positions $|y|\le A_*$ at time zero with exponents $A_*+y$.
 We have $2l_*$ fair bits at exponentially small cost since
-$b_0 N-\theta A_*-2l_*\gg N$. By halving, all paths stay above the
-defects through $2l_*$ except on exponentially small mass. As for
-the old interval, follow paths initially within
-$b=\lceil N^{1/3}\rceil$ of either end from time zero, and keep
-representatives for the other paths at time $b$, when they are
-still between the ends. If the ends coalesce by $l_*$ then each
-path must tie an end by $l_*$, since exponent differences cannot
-skip zero. At the first tie there are at least $l_*$ fair bits
-left. By \eqref{geometric_progressions_coalesce} and the same bound
-on the errors $\Delta$, the total probability of a tie by $l_*$
-followed by failure to coalesce within another $l_*$ steps for
-any retained path is at most
+$b_0 N-\theta A_*-2l_*\gg N$. A step reduces a site by at most half,
+so all paths stay above the defects through $2l_*$ except on a set
+of exponentially small measure. As for the old interval, follow the
+paths initially within $b=\lceil N^{1/3}\rceil$ of either end from
+time zero. For the other paths, retain representatives at time $b$,
+when they are still between the ends. If the ends coalesce by $l_*$,
+each path must tie an end by $l_*$, since exponent differences cannot
+skip zero. At the first tie at least $l_*$ fair bits remain.
+By \eqref{geometric_progressions_coalesce} and the same bound on the
+errors $\Delta$, the probability that any retained path ties an end by
+$l_*$ and fails to coalesce within another $l_*$ steps is at most
 \[
  O\big((1+b+A_*/\sqrt b)\sqrt{(\log_2 N)/l_*}\big)+o(1)=o(1).
 \]
-This estimate precedes restriction to $\mathcal E$. On $\mathcal E$
-outside these exceptions all paths share the site at $2l_*$ and
-keep their marks to that time, so every required mark is one.
+This estimate holds before restricting to $\mathcal E$. On $\mathcal E$
+outside these exceptions, all paths share the site at $2l_*$ and keep
+their marks until then. Thus every required mark is one.
 
 \emph{9. Stability under a redraw.}
 For the current block let $\mathcal I$ be the cell of
 \eqref{geometric_progressions_cell} containing $t$. Given
 $\mathcal I$, draw $t'$ independently of $t$ and uniformly on
-$\mathcal I$. Both marginals are uniform on $[0,1)$. We show
-that, except on joint probability $o(1)$, replacing $t$ by $t'$
-preserves $\mathcal E$ and every remaining update, for every
+$\mathcal I$. Both marginals are uniform on $[0,1)$. Except on a set
+of joint probability $o(1)$, replacing $t$ by $t'$ preserves
+$\mathcal E$ and all remaining updates simultaneously for every
 allowed input pair in every block with upper index $k'\le k$.
 
 Each of the finitely many starts concerned has argument $Zt$ with
@@ -1002,34 +1053,35 @@ On full cells set
  z=Zt,\qquad v=Z(t'-t).
 \]
 The joint measure has weight $dz\,dv/(ZH_Z)$ with $|v|\le H_Z$.
-The incomplete cell costs $o(1)$. To bound disagreement from
-above, drop the same-cell restriction. At fixed $v$ the shift
-$\lfloor z+v\rfloor-\lfloor z\rfloor$ is either $\lfloor v\rfloor$
-or $\lfloor v\rfloor+1$. Bound the integral by the sum for these
-two fixed integer shifts, each over all $0\le z<Z$, using $T$ on
-all integers. For $z$ uniform on this interval use
-$u=\lceil N^{0.98}\rceil$ low bits of $\lfloor z\rfloor$. The
-incomplete period costs $O(2^u/Z)=o(1)$ uniformly, since
-$\log_2 Z\ge b_0N-O(\sqrt N)$. For each shift apply
-\cref{pair_low_digits,eng_pair_lemma} with initial gap zero.
+The incomplete cell contributes $o(1)$. For an upper bound on the
+probability of disagreement we may drop the same-cell restriction.
+At fixed $v$ the shift $\lfloor z+v\rfloor-\lfloor z\rfloor$ is
+either $\lfloor v\rfloor$ or $\lfloor v\rfloor+1$. We thus bound
+the integral by the sum of the integrals for these two fixed shifts
+over all $0\le z<Z$, using $T$ on all integers. For $z$ uniform
+on this interval, consider the $u=\lceil N^{0.98}\rceil$ low bits
+of $\lfloor z\rfloor$. The incomplete period contributes
+$O(2^u/Z)=o(1)$ uniformly, since $\log_2 Z\ge b_0N-O(\sqrt N)$.
+For each shift apply \cref{pair_low_digits,eng_pair_lemma} with
+initial gap zero.
 The probability of disagreement in site or count at time $u$ is
 \[
  O\big(\sqrt{\log_2(3+H_Z)/u}\big)+o(1)=O(N^{-0.015})+o(1).
 \]
-Integration with $dv/H_Z$ over $[-H_Z,H_Z]$ costs a factor two, even
-for $H_Z<1$. Each remaining block duration and $l_*$ exceed $u$
-eventually because the grid and $m$ are fixed. Equality of sites
-and counts at $u$ therefore suffices for all these observations.
-A finite union proves stability.
+Integration with $dv/H_Z$ over $[-H_Z,H_Z]$ costs a factor of two,
+even for $H_Z<1$. Each remaining block duration and $l_*$ eventually
+exceed $u$ because the grid and $m$ are fixed. Equality of sites and
+counts at $u$ therefore ensures agreement at all observation times.
+A union bound over the finitely many starts proves stability.
 
 \emph{10. Successive transitions.}
-For a fixed current pair let $a(t)$ be its output state. Let
-$B_a(t)$ indicate that $\mathcal E$ holds and the remaining
-transitions from $a$ succeed with both final distances at most
-$\lambda'$. Set $B_a=0$ at failure. Let $K(a)$ be the probability
-of output $a$ from the current pair under the rounded normal
-transition. First use stability under the redraw and then
-conditional independence given $\mathcal I$ to get
+For a fixed current pair let $a(t)$ be its output state. Let $B_a(t)$
+indicate the event that $\mathcal E$ holds and the remaining transitions
+from $a$ succeed with both final distances at most $\lambda'$. Set
+$B_a=0$ at failure. Denote by $K(a)$ the probability of output $a$ from
+the current pair under the rounded normal transition. Stability under
+the redraw, followed by conditional independence given $\mathcal I$,
+gives
 \[
  \begin{aligned}
  \E B_{a(t)}(t)
@@ -1044,15 +1096,17 @@ the entire $[0,1]$-valued test $a\mapsto\E[B_a(t')\mid\mathcal I]$
 on each full cell. Thus the coefficient of $\delta^2/a_*^4$ is
 independent of the number of grid states.
 
-Iterate from the top down. Each remaining expectation is for
-a fixed input state with the original uniform law of $t$, so
-the errors add using the worst bound over the input states at
-each step. Let $P_{\mathrm{grid}}$ be the probability that the
-normal chain from $(a_*,a_*)$, with fresh independent increments,
-stays on the grid and ends with both distances at most $\lambda'$.
-The corresponding event for the original updates together with
-$\mathcal E$ has probability
-$P_{\mathrm{grid}}\Pr(\mathcal E)+O(m\delta^2/a_*^4)+o(1)$.
+We iterate from the top down. Each remaining expectation has a
+fixed input state and the original uniform law of $t$. We can therefore
+bound the total error by summing over the steps, using the largest
+error over the input states at each step.
+Let $P_{\mathrm{grid}}$ be the probability that the normal chain from
+$(a_*,a_*)$, with fresh independent increments, stays on the grid and
+ends with both distances at most $\lambda'$. For the original updates,
+the probability of the corresponding event together with $\mathcal E$ is
+\[
+ P_{\mathrm{grid}}\Pr(\mathcal E)+O(m\delta^2/a_*^4)+o(1).
+\]
 Both final positions then belong to $[-A_*,A_*]$. Now
 \eqref{geometric_progressions_final} supplies the final marks and
 \eqref{geometric_progressions_block} propagates them through the
@@ -1067,43 +1121,44 @@ probabilities gives
 
 \emph{11. Reflection.}
 Take $a_*=\lambda'/4$. First omit rounding, the added margin and the
-cap. The excess on each side above $a_*$ starts at zero and evolves
-by $z\mapsto\max(0,z+G)$ for independent centered normal increments
+cap. On each side the excess above $a_*$ starts at zero and evolves
+by $z\mapsto\max(0,z+G)$ with independent centered normal increments
 $G_1,\ldots,G_m$ of variance $\delta/2$. Expanding the recursion
-gives the final value
+expresses the final excess as
 \[
  \max(0,S_1,\ldots,S_m),\qquad S_j=G_m+\cdots+G_{m-j+1}.
 \]
-At the first crossing of $S_j$ above $x>0$ the remaining sum is
-conditionally symmetric. Thus the conditional probability that
-$S_m>x$ is at least $1/2$, giving
+At the first crossing of $S_j$ above $x>0$, the sum of the remaining
+increments is conditionally symmetric. The conditional probability
+that $S_m>x$ is therefore at least $1/2$, so
 \[
  \Pr(\max_{j\le m} S_j\le x)\ge1-2\Pr(S_m>x)=\Pr(|S_m|\le x).
 \]
-At $x=\lambda'/4$ this is at least $c_1/\sqrt C$ for an absolute
-$c_1>0$, by integrating the centered normal density of variance
-$(C-1)/2$. The two sides of this normal chain are independent,
-so with probability at least $c_1^2/C$ both final distances are
-at most $\lambda'/2$.
+At $x=\lambda'/4$, the probability on the right is at least
+$c_1/\sqrt C$ for an absolute $c_1>0$, by integration of the centered
+normal density of variance $(C-1)/2$. The two sides of this normal
+chain are independent, so with probability at least $c_1^2/C$ both
+final distances are at most $\lambda'/2$.
 
 Choose $h_*$ so that $2m h_*\le\lambda'/4$. Each unrounded update
 is Lipschitz with constant one in its input distance, so the margin
-and rounding cost at most $2m h_*$ altogether. Choose $a^*$ large
-enough that the chance of exceeding the grid at any of the $m$ steps
-is at most $c_1^2/(2C)$. Then $P_{\mathrm{grid}}\ge c_1^2/(2C)$.
-In \eqref{geometric_progressions_reduction} let $m$ increase for
-each fixed $C$, choosing the grid anew before taking the limit in $N$.
+and rounding together change each final distance by at most $2m h_*$.
+Choose $a^*$ large enough that the probability of exceeding the grid
+at any of the $m$ steps is at most $c_1^2/(2C)$. Then
+$P_{\mathrm{grid}}\ge c_1^2/(2C)$. In
+\eqref{geometric_progressions_reduction} let $m$ increase for each
+fixed $C$, choosing the grid anew before taking the limit in $N$.
 Since $m\delta^2=(C-1)^2/m\to0$, the assertion follows with
 $c=c_1^2/4$.
 \end{proof}
 
 \subsection{Extreme frequencies}
 
-For integral $r,s$ and $q=2^r3^s>1$, the case $D_q=0$ is exactly
+For integers $r,s$ and $q=2^r3^s>1$, we have $D_q=0$ exactly when
 $q=q_0^h$ with $h=-s$ a positive integer. To pass from persistence
-on $[0,1)$ to a conclusion for almost every $t>0$, we need a
-lower bound on every interval of multipliers, independent of
-the interval. We keep the normalized Lebesgue law $\Pr_J$.
+on $[0,1)$ to a conclusion for almost every $t>0$, we need a lower
+bound uniform over all intervals of multipliers. We use normalized
+Lebesgue measure $\Pr_J$ on each interval.
 
 \begin{proposition}[A bound on every interval]\label{prop_local_extremes}
 Let $q=q_0^h$ with $h\ge1$ integral, and let $f$ be a binary mark
@@ -1121,21 +1176,26 @@ with the absolute constant of \cref{lem_persistence}.
 \begin{proof}
 For the first bound suppose $p>0$ and put $n=\lceil N/C\rceil$.
 Apply \cref{lem_persistence} at ratio $4/3$ starting at index $hn$.
-Its block $[hn,Chn]$ contains $hj$ for every $n\le j\le N$,
-since $Cn\ge N$. Hence on the event in that lemma
-$\bar f_N\ge1-(n-1)/N>1-1/C$. This gives the lower bound at
-threshold $1-1/C$ on $[0,1)$.
+The block $[hn,Chn]$ contains $hj$ for every $n\le j\le N$, since
+$Cn\ge N$. On the event in that lemma we therefore have
+\[
+ \bar f_N\ge1-(n-1)/N>1-1/C.
+\]
+This gives the lower bound at threshold $1-1/C$ on $[0,1)$.
 
 To transfer the estimate, fix a Lipschitz function $\psi$ on $[0,1]$.
-For $x\ge0$ put $\mathcal R_N(x)=\int_0^x\psi(\bar f_N(t))\,dt$.
+For $x\ge0$ define
+\[
+ \mathcal R_N(x)=\int_0^x\psi(\bar f_N(t))\,dt.
+\]
 Dilation by $q$ shifts the indices by one, so
-$|\bar f_N(qt)-\bar f_N(t)|\le1/N$. For dilation by three and $x>0$ use
-\cref{lem_row_shifts} at $v=a_q k+\log_2 x$ to get
+$|\bar f_N(qt)-\bar f_N(t)|\le1/N$. For dilation by three and $x>0$,
+\cref{lem_row_shifts} at $v=a_q k+\log_2 x$ gives
 \[
  \int_0^x|f(\lfloor 3tq^k\rfloor)-f(\lfloor tq^k\rfloor)|\,dt
       =x\|F_{v+\theta}-F_v\|_1\ll_{x,q,f} k^{-1/2}.
 \]
-Average over $k$ and use the Lipschitz bound. For $u=q,3$ we get
+Averaging over $k$ and using the Lipschitz bound gives, for $u=q,3$,
 \[
  \mathcal R_N(ux)-u\mathcal R_N(x)
  =u\int_0^x \bigl(\psi(\bar f_N(ut))-\psi(\bar f_N(t))\bigr)\,dt
@@ -1144,31 +1204,34 @@ Average over $k$ and use the Lipschitz bound. For $u=q,3$ we get
 The functions $\mathcal R_N$ vanish at zero and have a common Lipschitz
 bound. Every subsequence has a further subsequence converging locally
 uniformly to some $\mathcal R$. On $(0,\infty)$ the continuous function
-$\mathcal R(x)/x$ is invariant under $q,3$ and their inverses. Their
-products generate a dense group since $\ln q/\ln 3$ is irrational
-by unique factorization. Indeed the additive group of their logarithms
-has arbitrarily small positive elements by the pigeonhole principle.
-Hence $\mathcal R(x)=x\mathcal R(1)$, which gives along the full sequence
+$\mathcal R(x)/x$ is invariant under multiplication by $q,3$ and
+their inverses. These factors generate a dense group, since
+$\ln q/\ln 3$ is irrational by unique factorization. Indeed, the
+pigeonhole principle gives arbitrarily small positive elements in
+the additive group generated by their logarithms. Continuity now
+gives $\mathcal R(x)=x\mathcal R(1)$. Since this identity holds for
+every subsequential limit, along the full sequence we have
 \[
  \E_J\psi(\bar f_N)-\E_{[0,1)}\psi(\bar f_N)
      =\frac{\mathcal R_N(b)-\mathcal R_N(a)}{b-a}
        -\mathcal R_N(1)\longrightarrow0 .
 \]
-Take $\psi$ zero up to $1-\epsilon$, one from $1-1/C$ onwards
-and linear in between. Its mean on $[0,1)$ has lower limit at
-least $cp/C$. Since $\psi(\bar f_N)\le\ind_{\{\bar f_N>1-\epsilon\}}$,
-the comparison gives the first bound on $J$. For the other use
-the mark $1-f$ on positive integers, extended by zero at zero.
-Its average is at most $1-\bar f_N$, so the upper tail for this
-mark implies the required lower tail.
+Take $\psi$ to be zero up to $1-\epsilon$, one from $1-1/C$ onward
+and linear in between. Applying this function to the sampled average
+and integrating over $[0,1)$ gives a lower limit of at least $cp/C$.
+Since $\psi(\bar f_N)\le\ind_{\{\bar f_N>1-\epsilon\}}$, the comparison
+gives the first bound on $J$. For the second bound use the mark
+$1-f$ on the positive integers, extended by zero at zero. Its average
+is at most $1-\bar f_N$, so the upper tail for this mark implies the
+required lower tail.
 \end{proof}
 
 \begin{lemma}[Extremes for a fixed mark]\label{lem_extremes_fixed_mark}
 Fix a binary mark $f$ of mean $p$, a ratio $q=(4/3)^h$ with $h$
-a positive integer and an unbounded set $\mathcal N$ of positive
-integers. For Lebesgue almost every $t>0$, along $N\in\mathcal N$
-the upper limit of $\bar f_N(t)$ is
-one if $p>0$ and the lower limit is zero if $p<1$.
+a positive integer, and an unbounded set $\mathcal N$ of positive
+integers. For Lebesgue almost every $t>0$ and along $N\in\mathcal N$,
+the upper limit of $\bar f_N(t)$ is one if $p>0$, and the lower limit
+is zero if $p<1$.
 \end{lemma}
 
 \begin{proof}
@@ -1180,17 +1243,17 @@ On every interval $J$ that proposition gives
  \qquad (L\ge1).
 \]
 The unions decrease with $L$, so their intersection has the same
-lower bound. Its complement in $(0,\infty)$ has no density point
-and is null by \cref{lem_probability_density}. For $p<1$ the same
-argument with $c(1-p)/C$ gives infinitely many lengths with
-$\bar f_N<\epsilon$ almost everywhere. Intersect over a sequence
-$\epsilon\downarrow0$. This argument requires no independence of
-the events at different lengths.
+lower bound on every interval. Its complement in $(0,\infty)$
+therefore has no density point and is null by
+\cref{lem_probability_density}. For $p<1$, the same argument with
+$c(1-p)/C$ gives infinitely many lengths with $\bar f_N<\epsilon$
+almost everywhere. Intersect the resulting sets of full measure
+over a sequence $\epsilon\downarrow0$. The events at different
+lengths need not be independent.
 \end{proof}
 
-We next remove the dependence of the exceptional set on the
-mark and allow the sampled indices to depend on $t$. The set of
-averaging lengths remains fixed in advance.
+We can choose both the mark and the sampled indices after observing
+$t$. The set of averaging lengths must still be fixed in advance.
 
 \begin{theorem}[Simultaneous sampling]
 \label{geometric_progressions_simultaneous}
@@ -1210,33 +1273,33 @@ variation to the point mass $\boldsymbol\delta_v$. Moreover,
  \liminf_{\substack{N\to\infty\\N\in\mathcal N}}B_N=\inf S_f,\qquad
  \limsup_{\substack{N\to\infty\\N\in\mathcal N}}B_N=\sup S_f .
 \]
-With all lengths the set of subsequential limits of $B_N$ is the
-closed interval $[\inf S_f,\sup S_f]$.
+When all averaging lengths are allowed, the set of subsequential
+limits of $B_N$ is the closed interval $[\inf S_f,\sup S_f]$.
 \end{theorem}
 
 \begin{proof}
 The lower density condition is equivalent to $k_i\le di$ for all
-$i$ and some positive integer $d$. Indeed, the fraction selected
-through $k_i$ is $i/k_i$, so a positive lower density bounds
-$k_i/i$ eventually, and hence everywhere after enlarging $d$.
-Conversely $k_i\le di$ puts at least $\lfloor X/d\rfloor$ selected
-indices in $[1,X]$.
+$i$ with a single positive integer $d$. Indeed, the fraction selected
+through $k_i$ is $i/k_i$, so positive lower density bounds $k_i/i$
+eventually. Enlarging $d$ covers the remaining indices. Conversely,
+$k_i\le di$ guarantees at least $\lfloor X/d\rfloor$ selected indices
+in $[1,X]$.
 
 For every $y\in U_3$ take the indicator of $\mathcal G_y$, extended by
 zero at zero. Its density is positive by the proof of
-\cref{lem_zero_variance_marks}. Apply the upper limit in
-\cref{lem_extremes_fixed_mark} at ratio $q_0$ along lengths
+\cref{lem_zero_variance_marks}. Apply the upper limit assertion of
+\cref{lem_extremes_fixed_mark} at ratio $q_0$ along the lengths
 $d\mathcal N=\{dN:N\in\mathcal N\}$ for all integers $d\ge1$.
-Intersect these full-measure sets over $d$ and $y$, and also require
-the eventual avoidance of the exceptional rays for every $B$ proved
-above. This is a countable intersection.
+Intersect these sets of full measure over $d$ and $y$. Also require
+the samples to avoid the exceptional rays eventually for every
+$B$, as proved above. This is a countable intersection.
 
-Fix $t$ in this set and now choose $f$ and $(k_i)$. Given $v\in S_f$,
-choose $y\in U_3$ above the defects with $f(y)=v$. On $\mathcal G_y$
-the mark equals $v$. Choose $d$ with $k_i\le di$.
-Each of the first $N$ sampled values different from $v$ accounts
-for a distinct failure of membership in $\mathcal G_y$ among
-the first $dN$ indices. Thus
+Fix $t$ in this set, then choose $f$ and $(k_i)$. For a given
+$v\in S_f$, choose $y\in U_3$ above the defects with $f(y)=v$.
+Throughout $\mathcal G_y$ the mark equals $v$. Choose $d$ with
+$k_i\le di$. Each of the first $N$ samples whose value differs
+from $v$ gives a distinct index with a start outside $\mathcal G_y$
+among the first $dN$ indices. Thus
 \[
  \begin{aligned}
  \dTV(\nu_N,\boldsymbol\delta_v)
@@ -1245,13 +1308,15 @@ the first $dN$ indices. Thus
                           \ind_{\mathcal G_y}(x_k(t))\right).
  \end{aligned}
 \]
-The right hand side tends to zero along some subsequence of
-$N\in\mathcal N$. Boundedness gives $B_N\to v$ there.
-Since this works for each $v\in S_f$ and all but finitely many
-$b_i$ belong to $S_f$, both endpoint identities follow even
-when the endpoints are unattained. With all lengths,
-$|B_{N+1}-B_N|\le2\|f\|_\infty/(N+1)$, so successive crossings
-approach every interior point of the interval.
+The right-hand side tends to zero along a subsequence of
+$N\in\mathcal N$. Boundedness gives $B_N\to v$ along this subsequence.
+This holds for each $v\in S_f$, and all but finitely many $b_i$ belong
+to $S_f$. Together these facts give both endpoint identities even
+when the endpoints are unattained. When all lengths are allowed,
+\[
+ |B_{N+1}-B_N|\le2\|f\|_\infty/(N+1),
+\]
+so successive crossings approach every interior point of the interval.
 \end{proof}
 
 \begin{proof}[Proof of \cref{theorem_d_mark_at_related_starts}\textup{(6)}
@@ -1264,8 +1329,9 @@ $k_i=O(i)$ gives positive lower density of the selected indices,
 \subsection{Visits to one and to five}
 
 Taking $k_i=hi$ in \cref{geometric_progressions_simultaneous} gives
-one exceptional set for all positive integral powers of $4/3$.
-We give the consequence at $h=1$ for the indicator of $V=P(1)$.
+one exceptional set for all positive integer powers of $4/3$.
+At $h=1$ we obtain the following criterion for the indicator of
+$V=P(1)$.
 
 \begin{corollary}[Visitor averages]\label{geometric_progressions_visitors}
 Fix an unbounded set $\mathcal N$ of positive integers. Every
@@ -1281,12 +1347,11 @@ positive Lebesgue measure.
 If every positive start visits $1$, the summands are eventually
 one for every $t>0$. Conversely, if some start misses $1$, then
 $0<\rho<1$ by \cref{landing_law_lower_bound,misses_dichotomy}.
-The indicator of $V$ is invariant, since the orbit of $1$
-returns to $1$. Apply
-\cref{theorem_d_mark_at_related_starts}\textup{(6)} with
-$f=\ind_V$ and $k_i=i$. For almost every $t>0$ the lower and
-upper limits along $\mathcal N$ are zero and one. The set of
-convergence therefore has measure zero.
+The indicator of $V$ is invariant since the orbit of $1$ returns to
+$1$. By \cref{theorem_d_mark_at_related_starts}\textup{(6)} with
+$f=\ind_V$ and $k_i=i$, for almost every $t>0$ the lower and upper
+limits along $\mathcal N$ are zero and one. The set of multipliers
+for which the averages converge therefore has measure zero.
 \end{proof}
 
 The convergence question in \cref{geometric_progressions_visitors}
@@ -1294,13 +1359,14 @@ remains open. If some start misses $1$, the almost-everywhere
 oscillation gives no conclusion at a prescribed multiplier such as
 $t=1$.
 
-For passage through $5$ we need no assumption about misses.
-Take $f=\ind_{P(5)}$, $p=d(5)$. Since $0<p<1$, the convergence
-at $3/2$ and the two extremes at $4/3$ give the table at the
-start of the section. They also illustrate the role of the two
-restrictions on sampling. At ratio $4/3$ the set
-$\{N:\bar f_N(t)>3/4\}$ is unbounded for almost every $t$. Choosing
-it as the set of lengths after seeing $t$ precludes lower limit zero.
+For passage through $5$ we need no assumption about misses. Take
+$f=\ind_{P(5)}$, $p=d(5)$. Since $0<p<1$, convergence at $3/2$ and
+the two extremes at $4/3$ give the table at the start of the section.
+This example also illustrates the restrictions on the averaging lengths
+and on the sampled indices. At ratio $4/3$ the set
+$\{N:\bar f_N(t)>3/4\}$ is unbounded for almost every $t$. If we
+choose this set of lengths after observing $t$, the lower limit
+cannot be zero.
 
 \begin{proposition}[Choosing the indices in advance]\label{geometric_progressions_sparse}
 \begin{enumerate}
@@ -1311,10 +1377,10 @@ every $t>0$ and every mark $f$ the averages
        B_N(t)=\frac1N\sum_{i=1}^N f(\lfloor t(4/3)^{k_i}\rfloor)
 \]
 have lower limit $\inf S_f$ and upper limit $\sup S_f$.
-\item Given any sequence of lower bounds $a_i$, there are positive
-integers $k_1<k_2<\cdots$ with $k_i>a_i$ whose range has density
-zero such that for each real $q>1$, for almost every $t>0$ and every
-mark $f$,
+\item Given any sequence of lower bounds $a_i$, we can choose positive
+integers $k_1<k_2<\cdots$ with $k_i>a_i$ so that the range has density
+zero and the following convergence holds. For each real $q>1$, for
+almost every $t>0$ and every mark $f$,
 \[
        \frac1N\sum_{i=1}^N f(\lfloor tq^{k_i}\rfloor)\longrightarrow d(f).
 \]
@@ -1323,14 +1389,14 @@ The null set may depend on $q$.
 \end{proposition}
 
 \begin{proof}
-In (1) there are an integer $d\ge1$ and a fixed unbounded set
-$\mathcal N$ such that $k_N\le dN$ for $N\in\mathcal N$.
-Indeed, at each cutoff where the selected fraction is at least
-$1/d$, take $N$ to be the number selected. In the proof of
-\cref{geometric_progressions_simultaneous}, the comparison with
-the first $dN$ indices only needs $k_N\le dN$ along $\mathcal N$.
-It yields both extremes along this set. Eventual membership in
-$S_f$, as in that proof, bounds all other limit points.
+In (1), positive upper density gives an integer $d\ge1$ and a fixed
+unbounded set $\mathcal N$ such that $k_N\le dN$ for $N\in\mathcal N$.
+Indeed, at each cutoff where the selected fraction is at least $1/d$,
+let $N$ be the number selected. In the proof of
+\cref{geometric_progressions_simultaneous}, comparison with the first
+$dN$ indices requires only $k_N\le dN$ along $\mathcal N$. This
+comparison gives both extremes along that set of lengths. As in that
+proof, eventual membership in $S_f$ bounds all other limit points.
 
 For (2), enumerate the indicators $h$ of individual completed
 labels for all finite defect sets
@@ -1339,44 +1405,54 @@ family of binary marks. Write
 \[
               g_{k,q}(t)=h(\lfloor tq^k\rfloor)-d(h).
 \]
-For fixed $h$ and integer $M\ge1$, put
-$A_h(z)=\int_0^z(h(\lfloor x\rfloor)-d(h))\,dx$.
-As $A_h(z)=o(z)$, we have
+For fixed $h$ and an integer $M\ge1$, define
+\[
+ A_h(z)=\int_0^z(h(\lfloor x\rfloor)-d(h))\,dx.
+\]
+Since $A_h(z)=o(z)$, we have
 \[
  \sup_{0\le u\le M}\left|\int_0^u g_{k,q}(t)\,dt\right|
  \le q^{-k}\sup_{0\le z\le Mq^k}|A_h(z)|\longrightarrow0
 \]
 uniformly for $q$ in any compact subinterval of $(1,\infty)$.
-For fixed $\ell$, the step function $g_{\ell,q}$ has a bounded
-number of pieces on $[0,M]$ uniformly on the same compact interval.
-Thus $\int_0^M g_{k,q}g_{\ell,q}\to0$ uniformly there.
+For fixed $\ell$, the step function $g_{\ell,q}$ has a uniformly
+bounded number of pieces on $[0,M]$ as the ratio varies over the
+same compact interval. Integrating on each piece gives the uniform
+limit
+\[
+ \int_0^M g_{k,q}g_{\ell,q}\to0.
+\]
 
-At stage $i\ge2$ use the interval $[1+1/i,i]$. Choose $k_i$
-larger than $k_{i-1}$, $2^i$ and the prescribed lower bound so
-that for the first $i$ indicators, integers $1\le M\le i$ and
-$1\le j<i$,
+At stage $i\ge2$, use the interval $[1+1/i,i]$. The uniform limit
+lets us choose $k_i$ larger than $k_{i-1}$, $2^i$ and the prescribed
+lower bound so that for the first $i$ indicators and all integers
+$1\le M\le i$ and $1\le j<i$,
 \[
       \left|\int_0^M g_{k_i,q}g_{k_j,q}\right|\le2^{-i}
 \]
-throughout this interval. Take $k_1$ above its prescribed bound.
-For any fixed $q,h,M$ this estimates all pairs apart from finitely
-many. Since $|g_{k,q}|\le1$, expanding the square gives
+throughout this interval. Choose $k_1$ above its prescribed bound.
+For fixed $q,h,M$, the requirements apply at all sufficiently large
+indices and hence cover all but finitely many pairs. Since $|g_{k,q}|\le1$,
+expanding the square gives
 \[
  \int_0^M\left|\frac1N\sum_{i=1}^Ng_{k_i,q}(t)\right|^2\,dt
              \le\frac MN+O_{q,h,M}(N^{-2}).
 \]
-The bounds are summable over square lengths. Almost everywhere the
-means tend to zero along squares, hence along all lengths by
-boundedness. For fixed $q$ intersect over $h$ and $M$. For each
-defect set the limiting label masses sum to one by
-\cref{tracks_label_densities}, so convergence on individual labels
-gives convergence in total variation by truncating to finite sets.
-This gives the asserted limit for all marks at once.
+The bounds are summable over square lengths, so the means tend to
+zero almost everywhere along squares. The gaps between successive
+squares are negligible relative to their size, and boundedness thus
+gives convergence along all lengths. For fixed $q$, intersect the
+sets of full measure over $h$ and $M$. For each defect set, the
+limiting label masses sum to one by \cref{tracks_label_densities}.
+Truncating to finite sets of labels therefore gives convergence in
+total variation from convergence on individual labels. The asserted
+limit follows for all marks at once.
 \end{proof}
 
-If the averages for passage through $5$ at $4/3$ over a fixed
-infinite sampling set converge through all lengths on a set of
-multipliers of positive measure, that sampling set has density zero. Allowing a choice after seeing
-$t$ changes the answer. For almost every $t$ the indices giving
-passage through $5$ have upper density one. Selecting them alone
-gives constant averages.
+Consider the averages for passage through $5$ at $4/3$ over a fixed
+infinite set of indices. If they converge along all lengths on a set
+of multipliers of positive measure, the index set has density zero.
+This conclusion can fail if we choose the indices after observing
+$t$. For almost every $t$, the indices giving passage through $5$ have
+upper density one. Selecting just these indices makes every average
+equal to one.

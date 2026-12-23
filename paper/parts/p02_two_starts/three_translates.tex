@@ -1,21 +1,21 @@
 \section{Three prescribed translates}\label{sec:three_translates}
 
-Take $Q=2^m$ for an integer $m\ge1$ and choose a residue modulo
-$Q$ uniformly. Its three representatives in $[3Q,6Q)$ are
-$x,x+Q,x+2Q$, where $x$ is uniform on the integers of $[3Q,4Q)$.
-All three give the same first $m$ parities by
-\cref{lemma_parity_bijection}. The sites at time $m$
-still form an arithmetic progression,
+Let $Q=2^m$ for an integer $m\ge1$ and choose a residue modulo $Q$
+uniformly. Its three representatives in $[3Q,6Q)$ are $x,x+Q,x+2Q$,
+where $x$ is uniform on the integers in $[3Q,4Q)$. The three starts
+have the same first $m$ parities by \cref{lemma_parity_bijection}.
+At time $m$ the sites still form an arithmetic progression,
 \[
              T^m(x+jQ)=T^mx+j3^{J_m(x)}\qquad(0\le j\le2).
 \]
-How many of the three orbits pass through $5$? Take $F=\{5\}$,
+To count the orbits that pass through $5$, take $F=\{5\}$,
 $X=Q$, $I=[3,4]$ with the right endpoint omitted and shifts
 $Q,2Q$ in \cref{triple_independence} below. The three indicators
-converge jointly in law to independent Bernoulli variables of mean
-$d(5)$. Hence the count has limiting law $\operatorname{Bin}(3,d(5))$
-as $m\to\infty$. By \cref{mark_five_mean} all four possible counts
-have positive limiting probability.
+of a visit converge jointly in law to independent Bernoulli
+variables of mean $d(5)$. Hence the count has limiting law
+$\operatorname{Bin}(3,d(5))$ as $m\to\infty$. By
+\cref{mark_five_mean} all four possible counts have positive limiting
+probability.
 
 Fix a finite set $F$ of positive integers. Recall from
 \cref{tracks_label,tracks_label_densities} that the completed label
@@ -42,71 +42,76 @@ Either endpoint of the interval may be omitted.
 \end{theorem}
 
 This is the label assertion of
-\cref{theorem_m_three_translates}\textup{(2)}. It applies both to
-the equal gaps above and to $x,x+N,x+3N$ with $x$ uniform on the
-integers of $[N,2N]$. If either gap stays bounded, the two
-corresponding indicators of visiting $5$ agree with
-probability tending to one by \cref{tracks_interval_absorption}.
-Under independent sampling they disagree with probability
-$2d(5)(1-d(5))>0$.
+\cref{theorem_m_three_translates}\textup{(2)}. It applies both
+to the equal gaps above and to $x,x+N,x+3N$ with $x$ uniform
+on the integers in $[N,2N]$. If either gap stays bounded, the two
+corresponding indicators of a visit to $5$ agree with probability
+tending to one by \cref{tracks_interval_absorption}. Under
+independent sampling they disagree with probability $2d(5)(1-d(5))>0$.
 
 The proof gives no rate of convergence. The threshold for the
 restart in \cref{prop_real_interval_restart} is ineffective because
 \cref{lem_occupied_cells} uses the Subspace Theorem.
 
-The pair law for labels in \cref{prop_label_shift_law} leaves one
-term to estimate, the product of three centered indicators.
-\Cref{cube_scale_average} controls its integral over a range of
-scales. To recover the value at a prescribed scale by
-\cref{cor_shifts_entry_average}, we must also control the powers
-of three accumulated by the three paths. When the largest and
-smallest exponents are far apart, two exponents may still coincide.
-We combine the count limits in \cref{lem_shifts_normal_counts}
-with the estimate for a single row in \cref{tracks_normal_averages}
-to handle this case in \cref{triple_spread}.
+By the pair law for labels in \cref{prop_label_shift_law}, only
+the product of three centered indicators remains to be estimated.
+\Cref{cube_scale_average} controls the integral of this product
+over a range of scales. To recover the average at a prescribed
+scale by \cref{cor_shifts_entry_average}, we must also control the
+powers of three accumulated along the paths. Even when the largest and
+smallest exponents are far apart, two exponents may coincide.
+For this case we combine the count limits in
+\cref{lem_shifts_normal_counts} with the estimate for one row in
+\cref{tracks_normal_averages} to prove \cref{triple_spread}.
 
 \subsection{Averaging one of the three rows}
 
-Fix $\mathcal S_i\subseteq\mathbb L_F$ for $1\le i\le3$.
-Put $f_i(x)=\ind_{\{\Lambda_F^{\mathcal C}(x)\in\mathcal S_i\}}$
-and $\widetilde f_i=f_i-\varpi_F^{\mathcal C}(\mathcal S_i)$,
-extending $f_i$ by zero at nonpositive arguments before centering. Use
-\eqref{shifts_and_residues_real} with $I_0=I$, $b_0=B$ and $z$
-uniform with respect to length on $I$,
+Fix $\mathcal S_i\subseteq\mathbb L_F$ for $1\le i\le3$. Define
+\[
+ f_i(x)=\ind_{\{\Lambda_F^{\mathcal C}(x)\in\mathcal S_i\}}.
+\]
+Set $\widetilde f_i=f_i-\varpi_F^{\mathcal C}(\mathcal S_i)$,
+extending $f_i$ by zero at nonpositive arguments before centering.
+In \eqref{shifts_and_residues_real} take $I_0=I$, $b_0=B$ and
+$z$ uniform with respect to length on $I$. The integral is
 \[
  \Xi_3(w,\mathbf d,\mathbf b)=
  \E_z\prod_{i=1}^3
     \widetilde f_i\bigl(\lfloor 2^w3^{d_i}(z+b_i)\rfloor\bigr).
 \]
 Here $w$ is real, $\mathbf d\in\Z^3$, $\mathbf b\in[0,B]^3$
-and $d_1=b_1=0$. Write $D(\mathbf d)=\max_i d_i-\min_i d_i$.
-Until we use the scale integral, we allow the $b_i$ to coincide.
+and $d_1=b_1=0$. Write
+\[
+ D(\mathbf d)=\max_i d_i-\min_i d_i.
+\]
+We allow the $b_i$ to coincide until we apply the scale integral
+estimate.
 
 Recall the experiment in \cref{prop_real_interval_restart}, with
-$\theta=\log_2 3$ and $\gamma=1-\theta/2$.
-For $D(\mathbf d)\le w^{0.62}$ and even $0.02w\le n\le0.2w$,
-choose the least index $p$ minimizing $d_p$. With independent
-uniform draws $\phi\in[0,1)$ and $u\bmod 2^n$ take the odd counts
-$J_i$ over $n$ steps from the inputs
+$\theta=\log_2 3$ and $\gamma=1-\theta/2$. Suppose
+$D(\mathbf d)\le w^{0.62}$ and choose an even block length satisfying
+$0.02w\le n\le0.2w$. Let $p$ be the least index minimizing $d_p$.
+Draw $\phi\in[0,1)$ and $u\bmod 2^n$ independently and uniformly.
+Let $J_i$ be the odd counts over $n$ steps from the inputs
 \[
  3^{d_i-d_p}u+
  \left\lfloor 3^{d_i-d_p}\phi+2^w3^{d_i}(b_i-b_p)\right\rfloor .
 \]
-All three slopes are odd integers, so each word separately is
-fair given $\phi$. The restart replaces $\Xi_3$ up to
-$O(w^{-0.009})$ by its expectation at the new parameters
+All three slopes are odd integers, so conditional on $\phi$ each
+word is fair. The restart replaces $\Xi_3$, up to an error of
+$O(w^{-0.009})$, by its expectation at the parameters
 \[
  w'=w-n+\theta J_1=w-\gamma n+\theta(J_1-n/2),\qquad
  d_i'=d_i+J_i-J_1,\qquad \mathbf b'=\mathbf b .
 \]
-Row one sets the height even if $p\ne1$. The new integral uses
-one fresh $z$ independent of the counts. At the next restart
-the intercepts are recomputed.
+The first row determines the height even when $p\ne1$. All three
+rows in the new integral use the same fresh $z$, independent of
+the counts. We recompute the intercepts at the next restart.
 
-For $D(\mathbf d)=o(w^{0.62})$ and fixed sufficiently small
-$\delta>0$ use the deterministic block lengths $n_j$ of
-\cref{lem_shifts_normal_counts}. Let $J_{i,j}$ be the count on
-row $i$ in block $j$. Put
+Suppose $D(\mathbf d)=o(w^{0.62})$. For each sufficiently small
+fixed $\delta>0$, use the deterministic block lengths $n_j$ of
+\cref{lem_shifts_normal_counts}. Let $J_{i,j}$ count the odd steps
+in row $i$ of block $j$. Put
 \[
    A_i=\sum_j(J_{i,j}-n_j/2),\qquad
    w_*=w-\gamma\sum_j n_j=\delta w+O_\delta(1).
@@ -122,44 +127,50 @@ With $v_\delta=(1-\delta)/(4\gamma)$,
  \Xi_3(w,\mathbf d,\mathbf b)=\E Y_\delta+o(1),\qquad
  \E A_i=0,\qquad \E A_i^2=v_\delta w+O_\delta(1).
 \end{equation}
-The experiments continue even after a failure of the length or
-spread bound. Such failures have probability $o(1)$ at fixed
-$\delta$ and are included in the error of the first equality.
+The experiments continue even if a length or spread bound fails.
+Such a failure has probability $o(1)$ for fixed $\delta$, and the
+error in the first equality accounts for these failures.
 
 \begin{lemma}[One independent displacement]\label{triple_one_row}
 Let $w\to\infty$ with $D(\mathbf d)=o(w^{0.62})$. Fix a row $k$.
-Suppose that for each sufficiently small fixed $\delta>0$ we have
-$\mathbf A/\sqrt w\Rightarrow\mathbf Z^{(\delta)}$ with
-$Z_k^{(\delta)}$ independent of the other two coordinates jointly.
-Then $\Xi_3(w,\mathbf d,\mathbf b)\to0$. The shifts may vary.
+Suppose that for every sufficiently small fixed $\delta>0$,
+\[
+ \mathbf A/\sqrt w\Rightarrow\mathbf Z^{(\delta)}
+\]
+and $Z_k^{(\delta)}$ is independent of the pair formed by the other
+two coordinates. Then $\Xi_3(w,\mathbf d,\mathbf b)\to0$. The shifts
+may vary.
 \end{lemma}
 
 \begin{proof}
 Fix such a $\delta$ and write $\mathbf Z=\mathbf Z^{(\delta)}$.
 By \cref{lem_shifts_normal_counts} each marginal of $\mathbf Z$
-is $N(0,v_\delta)$. The same lemma allows replacement of all
-$A_i$ by $\lfloor Z_i\sqrt w\rfloor$ in \eqref{triple_iteration}
-at cost $o(1)$ for fixed $\delta$. In particular the replacement
-allows two coincident coordinates. Before taking floors the
-arguments in $Y_\delta$ are $2^{w_*}3^{d_i+A_i}(z+b_i)$. At
-each $z$ we can therefore average row $k$ independently. The
-product of the other two factors has modulus at most one, giving
+is $N(0,v_\delta)$. The same lemma lets us replace all $A_i$ by
+$\lfloor Z_i\sqrt w\rfloor$ in \eqref{triple_iteration} at a cost
+of $o(1)$ for fixed $\delta$, even if two coordinates coincide.
+Before taking floors the arguments in $Y_\delta$ are
+\[
+ 2^{w_*}3^{d_i+A_i}(z+b_i).
+\]
+For each $z$ we may therefore average row $k$ independently.
+The product of the other two factors has modulus at most one, so
 \[
  |\Xi_3(w,\mathbf d,\mathbf b)|
  \le \E_z\left|\E_{Z_k}\widetilde f_k
  \bigl(\lfloor 2^{w_*}3^{d_k+\lfloor Z_k\sqrt w\rfloor}
                           (z+b_k)\rfloor\bigr)\right|+o(1).
 \]
-Changing the variance to $1/(4\gamma)$ costs $O(\delta)$, since
-the derivative of the centered normal density in its variance
-$v$ has first norm at most $1/v$. The height $w_*+\theta d_k$
-divided by $w$ tends to $\delta$. Apply \cref{tracks_normal_averages}
-with parameter $w$ to $f_k$ on $[\min I,\max I+B]$, which contains
-every $I+b_k$. The centering is exactly $d(f_k)$ by
-\cref{tracks_label_densities}. By Cauchy--Schwarz the average
-over $I+b_k$ is at most $|I|^{-1/2}$ times the second norm on
-this fixed interval. Taking the upper limit as $w\to\infty$ at
-fixed $\delta$, then letting $\delta\downarrow0$, proves the claim.
+Replacing the variance by $1/(4\gamma)$ changes this bound by
+$O(\delta)$, since the derivative of the centered normal density
+with respect to its variance $v$ has first norm at most $1/v$.
+The height $w_*+\theta d_k$ divided by $w$ tends to $\delta$.
+Apply \cref{tracks_normal_averages} with parameter $w$ to $f_k$
+on $[\min I,\max I+B]$, which contains every $I+b_k$. The centering
+constant is $d(f_k)$ by \cref{tracks_label_densities}.
+Cauchy--Schwarz bounds the average over $I+b_k$ by $|I|^{-1/2}$
+times the second norm on this fixed interval. Taking the upper
+limit as $w\to\infty$ at fixed $\delta$ and then letting
+$\delta\downarrow0$ proves the claim.
 \end{proof}
 
 \subsection{When two exponents remain close}
@@ -168,11 +179,11 @@ If all three absolute differences $|d_i-d_j|$ divided by $\sqrt w$
 tend to infinity, \cref{lem_shifts_normal_counts} gives independent
 normal limits for the three displacements. If only $d_k$ separates
 from the other two, the lemma gives independence of $Z_k$ from
-each other coordinate separately in any joint limit $\mathbf Z$.
-This distinction matters even for normal marginals.
-For independent standard normals $U,V$ put
-$V'=\operatorname{sgn}(U)V$. Given $U$, both $V$ and $V'$
-have standard normal law, yet
+each of the other coordinates separately in any joint limit
+$\mathbf Z$. Even with normal marginals, this need not imply
+independence from the pair. For independent standard normals $U,V$
+put $V'=\operatorname{sgn}(U)V$. Given $U$, both $V$ and $V'$
+have the standard normal law, yet
 \[
              \E[UVV']=\E|U|\,\E V^2>0 .
 \]
@@ -190,12 +201,12 @@ This holds for arbitrary varying $\mathbf b$ as above.
 \end{lemma}
 
 \begin{proof}
-Take a sequence on which the modulus of the integral approaches its
-largest possible limit. The averaging identity \eqref{triple_iteration}
-will force the terminal integral to approach the same value in
-modulus with high probability. We can then select terminal
-parameters that separate the two close exponents unless their
-displacements agree on the scale $\sqrt w$.
+Consider a sequence along which the modulus of the integral tends
+to its largest possible limit. By the averaging identity
+\eqref{triple_iteration}, the modulus of the terminal integral
+must then approach the same limit with high probability. This lets
+us select terminal parameters that separate the two close exponents
+unless their displacements agree on the scale $\sqrt w$.
 
 \paragraph{Selection after a restart.}
 Write $D=D(\mathbf d)$. For real $w$, $\mathbf d\in\Z^3$ with
@@ -206,56 +217,63 @@ $d_1=0$ and $\mathbf b\in\{0\}\times[0,B]^2$ put
              \lambda\sqrt w\le D\le w^{0.62}/\lambda}}
              |\Xi_3(w,\mathbf d,\mathbf b)|.
 \]
-The sets decrease and are nonempty for every $\lambda\ge1$ since
-$w^{0.62}/\sqrt w\to\infty$. Every sequence in the lemma satisfies
-$\limsup|\Xi_3|\le\alpha$. Call a sequence \emph{maximizing} if
-$w\to\infty$, both spread conditions of the lemma hold and
-$|\Xi_3|\to\alpha$. Taking values within $1/\lambda$ of the
-respective suprema gives one such sequence. Every subsequence of
-a maximizing sequence is maximizing.
+The admissible sets decrease and are nonempty for every
+$\lambda\ge1$ since $w^{0.62}/\sqrt w\to\infty$. Every sequence
+in the lemma satisfies $\limsup|\Xi_3|\le\alpha$. Call a sequence
+\emph{maximizing} if $w\to\infty$, both spread conditions hold and
+$|\Xi_3|\to\alpha$. Choosing a value within $1/\lambda$ of each
+successive supremum gives a maximizing sequence. Every subsequence
+of a maximizing sequence is maximizing.
 
-Suppose $\alpha>0$. On a maximizing sequence pass to limits of the
-three signed differences divided by $\sqrt w$ in the extended
-real line. At most one limit is finite, since two finite limits
-would bound $D/\sqrt w$. If none is finite,
-\cref{lem_shifts_normal_counts,triple_one_row} give $\alpha=0$.
-Thus for some permutation $i,j,k$ of the indices,
+Suppose $\alpha>0$. Pass to a subsequence of a maximizing sequence
+along which the three signed differences divided by $\sqrt w$
+converge in the extended real line. At most one limit is finite,
+since two finite limits would bound $D/\sqrt w$. If none is finite,
+\cref{lem_shifts_normal_counts,triple_one_row} give $\alpha=0$,
+a contradiction. Thus for some permutation $i,j,k$ of the indices,
 \[
  \frac{d_i-d_j}{\sqrt w}\longrightarrow c\in\R,\qquad
  \frac{\min(|d_k-d_i|,|d_k-d_j|)}{\sqrt w}\longrightarrow\infty .
 \]
 
-At any fixed sufficiently small $\delta>0$, consider the event
+For any sufficiently small fixed $\delta>0$, consider the event
 \[
  \max_r|A_r|\le w^{0.55},\qquad
  \max_{r,s}|A_r-A_s|\le D/2 .
 \]
-Its complement has probability $O_\delta(w^{-0.1}+w/D^2)=o(1)$
+The probability of its complement is
+\[
+ O_\delta(w^{-0.1}+w/D^2)=o(1)
+\]
 by \eqref{triple_iteration}. On this event
 \[
  W=\delta w+O_\delta(w^{0.55}),\qquad
              D/2\le D(\mathbf d')\le3D/2 .
 \]
-Consequently $|Y_\delta|\le\alpha+o(1)$ uniformly there. Indeed any
-selection of such parameters satisfies both spread conditions at
-height $W$. This is where we use the little-oh upper bound, which
-persists under every fixed reduction of height.
+Consequently $|Y_\delta|\le\alpha+o(1)$ uniformly on this event.
+Indeed, any sequence of parameters chosen on the event satisfies
+both spread conditions at height $W$. The little-oh upper bound
+on the spread persists under any fixed reduction of the height.
 
-As $|Y_\delta|\le1$ everywhere, we have
-$\E(|Y_\delta|-\alpha)_+\to0$. Also
-$\E|Y_\delta|\ge|\E Y_\delta|\to\alpha$ by \eqref{triple_iteration}.
-It follows that
+Since $|Y_\delta|\le1$ everywhere, we have
+$\E(|Y_\delta|-\alpha)_+\to0$. Moreover,
+\[
+ \E|Y_\delta|\ge|\E Y_\delta|\to\alpha
+\]
+by \eqref{triple_iteration}. It follows that
 \[
              e_w=\E\bigl||Y_\delta|-\alpha\bigr|\longrightarrow0 .
 \]
-By Markov's inequality we may require in addition that
-$\bigl||Y_\delta|-\alpha\bigr|\le\sqrt{e_w}+1/w$. We also require
-both absolute gaps involving $k$ to stay at least half as large
-as initially. The second moment bound gives this since both gaps
-divided by $\sqrt w$ diverge in modulus. All these requirements
-hold together with probability tending to one. In particular we
-can impose them on a choice from any event of probability bounded
-below by a positive constant.
+By Markov's inequality we may also require
+\[
+ \bigl||Y_\delta|-\alpha\bigr|\le\sqrt{e_w}+1/w.
+\]
+We further require both absolute gaps involving $k$ to remain at
+least half their initial size. The second moment bound suffices
+because both gaps divided by $\sqrt w$ diverge in modulus. All
+these conditions hold together with probability tending to one.
+Hence we can select an outcome satisfying them in any event whose
+probability is bounded below by a positive constant.
 
 \paragraph{A finite nonzero gap.}
 Suppose $c\ne0$. The new signed gap on the original scale is
@@ -263,20 +281,23 @@ Suppose $c\ne0$. The new signed gap on the original scale is
  Q=\frac{d'_i-d'_j}{\sqrt w}
       =\frac{d_i-d_j}{\sqrt w}+\frac{A_i-A_j}{\sqrt w}.
 \]
-By \eqref{triple_iteration},
-$\E Q\to c$ and $\limsup\E Q^2\le c^2+4v_\delta\le c^2+1/\gamma$.
+By \eqref{triple_iteration}, $\E Q\to c$ and
+\[
+ \limsup\E Q^2\le c^2+4v_\delta\le c^2+1/\gamma.
+\]
 Cauchy--Schwarz gives
 \[
  |\E Q|\le |c|/2+
       \bigl(\E Q^2\,\Pr(|Q|>|c|/2)\bigr)^{1/2}.
 \]
-Thus the lower limit of this probability is at least
-$c^2/(4(c^2+1/\gamma))>0$ for every small fixed $\delta$.
+Thus the lower limit of the tail probability in this inequality
+is at least $c^2/(4(c^2+1/\gamma))>0$ for every sufficiently small
+fixed $\delta$.
 
-Take $\delta_l\downarrow0$. For each $l$ take $w$ sufficiently
-large on the sequence at this fixed $\delta_l$. Select an outcome
-with $|Q|>|c|/2$ satisfying the preceding requirements. In doing
-so we may arrange
+Let $\delta_l\downarrow0$. For each $l$ choose $w$ sufficiently
+large along the sequence with $\delta_l$ fixed. We can select an
+outcome with $|Q|>|c|/2$ satisfying the preceding requirements
+and arrange that
 \[
  \begin{gathered}
    l\le W\le2\delta_l w,\qquad D(\mathbf d')\le W^{0.62}/l,
@@ -284,68 +305,79 @@ so we may arrange
    \min(|d'_k-d'_i|,|d'_k-d'_j|)\ge l\sqrt W .
  \end{gathered}
 \]
-Indeed at each fixed $\delta_l$ the upper spread ratio tends to
-zero and the two displayed gap ratios tend to infinity on the
-retained events. The third gap satisfies
+Indeed, for fixed $\delta_l$ the spread divided by the indicated
+power of the new height tends to zero on the retained events.
+Both gaps involving the separated row grow faster than the square
+root of the new height. The remaining gap satisfies
 \[
        \frac{|d'_i-d'_j|}{\sqrt W}>
                     \frac{|c|}{2\sqrt{2\delta_l}} .
 \]
-This gives a maximizing sequence with all three gaps diverging
-on its own square-root scale, already excluded. Hence no maximizing
-sequence can have a finite nonzero limiting gap.
+On the resulting maximizing sequence all three absolute gaps
+divided by the square root of the new height tend to infinity.
+We have already excluded this case, so no maximizing sequence can
+have a finite nonzero limiting gap.
 
 \paragraph{A vanishing gap.}
-We are left with $c=0$. At every fixed sufficiently small $\delta$,
+It remains to consider $c=0$. For every sufficiently small fixed
+$\delta$ we claim that
 \[
              (A_i-A_j)/\sqrt w\longrightarrow0
                          \quad\text{in probability}.
 \]
-Otherwise along a subsequence its absolute value belongs to some
-compact subinterval of $(0,\infty)$ with probability bounded below,
-using the second moments for the upper cutoff. Select outcomes
-there with the same requirements as before, now keeping $\delta$
-fixed. Since $W/w\to\delta$ and $c=0$, the signed gap
-$(d'_i-d'_j)/\sqrt W$ has a finite nonzero limit on a further
-subsequence. The selected sequence is maximizing, a contradiction.
+Otherwise, along a subsequence the absolute value of this normalized
+difference lies in a compact subinterval of $(0,\infty)$ with
+probability bounded away from zero. The second moment bounds give
+the upper endpoint of this interval. Select outcomes in this event
+satisfying the preceding requirements, now with $\delta$ fixed.
+Since $W/w\to\delta$ and $c=0$, the signed gap
+$(d'_i-d'_j)/\sqrt W$ has a finite nonzero limit along a further
+subsequence. The selected sequence is maximizing, contradicting
+the preceding case.
 
-By \cref{lem_shifts_normal_counts} on rows $i,k$ it follows that
+Combining convergence in probability of the normalized difference
+to zero with \cref{lem_shifts_normal_counts} for rows $i,k$ gives
 \[
-        (A_i,A_j,A_k)/\sqrt w\ \Rightarrow\ (Z,Z,Z')
+        (A_i,A_j,A_k)/\sqrt w\ \Rightarrow\ (Z,Z,Z'),
 \]
 where $Z,Z'$ are independent with law $N(0,v_\delta)$.
-Now \cref{triple_one_row} applies to row $k$ and again gives
-$\alpha=0$. This proves the lemma.
+Applying \cref{triple_one_row} to row $k$ now gives $\alpha=0$,
+the required contradiction.
 \end{proof}
 
 \subsection{From the scale integral to prescribed shifts}
 
 \begin{proof}[Proof of \cref{triple_independence}]
-We first apply the comparison at first entry to the centered
-product. Then we use the laws of one and two labels to remove
-the centering. We may suppose $2a\le B$, since otherwise there
-are no allowed shifts.
+The comparison at first entry bounds the average of the centered
+product. The laws of one and two labels then allow us to remove
+the centering. We may assume $2a\le B$, since otherwise there are
+no admissible shifts.
 
 \paragraph{First entry.}
-Use \cref{cor_shifts_entry_average} with $\ell=3$, $I_0=I$,
-$b_0=B$ and $\bar w=L$ a large integer. Write $R$ for the spread
-cutoff denoted by $B$ in \eqref{shifts_and_residues_spread} and
-in that corollary.
+Apply \cref{cor_shifts_entry_average} with $\ell=3$, $I_0=I$,
+$b_0=B$ and $\bar w=L$ a large integer. To distinguish the spread
+cutoff from the bound on the shifts, we write $R$ for the cutoff
+denoted by $B$ in \eqref{shifts_and_residues_spread} and in that
+corollary.
 
-\Cref{triple_spread} supplies \eqref{shifts_and_residues_spread}.
-Indeed if the latter failed, taking $R\to\infty$ and successively
-larger $w$ would give a sequence with $D/\sqrt w\to\infty$,
-$D\le2w^{0.6}=o(w^{0.62})$ and $|\Xi_3|$ bounded away from zero.
-At a first stop for large spread, \cref{lem_band_reduction} uses
-this bound only for $(w')^{0.6}<D(\mathbf d')\le2(w')^{0.6}$
-at the new height $w'$. The first stops are disjoint, so the
-bound is needed only once.
+\Cref{triple_spread} implies \eqref{shifts_and_residues_spread}.
+Indeed, if the spread estimate failed, taking $R\to\infty$ and
+successively larger $w$ would give a sequence with
+$D/\sqrt w\to\infty$, $D\le2w^{0.6}=o(w^{0.62})$ and $|\Xi_3|$
+bounded away from zero. At a first stop due to large spread,
+\cref{lem_band_reduction} uses the estimate only for
+\[
+ (w')^{0.6}<D(\mathbf d')\le2(w')^{0.6}
+\]
+at the new height $w'$. Since the events of first stopping at
+different times are disjoint, the estimate is needed only once.
 
 Now restrict the shifts to the compact set
 \[
  \mathcal B=\{(0,b_2,b_3): b_2\ge a,\ b_3-b_2\ge a,\ b_3\le B\}.
 \]
-This is where both lower bounds enter. By \cref{cube_scale_average},
+The two lower bounds on the gaps allow us to apply
+\cref{cube_scale_average}, which gives
 \[
  \sup_{\substack{\mathbf b\in\mathcal B\\
                   \mathbf d\in\Z^3,\ d_1=0}}
@@ -357,64 +389,69 @@ Thus \cref{cor_shifts_entry_average} gives
        \sup_{\mathbf b\in\mathcal B}|\Xi_3(N,\mathbf0,\mathbf b)|
                   \longrightarrow0\qquad(N\to\infty).
 \]
-In this application the exponents at first entry into $(L-1,L]$
-can depend on the entry height $L+s$. The corollary discards the
-part with spread above $R\sqrt L$ using \cref{triple_spread}.
-Rounding $d_2,d_3$ at spacing $\lceil\epsilon\sqrt L\rceil$ on
-the rest costs $O(\epsilon+L^{-1/2})$ by
-\eqref{shifts_and_residues_modulus}. Summing the absolute values
-over $O((1+R/\epsilon)^2)$ representatives leaves only the
-unconditioned first-entry bound of \cref{lem_phase_first_entry}
-to apply at fixed $L$. Hence the exponents in each scale integral
-are fixed. The limits take $N\to\infty$ first, then $L\to\infty$
-at fixed $R,\epsilon$, then $\epsilon\downarrow0$ and $R\to\infty$.
+At first entry into $(L-1,L]$ the exponents may depend on the
+entry height $L+s$. The corollary discards the part with spread
+above $R\sqrt L$ by \cref{triple_spread}. On the remaining part,
+rounding $d_2,d_3$ at spacing $\lceil\epsilon\sqrt L\rceil$
+costs $O(\epsilon+L^{-1/2})$ by \eqref{shifts_and_residues_modulus}.
+We sum the absolute values over $O((1+R/\epsilon)^2)$ representatives.
+The unconditioned first-entry bound of \cref{lem_phase_first_entry}
+then applies at fixed $L$. Each scale integral therefore has fixed
+exponents. We first let $N\to\infty$, then
+$L\to\infty$ at fixed $R,\epsilon$, and finally $\epsilon\downarrow0$
+and $R\to\infty$.
 
 \paragraph{Integer starts.}
 Take $N=\log_2 X$ and $\mathbf b=(0,h/X,k/X)$. The three floors
-are $\lfloor Xz\rfloor$ plus $0,h,k$, respectively. Rounding the
-two endpoint cells changes the law of the first floor by
-$O_I(1/X)$ in total variation. Hence uniformly in $h,k$,
+equal $\lfloor Xz\rfloor$ plus $0,h,k$, respectively. Only the
+two endpoint cells require rounding, so the law of the first
+floor differs from the uniform law on the integers of the interval
+by $O_I(1/X)$ in total variation. Hence uniformly in $h,k$,
 \[
    \E\bigl[\widetilde f_1(x)\widetilde f_2(x+h)
                          \widetilde f_3(x+k)\bigr]=o(1).
 \]
-All terms with just one or two centered factors are also $o(1)$
-by \cref{tracks_label_densities,prop_label_shift_law}. To see the
-uniformity for a moving base interval, take any sequence and pass
-to a subsequence on which $h/X,k/X$ converge. For a term beginning
-at $x+h$, replace $I+h/X$ by its limit before dilation by $X$.
-This changes $o(X)$ integers, and the pair starting there has
-shift $k-h$ still between $aX$ and $BX$. The same endpoint
-argument applies to a single factor at $x+k$.
+All terms with one or two centered factors are also $o(1)$ by
+\cref{tracks_label_densities,prop_label_shift_law}. For uniformity
+when the base interval varies, take any sequence and pass to a
+subsequence along which $h/X,k/X$ converge. For a term starting
+at $x+h$, replace $I+h/X$ by its limit before dilating by $X$.
+This changes only $o(X)$ integers. For the pair with this starting
+point the shift $k-h$ remains between $aX$ and $BX$. The same
+endpoint argument applies to a single factor at $x+k$.
 
 Expanding the product of the three indicators now gives limiting
-probability $\prod_i\varpi_F^{\mathcal C}(\mathcal S_i)$.
+probability
+\[
+ \prod_i\varpi_F^{\mathcal C}(\mathcal S_i).
+\]
 Choose finitely many labels of total mass at least $1-\epsilon$.
-Sum the errors over the individual triples of these labels.
-The remaining mass is at most $3\epsilon+o(1)$ by the marginal
-laws, and at most $3\epsilon$ for the product. Letting $\epsilon$
-decrease proves the assertion in total variation.
+Sum the errors over all triples of these labels. By the marginal
+laws the probability that at least one label lies outside the set
+is at most $3\epsilon+o(1)$. Under the product law it is at most
+$3\epsilon$. Letting $\epsilon$ tend to zero proves convergence
+in total variation.
 \end{proof}
 
 \begin{proof}[Proof of \cref{theorem_m_three_translates}\textup{(2)}]
 Take $F$ to contain the defects of all the marks in $\mathbf f$.
 By \cref{tracks_labels_and_marks,tracks_label_densities} the vector
-is a function of the completed label, carrying $\varpi_F^{\mathcal C}$
-to $\mu$. Applying this function in each coordinate of
+is a function of the completed label. This function sends
+$\varpi_F^{\mathcal C}$ to $\mu$. Applying it in each coordinate of
 \cref{triple_independence} can only decrease total variation distance.
 \end{proof}
 
-With four rows, two pairs of exponents could be widely separated
-from each other while each pair moves together. Even independent
-normal displacements for the two pairs would then require averaging
-a product of two marks at a common random height. The estimate
-in \cref{tracks_normal_averages} treats a single mark.
+With four rows, the exponents could form two widely separated
+pairs, with the exponents in each pair moving together. Even if
+the two pairs had independent normal displacements, we would have
+to average a product of two marks at a common random height.
+The estimate in \cref{tracks_normal_averages} treats a single mark.
 
 \subsection{The third moment given a residue}
 
-In the opening example each class has three members. For other
-moduli there can be two class sizes. Sampling a class by drawing
-a uniform start weights each class in proportion to its size.
+In the opening example each residue class has three members.
+For other moduli there can be two class sizes. A uniform start
+selects each class with probability proportional to its size.
 
 \begin{corollary}[A random residue class]\label{triple_residue}
 Let $x$ be uniform on $\mathcal I=[X,2X)\cap\Z$, let
@@ -428,8 +465,8 @@ $g=f-d(f)$ and $\kappa_3=d(g^3)$. Uniformly in integers $Q\ge1$,
 For the fixed $F$ of this section, list the completed $F$-labels
 of the class in increasing order of the starts. Uniformly for
 $Q\ge L/3$, the joint law of $m$ and this list is within $o(1)$
-in total variation of the law obtained by drawing $m$ with its
-actual law and then $m$ independent labels of law
+in total variation of the following law. Draw $m$ from its actual
+distribution, then draw $m$ independent labels with law
 $\varpi_F^{\mathcal C}$.
 \end{corollary}
 
@@ -438,45 +475,52 @@ Take any sequence with $X\to\infty$ and pass to a subsequence
 on which $Q/L$ has a limit in $[0,\infty]$.
 If $Q/L\to0$, the second moment in
 \cref{theorem_d_mark_at_related_starts}\textup{(4)} tends to zero.
-The conditional mean of $g$ is bounded by $2\|f\|_\infty$ in
-modulus, so its third moment tends to zero as well, and
-$m\ge\lfloor L/Q\rfloor\to\infty$.
+The conditional mean of $g$ has modulus at most $2\|f\|_\infty$,
+so its third moment tends to zero as well. The class size satisfies
+$m\ge\lfloor L/Q\rfloor\to\infty$, so the right side also tends to
+zero.
 
-Otherwise $Q/L$ stays bounded away from zero.
-Pass to a subsequence with $q=\lfloor L/Q\rfloor$ constant
-and write $L=qQ+r$, $0\le r<Q$. The smallest member is
-$\min\mathcal I+i$ with $0\le i<\min(Q,L)$. The class has size
-$q+1$ for $i<r$ and $q$ otherwise. Thus
+Otherwise $Q/L$ stays bounded away from zero. Pass to a subsequence
+with $q=\lfloor L/Q\rfloor$ constant and write $L=qQ+r$, $0\le r<Q$.
+The smallest member of the sampled class is $\min\mathcal I+i$
+with $0\le i<\min(Q,L)$. The class has size $q+1$ for $i<r$
+and $q$ otherwise. Weighting each class by its size gives
 \[
  \E m^{-2}=\frac1L\left(\frac{r}{q+1}+\frac{Q-r}{q}\right)
        \quad(q\ge1),\qquad \E m^{-2}=1\quad(q=0).
 \]
-Given either size of positive probability, the smallest member is
-uniform on a consecutive interval. Intervals of length $o(L)$ have
-total probability $o(1)$ since the sizes are bounded. On passing
-to limits of the scaled endpoints all other intervals may be
-replaced by their fixed limits dilated by $X$, with error $o(1)$.
-Any choice of up to three distinct positions then has asymptotically
-independent labels by
+Conditional on either size of positive probability, the smallest
+member is uniform on an interval of consecutive integers. Intervals
+of length $o(L)$ have total probability $o(1)$ because the class
+sizes are bounded. Pass to a subsequence along which the scaled
+endpoints converge. We may replace each remaining interval by its
+fixed limit dilated by $X$ with error $o(1)$. The labels at any
+choice of up to three distinct positions are then asymptotically
+independent by
 \cref{tracks_label_densities,prop_label_shift_law,triple_independence}.
-Indeed the gaps are multiples of $Q$ of order $X$ and the base
-interval may be translated as in the proof above. For $Q\ge L/3$
+Indeed, the gaps are multiples of $Q$ of order $X$, and the base
+interval may be translated as in the preceding proof. For $Q\ge L/3$
 this gives the whole list since $m\le3$.
 
-To compute the moment take three independent uniform draws in the
-given class, with replacement. The expectation of the product of their
-$g$ values is the required third moment. For this calculation
-apply the preceding argument with $F\cup F_f$ so the label
-determines $f$. Given the size, each pattern of positions is
-equally likely for every class of that size. In the product law
-on distinct positions any position used just once gives mean zero.
-Only three equal positions contribute, with probability $m^{-2}$
-and mean product $\kappa_3$. Boundedness and the finitely many
-patterns on the subsequence give the desired error.
+To compute the moment, draw three members of the sampled class
+independently and uniformly with replacement. The expected product
+of their $g$ values is the required third moment. Apply the
+preceding argument with $F\cup F_f$ so that the label determines
+$f$. Given the class size, every ordered triple of positions is
+equally likely, regardless of the class. Under the product law on
+distinct positions, a position used only once contributes a factor
+of mean zero. Thus only triples with all three positions equal
+contribute. Given the size, this event has probability $m^{-2}$,
+and under the product law the conditional mean of the product
+is $\kappa_3$. Boundedness and the finite number of patterns on the
+subsequence give the desired error.
 \end{proof}
 
 For an indicator of mean $p$ we have
-$\kappa_3=p(1-p)^3-(1-p)p^3=p(1-p)(1-2p)$. When $Q\ge L/3$,
-the list law gives the distribution of the conditional mean up to
-$o(1)$ in total variation. Draw the actual size $m$, then take
-a binomial count with parameters $m,p$ divided by $m$.
+\[
+ \kappa_3=p(1-p)^3-(1-p)p^3=p(1-p)(1-2p).
+\]
+When $Q\ge L/3$, the list law gives the distribution of the
+conditional mean up to $o(1)$ in total variation. Draw the actual
+size $m$, then draw a binomial count with parameters $m,p$ and
+divide the count by $m$.

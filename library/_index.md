@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-12-21T20:57:18Z
+updated: 2026-12-22T23:13:12Z
 ---
 
 # library
@@ -885,6 +885,11 @@ ratio bound 1/log_4 d_d, and the exact value of d_s = d_d^- on intervals
 with the strict event, normal-domain hypothesis and translated-lattice
 statement checked. Its boundary error is compared with the stronger
 uniform endpoint estimate the survival toolkit proves, author-recorded.
+
+[[carbery_li_pang_yung_2026_refined_decoupling/_index|carbery_li_pang_yung_2026_refined_decoupling/]]: Theorem 6.1 gives the Bourgain–Demeter–Guth inequality on boxes
+adapted to a curve with bounded derivatives and nonzero torsion.
+The endpoint cases in dimensions three and four control two
+exponential sum moments for odd cycles.
 
 [[carton_2020_direct_proof_agafonov_theorem/_index|carton_2020_direct_proof_agafonov_theorem/]]: Carton (2020), unrefereed arXiv preprint (v3): direct proof that
 finite-state selection preserves normality. Lemma 6 (idea credited to

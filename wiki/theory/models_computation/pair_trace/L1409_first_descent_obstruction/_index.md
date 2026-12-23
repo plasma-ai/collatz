@@ -20,7 +20,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-24T22:50:00Z
-updated: 2026-10-24T22:51:42Z
+updated: 2026-12-22T21:08:49Z
 ---
 
 # theory/models_computation/pair_trace/L1409_first_descent_obstruction
@@ -66,9 +66,9 @@ telescope to that block inequality with C=0.
 The theorem does not refute a logarithmic bound on M itself, the Collatz
 conjecture, or a supplier using the full odd unit cofactor, time, history,
 or signed spatial averages. Those functions need not obey this block
-condition. In particular, it does not refute
-[[theory/models_computation/pair_trace/L1408_maximum_clock_payment/_index|the
-open larger-endpoint window bound]]. Its role in a whole-convergence
+condition. The
+[[theory/models_computation/pair_trace/L1408_maximum_clock_payment/_index|refutation of the larger-endpoint window bound]]
+uses a separate family of adjacent pairs. The role of L1409 in a whole-convergence
 attempt is explained in
 [[research/spine_potential/adjacent_pair_trace/arithmetic_correction/descent_stopped_payments|the
 surplus bridge and its unpaid landing slack]].

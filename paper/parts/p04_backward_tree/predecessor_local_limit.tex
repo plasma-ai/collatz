@@ -2,9 +2,10 @@
 \label{sec:predecessor_local_limit}
 
 At shortcut time $H$ we prescribe the target $T^Hx=y$, the odd count
-$J_H(x)=n$ and a class of the positive start $x$. Earlier visits
-to $y$ are allowed. We write $P_{H,n}(y)$ for the set before the
-class restriction and $U_3$ for the positive integers prime to three.
+$J_H(x)=n$ and the residue class of the positive integer $x$. Earlier
+visits to $y$ are allowed. We write $P_{H,n}(y)$ for the set of such
+starts without the residue restriction and $U_3$ for the positive
+integers prime to three.
 
 The binary digits in the class fix part of the path. For instance,
 the class $5\bmod 8$ gives
@@ -13,10 +14,11 @@ the class $5\bmod 8$ gives
  \qquad(v\ge0).
 \]
 The remaining path starts in the class $2\bmod3$ and must have
-$n-1$ odd departures in $H-3$ steps. Its displacement from twice
-the odd count is $H-2n-1$. In general, $j$ prescribed bits fixing
-$i$ odd departures change the displacement by $2i-j$. They also
-multiply the odd part of the modulus by $3^i$.
+$n-1$ odd departures in $H-3$ steps. The remaining time minus twice
+the remaining odd count is $H-2n-1$. In general, if $j$ prescribed
+bits fix $i$ odd departures, removing this prefix changes the
+displacement by $2i-j$ and multiplies the odd part of the modulus
+by $3^i$.
 
 \begin{theorem}[Local limit at a fixed target]\label{ll_theorem_f1}
 Fix $y\in U_3$, $A>0$, $0<\epsilon<1$ and a finite set $\mathcal P$
@@ -28,7 +30,8 @@ of odd primes. Let $n\to\infty$ with $|H-2n|\le A\sqrt n$.
  =\frac{(c_y+o(1))\,2^H}{3^n\sqrt{\pi n}}\,
       \exp\left(-\frac{(H-2n)^2}{4n}\right).
 \]
-They have an absolute positive lower bound and are unbounded above.
+These constants have an absolute positive lower bound and are unbounded
+above.
 \item Let $j\ge0$, let $q\ge1$ have all its prime factors in
 $\mathcal P$, and take a class $a\bmod 2^jq$. Put $i=J_j(a)$
 using any positive representative. If
@@ -45,16 +48,16 @@ then
  \end{split}
 \]
 Put $L=H-j$, $k=n-i$, $N_L=L-\theta k$ and $Q=3^i q$.
-One can drop the restriction on the prime factors of the odd
-integer $q$ if, in addition,
+For odd $q$ the restriction on its prime factors may be dropped if,
+in addition,
 \[
  Q\le 2^{\delta_4 N_L},
  \qquad \delta_4=\epsilon_*(4)/512,
 \]
 where $\epsilon_*(4)$ is from \cref{eng_residue_lemma}.
 \end{enumerate}
-The errors are uniform in $H,j,q,a$ for fixed $y,A,\epsilon,\mathcal P$,
-independently of $\mathcal P$ in the smaller range.
+The errors are uniform in $H,j,q,a$ for fixed $y,A,\epsilon,\mathcal P$.
+In the smaller range they are independent of $\mathcal P$.
 \end{theorem}
 
 Part \textup{(1)} is \cref{theorem_f_backward_tree}\textup{(1)}.
@@ -68,8 +71,8 @@ two-path bound of T2 directly and frequency separation from T3.
 
 \subsection{An interval for the offset}
 
-An offset records information about the past which can disappear
-from the state $(T^tx,J_t(x))$. For example, the paths
+The offset can distinguish two paths even after their states
+$(T^tx,J_t(x))$ agree. For example, the paths
 \[
 \begin{array}{rrrrrrrrrrr}
  21&\to&32&\to&16&\to&8&\to&4&\to&2\\
@@ -77,11 +80,12 @@ from the state $(T^tx,J_t(x))$. For example, the paths
 \end{array}
 \]
 agree in both coordinates from time three onward. Each has one odd
-departure by time five, yet $2-3x/32$ is $1/32$ at $21$ and $1/8$
-at $20$. An interval such as $(0,1/8)$ distinguishes them.
-For a fixed target, time and count we can impose this interval
-on the original sample. Only the remaining word, target and count
-will be tested when comparing two paths after a meeting.
+departure by time five. At that time the offset $2-3x/32$ is $1/32$
+for the path starting at $21$ and $1/8$ for the one starting at $20$.
+The interval $(0,1/8)$ contains only the first offset.
+For a fixed target, time and count we can restrict the original sample
+to starts whose offsets lie in this interval. Once two paths meet, we
+need to test only the remaining word, target and count.
 
 Fix $A,A_0>0$, let $n\to\infty$ with $|H-2n|\le A\sqrt n$,
 and write
@@ -93,8 +97,8 @@ to lengths in the starting variable. A progression of step $q$
 therefore has about $2^K$ starts per unit of offset. Here
 $N=\gamma H+O_A(\sqrt H)$, and our hypotheses will give $K\asymp H$.
 
-Let $Y$ be a positive integer and $I$ a real interval, with either
-choice at each endpoint, such that
+Let $Y$ be a positive integer and $I$ a real interval, open or closed
+at either end, such that
 \[
  Y-I\subset(0,\infty),\qquad 2^{-A_0\sqrt H}\le w=|I|\le A_0.
 \]
@@ -104,8 +108,8 @@ allowable parity words. For an interval $I'$ put
  V_l^{I'}(h)=3^h2^{-l}\#
  \{z\in P_{l,h}(Y): w_l(z)\in\mathcal D_l,\ U_l(z)\in I'\}.
 \]
-Write $V_l^{I'}(h\mid W)$ for the part from an initial word $W$,
-with the same weight per start.
+Write $V_l^{I'}(h\mid W)$ for the contribution from starts whose
+parity words begin with $W$, with the same weight per start.
 The target, interval and word sets may vary with $H$, but
 are common to the classes under comparison. Recall that
 $U_l(z)=Y-3^h2^{-l}z$ on $P_{l,h}(Y)$.
@@ -117,9 +121,9 @@ Suppose $q\le 2^{(1-\epsilon)N}$ has all its prime factors in
 $\mathcal P$. Assume the following conditions on paths ending at $Y$.
 \begin{enumerate}
 \item If a word passes the test $\mathcal D_l$, every suffix passes
-the corresponding test. For $l\asymp H$ and $0.49l\le h\le0.51l$
-ones, passing the test on the suffix after deleting any initial
-segment of length at most $l/100$ implies passing the full test.
+the corresponding test. Conversely, suppose $l\asymp H$ and the word
+has $0.49l\le h\le0.51l$ ones. After deletion of any prefix of length
+at most $l/100$, the full word passes if the remaining suffix passes.
 \item There exist $B\ge w$ and a fixed $0<\alpha\le0.001$ with the
 following estimates for $l\asymp H$. Put $r=\lfloor\alpha l\rfloor$.
 For every fixed $\delta>0$, every enlargement $I^+$ of $I$ by at
@@ -146,15 +150,15 @@ $A,A_0,\epsilon,\mathcal P,\alpha$ and uniform bounds in
 \eqref{predecessor_local_limit_rows}.
 \end{proposition}
 
-The first bound controls a single count. The second lets us
-prescribe a prefix and sum over counts. We need both bounds for
-large moduli. For small moduli the short delay in
+The peak bound controls a single odd count. The prescribed-prefix
+bound controls the sum over counts for a given prefix. We need both
+bounds for large moduli. For small moduli the short delay in
 \cref{fa_trivial_class} applies to every word test with the same
 deletion property.
 
 \begin{lemma}[Small odd moduli]\label{ll_small_modulus}
-Suppose only condition \textup{(1)} of
-\cref{predecessor_local_limit_comparison} holds. For any odd
+Assume condition \textup{(1)} of
+\cref{predecessor_local_limit_comparison} alone. For any odd
 $q\le2^{\delta_4 N}$, with $\delta_4=\epsilon_*(4)/512$, the count in
 \eqref{predecessor_local_limit_interval} equals
 \[
@@ -165,11 +169,11 @@ condition holds at length $H$.
 \end{lemma}
 
 \begin{proof}
-Sample the $D=w2^N+O(1)$ consecutive integers $x$ satisfying
-$Y-2^{-N}x\in I$. They are positive. Put $t=\lfloor H/256\rfloor$.
+Sample uniformly from the $D=w2^N+O(1)$ consecutive positive integers
+$x$ satisfying $Y-2^{-N}x\in I$. Put $t=\lfloor H/256\rfloor$.
 Since $n/H\to1/2$, a path reaching $Y$ with count $n$ passes the
-word test exactly when its last $H-t$ letters pass. Thus the event
-tested on this sample is a function of $Z_t(x)=(T^tx,J_t(x))$.
+word test exactly when its last $H-t$ letters pass. Thus on this
+sample the state $Z_t(x)=(T^tx,J_t(x))$ determines success.
 For all large $H$,
 \[
  \log_2D\ge N-A_0\sqrt H-O(1)>t,\qquad
@@ -184,10 +188,10 @@ since $w2^N/q$ grows exponentially.
 
 \subsection{Comparing decisions at different counts}
 
-For the proof of \cref{predecessor_local_limit_comparison} return
-to $q$ supported on $\mathcal P$ and $K\ge\epsilon N$.
-Take $x$ uniform in a class modulo $q$ subject to $Y-2^{-N}x\in I$.
-There are $w2^K+O(1)$ choices. Define
+In the proof of \cref{predecessor_local_limit_comparison} we assume
+that $q$ is supported on $\mathcal P$ and $K\ge\epsilon N$.
+Choose $x$ uniformly in a fixed class modulo $q$ subject to
+$Y-2^{-N}x\in I$. There are $w2^K+O(1)$ choices. Define
 \[
  \Delta=\frac{B}{w\sqrt H}\ge H^{-1/2}.
 \]
@@ -195,31 +199,34 @@ It suffices to compare success probabilities in two classes to
 within $o(\Delta)$ and then average over classes. The row bound at
 length $H$ gives only $O(\Delta)$ for the unrestricted probability.
 
-For an even time $0\le t\le H$ and integer $j$ the candidate
-odd count through time $t$ is $t/2+j$. Ignore the offset temporarily
-and round the corresponding site down. Write
+For an even time $0\le t\le H$ and an integer $j$, the candidate
+odd count through time $t$ is $t/2+j$. Omitting the offset for now,
+we round the corresponding site down and set
 \[
  A(t,j)=3^{t/2+j}2^{-t},\quad z(t,j)=\lfloor A(t,j)x\rfloor,\quad
  l=H-t,\quad k_j=n-t/2-j.
 \]
-At $(t,j)$ accept an integer $z$ if $z\in P_{l,k_j}(Y)$ and
-$w_l(z)\in\mathcal D_l$, rejecting all nonpositive inputs.
-At $(0,0)$ the decision on $z(0,0)=x$ gives exactly the desired
-event. There is no further interval test.
+At $(t,j)$ we accept an integer $z$ if $z\in P_{l,k_j}(Y)$ and
+$w_l(z)\in\mathcal D_l$. We reject all nonpositive inputs.
+At $(0,0)$ acceptance of $z(0,0)=x$ is exactly the desired event
+because the sample already incorporates the interval restriction.
 
-The idea is to move this decision to a time when changing the
-initial class rarely changes $z(t,j)$. Which $j$ to use depends
-on $x$. We first bound the probability of success for \emph{any}
-of a long interval of indices $j$. We will then use low binary
-digits at a few times to select one index. Both steps use the
-following consequence of T2.
+We move the decision to a time when changing the initial class
+rarely changes $z(t,j)$. The choice of $j$ depends on $x$. We first
+bound the probability of acceptance at \emph{any} of the indices $j$
+in a long interval. We then use low binary digits at a few times to
+select one index. Both steps use the following consequence
+of T2.
 
-Consider starts
-$x_i=3^{a_i}v+b_i$ for $i=1,2$, with nonnegative integers $a_i$,
-integers $b_i$ and $v$ uniform modulo $2^r$. Add $a_i$ to the
-odd count on track $i$. Interchange the tracks if needed to have
-$a_1\ge a_2$, and put $d=a_1-a_2$ and $b=b_1-3^db_2$. Write
-$\tau$ for the first time the sites and adjusted counts agree.
+Consider the two starts
+\[
+ x_i=3^{a_i}v+b_i
+\]
+for $i=1,2$, with nonnegative integers $a_i$, integers $b_i$ and
+a common $v$ uniform modulo $2^r$. Add $a_i$ to the
+odd count on track $i$. Interchanging the tracks if necessary, assume
+$a_1\ge a_2$ and put $d=a_1-a_2$ and $b=b_1-3^db_2$. Let
+$\tau$ be the first time the sites and adjusted counts agree.
 By \cref{eng_pair_chain,eng_pair_lemma},
 \begin{equation}\label{predecessor_local_limit_pair}
  \Pr(\tau>r)\ll
@@ -228,16 +235,18 @@ By \cref{eng_pair_chain,eng_pair_lemma},
 Indeed $x_2$ is uniform modulo $2^r$ and $x_1=3^dx_2+b$.
 The intercept is integral and $d\ge0$, so the denominator term of
 \cref{eng_pair_lemma} vanishes. For $d=b=0$ agreement is immediate.
-Each parity word separately is uniform. Agreement in both data
-persists. Its occurrence by time $r$ depends only on $v\bmod 2^r$,
-since changing the lift by $2^r$ adds $3^{a_i+J_r(x_i)}$ to the
-final site of track $i$.
+Each parity word is marginally uniform. Once the sites and adjusted
+counts agree, they continue to agree. Agreement by time $r$ depends
+only on $v\bmod 2^r$, since increasing the lift by $2^r$ adds
+$3^{a_i+J_r(x_i)}$ to the final site of track $i$.
 
 \begin{lemma}[A union over possible counts]\label{ll_union}
-Let $t$ be even with $\min(\gamma t-\log_2q,H-t)\ge cH$
-for a fixed $c>0$. For a fixed integer
-$u$ let $\mathsf E_{j,u}(t)$ denote acceptance at $(t,j)$ of
-$z(t,j)+u$. Then
+Let $t$ be even and suppose that
+\[
+ \min(\gamma t-\log_2q,H-t)\ge cH
+\]
+for a fixed $c>0$. For a fixed integer $u$, let $\mathsf E_{j,u}(t)$
+be the event that the test at $(t,j)$ accepts $z(t,j)+u$. Then
 \begin{equation}\label{predecessor_local_limit_union}
  \Pr\left(\bigcup_{|j|\le H^{4/5}}\mathsf E_{j,u}(t)\right)
  \ll_{u,c}\Delta .
@@ -247,8 +256,8 @@ uniform row bounds in \cref{predecessor_local_limit_comparison}.
 \end{lemma}
 
 \begin{proof}
-We use the peak bound for one decision and the prescribed-prefix
-bound for all changes of decision.
+We use the peak bound at the least index and the prescribed-prefix
+bound for changes of decision between adjacent indices.
 For $|j|\le H^{4/5}$ we have $k_j=l/2+o(l)$ and
 \[
  D_j=2^NA(t,j)=2^l3^{-k_j}=2^{\Omega(H)},\qquad
@@ -260,10 +269,12 @@ in an interval of length $1/A(t,j)$. For any such value $v$,
 \[
  |(Y-v/D_j)-(Y-2^{-N}x)|\le(1+|u|)/D_j.
 \]
-Thus every success has offset in one common enlargement $I^+$
-as in \eqref{predecessor_local_limit_rows}, taking the largest
-of these errors over $j$. The peak bound there handles the least
-index since $D_j V_l^{I^+}(k_j)$ counts all its possible successes.
+Enlarging the interval by the largest of these errors gives a common
+interval $I^+$ as in \eqref{predecessor_local_limit_rows}. For every
+$j$ this interval contains the offsets of all successful inputs.
+At the least index we may therefore apply the peak bound, since
+$D_j V_l^{I^+}(k_j)$ counts all the admissible inputs in the
+enlarged interval.
 Since $x>0$, at most $1+|u|$ nonpositive inputs are possible at
 each index. Their total mass is exponentially small even after
 summing over the indices.
@@ -274,8 +285,7 @@ least index, then
  \max_j e_j\le e_{j_-}+\sum_{j}|e_{j+1}-e_j|
 \]
 where the sum runs over adjacent indices in the range.
-Writing $v=z(t,j)+u$,
-the next input is $v'=3v+c'$ for one of
+Let $v=z(t,j)+u$. The next input is $v'=3v+c'$ with carry
 $c'\in\{-2u,1-2u,2-2u\}$. If
 \[
  T^r v'=T^r v,\qquad 1+J_r(v')=J_r(v),\qquad
@@ -283,36 +293,37 @@ $c'\in\{-2u,1-2u,2-2u\}$. If
 \]
 then the decisions coincide. Indeed $k_{j+1}=k_j-1$ and, at the
 prescribed counts, the common suffix determines both word tests.
-For each possible $c'$ the exceptional set is determined by
-$v\bmod2^r$, or equally by $v'\bmod2^r$ since three is invertible
-there. On each side take the union over the three carries.
-By \eqref{predecessor_local_limit_pair} and
-\cref{lemma_parity_bijection} this gives a set $\mathcal F$ of
-initial parity words of fraction $O_{u,c}(H^{-1/2})$ independent of
-$j$. We use the full exceptional sets, irrespective of which
-carry actually occurs.
+For each possible $c'$ the failure of these equalities depends only
+on $v\bmod2^r$, or equivalently on $v'\bmod2^r$ since three is
+invertible modulo this power of two. For each input we take the
+union over all three carries. By \eqref{predecessor_local_limit_pair}
+and \cref{lemma_parity_bijection}, the resulting set $\mathcal F$
+of exceptional prefixes comprises a fraction $O_{u,c}(H^{-1/2})$ of
+all initial parity words and is independent of $j$. We include every
+exceptional prefix regardless of which carry occurs.
 
-On the first side the total probability of acceptance and an
-exception, summed over $j$, is bounded by a constant times
+For the first input, the probability of acceptance with an exceptional
+prefix, summed over $j$, is bounded by a constant times
 \[
  \frac1w\sum_{W\in\mathcal F}\sum_j V_l^{I^+}(k_j\mid W)
  \ll\frac1w\#\mathcal F\,2^{-r}B\ll_{u,c}\Delta
 \]
 by the second bound in \eqref{predecessor_local_limit_rows},
-since the $k_j$ are distinct. The other side uses $k_{j+1}$ and
-its own set of words. This proves \eqref{predecessor_local_limit_union}
-without conditioning the pair estimate on acceptance.
+since the $k_j$ are distinct. The same bound holds for the second
+input with $k_{j+1}$ and its own set of exceptional prefixes. This
+proves \eqref{predecessor_local_limit_union} without conditioning
+the pair estimate on acceptance.
 \end{proof}
 
 \subsection{Binary observations on a progression}
 
-Our sample supplies about $K$ free bits, too few to reveal all
-the parities through time $H$. We will inspect short strings of
-low bits of the rounded sites. A string at time $t$ uses the
-reference index $\iota_t$, chosen below all the count deviations
-of order $\sqrt K$ that will be used at positive times. A change
-to such a deviation then multiplies the unrounded site by a
-nonnegative power of three.
+Our sample supplies about $K$ free bits, too few to determine all
+the parities through time $H$. We therefore inspect short strings
+of low bits of the rounded sites. At time $t$ we use a reference
+index $\iota_t$. At positive times we choose this index below all
+the count deviations of order $\sqrt K$ that we will use. Increasing
+the index to any such deviation multiplies the unrounded site by
+a nonnegative power of three.
 
 Write $x=q(b'+\phi)$ with $b'\in\Z$ and $0\le\phi<1$ fixed by the
 class. Put $r_0=\lceil K^{2/3}\rceil$, $\iota_0=0$ and
@@ -327,16 +338,16 @@ is a maximal string of touching cells. The cell lengths, positive
 starting times and positive gaps between runs are bounded above
 and below by fixed positive multiples of $K$.
 
-At the start $t$ of a run of total length $l$ we read its full
-word $W_{t,l}$. We may also read the part of a partition containing
-the fraction $\{A(t,\iota_t)x\}$. The partition has $2^{o(K)}$
-intervals and can depend on the full word. Under the comparison
-law, denoted by $\Pr_*$, the runs are independent. Each has a
-uniform full word and an independent uniform fraction in $[0,1)$,
-except that the fraction at time zero is zero.
+At the start $t$ of a run of total length $l$ we read its full word
+$W_{t,l}$. We may also record which interval of a partition contains
+the fractional part $\{A(t,\iota_t)x\}$. The partition has $2^{o(K)}$
+intervals and may depend on the full word. Under the comparison law
+$\Pr_*$ the runs are independent. Each run has a uniform full word
+and an independent uniform fraction in $[0,1)$, except that the
+fraction at time zero is zero.
 
-To see how a full word gives successive cells, consider two cells
-of length two at a positive time. Write $W_{t,4}=a+4b$ with
+For example, consider a run of two cells of length two starting at
+a positive time. Write $W_{t,4}=a+4b$ with
 $0\le a,b<4$ and let $v$ be the initial fraction. The factor for
 two steps at the reference indices is $3/4$. The cell words are
 \[
@@ -347,22 +358,22 @@ fraction can matter even when the low bits are known. At $a=1$
 the second word changes at $v=1/3$.
 
 \begin{lemma}[Short observations from a progression]\label{ll_observations}
-Use the full sample with $G=K$, or restrict $b'+\phi$ to any complete
-interval of length $2^G$ in the sampling interval in this coordinate,
-with $G\le K$. Suppose the total length of the cells is at most
-$\xi K$ for some fixed $\xi>0$ and that at every run start $t$,
+Use the full sample with $G=K$, or restrict $b'+\phi$ to a subinterval
+of length $2^G$ contained in its sampling interval, with $G\le K$.
+Suppose the cells have total length at most $\xi K$ for some fixed
+$\xi>0$ and that at every run start $t$,
 \begin{equation}\label{predecessor_local_limit_budget}
  G\ge20\xi K,\qquad G+\log_2q-\gamma t\ge20\xi K.
 \end{equation}
 Then the first norm distance between the observed law and the
 comparison law is exponentially small in $K$, uniformly in the
-translation. One may include all the cell words, which are
-independent and uniform under the comparison law. For a single
-positive run, reading only the full word, one may replace
-$\iota_t$ by any integer $j=o(K)$. Uniformity here is for fixed
-bounds on the number and geometry of the cells, and fixed
-$o(K)$ bounds on the logarithm of the partition size and on $|j|$
-in the last assertion.
+translation. The observations may include all the cell words, which
+are independent and uniform under the comparison law. If we read
+only the full word of a single run starting at a positive time, we
+may replace $\iota_t$ by any integer $j=o(K)$. The estimate is uniform
+for fixed bounds on the number and geometry of the cells and fixed
+$o(K)$ bounds on the logarithm of the partition size and, in the last
+case, on $|j|$.
 \end{lemma}
 
 \begin{proof}
@@ -383,23 +394,25 @@ $h$ starting at this cut, the desired word is
  \lfloor g(t,u)(W_{t,l}+v)\rfloor\bmod2^h,\qquad
  v=\{A(t,\iota_t)x\}.
 \]
-Indeed $2^l g(t,u)$ is divisible by $2^h$. For a fixed full word
-at most one extra cut of the fraction suffices at each interior
-start. For a fixed fraction the map from full word to cell words
-is bijective. Once we have recovered the first $u$ bits, the
-next $h$ bits are multiplied by the odd numerator and translated
-by a known integer modulo $2^h$. Thus the cell words are independent
-and uniform under $\Pr_*$, even given the initial fraction.
+Indeed $2^l g(t,u)$ is divisible by $2^h$. For a fixed full word,
+each interior cell start requires at most one extra cut in the
+partition of the initial fraction. For a fixed fraction the map
+from the full word to the cell words is bijective. Once the first
+$u$ bits are known, the next cell word determines the next $h$ bits
+because multiplication by the odd numerator and translation by a
+known integer are invertible modulo $2^h$. Thus the cell words are
+independent and uniform under $\Pr_*$, even given the initial fraction.
 
 \emph{Between runs.}
-A run at zero of length $l_0$ fixes $b'\bmod2^{l_0}$ since $q$ is
-odd. Its law is uniform up to first norm error
-$O(2^{l_0-G+o(K)})$ by counting. Here the $o(K)$ allows for the
-factor $w$ in the full sample length $w2^K$. Use $l_0=0$ if there
-is no such run. If all observations are in this run we are done.
-Otherwise, conditional on this initial word, index the positive
-runs by $i$ with starts $t_i$ and lengths $l_i$. They give circle
-coordinates
+The word of a run starting at zero with length $l_0$ determines
+$b'\bmod2^{l_0}$ since $q$ is odd. Counting the terms in each class
+shows that the word is uniform up to a first norm error of
+$O(2^{l_0-G+o(K)})$. Here the $o(K)$ allows for the factor $w$ in
+the full sample length $w2^K$. Set $l_0=0$ if there is no such run.
+This estimate suffices if all observations belong to the initial run.
+Otherwise, condition on the initial word and index the runs starting
+at positive times by $i$, with starts $t_i$ and lengths $l_i$.
+Their circle coordinates are
 \[
  A(t_i,\iota_{t_i})x/2^{l_i}\bmod1 .
 \]
@@ -412,20 +425,24 @@ The single-run variant uses $j$ in place of $\iota_{t_i}$.
 \emph{Separation of the frequencies.}
 Choose $\delta'>0$ so that $2\delta'K$ is smaller than every
 positive gap, including the distance from zero to the first
-positive run when $l_0=0$, and
-$\sum_i(l_i+2\delta'K)\le2\xi K$. We claim that eventually, for
-integers $|h_i|\le2^{l_i+\delta'K}$ not all zero,
+positive run when $l_0=0$, and so that
+\[
+ \sum_i(l_i+2\delta'K)\le2\xi K.
+\]
+We claim that eventually, for all integers
+$|h_i|\le2^{l_i+\delta'K}$ not all zero,
 \begin{equation}\label{predecessor_local_limit_separation}
  \left\|\sum_i h_i\mathsf f_i\right\|_{\R/\Z}>2^{-G+6\xi K}.
 \end{equation}
 
-If this fails for arbitrarily large $H$, choose one violation at
-each of a strictly increasing sequence of such $H$. Let $m$ be
-a nearest integer to the sum. Form the vector $z$ of the nonzero
-terms $h_i\mathsf f_i$, adjoining $-m$ if $m\ne0$. Pass to fixed
-support, so the dimension and the linear form summing the
-coordinates are fixed. Since $q$ is odd, the $2$-adic valuations
-of the nonzero frequency terms lie in the intervals
+Suppose the bound fails for arbitrarily large $H$. Choose one
+counterexample for each $H$ in a strictly increasing sequence.
+Let $m$ be a nearest integer to the sum. Form the vector $z$ of
+nonzero terms $h_i\mathsf f_i$, adjoining $-m$ if $m\ne0$. On a
+subsequence the support is fixed, so the dimension and the linear
+form summing the coordinates are fixed. Since $q$ is odd, the
+$2$-adic valuations of the nonzero frequency terms lie in the
+intervals
 \[
  [l_0-t_i-l_i,\ l_0-t_i+\delta'K].
 \]
@@ -436,16 +453,19 @@ absolute values $|z_j|_2=2^{-\nu_2(z_j)}$ separate. By
 \cref{eng_separation}\textup{(b)} no fixed rational relation
 holds infinitely often.
 
-Use $\mathcal S=\{\infty,2,3\}\cup\mathcal P$.
-All the $\mathsf f_i$ are $\mathcal S$-units, so
-$|h_i\mathsf f_i|_{\mathcal S}=|h_i|_{\mathcal S}\le |h_i|$.
-This is where we need the fixed prime set. Also
-$|m|_{\mathcal S}\le|m|$ if $m\ne0$. We can clear all denominators
+Let $\mathcal S=\{\infty,2,3\}\cup\mathcal P$. By the restriction
+on the prime factors of the modulus, each frequency $\mathsf f_i$
+is an $\mathcal S$-unit, so
+\[
+ |h_i\mathsf f_i|_{\mathcal S}=|h_i|_{\mathcal S}\le |h_i|.
+\]
+Also $|m|_{\mathcal S}\le|m|$ if $m\ne0$. We can clear all denominators
 by a power of two $\mu\le2^{O(K)}$, with $|\mu|_{\mathcal S}=1$.
 The integer vector has $\|\mu z\|_\infty\le2^{O(K)}$ since
 $q\le2^N$, $H\asymp K\asymp N$, and $m$ is a nearest integer.
-Apply \cref{eng_separation}\textup{(d)} at infinity to the rational
-linear form with every coefficient one and index $H$. This gives
+With \cref{eng_separation}\textup{(d)} at infinity, we take the
+rational linear form whose coefficients are all one and use $H$
+as the index. This gives
 \begin{align*}
  \left|\sum_i h_i\mathsf f_i-m\right|
  &\ge 2^{-o(K)}\frac{\max_j|z_j|}
@@ -460,18 +480,21 @@ By \eqref{predecessor_local_limit_budget},
  \ge -G+19\xi K+o(K).
 \]
 Thus in either case the distance is at least
-$2^{-G+17\xi K-o(K)}$, contradicting the violation of
-\eqref{predecessor_local_limit_separation}. The choice of a
-violating sequence allowed all parameters to vary within the
-stated bounds, including $j$ for a single run. The conclusion
-is uniform, but the use of T3 gives no effective starting point.
+$2^{-G+17\xi K-o(K)}$, contradicting our choice of counterexamples
+to \eqref{predecessor_local_limit_separation}. The estimate is
+uniform because we allowed all parameters to vary within the stated
+bounds, including $j$ for a single run. The use of T3 gives no
+effective starting point.
 
 \emph{From circle coordinates to words.}
-For each positive run smooth its circle coordinate independently by
-the Fej\'er kernel of order $m_i=\lfloor2^{l_i+\delta'K}\rfloor$,
-namely $m_i^{-1}|\sum_{a=0}^{m_i-1}e^{2\pi\mathrm i a u}|^2$
-at $u\in\R/\Z$. This is a probability density with Fourier
-coefficients bounded by one, supported on $|h_i|<m_i$ in frequency.
+We smooth the circle coordinates of the positive runs independently
+with the Fej\'er kernels of orders $m_i=\lfloor2^{l_i+\delta'K}\rfloor$.
+The kernel for each run is
+\[
+ m_i^{-1}|\sum_{a=0}^{m_i-1}e^{2\pi\mathrm i a u}|^2
+\]
+at $u\in\R/\Z$. It is a probability density whose Fourier coefficients
+are bounded by one and supported on $|h_i|<m_i$.
 The conditional progression has length at least
 $2^{G-l_0-o(K)}$. By geometric summation and
 \eqref{predecessor_local_limit_separation} the nonconstant Fourier
@@ -479,17 +502,17 @@ coefficients after smoothing are bounded by a constant times
 \[
  \frac{2^{G-6\xi K}}{2^{G-l_0-o(K)}}=2^{-6\xi K+l_0+o(K)} .
 \]
-There are at most $2^{2\xi K}$ of them for large $K$, and
-$l_0\le\xi K$. Thus the smoothed density differs from one by
-exponentially little uniformly.
+There are at most $2^{2\xi K}$ such coefficients for large $K$,
+and $l_0\le\xi K$. The smoothed density therefore differs from one
+by a uniformly exponentially small error.
 The kernel is $O(m_i^{-1}\|u\|_{\R/\Z}^{-2})$, again by geometric
 summation. Thus a shift exceeds $2^{-l_i-\delta'K/2}$ in circle
-distance with probability $O(2^{-\delta'K/2})$. The word and
-fractional partition together have at most $2^{l_i+o(K)}$
+distance with probability $O(2^{-\delta'K/2})$. The word and the
+partition of the fractional part together have at most $2^{l_i+o(K)}$
 boundaries in this coordinate, including the extra cuts for cell
-words. The smoothed point lies within the same distance of any
-of these boundaries with probability $O(2^{-\delta'K/2+o(K)})$.
-Outside those events the discrete observations are unchanged.
+words. The probability that the smoothed point lies within this
+distance of at least one boundary is $O(2^{-\delta'K/2+o(K)})$.
+Outside these two events the discrete observations are unchanged.
 Lebesgue measure on the product of circles gives exactly the
 comparison law for these observations. Adding the initial word
 error proves the lemma.
@@ -497,14 +520,15 @@ error proves the lemma.
 
 \subsection{Bounding all candidate successes}
 
-A small probability of making a wrong decision will not by itself
-suffice. We need an error $o(\Delta)$ even when
-$\Delta\asymp H^{-1/2}$. We bound all the candidate successes by
-one function of late observations. Its mean is $O(\Delta)$.
-Its mean against any short earlier test factors up to an
-exponentially small error. Recall that $K=N-\log_2 q$,
-$\Delta=B/(w\sqrt H)$ and $r_0=\lceil K^{2/3}\rceil$ bounds
-the indices we will use at time $t_*$.
+The comparison requires an error of $o(\Delta)$ even when
+$\Delta\asymp H^{-1/2}$. Outside an exceptional set, a single
+function of late observations bounds the indicators of all candidate
+successes. The function has mean $O(\Delta)$. For any short earlier
+test, the expected product equals this mean times the comparison
+mean of the test, up to an exponentially small error. Recall that
+$K=N-\log_2 q$ and $\Delta=B/(w\sqrt H)$. The number
+$r_0=\lceil K^{2/3}\rceil$ bounds the absolute values of the indices
+we use at time $t_*$.
 
 Choose even times $t_*,a,b$ by rounding so that
 \begin{equation}\label{predecessor_local_limit_times}
@@ -523,9 +547,11 @@ Write $\mathsf{Acc}$ for acceptance of $x$ at $(0,0)$, and
 $\mathsf{Acc}_i^*$ for acceptance of $z(t_*,i)$ at $(t_*,i)$.
 All sites $z(t,j)$ through time $b$ with $|j|\le2H^{4/5}$ are
 positive except possibly when $x<2^{N-cH}$ for a sufficiently
-small fixed $c>0$. Indeed
-$N-\gamma t+\theta j\ge K/4-O(H^{4/5})$ there.
-The discarded mass is $O((2^{-cH}+2^{-K})/w)$ by counting.
+small fixed $c>0$. Indeed, throughout this range of times and indices,
+\[
+ N-\gamma t+\theta j\ge K/4-O(H^{4/5}).
+\]
+Counting the discarded starts gives a mass of $O((2^{-cH}+2^{-K})/w)$.
 
 \begin{lemma}[A common bound for the decisions]\label{ll_cover}
 There is a bounded nonnegative function $\Theta$ of the sample
@@ -545,17 +571,17 @@ for some $c>0$.
 \end{lemma}
 
 \begin{proof}
-We follow each path past $t_*$. At many times in $[a,b]$ its
-true site will lie within bounded distance of the rounded site
-for its actual count. We can then use \cref{ll_union} at those
-times. More precisely, take $\Theta$ to be a large absolute
-constant times the average over even $t\in[a,b]$ of the indicators of
+We follow each path past $t_*$. At many times in $[a,b]$ its site
+will lie within a bounded distance of the rounded site for its
+actual count. To apply \cref{ll_union} at those times, we define
+$\Theta$ as a large absolute constant times the average over even
+$t\in[a,b]$ of the indicators of
 \[
  \bigcup_{\substack{|j|\le H^{4/5}\\ |u|\le c'}}
                  \mathsf E_{j,u}(t)
 \]
-with a sufficiently large absolute integer $c'$. Its mean is
-$O(\Delta)$ by \cref{ll_union} since
+with a sufficiently large absolute integer $c'$. The resulting
+function has mean $O(\Delta)$ by \cref{ll_union} since
 $\gamma a-\log_2q=5K/8+O(1)$ and $H-b\gg H$.
 
 \emph{Controlling possible entering states.}
@@ -567,102 +593,116 @@ The entering states at later times are random, so we test a
 deterministic set of candidates containing them with high probability.
 
 Divide $[0,b]$ into a bounded number of blocks of even lengths
-comparable to $K$ and at most $K/1000$, including $t_*,a,b$ as
-cuts. At each block start test all deterministic $|j|\le H^{4/5}$
-and integers $|v|\le H^{A'}$, starting with $A'=1$ and testing
-only $(j,v)=(0,0)$ at zero. For each candidate the parity word
-on the block has the fair law up to exponentially small error.
-In fact \cref{ll_observations} applies with $G=K$, $\xi=1/1000$
-and exponent $j$ at each positive cut, as
-$K+\log_2q-\gamma b=K/4+O(1)$. Translate by $v$ and use
-\cref{lemma_parity_bijection}.
+comparable to $K$ and at most $K/1000$, with cuts at $t_*,a,b$.
+At each positive block start we test all pairs of integers with
+$|j|\le H^{4/5}$ and $|v|\le H^{A'}$, beginning with $A'=1$. At
+zero we test only $(j,v)=(0,0)$. For each candidate the parity word
+on the block is uniform up to an exponentially small error. Indeed,
+\cref{ll_observations} applies with $G=K$, $\xi=1/1000$ and
+exponent $j$ at each positive cut because
+\[
+ K+\log_2q-\gamma b=K/4+O(1).
+\]
+Translating by $v$ preserves uniformity, so the assertion follows
+from \cref{lemma_parity_bijection}.
 
-Except on mass $O(H^{-10})$ in all, every block prefix count
-differs from half its length by at most $H^{7/10}$, and every
-subinterval of a block of length at least $D_{A'}\log_2H$ has
-odd fraction at most $0.55$. Indeed the two binomial errors for
-each candidate and subinterval are respectively at most
-$2\exp(-2H^{2/5})$ and $\exp(-0.005D_{A'}\log_2 H)$, apart from
-the exponentially small error in its word law. Choose $D_{A'}$
-large enough to sum over all candidates and subintervals in this
-block. Short suffix multipliers are bounded by
-$(3/2)^{D_{A'}\log_2H}$. For the longer ones the bound at length
-$l$ is $2^{-\mu_0 l}$, with $\mu_0=1-0.55\theta>0$.
-Each odd step adds half the subsequent suffix multiplier to
-the offset, so the offset is polynomially bounded. For a block
-of length $l$ with count
-$k$, the new index is $j'=j+k-l/2$. The identity
-$A(t+l,j')=3^k2^{-l}A(t,j)$ bounds the new displacement by
-$3^k2^{-l}(1+H^{A'})$ plus the offset and one for rounding.
-Hence we can choose a larger fixed $A'$ for the next block.
-There are only boundedly many enlargements. The accumulated
-count deviations are at most $r_0+O(H^{7/10})<H^{4/5}$, so this
-induction keeps every path within the tested sets.
+Outside a set of total probability $O(H^{-10})$, the odd count of
+every block prefix differs from half its length by at most $H^{7/10}$.
+Every subinterval of length at least $D_{A'}\log_2H$ within a
+block also has an odd fraction of at most $0.55$ outside this set.
+For each candidate the binomial bounds for a given prefix and a
+given such subinterval are $2\exp(-2H^{2/5})$ and
+$\exp(-0.005D_{A'}\log_2 H)$, respectively, apart from the
+exponentially small error in the word law. Choose $D_{A'}$ large
+enough to sum these bounds over all candidates and subintervals in
+the block. Short suffix multipliers are bounded by
+$(3/2)^{D_{A'}\log_2H}$. For a longer suffix of length $l$ the
+bound is $2^{-\mu_0 l}$, with $\mu_0=1-0.55\theta>0$.
+Each odd step adds half the subsequent suffix multiplier to the
+offset, so the offset is polynomially bounded. For a block of
+length $l$ with count $k$, the new index is $j'=j+k-l/2$. By
+the identity
+\[
+ A(t+l,j')=3^k2^{-l}A(t,j),
+\]
+the new displacement is at most $3^k2^{-l}(1+H^{A'})$ plus the
+offset and one unit for rounding. Hence we may increase the fixed
+exponent $A'$ for the next block. Only a bounded number of increases
+are needed. The accumulated count deviations are at most
+$r_0+O(H^{7/10})<H^{4/5}$, so every path stays within the tested
+sets by induction.
 
 \emph{Finding bounded displacements.}
 For any one path let $x_a$ be its site at $a$ and consider
 \[
  0.55(t-a)-J_{t-a}(x_a),\qquad a\le t\le b,\quad t\text{ even}.
 \]
-This starts at zero and ends at
-$0.05(b-a)+O(H^{7/10})\ge0.04(b-a)$. The running maximum increases
-by at most $1.1$ between even times. Thus there are at least
-$(0.02(b-a)-1.1)/1.1$ strict records above $0.02(b-a)$.
+This difference starts at zero and ends at
+\[
+ 0.05(b-a)+O(H^{7/10})\ge0.04(b-a).
+\]
+The running maximum increases by at most $1.1$ between consecutive
+even times. Thus there are at least $(0.02(b-a)-1.1)/1.1$ strict
+records above $0.02(b-a)$.
 At a record time $t$ the multiplier since $a$ is at most
 \[
  3^{0.55(t-a)-0.02(b-a)}2^{-(t-a)}
  = 2^{-\mu_0(t-a)}3^{-0.02(b-a)},
  \qquad \mu_0=1-0.55\theta .
 \]
-This makes the contribution of the polynomial displacement at
-$a$ smaller than one. Comparing the record with the value at
-$t-d$ shows that each even suffix of length $d\le t-a$ has at
-most $0.55d$ ones. For odd $d$ allow one extra one. Hence the
-offset from $a$ is bounded by an absolute constant times
-$\sum_{d\ge0}2^{-\mu_0 d}$. Including floor errors, the site at
-the record has the form $z(t,j)+u$ with $|u|\le c'$.
+This bound reduces the contribution of the polynomial displacement
+at $a$ to less than one. Comparing the record with the value at
+$t-d$ shows that every suffix of even length $d\le t-a$ has at
+most $0.55d$ ones. For odd $d$, removing the first bit leaves a
+suffix of even length, so one extra one suffices. Hence the offset
+from $a$ is bounded by an absolute constant times
+\[
+ \sum_{d\ge0}2^{-\mu_0 d}.
+\]
+Including the rounding errors, the site at the record has the form
+$z(t,j)+u$ with $|u|\le c'$.
 
-If the starting decision was acceptance, the remaining word
-passes its suffix test at every such record. Since the actual
-remaining count is $k_j$, the union defining $\Theta$ occurs on
-an absolute positive fraction of the times. Choosing the constant
-in $\Theta$ accordingly gives \eqref{predecessor_local_limit_cover}.
+If the initial test accepts, the remaining word passes its suffix
+test at every such record. Since the remaining count is $k_j$, the
+event in the definition of $\Theta$ occurs at an absolute positive
+fraction of the even times. Choosing the constant in $\Theta$
+accordingly gives \eqref{predecessor_local_limit_cover}.
 
 \emph{Separating early observations.}
 Partition the sampling interval in $x/q$ into bins of length
-$2^G$, taking $G=9K/16$. For each floor in $\Theta$ the mass of
-bins meeting a jump, including incomplete end bins, is
+$2^G$, taking $G=9K/16$. For each floor in $\Theta$, the total
+mass of the bins that meet a jump and the incomplete end bins is
 \begin{equation}\label{predecessor_local_limit_jumps}
  O\bigl(qA(t,j)2^G+2^{G-K}/w\bigr).
 \end{equation}
-Indeed there are at most $w2^KqA(t,j)+O(1)$ crossings and end
-bins, each containing at most $2^G+1$ samples. This estimate holds
-for any $0<G\le K$ and any one floor. Here
+Indeed, at most $w2^KqA(t,j)+O(1)$ bins meet a jump or an endpoint,
+and each contains at most $2^G+1$ samples. The estimate holds for
+any $0<G\le K$ and any one floor. Here
 \[
  qA(t,j)2^G\le 2^{9K/16-5K/8+O(H^{4/5})},\qquad
  2^{G-K}/w=2^{-7K/16+o(K)}.
 \]
-Thus even the union over all these floors has exponentially small
-exceptional mass. On every other bin $\Theta$ is constant.
-At each $t\le t_*$ we have
-$G+\log_2q-\gamma t\ge K/16+O(1)$. Apply \cref{ll_observations}
-on each such bin with $\xi=1/1000$ to compare the conditional
-mean of $F$ to $\E_*F$. Multiplying by the constant value of
-$\Theta$ on that bin and averaging proves
-\eqref{predecessor_local_limit_coarse}.
+The exceptional bins for all these floors together have exponentially
+small mass. On every other bin $\Theta$ is constant. For each
+$t\le t_*$ we have
+\[
+ G+\log_2q-\gamma t\ge K/16+O(1).
+\]
+On each of the remaining bins, \cref{ll_observations} with
+$\xi=1/1000$ compares the conditional mean of $F$ with $\E_*F$.
+Multiplying by the constant value of $\Theta$ on that bin and
+averaging proves \eqref{predecessor_local_limit_coarse}.
 \end{proof}
 
 \subsection{Rounding the count}
 
-To move the decision through a block of $l$ steps we want to
-remember just one integer at its end, an approximation to the
-deviation of the accumulated count. We propose a value using
-only the word $W_{t,l}$, then round it to a finite grid.
-There are two errors to control. Dropping the fraction at $t$
-can change the proposed count. Rounding changes both the count
-and the site. The next $r$ steps give the two paths time to
-agree. We use that delay only to compare decisions, so the next
-proposal can start at $t+l$.
+After a block of $l$ steps we retain a single integer approximating
+the deviation of the cumulative odd count. We use only the word
+$W_{t,l}$ to propose a value and then round it to a finite grid.
+Omitting the fractional part at $t$ can change the proposal, and
+rounding changes both the count and the site. The next $r$ steps
+give the two paths time to agree. We use this delay only to compare
+decisions, so the next proposal can start at $t+l$.
 
 \begin{lemma}[One trial]\label{ll_trial}
 Take even $l,r\asymp K$ with $l+r\le K/1000$ and a run starting
@@ -671,11 +711,11 @@ Let $i=O(\sqrt K)$, with $i=0$ at $t=0$. Form the proposal
 \[
  \psi_{t,l}(i)=i+J_l(3^{i-\iota_t}W_{t,l})-l/2.
 \]
-In the comparison law $\psi_{t,l}(i)-i$ has the centered binomial
-law with $l$ fair bits. On a specified range of proposals take a
-deterministic integer function $i'$ of the proposal satisfying
-$|i'-\psi_{t,l}(i)|\le h$, where $h=O(\sqrt K)$. Alternatively
-take $i'=i$ on the whole range.
+Under the comparison law $\psi_{t,l}(i)-i$ has the centered binomial
+law for $l$ fair bits. On a specified range of proposals let $i'$
+be a deterministic integer-valued function of the proposal with
+$|i'-\psi_{t,l}(i)|\le h$, where $h=O(\sqrt K)$. Alternatively,
+keep $i'=i$ throughout the range.
 
 For $z=z(t,i)$ and $z'=z(t+l,i')$, the trial succeeds if
 \begin{equation}\label{predecessor_local_limit_trial}
@@ -694,9 +734,9 @@ $i'=O(\sqrt K)$, success preserves the terminal decision.
 \begin{proof}
 We use the integer extension of $T$ for the trial. Under $\Pr_*$
 the first $l$ bits are uniform, and $3^{i-\iota_t}$ is an odd
-integer for large $K$. This gives the binomial assertion by
-\cref{lemma_parity_bijection}. At success
-the required odd counts on the common future agree because
+integer for large $K$. The binomial assertion follows from
+\cref{lemma_parity_bijection}. If the trial succeeds, the two paths
+require the same odd count on their common suffix because
 \[
  n-t/2-i-J_{l+r}(z)=n-(t+l)/2-i'-J_r(z').
 \]
@@ -714,13 +754,13 @@ $A(t,\iota_t)x$. We have
  z=3^{i-\iota_t}z_0+b_0,\qquad b_0=\lfloor3^{i-\iota_t}v\rfloor .
 \]
 The proposal uses $3^{i-\iota_t}z_0$ modulo $2^l$. Given $v$,
-apply \eqref{predecessor_local_limit_pair} to this input and
-$z$, with equal slopes and intercepts $0,b_0$. Since
-$\ln(2+b_0)=O(1+r_0)$, failure to agree in both data after $l$
-steps has comparison probability $O(\sqrt{(1+r_0)/l})=o(1)$.
-Include this failure in the exceptional event, together with
-$|J_l(z)-l/2|>r_0$, of probability $o(1)$ by the binomial tail.
-On the remaining event
+apply \eqref{predecessor_local_limit_pair} to this input and $z$,
+with equal slopes and intercepts $0,b_0$. Since
+$\ln(2+b_0)=O(1+r_0)$, the comparison probability that the sites
+or counts differ after $l$ steps is $O(\sqrt{(1+r_0)/l})=o(1)$.
+We include this failure in the exceptional event, along with
+$|J_l(z)-l/2|>r_0$, which has probability $o(1)$ by the binomial
+tail bound. Outside the exceptional event,
 \[
  f=\psi_{t,l}(i)=i+J_l(z)-l/2 .
 \]
@@ -732,9 +772,10 @@ $U=U_l(z)$, the two inputs to the final comparison are
  z'=\lfloor3^{i'-i}a_l(z+v')\rfloor.
 \]
 Given $v$ and the first $l$ bits of $z_0$, the proposal, $i'$,
-$v'$, $J_l(z)$ and $U$ are fixed. Increasing the unread quotient
-of $z_0$ by one adds $3^{i-\iota_t}2^l$ to $z$. Thus the two
-inputs are integer affine functions of that quotient with slopes
+$v'$, $J_l(z)$ and $U$ are fixed. The higher bits of $z_0$ form the unread
+quotient. Increasing this quotient by one adds $3^{i-\iota_t}2^l$ to
+$z$. Thus the two inputs are integer affine functions of the quotient
+with slopes
 \[
  3^{i-\iota_t+J_l(z)},\qquad 3^{l/2+i'-\iota_t}.
 \]
@@ -763,44 +804,46 @@ uniform parity word of any length $l$,
  \E_*\sqrt{U}\le\frac1{\sqrt2}\sum_{j\ge0}\kappa_0^j<\infty,
  \qquad \kappa_0=\frac{1+\sqrt3}{2\sqrt2}.
 \end{equation}
-Indeed each addition of $1/2$ is multiplied by the remaining
-step slopes, whose square roots have mean $\kappa_0$ independently.
-Sum the square roots of the contributions. Hence the square root
-of the logarithm in \eqref{predecessor_local_limit_pair} has
-bounded mean. The exponent difference $|f-i'|$ is at most $h$
-on the rounding range, and for $i'=i$ its mean is $O(\sqrt l)$.
-This proves the probability bound.
+Each addition of $1/2$ is multiplied by the remaining step slopes.
+Their square roots are independent with mean $\kappa_0$. Bounding
+the square root of the sum by the sum of the square roots gives
+the displayed estimate. Hence the square root of the logarithm
+in \eqref{predecessor_local_limit_pair} has bounded mean. The
+exponent difference $|f-i'|$ is at most $h$ on the rounding range,
+and for $i'=i$ its mean is $O(\sqrt l)$. This proves the probability
+bound.
 
 \emph{Which observations are needed.}
-At a fixed low word of length $l+r$, the intercept $b_0$ uses at most
-$2^{O(r_0)}$ intervals of $v$. On each one the change in the
-argument of the floor for $z'$ is less than one on the retained
-range, since $3^{i'-i}a_l<1$ there for large $K$. It adds at most
-one cut. Including the proposal range test costs no further cuts.
-The two comparisons use no bits beyond the run, by the lift
-invariance of the equalities with adjusted counts.
+For a fixed low word of length $l+r$, the intercept $b_0$ is
+constant on each of at most $2^{O(r_0)}$ intervals of $v$. On each
+such interval the argument of the floor defining $z'$ varies by
+less than one on the retained range, since $3^{i'-i}a_l<1$ there
+for large $K$. The floor therefore adds at most one cut. Testing
+the proposal range requires no further cuts. The two comparisons
+use no bits beyond the run because changing the lift preserves the
+equalities of sites and adjusted counts.
 \end{proof}
 
 \subsection{Approximating proposals by functions of few cells}
 
-The observation estimate applies to a short block. It need not
-apply to the union of all blocks used in successive trials. We
-approximate a bounded test of a proposal by a sum in which each
-term reads only a small fraction of the block. Resampling one
-cell rarely changes the proposal when there are many cells left
-for the two paths to agree.
+The observation estimate applies to a short block, but the blocks
+used in successive trials may together exceed its length bound.
+We approximate a bounded test of a proposal by a sum in which each
+term reads only a small fraction of the block. Resampling one cell
+rarely changes the proposal if enough cells remain for the two
+paths to agree.
 
 \begin{lemma}[Resampling one cell]\label{ll_resample}
 Use a block $[t,t+l]$ and exponent $i$ as in \cref{ll_trial}.
 Divide the block into $p$ cells of nearly equal even lengths, with
-$p$ fixed as $K\to\infty$. Reconstruct its full word from the cell
+$p$ fixed as $K\to\infty$. Reconstruct the full word from the cell
 words by the bijection of \cref{ll_observations} with initial
-fraction zero. This agrees with the original full word except
-with exponentially small probability under both laws.
+fraction zero. Under either law the reconstructed word differs
+from the original full word with exponentially small probability.
 
 Let $F$ be any function of the proposal on the reconstructed word
-with $|F|\le1$. Under independent uniform cell words let $F^{(a)}$
-denote its value after resampling cell $a$ independently. Then
+with $|F|\le1$. For independent uniform cell words, let $F^{(a)}$
+denote the value after resampling cell $a$ independently. Then
 \begin{equation}\label{predecessor_local_limit_resample}
  \sum_{a=1}^p\E_*|F-F^{(a)}|^2\ll\sqrt p+o_p(1).
 \end{equation}
@@ -823,36 +866,38 @@ T2 then controls the effect of the change on the final count.
 At a cut $u>0$ the fractional part of $g(t,u)W_{t,l}$ is uniform
 on the $2^u$-grid under the comparison law, since the numerator of
 $g(t,u)$ is odd. Dropping the initial fraction changes the floor
-there with probability at most $g(t,u)+2^{-u}$. Sum over the
-interior cuts, all at distances comparable to $K$ for fixed $p$.
-The same estimate up to exponentially small error holds in the
-sampled law by \cref{ll_observations}.
+there with probability at most $g(t,u)+2^{-u}$. The sum over the
+interior cuts is exponentially small since their distances from
+the start are comparable to $K$ for fixed $p$. The same estimate
+holds up to an exponentially small error under the sampling law
+by \cref{ll_observations}.
 
 Under the independent cell law write $W$ for the reconstructed
-word and use primes for quantities after resampling. Suppose
-cell $a$ has length $h$ and ends at offset $u<l$. The two
-words agree in the first $u-h$ low bits. Condition on both lists
-of cells through $u$, which fix both $u$-bit prefixes. The
-remaining cells are common and still independent uniform. Write
+word and use primes for quantities after resampling. Suppose that
+cell $a$ has length $h$ and ends at offset $u<l$. The two words
+agree in their lowest $u-h$ bits. Condition on both lists of cell
+words through $u$, which determine both $u$-bit prefixes. The
+remaining cell words are the same in both lists and remain
+independent and uniform. Write
 \[
  b=\lfloor g(t,u)W\rfloor\bmod 2^{l-u},\qquad
  v=\{g(t,u)W\}.
 \]
-The fraction $v$ is fixed by the prefix. Starting with $b+v$,
-the remaining cells use multipliers $3^{s/2}2^{-s}$ at offsets
-$s$ from this cut, since all their start times are positive.
-The bijection makes $b$ uniform given the prefixes, and likewise
-$b'$. Reconstruct the common remaining cells with fraction zero
-to obtain a single residue $\widetilde b$, also conditionally
-uniform modulo $2^{l-u}$. Applied with either fixed fraction at
-$u$, the same interior-cut estimate shows
+The prefix determines the fraction $v$. Starting from $b+v$, we
+obtain the remaining cells with multipliers $3^{s/2}2^{-s}$ at
+offsets $s$ from this cut, since all their start times are positive.
+By the bijection, conditional on both prefixes, $b$ and $b'$ are
+each uniform. Reconstructing the common remaining cells with
+fraction zero gives a single residue $\widetilde b$, also
+conditionally uniform modulo $2^{l-u}$. Applying the same estimate
+for interior cuts with either fixed fraction at $u$ gives
 \[
  \Pr_*(b\ne\widetilde b\ \text{or}\ b'\ne\widetilde b
              \mid\text{both prefixes})\le 2^{-c_p K}
 \]
-for large $K$ and some $c_p>0$. Given the prefixes we use the
-full uniform law of $\widetilde b$, charging the exceptional
-probability separately.
+for large $K$ and some $c_p>0$. Given the prefixes, we use the full
+uniform law of $\widetilde b$ and bound the probability of the
+exception separately.
 
 \emph{Comparing the two counts.}
 Put
@@ -860,36 +905,41 @@ Put
  k=J_u(3^{i-\iota_t}W),\qquad U=U_u(3^{i-\iota_t}W),\qquad
  d=i+k-u/2-\iota_{t+u}.
 \]
-These data are fixed by the prefix. Both $d,d'$ lie in $[0,2r_0]$
-except on probability $o(1)$ by the binomial tails on the two
-marginals. In that range, the affine formula gives
+The prefix determines these quantities. Both $d,d'$ lie in $[0,2r_0]$
+except on an event of probability $o(1)$, by the binomial tail bounds
+for the two marginal words. In this range the affine formula gives
 \[
  T^u(3^{i-\iota_t}W)\equiv 3^d b+b_0\pmod{2^{l-u}},
  \qquad b_0=3^dv+U\in\Z.
 \]
 Indeed $3^dg(t,u)=3^{i-\iota_t+k}2^{-u}$ and the site is integral.
-The same formula holds on the other side.
+The same formula holds for the resampled word.
 
-Use \eqref{predecessor_local_limit_pair} on the two affine inputs
-with common variable $\widetilde b$. Since $d-d'=k-k'$,
-agreement of the adjusted counts after $l-u$ further steps forces
-equality of the proposals whenever the reconstructions agree.
-The normalized intercept is bounded by
-$|b_0|+|b'_0|\le 3^d+3^{d'}+U+U'$. On the retained range the
-square root of the logarithm in \eqref{predecessor_local_limit_pair}
-is therefore $O(1+\sqrt{r_0}+\sqrt U+\sqrt{U'})$. Its integral
-is $O(1+\sqrt{r_0})$ by \eqref{predecessor_local_limit_moment}
-on the two marginal words. Also
-$\E_*|k-k'|\ll\sqrt h$, since the earlier counts agree and the
-two increments on this cell have binomial marginals. We obtain
+Apply \eqref{predecessor_local_limit_pair} to the two affine inputs
+with common variable $\widetilde b$. Since $d-d'=k-k'$, agreement
+of the adjusted counts after $l-u$ further steps forces equality
+of the proposals whenever both reconstructed residues equal the
+common residue. The normalized intercept is bounded by
+\[
+ |b_0|+|b'_0|\le 3^d+3^{d'}+U+U'.
+\]
+On the retained range the square root of the logarithm in
+\eqref{predecessor_local_limit_pair} is therefore
+$O(1+\sqrt{r_0}+\sqrt U+\sqrt{U'})$. Its integral is
+$O(1+\sqrt{r_0})$ by \eqref{predecessor_local_limit_moment} applied
+to the two marginal words. Also $\E_*|k-k'|\ll\sqrt h$, since the
+earlier counts agree and the two increments on this cell have
+binomial marginals. We obtain
 \[
  \Pr_*(F\ne F^{(a)})\ll
  \frac{1+\sqrt h+\sqrt{r_0}}{\sqrt{l-u}}+o_p(1).
 \]
 For fixed $p$ the terms involving $1+\sqrt{r_0}$ tend to zero,
-and $\sqrt{h/(l-u)}\ll(p-a)^{-1/2}$. Sum over $a<p$, using
-$\E_*|F-F^{(a)}|^2\le4\Pr_*(F\ne F^{(a)})$. The last cell
-contributes at most four. This proves
+and $\sqrt{h/(l-u)}\ll(p-a)^{-1/2}$. We sum over $a<p$ using
+\[
+ \E_*|F-F^{(a)}|^2\le4\Pr_*(F\ne F^{(a)}).
+\]
+The last cell contributes at most four, which gives
 \eqref{predecessor_local_limit_resample}.
 
 \emph{Projection.}
@@ -901,71 +951,77 @@ Let $Q_a$ average in cell $a$ and write
 The projections commute and the summands are orthogonal.
 Resampling gives $\E_*|F-F^{(a)}|^2=2\E_*|F-Q_aF|^2$, so the
 left side of \eqref{predecessor_local_limit_resample} equals
-$2\sum_{D'}|D'|\,\E_*|F_{D'}|^2$. Retain the terms with
-$|D'|\le p^{3/4}$ to form $L_F$. This gives the asserted bounds
-and preserves the mean. Each term has supremum norm at most
-$2^{|D'|}$, uniformly in the cell lengths.
+\[
+ 2\sum_{D'}|D'|\,\E_*|F_{D'}|^2.
+\]
+Retain the terms with $|D'|\le p^{3/4}$ to form $L_F$. The weights
+in the displayed sum bound the squared error from the omitted terms.
+Orthogonality gives the second moment bound, and retaining the
+constant term preserves the mean. Each term has supremum norm at
+most $2^{|D'|}$, uniformly in the cell lengths.
 \end{proof}
 
 \subsection{Selecting a count and changing classes}
 
 \begin{proof}[Proof of \cref{predecessor_local_limit_comparison}]
-For $q=1$ the formula is exact. In general we will approximate
-the original acceptance probability by a weighted sum of the
-probabilities of $\mathsf{Acc}_i^*$. The weights will be the
-same for every class. The main point is to replace the actual,
-possibly dependent, choices of grid points by choices based on
-independent words, to within $o(\Delta)$ for each list of choices.
+For $q=1$ the formula is exact. In general we approximate the
+original acceptance probability by a weighted sum of the probabilities
+of $\mathsf{Acc}_i^*$ with the same weights for every class.
+To obtain these weights we replace the possibly dependent choices of
+grid points by choices based on independent words, with an error of
+$o(\Delta)$ for each list of choices.
 
-Fix a tolerance $\zeta>0$. Stop updating the index at an even time
-$t_0=t_*-\varepsilon_1 K+O(1)$ for a small fixed $\varepsilon_1>0$
-to be chosen. The gap lets us use bins on which the final
-decision is constant while enough bits remain free to read
-short observations through $t_0$. Divide $[0,t_0]$ into $m$
-blocks of nearly equal even lengths $l$ and fix an even delay
-$r\asymp K$ so that
-$l+r\le K/1000$. Since $t_*\asymp K$, the number $m$, a positive
-lower bound on $l/K$ and the choice of $r/K$ up to rounding
-can be fixed uniformly for all sufficiently small $\varepsilon_1$.
+Fix a tolerance $\zeta>0$. We stop updating the index at an even time
+\[
+ t_0=t_*-\varepsilon_1 K+O(1)
+\]
+for a small fixed $\varepsilon_1>0$ to be chosen. The gap lets us
+use bins on which the final decision is constant while enough bits
+remain free for short observations through $t_0$. Divide $[0,t_0]$
+into $m$ blocks of nearly equal even lengths $l$ and fix an even
+delay $r\asymp K$ so that $l+r\le K/1000$. Since $t_*\asymp K$, we
+can fix the number $m$, a positive lower bound on $l/K$ and the
+ratio $r/K$ up to rounding, uniformly for all sufficiently small
+$\varepsilon_1$.
 
 \emph{Choosing the grids.}
 Start at exponent zero. On each block round the proposal to the
-nearest member of a finite grid of integers $\lfloor s\sqrt K\rfloor$
-with fixed real $s$, breaking ties by a fixed rule and using the
-nearest endpoint outside the covered range. Choose these grids in
-order. If the previous grid has $m'$ members, including $m'=1$ at
-the beginning, first make the new range large enough that for
-each deterministic incoming member the binomial tail outside it
-is at most $\zeta/(mm')$ in the comparison law. Then choose the
-mesh small enough that the bound of \cref{ll_trial} on the range
-is at most $\zeta/(mm')+o(1)$ for each incoming member. This is
-possible since the rounding error divided by $\sqrt r$ is bounded
-by a constant times the mesh in $s$ plus $O(1/\sqrt r)$.
-Summing both costs over all incoming members and blocks gives at
-most $2\zeta+o(1)$. The choices work uniformly in small
-$\varepsilon_1$. Over the gap from $t_0$ to $t_*$ keep the last
-index $i(x)$ unchanged. Now take $\varepsilon_1$ small enough
-that this trial fits the same length budget and, with the same
-delay, costs at most $\zeta+o(1)$ summed over the last grid.
-Here the bound uses $h=\sqrt{t_*-t_0}$.
+nearest point of a finite grid of integers $\lfloor s\sqrt K\rfloor$
+with fixed real $s$. Break ties by a fixed rule and use the nearer
+endpoint for proposals outside the range. We choose the grids in
+order. Let $m'$ be the size of the preceding grid, with $m'=1$
+initially. First choose the new range so that for each fixed incoming
+point the binomial probability of a proposal outside the range is
+at most $\zeta/(mm')$ under the comparison law. Then choose the mesh
+so that the bound of \cref{ll_trial} within the range is at most
+$\zeta/(mm')+o(1)$ for each incoming point. This is possible because
+the rounding error divided by $\sqrt r$ is at most a constant times
+the mesh in $s$ plus $O(1/\sqrt r)$.
+Summing both bounds over all incoming points and blocks gives at most
+$2\zeta+o(1)$. The choices work uniformly for small $\varepsilon_1$.
+Over the gap from $t_0$ to $t_*$ keep the last index $i(x)$ fixed.
+We now choose $\varepsilon_1$ small enough that the final trial
+satisfies the same length bound and, with the same delay, has failure
+probabilities summing to at most $\zeta+o(1)$ over the last grid.
+This bound uses $h=\sqrt{t_*-t_0}$.
 
 \emph{Cost on the scale of the event.}
-A disagreement between $\mathsf{Acc}$ and $\mathsf{Acc}_{i(x)}^*$
-requires one of these decisions to accept. It also requires a trial
-failure or a proposal outside its range by \cref{ll_trial}, apart
-from the exceptional set for positivity. Take the sum of the
-indicators of all the exceptional tests just counted, over
-deterministic incoming grid points. Each test is read on a single
-run. The sum of their comparison probabilities is at most
+If $\mathsf{Acc}$ and $\mathsf{Acc}_{i(x)}^*$ disagree, one of the
+two tests accepts. Outside the exceptional set for positivity,
+\cref{ll_trial} then implies that some trial fails or some proposal
+falls outside its range. We sum the indicators of these exceptional
+events over all fixed incoming grid points. Each event depends on
+a single run. Their comparison probabilities sum to at most
 $3\zeta+o(1)$.
 
-The grid members eventually lie in $[-r_0,r_0]$. Thus, outside
-the exceptional set of \eqref{predecessor_local_limit_cover}, we
-can multiply the sum of indicators by $\Theta$ and still dominate
-the disagreement. Apply \eqref{predecessor_local_limit_coarse}
-separately to each term. The expected cost is bounded by
-$(3\zeta+o(1))\E\Theta$ plus exponentially small errors for fixed
-grids. Since $H^{-10}=o(\Delta)$, we have
+The grid points eventually lie in $[-r_0,r_0]$. Thus, apart from
+the positivity exception and the exceptional set of
+\eqref{predecessor_local_limit_cover}, the sum of indicators
+multiplied by $\Theta$ bounds the indicator of disagreement.
+Applying \eqref{predecessor_local_limit_coarse} to each term bounds
+the expectation of this weighted sum by $(3\zeta+o(1))\E\Theta$
+plus exponentially small errors for fixed grids. Since
+$H^{-10}=o(\Delta)$, we have
 \begin{equation}\label{predecessor_local_limit_weighted}
  \E\left|\ind_{\mathsf{Acc}}-\ind_{\mathsf{Acc}_{i(x)}^*}\right|
  \ll \zeta\Delta+o_\zeta(\Delta).
@@ -989,13 +1045,13 @@ dependence on $p$. We let $H\to\infty$ with these choices fixed,
 then $p\to\infty$ and finally $\zeta\downarrow0$.
 
 \emph{A fixed list of choices.}
-Fix one list of grid members ending at $i$. Its selection indicator
-is $\prod_{d=1}^m F_d$, where $F_d$ tests the prescribed output
-for the given input on block $d$. These tests depend only on
-the proposals, including the rule at the grid endpoints.
-Each $F_d$ reads only its own block, which can overlap a
-previous trial's delay. Let $\E_*$ now refer to
-independent uniform words in all blocks. We claim
+Fix a list of grid points ending at $i$. The indicator that we
+select this list is $\prod_{d=1}^m F_d$, where $F_d$ tests whether
+the prescribed input on block $d$ yields the prescribed output.
+These tests depend only on the proposals and include the rounding
+rule at the endpoints. Each $F_d$ reads only its own block, which
+may overlap a previous trial's delay. Let $\E_*$ now denote
+expectation for independent uniform words in all blocks. We claim
 \begin{equation}\label{predecessor_local_limit_list}
  \E\left[\ind_{\mathsf{Acc}_i^*}\prod_{d=1}^m F_d\right]
  =\Pr(\mathsf{Acc}_i^*)\prod_{d=1}^m \E_*F_d+o(\Delta).
@@ -1010,39 +1066,40 @@ $G=(1/2-\gamma\varepsilon_1/2)K$. Then
  qA(t_*,i)2^G&=2^{-\gamma\varepsilon_1 K/2+O(\sqrt K)},\\
  G+\log_2q-\gamma t_0&=\gamma\varepsilon_1K/2+O(1).
 \end{align*}
-By the first estimate and \eqref{predecessor_local_limit_jumps}
-the floor at $(t_*,i)$ and thus its decision are constant on the
-bins except on exponentially small mass. By the second estimate,
-for any fixed collection of cells through $t_0$ as in
-\cref{ll_observations} with total length at most
-$\gamma\varepsilon_1K/100$, a bounded test of their words has
-expectation against $\ind_{\mathsf{Acc}_i^*}$ equal to its
-independent mean times $\Pr(\mathsf{Acc}_i^*)$ up to exponentially
-small error. Indeed \cref{ll_observations} applies on each
-complete bin with $\xi=\gamma\varepsilon_1/100$.
+By the first estimate and \eqref{predecessor_local_limit_jumps},
+the floor at $(t_*,i)$ and hence the decision are constant on each
+bin except for bins of exponentially small total mass. Fix a
+collection of cells through $t_0$ as in \cref{ll_observations},
+of total length at most $\gamma\varepsilon_1K/100$. For any bounded
+test of their words, the expectation of its product with
+$\ind_{\mathsf{Acc}_i^*}$ equals its independent mean times
+$\Pr(\mathsf{Acc}_i^*)$ up to an exponentially small error. Indeed,
+the second estimate allows us to apply \cref{ll_observations} on
+each complete bin with $\xi=\gamma\varepsilon_1/100$.
 
 \emph{Passing from short tests to all choices.}
-Divide every block into $p$ cells and use reconstructed words in
-the $F_d$. This costs exponentially little for each fixed $p$ by
-\cref{ll_resample}. Under the independent cell law the reconstructed
-words are independent uniform, so the means in
-\eqref{predecessor_local_limit_list} are unchanged. Let $L_d$
-be the corresponding sums of projections in \cref{ll_resample}.
-In a product of the $L_d$, or its squared modulus, each term uses
-at most $2p^{3/4}$ cells per block. The total length used by any
-one term is therefore $O(p^{-1/4}H)$. Since $K\asymp H$,
-choose $p$ large enough that this fits the smaller bins' observation
-bound. At fixed $p$, all positive gaps, positive starts and
-cell lengths remain comparable to $K$.
+Divide every block into $p$ cells and use the reconstructed words
+in the $F_d$. For fixed $p$ the resulting error is exponentially
+small by \cref{ll_resample}. Under the independent cell law the
+reconstructed words are independent and uniform, so the means in
+\eqref{predecessor_local_limit_list} are unchanged. Let $L_d$ be
+the corresponding sums of projections in \cref{ll_resample}.
+In a product of the $L_d$ or its squared modulus, each term uses
+at most $2p^{3/4}$ cells per block. Their total length in any one
+term is therefore $O(p^{-1/4}H)$. Since $K\asymp H$, we can choose
+$p$ large enough that this length satisfies the observation bound
+for the finer bins. For fixed $p$, all positive gaps, positive
+starting times and cell lengths remain comparable to $K$.
 
-For the approximation error on a single block use the coarser
-bins of \eqref{predecessor_local_limit_coarse}. The whole block
-fits that observation bound, and $|F_d-L_d|^2$ is bounded for
-fixed $p$. By \eqref{predecessor_local_limit_cover} we can bound
-its expectation against $\ind_{\mathsf{Acc}_i^*}$ by its
-expectation against $\Theta$ plus $O_p(H^{-10})$. The latter
-weighted expectation is $\E\Theta\,\E_*|F_d-L_d|^2$ up to an
-exponentially small error. Therefore
+To estimate the error on a single block we use the coarser bins
+of \eqref{predecessor_local_limit_coarse}. The whole block satisfies
+that observation bound, and the squared error $|F_d-L_d|^2$ is
+bounded for fixed $p$. By \eqref{predecessor_local_limit_cover},
+the expectation of the squared error with weight
+$\ind_{\mathsf{Acc}_i^*}$ is at most its expectation with weight
+$\Theta$ plus $O_p(H^{-10})$. The latter expectation equals
+$\E\Theta\,\E_*|F_d-L_d|^2$ up to an exponentially small error.
+Therefore
 \[
  \E\bigl[\ind_{\mathsf{Acc}_i^*}|F_d-L_d|^2\bigr]
  \ll p^{-1/4}\Delta+o_p(\Delta).
@@ -1055,11 +1112,12 @@ modulus and use the finer bins term by term. This gives
  &=\Pr(\mathsf{Acc}_i^*)\prod_{a<d}\E_*|L_a|^2+o_p(\Delta)\\
  &\le\Pr(\mathsf{Acc}_i^*)+o_p(\Delta).
 \end{align*}
-Replace $F_d$ by $L_d$ in order. The later tests are bounded by
-one, so Cauchy--Schwarz with weight $\ind_{\mathsf{Acc}_i^*}$
-bounds the cost by the product of the square roots of the last
-two bounds, namely $O(p^{-1/8}\Delta)+o_p(\Delta)$ per replacement.
-The constants in the leading terms are independent of $p$.
+Replace each $F_d$ by $L_d$ in block order. Since the later tests
+are bounded by one, Cauchy--Schwarz with weight
+$\ind_{\mathsf{Acc}_i^*}$ bounds the error in each replacement by
+the product of the square roots of the last two estimates. This
+gives $O(p^{-1/8}\Delta)+o_p(\Delta)$ per replacement, with leading
+constants independent of $p$.
 Expand the final product and use the finer comparison once more.
 Each projection sum preserves the independent mean. The difference in
 \eqref{predecessor_local_limit_list} for the original tests is
@@ -1070,12 +1128,12 @@ Let $p\to\infty$ to prove the claim.
 \emph{Changing classes.}
 The weights $\prod_d\E_*F_d$ in \eqref{predecessor_local_limit_list}
 sum to one over the lists and are common to the classes. To compare
-the remaining probabilities, use the same integer part of $x/q$
-in two classes wherever possible. Only the endpoints of the
-sample can cost unmatched integers. Changing $\phi$ by less
-than one changes $z(t_*,i)$ for at most one integer per crossing.
-The number of crossings is $O(1+w2^K qA(t_*,i))$, so the two
-probabilities of $\mathsf{Acc}_i^*$ differ by
+the remaining probabilities, match starts in the two classes by
+the integer part of $x/q$. Only the endpoints of the sample can
+leave integers unmatched. Changing $\phi$ by less than one changes
+$z(t_*,i)$ for at most one integer per crossing. There are
+$O(1+w2^K qA(t_*,i))$ crossings, so the two probabilities of
+$\mathsf{Acc}_i^*$ differ by
 \[
  O\bigl(qA(t_*,i)+2^{-K}/w\bigr)=2^{-\Omega(K)}
 \]
@@ -1087,31 +1145,33 @@ before $p$, with $H$ tending to infinity before $p$. We may now
 let $\zeta$ decrease to zero. The original probabilities of
 acceptance differ by $o(\Delta)$.
 
-Finally average with the actual class sizes. The unrestricted
-sample contains $w2^N+O(1)$ integers, of which $2^N V_H^I(n)$
-accept. Multiplying the resulting probability by
-$w2^K+O(1)$ gives the count in each class up to $o(w2^K\Delta)$
-and an endpoint error $O(1)$. Since $w\Delta=B/\sqrt H$ and
-$w2^K\Delta$ grows exponentially, this proves
-\eqref{predecessor_local_limit_interval}.
+Finally, average the probabilities with weights proportional to the
+actual class sizes. The unrestricted sample contains $w2^N+O(1)$
+integers, of which $2^N V_H^I(n)$ pass the test. Multiplying this
+average by the class size $w2^K+O(1)$ gives the count in each class
+up to $o(w2^K\Delta)$ and an endpoint error of $O(1)$. Since
+$w\Delta=B/\sqrt H$ and $w2^K\Delta$ grows exponentially, this
+proves \eqref{predecessor_local_limit_interval}.
 \end{proof}
 
 \subsection{The two counts in odd classes}
 
-The comparison has two uses. For all paths we keep the target
-fixed. To obtain a uniform estimate for a moving target we
-impose the guard $G_H$ of \cref{ll_guarded_words}. Recall that
-on $G_H$ every suffix of length $b$ has at most $0.55b+D$ ones,
-with $D=32$, and $0\le U_H\le M$ there. Write
-$p_H(n)=2^{-H}\binom Hn$.
+When we count all paths, we keep the target fixed. To obtain a
+uniform estimate for a moving target we impose the guard $G_H$
+of \cref{ll_guarded_words}. On $G_H$ every suffix of length $b$
+has at most $0.55b+D$ ones, with $D=32$, and the offset satisfies
+$0\le U_H\le M$. Write
+\[
+ p_H(n)=2^{-H}\binom Hn.
+\]
 
 \begin{proposition}[Counts in odd residue classes]\label{ll_odd_modulus}
 Fix $A>0$, $0<\epsilon<1$ and a finite set $\mathcal P$ of odd
 primes. Suppose $|H-2n|\le A\sqrt n$ and put $N=H-\theta n$.
-Allow an arbitrary odd $q\le2^{\delta_4 N}$ as in
-\cref{ll_small_modulus}, or $q\le2^{(1-\epsilon)N}$ with all
-prime factors in $\mathcal P$. For every class $c\bmod q$ the
-following hold as $n\to\infty$.
+Let $q\le2^{\delta_4 N}$ be any odd modulus as in
+\cref{ll_small_modulus}, or suppose $q\le2^{(1-\epsilon)N}$ has
+all its prime factors in $\mathcal P$. For every class $c\bmod q$
+the following estimates hold as $n\to\infty$.
 \begin{enumerate}
 \item For fixed $y\in U_3$,
 \[
@@ -1138,74 +1198,84 @@ from \cref{ll_guarded_counts}. In general set $Y=y$. For the first
 count allow all words and use $I=[0,y)$. For the second take
 $\mathcal D_l=G_l$ and $I=[0,M+1)$. At every length all qualifying
 offsets already lie in $I$ by \cref{ll_words_progressions,ll_guarded_words}.
-The guard is inherited by suffixes. With at most $0.51l$ ones
-the tests at lengths at least $0.99l$ hold automatically, since
-$0.51<0.55\cdot0.99$. Thus the deletion condition holds in both
-cases. For $q\le2^{\delta_4 N}$ the comparison now follows directly
-from \cref{ll_small_modulus}.
+Every suffix of a guarded word satisfies the guard. If the full
+word has at most $0.51l$ ones, the bound on the number of ones
+holds automatically for suffixes of length at least $0.99l$,
+since $0.51<0.55\cdot0.99$. Thus the deletion condition holds in
+both cases. For $q\le2^{\delta_4 N}$ the comparison now follows
+directly from \cref{ll_small_modulus}.
 
-For the larger range we verify the two estimates in
+For the larger range we verify both estimates in
 \eqref{predecessor_local_limit_rows}. Write $V_l(k)$ for
-$\Pi_l(k,y)$ or $\Pi_l^G(k,y)$ respectively. The peak bound
-and a bounded sum over $k$ follow from
-\cref{ll_fixed_target,ll_guarded_counts}. They are unchanged
-under any enlargement of $I$.
+$\Pi_l(k,y)$ in the unrestricted case and $\Pi_l^G(k,y)$ in the
+guarded case. The peak bound and a bounded sum over $k$ follow
+from \cref{ll_fixed_target,ll_guarded_counts}. Enlarging $I$
+leaves both bounds unchanged.
 
-It remains to recover the factor for a prescribed initial word
-$W$ of length $r=\lfloor10^{-15}l\rfloor$ and count $b$. We
-claim its contribution at $0.49l\le k\le0.51l$ is
+Consider a prescribed initial word $W$ of length
+$r=\lfloor10^{-15}l\rfloor$ and count $b$. We claim that for
+$0.49l\le k\le0.51l$ its contribution is
 \begin{equation}\label{predecessor_local_limit_initial}
  2^{-r}\left(V_{l-r}(k-b)+O(l^{-3})\right).
 \end{equation}
 Let $U$ be the offset of the remaining word of count $k-b$.
-The site at the cut is $2^{l-r}(y-U)/3^{k-b}$. By
-\cref{ll_words_progressions} the prefix requires exactly that
-this positive integer be congruent to $U(W)$ modulo $3^b$.
-Thus we select one lift of the suffix congruence, namely
+The site at the cut is
+\[
+ 2^{l-r}(y-U)/3^{k-b}.
+\]
+By \cref{ll_words_progressions}, the prescribed prefix is possible
+exactly when this positive integer is congruent to $U(W)$ modulo
+$3^b$. Thus the prefix selects a single lift of the suffix
+congruence, namely
 \[
  U\equiv y-3^{k-b}2^{r-l}U(W)\pmod{3^k}.
 \]
-The suffix guard suffices in the second case.
-Since $b\le r\le 10^{-14}(l-r)$ and
-$k-b\le0.55(l-r)+D+1$, we can apply \cref{ll_extra_digits}
-with $b$ extra digits. It estimates the probability of the
-lift on the remaining $l-r$ letters multiplied by $3^k$.
-The initial word contributes $2^{-r}$, giving
-\eqref{predecessor_local_limit_initial} with an absolute error
-constant in the guarded case and one depending on $y$ otherwise.
+In the guarded case it suffices to impose the guard on the suffix.
+Since $b\le r\le 10^{-14}(l-r)$ and $k-b\le0.55(l-r)+D+1$, we
+can apply \cref{ll_extra_digits} with $b$ extra digits. For the
+remaining $l-r$ letters the lemma estimates the probability of
+the lift with normalization factor $3^k$. The prefix contributes
+$2^{-r}$, giving \eqref{predecessor_local_limit_initial}. The
+implied constant is absolute in the guarded case and depends on
+$y$ otherwise.
 
 As $k$ varies, the counts $k-b$ are distinct. Thus summing
-\eqref{predecessor_local_limit_initial} uses just one bounded
+\eqref{predecessor_local_limit_initial} requires only one bounded
 row sum at length $l-r$. This proves
-\eqref{predecessor_local_limit_rows} with $B=w$, fixed and
-positive in each case. Apply
-\cref{predecessor_local_limit_comparison}.
+\eqref{predecessor_local_limit_rows} with $B=w$, a fixed positive
+quantity in each case, so \cref{predecessor_local_limit_comparison}
+applies.
 
-Both comparisons give an additive $o(H^{-1/2})$ in the count
-normalized by $q2^{-N}$. For the first count,
+Both comparisons give an additive error of $o(H^{-1/2})$ after
+multiplication of the count by $q2^{-N}$. For the first count,
 \eqref{predecessor_local_limit_whole} and $c_y>0$ give an
-unrestricted normalized count $\gg_{A,y}H^{-1/2}$, hence a
-relative estimate. For the second, substitute
-\cref{ll_guarded_counts}, keeping the error additive since
-$\beta(y)$ need not be bounded below by that result at every $y$.
+unrestricted normalized count $\gg_{A,y}H^{-1/2}$, so we obtain a
+relative estimate. For the second count we substitute
+\cref{ll_guarded_counts} and retain the additive error because
+that result need not give a positive lower bound for $\beta(y)$
+at every $y$.
 \end{proof}
 
 \begin{corollary}[First visits in the full range of classes]
 \label{class_supply_completion}
 The conclusion of \cref{eng_first_visit_supply} holds throughout
-its stated range of moduli. The lower bound constant is effective
-in principle. The proof gives no effective threshold for the full
-range on a fixed finite set of primes.
+its stated range of moduli. The constant in the lower bound is
+effective in principle. For the full range of moduli supported on
+a fixed finite set of primes, the proof gives no effective threshold.
 \end{corollary}
 
 \begin{proof}[Proof of \cref{class_supply_completion}]
 It remains only to prove \eqref{first_arrivals_uniform_guard}.
 In the notation of \cref{first_visit_guard_reduction}, removing
 the prescribed $j$ letters leaves time $L=H-j$, odd count $k=n-i$
-and class $T^ja\bmod Q$, where $Q=3^iq$. The chosen final segment
-of length $g$ starts at $y'=(2^gy-1)/3>M+1$ in a class prime to
-three. The intervening guarded path must have length $l=L-g$
-and count $k-1$. With $N'=l-\theta(k-1)$ we have
+and class $T^ja\bmod Q$, where $Q=3^iq$. The starting point of
+the chosen final segment of length $g$ lies in a class prime to
+three and satisfies
+\[
+ y'=(2^gy-1)/3>M+1.
+\]
+The intervening guarded path must have length $l=L-g$ and count
+$k-1$. With $N'=l-\theta(k-1)$ we have
 \begin{gather*}
  l\asymp k-1\asymp n,\qquad |l-2(k-1)|\ll\sqrt{k-1},\\
  N'-\log_2Q\ge\epsilon(H-\theta n)-g+\theta\gg n.
@@ -1216,22 +1286,23 @@ $Q\le2^{(1-\epsilon')N'}$ for some fixed $\epsilon'>0$.
 
 Adjoin three to the given prime set and apply
 \cref{ll_odd_modulus}\textup{(2)} at $(l,k-1,y')$ in the class
-$T^ja\bmod Q$. This is exactly \eqref{first_arrivals_uniform_guard},
-uniformly even as $y'$ varies. Now \cref{first_visit_guard_reduction}
-proves the assertion. Its lower bound uses $\beta(y')\ge1/4$, a
-central binomial lower bound and the bounded excess of $g$ over
-$\log_2(1/\zeta)$. All are effective in principle. The class
-comparison determines how large $n$ must be before its error is
-less than half that main term. In the full range its use of
-\eqref{predecessor_local_limit_separation} gives no computable
-threshold. For $Q=1$ and for the small arbitrary odd moduli,
-\cref{fa_trivial_class} already gives an effective threshold
-independently of this comparison.
+$T^ja\bmod Q$. This gives \eqref{first_arrivals_uniform_guard}
+uniformly in $y'$, so \cref{first_visit_guard_reduction} proves
+the assertion. The lower bound uses $\beta(y')\ge1/4$, a central
+binomial lower bound and the bounded excess of $g$ over
+$\log_2(1/\zeta)$. Each of these bounds is effective in principle.
+The threshold depends on how large $n$ must be for the error in
+the class comparison to fall below half the main term. In the
+full range the comparison uses
+\eqref{predecessor_local_limit_separation}, which gives no
+computable threshold. For $Q=1$ and for small arbitrary odd moduli,
+\cref{fa_trivial_class} gives an effective threshold independently
+of this comparison.
 \end{proof}
 
-This also supplies the class estimate in the proof of
-\cref{predecessor_density_bound}\textup{(a)}, hence of
-\cref{theorem_b_densities}\textup{(3)}. The unrestricted count
+The corollary also supplies the class estimate used in the proof of
+\cref{predecessor_density_bound}\textup{(a)} and hence in the proof
+of \cref{theorem_b_densities}\textup{(3)}. The unrestricted count
 in \cref{theorem_f_backward_tree}\textup{(2)} uses only
 \cref{fa_trivial_class}.
 
@@ -1242,9 +1313,10 @@ For \textup{(1)} multiply \eqref{predecessor_local_limit_whole} by
 $2^H3^{-n}$ and use \cref{ll_fixed_target,ll_unbounded} for the
 bounds on $c_y$.
 For \textup{(2)}, the first $j$ parities are fixed modulo $2^j$
-by \cref{lemma_parity_bijection}. By \cref{ll_words_progressions}
-the prescribed class maps bijectively onto the positive class
-$T^ja\bmod Q$ with $Q=3^i q$, even when $3\mid q$.
+by \cref{lemma_parity_bijection}. By \cref{ll_words_progressions},
+the positive integers in the prescribed class map bijectively onto
+the positive integers in the class $T^ja\bmod Q$ with $Q=3^i q$,
+even when $3\mid q$.
 Recall $L=H-j$, $k=n-i$ and $N_L=L-\theta k$.
 The bounds on the modulus and on
 $2i-j$ give $j\le2\gamma n+O_A(\sqrt n)$ and
@@ -1252,7 +1324,7 @@ $2i-j$ give $j\le2\gamma n+O_A(\sqrt n)$ and
  k\ge(1-\gamma)n-O_A(\sqrt n),\qquad
  L-2k=H-2n+2i-j=O_A(\sqrt k).
 \]
-Moreover,
+The restriction on the modulus also gives
 \begin{equation}\label{predecessor_local_limit_restoration}
  \frac{2^{N_L}}{Q}=\frac{2^H3^{-n}}{2^j q}
                     \ge(2^H3^{-n})^\epsilon .
@@ -1261,30 +1333,33 @@ Since $N_L\asymp H-\theta n\asymp n$, this bounds $Q$
 by $2^{(1-\epsilon')N_L}$ for some fixed $\epsilon'>0$.
 Apply \cref{ll_odd_modulus}\textup{(1)} with three adjoined to
 $\mathcal P$. For arbitrary odd $q$ the additional hypothesis
-$Q\le2^{\delta_4 N_L}$ permits the smaller range of the
-same proposition. Thus in either case the desired count is
-$(1+o(1))\#P_{L,k}(y)/Q$. Substitute \textup{(1)} at these
-indices and use \eqref{predecessor_local_limit_restoration}.
+$Q\le2^{\delta_4 N_L}$ places the modulus in the smaller range
+of the same proposition. In either case the desired count is
+\[
+ (1+o(1))\#P_{L,k}(y)/Q.
+\]
+Substituting \textup{(1)} at these indices and using
+\eqref{predecessor_local_limit_restoration} gives the result.
 \end{proof}
 
 \begin{remark}[The range of moduli and effectivity]\label{ll_range_remark}
-For $q=3^v$ the centrality bounds and
-$i+v\le(\gamma-\delta)(n+v)$ with fixed $\delta>0$ suffice for
-some positive margin, since
+For $q=3^v$ the centrality bounds and the inequality
+$i+v\le(\gamma-\delta)(n+v)$ with fixed $\delta>0$ give a
+positive margin in the modulus bound, since
 \[
  \log_2\frac{2^H3^{-n}}{2^j3^v}
  =2\bigl(\gamma(n+v)-i-v\bigr)+O_A(\sqrt n).
 \]
-A relative estimate cannot include every modulus through
-$2^H3^{-n}$. A power of three in $(2^H3^{-n}/3,2^H3^{-n}]$
-already leaves all but an $O_{y,A}(n^{-1/2})$ fraction of classes
-empty by \cref{ll_theorem_f1}\textup{(1)}.
+A relative estimate cannot cover every modulus up to $2^H3^{-n}$.
+For a power of three in $(2^H3^{-n}/3,2^H3^{-n}]$, the fraction
+of nonempty classes is $O_{y,A}(n^{-1/2})$ by
+\cref{ll_theorem_f1}\textup{(1)}.
 
-The modulus to check after fixing the binary digits is $Q=3^i q$.
-Even $q=1$ can leave $Q>1$, as at $5\bmod8$. At $Q=1$ the
-guarded comparison is just \cref{ll_guarded_counts}. For small
-$Q$ the estimate in \cref{ll_small_modulus} uses T1 alone, with
-no restriction on the prime factors of $q$. In the full range
-the dependence on the fixed set of primes and the loss of an
-effective threshold both enter in \cref{ll_observations}.
+After fixing the binary digits we must check the modulus $Q=3^i q$.
+Even $q=1$ can give $Q>1$, as in the class $5\bmod8$. For $Q=1$
+the guarded comparison reduces to \cref{ll_guarded_counts}. For
+small $Q$ the estimate in \cref{ll_small_modulus} uses T1 alone,
+with no restriction on the prime factors of $q$. In the full range
+both the dependence on the fixed set of primes and the loss of an
+effective threshold arise from \cref{ll_observations}.
 \end{remark}

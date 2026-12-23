@@ -1,17 +1,18 @@
 \section{The component spectrum}\label{sec:component_spectrum}
 
-How much does the mean of a running maximum change if we omit
-the largest quarter of the starts? For the score below, the answer
-depends on the total density at each cycle odd fraction and the
-density of escaping starts. The same data determine the limiting
-length law in \cref{critical_time_law}. A matrix of visits between
-two starts gives a separate contribution from each component,
-even when their cycles have equal odd fractions.
+We compare the mean of a running maximum over all starts with its mean
+after we omit the largest quarter of the starts. For the score defined
+below, the limiting difference depends on the total density of cyclic
+components with each given odd fraction and on the density of escaping
+starts. These densities also determine the limiting length law in
+\cref{critical_time_law}. A matrix of visits between pairs of starts
+distinguishes the contributions of individual components even when their
+cycles have the same odd fraction.
 
-Recall that two starts belong to the same component $C$ if their
-orbits meet, possibly at different times. Write $\Pr_v$ for uniform
-sampling through $2^v$. The label $\Lambda(x)$ is the site at the
-first minimum of $2^{i/16}T^ix$, so it belongs to $C(x)$. Thus
+Two starts belong to the same component $C$ if their orbits meet,
+possibly at different times. Write $\Pr_v$ for uniform sampling through
+$2^v$. The label $\Lambda(x)$ is the site where $2^{i/16}T^ix$ first
+attains its minimum, so the label belongs to $C(x)$. Thus
 \cref{landing_law}\textup{(b), (e)} gives
 \[
  d_C=\sum_{z\in C\cap\heads}\varpi(z),\qquad
@@ -22,7 +23,8 @@ For $C=V$, the component of $1$, this gives
 $d_V=\varpi(V)=\rho$. In fact $\rho>\varpi(1)$ by
 \cref{scope_and_open_problems_strict}.
 
-We will need a finite set of paths even before passing to the limit.
+A uniform tail bound lets us restrict the labels to a finite set
+before passing to the limit.
 Summing \eqref{landing_finite_count} over the sparse set of labels
 in \cref{label_facts}\textup{(e)} gives \eqref{landing_label_tail}.
 In particular, for $B\ge1$,
@@ -31,19 +33,19 @@ In particular, for $B\ge1$,
      +\sum_{C:\,m_C>2^B}d_C\ll 2^{-\epsilon_0 B},
  \qquad m_C=\min C .
 \]
-Indeed $m_{C(x)}\le\Lambda(x)$. At finite height we keep all labels
+Indeed, $m_{C(x)}\le\Lambda(x)$. At finite height we keep all labels
 through $2^B$, including multiples of three. Every component has
 $d_C\ge c/(2m_C)>0$ by \cref{theorem_b_densities}\textup{(2)}.
-Consequently the label bound still gives tightness conditional on
-any fixed component. It leaves open whether any component besides
-$V$ exists. In particular, the sum $\delta_e$ of the masses of the
-escaping components may be zero.
+The conditional laws of the label given any fixed component are
+therefore tight as well. Whether any component besides $V$ exists
+remains open. In particular, the total mass $\delta_e$ of the escaping
+components may be zero.
 
 \subsection{The running maximum}
 
-Fix $\theta\le q<2$, where $\theta=\log_2 3$. Give an even departure
-score $1$ and an odd departure score $1-q$. Including the initial
-score zero, put
+Fix $\theta\le q<2$, where $\theta=\log_2 3$. The score starts at
+zero. An even departure contributes $1$ and an odd departure contributes
+$1-q$. The score, its running maximum and the mean maximum are
 \[
  W_i(x)=i-qJ_i(x),\qquad h_t(x)=\max_{0\le i\le t}W_i(x),
  \qquad \bar h_t(v)=\E_v h_t(x).
@@ -56,14 +58,15 @@ For instance, consider the first three steps from $4$ and $5$.
  5 & (5,8,4,2) & (0,1-q,2-q,3-q) & 3-q
  \end{array}
 \]
-Both paths end at $Z_3=(2,1)$, with the same position and odd
-count. Their maxima differ since $1<q<2$. To recover the maximum
-from a coupled path we will allow time for the score to exceed
-the earlier maximum.
+At time three both paths have the same position and odd count,
+$Z_3=(2,1)$. Their maxima differ since $1<q<2$. To recover the maximum
+from a coupled path, we allow time for the common score to exceed both
+earlier maxima.
 
-The fair mean increment is $a=1-q/2>0$. On a cycle of odd
-fraction $p_C$, the score gains $1-qp_C$ per step on average.
-The maximum grows without bound only for a positive gain. Put
+For fair parities the mean increment is $a=1-q/2>0$. On a cycle with
+odd fraction $p_C$, the mean increment is $1-qp_C$. The maximum grows
+without bound only if this increment is positive. Define the growth
+rate in each component and its mean by
 \[
  s_C=
  \begin{cases}
@@ -72,9 +75,8 @@ The maximum grows without bound only for a positive gain. Put
  \end{cases}
  \qquad \bar s=\sum_Cd_Cs_C .
 \]
-On $\{1,2\}$ a lap earns $2-q$, giving $s_V=a$. On any escaping
-orbit we will see that the maximum eventually stays constant,
-even at $q=\theta$.
+One lap of $\{1,2\}$ adds $2-q$ to the score, so $s_V=a$. On every
+escaping orbit the maximum eventually stabilizes, even at $q=\theta$.
 
 \begin{theorem}[The component spectrum]\label{component_spectrum}
 Fix $\theta\le q<2$ and let $v\to\infty$ through the reals.
@@ -91,7 +93,7 @@ Then, with $\Phi(-\infty)=0$ and $\Phi(+\infty)=1$,
  \end{aligned}
 \end{equation}
 In particular, for integer $v$ and $t=5v$, the mean on $[1,2^v]$
-less the mean on $[1,3\cdot2^{v-2}]$ tends to $G(q)$. We have
+minus the mean on $[1,3\cdot2^{v-2}]$ tends to $G(q)$. We have
 \[
  0\le G(q)\le(2-q)(1-\rho)
 \]
@@ -100,14 +102,14 @@ Thus $3G(5/3)=1-\rho$. For any fixed $q\in[\theta,2)$,
 the equality $G(q)=0$ is equivalent to the Collatz conjecture.
 \end{theorem}
 
-The height change $2\gamma=2-\theta$ equals the decrease in
-the fair walk over two steps with one odd departure. A prefix
-with those two extra steps earns $2a$. To compare maxima at the
-same time we must then subtract the gain from two steps at the
-end. Before landing we expect $2a$ there, and after landing
-$2s_C$ on average in component $C$. This predicts the difference
-$2(a-\bar s)\Phi(s)$. The proof first computes the terminal gain
-and then uses a binomial identity to compare the prefixes.
+The height of the fair walk decreases by $2\gamma=2-\theta$ in two
+steps with one odd departure. Extending a prefix by these two steps
+adds $2a$ to its score. To compare maxima at the same time, we must
+subtract the gain in the maximum over the last two steps. We expect
+this gain to average $2a$ before landing and $2s_C$ after landing in
+component $C$. The predicted difference is therefore $2(a-\bar s)\Phi(s)$.
+We first compute the terminal gain and then compare the prefixes by a
+binomial identity.
 
 \subsection{Gains before and after the crossing}
 
@@ -122,15 +124,19 @@ These gains lie in $[0,d]$. For the independent fair bits of
  A_i=\sum_{j=1}^i\xi_j,\qquad W_i^*=i-qA_i,\qquad
  h_t^*=\max_{0\le i\le t}W_i^* .
 \]
-The walk has height $v_i=v-i+\theta A_i$ and first crosses a
-cutoff $r$ at $\tau=\min\{i:v_i\le r\}$. We use both the
-intermediate start $x'_p$ and the final start $x'=x'_\tau$.
+The height of the walk is $v_i=v-i+\theta A_i$. The first crossing
+time of the cutoff $r$ is
+\[
+ \tau=\min\{i:v_i\le r\}.
+\]
+We use both the intermediate start $x'_p$ and the final start
+$x'=x'_\tau$.
 
 \begin{lemma}[A common restart for the score]\label{score_restart}
 Let $t\ge v/2$ and $p=\lfloor v/16\rfloor+O(1)$ be integers.
-Use cutoff $v/2$ in \cref{fair_walk_coupling}. Except with
-probability $O_A(v^{-A})$ for every $A>0$, simultaneously for
-integers $n\ge t$ and $d=1,2$ we have
+Use cutoff $v/2$ in \cref{fair_walk_coupling}. Except on an event of
+probability $O_A(v^{-A})$ for every $A>0$, we have simultaneously for
+all integers $n\ge t$ and $d=1,2$
 \begin{equation}\label{component_spectrum_restart}
  h_n(x)=W_p^*+h_{n-p}(x'_p),\qquad
  I_n^{(d)}(x)=I_{n-p}^{(d)}(x'_p).
@@ -144,50 +150,60 @@ with an absolute constant $c_1$.
 \end{lemma}
 
 \begin{proof}
-We bound the excess of the maximum over the current score.
-Since $\E W_1^*=a>0$, for some $\eta>0$ we have
-$\alpha=\E\exp(-\eta W_1^*)<1$. An excess of at least $u>0$
-at time $i$ requires a final segment of some length $l\ge1$ with
-score at most $-u$. Summing the exponential bounds gives
+We first bound the excess of the maximum over the current score in the
+fair walk. Since $\E W_1^*=a>0$, some $\eta>0$ satisfies
+$\alpha=\E\exp(-\eta W_1^*)<1$. An excess of at least $u>0$ at time
+$i$ requires a final segment of length $l\ge1$ with score at most $-u$.
+Summing the exponential bound over the possible lengths gives
 \begin{equation}\label{component_spectrum_excess}
  \Pr(h_i^*-W_i^*\ge u)\le e^{-\eta u}\sum_{l=1}^i\alpha^l.
 \end{equation}
-Thus $h_i^*-W_i^*=O_A(\ln v)$ simultaneously for $i=O(v)$
-outside probability $O_A(v^{-A})$, with $q$ fixed.
+Thus $h_i^*-W_i^*=O_A(\ln v)$ simultaneously for $i=O(v)$ except on
+an event of probability $O_A(v^{-A})$, with $q$ fixed.
 
-The walk drops at most one per step, so $\tau>p$. With the stated
-failure bound, \eqref{fair_walk_coupling_count} gives
-$W_i(x)=W_i^*+O(v^{1/4})$ through $p$. Take
-$D=\lceil c_0(1+v+p)^{1/8}\rceil$ with the delay constant of
-\eqref{fair_walk_coupling_stage}. Since each step adds at most one,
+The height decreases by at most one per step, so $\tau>p$. With the
+same bound on the failure probability, \eqref{fair_walk_coupling_count}
+gives $W_i(x)=W_i^*+O(v^{1/4})$ through time $p$. Let
+\[
+ D=\lceil c_0(1+v+p)^{1/8}\rceil
+\]
+with the delay constant of \eqref{fair_walk_coupling_stage}. Since each
+step adds at most one to the score,
 \[
  h_{p+D}(x)\le W_p^*+O_A(v^{1/4}+\ln v),\qquad
  h_D(x'_p)\le D .
 \]
-From time $p+D$ on, agreement of the counts with the prescribed
-offset gives $W_{p+i}(x)=W_p^*+W_i(x'_p)$ for all $i\ge D$.
+From time $p+D$ onward the counts agree up to the prescribed offset,
+so
+\[
+ W_{p+i}(x)=W_p^*+W_i(x'_p)
+\]
+for all $i\ge D$.
 
-Given the first $p$ bits, $x'_p$ has law $\Pr_{v_p}$ before we
-require success. Since $v_p>v/2$, its first $l=\lfloor v/8\rfloor$
-parities are fair up to $O(2^{l-v_p})$ in total variation. Indeed
-each full block of $2^l$ starts gives each word once by
-\cref{lemma_parity_bijection}. By \cref{lem_binomial_estimates},
+Given the first $p$ bits, $x'_p$ has law $\Pr_{v_p}$ before conditioning
+on the success of the coupling. Since $v_p>v/2$, the first
+$l=\lfloor v/8\rfloor$ parities of this start are fair up to
+$O(2^{l-v_p})$ in total variation. Each complete block of $2^l$ starts
+gives each parity word once by \cref{lemma_parity_bijection}. By
+\cref{lem_binomial_estimates},
 $W_l(x'_p)>av/16$ except with exponentially small probability.
-For large $v$ we have $D<l\le t-p$. At $p+l$ the common score
-exceeds both earlier maxima after the shift by $W_p^*$. This proves
+For large $v$ we have $D<l\le t-p$. At time $p+l$ the common score
+exceeds both maxima through the delay, with the maximum of the
+restarted path shifted by $W_p^*$. This proves
 \eqref{component_spectrum_restart} for all the indicated times.
 
-For \eqref{component_spectrum_shift}, use prefixes of lengths $p+b$
-at time $t+b$ and $p$ at time $t$. The remaining times are both
-$t-p$. Pair counts $k+j$ and $k$. The two binomial weight sequences
-then differ by $o(1)$ in first norm. A unit shift costs twice the
-largest binomial mass by unimodality, hence $O(v^{-1/2})$ by
-\cref{lem_binomial_estimates}, and adding $b$ bits averages over
-bounded shifts. At paired counts the restart heights differ by
-$\theta j-b$. Changing the upper endpoint of the uniform sample
-changes its law by $O(|b-\theta j|+2^{-v/2})$ in total variation.
-Now use $0\le I_{t-p}^{(d)}\le d$ and absorb the failure probability
-into $o(1)$.
+To prove \eqref{component_spectrum_shift}, use prefixes of lengths $p+b$
+at time $t+b$ and $p$ at time $t$. Both leave $t-p$ steps. We pair a
+count of $k+j$ in the first prefix with a count of $k$ in the second.
+The sum of the absolute differences between the paired binomial weights
+is $o(1)$. Indeed, for a unit shift this sum is twice the largest binomial
+mass by unimodality, hence $O(v^{-1/2})$ by \cref{lem_binomial_estimates}.
+Adding $b$ bits averages over bounded shifts. At paired counts the
+restart heights differ by $\theta j-b$. The corresponding change in
+the upper endpoint of the uniform sample changes its law by
+$O(|b-\theta j|+2^{-v/2})$ in total variation. The bound
+$0\le I_{t-p}^{(d)}\le d$ now gives the estimate, with the failure
+probability absorbed into $o(1)$.
 \end{proof}
 
 \begin{lemma}[The one-step and two-step gains]\label{two_step_gain}
@@ -200,23 +216,23 @@ and satisfying \eqref{component_spectrum_time}. For $d=1,2$,
 \end{lemma}
 
 \begin{proof}
-A late crossing leaves enough height for a final segment of fair
-parities. An early crossing leaves time for the path from a bounded
-label to determine the gain. On cycles we will average over time
-shifts chosen using \eqref{component_spectrum_shift}.
+A late crossing leaves enough height for the last segment of parities
+to be nearly fair. An early crossing leaves time for the path from a
+bounded label to determine the gain. To average over the phases of a
+cycle, we choose time shifts using \eqref{component_spectrum_shift}.
 
 \paragraph{The fair gain.}
 Reversing the first $n$ increments shows that $h_n^*-W_n^*$ has
-the law of $\max_{0\le i\le n}(-W_i^*)$. Its mean increases to a
-finite limit by \eqref{component_spectrum_excess}. Since
-$\E W_n^*=an$, subtraction gives
+the law of $\max_{0\le i\le n}(-W_i^*)$. The mean excess increases
+to a finite limit by \eqref{component_spectrum_excess}. Since
+$\E W_n^*=an$, taking the difference of the mean maxima gives
 \[
  \E(h_{n+d}^*-h_n^*)\longrightarrow da .
 \]
-For $t<v/2$ the first $t+d$ parities of $x$ have a total variation
-error $O(2^{t+d-v})$ from the fair law by counting complete blocks.
-This proves \eqref{component_spectrum_gain} along this range since
-the gains are bounded and $s=-\infty$ there.
+For $t<v/2$, counting complete blocks shows that the law of the first
+$t+d$ parities of $x$ differs from the fair law by $O(2^{t+d-v})$ in
+total variation. This proves \eqref{component_spectrum_gain} in this
+range since the gains are bounded and $s=-\infty$ there.
 
 \paragraph{Choice of restart.}
 Suppose $t\ge v/2$. Take $l=\lfloor v^{1/3}\rfloor$, $r=v^{2/5}$
@@ -224,10 +240,10 @@ and $w=v^{9/20}$. The scales satisfy
 \[
  v^{1/4}=o(l),\qquad l=o(r),\qquad r=o(w),\qquad w=o(\sqrt v).
 \]
-The first two relations allow $l$ steps to overcome the count
-error while keeping their parities nearly fair. The last two
-leave room for $O(r)$ steps to reach the label while losing a
-negligible part of the passage-time distribution.
+The first two relations allow $l$ steps to overcome the count error
+while keeping their parities nearly fair. By the last two relations
+there is time for the $O(r)$ steps needed to reach the label, and the
+interval of crossing times we omit has negligible probability.
 
 Apply \cref{fair_walk_coupling} at cutoff $r$. Put
 $n_0=\min(\tau,t-l)$ and choose
@@ -237,16 +253,19 @@ $n_0=\min(\tau,t-l)$ and choose
  x' & \text{if $\tau\le t-l$}.
  \end{cases}
 \]
-The first event is determined by the first $t-l$ bits, given which
-$y$ has law $\Pr_{v_{t-l}}$ on that event. In the second case,
-given all the bits, $y$ has law $\Pr_{v_\tau}$. Both assertions
-hold before excluding failures.
+The first $t-l$ bits determine whether the first case holds. In that
+case, conditional on those bits, $y$ has law $\Pr_{v_{t-l}}$. In the
+second case, conditional on all the bits, $y$ has law $\Pr_{v_\tau}$.
+Both statements hold before we exclude failures.
 
-Use $D=\lceil c_0(1+v+t)^{1/8}\rceil$ for both delays. Through
-$n_0$ the heights are at most $v+t$. As in \cref{score_restart},
-the simultaneous count bound and \eqref{component_spectrum_excess}
-control the earlier maximum even at this random time. With probability
-tending to one we have
+In both cases we use the delay
+\[
+ D=\lceil c_0(1+v+t)^{1/8}\rceil.
+\]
+Through time $n_0$ the heights are at most $v+t$. As in
+\cref{score_restart}, the simultaneous count bound and the estimate
+\eqref{component_spectrum_excess} control the earlier maximum even at
+this random time. With probability tending to one,
 \[
  \begin{aligned}
  h_{n_0+D}(x)&\le W_{n_0}^*+O(v^{1/4}+\ln v),\\
@@ -258,21 +277,26 @@ tending to one we have
 On $\{\tau>t-l\}$ we have $v_{t-l}>r$. For each fixed integer
 $b\ge0$, the conditional law of the first $l+b+2$ parities of $y$
 differs from the fair law by $O(2^{l+b+2-r})$ in total variation.
-With probability tending to one, $W_l(y)>al/2$. This exceeds both
-the earlier excess and $h_D(y)\le D$. Hence on this event the
-gain at $t+b$ agrees with the gain from $y$ at $l+b$, up to
-failure probability $o(1)$. By \cref{fair_walk_passage_time},
-$\Pr(\tau>t-l)\to1-\Phi(s)$. Using boundedness of the gains and
-the fair calculation gives
+With probability tending to one, $W_l(y)>al/2$. This lower bound
+eventually exceeds the upper bound on the earlier excess. It also
+exceeds the maximum during the delay, since $h_D(y)\le D$. Thus on
+the late crossing event the gain at $t+b$ agrees with the gain from
+$y$ at $l+b$ except on a set of probability $o(1)$. By
+\cref{fair_walk_passage_time}, $\Pr(\tau>t-l)\to1-\Phi(s)$. The
+gains are bounded, so the calculation for the fair walk gives
 \[
  \E\big[\ind_{\{\tau>t-l\}}I_{t+b}^{(d)}(x)\big]
        = da(1-\Phi(s))+o(1) .
 \]
 
 \paragraph{Early crossing.}
-Put $E=\{\tau\le t-w\}$. Since $r,w=o(\sqrt v)$ the same passage
-law gives $\Pr(E)\to\Phi(s)$ and
-$\Pr(t-w<\tau\le t-l)\to0$, including at either infinite endpoint.
+Let $E=\{\tau\le t-w\}$. Since $r,w=o(\sqrt v)$, the same passage law
+gives $\Pr(E)\to\Phi(s)$. The intervening range of crossing times has
+negligible probability,
+\[
+ \Pr(t-w<\tau\le t-l)\to0.
+\]
+Both limits hold at either infinite endpoint as well.
 On $E$ we have $y=x'$ and $r-1<v_\tau\le r$. Fix an integer $B\ge1$
 and write $z=\Lambda(y)$. Conditional on the bits,
 \eqref{landing_label_tail} gives
@@ -282,40 +306,43 @@ and write $z=\Lambda(y)$. Conditional on the bits,
 \]
 By \cref{label_facts}\textup{(a)}, $\tlab(y)\le16\log_2 y\le16r$.
 If $\tlab(y)\le D$ and $z\le2^B$, then $y\le2^{B+D}$ since each
-step decreases the site by at most a factor of two. This costs
-$O(2^{B+D-r})=o(1)$ in conditional probability.
+step decreases the site by at most a factor of two. The conditional
+probability of such a start is $O(2^{B+D-r})=o(1)$.
 
-Discarding a subset of $E$ of probability $O(2^{-\epsilon_0 B})+o(1)$
-therefore ensures $T^{\tau+\tlab(y)}x=z\le2^B$. At this time both the
-score and the maximum are $W_\tau^*+O(r)$ since the absolute
-increments are at most one. At least $w-16r$ steps remain until $t$.
-We can analyze the finitely many continuations from $z\le2^B$
-separately.
+After we discard a subset of $E$ of probability $O(2^{-\epsilon_0 B})+o(1)$,
+the paths agree by the time the restarted path reaches its label, so
+\[
+ T^{\tau+\tlab(y)}x=z\le2^B.
+\]
+At this time the score and the maximum are both $W_\tau^*+O(r)$
+since each increment has absolute value at most one. At least
+$w-16r$ steps remain until $t$. We consider the finitely many
+continuations from $z\le2^B$ separately.
 
 If the orbit escapes, \cref{def_state_offset_correction} gives
 \[
  W_i(z)\le i-\theta J_i(z)
      =\log_2 z-\log_2 T^iz+\mathcal E_i(z).
 \]
-The site tends to infinity and the correction is bounded by
+The site tends to infinity and the correction remains bounded, by
 \cref{lemma_trichotomy,lemma_reciprocal_bound_distinct_sites}.
-Thus $W_i(z)\to-\infty$ even at $q=\theta$. The maximum stabilizes
-within a fixed time from $z$, whatever the earlier maximum. The
-same holds on a cyclic path with nonpositive score per lap, since
-the first full lap dominates every later one.
+Thus $W_i(z)\to-\infty$ even at $q=\theta$. The time from $z$ until
+the maximum stabilizes is bounded independently of the earlier
+maximum. The same holds on a cyclic path with nonpositive score per
+lap, since the first full lap dominates every later one.
 
 On a cycle with positive score per lap, the score eventually exceeds
-the old maximum by an entire lap's range. Indeed the excess at $z$
-is $O(r)$ and $(w-16r)/r\to\infty$, while all transients, periods
-and positive drifts come from a fixed finite list. Thereafter the
-maximum increases by $\ell_C s_C$ when time increases by one period
-$\ell_C$. To see this, use the last full lap ending at the observation
-time. It contains a later, higher copy of every earlier cycle phase
-outside that lap. For all sufficiently large $v$, the gains at
-$t+b$ are therefore periodic in $b\ge0$. Their average over a period
-is $d s_C$, since the $d$-step gain is the sum of $d$ successive
-one-step gains, each averaging $s_C$. For a stabilized maximum
-the gains are zero.
+the old maximum by the full range of scores over one lap. Indeed,
+the maximum exceeds the score at $z$ by $O(r)$, and
+$(w-16r)/r\to\infty$. The transient lengths, periods and positive
+drifts all come from a fixed finite list. Thereafter the maximum
+increases by $\ell_C s_C$ in each period $\ell_C$. To see this,
+consider the last full lap ending at the observation time. Every
+phase seen on the cycle before that lap recurs during the lap with a
+higher score. For all sufficiently large $v$, the gains at $t+b$ are
+therefore periodic in $b\ge0$. Their average over a period is $d s_C$,
+since the $d$-step gain is the sum of $d$ successive one-step gains,
+each averaging $s_C$. Once the maximum stabilizes, the gains are zero.
 
 \paragraph{Averaging over phases.}
 Fix a common multiple $P$ of the periods reached from $[1,2^B]$.
@@ -324,34 +351,37 @@ integers $b\ge1$, $j\ge0$ such that
 \[
  b\equiv1\pmod P,\qquad |b-\theta j|<\epsilon/P .
 \]
-This is possible since $P/\theta$ is irrational, so $(1+nP)/\theta$
-is dense modulo one as $n$ ranges over the positive integers. Apply
-\eqref{component_spectrum_shift} with $(ib,ij)$ to get
+Since $P/\theta$ is irrational, $(1+nP)/\theta$ is dense modulo one
+as $n$ ranges over the positive integers. This gives the required
+choice. Applying \eqref{component_spectrum_shift} with $(ib,ij)$ and
+averaging gives
 \[
  \left|k_t^{(d)}(v)-\frac1P\sum_{i=0}^{P-1}k_{t+ib}^{(d)}(v)\right|
        \le c_1\epsilon+o(1).
 \]
-Use the same crossing events for every shift. Each late contribution
-has the limit computed above. On $E$ the average visits every phase
-equally often on each retained path. Its contribution is therefore
+We use the same crossing events for every shift. For each shift the
+contribution from late crossings has the limit computed above.
+On $E$ the congruence ensures that the shifts sample every phase
+equally often on each retained path. The contribution from early
+crossings is therefore
 \[
  \E[\ind_E\, d s_{C(x')}]+O(2^{-\epsilon_0 B})+o(1).
 \]
-Here the expectation includes all restarts on $E$. Before any
-exclusions the conditional law of $C(x')$ given the bits tends in
-total variation to $(d_C)$ uniformly in $r-1<v_\tau\le r$ by
+The expectation includes all restarts on $E$. Before any exclusions,
+the conditional law of $C(x')$ given the bits tends in total variation
+to $(d_C)$ uniformly in $r-1<v_\tau\le r$ by
 \cref{landing_law}\textup{(e)}. Thus the expectation tends to
-$d\bar s\,\Phi(s)$. Let $v\to\infty$ with $B,\epsilon$ and the
-shifts fixed, then $\epsilon\downarrow0$ and finally $B\to\infty$.
-This proves \eqref{component_spectrum_gain}.
+$d\bar s\,\Phi(s)$. We first let $v\to\infty$ with $B,\epsilon$ and
+the shifts fixed, then let $\epsilon\downarrow0$ and finally let
+$B\to\infty$. This proves \eqref{component_spectrum_gain}.
 \end{proof}
 
 \subsection{Cancellation in the difference of means}
 
-The maxima being subtracted can each have order $v$. For their
-difference we will need only the leading terms of their means.
-The reason is that the difference of two suitably shifted binomial
-laws has first norm $O(1/v)$.
+The two mean maxima can each be of order $v$. To compute their difference
+we need only the leading terms of the two means, since the absolute
+differences between the suitably shifted binomial weights sum to
+$O(1/v)$.
 
 \begin{lemma}[Linear growth of the mean maximum]\label{score_linear_growth}
 If $w\to\infty$ and $n/w\to\alpha\in[0,\infty)$ with $n$ a
@@ -363,10 +393,14 @@ nonnegative integer, then
 \end{lemma}
 
 \begin{proof}
-Integrate $k_{2\lfloor uw/2\rfloor}^{(2)}(w)/2$ over $0<u<\alpha$.
-Each full interval of length $2/w$ contributes the difference of
-two consecutive even-time means divided by $w$. Telescoping gives
-$\bar h_n(w)/w$ up to $O(1/w+|n/w-\alpha|)$ by bounded increments.
+We integrate
+\[
+ k_{2\lfloor uw/2\rfloor}^{(2)}(w)/2
+\]
+over $0<u<\alpha$. Each full interval of length $2/w$ contributes
+the difference of the mean maxima at consecutive even times divided
+by $w$. These differences telescope, and bounded increments give
+$\bar h_n(w)/w$ up to an error of $O(1/w+|n/w-\alpha|)$.
 For fixed $0<u<1/\gamma$ the integrand tends to $a$ by
 \cref{two_step_gain} with $s=-\infty$. For $u>1/\gamma$ it tends
 to $\bar s$ by the same lemma with $s=+\infty$. The integrand
@@ -374,24 +408,28 @@ lies in $[0,1]$, so bounded convergence proves the assertion.
 \end{proof}
 
 \begin{proof}[Proof of \cref{component_spectrum}]
-For $t<v/2$ both means agree with the fair mean to within
-$O(t2^{t-v})=o(1)$ by \cref{lemma_parity_bijection}, and $\Phi(s)=0$
-along this range. Suppose $t\ge v/2$.
+For $t<v/2$, both means agree with the fair mean to within
+$O(t2^{t-v})=o(1)$ by \cref{lemma_parity_bijection}. In this range
+$\Phi(s)=0$. We may therefore assume $t\ge v/2$.
 
 \paragraph{Matching the remaining heights.}
-Put $m=\lfloor v/16\rfloor$. Compare the shorter sample at time
-$t$ with the full sample at time $t+2$. Use
+Let $m=\lfloor v/16\rfloor$. To compare the smaller sample at time
+$t$ with the full sample at time $t+2$, we apply
 \eqref{component_spectrum_restart} with prefix lengths $m,m+2$,
-respectively. The remaining time is $t-m$ in both cases, and
-prefix counts $j,j+1$ give the same remaining height
+respectively. Both prefixes leave $t-m$ steps, and prefix counts
+$j,j+1$ give the same remaining height
 \[
  w_j=v-2\gamma-m+\theta j=v-(m+2)+\theta(j+1).
 \]
-The prefix scores have means $ma$ and $(m+2)a$. For the restarts
-use their conditional uniform laws before imposing agreement.
-The failures cost $o(1)$ in the means since all terms are $O(v)$.
-Write $b_m(j)=2^{-m}\binom mj$, extended by zero to all integers.
-The binomial recursion gives
+The prefix scores have means $ma$ and $(m+2)a$. We use the conditional
+uniform laws of the restarts before requiring agreement. Coupling
+failures contribute $o(1)$ to the means since all terms are $O(v)$.
+Write
+\[
+ b_m(j)=2^{-m}\binom mj,
+\]
+extending the weights by zero to all integers. The binomial
+recursion gives
 \[
  b_{m+2}(j+1)-b_m(j)
     =\tfrac14\bigl(b_m(j-1)-2b_m(j)+b_m(j+1)\bigr)
@@ -404,23 +442,30 @@ Consequently
 \end{equation}
 
 \paragraph{The second difference.}
-We have $\sum_j b_m^{(2)}(j)=0$ and $\sum_j|b_m^{(2)}(j)|=O(1/v)$.
-Indeed $b_m$ is the convolution of the two binomial laws of lengths
-$\lfloor m/2\rfloor$ and $\lceil m/2\rceil$. Take one first
-difference on each factor. Each difference has first norm twice
-the largest mass, hence $O(v^{-1/2})$ by \cref{lem_binomial_estimates}.
-Their convolution is $b_m^{(2)}$ up to a shift, giving the bound.
+The second differences sum to zero, $\sum_j b_m^{(2)}(j)=0$, and
+satisfy
+\[
+ \sum_j|b_m^{(2)}(j)|=O(1/v).
+\]
+Indeed, $b_m$ is the convolution of the two binomial laws of lengths
+$\lfloor m/2\rfloor$ and $\lceil m/2\rceil$. For each factor the
+absolute first differences sum to twice its largest mass, which is
+$O(v^{-1/2})$ by \cref{lem_binomial_estimates}. The convolution of
+the first differences is $b_m^{(2)}$ up to a shift, so the product
+of the two bounds gives the estimate.
 
-Pass to a subsequence along which $t/v$ converges. On the central
+Consider any subsequence along which $t/v$ converges. In the central
 range $|j-m/2|\le v^{2/3}$ we have $w_j/v\to1-\gamma/16$ uniformly,
 so $(t-m)/w_j$ has a common limit. By \cref{score_linear_growth}
 the ratios $\bar h_{t-m}(w_j)/v$ tend to a single constant $c_2$
 uniformly there, since this holds along every sequence of such $j$.
-Subtract $c_2v$ from all the means inside the sum in
-\eqref{component_spectrum_cancellation}. On the central range the
-sum is now $o(v)O(1/v)=o(1)$. On the complement the three binomial
-tails are exponentially small in $v^{1/3}$, enough even with the
-$O(v)$ bound on the means. Since $t/v$ is bounded, the sum tends
+Because the weights sum to zero, subtracting $c_2v$ from each mean
+leaves the sum in \eqref{component_spectrum_cancellation} unchanged.
+The central range now contributes $o(v)O(1/v)=o(1)$. Outside this
+range the three binomial tails are exponentially small in $v^{1/3}$,
+so their contribution vanishes even with the $O(v)$ bound on the
+means. Since $t/v$ is bounded, every subsequence has a further
+subsequence of the kind considered above. The sum therefore tends
 to zero along the full sequence.
 
 \paragraph{Returning to time $t$.}
@@ -433,25 +478,27 @@ obtain the limit
 This is \eqref{component_spectrum_limit}. The stated interval
 comparison uses $2^{-2\gamma}=3/4$ and $5>1/\gamma$.
 
-We have $s_V=a$. Every other cycle has least site at least $11$,
-so \cref{lemma_odd_frequency} applied to a lap gives
+We have $s_V=a$. The smallest site on every other cycle is at least
+$11$, so \cref{lemma_odd_frequency} applied to one lap gives
 \[
  \theta<1/p_C\le\log_2(34/11)<5/3 .
 \]
-In particular $s_C<a$ for every $C\ne V$, including escape. Thus
+In particular, $s_C<a$ for every $C\ne V$, including every escaping
+component. Thus
 \[
  G(q)=2\sum_{C\ne V}d_C(a-s_C)\in[0,(2-q)(1-\rho)] .
 \]
-The upper endpoint holds when $q\ge\log_2(34/11)$, since then all
+The upper bound is attained when $q\ge\log_2(34/11)$, since then all
 $s_C$ outside $V$ vanish. Taking $q=5/3$ gives $3G(5/3)=1-\rho$.
-The lower endpoint holds exactly when $\rho=1$, which gives the
-equivalence by \cref{misses_dichotomy}.
+The lower bound is attained exactly when $\rho=1$, which by
+\cref{misses_dichotomy} is equivalent to the Collatz conjecture.
 \end{proof}
 
-For example, at $q=5/3$ multiplying the score by three gives the
-integer rule $+3$ on an even departure and $-2$ on an odd one.
-The cycle $1,2,1$ earns one per lap. For integer $v$ and time $5v$
-the difference of the two mean maxima for this rule tends to $1-\rho$.
+For example, at $q=5/3$ multiplying the score by three gives integer
+increments of $+3$ on an even departure and $-2$ on an odd one.
+The cycle $1,2,1$ adds one to the score per lap. For integer $v$ and
+time $5v$ the difference of the two mean maxima for this rule tends
+to $1-\rho$.
 
 For each fixed integer $k\ge1$ we may replace $2\gamma$ in the
 height shift by $2\gamma k$ and obtain the limit $kG(q)\Phi(s)$.
@@ -471,12 +518,13 @@ At $q=5/3$ and $t=5b$ the limit is $1-\rho$.
 \end{corollary}
 
 \begin{proof}
-In $b$ digits each pair has the form $01w,11w$ with the same
-$b-2$ low bits $w$. For $t<b/2$ the first $t$ parities therefore
-agree. Suppose $t\ge b/2$. Write $f(v)=\bar h_t(v)$ temporarily.
-The two intervals are the fourth and second quarters of $[0,4N)$.
-Moving endpoints by one costs $O(t/N)$ in the difference of means.
-Since $3N=2^{b-2\gamma}$, the average in the statement equals
+In binary with $b$ digits the paired starts have the form $01w,11w$,
+with the same $b-2$ low bits $w$. For $t<b/2$ the first $t$ parities
+therefore agree. Now suppose $t\ge b/2$ and write $f(v)=\bar h_t(v)$.
+We subtract the mean on the second quarter from the mean on the
+fourth quarter of $[0,4N)$. Moving the endpoints by one changes this
+difference by $O(t/N)$. Since $3N=2^{b-2\gamma}$, the average in the
+statement equals
 \[
  \begin{aligned}
  &4f(b)-3f(b-2\gamma)-2f(b-1)+f(b-2)+O(t/N)\\
@@ -485,28 +533,33 @@ Since $3N=2^{b-2\gamma}$, the average in the statement equals
  \end{aligned}
 \]
 It remains to show that the second difference on the last line
-vanishes.
+tends to zero.
 
-Compare $\bar h_{t+i}(b-2+i)$ for $i=0,1,2$ by
-\cref{score_restart} with prefix lengths $m+i$, $m=\lfloor b/16\rfloor$.
-The remaining time is $t-m$ and the count $j$ gives the same
-height $b-2-m+\theta j$ on each prefix. The prefix means have
-second difference zero. The remaining weights satisfy
+To compare $\bar h_{t+i}(b-2+i)$ for $i=0,1,2$, we apply
+\cref{score_restart} with prefix lengths $m+i$, where
+$m=\lfloor b/16\rfloor$. All three prefixes leave $t-m$ steps, and
+count $j$ gives the same restart height $b-2-m+\theta j$ in each
+case. The prefix means have second difference zero. The remaining
+weights satisfy
 \[
  b_{m+2}(j)-2b_{m+1}(j)+b_m(j)
      =\tfrac14\bigl(b_m(j-2)-2b_m(j-1)+b_m(j)\bigr).
 \]
-The right side is $b_m^{(2)}(j-1)/4$. The zero-sum and first-norm argument
-in \eqref{component_spectrum_cancellation} applies unchanged, since
-the central heights divided by $b$ again tend to $1-\gamma/16$.
-Thus
+The right side is $b_m^{(2)}(j-1)/4$. These weights sum to zero and
+satisfy the same bound on the sum of their absolute values. The
+argument for \eqref{component_spectrum_cancellation} therefore applies
+unchanged, since the central heights divided by $b$ again tend to
+$1-\gamma/16$. Thus
 \[
  \bar h_{t+2}(b)-2\bar h_{t+1}(b-1)+\bar h_t(b-2)=o(1).
 \]
-Returning all times to $t$ costs $k_t^{(2)}(b)-2k_t^{(1)}(b-1)$,
-which tends to zero by \cref{two_step_gain} since $b$ and $b-1$
-give the same $s$. Apply \cref{component_spectrum} to the remaining
-first difference.
+To return all times to $t$, we subtract
+\[
+ k_t^{(2)}(b)-2k_t^{(1)}(b-1).
+\]
+This difference tends to zero by \cref{two_step_gain} since $b$ and
+$b-1$ give the same $s$. Applying \cref{component_spectrum} to the
+remaining first difference proves the corollary.
 \end{proof}
 
 \subsection{What the spectrum determines}
@@ -517,26 +570,26 @@ The function $G$ is concave on $[\theta,2)$. At each $\theta<u<2$,
  G'_-(u)-G'_+(u)=\frac2u\sum_{C:\,1/p_C=u}d_C,
 \]
 where the sum ranges over cyclic components. Thus $G$ determines
-the total density at each cycle odd fraction and the total escaping
-density $\delta_e$.
+the total density of cyclic components with each given odd fraction
+and the total density $\delta_e$ of escaping starts.
 \end{corollary}
 
 \begin{proof}
-Each function $q\mapsto(1-qp_C)_+$ is convex. Its derivative
-jumps from $-p_C$ to $0$ at $1/p_C$. The difference quotients of
-its contribution to $G$ are bounded by $2d_C$. These bounds are
-summable, so termwise one-sided differentiation is valid even at
-accumulation points of the slope changes. This gives the formula.
+Each function $q\mapsto(1-qp_C)_+$ is convex. Its derivative jumps
+from $-p_C$ to $0$ at $1/p_C$. The difference quotients of its
+contribution to $G$ are bounded by $2d_C$. Since these bounds are
+summable, we obtain the formula by taking one-sided derivatives term
+by term, even at accumulation points of the slope changes.
 The component of $1$ alone has $1/p_C=2$ and its density is
 $\rho=1-3G(5/3)$. All other cycles have $\theta<1/p_C<2$ by
 \cref{lemma_odd_frequency}. Subtracting the sum of the recovered
 masses from one gives $\delta_e$ by \cref{landing_law}\textup{(e)}.
 \end{proof}
 
-Compare the gain $s_C$ per shortcut step with the mean correction
-$2\gamma a_C$ per odd departure on a cycle in
-\cref{odd_return_clock}. On an escaping orbit the correction is
-bounded and the maximum stabilizes. The two statistics use the
+On a cycle the mean gain in the maximum per shortcut step is $s_C$,
+and the mean correction is $2\gamma a_C$ per odd departure by
+\cref{odd_return_clock}. On an escaping orbit the correction
+is bounded and the maximum stabilizes. The two statistics have the
 following parameters.
 \[
  \begin{array}{c|cc}
@@ -546,14 +599,16 @@ following parameters.
  \text{escaping} & 0 & 0
  \end{array}
 \]
-Only the first row is known to occur. Each component that occurs
-has positive density.
+Only the first row is known to occur. Every component has positive
+density.
 
 \begin{proposition}[The common measure]\label{critical_law_and_spectrum}
-For each positive integer $m$ sample $x$ uniformly through $(4/3)^m$.
-As in \cref{critical_time_law}, put $R(x)=3x+2^{\nu_2(x)}$,
-$L_m(x)=\lfloor\log_2 R^mx\rfloor-2m$ and let $Z$ be centered
-normal of variance two. Define
+For each positive integer $m$, sample $x$ uniformly through $(4/3)^m$.
+As in \cref{critical_time_law}, let $R(x)=3x+2^{\nu_2(x)}$ and set
+\[
+ L_m(x)=\lfloor\log_2 R^mx\rfloor-2m.
+\]
+Let $Z$ be a centered normal random variable with variance two. Define
 \[
  \mu=\sum_C d_C\,\boldsymbol\delta_{a_C}.
 \]
@@ -563,16 +618,19 @@ density of cyclic components with $1/p_C=\theta+2\gamma u$.
 In particular $\mu([1/9,1))=0$ by the bound on $a_C$ in
 \cref{sec:critical_time}.
 \begin{enumerate}
-\item Let $F(C,y)$ be real and Borel in $y$ for each component,
-continuous at zero and at Lebesgue almost every $y>0$ for each $C$.
-Suppose $|F(C,y)|\le K(1+|y|^k)$ for fixed $K,k>0$. Then
+\item Let $F(C,y)$ be real-valued and Borel measurable in $y$ for each
+component. Assume continuity at zero and at Lebesgue almost every
+$y>0$ for each $C$. Suppose $|F(C,y)|\le K(1+|y|^k)$ for fixed
+$K,k>0$. Then
 \[
  \lim_{m\to\infty}\E F\bigl(C(x),L_m(x)/\sqrt m\bigr)
        =\sum_Cd_C\,\E F(C,a_CZ_+).
 \]
-If $F(C,y)=g(a_C,y)$ for a Borel function $g$, this limit is
-$\int_{[0,1]}\E g(u,uZ_+)\,d\mu(u)$, where the inner expectation
-is defined for $\mu$-almost every $u$.
+If $F(C,y)=g(a_C,y)$ for a Borel function $g$, the limit is
+\[
+ \int_{[0,1]}\E g(u,uZ_+)\,d\mu(u),
+\]
+where the inner expectation is defined for $\mu$-almost every $u$.
 \item The limiting law of $L_m(x)/\sqrt m$, the measure $\mu$ and
 the function $G$ each determine the other two. In particular,
 \[
@@ -594,24 +652,26 @@ In particular the atom at zero in the limiting length law has mass
  \tfrac12(1-\delta_e)+\delta_e=\tfrac12(1+\delta_e).
 \]
 
-The component space is discrete and countable. The hypotheses on
-$F$ therefore make its discontinuity set null for the joint limit
-in \eqref{critical_time_joint}. The continuous mapping theorem
-gives convergence in law of the tested variables. To pass to their
-expectations, choose a fixed even integer $2k'>k$. By
-\eqref{critical_time_moments}, $L_m/\sqrt m$ is bounded in
-$L^{2k'}$. Hence the tested variables are bounded in $L^{2k'/k}$
-and are uniformly integrable. This proves (1). The bound
-$K(1+|Z|^k)$ permits grouping by equal scales.
+The component space is discrete and countable. By the hypotheses on
+$F$, the joint limiting law in \eqref{critical_time_joint} therefore
+assigns probability zero to the set of discontinuities of the test
+function. The continuous mapping theorem gives convergence in law
+after applying the test function. To pass to expectations, choose a
+fixed even integer $2k'>k$. By \eqref{critical_time_moments},
+$L_m/\sqrt m$ is bounded in $L^{2k'}$. The growth bound on the test
+function then gives a bound in $L^{2k'/k}$, hence uniform integrability.
+This proves (1). The bound $K(1+|Z|^k)$ allows us to group components
+with the same scale.
 
-For (2) take $U$ of law $\mu$ independent of $Z$. The limiting
+For (2), let $U$ have law $\mu$ and be independent of $Z$. The limiting
 length law is that of $UZ_+$. Conversely, for every integer $n\ge1$,
 \[
  \int u^n\,d\mu(u)=\frac{\E[(UZ_+)^n]}{\E[Z_+^n]} .
 \]
-Here we use moments of the limiting law itself, and each denominator
-is finite and positive. Together with total mass one these moments
-determine $\mu$ by polynomial approximation on $[0,1]$.
+The numerator is a moment of the limiting law itself, and each
+denominator is finite and positive. Together with the total mass of
+one, these moments determine $\mu$ by polynomial approximation on
+$[0,1]$.
 Substitution of $p_C=1/(\theta+2\gamma a_C)$ on cyclic components
 gives the integral for $G$. Conversely \cref{spectrum_kinks} recovers
 the atoms of $\mu$, including the remaining mass at zero. The last
@@ -619,9 +679,9 @@ assertion follows from $\mu\{1\}=\rho$ and \cref{misses_dichotomy}.
 \end{proof}
 
 \begin{remark}[Continuity of the tests]\label{critical_law_hypotheses}
-Neither continuity hypothesis can simply be dropped. The test
+Neither continuity hypothesis can be omitted in general. The test
 $\ind_{\{y\ge0\}}$ has expectation one under the limiting law.
-For the actual readings we have
+For the sampled lengths we have
 \[
  \lim_{m\to\infty}\Pr\{L_m(x)\ge0\}
        =\tfrac12(1-\varepsilon_e)\le\tfrac12
@@ -630,11 +690,14 @@ by the integer law in \cref{critical_time_atom}, with the escape
 contribution $\varepsilon_e$ defined there. Thus right continuity
 alone at zero does not suffice in \cref{critical_law_and_spectrum}(1).
 
-For the second hypothesis take $D=\bigcup_{n\ge1}n^{-1/2}\Z$ and
-the indicator of $D\cap(1,2)$. Its limiting-law expectation is
-zero since $D$ is countable. But $L_m/\sqrt m$ always lies in $D$.
-Since the limiting length law has no atoms at $1$ or $2$, the
-expectations of this test tend by \eqref{critical_time_joint} to
+For the second hypothesis, let
+\[
+ D=\bigcup_{n\ge1}n^{-1/2}\Z
+\]
+and consider the indicator of $D\cap(1,2)$. Its expectation under the
+limiting law is zero since $D$ is countable. Yet $L_m/\sqrt m$ always
+lies in $D$. Since the limiting length law has no atoms at $1$ or $2$,
+the expectations of this test tend by \eqref{critical_time_joint} to
 \[
  \int_{(0,1]}\Pr\{1<uZ<2\}\,d\mu(u)>0 .
 \]
@@ -642,17 +705,17 @@ Positivity uses $\mu\{1\}=\rho>0$ by \cref{landing_law_lower_bound}.
 \end{remark}
 
 The sites $1$ and $2$ lie on the same cycle, so $P(1)=P(2)=V$
-and $d(1)=d(2)=\rho$. Other visit indicators can vary even when
-both the component and the length are specified. Return to $4$
-and $5$. We have $R(4)=12+4=16$ and $R(5)=15+1=16$, so that
-$L_m(4)=L_m(5)$ for every $m\ge1$. Both starts reach $1$, but
-only the second visits $5$.
+and $d(1)=d(2)=\rho$. Other visit indicators can vary even for starts
+with the same component and length. For the earlier example with $4$
+and $5$, we have $R(4)=12+4=16$ and $R(5)=15+1=16$, so
+$L_m(4)=L_m(5)$ for every $m\ge1$. Both starts reach $1$, but only
+the second visits $5$.
 
 \subsection{A matrix of late visits}\label{component_spectrum_visits}
 
 Choose $x,z$ independently and uniformly from $1,\ldots,N$ and
-observe their sites at time $t$. Can $x$ reach the observed site
-of $z$ within $L$ further steps? The direction matters. For example,
+observe their sites at time $t$. We count a hit if the orbit of $x$
+reaches the observed site of $z$ within $L$ further steps. For example,
 at $t=1$ the starts $4,5$ give sites $2,8$. With $L=2$, the path
 $8,4,2$ gives a hit in one direction, while $2,1,2$ misses $8$.
 
@@ -685,33 +748,33 @@ with label set $C$ gives a standard normal limit for
  \frac{\tlab(x)-v/\gamma}{\sigma\sqrt{v/\gamma}}
  \quad\text{conditional on }x\in C .
 \]
-Under the two restrictions the starts remain independent. Thus the
-two landing times have independent normal limits after scaling.
-In particular $t$ exceeds both times by a quantity tending to
-infinity in probability.
+Conditioning on membership in the component preserves independence of
+the two starts. Their scaled landing times therefore have independent
+normal limits. In particular, the time from the later landing to $t$
+tends to infinity in probability.
 
 Fix $B$ large enough that $2^B\ge m_C$ and retain only pairs with
-both labels at most $2^B$. By \eqref{landing_label_tail} this costs
-$O_C(2^{-\epsilon_0 B})$ in conditional probability for large $N$.
-All labels $y\in C$ through $2^B$ reach a common site $u$ after
-bounded delays $k_y$. Indeed, join the finitely many paths
-successively and, in the cyclic case, take $u$ on the cycle.
-On retained pairs both paths have passed $u$ by $t$ except with
-probability $o(1)$. On a cycle $L$ eventually exceeds its period,
-so every such pair gives a hit.
+both labels at most $2^B$. By \eqref{landing_label_tail}, the discarded
+pairs have conditional probability $O_C(2^{-\epsilon_0 B})$ for large
+$N$. All labels $y\in C$ through $2^B$ reach a common site $u$ after
+bounded delays $k_y$. To find such a site, join the finitely many paths
+successively and, in the cyclic case, take $u$ on the cycle. For
+retained pairs, both paths have passed $u$ by $t$ except on a set of
+probability $o(1)$. In the cyclic case $L$ eventually exceeds the
+period, so every such pair gives a hit.
 
 If $C$ is escaping, the sites on the forward path from $u$ never
-repeat. The index of $T^tz$ on it minus that of $T^tx$ is
+repeat. Along this path the index of $T^tz$ minus that of $T^tx$ is
 \[
  \tlab(x)-\tlab(z)+k_{\Lambda(x)}-k_{\Lambda(z)} .
 \]
 A hit occurs exactly when this difference lies in $[0,L]$.
-The delays are bounded for fixed $B,C$. The difference of the
-landing times divided by $\sqrt v$ has a continuous symmetric
-normal limit, and $L/\sqrt v\to\infty$. Thus we can replace the
-hit test on retained pairs by $\tlab(x)>\tlab(z)$ with error
-$o(1)$. Use the normal limit before restricting the labels and
-then let $B\to\infty$ to obtain $1/2$.
+For fixed $B,C$ the delays are bounded. The difference of the landing
+times divided by $\sqrt v$ has a continuous symmetric normal limit,
+and $L/\sqrt v\to\infty$. Thus on retained pairs the hit condition
+agrees with $\tlab(x)>\tlab(z)$ except on a set of probability $o(1)$.
+Applying the normal limit before restricting the labels and then
+letting $B\to\infty$ gives $1/2$.
 
 A hit requires a common component. Sum first over finitely many
 components and use the total variation limit in
@@ -723,16 +786,20 @@ sum equals one precisely when $V$ is the only component.
 The matrix of these events has a separate block for each component
 represented in the sample. Each cyclic component contributes one
 limiting singular value, even when other cycles have the same odd
-fraction. On escape, restricting to sites along a common path and
-putting them in path order produces a triangular block.
+fraction. In an escaping component we restrict to sites on a common
+path. We obtain a triangular block by merging copies of each site
+and ordering the distinct sites along the path.
 
 Form the $N$ by $N$ matrix
 \[
  M_{xz}=\frac1N\ind_{\mathcal V_{t,L}(x,z)},\qquad 1\le x,z\le N .
 \]
-Each hit counts once. Write $s_j(M)$ for its singular values in
-decreasing order and $\|M\|_*=\sum_j s_j(M)$ for the trace norm.
-Pad every finite list of singular values by zeros.
+Each hit counts once. Write $s_j(M)$ for the singular values of the
+matrix in decreasing order and define its trace norm by
+\[
+ \|M\|_*=\sum_j s_j(M).
+\]
+We pad every finite list of singular values with zeros.
 
 \begin{theorem}[Late visits]\label{late_visit_spectrum}
 For $v=\log_2N$, $t=\lfloor cv\rfloor$ with fixed $c>1/\gamma$,
@@ -756,30 +823,36 @@ The trace norm recovers the same density,
 \end{equation}
 \end{theorem}
 
-The normal limit sufficed to compare two landing times. For the
-moving index we also need a bound on the largest mass of any
-one site on a retained escaping path. For the trace norm we must
-control the sum over discarded sites even when their number grows.
-We begin with a bound independent of the window length.
+The normal limit sufficed to compare two landing times. When the
+index grows, we also need a bound on the largest mass of a single
+site on a retained escaping path. The trace norm requires control of
+the sum over discarded sites even as their number grows. The next
+bound is uniform in the length of the visit window.
 
 \subsection{Singular values of weighted visit matrices}
 
 For any self-map $f$, take finite lists of row sites $u_i$ and
-column sites $w_j$ with nonnegative weights $a_i,b_j$ of respective
-totals $a,b$. Discard zero weights. Put
+column sites $w_j$. Give them nonnegative weights $a_i,b_j$ with
+respective totals $a,b$. After discarding zero weights, define
 \[
  A_{ij}=\sqrt{a_i b_j}\,
           \ind_{\{w_j\in\{f^h u_i:0\le h\le L\}\}} .
 \]
-Splitting a site into copies of the same total weight preserves
-the nonzero singular values. Indeed assigning fractions $p_i$ of
-its mass to copies replaces its coordinate by the unit vector
-$(\sqrt{p_i})_i$. This is an isometric embedding.
+Splitting a site into copies with the same total weight preserves
+the nonzero singular values. Assigning fractions $p_i$ of the mass
+to the copies sends the corresponding coordinate vector to the unit
+vector $(\sqrt{p_i})_i$. This map is an isometric embedding.
 
 \begin{lemma}[A bound for weighted visits]\label{interval_trace_bound}
-For every integer $j\ge1$ we have $s_j(A)\ll\sqrt{ab}/j$ uniformly
-in the integer $L\ge0$. With $D$ distinct row sites,
-$\|A\|_*\ll\sqrt{ab}\ln(2+D)$.
+For every integer $j\ge1$,
+\[
+ s_j(A)\ll\sqrt{ab}/j
+\]
+uniformly in the integer $L\ge0$. If there are $D$ distinct row sites,
+then
+\[
+ \|A\|_*\ll\sqrt{ab}\ln(2+D).
+\]
 \end{lemma}
 
 \begin{proof}
@@ -787,60 +860,67 @@ We use Ky Fan's singular value inequality
 \begin{equation}\label{component_spectrum_singular_sum}
  s_{i+j-1}(A_1+A_2)\le s_i(A_1)+s_j(A_2).
 \end{equation}
-Indeed $s_i$ is the distance in operator norm to rank at most
-$i-1$. Truncating the singular value decomposition attains this
-distance. Conversely, if $s_i>0$, every such approximation kills
-some unit vector in the span of the first $i$ right singular
-vectors. Adding the two rank approximations proves the inequality.
-The same argument applies to compact operators.
+Indeed, $s_i$ is the distance in operator norm to the set of operators
+of rank at most $i-1$. Truncating the singular value decomposition
+attains this distance. Conversely, if $s_i>0$, the kernel of any such
+approximant contains a unit vector in the span of the first $i$
+right singular vectors. On this vector the error is at least the smallest of
+the associated singular values. Adding the two approximants proves
+the inequality. The same argument applies to compact operators.
 
 \paragraph{Columns selecting intervals.}
-Suppose each column selects at most two intervals in one common
-row order. For $k\ge1$ divide the ordered rows into $k$ consecutive
+Suppose each column selects at most two intervals in a common row
+order. For $k\ge1$, divide the ordered rows into $k$ consecutive
 groups of mass $a/k$, splitting weights as needed. In each column
-keep only the groups wholly selected. This approximation has rank
+keep only the groups selected in full. The resulting matrix has rank
 at most $k$ since its columns lie in the span of the $k$ group
-indicators weighted by the square roots of the row weights. At most
-four boundary groups are lost per column. Thus the error $E$ has
-squared Hilbert--Schmidt norm at most $\sum_j4ab_j/k=4ab/k$.
+indicators weighted by the square roots of the row weights. Only
+groups containing an endpoint of an interval can lose selected rows,
+so at most four groups per column contribute to the error $E$.
+Its squared Hilbert--Schmidt norm is at most
+\[
+ \sum_j4ab_j/k=4ab/k.
+\]
 By \eqref{component_spectrum_singular_sum},
 \[
  s_{2k}(A)\le s_k(E)\le\frac{\|E\|_{\mathrm{HS}}}{\sqrt k}
                              \le\frac{2\sqrt{ab}}k .
 \]
-Use monotonicity and $s_1(A)\le\sqrt{ab}$ for the full bound.
-By transposition it also applies to rows selecting at most two
-intervals of columns.
+Monotonicity of the singular values and $s_1(A)\le\sqrt{ab}$ give
+the bound for all indices. Transposition gives the same bound for
+rows selecting at most two intervals of columns.
 
 \paragraph{Reducing visits to intervals.}
 A path visits a nonperiodic column site at most once. The indicator
 of a hit by $L$ is therefore the indicator of an eventual hit from
 $u_i$ minus that of an eventual hit from $f^{L+1}u_i$. In each
-eventual-hit matrix any two column sets are disjoint or nested.
-Indeed a path visiting both sites determines their order, and
-every path reaching the earlier site must reach the later one.
-Ignore empty sets, identify equal sets, and adjoin the full row
-set and all singletons. The resulting inclusion tree orders the
-singletons by taking the descendants of each child consecutively.
-In this order each column selects an interval. The two matrices
-may use different orders.
+matrix of eventual hits, the sets of rows selected by any two columns
+are disjoint or nested. Indeed, a path visiting both sites determines
+their order, and every path reaching the earlier site must reach the
+later one. After removing empty sets and identifying equal sets,
+adjoin the full row set and all singletons. In the resulting tree
+of inclusions, order the singletons so that the descendants of each
+child occur consecutively. Each column then selects an interval.
+The two matrices may use different orders.
 
 Order the periodic columns cycle by cycle in the direction of $f$,
-placing copies together. A row reaches at most one cycle and
-selects at most two intervals, allowing a wrap around the end of
-the chosen order. Extend the three matrices by zeros and apply
-\eqref{component_spectrum_singular_sum} twice, using index
-$h=\lceil j/3\rceil$ for each. Since $3h-2\le j$, we get
+keeping copies of each site together. A row reaches at most one
+cycle. Its visits select at most two intervals, since the path may
+pass from the last site in the chosen order on that cycle to the
+first. Extend the three matrices by zeros and apply
+\eqref{component_spectrum_singular_sum} twice with index
+$h=\lceil j/3\rceil$ for each matrix. Since $3h-2\le j$, we obtain
 $s_j(A)\ll\sqrt{ab}/j$. Rows from the same site are proportional,
-so the rank is at most $D$. Summation gives the trace bound.
+so the rank is at most $D$. Summing over the nonzero singular values
+gives the trace bound.
 \end{proof}
 
 \subsection{Sites reached after the restart}
 
-Return to the shortcut map and the hypotheses of
-\cref{late_visit_spectrum}. The finite label bound controls the
-component of a random start. For the site $Y=T^tx$ itself we need
-a set that moves with $t$. For $r\ge2$ put
+We return to the shortcut map under the hypotheses of
+\cref{late_visit_spectrum}. The label bound controls the component of
+a random start. To locate the site $Y=T^tx$ itself, we need a set
+that depends on $t$. For $r\ge2$ define
 \[
  \mathcal Y_r=\{T^i y:1\le y\le2^r,\ 0\le i\le t\},
 \]
@@ -848,21 +928,23 @@ with $i,y$ integers. Uniformly for $2\le r\le v/2$ we have
 \begin{equation}\label{component_spectrum_site_tail}
  \Pr(Y\notin\mathcal Y_r)\ll_A r^{-A}\qquad(A>0).
 \end{equation}
-Indeed, use cutoff $r$ in \cref{fair_walk_coupling}. By
-\eqref{fair_walk_coupling_tail}, outside probability $O_A(r^{-A})$
-uniformly in $v>r$,
+To prove this estimate, use cutoff $r$ in \cref{fair_walk_coupling}.
+By \eqref{fair_walk_coupling_tail}, except on an event of probability
+$O_A(r^{-A})$ uniformly in $v>r$, we have
 \[
  T^nx=T^{n-\tau}x'\quad(n\ge\tau+c_0r^{1/8}),\qquad
  1\le x'\le2^r .
 \]
-At $m=\lfloor t-c_0r^{1/8}\rfloor$ the event $\tau>m$ requires
-$v_m>r$. Since $c\gamma>1$,
+Let $m=\lfloor t-c_0r^{1/8}\rfloor$. For the delay to extend beyond
+the observation time we must have $\tau>m$, which requires $v_m>r$.
+Since $c\gamma>1$,
 \[
  \E v_m=v-\gamma m=(1-c\gamma)v+O(v^{1/8}+1).
 \]
-The binomial tail in \cref{lem_binomial_estimates} bounds this
-probability by an exponentially small quantity in $v$ throughout
-the range, proving \eqref{component_spectrum_site_tail}.
+By the binomial tail bound in \cref{lem_binomial_estimates}, the
+probability of such a late crossing is exponentially small in $v$
+uniformly over the stated range. This proves
+\eqref{component_spectrum_site_tail}.
 
 For fixed $r$ and $K\ge1$ we also have
 \begin{align}
@@ -872,33 +954,37 @@ For fixed $r$ and $K\ge1$ we also have
        &\ll v^{-1/2}\quad\text{for sufficiently large $v$}.
        \label{component_spectrum_clock_atom}
 \end{align}
-The first estimate follows from \cref{fair_walk_passage_time}
-and the normal second moment. For the second, $\tau=i$ requires
-$r-1<v-i+\theta A_i\le r$. There is at most one possible count
-$A_i$ since $\theta>1$. Use $i\asymp v$ and the largest binomial
-atom bound in \cref{lem_binomial_estimates}. Both estimates concern
-the unconditional law of the walk.
+The first estimate follows from \cref{fair_walk_passage_time} and the
+second moment of the normal law. For the second, $\tau=i$ requires
+\[
+ r-1<v-i+\theta A_i\le r.
+\]
+At most one count $A_i$ is possible since $\theta>1$. As $i\asymp v$,
+the estimate follows from the bound on the largest binomial mass in
+\cref{lem_binomial_estimates}. Both estimates concern the unconditional
+law of the walk.
 
 \begin{proof}[Proof of \cref{late_visit_spectrum}]
-We restrict the restart and its time to obtain finitely many blocks.
-The individual bound of \cref{interval_trace_bound} will control
-the removal of small sets at a moving index. For the trace we use
-the distinct-site bound of that lemma at a sequence of cutoffs.
+Restricting the restart and its time leaves finitely many blocks.
+The bound on individual singular values in \cref{interval_trace_bound}
+controls the effect of removing small sets when the index grows.
+For the trace norm we apply the bound in terms of the number of
+distinct sites at a sequence of cutoffs.
 
 \paragraph{Restriction and component masses.}
-Fix $r,K$. Regard $M$ as a weighted visit matrix on the sites
-$T^tx$ with weights $1/N$. Record $(x',\tau)$ if the coupling
-succeeds and $|\tau-v/\gamma|\le K\sqrt v$, and a single symbol
-for failure or a time outside this window. The record takes only
-finitely many values since $x'\le2^r$. Split each index $x$ into
-copies according to the conditional law of this record given $x$,
-using identical weights on the row and column sides. Retain the
-copies with a recorded pair. As $v\to\infty$, $t-\tau$ tends
-uniformly to infinity on the retained set, so its sites lie in
+Fix $r,K$ and regard $M$ as a weighted visit matrix on the sites
+$T^tx$ with weights $1/N$. We record $(x',\tau)$ if the coupling
+succeeds and $|\tau-v/\gamma|\le K\sqrt v$. A single symbol covers
+both failure and a time outside this window. The record takes only
+finitely many values since $x'\le2^r$. For each index $x$, the
+conditional law of the record given $x$ determines how we split its
+weight among copies. We use the same weights for rows and columns
+and retain the copies with a recorded pair. As $v\to\infty$, $t-\tau$
+tends uniformly to infinity on the retained set, so its sites lie in
 $\mathcal Y_r$ for large $v$.
 
-If $\epsilon$ is the discarded mass on either side, then by
-\eqref{component_spectrum_clock_tail}
+Let $\epsilon$ be the discarded mass on either side. The coupling
+failure bound and \eqref{component_spectrum_clock_tail} give
 \[
  \limsup_{v\to\infty}\epsilon\ll_A r^{-A}+K^{-2}.
 \]
@@ -915,28 +1001,29 @@ variation limit in \cref{landing_law}\textup{(e)} gives
 We do not need convergence of the retained masses at fixed $r,K$.
 
 \paragraph{Discarded rows and columns.}
-The difference $\widetilde M-M_0$ consists of all discarded rows
-and the discarded columns against retained rows. Each part has
-one side of mass at most $\epsilon$ and the other of mass at most
-one. Apply \cref{interval_trace_bound} and
-\eqref{component_spectrum_singular_sum} to obtain
+The difference $\widetilde M-M_0$ consists of the discarded rows and
+the portions of the discarded columns in retained rows. In each part
+one side has mass at most $\epsilon$ and the other has mass at most
+one. Applying \cref{interval_trace_bound} and
+\eqref{component_spectrum_singular_sum} gives
 \begin{equation}\label{component_spectrum_point_error}
  s_j(\widetilde M-M_0)\ll\sqrt\epsilon/j\qquad(j\ge1).
 \end{equation}
 
-Summing this estimate up to the rank bound $2N$ could cost a factor
-of order $v$. The discarded rows in $\mathcal Y_r$ and the discarded
-columns against retained rows have at most $(t+1)2^r$ distinct row
-sites. Their combined cost in trace norm is
-$O(\sqrt\epsilon(\ln v+r))$ by \cref{interval_trace_bound}.
-For the remaining rows use $u=2^i r$, $i\ge0$, through the last
-$u\le v/2$. Rows with sites in $\mathcal Y_{2u}\setminus\mathcal Y_u$
-have mass $O_A(u^{-A})$ by \eqref{component_spectrum_site_tail}
-and at most $(t+1)2^{2u}$ distinct sites. This tail estimate uses
-only the law of $Y$, so the couplings at different cutoffs need
-no joint realization. The last $u$ exceeds $v/4$. Outside the last
-$\mathcal Y_{2u}$ we apply the bound at $u$, giving mass
-$O_A(v^{-A})$ and at most $N$ distinct sites.
+Summing this estimate up to the rank bound $2N$ could introduce a factor
+of order $v$. The discarded rows in $\mathcal Y_r$ and the portions
+of discarded columns in retained rows involve at most $(t+1)2^r$
+distinct row sites. Their combined contribution to the trace norm
+is $O(\sqrt\epsilon(\ln v+r))$ by \cref{interval_trace_bound}.
+For the remaining rows we use successive cutoffs $u=2^i r$, $i\ge0$,
+up to the largest $u\le v/2$. Rows with sites in
+$\mathcal Y_{2u}\setminus\mathcal Y_u$ have mass $O_A(u^{-A})$ by
+\eqref{component_spectrum_site_tail} and at most $(t+1)2^{2u}$ distinct
+sites. This tail estimate uses only the law of $Y$, so we need no
+joint realization of the couplings at different cutoffs. The last
+$u$ exceeds $v/4$. For sites outside the last $\mathcal Y_{2u}$ we
+apply the bound at $u$ to obtain mass $O_A(v^{-A})$. There are at
+most $N$ such sites.
 
 Write $E_u$ for the matrix restricted to the rows of the layer
 $\mathcal Y_{2u}\setminus\mathcal Y_u$. With $A=6$ the trace bound
@@ -946,7 +1033,8 @@ gives
        \ll\sum_{u=2^i r\le v/2}u^{-3}(\ln v+u)
        \ll r^{-3}\ln v+r^{-2},
 \]
-and the last complement costs $O(v^{-3}\ln(2+N))=O(v^{-2})$.
+and the rows outside the largest set contribute
+$O(v^{-3}\ln(2+N))=O(v^{-2})$.
 By the triangle inequality and the bound on $\epsilon$,
 \begin{equation}\label{component_spectrum_trace_error}
  \limsup_{v\to\infty}
@@ -959,41 +1047,42 @@ Within each component represented among these finitely many
 possible restarts, choose a common future site $u$ as in
 \cref{late_visit_probability}. Write $k_y$ for the delay from
 each restart $y$ to $u$. These delays are bounded at fixed $r$.
-For a cyclic component take $u$ on the cycle. Eventually every
-retained site in it lies on that cycle and $L$ exceeds the period.
-The block is an outer product of the vector of square roots of
-the weights with itself. Its only nonzero singular value is
-$d_{C,0}$ if this is positive.
+For a cyclic component take $u$ on the cycle. Eventually every retained
+site in the component lies on that cycle and $L$ exceeds the period.
+The block is the outer product of the vector of square roots of the
+weights with itself. If the retained mass is positive, the only
+nonzero singular value is $d_{C,0}$.
 
-For an escaping component, a retained site has index
-$t-\tau-k_{x'}$ along the path from $u$. The span of the indices
-is at most $2K\sqrt v+O_r(1)$, so eventually every forward pair
-fits in the window. Merge copies of the same site. In path order
-the block is upper triangular including the diagonal, with each
-nonzero entry the square root of the product of the two site masses.
-For each fixed $x'$ and site, at most one $\tau$ gives that site
-since the path never repeats. The mass of retained copies with
-that restart and time is bounded by the unconditional probability
-of the time alone. Summing \eqref{component_spectrum_clock_atom}
-over $x'\le2^r$ shows that every site in the block has mass
-$O_r(v^{-1/2})$.
+In an escaping component, a retained site has index $t-\tau-k_{x'}$
+along the path from $u$. The span of the indices is at most
+$2K\sqrt v+O_r(1)$, so eventually the visit window covers every
+forward pair. After we merge copies of the same site and order the
+sites along the path, the block is upper triangular with the diagonal
+included. Each nonzero entry is the square root of the product of the
+two site masses. For each fixed $x'$ and site, at most one $\tau$
+gives that site since the path never repeats. The mass of retained
+copies with that restart and time is at most the unconditional
+probability of that crossing time. Summing
+\eqref{component_spectrum_clock_atom} over $x'\le2^r$ shows that
+every site in the block has mass $O_r(v^{-1/2})$.
 
 \paragraph{The triangular block.}
 For an escaping block of positive mass $d$, partition $[0,d]$ in
 path order into intervals $I_i$ of lengths equal to the site masses.
-The integral operator on $L^2[0,d]$ with kernel one on $I_i\times I_j$
-for $i\le j$ and zero elsewhere has the same nonzero singular values
-as the block. In the orthonormal system $\ind_{I_i}/\sqrt{|I_i|}$
-its matrix has entries $\sqrt{|I_i||I_j|}$ for $i\le j$, and it
-vanishes on the orthogonal complement. Compare it with the Volterra
-operator
+Consider the integral operator on $L^2[0,d]$ whose kernel is one on
+$I_i\times I_j$ for $i\le j$ and zero elsewhere. Its nonzero singular
+values are those of the block. In the orthonormal system
+$\ind_{I_i}/\sqrt{|I_i|}$ its matrix has entries $\sqrt{|I_i||I_j|}$
+for $i\le j$, and the operator vanishes on the orthogonal complement.
+We compare this operator with the Volterra operator
 \[
  (V_d f)(u)=\int_u^d f(w)\,dw .
 \]
 The kernels differ only on diagonal squares. The error operator is
 a direct sum over the intervals, and its Hilbert--Schmidt norm on
-$I_i$ is at most $|I_i|$. Thus the operator norm on the whole space
-is at most the largest site mass, $O_r(v^{-1/2})$.
+$I_i$ is at most $|I_i|$. The operator norm of a direct sum is the
+supremum of the operator norms of its summands. The error in operator
+norm is therefore at most the largest site mass, $O_r(v^{-1/2})$.
 
 We give the classical singular value calculation to fix the
 normalization. The kernel of $V_d^*V_d$ is $\min(u,w)$, so for
@@ -1001,23 +1090,29 @@ an eigenvalue $\beta>0$ and eigenfunction $f$,
 \[
  \beta f(u)=\int_0^u w f(w)\,dw+u\int_u^d f(w)\,dw .
 \]
-In particular $f$ has a continuous representative. Its derivative
-is $\beta^{-1}\int_u^d f(w)\,dw$, giving
+In particular, $f$ has a continuous representative with derivative
+\[
+ \beta^{-1}\int_u^d f(w)\,dw.
+\]
+Differentiating once more and using the endpoint values, we obtain
 \[
  \beta f''=-f,\qquad f(0)=f'(d)=0 .
 \]
-Conversely, a solution satisfies the integral equation since
-the difference of the two sides is affine with value zero at $0$
-and derivative zero at $d$. The sine solutions have frequencies
-$\pi(j-1/2)/d$ for $j\ge1$. Hence $s_j(V_d)=d/(\pi(j-1/2))$.
+Conversely, every solution of this boundary value problem satisfies
+the integral equation, since the difference of its two sides is
+affine with value zero at $0$ and derivative zero at $d$. The sine
+solutions have frequencies $\pi(j-1/2)/d$ for $j\ge1$. Hence
+\[
+ s_j(V_d)=d/(\pi(j-1/2)).
+\]
 
-By \eqref{component_spectrum_singular_sum} in both directions,
-every singular value of the block differs from the corresponding
-one of $V_d$ by $O_r(v^{-1/2})$, including padded zeros. The
-span of the site indices bounds the rank by $2K\sqrt v+O_r(1)$.
-Sum through $J=\lceil(2K+1)\sqrt v\rceil$, which exceeds that
-rank for large $v$. The accumulated error is $O_{r,K}(1)$.
-Since $\ln J=\tfrac12\ln v+O_K(1)$, the block contributes
+Applying \eqref{component_spectrum_singular_sum} in both directions
+shows that each singular value of the block differs from the
+corresponding one of $V_d$ by $O_r(v^{-1/2})$, including padded zeros.
+The span of the site indices bounds the rank by $2K\sqrt v+O_r(1)$.
+Summing through $J=\lceil(2K+1)\sqrt v\rceil$ therefore includes every
+nonzero singular value for large $v$. The accumulated error is
+$O_{r,K}(1)$. Since $\ln J=\tfrac12\ln v+O_K(1)$, the block contributes
 \[
  \frac d\pi\sum_{j=1}^J\frac1{j-1/2}+O_{r,K}(1)
        =\frac{d}{2\pi}\ln v+O_{r,K}(1)
@@ -1025,70 +1120,76 @@ Since $\ln J=\tfrac12\ln v+O_K(1)$, the block contributes
 to the trace norm.
 
 \paragraph{The trace and the limiting list.}
-Let $a_0=\sum_{C\ \mathrm{escaping}}d_{C,0}$. At fixed $r$ there
-are only finitely many retained components. The cyclic blocks
+The total retained mass in escaping components is
+\[
+ a_0=\sum_{C\ \mathrm{escaping}}d_{C,0}.
+\]
+For fixed $r$ only finitely many components remain. The cyclic blocks
 together contribute at most one to the trace norm, so
 \[
  \|M_0\|_*=\frac{a_0}{2\pi}\ln v+O_{r,K}(1),\qquad
  |a_0-\delta_e|\le\epsilon+o(1)
 \]
-by \eqref{component_spectrum_mass_error}. Use
-\eqref{component_spectrum_trace_error} and let $v$ tend to infinity
-and then $K,r$ to infinity to obtain \eqref{component_spectrum_trace}.
+by \eqref{component_spectrum_mass_error}. We now apply
+\eqref{component_spectrum_trace_error} and let $v$ tend to infinity.
+Then we let $K,r$ tend to infinity to obtain
+\eqref{component_spectrum_trace}.
 
 Next form \eqref{component_spectrum_singular_list} with $d_{C,0}$
 in place of $d_C$. By the block comparison the singular values
 of $M_0$ differ from this sorted list by $O_r(v^{-1/2})$ in
 supremum norm. Indeed, sorting cannot increase the maximum error.
 If paired terms differ by at most $h$, each term above $y+h$ in
-one list has its partner above $y$ in the other. For $y>0$ the
-counts are finite by summability of the component masses. Replacing
-$d_{C,0}$ by $d_C$ costs at most $\epsilon+o(1)$ in the same norm
-by \eqref{component_spectrum_mass_error}. Restoring discarded rows
-and columns costs $O(\sqrt\epsilon)$ by
-\eqref{component_spectrum_point_error} at $j=1$. Taking limits in
-the same order gives convergence at each fixed index. Finally
-$s_j(M)\ll1/j$ by \cref{interval_trace_bound}, so dominated
-convergence gives convergence in every stated $\ell^p$.
+one list has its partner above $y$ in the other. For $y>0$ the counts
+are finite since the component masses are summable. Replacing $d_{C,0}$
+by $d_C$ changes the list by at most $\epsilon+o(1)$ in the same norm
+by \eqref{component_spectrum_mass_error}. Restoring the discarded rows
+and columns changes the operator by $O(\sqrt\epsilon)$ in operator
+norm by \eqref{component_spectrum_point_error} at $j=1$. Taking the
+limits in the same order gives convergence at each fixed index.
+Finally, $s_j(M)\ll1/j$ by \cref{interval_trace_bound}, so dominated
+convergence extends the result to every stated $\ell^p$.
 
 \paragraph{A moving index.}
 The list for the retained masses has $a_0/(\pi y)+O_r(1)$ entries
-strictly above $y>0$, by rounding once per escaping component and
-including at most one term per cyclic component. The same estimate
-holds with equality included. If the $j$th term is $y>0$, the two
-counts give $|j-a_0/(\pi y)|\le c_r$ with $c_r$ depending only on
-$r$. For $j>2c_r$ this gives $y=O(1/j)$, whence
-$jy=a_0/\pi+O_r(1/j)$. If $a_0=0$ the padded tail is zero.
+strictly above $y>0$. Rounding contributes a bounded error for each
+escaping component, and each cyclic component contributes at most one
+entry. The same estimate holds if we include entries equal to the
+threshold. If the $j$th term is $y>0$, the two counts imply
+\[
+ |j-a_0/(\pi y)|\le c_r
+\]
+with $c_r$ depending only on $r$. For $j>2c_r$ this gives $y=O(1/j)$,
+hence $jy=a_0/\pi+O_r(1/j)$. If $a_0=0$ the padded tail is zero.
 The block comparison therefore gives, for sufficiently large $j$,
 \[
  j\,s_j(M_0)=a_0/\pi+O_r(1/j+j/\sqrt v).
 \]
 
-To restore the discarded mass here we need the decay in $j$ in
-\eqref{component_spectrum_point_error}. Fix $0<\eta<1$ and put
-$l=\lfloor\eta j\rfloor$. Then
+To restore the discarded mass as the index grows, we use the decay
+in $j$ from \eqref{component_spectrum_point_error}. Fix $0<\eta<1$
+and set $l=\lfloor\eta j\rfloor$. Then
 \[
  s_j(M_0)\le s_j(M)
     \le s_{j-l}(M_0)+O\bigl(\sqrt\epsilon/(l+1)\bigr).
 \]
-Indeed compression contracts the error of every rank approximation
-to $\widetilde M$, giving the lower bound. The upper bound uses
-\eqref{component_spectrum_singular_sum} with indices $j-l,l+1$.
-Multiply by $j$. At fixed $\eta$ the error from the discarded mass
-is $O(\sqrt\epsilon/\eta)$. Let $N$ tend to infinity with
-$j\to\infty$, $j=o(\sqrt v)$, then let $K,r\to\infty$. The lower limit
-is at least $\delta_e/\pi$ and the upper limit is at most
-$\delta_e/(\pi(1-\eta))$. Letting $\eta\downarrow0$ proves
+The lower bound follows because compression cannot increase the error
+of any rank approximation to $\widetilde M$. The upper bound follows
+from \eqref{component_spectrum_singular_sum} with indices $j-l,l+1$.
+After multiplication by $j$, the error from the discarded mass at
+fixed $\eta$ is $O(\sqrt\epsilon/\eta)$. We first let $N$ tend to
+infinity with $j\to\infty$, $j=o(\sqrt v)$, and then let $K,r\to\infty$.
+The lower limit is at least $\delta_e/\pi$ and the upper limit is at
+most $\delta_e/(\pi(1-\eta))$. Letting $\eta\downarrow0$ proves
 \eqref{component_spectrum_moving_index}.
 \end{proof}
 
-The squared Hilbert--Schmidt norm of $M$ is the fraction of its
-positive entries. The $\ell^2$ limit recovers
+The squared Hilbert--Schmidt norm of $M$ is the fraction of entries
+that are positive. The $\ell^2$ limit recovers
 \cref{late_visit_probability}, since a cyclic block contributes
-$d_C^2$ and the squared norm of $V_{d_C}$ is the area $d_C^2/2$
-of its triangle. By positivity of every component mass, vanishing
-of either \eqref{component_spectrum_moving_index} or
-\eqref{component_spectrum_trace} is equivalent to the absence of
-escaping starts. This condition allows additional cycles. Whether
-any orbit escapes or enters a cycle other than $\{1,2\}$ remains
-open.
+$d_C^2$ and the squared Hilbert--Schmidt norm of $V_{d_C}$ is the
+area $d_C^2/2$ of its triangle. Since every component has positive
+mass, the limit in either \eqref{component_spectrum_moving_index} or
+\eqref{component_spectrum_trace} vanishes exactly when there are no
+escaping starts. This condition allows additional cycles. Whether any
+orbit escapes or enters a cycle other than $\{1,2\}$ remains open.

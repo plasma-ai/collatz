@@ -1,39 +1,40 @@
 \section{Values of free words}\label{sec:word_values}
 
-At the integer $1$, prescribe the branches of the shortcut map by
-the word $01100$, in time order. The first step halves $1$ even
-though it is odd. After five steps the word gives the same rational
-number as $00001$. Indeed their numerators in
-\cref{def_state_offset_correction} are $3\cdot2+4=10$ and $16$,
-respectively, so the two values are
+Starting at $1$, follow the branches of the shortcut map specified by
+$01100$ from left to right. The first step halves $1$ even though it is
+odd. After five steps this word and $00001$ give the same rational
+number. Their offset numerators in \cref{def_state_offset_correction}
+are $3\cdot2+4=10$ and $16$, respectively, so
 \[
  \frac{3^2+10}{32}=\frac{3+16}{32}=\frac{19}{32}.
 \]
-The actual parity word $10101$ gives $(3^3+37)/32=2$ and has
-no such coincidence.
+The actual parity word $10101$ gives $(3^3+37)/32=2$. No other word
+of this length gives that value.
 
-In \cref{theorem_k_word_values} we count distinct values at one
-integer, first with all letters free and then with a restriction on
-the denominator. That restriction fixes an initial segment of the
-word. The odd count on this segment determines where the fraction
-of distinct values falls from near one to near zero as the free
-suffix grows.
-A second count, of strictly positive values with repetitions, has
-a transition at the same scale for a related negative input.
+In \cref{theorem_k_word_values} we count distinct values at a fixed
+integer, first with all letters free and then with a restriction on the
+denominator. The restriction fixes a prefix. The number of ones in the
+prefix determines where the fraction of distinct values falls from
+near one to near zero as the free suffix grows. At a related negative
+input, the fraction of words giving a strictly positive value changes
+at the same scale. This count includes repetitions.
 
 \subsection{Words, residues and multiplicities}
 
-For $w$ of length $n$ with $q=|w|_1$ ones at positions
-$0\le s_1<\cdots<s_q<n$, apply the maps
-$y\mapsto(3^e y+e)/2$ in the order of the letters $e$ of $w$.
-At any real $b$ this gives
+Let $w$ be a word of length $n$ with $q=|w|_1$ ones at positions
+$0\le s_1<\cdots<s_q<n$. Apply the map $y\mapsto(3^e y+e)/2$
+successively for the letters $e$ of $w$ in their given order.
+For any real input $b$ this gives
 \[
  w(b)=3^q2^{-n}b+U(w)=3^q2^{-n}(b+u(w)),\qquad
  u(w)=\frac{N(w)}{3^q}=\sum_{i=1}^q\frac{2^{s_i}}{3^i}.
 \]
 Here $U(w)=2^{-n}N(w)$ is the offset of \cref{sec:inverse_words}.
-The normalization $u(w)$ is convenient for comparing inputs. Put
-$\mathcal A_n=\{u(w):|w|=n\}$, including the empty sum $0$.
+To compare inputs we use the normalized offset $u(w)$. Define
+\[
+ \mathcal A_n=\{u(w):|w|=n\},
+\]
+where the empty sum contributes $0$.
 
 \begin{lemma}[The prefix fixed by the denominator]
 \label{word_value_prefix}
@@ -45,29 +46,29 @@ conditions are equivalent.
 \item $-u(w)\equiv b\pmod{2^k}$.
 \item The first $k$ letters of $w$ form $w_k(b)$.
 \end{enumerate}
-In particular exactly $2^{n-k}$ words satisfy the conditions.
+In particular, exactly $2^{n-k}$ words satisfy the conditions.
 \end{lemma}
 
 \begin{proof}
-The numerator $3^qb+N(w)$ over $2^n$ is divisible by $2^k$
-precisely under the second condition, since $3^q$ is odd.
-By \cref{lemma_parity_bijection} the word $w$ occurs as an actual
-parity word on a unique starting residue modulo $2^n$. Its value
-there is integral, so this residue must be $[-u(w)]_{2^n}$.
-Reducing the residue modulo $2^k$ gives the starting class of its
-prefix by the same bijection. All suffixes are free.
+The numerator $3^qb+N(w)$ with denominator $2^n$ is divisible by
+$2^k$ exactly when the second condition holds, since $3^q$ is odd.
+By \cref{lemma_parity_bijection}, the word $w$ is the parity word
+of a unique starting class modulo $2^n$. Its value at each integer
+in that class is integral, so the class is $[-u(w)]_{2^n}$. By the
+same bijection, reducing this class modulo $2^k$ gives the starting
+class for the corresponding prefix. The suffix is unrestricted.
 \end{proof}
 
-Take independent fair bits and let $W_n$ be their first $n$ letters.
-Write $J_n=|W_n|_1$ and $U_n=U(W_n)$ when the word is random.
-At a given $b$ define
+Let $W_n$ be the word formed by the first $n$ independent fair bits.
+Write $J_n=|W_n|_1$ and $U_n=U(W_n)$. For fixed $b$ define
 \[
  G_n=|b|3^{J_n}2^{-n},\qquad
  K_n=\#\{w:|w|=n,\ w(b)=W_n(b)\}.
 \]
-Thus $G_n$ is the absolute value of the homogeneous term. Each
-distinct value contributes one to the sum of reciprocal multiplicities
-over the words, so
+Here $G_n$ is the magnitude of the homogeneous term, and the second
+variable counts the words giving the sampled value. Each distinct
+value contributes one to the sum of reciprocal multiplicities over
+all words, so
 \[
  \rho_n(b)=2^{-n}\#\{w(b):|w|=n\}=\E(1/K_n).
 \]
@@ -80,9 +81,12 @@ We take $\Phi(z_n(0))=0$. For nonzero $b$,
 \[
  \log_2 G_n=\log_2|b|-\gamma n+\theta(J_n-n/2).
 \]
-Hence $\Pr(G_n\ge1)=\Phi(z_n(b))+O(n^{-1/2})$ by
-\cref{lem_binomial_estimates}\textup{(ii)}, including any atom at
-the threshold. The formula holds also at zero.
+Hence
+\[
+ \Pr(G_n\ge1)=\Phi(z_n(b))+O(n^{-1/2})
+\]
+by \cref{lem_binomial_estimates}\textup{(ii)}. The error accounts for
+any atom at the threshold. The estimate also holds at zero.
 
 \begin{theorem}[Distinct values and small multiplicities]
 \label{word_value_window}
@@ -99,12 +103,11 @@ Here $\triangle$ denotes symmetric difference. At every such $b,n$,
 \]
 \end{theorem}
 
-The lower bound follows at once. Words of any one count have
-different offsets by \cref{lem_word_numerator}. Take the central
-count and use \cref{lem_binomial_estimates}\textup{(ii)}.
-We prove the other assertions below. To treat large $G_n$ it
-suffices to bound the offset. The same bound at each count gives
-a separate sign test.
+Words with the same number of ones have the same homogeneous term
+and distinct offsets by \cref{lem_word_numerator}. Restricting to
+the central count and applying \cref{lem_binomial_estimates}\textup{(ii)}
+gives the lower bound. For large $G_n$ it suffices to bound the offset.
+A bound at each count also gives a test for the sign of the value.
 
 \subsection{The sign at a negative argument}
 
@@ -121,25 +124,26 @@ $d$ final zeros.
 
 \begin{proof}
 Write $S_t$ for the number of ones in the final $t$ letters and
-$e_{n-1-t}$ for the letter just before them. Since each one adds
-$1/2$ and the subsequent letters multiply this contribution,
+$e_{n-1-t}$ for the preceding letter. Each one adds $1/2$ to the
+offset, and subsequent letters multiply this contribution. By
+subadditivity of the square root,
 \[
  \sqrt{U_n}\le\frac1{\sqrt2}\sum_{t=0}^{n-1}
      e_{n-1-t}\bigl(3^{S_t}2^{-t}\bigr)^{1/2}.
 \]
-The factor after the letter has expectation $\kappa_0^t$ and is
-independent of it. This proves the first bound. For the second,
-drop $e_{n-1-t}$ from the upper bound and condition on the last
-$t$ letters. The probability of the required count in the other
-$n-t$ letters is $O((n-t)^{-1/2})$ by
-\cref{lem_binomial_estimates}\textup{(ii)}. This gives
+The square root multiplying each bit has expectation $\kappa_0^t$
+and is independent of that bit. Taking expectations and summing the
+geometric series gives the first bound. For the second bound, omit
+$e_{n-1-t}$ and condition on the last $t$ letters. The probability
+that the first $n-t$ letters supply the remaining ones is
+$O((n-t)^{-1/2})$ by \cref{lem_binomial_estimates}\textup{(ii)}. Thus
 \[
  \E\bigl[\sqrt{U_n}\,\ind_{\{J_n=j\}}\bigr]
  \ll\sum_{t=0}^{n-1}\frac{\kappa_0^t}{\sqrt{n-t}}
  \ll n^{-1/2}+\kappa_0^{n/2}\ll n^{-1/2},
 \]
-splitting at $n/2$. A one in the last $d$ letters contributes at
-least $2^{-d}$ to the offset.
+where we split the sum at $n/2$. A one in the last $d$ letters
+contributes at least $2^{-d}$ to the offset.
 \end{proof}
 
 \begin{proposition}[A sign test]\label{word_value_sign}
@@ -153,10 +157,12 @@ with an absolute constant. A value of zero is excluded.
 \end{proposition}
 
 \begin{proof}
-The counting identity follows from \cref{word_value_prefix} and
-the formula for $w(-b)$. We compare $\{U_n>G_n\}$ with $\{G_n<1\}$
-at each possible count $j$. Put $h_j=b3^j2^{-n}$.
-When $h_j\ge1$, \cref{word_value_offset} gives
+By \cref{word_value_prefix}, distinct words of a given length have
+distinct normalized offsets. The formula for $w(-b)$ therefore gives
+the counting identity. We compare $\{U_n>G_n\}$ with $\{G_n<1\}$ at
+each count $j$. Write $h_j=b3^j2^{-n}$. When $h_j\ge1$, applying
+Markov's inequality to the square root of the offset and using the
+second bound in \cref{word_value_offset} gives
 \[
  \Pr(J_n=j,\ U_n>h_j)\ll h_j^{-1/2}/\sqrt n .
 \]
@@ -167,23 +173,24 @@ When $h_j<1$, put
  d=\min\bigl(\lfloor n/2\rfloor,\ \lceil-\log_2 h_j\rceil-1\bigr).
 \]
 Then $h_j<2^{-d}$, so $U_n\le h_j$ requires $d$ final zeros.
-The remaining $n-d$ letters must give the whole count. Thus
+All the ones must lie in the first $n-d$ letters. Since these include
+at least half the word, the binomial point probability gives
 \[
  \Pr(J_n=j,\ U_n\le h_j)\ll 2^{-d}/\sqrt n .
 \]
-Here $2^{-d}\le 2h_j+2^{-\lfloor n/2\rfloor}$. The first term
-sums to a bounded geometric series and the second occurs at most
-$n+1$ times. This proves that the two events differ with probability
+Here $2^{-d}\le 2h_j+2^{-\lfloor n/2\rfloor}$. The first terms form a
+bounded geometric sum, and the second term occurs at most $n+1$ times.
+Thus the sign test and the comparison with one disagree with probability
 $O(n^{-1/2})$. The normal estimate for $G_n$ gives the result.
 \end{proof}
 
 \subsection{Counting coincident values}
 
-When offsets are small, a large homogeneous term separates words
-of different counts.
-For a small term we use many starts on common bits. The sites
-and adjusted counts together will distinguish representatives of
-different values, even when their ordinary odd counts differ.
+When the offsets are small, a large homogeneous term separates words
+with different numbers of ones. For a small homogeneous term we
+generate several starts from the same random bits. Pairing the final
+site with an adjusted count distinguishes representatives of different
+values even when their odd counts differ.
 
 \begin{lemma}[Two bounds for coincidences]\label{word_value_bounds}
 Let $b\in\Z$ and $n\ge1$. For $D\ge1$ we have
@@ -201,57 +208,62 @@ Both constants are absolute.
 \begin{proof}
 For \eqref{word_value_large}, remove the words with $U_n>D/4$.
 By \cref{word_value_offset} their proportion is $O(D^{-1/2})$.
-A remaining word with $G_n>D$ differs in value from every other
+No remaining word with $G_n>D$ shares its value with any other
 remaining word. At different counts the homogeneous terms have the
 same sign and differ by at least $2D/3$, whereas the offsets differ
-by at most $D/4$. At the same count use \cref{lem_word_numerator}.
-Each removed word can thus give a second representation to at most
-one of the remaining words with $G_n>D$. This proves the first bound.
+by at most $D/4$. At equal counts the offsets are distinct by
+\cref{lem_word_numerator}. Each removed word can therefore supply a
+second representation for at most one remaining word with $G_n>D$,
+which proves the first bound.
 
 \emph{Representatives of the final values.}
-For \eqref{word_value_small} fix a positive integer $M$. Take $X$
-uniform on $\{0,\ldots,2^n-1\}$ and run the $M$ paths
+For \eqref{word_value_small}, fix a positive integer $M$ and let $X$
+be uniform on $\{0,\ldots,2^n-1\}$. For the $M$ tracks define the
+starts and adjusted counts by
 \[
  X_i=b+3^i(X-b),\qquad p_i(t)=i+J_t(X_i),\qquad 0\le i<M.
 \]
-Each $X_i$ is uniform modulo $2^n$, so each path has a uniform
-parity word of length $n$. Write $w_{i,t}=w_t(X_i)$. The affine
-identity gives
+Each $X_i$ is uniform modulo $2^n$ because the multiplier is odd.
+Thus each track has a uniform parity word of length $n$. Write
+$w_{i,t}=w_t(X_i)$. The affine identity gives
 \begin{equation}\label{word_value_tracks}
  T^tX_i=w_{i,t}(b)+3^{p_i(t)}2^{-t}(X-b).
 \end{equation}
 Retain track $i$ if $|b|3^{J_l(X_i)}2^{-l}\le1$. Let $Q$ count
 the distinct pairs $(p_i(n),T^nX_i)$ on the retained tracks.
 
-For each $v\in\mathcal B$ choose one word giving $v$ and satisfying
+For each $v\in\mathcal B$, choose a word giving $v$ that satisfies
 the restriction at $l$. Make these choices before sampling $X$.
-On each track a chosen word occurs with probability $2^{-n}$.
-All occurrences in any one sample give different pairs. Indeed
-the pair and $X$ recover $v$ by \eqref{word_value_tracks}, and
-occurrences of the same chosen word at different indices have
-different adjusted counts. Taking expectations gives
+On each track a given representative occurs with probability $2^{-n}$.
+Every occurrence is on a retained track. In a fixed sample, distinct
+representatives give distinct pairs because the pair and $X$ recover
+$v$ by \eqref{word_value_tracks}. Occurrences of the same representative
+on different tracks have different adjusted counts. Taking expectations
+gives
 \[
  \E Q\ge M2^{-n}\#\mathcal B.
 \]
 
 \emph{Comparison of neighbors.}
-Condition on the low $l$ bits of $X$. They determine the retained
-tracks and their order by increasing $p_i(l)$, with ties broken
-by increasing $i$. Take two neighbors in this order, with indices
-$i,i'$ and gap $a=p_{i'}(l)-p_i(l)\ge0$. Write $z=T^lX_i$,
-$y=T^lX_{i'}$. The common term in \eqref{word_value_tracks} cancels
-in the intercept
+Condition on the lowest $l$ bits of $X$. These determine the retained
+tracks and their order by increasing $p_i(l)$, with ties broken by
+increasing $i$. Consider neighbors with indices $i,i'$ and gap
+$a=p_{i'}(l)-p_i(l)\ge0$. Write $z=T^lX_i$, $y=T^lX_{i'}$.
+The terms involving the random start in \eqref{word_value_tracks}
+cancel in the intercept
 \[
  I=y-3^az=w_{i',l}(b)-3^aw_{i,l}(b).
 \]
-The first expression makes $I$ an integer, and the second shows
-that it is known under the conditioning. By retention,
+The first expression shows that $I$ is an integer. The second shows
+that the conditioned bits determine it. On both retained tracks the
+homogeneous term has magnitude at most one, so
 \[
  \frac{|I|}{1+3^a}\le 1+U(w_{i,l})+U(w_{i',l}).
 \]
-As a function of the unread quotient $\lfloor X/2^l\rfloor$, the
-site $z$ has odd slope $3^{p_i(l)}$. It is therefore uniform
-modulo $2^d$. The final pairs agree exactly when
+As a function of the remaining quotient $\lfloor X/2^l\rfloor$,
+the site $z$ has odd slope $3^{p_i(l)}$. Since the quotient is
+uniform modulo $2^d$, so is the site. The final pairs agree exactly
+when
 \[
  (T^dz,J_d(z))=(T^dy,a+J_d(y)).
 \]
@@ -266,34 +278,40 @@ failure probability is zero.
 
 \emph{Summing the bounds.}
 The number of distinct pairs is at most one plus the number of
-neighboring pairs that fail to agree. The gaps sum to at most
-$M-1+l$, and each track occurs in at most two comparisons. Bound
-the square root of the logarithm by a constant times
-$1+\sqrt{U(w_{i,l})}+\sqrt{U(w_{i',l})}$. We can now sum the
-offset terms over all $M$ tracks and take expectations using their
-individual uniform word laws. By \cref{word_value_offset},
+changes between consecutive tracks. The gaps telescope to at most
+$M-1+l$, and each track occurs in at most two comparisons. The
+square root of the logarithm is bounded by a constant times
+\[
+ 1+\sqrt{U(w_{i,l})}+\sqrt{U(w_{i',l})}.
+\]
+Since the offset terms are nonnegative, we may sum them over all
+$M$ tracks. Each track
+has a uniform parity word, so taking expectations and applying
+\cref{word_value_offset} gives
 \[
  M2^{-n}\#\mathcal B\le \E Q\le1+O\bigl((M+l)/\sqrt d\bigr).
 \]
-This includes $l=0$, when all offsets are zero. Divide by $M$ and
-let $M\to\infty$ at fixed $n,d,b$ to get \eqref{word_value_small}.
+This includes $l=0$, when all offsets are zero. Dividing by $M$ and
+letting $M\to\infty$ with $n,d,b$ fixed gives \eqref{word_value_small}.
 \end{proof}
 
 \begin{proof}[Proof of \cref{word_value_window}]
 Take $1\le d\le n$ and $\mathcal B$ as in \cref{word_value_bounds}.
 Each letter multiplies the homogeneous term by at least $1/2$, so
 $G_n\le2^{-d}$ implies $G_{n-d}\le1$. Each value in $\mathcal B$
-contributes at most $2^{-n}$ to $\E(1/K_n)$ and occurs on at most
-$r$ words of multiplicity at most $r$. Hence
+contributes at most $2^{-n}$ to $\E(1/K_n)$. For the probability
+bound we count at most $r$ words per value, since we restrict to
+multiplicity at most $r$. Hence
 \[
  \E\bigl[\ind_{\{G_n\le2^{-d}\}}/K_n\bigr]\ll d^{-1/2},
  \qquad \Pr(G_n\le2^{-d},\ K_n\le r)\ll r d^{-1/2}.
 \]
-On $G_n>n^2$ the proportion with $K_n>1$ is $O(1/n)$ by
-\eqref{word_value_large}. The remaining interval
-$2^{-d}<G_n\le n^2$ contains $O(d+\log_2(2n))$ possible counts
-when $b\ne0$ and is empty for $b=0$. Using the largest binomial
-atom in \cref{lem_binomial_estimates}\textup{(ii)} gives
+The proportion of all words satisfying both $G_n>n^2$ and $K_n>1$
+is $O(1/n)$ by \eqref{word_value_large}. The intermediate range
+$2^{-d}<G_n\le n^2$ admits $O(d+\log_2(2n))$ possible counts when
+$b\ne0$ and is empty for $b=0$. Bounding each count's probability
+by the largest binomial atom in
+\cref{lem_binomial_estimates}\textup{(ii)} gives
 \begin{align*}
  \bigl|\rho_n(b)-\Pr(G_n\ge1)\bigr|
    &\ll \frac1n+\frac1{\sqrt d}+\frac{d+\log_2(2n)}{\sqrt n},\\
@@ -302,32 +320,42 @@ atom in \cref{lem_binomial_estimates}\textup{(ii)} gives
 \end{align*}
 In the first line $d=\lceil n^{1/3}\rceil$ balances $d^{-1/2}$ and
 $d/\sqrt n$. The normal estimate for $G_n$ then gives the error
-$O(n^{-1/6})$, with no claim of optimality. In the second line take
-$d=\lceil r^{2/3}n^{1/3}\rceil$ if $r\le n^{1/4}$. For larger
-$r$ the trivial bound suffices. The lower bound was proved after
-the statement.
+$O(n^{-1/6})$, with no claim of optimality. In the second line we
+choose $d=\lceil r^{2/3}n^{1/3}\rceil$ for $r\le n^{1/4}$. For
+larger $r$ the trivial bound suffices. The proof of the lower
+bound follows the theorem statement.
 \end{proof}
 
 At $b=0$ we have $G_0=0$, so \eqref{word_value_small} with $d=n$
 counts all offsets. Together with the lower bound in
-\cref{word_value_window} this gives
-$\#\{U(w):|w|=n\}=2^n\rho_n(0)\asymp 2^n/\sqrt n$.
-For nonzero integers $b$ we have
-$\rho_n(b)+\pi_n(|b|)=1+O(n^{-1/6})$ by \cref{word_value_sign,word_value_window}.
+\cref{word_value_window}, this gives
+\[
+ \#\{U(w):|w|=n\}=2^n\rho_n(0)\asymp 2^n/\sqrt n.
+\]
+For nonzero integers $b$, the corresponding relation is
+\[
+ \rho_n(b)+\pi_n(|b|)=1+O(n^{-1/6})
+\]
+by \cref{word_value_sign,word_value_window}.
 
 The distinct-value estimate cannot hold uniformly
 over rational arguments. At $b=1/(3^n+2)$, a coincidence at two
 different counts $q,q'$ would require $3^n+2$ to divide
 $3^q-3^{q'}$, whose absolute value is positive and less than
-$3^n+2$. Equal counts are excluded by \cref{lem_word_numerator}.
-Thus the fraction is one while the normal term tends to zero.
+$3^n+2$. At equal counts, \cref{lem_word_numerator} rules out a
+coincidence. Thus the fraction of distinct values is one while the
+normal term tends to zero.
 
 \begin{corollary}[Time to further representations]
 \label{word_value_time}
 For each fixed $b\in\Z$ the multiplicities $K_n$ are nondecreasing
 along each infinite word. Almost surely, for every integer $r\ge1$,
-$\tau_r=\inf\{n:K_n>r\}$ is finite. As $|b|\to\infty$ put
-$t_b=(\log_2|b|)/\gamma$. For $1\le r=o(t_b^{1/4})$,
+the multiplicity first exceeds this threshold at a finite time
+\[
+ \tau_r=\inf\{n:K_n>r\}.
+\]
+As $|b|\to\infty$, write $t_b=(\log_2|b|)/\gamma$. For
+$1\le r=o(t_b^{1/4})$,
 \[
  \frac{\tau_r-t_b}{\sqrt{t_b}}\Rightarrow N(0,\sigma^2),
  \qquad \tau_r-\tau_1=o_{\Pr}(\sqrt{t_b}),
@@ -340,14 +368,17 @@ On the actual parity word of $b$, $K_n=1$ at every length.
 \begin{proof}
 Appending the same letter preserves every existing representation.
 Thus $\{\tau_r\le n\}=\{K_n>r\}$. For fixed $b,r$ the probability
-of $K_n\le r$ tends to zero by \cref{word_value_window}. Take the
-countable intersection over $r$ for almost sure finiteness.
-For $n=\lfloor t_b+s\sqrt{t_b}\rfloor$ and fixed real $s$, the
-symmetric difference bound tends to zero and $z_n(b)\to-s/\sigma$.
+of $K_n\le r$ tends to zero by \cref{word_value_window}. The events
+of finite passage have probability one, as does their countable
+intersection over $r$.
+
+For $n=\lfloor t_b+s\sqrt{t_b}\rfloor$ and fixed real $s$, the bound
+on the symmetric difference tends to zero and $z_n(b)\to-s/\sigma$.
 It follows that $\Pr(\tau_r\le n)\to\Phi(s/\sigma)$. The normalized
-times for $\tau_1,\tau_r$ form a tight pair. Every subsequential
-limit has ordered coordinates with equal laws, so the coordinates
-agree almost surely. This proves the difference estimate.
+times corresponding to $\tau_1,\tau_r$ form a tight pair. Every
+subsequential limit inherits their order. Since its coordinates
+have the same distribution, they agree almost surely. This proves
+the estimate for the difference.
 
 Monotonicity of $K_n$ also makes $\rho_n(b)=\E(1/K_n)$ nonincreasing.
 At $n=\lfloor t_b\pm A t_b^{1/3}\rfloor$ with $A>0$ fixed,
@@ -355,26 +386,27 @@ At $n=\lfloor t_b\pm A t_b^{1/3}\rfloor$ with $A>0$ fixed,
  \Phi(z_n(b))=\frac12\mp\frac{\varphi(0)A}{\sigma}t_b^{-1/6}
                  +o(t_b^{-1/6}).
 \]
-For sufficiently large fixed $A$ the deviation from $1/2$ exceeds
-the error in \cref{word_value_window}. This brackets the first
-length with distinct fraction at most $1/2$.
-Finally \cref{word_value_prefix} with $k=n$ gives exactly one word
-with integral value at each length.
+For sufficiently large fixed $A$, the deviation from $1/2$ exceeds
+the error in \cref{word_value_window}. Monotonicity then places the
+first length with a fraction of distinct values at most $1/2$ between
+these two lengths. Finally, \cref{word_value_prefix} with $k=n$ makes
+the actual parity word the unique word with integral value at each
+length.
 \end{proof}
 
 \subsection{The two lifts of a start}
 
-Let $x\in\Z$ and $k,m\ge1$ be integers. At each of $x+2^k$ and
-$x-2^k$, keep the words of length $k+m$ whose values have reduced
-denominator dividing $2^m$. In both lists these are exactly the
+Let $x\in\Z$ and let $k,m\ge1$ be integers. At each of $x+2^k$ and
+$x-2^k$, retain the words of length $k+m$ whose values have reduced
+denominator dividing $2^m$. In both cases the retained words are the
 $2^m$ words beginning with $w_k(x)$ by \cref{word_value_prefix}.
-After the prefix their respective inputs are
+The inputs to the free suffixes are
 \begin{equation}\label{word_value_inputs}
  T^k(x+2^k)=T^kx+3^j,\qquad
  T^k(x-2^k)=T^kx-3^j,\qquad j=J_k(x)
 \end{equation}
-by \cref{lemma_parity_bijection}. For instance the first three
-steps from $5$ have word $100$. The three paths are
+by \cref{lemma_parity_bijection}. For example, the first three steps
+from $5$ have parity word $100$. The three paths are
 \[
  \begin{array}{rrrrrrr}
     5&\mapsto& 8&\mapsto& 4&\mapsto& 2,\\
@@ -382,8 +414,8 @@ steps from $5$ have word $100$. The three paths are
    -3&\mapsto&-4&\mapsto&-2&\mapsto&-1.
  \end{array}
 \]
-The change by $8$ in either direction gives a change by $3$
-after the one odd departure and two halvings.
+Moving the start by $8$ in either direction moves the final site by
+$3$ in the same direction after one odd departure and two halvings.
 
 Write $D_{k,m}(x)$ for the number of distinct retained values at
 $x+2^k$ divided by $2^m$. Let $L_{k,m}(x)$ be the fraction of the
@@ -393,17 +425,18 @@ retained \emph{words} at $x-2^k$ with strictly positive value. Thus
  L_{k,m}(x)&=2^{-m}\#\{u\in\mathcal A_{k+m}:
            -u\equiv x\pmod{2^k},\ u>2^k-x\}.
 \end{align*}
-Equivalently $2^mD_{k,m}(x)$ counts the distinct integers
-$3^{|w|_1}(x+2^k)+N(w)$ divisible by $2^k$ over $|w|=k+m$.
+Equivalently, $2^mD_{k,m}(x)$ counts the distinct integers of the
+form $3^{|w|_1}(x+2^k)+N(w)$ that are divisible by $2^k$ among
+words with $|w|=k+m$.
 
 \begin{proposition}[The transition for a free suffix]
 \label{word_value_lifts}
-Fix $0<\epsilon<1$. Uniformly in $k,m\ge1$ and
-$|x|\le(1-\epsilon)2^k$, put
+Fix $0<\epsilon<1$. For $k,m\ge1$ and $|x|\le(1-\epsilon)2^k$,
+define
 \[
  z=\frac{\theta J_k(x)-\gamma m}{(\theta/2)\sqrt m}.
 \]
-Then
+Then, uniformly in this range,
 \[
  D_{k,m}(x)=\Phi(z)+O_\epsilon(m^{-1/6}),\qquad
  L_{k,m}(x)=\Phi(-z)+O_\epsilon(m^{-1/2}).
@@ -419,9 +452,9 @@ $-B_-$, respectively. For the first one,
  0\le\frac{U_k(x)}{3^j}
    =\sum_{i=1}^j2^{s_i-k}3^{-i}<\frac13,
 \]
-where $s_i$ are the one positions of $w_k(x)$. The strict bound
-follows by using $3^{-i}\le1/3$ and summing over all positions.
-Thus $\epsilon\le B_+/3^j<7/3$.
+where the $s_i$ are the positions of the ones in $w_k(x)$. The strict
+upper bound follows by using $3^{-i}\le1/3$ and summing over all
+positions. Thus $\epsilon\le B_+/3^j<7/3$.
 
 For the other input put $y=x-2^k<0$. At every negative integer
 $v$ we have $Tv<0$ and $|Tv|\ge|v|/2$. Hence
@@ -432,25 +465,29 @@ gives
    \prod_{\substack{0\le i<k\\T^iy\ \mathrm{odd}}}
            \left(1-\frac1{3|T^iy|}\right).
 \]
-For $u\ge1$ we have $\ln(1-1/(3u))\ge-1/(3u-1)\ge-1/(2u)$.
-Since $\sum_{i<k}2^{i-k}<1$, we obtain
+For $u\ge1$ we have
+\[
+ \ln(1-1/(3u))\ge-1/(3u-1)\ge-1/(2u).
+\]
+Applying this bound to the logarithm of the product and using
+$\sum_{i<k}2^{i-k}<1$ gives
 \[
  \epsilon e^{-1/(2\epsilon)}\le B_-/3^j\le2 .
 \]
-In particular $L_{k,m}(x)=\pi_m(B_-)$.
-Both $\log_2 B_\pm$ equal $\theta j+O_\epsilon(1)$, so replacing
-$z_m(B_\pm)$ by $z$ in the normal distribution function costs
-$O_\epsilon(m^{-1/2})$. Apply \cref{word_value_window} to $B_+$
-and \cref{word_value_sign} to $B_-$.
+In particular, $L_{k,m}(x)=\pi_m(B_-)$. Both logarithms $\log_2 B_\pm$
+equal $\theta j+O_\epsilon(1)$. Since the normal density is bounded,
+replacing $z_m(B_\pm)$ by $z$ in the normal distribution function
+changes its value by $O_\epsilon(m^{-1/2})$. The result follows from
+\cref{word_value_window} at $B_+$ and \cref{word_value_sign} at $B_-$.
 \end{proof}
 
-The margin in $x$ matters. At $x=2^k-1$ the word begins with
-$k$ ones, since $x$ agrees modulo $2^k$ with the fixed point $-1$.
-At $m=4k$ we then have $z\to+\infty$, yet
-$L_{k,4k}(x)=\pi_{4k}(1)\to1$.
+The sign estimate requires a margin in $x$. At $x=2^k-1$ the word
+begins with $k$ ones, since $x$ agrees modulo $2^k$ with the fixed
+point $-1$. At $m=4k$ we have $z\to+\infty$, so the normal term for
+the sign tends to zero, whereas $L_{k,4k}(x)=\pi_{4k}(1)\to1$.
 
-Even at a finite length, one exact sign comparison can read a
-prescribed threshold of $J_k(x)$.
+At finite length, a single exact sign comparison determines whether
+$J_k(x)$ exceeds a prescribed threshold.
 
 \begin{proposition}[Recovering the odd count]\label{word_value_exact}
 Let $1\le x\le2^{k-4}$, $0\le r<k$ and
@@ -458,21 +495,26 @@ $m\ge\lfloor\theta(r+1)\rfloor+2$, all integers. Then
 \[
  L_{k,m}(x)\ge\pi_m(3^r)\quad\Longleftrightarrow\quad J_k(x)\le r.
 \]
-A single suffix, chosen from $r,m$ alone and containing at most
-two ones, gives a strictly positive value at $x-2^k$ after the
-forced prefix exactly when $J_k(x)\le r$.
+A single suffix depending only on $r,m$ and containing at most two
+ones suffices. Appending it to the forced prefix gives a strictly
+positive value at $x-2^k$ exactly when $J_k(x)\le r$.
 \end{proposition}
 
 \begin{proof}
-Put $j=J_k(x)$. Since $0<T^kx/3^j<1/16+1/3<2/5$, we have
+Write $j=J_k(x)$. By the offset bound for the two lifts,
+\[
+ 0<T^kx/3^j<1/16+1/3<2/5.
+\]
+The magnitude of the negative input therefore satisfies
 \[
  (3/5)3^j<B_-=3^j-T^kx<3^j.
 \]
 Thus $B_-<3^r$ when $j\le r$, and $B_->(9/5)3^r$ when $j>r$.
-It suffices to find one $u\in\mathcal A_m$ strictly between
-$3^r$ and $(9/5)3^r$. Indeed this suffix tests the sign of $u-B_-$,
-and in the second case it gives strict loss in counting all
-$u>B_-$ compared with counting all $u>3^r$.
+It suffices to find a normalized offset $u\in\mathcal A_m$ strictly
+between $3^r$ and $(9/5)3^r$. The value for the corresponding suffix
+has the sign of $u-B_-$. In the first case the lower threshold counts
+at least as many offsets. In the second, the chosen offset makes the
+count for $u>B_-$ strictly smaller than the count for $u>3^r$.
 
 Take $a=\lfloor\theta(r+1)\rfloor+1<m$. Then
 $3^r<2^a/3<2\cdot3^r$, since $3^{r+1}$ is not a power of two.
@@ -485,10 +527,11 @@ use ones in positions $a-1,a$, giving
 All positions are counted from zero in the suffix.
 \end{proof}
 
-At $m\ge\lfloor\theta k\rfloor+2$ the same fraction $L_{k,m}(x)$
-can be compared with all $k$ thresholds. The least successful
-$r$ is $J_k(x)$, with value $k$ if no comparison succeeds. The
-proof uses exact fractions, since a single entry costs only $2^{-m}$.
+For $m\ge\lfloor\theta k\rfloor+2$ we can compare one fraction
+$L_{k,m}(x)$ with all $k$ thresholds. The least $r$ for which the
+inequality holds is $J_k(x)$. If every comparison fails, the count
+is $k$. The proof requires exact fractions because a single entry
+changes the fraction by only $2^{-m}$.
 
 \subsection{Two lengths at one fixed positive integer}
 
@@ -497,7 +540,7 @@ For the rates we need the separate estimates on either side
 of the transition.
 
 \begin{lemma}[Bounds away from the transition]\label{word_value_tails}
-Let $b,n$ be positive integers, $1\le s\le n$ real and
+Let $b,n$ be positive integers, let $1\le s\le n$ be real, and set
 $h=\log_2 b-\gamma n$. There is an absolute $c>0$ such that
 \begin{align*}
  h\ge s\quad&\Longrightarrow\quad
@@ -511,29 +554,37 @@ for real $b>0$.
 \end{lemma}
 
 \begin{proof}
-Since $\log_2 G_n-h=\theta(J_n-n/2)$,
-\cref{lem_binomial_estimates}\textup{(iii)} bounds the probability
-of an absolute deviation at least $s/2$ by $2e^{-s^2/(2\theta^2n)}$.
-Outside this event, if $h\ge s$ then $G_n>2^{s/2}$, so a positive
-value at $-b$ requires $U_n>2^{s/2}$. If $h\le-s$ then
-$G_n<2^{-s/2}$, so a nonpositive value requires $U_n<2^{-s/2}$.
-By \cref{word_value_offset} these exceptions have probabilities
-$O(2^{-s/4})$ and at most $2^{-\lfloor s/2\rfloor}$, respectively.
-Since $s\le n$, both bounds suffice for the signs.
+The deviation of the logarithm from its mean is
+\[
+ \log_2 G_n-h=\theta(J_n-n/2).
+\]
+By \cref{lem_binomial_estimates}\textup{(iii)}, the probability of an
+absolute deviation of at least $s/2$ is at most $2e^{-s^2/(2\theta^2n)}$.
+Outside this event we consider two cases. If $h\ge s$, then
+$G_n>2^{s/2}$, so a positive value at $-b$ requires $U_n>2^{s/2}$.
+If $h\le-s$, then $G_n<2^{-s/2}$, so a nonpositive value at the same
+input requires $U_n<2^{-s/2}$. By \cref{word_value_offset}, the first
+offset event has probability $O(2^{-s/4})$ and the second has
+probability at most $2^{-\lfloor s/2\rfloor}$. Since $s\le n$, these
+bounds give the asserted sign estimates.
 
-For multiplicity in the first case apply \eqref{word_value_large}
-with $D=2^{s/2}$. In the second case take $d=\lfloor s\rfloor$.
+The multiplicity bound in the first case follows from
+\eqref{word_value_large} with $D=2^{s/2}$. To bound the fraction of
+distinct values in the second case, take $d=\lfloor s\rfloor$.
 For integer $b\ge1$ the hypothesis implies $s\le\gamma n$, so
 $n-d>0$. The mean of $\log_2G_{n-d}$ is $h+\gamma d\le-(1-\gamma)s$.
 The probability of $G_{n-d}>1$ is $O(e^{-cs^2/n})$ by the same
-binomial tail bound. On the remaining words use
-\eqref{word_value_small} to count the distinct values. This costs
-$O(d^{-1/2})=O(s^{-1/2})$ after normalization.
+binomial tail bound. For the remaining words,
+\eqref{word_value_small} bounds the normalized count of distinct
+values by $O(d^{-1/2})=O(s^{-1/2})$.
 \end{proof}
 
 \begin{theorem}[Two lengths]\label{word_value_lengths}
-Fix a positive integer $x$ and take $m_k=\lfloor k/\gamma-k^{2/3}\rfloor$.
-As $k\to\infty$, the limits are
+Fix a positive integer $x$ and define
+\[
+ m_k=\lfloor k/\gamma-k^{2/3}\rfloor.
+\]
+As $k\to\infty$, the limits of the two pairs are
 \[
  \begin{array}{c|cc}
  & (D_{k,4k}(x),D_{k,m_k}(x)) & (L_{k,4k}(x),L_{k,m_k}(x))\\
@@ -543,14 +594,16 @@ As $k\to\infty$, the limits are
  x\text{ escapes}         & (1,1)&(0,0).
  \end{array}
 \]
-Every $D$ entry tending to zero is $\asymp_x k^{-1/2}$ with
-absolute lower constant. For $D$ entries tending to one the deficits
-are $O(e^{-ck})$ at $4k$ and $O(e^{-ck^{1/3}})$ at $m_k$, with
-absolute $c>0$ for $k$ sufficiently large in terms of $x$.
+Each $D$ entry tending to zero is $\asymp_x k^{-1/2}$ with an
+absolute constant in the lower bound. For $D$ entries tending to one,
+the deficits are $O(e^{-ck})$ at $4k$ and $O(e^{-ck^{1/3}})$ at $m_k$,
+with an absolute $c>0$ for $k$ sufficiently large in terms of $x$.
 The fraction of retained words at $x+2^k$ whose values occur only
 once has the same limits and upper bounds, including $O_x(k^{-1/2})$
-at zero. For $L$ the errors at $4k$ are $O(e^{-ck})$. At $m_k$ they
-are $O_x(e^{-c_x k})$ on eventual cycles, with $c_x>0$, and
+when the limit is zero.
+
+For $L$ the errors at $4k$ are $O(e^{-ck})$. At $m_k$ they are
+$O_x(e^{-c_x k})$ on eventual cycles, with $c_x>0$, and
 $O(e^{-ck^{1/3}})$ on escape.
 \end{theorem}
 
@@ -561,11 +614,12 @@ magnitudes $B_\pm$ of \cref{word_value_lifts} satisfy
 \[
  \log_2 B_\pm-\gamma m=\theta J_k(x)-\gamma m+O(1)
 \]
-with absolute error. Only the sign estimates of
-\cref{word_value_tails} are needed for $L$. At $B_+$ the singleton
-fraction is $\Pr(K_m=1)$, which is at most $\rho_m(B_+)$ and
-differs from one by $\Pr(K_m>1)$. The lower bound on $D$ follows
-from \cref{word_value_window} since both lengths are at most $5k$.
+with an absolute error bound. The sign estimates in
+\cref{word_value_tails} suffice for $L$. At $B_+$ the fraction of
+words whose values occur once is $\Pr(K_m=1)$. This fraction is at
+most $\rho_m(B_+)$ and differs from one by $\Pr(K_m>1)$. The lower
+bound on $D$ follows from \cref{word_value_window} since both lengths
+are at most $5k$.
 
 \emph{Visits and misses.}
 At $m=4k$ the argument of $\Phi$ in the estimate for $D$ is
@@ -573,26 +627,24 @@ $(J_k(x)-(4\gamma/\theta)k)/\sqrt k$. The relevant inequalities are
 \[
  \frac{\theta}{2}<4\gamma<\frac{\theta}{\log_2(34/11)} .
 \]
-Indeed $19/12<\theta<8/5$ by $3^{12}>2^{19}$ and $3^5<2^8$.
-Use also $1/\log_2(34/11)>0.614$ from
-\cref{lemma_odd_frequency}. If $x$ reaches $1$, the alternating
-cycle gives $J_k(x)=k/2+O_x(1)$, so the deficit at $4k$ is
-$(4\gamma-\theta/2)k+O_x(1)$. For every miss,
-\cref{lemma_odd_frequency}\textup{(1)}
-gives
+Indeed, $19/12<\theta<8/5$ by $3^{12}>2^{19}$ and $3^5<2^8$, and
+$1/\log_2(34/11)>0.614$ by \cref{lemma_odd_frequency}. If $x$
+reaches $1$, the alternating cycle gives $J_k(x)=k/2+O_x(1)$, so
+the deficit at $4k$ is $(4\gamma-\theta/2)k+O_x(1)$. If the orbit
+misses one, \cref{lemma_odd_frequency}\textup{(1)} gives
 \[
  J_k(x)\ge\frac{k-\log_2 x}{\log_2(34/11)}.
 \]
-The surplus is then at least a fixed positive multiple of $k$
-for large $k$. Apply \cref{word_value_tails} with $s$ a small
-fixed multiple of $k$.
+The surplus is then at least a fixed positive multiple of $k$ for
+large $k$. In both cases \cref{word_value_tails} applies with $s$
+a sufficiently small fixed multiple of $k$.
 
 \emph{Cycles and escape.}
-Now $\gamma m_k=k-\gamma k^{2/3}+O(1)$. If $x$ eventually
-enters a cycle of odd fraction $p_C$, then
-$J_k(x)=p_Ck+O_x(1)$. The product of the step ratios over a lap
-gives $\theta p_C<1$, since every odd departure contributes a
-strictly positive logarithmic correction. The deficit at $m_k$ is
+At the second length, $\gamma m_k=k-\gamma k^{2/3}+O(1)$. If $x$
+eventually enters a cycle of odd fraction $p_C$, then
+$J_k(x)=p_Ck+O_x(1)$. The step ratios over a full cycle have product
+one. Since every odd departure contributes a strictly positive
+logarithmic correction, $\theta p_C<1$. The deficit at $m_k$ is
 therefore at least $(1-\theta p_C)k/2$ for all sufficiently large
 $k$. On escape the sites are distinct by \cref{lemma_trichotomy}.
 The logarithmic formula and \cref{lemma_reciprocal_bound_distinct_sites}
@@ -613,25 +665,30 @@ of words and \cref{word_value_lengths} gives the two limits at
 $x+2^k$.
 \end{proof}
 
-Thus it would suffice to prove $\limsup_k L_{k,4k}(x)>0$ for
-every fixed positive integer $x$. Equivalently, on the positive
-lift one could prove that the proportion of retained words with
-a second representation does not tend to zero for any such $x$.
-The restriction on denominators keeps just a fraction $2^{-k}$
-of all words. Without that restriction the distinct fraction at
-$x+2^k$ and length $5k$ is $\asymp k^{-1/2}$ for every fixed $x$.
-Indeed $\log_2(x+2^k)=k+o(1)$ and $5\gamma>1$, so
+To prove the Collatz conjecture it would therefore suffice to show
+that
+\[
+ \limsup_k L_{k,4k}(x)>0
+\]
+for every fixed positive integer $x$. Equivalently, for every such
+$x$, one could show that the proportion of retained words on the
+positive lift whose values have a second representation does not tend
+to zero. The denominator restriction retains a fraction $2^{-k}$ of
+all words. Without it, the fraction of distinct values at $x+2^k$ and
+length $5k$ is $\asymp k^{-1/2}$ for every fixed $x$. Indeed,
+$\log_2(x+2^k)=k+o(1)$ and $5\gamma>1$, so
 \cref{word_value_tails,word_value_window} apply.
 
 \begin{remark}[Locations of the transitions]\label{word_value_ratios}
-The first distinction holds for every sequence with
+The distinction between visits to one and misses holds for every
+sequence with
 \[
  \frac{m}{k}\longrightarrow c,\qquad
  \sigma<c<\frac{\theta}{\gamma\log_2(34/11)}.
 \]
-The proof at $4k$ gives the same strict linear margins with
-constants depending on $c$. The upper end here is less than
-$1/\gamma=\sigma+1$. On an eventual cycle put
+The argument for $4k$ gives the same strict linear margins, with constants
+depending on $c$. The upper endpoint of this interval is less than
+$1/\gamma=\sigma+1$. For an eventual cycle write
 $c_C=\theta p_C/\gamma$. For fixed $t\in\R$ and
 $m=\lfloor c_C k+t\sqrt k\rfloor$, \cref{word_value_lifts} gives
 \[
@@ -640,28 +697,28 @@ $m=\lfloor c_C k+t\sqrt k\rfloor$, \cref{word_value_lifts} gives
 In particular $c_C=\sigma$ on a visit to one. The transition on
 another cycle would occur strictly below $1/\gamma$.
 
-At $m=\lfloor k/\gamma\rfloor$, on escape, the logarithmic formula
-in the proof of \cref{word_value_lengths} instead gives
+If the orbit escapes and $m=\lfloor k/\gamma\rfloor$, the logarithmic
+formula in the proof of \cref{word_value_lengths} gives
 \[
  D_{k,m}(x)=
  \Phi\left(\frac{2\sqrt\gamma\,\log_2(T^kx)}{\theta\sqrt k}\right)
  +O_x(k^{-1/6}).
 \]
-Indeed $\mathcal E_k(x)=O(1)$ and $\log_2(T^kx)=O_x(k)$, so the
-rounding and bounded terms cost $O_x(k^{-1/2})$ in the argument.
-This gives a lower limit of at least $1/2$. Shortening the suffix
-by $k^{2/3}$ in the theorem gives limit one without a growth rate
-for the escaping orbit.
+Since $\mathcal E_k(x)=O(1)$ and $\log_2(T^kx)=O_x(k)$, rounding and
+the bounded terms change the normal argument by $O_x(k^{-1/2})$.
+The limit inferior is therefore at least $1/2$. Shortening the suffix
+by $k^{2/3}$ as in the theorem gives convergence to one without any
+assumption on the rate of escape.
 \end{remark}
 
 \subsection{A common threshold for many residues}
 
-For the sign count $L_{k,m}(x)$ the real threshold on $u(w)$ is
-$2^k-x$. We now keep the residue condition $-u(w)\equiv x\bmod 2^k$
-but compare every entry to $2^k$. This tests the sign at $-2^k$
-on words beginning with $w_k(x)$, even though this prefix need
-not follow the integer orbit of $-2^k$. For instance, append
-$001$ to the prefix $100$ from $x=5$, $k=3$. We get
+The sign count $L_{k,m}(x)$ compares $u(w)$ with $2^k-x$. We retain
+the residue condition $-u(w)\equiv x\bmod 2^k$ and use the same
+threshold $2^k$ for every class. This tests the sign at $-2^k$ for
+words beginning with $w_k(x)$, even though the prefix need not follow
+the integer orbit of $-2^k$. For example, appending $001$ to the
+prefix $100$ for $x=5$ and $k=3$ gives
 \[
  u(100001)=\frac13+\frac{32}{9}=\frac{35}{9},\qquad
  2^3-5<\frac{35}{9}<2^3.
@@ -675,19 +732,23 @@ write the sign fraction in class $x$ as
                -u\equiv x\pmod{2^k},\ u>2^k\}.
 \]
 The denominator is the size of each class by \cref{word_value_prefix}.
-Over all classes together the fraction exceeding $2^k$ is
-$\pi_{k+m}(2^k)=1/2+O(k^{-1/2})$ by \cref{word_value_sign}, since
-$k+m=\lfloor k/\gamma\rfloor$. Thus $2^k$ is an asymptotic median
-of the full list. We select only $1\le x\le X$, a fraction
-$X2^{-k}$ of the classes.
+Over all classes, the fraction of entries exceeding $2^k$ is
+\[
+ \pi_{k+m}(2^k)=1/2+O(k^{-1/2})
+\]
+by \cref{word_value_sign}, since $k+m=\lfloor k/\gamma\rfloor$.
+Thus $2^k$ is an asymptotic median of the full list. We restrict
+attention to $1\le x\le X$, a fraction $X2^{-k}$ of the classes.
 
-For $j=J_k(x)$ the word $w_k(x)$ applied to $-2^k$ gives $U_k(x)-3^j$,
-so $F_k(x)=\pi_m(3^j-U_k(x))$. The magnitude lies between
-$(2/3)3^j$ and $3^j$ by the offset bound in
-\cref{word_value_lifts}. Recall $\Delta_k(x)=2J_k(x)-k$.
-Since $\gamma m=\theta k/2+O(1)$ and $X\le2^{k-1}$ for large $k$,
-\cref{word_value_sign,word_value_lifts} give, uniformly for the
-selected $x$,
+For $j=J_k(x)$, applying $w_k(x)$ to $-2^k$ gives $U_k(x)-3^j$, so
+\[
+ F_k(x)=\pi_m(3^j-U_k(x)).
+\]
+The magnitude of the input to the suffix lies between $(2/3)3^j$
+and $3^j$ by the offset bound in \cref{word_value_lifts}. Recall
+that $\Delta_k(x)=2J_k(x)-k$. Since $\gamma m=\theta k/2+O(1)$ and
+$X\le2^{k-1}$ for large $k$, \cref{word_value_sign,word_value_lifts}
+give, uniformly over the selected $x$,
 \begin{equation}\label{word_value_common}
  \begin{aligned}
  F_k(x)&=\Phi\left(-\frac{\Delta_k(x)}{\sqrt m}\right)
@@ -695,9 +756,10 @@ selected $x$,
        &=1-D_{k,m}(x)+O(k^{-1/6}).
  \end{aligned}
 \end{equation}
-To average this formula we need the actual parity walk at time
-$k$. The sample contains only about $2^{\gamma k}$ starts, so
-the parity bijection alone does not give a fair word of length $k$.
+Averaging this estimate requires the distribution of the parity walk
+at time $k$. The sample contains only about $2^{\gamma k}$ starts,
+so the parity bijection alone does not give a uniform word of length
+$k$.
 
 For each component $C$ put
 \[
@@ -707,14 +769,14 @@ For each component $C$ put
  0 &\text{if $C$ escapes}.
  \end{cases}
 \]
-On cycles this is $2p_Ca_C$ in the notation of
-\cref{odd_return_clock}. The factor is one on the component of
-$1$ and lies strictly between zero and one on every other cycle.
+On cycles the factor equals $2p_Ca_C$ in the notation of
+\cref{odd_return_clock}. It equals one on the component of $1$ and
+lies strictly between zero and one on every other cycle.
 
 \begin{lemma}[The parity walk at the prescribed time]
 \label{word_value_parity}
-For $x$ uniform on $\{1,\ldots,X\}$ there is a coupling with a
-real variable $Y_k$ such that
+One can couple $x$, uniform on $\{1,\ldots,X\}$, with a real random
+variable $Y_k$ such that
 \[
  (C(x),Y_k)\Rightarrow(\mathcal C,N),
 \]
@@ -734,38 +796,43 @@ the sample.
 \end{lemma}
 
 \begin{proof}
-Use \cref{fair_walk_coupling} at height $v=\gamma k$ with
-$r=k^{1/3}$. Let $A_i$ count the ones in the first $i$ fair bits,
-$B_i=2A_i-i$, and
+Apply \cref{fair_walk_coupling} at height $v=\gamma k$ with
+$r=k^{1/3}$. Let $A_i$ count the ones in the first $i$ fair bits.
+Write $B_i=2A_i-i$ and define
 \[
  v_i=\gamma k-i+\theta A_i,\qquad
  \tau=\min\{i:v_i\le r\},\qquad
  Y_k=\frac{\tau-k}{\sigma\sqrt k}.
 \]
 We have $r-1<v_\tau\le r$. By \cref{fair_walk_passage_time},
-$Y_k\Rightarrow N$. Given all the bits, before imposing success
-of the coupling, the new start $x'$ has law $\Pr_{v_\tau}$.
-By \cref{landing_law}\textup{(e)} its component law converges in
-total variation to $(d_C)_C$, uniformly for these heights.
-Consequently $(C(x'),Y_k)$ has the stated joint limit. On success,
-\eqref{fair_walk_coupling_tail} puts $x$ and $x'$ in the same
-component, so we can replace $C(x')$ by $C(x)$.
+$Y_k\Rightarrow N$. Conditional on all the bits, before conditioning
+on the success of the coupling, the new start $x'$ has law
+$\Pr_{v_\tau}$. By \cref{landing_law}\textup{(e)}, its component law
+converges in total variation to $(d_C)_C$ uniformly over these
+heights. Since the bits determine the passage time, $(C(x'),Y_k)$
+has the stated joint limit. When the coupling succeeds,
+\eqref{fair_walk_coupling_tail} places $x$ and $x'$ in the same
+component, so we may replace $C(x')$ by $C(x)$.
 
 \emph{Before or at passage.}
 At the passage time the fair walk satisfies
 \[
  B_\tau=\sqrt k\,Y_k+2v_\tau/\theta .
 \]
-On $k\le\tau$, \eqref{fair_walk_coupling_count} gives
-$\Delta_k(x)=B_k+O(k^{1/4})$ on success, since $v_k=O(k)$.
-For fixed $A>0$ the maximum of $|B_i-B_k|$ over
-$|i-k|\le A\sqrt k$ is $o_{\Pr}(\sqrt k)$. Indeed in each direction
-from $k$ these increments form a simple symmetric walk. Apply
-\cref{lem_reflection_zeros}\textup{(i)} to both signs, with barrier
-$\lceil\epsilon\sqrt k\rceil$ for any $\epsilon>0$. By tightness
-of $Y_k$, letting $A\to\infty$ then gives
-$B_k-B_\tau=o_{\Pr}(\sqrt k)$. As $r=o(\sqrt k)$, this proves the
-first case.
+If $k\le\tau$ and the coupling succeeds, \eqref{fair_walk_coupling_count}
+gives
+\[
+ \Delta_k(x)=B_k+O(k^{1/4})
+\]
+since $v_k=O(k)$. For fixed $A>0$, the maximum of $|B_i-B_k|$ over
+$|i-k|\le A\sqrt k$ is $o_{\Pr}(\sqrt k)$. Indeed, the increments
+in either direction from $k$ form a simple symmetric walk. The
+estimate follows from \cref{lem_reflection_zeros}\textup{(i)}
+applied to both signs with barrier $\lceil\epsilon\sqrt k\rceil$
+for any $\epsilon>0$. By tightness of $Y_k$, the probability that
+the passage time falls outside this interval can be made arbitrarily
+small. Letting $A\to\infty$ gives $B_k-B_\tau=o_{\Pr}(\sqrt k)$.
+Since $r=o(\sqrt k)$, this proves the first case.
 
 \emph{After passage.}
 If $\tau<k$, put $d=k-\tau$. On success,
@@ -773,31 +840,34 @@ If $\tau<k$, put $d=k-\tau$. On success,
 \[
  \Delta_k(x)=B_\tau+\Delta_d(x')+O(r^{1/4}).
 \]
-Given the bits and before imposing success, the probability that
-$x'$ is in a cyclic component but has yet to reach the cycle by
-$\lfloor5v_\tau\rfloor$ tends to zero by
-\cref{visit_deadlines}\textup{(b)}. On cyclic components the
-periods are tight, since the component law converges in total
-variation. The initial steps and a final incomplete lap therefore
-give, on this part of the sample,
+Given the bits, before conditioning on success, the probability
+that $x'$ belongs to a cyclic component but has yet to enter its
+cycle by time $\lfloor5v_\tau\rfloor$ tends to zero by
+\cref{visit_deadlines}\textup{(b)}. On cyclic components the periods
+are tight because the component law converges in total variation.
+Only the steps before entry and the final incomplete lap contribute
+to the error on cyclic components. Thus
 \[
  \Delta_d(x')=(2p_{C(x')}-1)d+O_{\Pr}(r)
 \]
-uniformly in $d$. This also covers $d$ before entry into the cycle.
-Substitute $d=-\sigma\sqrt k\,Y_k$ and use
-$1-\sigma(2p_C-1)=\beta_C$ on cycles. All failures of the coupling
-have probability tending to zero.
+uniformly in $d$, including the case where $d$ precedes entry into the cycle.
+Substituting $d=-\sigma\sqrt k\,Y_k$ and using
+$1-\sigma(2p_C-1)=\beta_C$ on cycles gives the second case.
+The probability that the coupling fails tends to zero.
 
-Finally, on escape the logarithmic formula with distinct sites
-gives $\theta J_k(x)\ge k-\log_2 x-O(1)$, as in the proof of
-\cref{word_value_lengths}. Here $\log_2 x\le\gamma k$, so
-$\theta J_k(x)\ge(\theta/2)k-O(1)$.
+On escape the sites are distinct, so the logarithmic formula gives
+\[
+ \theta J_k(x)\ge k-\log_2 x-O(1)
+\]
+as in the proof of \cref{word_value_lengths}. Since $\log_2 x\le\gamma k$,
+we have $\theta J_k(x)\ge(\theta/2)k-O(1)$, which gives the claimed
+uniform lower bound.
 \end{proof}
 
 \begin{theorem}[Two comparisons with the median]\label{word_value_median}
-Take $m=\lfloor\sigma k\rfloor$ and $x$ uniform on the integers
-from $1$ to $X=\lfloor2^{\gamma k}\rfloor$. With $\mathcal C,N$
-as in \cref{word_value_parity}, put
+Set $m=\lfloor\sigma k\rfloor$ and let $x$ be uniform on the integers
+from $1$ to $X=\lfloor2^{\gamma k}\rfloor$. With $\mathcal C,N$ as
+in \cref{word_value_parity}, define
 \[
  V=\Phi\left(\frac{\beta_{\mathcal C}(-N)_+}{\sqrt\sigma}\right)
          -\frac12,\qquad
@@ -818,9 +888,12 @@ For either $R_k=F_k(x)$ or $R_k=1-D_{k,m}(x)$ we have
        \le\frac12-\frac{1-\rho}{16}.
 \end{align*}
 If every component is cyclic, the ordinary mean converges to
-$\tfrac12-A(1)+\sum_Cd_CA(\beta_C)$. The Collatz conjecture is
-equivalent to the first limit being $A(1)$ and also to the second
-limit superior being $1/2$.
+\[
+ \tfrac12-A(1)+\sum_Cd_CA(\beta_C).
+\]
+The Collatz conjecture holds if and only if the expected positive
+deviation from one half converges to $A(1)$. An equivalent condition
+is that the ordinary mean have limit superior $1/2$.
 \end{theorem}
 
 \begin{proof}
@@ -830,21 +903,23 @@ satisfies
  \frac{(-\Delta_k(x))_+}{\sqrt k}
      =\beta_{C(x)}(-Y_k)_++o_{\Pr}(1).
 \]
-Indeed on $Y_k\ge0$ the left side tends to zero in probability,
-and on escaping components it is $O(k^{-1/2})$. Now
-$m/k\to\sigma$, and $(\Phi(z)-1/2)_+=\Phi(z_+)-1/2$.
-Apply \eqref{word_value_common} and the joint convergence in
+On $Y_k\ge0$ the left side tends to zero in probability, and on
+escaping components it is $O(k^{-1/2})$. Since $m/k\to\sigma$ and
+$(\Phi(z)-1/2)_+=\Phi(z_+)-1/2$, the asserted joint limit follows
+from \eqref{word_value_common} and the joint convergence in
 \cref{word_value_parity}, with the component space discrete.
 
-Boundedness gives convergence of the positive-part mean to $\E V$.
+The positive parts are bounded, so their means converge to $\E V$.
 For a standard normal $G$ independent of $N$,
 \[
  \E\left[\Phi\left(\frac{u(-N)_+}{\sqrt\sigma}\right)-\frac12\right]
      =\Pr\left(0<G<-\frac{uN}{\sqrt\sigma}\right)=A(u).
 \]
-The sector in the $(N,G)$ plane has angle $\arctan(u/\sqrt\sigma)$,
-as in \cref{lem_reflection_zeros}\textup{(iii)}. Averaging over
-$\mathcal C$ gives the sum in the first line.
+By rotational symmetry, the probability is the fraction of a full
+turn occupied by the sector in the $(N,G)$ plane. Its angle is
+$\arctan(u/\sqrt\sigma)$, as in
+\cref{lem_reflection_zeros}\textup{(iii)}. Averaging over $\mathcal C$
+gives the sum for the limiting mean of the positive part.
 
 For the ordinary mean we also need the negative part. On
 $Y_k\ge0$ it satisfies
@@ -852,46 +927,50 @@ $Y_k\ge0$ it satisfies
  (1/2-R_k)_+=\Phi(Y_k/\sqrt\sigma)-1/2+o_{\Pr}(1)
 \]
 by the first case in \cref{word_value_parity} and
-\eqref{word_value_common}. Its expectation restricted to this event
-therefore tends to $A(1)$ by symmetry. On $Y_k<0$ and a cyclic
-component it tends to zero in probability, since $\beta_C Y_k\le0$.
-On the remaining event we use only $(1/2-R_k)_+\ge0$. This proves
-the upper bound for the limit superior and the equality assertion
-when all components are cyclic.
+\eqref{word_value_common}. By symmetry, the contribution of this
+event to the expectation tends to $A(1)$. On $Y_k<0$ in a cyclic
+component, the negative part tends to zero in probability since
+$\beta_C Y_k\le0$. On the remaining event we use only
+$(1/2-R_k)_+\ge0$. This gives the upper bound on the limit superior
+and equality when all components are cyclic.
 
-It remains to bound the loss on a miss. On every other cycle
-$p_C\ge0.614$ by \cref{lemma_odd_frequency}\textup{(1)} applied
-for arbitrarily many laps. Since $19/12<\theta<8/5$, we have
-$19/5<\sigma<4$. Thus $\beta_C=1-\sigma(2p_C-1)<0.14$ there,
-and $\beta_C=0$ on escape. For $0\le u\le0.14$ the angle
-$2\pi(A(1)-A(u))$ lies in $(0,\pi/2)$ and its tangent is
+On every cycle that misses one, $p_C\ge0.614$ by
+\cref{lemma_odd_frequency}\textup{(1)} applied over arbitrarily many
+laps. Since $19/12<\theta<8/5$, we have $19/5<\sigma<4$. Thus
+$\beta_C=1-\sigma(2p_C-1)<0.14$ on these cycles, and $\beta_C=0$
+on escape. To bound the loss for $0\le u\le0.14$, observe that the
+angle $2\pi(A(1)-A(u))$ lies in $(0,\pi/2)$ and has tangent
 \[
  \frac{(1-u)\sqrt\sigma}{\sigma+u}
        >\frac{2(1-0.14)}{4+0.14}
        =\frac{86}{207}>\sqrt2-1=\tan(\pi/8).
 \]
 Here $\sqrt s/(s+u)$ decreases for $s>u$.
-Consequently $A(1)-A(u)>1/16$. The component of one has mass
-$\rho$ and factor one. Summation over the other components gives
-both bounds. Finally \cref{misses_dichotomy} makes $1-\rho$
-strictly positive if even one positive integer misses one.
+Consequently $A(1)-A(u)>1/16$. The component of one has mass $\rho$
+and factor one. Summing the losses over the other components gives
+both bounds. By \cref{misses_dichotomy}, $1-\rho$ is strictly positive
+if any positive integer fails to reach one.
 \end{proof}
 
 By \cref{word_value_lifts} and \eqref{word_value_common},
-$L_{k,m}(x)=F_k(x)+O(k^{-1/2})$ uniformly on this sample, so the
-same conclusions hold for that sign count. The ordinary mean for
-$F_k$ has the advantage of a single threshold for the whole list,
+\[
+ L_{k,m}(x)=F_k(x)+O(k^{-1/2})
+\]
+uniformly over this sample. Thus the same conclusions hold for the
+original sign count. The ordinary mean of $F_k$ uses a single
+threshold for the whole list and equals
 \[
  \frac{\#\{u\in\mathcal A_{k+m}:u>2^k,\ 1\le[-u]_{2^k}\le X\}}
       {X2^m}.
 \]
-A lower bound of $1/2$ on its limit superior remains open.
-Neither the real distribution of the whole list nor the class
-sizes explain how the comparisons fall in the selected classes.
-Indeed, keeping both distributions, one could reassign the class
-labels so that all selected entries exceed $2^k$, or so that none
-do. Each side has asymptotic proportion $1/2$, whereas $X2^{-k}$
-tends to zero. Such a reassignment loses the congruence.
+A lower bound of $1/2$ on the limit superior of this mean remains open.
+The distribution of the entries and the class sizes alone do not
+determine the fraction above the threshold in the selected classes.
+For all sufficiently large lengths we could preserve both distributions
+and reassign the class labels so that all selected entries exceed
+$2^k$ or none do. Each side has asymptotic proportion $1/2$, whereas
+$X2^{-k}$ tends to zero. Such a reassignment violates the congruence
+condition.
 
 \begin{corollary}[The cycle fractions in the sign law]
 \label{word_value_spectrum}
@@ -902,8 +981,9 @@ $1/2<v<1$,
    =\sum_{C\ \mathrm{cyclic}}d_C\,
      \Phi\left(-\frac{\sqrt\sigma\,\Phi^{-1}(v)}{\beta_C}\right).
 \]
-The limiting law of $(R_k-1/2)_+$ determines the total density at
-each cycle odd fraction and the total escaping density.
+The limiting law of $(R_k-1/2)_+$ determines, for each odd fraction,
+the total density of starts reaching cycles with that fraction. It
+also determines the total density of escaping starts.
 \end{corollary}
 
 \begin{proof}
@@ -913,16 +993,130 @@ and on escape $V=0$. This proves the tail formula. Letting
 $v\downarrow1/2$ after taking the limit gives half the total
 cyclic density.
 
-For the individual fractions apply the inverse normal function
-to the limiting law itself. We have
+To recover the individual odd fractions, we apply the inverse normal
+distribution function to the shifted limiting variable. This gives
 \[
  \sqrt\sigma\,\Phi^{-1}(V+1/2)=\beta_{\mathcal C}(-N)_+ .
 \]
-For every positive integer order, divide the moment on the left
-by the corresponding finite positive moment of $(-N)_+$. This
-recovers all moments of $\beta_{\mathcal C}$. Polynomial
-approximation on $[0,1]$ determines its law, as in
-\cref{critical_law_and_spectrum}. Zero corresponds to escape, and
-each positive factor determines $p_C=(1-\gamma\beta_C)/\theta$.
-Cycles with equal odd fraction contribute their combined density.
+For each positive integer order, divide the moment on the left by
+the corresponding finite positive moment of $(-N)_+$. By independence,
+this recovers all moments of $\beta_{\mathcal C}$. Polynomial
+approximation on $[0,1]$ determines the law of the factor, as in
+\cref{critical_law_and_spectrum}. Zero corresponds to escape, and each
+positive factor determines $p_C=(1-\gamma\beta_C)/\theta$. Cycles
+with the same odd fraction contribute their combined density.
 \end{proof}
+
+\subsection{Many distinct numerators in one residue class}
+
+At fixed length and weight the words have distinct numerators.
+To measure their concentration modulo a large odd integer, define
+\[
+ F(n,M)=\max_{a\bmod M}\#\{w\in\{0,1\}^n:N(w)\equiv a\pmod M\}.
+\]
+We count words of all weights separately, even when their numerators
+coincide. The Equidistribution Conjecture of Lagarias
+\cite[p.~47, (4.2a)--(4.2b)]{lagarias1990} asks for an absolute
+$C$ such that, whenever $\gcd(M,6)=1$,
+\begin{equation}\label{word_value_lagarias}
+                F(n,M)\le n^C\max(1,2^n/M).
+\end{equation}
+
+Two equal blocks give a counterexample. For a word $A$ of length
+$b$ and weight $h$, insert $d$ ones between two copies of $A$.
+By the definition of $N$,
+\begin{equation}\label{word_value_repeat}
+ N(A1^d A)=(3^{d+h}+2^{d+b})N(A)+2^b3^h(3^d-2^d).
+\end{equation}
+With the coefficient of $N(A)$ as modulus, the residue depends only
+on the block length, its weight and the number of intervening ones.
+For example, $b=2m$, $h=m$, $d=6m$ give $\binom{2m}{m}$ distinct
+numerators in one class modulo $3^{7m}+2^{8m}>2^{10m}$ at length
+$10m$. Appending zeros until the length reaches the ceiling of the
+binary logarithm of the modulus leaves the numerators unchanged.
+At either length the class size grows exponentially while the
+proposed bound grows at most polynomially. This disproves both
+bounds in \eqref{word_value_lagarias}.
+
+For the rest of this subsection, define
+\[
+ t=\frac{\sqrt5-1}{2},\qquad \sigma=-\log_2 t,\qquad
+ \alpha_*=\frac{1-\sigma}{1-\sigma/\theta}=0.544070\ldots .
+\]
+
+\begin{theorem}[Large classes of word numerators]\label{word_value_residues}
+Fix $\alpha_*<\alpha<\theta=\log_2 3$. For all sufficiently
+large $n$ some integer $M$ prime to six satisfies
+\[
+ \log_2 M=\alpha n+O(1),\qquad
+ F(n,M)\gg_\alpha n^{-1/2}2^{\sigma(1-\alpha/\theta)n}.
+\]
+A single nonzero class contains at least this many primitive
+words of one weight, pairwise distinct up to cyclic rotation.
+At $\alpha=1$ we can take $M$ on either side of $2^n$.
+\end{theorem}
+
+\begin{proof}
+Set $\ell=d+h$. For fixed $n=2b+d$ and $\ell$, each one in $A$
+contributes one to $n-\ell=2b-h$ and each zero contributes two.
+Since $t+t^2=1$, we may assign ones and zeros probabilities $t,t^2$,
+respectively. The binomial probability then gives
+\begin{equation}\label{word_value_cost}
+ \binom bh=2^{\sigma(n-\ell)}
+           \Pr\{\operatorname{Bin}(b,t)=h\}.
+\end{equation}
+Choose an integer $\ell=\alpha n/\theta+O(1)$ and take
+\[
+ b=\left\lfloor\frac{n-\ell}{2-t}\right\rfloor,\qquad
+ d=n-2b,\qquad h=2b-(n-\ell).
+\]
+Then $b$ grows linearly with $n$ and $h=tb+O(1)$. To see that the two
+copies leave room for the intervening ones, note that
+$H_2(t)=(2-t)\sigma$. The strictly concave function $H_2(x)+\theta x$
+attains its maximum $2$ only at $3/4$. Thus $(2-t)\sigma+\theta t<2$,
+or equivalently $\alpha_*>\theta t/2$. It follows that $d$ is
+positive and grows linearly. To estimate the modulus, we use
+\[
+ \frac{1-\alpha/\theta}{2-t}>
+       \sigma(1-\alpha/\theta)>1-\alpha,
+\]
+where the first inequality follows from $H_2(t)<1$ and the second
+from $\alpha>\alpha_*$. Hence $2^{n-b}$ is exponentially smaller
+than $3^\ell$, so the modulus $M=3^\ell+2^{n-b}$ has the asserted
+size. At $\alpha=1$ the choice $\ell=\lceil n/\theta\rceil$ puts
+the modulus above the stated threshold, and
+$\ell=\lfloor n/\theta\rfloor-1$ puts it below.
+
+By Stirling's formula, the probability in \eqref{word_value_cost}
+is of order $b^{-1/2}$, as is its maximum over $h$ at fixed $b$.
+Every block gives the same residue class by \eqref{word_value_repeat}.
+This class is nonzero since $0<3^d-2^d<M$ and $M$ is prime to six.
+By \cref{lem_word_numerator}, all these numerators are distinct.
+
+The fraction of blocks that begin and end with zero tends to
+$(1-t)^2$. By sampling without replacement, the fraction containing
+$d$ consecutive ones is at most $b(h/b)^d=o(1)$. Thus a positive
+fraction of the blocks begin and end with zero and have no such run.
+For each of these blocks the central run is the unique longest run
+of ones in the cyclic word. Its position rules out a proper power.
+Any rotation between two such words must align their central runs,
+so the blocks coincide.
+\end{proof}
+
+To reduce the fraction for a rational cycle, we need the common
+divisor of $N(w)$ and $2^n-3^k$. Here $k=d+2h$ and
+\[
+          2^n-3^k\equiv 2^{n-b}(2^b+3^h)\pmod M .
+\]
+The odd modulus $M$ cannot divide the denominator since
+$0<B=2^b+3^h<M$. Put $Q=3^d-2^d$. Then
+\[
+  M=3^h Q+2^d B,\qquad
+  \gcd(M,2^n-3^k)=\gcd(M,B)=\gcd(Q,B).
+\]
+This factor divides every numerator by \eqref{word_value_repeat}
+and can be arbitrarily large. Take $b=2m$, $h=m$, $d=6m$,
+$m=7^j$. Both $4^m+3^m$ and $3^{6m}-2^{6m}$ vanish modulo $7^{j+1}$.
+Indeed $4\equiv-3$ and $3^6\equiv2^6$ modulo seven. At each step
+the binomial theorem lifts $x\equiv y\bmod 7^a$ to
+$x^7\equiv y^7\bmod 7^{a+1}$ for $a\ge1$.

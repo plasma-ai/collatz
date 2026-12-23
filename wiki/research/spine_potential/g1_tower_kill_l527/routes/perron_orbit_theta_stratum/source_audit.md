@@ -8,13 +8,18 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T01:15:00Z
-updated: 2026-10-20T01:20:11Z
+updated: 2026-12-22T21:21:26Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/source_audit
 
-[[theory/g1_tower/L765_perron_schedule_seed_transcendence/_index|L765]]
-uses Theorem 1 of Corvaja and Zannier, *S-unit points on analytic
+This audit concerns the [submitted coset argument](../../../../../theory/g1_tower/L765_perron_schedule_seed_transcendence/evidence/assets/verification_2026_10_20/reviewed/assets/proof.md)
+in the [[theory/g1_tower/L765_perron_schedule_seed_transcendence/evidence/verify/_index|adverse
+review of L765]]. The [[theory/g1_tower/L765_perron_schedule_seed_transcendence/_proof|direct
+proof in Section 7]] uses the finite-place Subspace Theorem and
+avoids the coset conclusion.
+
+The submitted argument invokes Theorem 1 of Corvaja and Zannier, *S-unit points on analytic
 hypersurfaces*, Ann. Sci. ENS (4) 38 (2005), 76–92,
 DOI [10.1016/j.ansens.2004.09.003](https://doi.org/10.1016/j.ansens.2004.09.003).
 The [[../library/corvaja_zannier_2005_ens/_index|library card identifies
@@ -23,13 +28,13 @@ is on printed page 78, with notation on page 77. The page-78 mention of
 2-adic values elsewhere in the text is not the theorem's justification:
 the theorem itself allows the arbitrary fixed place of the notation.
 
-## Input and output actually used
+## Input and output of the coset argument
 
 Let K be a number field, nu a fixed place, and S a finite set of places
 containing the archimedean places. Let f be an algebraic-coefficient power
 series convergent near zero in C_nu^n, and beta_k in (K^*)^n tend to
-zero there, with f(beta_k) in K. The four source conditions and their
-checks in L765 are:
+zero there, with f(beta_k) in K. The table gives the four source
+conditions and the checks in the submitted Section 7.
 
 | Source condition | Check on beta_k=T^k alpha |
 | --- | --- |
@@ -45,7 +50,7 @@ in the proof. The normalized absolute value above 2 differs from the
 usual 2-adic absolute value by a fixed positive power; all comparisons
 survive that normalization.
 
-The output is a finite cover by cosets of connected algebraic subgroups
+The proposed output is a finite cover by cosets of connected algebraic subgroups
 of G_m^n, with f polynomial on each coset, in the formal as well as the
 local analytic sense. L765 proves directly that every proper coset meets
 its orbit only finitely. The remaining coset is the whole torus, where
@@ -58,15 +63,14 @@ polynomiality contradicts the support proof.
 family]] contradicts the printed general near-unit formulations of
 Lemma 3, Theorem 1 and the first conclusion of Proposition 3.
 The construction is not an exact-unit family for fixed S and does not
-refute the needed specialization. L765's whole statement remains open.
+refute the specialization used in the submitted argument.
 The source reading below describes the proposed chain; it does not
 validate its failed general inference or supply an exact-unit repair.
 
 For further composition, the exact-unit, integer-value coset conclusion
 is retained as the explicit premise (CZ-unit) in
 [[research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/primitive_matrix_transcendence|the
-conditional primitive-matrix argument]]. L765's published-source
-application has this unresolved exact-unit obligation.
+conditional primitive-matrix argument]]. This premise remains open.
 [[theory/g1_tower/L821_primitive_matrix_seed_transcendence/_proof|L821's
 finite-unit proof]] instead uses the exact-unit specialization of
 Corvaja–Zannier (2002), Theorem 4. It does not consume (CZ-unit),
@@ -127,12 +131,10 @@ Theorem 3 of this paper is the algebraic-coefficient zero-set theorem
 used by AF 2018. It also depends on Proposition 3, as its proof on page
 91 says. An analytic gauge avoids AF's separate ramified-gauge use of
 Proposition 3; it does not remove Proposition 3 from the dependency chain
-of Corvaja–Zannier Theorem 3. The submitted direct proof invokes the refuted general Theorem 1;
-its exact-unit replacement remains to be justified.
+of Corvaja–Zannier Theorem 3.
 
-L765's author argument asserts linear independence of the two values
-with 1, subject to the unresolved source qualification above. It does not
-assert algebraic independence of those two values, unrestricted
-nonvanishing for C_2-coefficient series, or the full AF lifting theorem.
-Those stronger conclusions are unnecessary for its seed-transcendence
-corollary.
+L765's tier-0 proof uses the growing gaps between valuations in its
+two series to rule out exceptional subspaces directly. Linear
+independence of their values with 1 suffices for seed transcendence.
+It leaves algebraic independence, unrestricted nonvanishing for
+C_2-coefficient series and the full AF lifting theorem outside its scope.

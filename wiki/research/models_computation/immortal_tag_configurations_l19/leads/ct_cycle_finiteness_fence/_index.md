@@ -13,7 +13,7 @@ sources: []
 research_state: closed
 review_status: unreviewed
 created: 2026-10-07T00:43:40Z
-updated: 2026-12-09T06:46:49Z
+updated: 2026-12-23T06:31:56Z
 ---
 
 # research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence
@@ -75,8 +75,7 @@ class transpositions]] and which contains Kohl's Collatz group G_T
 conjecture holds]]) and Collatz's 1932 permutation α (every modulus in Kohl's
 factorization of α, below, is {2,3}-smooth); and that no algorithm decides
 (c), which the route reaches only through gap G2's unbuilt construction,
-landing as planned in CT_{2,3,7}(Z). Problem (a) has no
-route here. Logical shape, this page's own analysis under the finite-partition
+landing as planned in CT_{2,3,7}(Z). For (a) the finite-partition case remains open. Logical shape, this page's own analysis under the finite-partition
 reading: (a) is Σ^0_1, (b) is Π^0_2 (every n lies on a finite cycle), (c) is
 Π^0_1 (no n and k ≥ 1 with g^k(n) = n). The problem is tracked at
 [[problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|its
@@ -317,8 +316,13 @@ and the odd payload 2x + 1 with counter primes 3, 5 and 7 leaves no
 degenerate integer, so its word, in CT_{2,3,5,7}(Z), has a finite cycle
 exactly when the machine has a periodic configuration.
 
-**Gap G3 (problem (a)).** No route. (a) is Σ^0_1 under the finite reading and
-independent of (b) and (c) by P1. A reduction would need halting to create a
+**Gap G3 (problem (a)).**
+[[theory/models_computation/L14474_two_prime_residue_partitions/_index|L14474]]
+proves hardness for unrestricted partitions. The finite case is open.
+Under the finite reading (a) is Σ^0_1. The construction in P1
+would preserve the answers to (b) and (c) while giving an affirmative
+answer to (a), since it preserves the parity partition.
+A reduction would need halting to create a
 residue-class block system; a decidability proof would need a computable bound
 on the moduli of a permuted partition, perhaps through Kohl's transition
 graphs Γ(g, m). The finite-partition reading itself must be confirmed (the

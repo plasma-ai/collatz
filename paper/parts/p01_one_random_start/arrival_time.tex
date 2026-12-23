@@ -1,43 +1,43 @@
 \section{The arrival time at one}\label{sec:arrival_time}
 
-Choose $x$ uniformly among the positive integers through $X$.
-A visitor is a start in $V=P(1)$, and $t_1(x)$ counts shortcut
-steps to the first visit, including $t_1(1)=0$. For other starts
-$t_1(x)=\infty$. Put
+Choose $x$ uniformly from the positive integers up to $X$. We call a
+start in $V=P(1)$ a visitor. For a visitor, $t_1(x)$ counts the
+shortcut steps to the first visit, so $t_1(1)=0$. For all other starts
+$t_1(x)=\infty$. Write
 \[
  v=\log_2 X,\qquad b_v=\sigma\sqrt{v/\gamma},\qquad
  u_v(s)=v/\gamma+s b_v .
 \]
-What proportion of the visitors arrive by $u_v(s)$? The joint law
-of time and site answers this question even if we first separate
-the visitors according to whether they pass through $5$.
+The joint law of time and site gives the limiting proportion of
+visitors who arrive by $u_v(s)$. The same limit holds separately
+for visitors who pass through $5$ and those who do not.
 
 \subsection{Conditioning on a visit}
 
-Leen states the Gaussian law for visitors in the preprint
-\cite[Theorem~1.1]{leen2026gaussian}. His Corollary~9.1 uses the
-normalization above and gives the joint limit with $x/X$ and
-$\nu_2(x)$. In the random walk model of Lagarias and Weiss
-\cite[\S2]{lagarias1992}, the natural logarithm has increments
-$-\ln 2$ and $\ln(3/2)$ with equal probabilities, giving drift
-$-\tfrac12\ln(4/3)$ per shortcut step.
+Leen's preprint \cite[Theorem~1.1]{leen2026gaussian} states the
+Gaussian law for visitors. His Corollary~9.1 uses the normalization
+above and gives the joint limit with $x/X$ and $\nu_2(x)$. In the
+random walk model of Lagarias and Weiss \cite[\S2]{lagarias1992}, the
+natural logarithm of the position has equally likely increments
+$-\ln 2$ and $\ln(3/2)$. The drift per shortcut step is
+$-\tfrac12\ln(4/3)$.
 Borovkov and Pfeifer \cite[original, Theorem~5]{borovkov2001}
 proved the corresponding Gaussian passage limit in the model. See also
 Kontorovich and Lagarias
 \cite[preprint, \S3.2, Theorem~3.2]{kontorovich2010}.
 
 \begin{proof}[Proof of \cref{corollary_a1_arrival_time}]
-Take $F=\{1\}$. The first-site event $\Lambda_F(x)=1$ is precisely
-$x\in V$. The tilted label $\Lambda(x)$ can differ from $1$ even
-on this event, as in \cref{remark_mark_through_five}. Since $V$ is
+For $F=\{1\}$, the event $\Lambda_F(x)=1$ is exactly the event
+$x\in V$. Even on this event the tilted label $\Lambda(x)$ can
+differ from $1$, as in \cref{remark_mark_through_five}. Since $V$ is
 invariant and $1$ is a head, \cref{theorem_a_typical_orbit}\textup{(2)}
 and \cref{landing_law_lower_bound} give
 \[
  \Pr_v(x\in V)\longrightarrow
  \varpi_{\{1\}}(1)=\rho=\varpi(V)\ge\varpi(1)>0.
 \]
-Taking all hits in the finite-set clause of
-\cref{theorem_a_typical_orbit}\textup{(3)} gives
+For the probability of a hit by the given time, the finite-set
+assertion of \cref{theorem_a_typical_orbit}\textup{(3)} gives
 \[
  \Pr_v\bigl(x\in V,\ t_1(x)\le u_v(s)\bigr)
    =\rho\,\Phi(s)+o(1)
@@ -50,8 +50,12 @@ Since $\gamma\ln 2=\tfrac12\ln(4/3)$, the center and scale are
  \frac v\gamma=\frac{2\ln X}{\ln(4/3)},\qquad
  b_v=\sqrt{\frac{2(\ln3)^2\ln X}{(\ln(4/3))^3}}.
 \]
-The deadline $cv$ corresponds to $s=(c-1/\gamma)\sqrt{\gamma v}/\sigma$.
-Uniformity allows this moving threshold. Thus
+The deadline $cv$ corresponds to the threshold
+\[
+ s=(c-1/\gamma)\sqrt{\gamma v}/\sigma.
+\]
+The convergence is uniform, so we may let this threshold vary with
+the sample size. It follows that
 \[
  \lim_{v\to\infty}\Pr_v(t_1(x)\le cv\mid x\in V)
   =\begin{cases}
@@ -60,33 +64,34 @@ Uniformity allows this moving threshold. Thus
      1 & c>1/\gamma .
    \end{cases}
 \]
-In particular $1/\gamma<5$, so all but $o(X)$ visitors through $X$
-arrive by $5v$.
+Since $1/\gamma<5$, all but $o(X)$ visitors up to $X$ arrive by $5v$.
 \end{proof}
 
-For comparison, take $y=1$ and $(a,b)=(1,1)$ in
-\cref{arrival_profile}. Uniformly in integer dates $H\ge0$,
+For the probability of arrival on a single date, we set $y=1$ and
+$(a,b)=(1,1)$ in \cref{arrival_profile}. Uniformly over integer dates
+$H\ge0$,
 \[
  \Pr_v(t_1(x)=H\mid x\in V)
    =\frac{1}{b_v}\varphi\left(\frac{H-v/\gamma}{b_v}\right)
       \Omega_1(H-v)+o(1/b_v).
 \]
-In sums over a fixed bounded interval of standardized times,
-$\Omega_1$ averages to one by \eqref{profile_rotation}. At a
-single central date the phase still affects the distribution of
-$x/X$ by \cref{conditional_start_law}. The proof above uses only
-the joint law and positivity of the visitor density.
+When we sum over a fixed bounded interval of standardized times,
+$\Omega_1$ averages to one by \eqref{profile_rotation}. At a single
+central date the distribution of $x/X$ still depends on the phase
+by \cref{conditional_start_law}. The proof of the Gaussian limit uses
+only the joint law and the positivity of the visitor density.
 
 \subsection{Selecting the visitors by a mark}
 
-Suppose an indicator can change only at finitely many sites.
-Choose an initial interval containing these sites and the finite
-target set $F$. On a hit, the first site in the interval determines
-the indicator at the start, since no earlier departure changes it.
-It also fixes the remaining time to $F$, bounded over the finitely
-many successful entrance sites. Thus one can sum the joint law for
-entrance into the interval over the selected sites. We give the
-comparison directly at the restart to make the conditioning explicit.
+Suppose an indicator changes only on departure from one of finitely
+many sites. Choose an initial interval containing these sites and
+the finite target set $F$. On a hit, the first site in the interval
+determines the initial value of the indicator, since no earlier
+departure changes it. This site also determines the remaining time
+to $F$. That time is bounded over the finitely many entrance sites
+from which the target is reached. One can therefore sum the joint
+entrance law over the selected sites. We compare selection at the
+start and at the restart by conditioning on the walk.
 
 \begin{proposition}[Arrival times at a finite set]\label{arrival_time_law}
 Let $F$ be a fixed nonempty finite set of positive integers.
@@ -100,8 +105,8 @@ density and that $\ind_E$ is a mark. As $v\to\infty$,
 \end{proposition}
 
 \begin{proof}
-Use \cref{fair_walk_coupling} at cutoff $r$. Before restricting to
-successful couplings we have, for every real $u$,
+Apply \cref{fair_walk_coupling} with cutoff $r$. Without restricting
+to successful couplings, we have for every real $u$
 \[
  \begin{aligned}
  &\bigl|\Pr(\tau\le u,\ x'\in E)-d(E)\Pr(\tau\le u)\bigr|\\
@@ -109,34 +114,41 @@ successful couplings we have, for every real $u$,
           (\Pr_{v_\tau}(E)-d(E))\bigr]\bigr|\le\delta_r ,
  \end{aligned}
 \]
-where $\delta_r=\sup_{r-1<w\le r}|\Pr_w(E)-d(E)|$ tends to zero
-by \cref{landing_law}\textup{(d)}. This comparison uses only the
-conditional distribution of $x'$ and the density of $E$.
+where the error term
+\[
+ \delta_r=\sup_{r-1<w\le r}|\Pr_w(E)-d(E)|
+\]
+tends to zero by \cref{landing_law}\textup{(d)}. The bound uses only
+the conditional law of $x'$ and the density of $E$.
 
-The mark hypothesis permits us to transfer the selection back to
-$x$. Apply the avoidance step of \cref{fair_walk_landing} to
+The mark hypothesis lets us transfer the selection from the restart
+to $x$. Apply the avoidance argument in \cref{fair_walk_landing} to
 \[
  D=F\cup\{y\ge1:\ind_E(Ty)\ne\ind_E(y)\}.
 \]
-This set is fixed and finite. In \eqref{fair_walk_coupling_avoid}
-we can take $\Delta=r/2$, so the discarded probability satisfies
-$p_{v,r}\ll_A r^{-A}+2^{1-r/2}+2^{2-r/4}$ uniformly in $v>r$.
-For large $r$ both paths avoid $D$ up to their agreement at times
-$\tau+d_r$ and $d_r$, where $d_r=\lceil cr^{1/8}\rceil$.
-Thus neither initial segment contains a defect or an early hit.
-By \eqref{fair_walk_coupling_tail},
+The mark hypothesis makes this a fixed finite set. In
+\eqref{fair_walk_coupling_avoid} we take $\Delta=r/2$. The probability
+of the exceptional event then satisfies
+\[
+ p_{v,r}\ll_A r^{-A}+2^{1-r/2}+2^{2-r/4}
+\]
+uniformly in $v>r$. Outside this event, for large $r$, the two paths
+avoid $D$ through the times $\tau+d_r$ and $d_r$, respectively,
+where $d_r=\lceil cr^{1/8}\rceil$. Neither path encounters a defect
+or hits the target before agreement. By \eqref{fair_walk_coupling_tail},
 \[
  \ind_E(x)=\ind_E(x'),\qquad
  t_F(x)=\tau+t_F(x')\quad\text{if }x\in E.
 \]
 
-On the retained event with $x\in E$, the remaining time $t_F(x')$
-is bounded by
+Outside the exceptional event, if $x\in E$ then the remaining time
+$t_F(x')$ is at most
 \[
  m_r=\max\bigl(\{0\}\cup\{t_F(y):y\in E,\ y\le2^r\}\bigr).
 \]
-This maximum is finite because every member of $E$ reaches $F$.
-Using the comparison at $u-m_r$ and $u$ gives
+Every member of $E$ reaches $F$, so the maximum is finite. Applying
+the comparison at $u-m_r$ for the lower bound and at $u$ for the
+upper bound gives
 \[
  \begin{aligned}
  d(E)\Pr(\tau\le u-m_r)-\delta_r-p_{v,r}
@@ -144,41 +156,44 @@ Using the comparison at $u-m_r$ and $u$ gives
  &\le d(E)\Pr(\tau\le u)+\delta_r+p_{v,r}.
  \end{aligned}
 \]
-Set $u=u_v(s)$ and take $v\to\infty$ at fixed $r$. Then
-$m_r/b_v\to0$, so by \cref{fair_walk_passage_time} both passage
-probabilities tend to $\Phi(s)$ uniformly in $s$. Let $r$ tend to
-infinity to remove the other errors. Division by
-$\Pr_v(E)\to d(E)>0$ proves the assertion.
+Set $u=u_v(s)$ and let $v\to\infty$ with $r$ fixed. Since
+$m_r/b_v\to0$, \cref{fair_walk_passage_time} gives convergence of
+both passage probabilities to $\Phi(s)$ uniformly in $s$. The
+remaining error bounds tend to zero as $r$ tends to infinity.
+Dividing by the probability of selection gives the asserted limit,
+since $\Pr_v(E)\to d(E)>0$.
 \end{proof}
 
-Take $F=\{1\}$. Choosing $E=V$ recovers
-\cref{corollary_a1_arrival_time}. Now split $V$ into $P(5)$ and
-$V\setminus P(5)$. The paths in \cref{landing_five_paths} show
-that $P(32)$ lies in the second group. Thus both groups have
-positive density by \cref{predecessor_density_bound,mark_five_mean}.
-Since $V$ is invariant, the two indicators have the same single
-defect, at $5$. By \cref{arrival_time_law} each group separately
-has the standard normal limit.
+For $F=\{1\}$, the choice $E=V$ recovers \cref{corollary_a1_arrival_time}.
+Partition $V$ into $P(5)$ and $V\setminus P(5)$. The paths in
+\cref{landing_five_paths} show that $P(32)$ lies in the second
+group. Both groups therefore have positive density by
+\cref{predecessor_density_bound,mark_five_mean}. Since $V$ is
+invariant, both indicators have a single defect at $5$. By
+\cref{arrival_time_law} the standardized arrival time has the
+standard normal limit in each group.
 
 For $x\in P(5)$ we have $t_1(x)=t_5(x)+4$, since $5$ reaches $1$
-in four steps and $1$ never reaches $5$. The four extra steps
-contribute $4/b_v\to0$ to the standardized time. At a single date
-$H$ the phase changes by a fixed amount,
+in four steps and $1$ never reaches $5$. These four steps contribute
+$4/b_v\to0$ to the standardized time. At a single date $H$ the
+corresponding shift in phase is constant,
 \[
    H-4-\log_2(X/5)=(H-v)+\log_2(15/16)-\theta .
 \]
-By periodicity the factor at phase $z=H-v$ for the group through
-$5$ is $\Omega_5(z+\log_2(15/16))$. By \cref{conditional_five} it differs from $\Omega_1$, although
-the Gaussian limits coincide. Whether every start belongs to $V$ remains open.
+By periodicity, the factor at phase $z=H-v$ for visitors through
+$5$ is $\Omega_5(z+\log_2(15/16))$. By \cref{conditional_five} this
+profile differs from $\Omega_1$ even though the Gaussian limits
+coincide. Whether every start belongs to $V$ remains open.
 
 \begin{example}[Conditioning on a set of density zero]
 \label{arrival_time_zero_density}
-The density hypothesis in \cref{arrival_time_law} matters even for
-a single target. Take $F=\{3\}$ and $E=P(3)$. Its indicator is a
-mark. By \cref{label_facts}\textup{(d)} the members of $E$ are
-exactly $3\cdot2^j$, $j\ge0$, since an odd step cannot produce a
-multiple of three. Thus $d(E)=0$. For $3\cdot2^j\le2^v$ we have
-$t_3(3\cdot2^j)=j\le v-\theta$. Consequently
+The positive density hypothesis in \cref{arrival_time_law} cannot be
+dropped even for a single target. For $F=\{3\}$ take $E=P(3)$,
+whose indicator is a mark. By \cref{label_facts}\textup{(d)} the
+members of $E$ are exactly $3\cdot2^j$, $j\ge0$, since an odd step
+cannot produce a multiple of three. Thus $d(E)=0$. For
+$3\cdot2^j\le2^v$, repeated halving gives $t_3(3\cdot2^j)=j\le v-\theta$.
+Consequently
 \[
   \Pr_v(t_3(x)\le v/\gamma\mid x\in E)=1
        \qquad(v\ge\theta),
@@ -187,19 +202,21 @@ whereas $\Phi(0)=1/2$.
 \end{example}
 
 \begin{remark}[Centering and the deadline]\label{arrival_time_centring}
-The coefficient $2/\ln(4/3)=6.9521\ldots$ describes the center
-in units of $\ln X$. For $0<c<1/\gamma$, nonnegativity gives
+The coefficient $2/\ln(4/3)=6.9521\ldots$ gives the center in units
+of $\ln X$. For $0<c<1/\gamma$, nonnegativity of the arrival time
+gives
 \[
  \frac{\E_v[t_1(x)\mid x\in V]}{v}
     \ge c\,\Pr_v(t_1(x)>cv\mid x\in V).
 \]
-The probability tends to one. Letting $c$ increase to $1/\gamma$ yields
+By the deadline limit, the probability on the right tends to one.
+Letting $c$ increase to $1/\gamma$ yields
 \[
  \liminf_{v\to\infty}\frac{\E_v[t_1(x)\mid x\in V]}{v}
  \ge\frac1\gamma .
 \]
-An asymptotic formula for the mean would require control of the
-total time spent by the exceptional late visitors.
+An asymptotic formula for the mean would also require control of the
+total contribution of the exceptional late visitors.
 
 In standard normal units the deadline $5v$ lies
 \[
@@ -208,15 +225,17 @@ In standard normal units the deadline $5v$ lies
     =0.02161\ldots\sqrt v
 \]
 above the center. The Gaussian upper tail at this argument falls
-below $1\%$ near $v=11{,}600$. The theorem gives no rate for
-the actual fraction.
+below $1\%$ near $v=11{,}600$. The theorem gives no rate at which
+the fraction of visitors missing the deadline tends to zero.
 
-For example, at $v=22$ the Gaussian upper tail is about $46\%$.
-All $2^{22}$ starts in the sample reach $1$, and exactly
-$1{,}470{,}550$ of them, about $35\%$, take more than $110$ steps.
+At $v=22$, for example, the Gaussian upper tail is about $46\%$.
+All $2^{22}$ starts in the sample reach $1$. Exactly $1{,}470{,}550$
+of them, about $35\%$, take more than $110$ steps.
+
 To reproduce the count, set $t_1(1)=0$ and process
-$x=2,\ldots,2^{22}$ in order. Iterate to the first $k$ with
-$y=T^kx<x$ and store $t_1(x)=k+t_1(y)$. All sites before time $k$
-are at least $x>1$, which justifies the recursion.
+$x=2,\ldots,2^{22}$ in order. For each start, find the first $k$
+with $y=T^kx<x$ and store $t_1(x)=k+t_1(y)$. The arrival time from
+the smaller site is already known. All sites before time $k$ are at
+least $x>1$, so the first visit occurs on the remaining path.
 Every search terminates in this finite calculation.
 \end{remark}

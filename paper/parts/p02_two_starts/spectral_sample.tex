@@ -1,27 +1,29 @@
 \section{The Walsh spectral sample}\label{sec:spectral_sample}
 
-Let $f$ indicate a visit to $5$, and take $x$ uniform on the integers
-in $[0,2^n)$, with $n$ even. How much of the variance of $f(x)$
-comes from Walsh terms that use \emph{both} halves of the digits?
-For $n=2$ the indicator is one only at $3$, since $3\to5$ while
-$1$ and $2$ form a cycle and we put $f(0)=0$. Thus in the notation of
-\cref{def_digits_and_walsh},
+Let $f$ indicate whether the orbit visits $5$, and let $x$ be uniform
+on the integers in $[0,2^n)$, with $n$ even. We seek the fraction of
+the variance of $f(x)$ contributed by Walsh terms that use digits
+from \emph{both} halves.
+For $n=2$ the indicator equals one only at $3$. Indeed, $3\to5$,
+whereas $1$ and $2$ form a cycle, and we set $f(0)=0$. Thus, in the
+notation of \cref{def_digits_and_walsh},
 \[
  f(x)=b_0(x)b_1(x)
      =\tfrac14\bigl(1-\chi_{\{0\}}(x)-\chi_{\{1\}}(x)
                               +\chi_{\{0,1\}}(x)\bigr).
 \]
 Each nonconstant term contributes $1/16$ to the variance $3/16$.
-The fraction using both halves is $1/3$.
+The term using both halves thus accounts for $1/3$ of the variance.
 
-For any even $n$, observing just the high half retains exactly the
-terms supported there. Their squared coefficients, omitting the
-constant, sum to the variance of the conditional mean by
-\cref{lem_erasure_monotone}. The same holds for the low half.
-The full variance tends to $d(5)(1-d(5))>0$ by
-\cref{landing_law,mark_five_mean}. Thus
-\cref{thm_erased_digits,lem_psi_properties} give the limiting
-fractions for these two observations as
+For any even $n$, observing only the high half retains exactly the
+Walsh terms supported on that half. By the variance identity in
+\cref{lem_erasure_monotone}, the squared coefficients of the retained
+nonconstant terms sum to the variance of the conditional mean.
+The same holds for the low half. The full variance tends to
+$d(5)(1-d(5))>0$ by \cref{landing_law,mark_five_mean}. When the
+low or the high half is erased,
+\cref{thm_erased_digits,lem_psi_properties} give the respective
+limiting fractions of variance retained
 \[
  \Psi([0,1/2))=\frac2\pi\arcsin\frac1{\sqrt2}=\frac12,
  \qquad
@@ -32,16 +34,16 @@ fraction, from terms using both halves, therefore tends to $1/2$.
 
 \subsection{Which blocks a character uses}
 
-Fix any mark $f$ with $\Vard(f)>0$, and now allow all $n\ge1$.
+Fix a mark $f$ with $\Vard(f)>0$ and allow any $n\ge1$.
 Since $f$ and $f^2$ are marks, \cref{landing_law}\textup{(d)} gives
 \[
              V_n:=\Var f(x)\longrightarrow
                        \Vard(f)=d(f^2)-d(f)^2 .
 \]
-Replacing $2^n$ by zero in the sample of the first $2^n$ positive
-integers affects each mean by $O_f(2^{-n})$. For visits to $1$ the
-positivity hypothesis is equivalent to the existence of a start
-missing $1$ (\cref{rem_erasure_scope}).
+Replacing $2^n$ by zero among the first $2^n$ positive integers
+changes each of the first two moments by $O_f(2^{-n})$. For visits
+to $1$, the positivity hypothesis holds precisely when some start
+never reaches $1$ (\cref{rem_erasure_scope}).
 
 \begin{definition}[The spectral sample and its limit set]
 \label{def_spectral_sample}
@@ -62,25 +64,27 @@ $\gamma=1-\tfrac12\log_2 3$, put
 We use Hausdorff distance on nonempty compact subsets of $[0,1]$.
 \end{definition}
 
-By Parseval the probabilities sum to one. Each family of nonconstant
-Walsh terms is sampled with probability equal to its fraction of
-the variance. We prove $K_n\Rightarrow K$ in
-\cref{theorem_d_mark_at_related_starts}\textup{(5)} by determining
-these fractions for every fixed number of nearly equal blocks. The
-endpoint distribution of $K$ will then give the cost of retaining
-a prescribed fraction of the variance (\cref{spectral_sample_block_cost}).
+By Parseval's identity the probabilities sum to one. The probability
+of drawing a term from a given family of nonconstant Walsh terms
+equals the fraction of variance that family contributes. To prove
+$K_n\Rightarrow K$ in \cref{theorem_d_mark_at_related_starts}\textup{(5)},
+we determine these fractions for every fixed number of nearly equal
+digit blocks, grouping terms by the blocks they use. The distribution
+of the endpoints of $K$ then gives the cost of retaining a prescribed
+fraction of the variance (\cref{spectral_sample_block_cost}).
 For general blocks we use the erasure law for a fixed union of
-intervals. Its proof uses the Subspace Theorem in
+intervals. The proof of that law invokes the Subspace Theorem in
 \cref{lem_sparse_input_words}.
 
 For the projection identity and a Hausdorff limit in percolation,
 see Garban, Pete and Schramm
-\cite[(2.9) and Theorem~10.1]{garban2010}. For coalescing walks
-Tsirelson's preprint \cite[Proposition~1.3 and (1.4)]{tsirelson1999} identifies
-the time coordinates of a spectral sample with the zeros of a simple
-random walk run backwards at double speed from a uniform time.
-Here the reversal $r=1-s$ starts at a fixed endpoint. Each zero
-covers the whole interval from $r$ to $r/\gamma$, cut off at $1$.
+\cite[(2.9) and Theorem~10.1]{garban2010}. For coalescing walks,
+Tsirelson's preprint \cite[Proposition~1.3 and (1.4)]{tsirelson1999}
+identifies the time coordinates of a spectral sample with the zeros
+of a simple random walk run backward at double speed from a uniform
+time. Here the time reversal $r=1-s$ starts at a fixed endpoint.
+Each Brownian zero contributes the interval from $r$ to $r/\gamma$,
+truncated at $1$.
 
 \begin{lemma}[Avoidance probabilities]\label{lem_spectral_avoidance}
 For a fixed finite list of intervals $[a,b)$ with $0\le a<b\le1$,
@@ -91,20 +95,22 @@ open intervals $(a,b)$. With the notation of \cref{def_erased_positions},
    =\frac{\Var(\mathcal P_E f)}{V_n}
    \longrightarrow \Psi(E)=\Pr(K\cap O=\varnothing).
 \]
-Including any of the endpoints in the tests on $K$ leaves this
-probability unchanged.
+Adding any of the interval endpoints to the open union leaves the
+avoidance probability for $K$ unchanged.
 \end{lemma}
 
 \begin{proof}
-The projection $\mathcal P_E f$ conditions on all digits outside
-$E_n$. Given those digits, the two completions $x,x'$ in
-\cref{def_erased_positions} use independent fair bits in $E_n$.
-Their marks have common conditional mean $\mathcal P_E f$, so their
-unconditional covariance is $\Var(\mathcal P_E f)$. Dividing the sum in
-\cref{lem_erasure_monotone} by $V_n$ gives the probability in
+The projection $\mathcal P_E f$ is the conditional mean given the
+digits outside $E_n$. Given those digits, the two completions $x,x'$
+in \cref{def_erased_positions} use independent fair bits in $E_n$.
+Their marks are therefore conditionally independent with common
+conditional mean $\mathcal P_E f$, so their unconditional covariance
+is $\Var(\mathcal P_E f)$. Dividing the sum in
+\cref{lem_erasure_monotone} by $V_n$ gives the probability that the
+spectral sample avoids the erased positions, by
 \cref{def_spectral_sample}. The limit follows from
 \cref{thm_erased_digits}\textup{(1)} and $\Vard(f)>0$.
-The empty list gives one throughout.
+For the empty list every quantity in the display equals one.
 
 For a continuous path from zero, $K$ contains $1$ and is compact,
 being the projection of a closed subset of the compact square.
@@ -112,43 +118,47 @@ The interval from a zero at $s$ meets $(a,b)$ precisely when
 \[
               1-s<b,\qquad (1-s)/\gamma>a .
 \]
-Thus the union tests $1-s$ in the active intervals $(\gamma a,b)$
-of \cref{def_erased_positions}. Merging touching or overlapping
-intervals of $E$ preserves this union by \cref{lem_psi_properties}.
+Thus the zero contributes a point to the open union exactly when
+$1-s$ lies in one of the active intervals $(\gamma a,b)$ of
+\cref{def_erased_positions}. Merging touching or overlapping intervals
+of $E$ preserves the union of the active intervals by
+\cref{lem_psi_properties}.
 
-These tests show that $K$ is measurable on the space of continuous
-paths from zero with the uniform norm. A zero in an open time
-interval is detected by a zero minimum of $|W|$ on some closed
-subinterval with rational endpoints. Relative neighborhoods of $1$
-are always hit, and $0\in K$ exactly when $W_1=0$. It follows that
-$\operatorname{dist}(t,K)$ is measurable for each rational $t$.
-For any fixed nonempty compact set $C$, the Hausdorff distance to
-$C$ is the supremum of
+These intersection events show that $K$ is measurable on the space
+of continuous paths from zero with the uniform norm. A path has a
+zero in an open time interval exactly when the minimum of $|W|$
+on some closed subinterval with rational endpoints is zero.
+Every relative neighborhood of $1$ meets the set, and $0\in K$
+exactly when $W_1=0$. Hence $\operatorname{dist}(t,K)$ is measurable
+for every rational $t$. For a fixed nonempty compact set $C$, the
+Hausdorff distance to $C$ is the supremum of
 $|\operatorname{dist}(t,K)-\operatorname{dist}(t,C)|$ over rational
-$t\in[0,1]$. This suffices since the space of sets is compact and
-hence separable, as shown after \cref{lem_probability_compactness}.
+$t\in[0,1]$. Measurability of these distances suffices because the
+space of nonempty compact sets is compact and hence separable, as
+shown after \cref{lem_probability_compactness}.
 
-Almost surely $W_1\ne0$, and by immediate recurrence at zero
-(\cref{lem_reflection_zeros}) an interval of positive length in
-$K$ ends at $1$. At a fixed $a>0$, to hit $a$ while missing
-$(a,b)$ would require a contributing interval ending at $a$,
-hence $W_{1-\gamma a}=0$. At $b<1$ the corresponding event
-requires $W_{1-b}=0$. Both times are positive and deterministic,
-so these events have probability zero.
+Almost surely $W_1\ne0$, and immediate recurrence at zero
+(\cref{lem_reflection_zeros}) ensures that an interval of positive
+length in $K$ ends at $1$. For fixed $a>0$, the set can contain $a$
+and miss $(a,b)$ only if a contributing interval ends at $a$, which
+requires $W_{1-\gamma a}=0$. At $b<1$ a contributing interval would
+have to start there, requiring $W_{1-b}=0$. Both times are positive
+and deterministic, so both events have probability zero.
 \end{proof}
 
-An interior point $a$ itself can be covered with positive probability.
-Indeed $a\in K$ exactly when $W$ has a zero in $[1-a,1-\gamma a]$.
+Each fixed interior point $a$ has positive probability of being
+covered. Indeed, $a\in K$ exactly when $W$ has a zero in
+$[1-a,1-\gamma a]$.
 By \cref{lem_reflection_zeros}\textup{(ii)},
 \[
           \Pr(a\in K)=1-\frac2\pi\arcsin
                  \sqrt{\frac{1-a}{1-\gamma a}}\qquad(0<a<1).
 \]
-This is the limiting fraction of variance lost on erasing
-$[a,a+\epsilon)$,
-first letting $n\to\infty$ and then $\epsilon\downarrow0$, by
-\cref{lem_psi_properties}. This argument gives no such formula
-for erasing the single digit at $\lfloor an\rfloor$.
+This probability is the limiting fraction of variance lost when we
+erase $[a,a+\epsilon)$ and let $n\to\infty$ first and then
+$\epsilon\downarrow0$, by \cref{lem_psi_properties}. The argument
+gives no such formula for erasing the single digit at
+$\lfloor an\rfloor$.
 
 For an integer $m\ge1$, divide the bits into $m$ blocks. Block
 $I_{n,j}$ corresponds to the open cell $I_j$, where $1\le j\le m$ and
@@ -158,8 +168,13 @@ $I_{n,j}$ corresponds to the open cell $I_j$, where $1\le j\le m$ and
  I_j=\bigl((j-1)/m,j/m\bigr).
 \]
 The \emph{pattern} of a set of positions $D$ is
-$\mathcal B_{n,m}(D)=\{j:D\cap I_{n,j}\ne\varnothing\}$.
-Write $\mathcal B_m=\{j:K\cap I_j\ne\varnothing\}$.
+\[
+ \mathcal B_{n,m}(D)=\{j:D\cap I_{n,j}\ne\varnothing\}.
+\]
+The corresponding pattern for the limit set is
+\[
+ \mathcal B_m=\{j:K\cap I_j\ne\varnothing\}.
+\]
 For each $\mathcal B\subseteq\{1,\ldots,m\}$ we have
 \begin{equation}\label{spectral_sample_weights}
  \begin{aligned}
@@ -176,41 +191,42 @@ For each $\mathcal B\subseteq\{1,\ldots,m\}$ we have
 
 \begin{proof}[Proof of convergence in
   \cref{theorem_d_mark_at_related_starts}\textup{(5)}]
-For a random pattern $B$, inclusion and exclusion give
+For a random pattern $B$, the inclusion-exclusion principle gives
 \[
  \Pr(B=\mathcal B)=
  \sum_{C\subseteq\mathcal B}(-1)^{|C|}
        \Pr\bigl(B\cap(\mathcal B^c\cup C)=\varnothing\bigr).
 \]
-Indeed we must miss all blocks outside $\mathcal B$ and hit each
-block inside. Each avoidance probability for $B=\mathcal B_{n,m}(A)$
-converges to that for $B=\mathcal B_m$ by \cref{lem_spectral_avoidance},
-with precisely the two floors in $I_{n,j}$. This proves
+Indeed, the pattern must miss all blocks outside $\mathcal B$ and
+hit every block inside. For $B=\mathcal B_{n,m}(A)$ each avoidance
+probability converges to its counterpart for $B=\mathcal B_m$ by
+\cref{lem_spectral_avoidance}, since the erasure rule uses the same
+two floors as the definition of $I_{n,j}$. This proves
 \eqref{spectral_sample_weights}.
 
-Replace a pattern $B$ by the set of midpoints $(j-1/2)/m$ for
-$j\in B$. For $B=\mathcal B_{n,m}(A)$ this set is within
-$1/(2m)+1/n$ of $K_n$ in Hausdorff distance. Indeed each position
-$i\in I_{n,j}$ satisfies
+Represent a pattern $B$ by the set of cell midpoints $(j-1/2)/m$
+for $j\in B$. For $B=\mathcal B_{n,m}(A)$ the midpoint set lies
+within Hausdorff distance $1/(2m)+1/n$ of $K_n$. Indeed, each
+position $i\in I_{n,j}$ satisfies
 \[
               (j-1)/m-1/n<i/n<j/m,
 \]
-and every selected midpoint has a witness $i\in A$ in its block.
+and the block of each selected midpoint contains a position $i\in A$.
 For $B=\mathcal B_m$ the bound is $1/(2m)$ almost surely. Every
-point in $K$ belongs to a nondegenerate interval in $K$, since
-$0\notin K$ and even $1$ lies in such an interval by immediate
-recurrence. Thus each point on a grid boundary belongs to the
-closure of a hit cell.
+point of $K$ lies in a nondegenerate interval in $K$, since
+$0\notin K$ and immediate recurrence gives such an interval ending
+at $1$. Thus even a point of the set on a grid boundary lies in the
+closure of an occupied cell.
 
 Let $\omega$ be the modulus of continuity of a continuous test
-$F$ on the compact space of nonempty compact subsets of $[0,1]$.
-By \eqref{spectral_sample_weights} the expectations on the
-midpoint sets converge at fixed $m$. Using $n\ge2m$ eventually,
-we obtain
+function $F$ on the compact space of nonempty compact subsets of
+$[0,1]$. By \eqref{spectral_sample_weights}, the expectations of the
+test function on the midpoint sets converge for fixed $m$. Since
+$n\ge2m$ eventually, the two distance bounds give
 \[
  \limsup_{n\to\infty}|\E F(K_n)-\E F(K)|\le 2\omega(1/m).
 \]
-Let $m\to\infty$ to conclude.
+As $m\to\infty$, the right side tends to zero.
 \end{proof}
 
 The component count in \cref{theorem_d_mark_at_related_starts}\textup{(5)}
@@ -224,27 +240,28 @@ by \cref{thm_erased_digits}\textup{(2)} with $E=[0,1)$.
 
 \subsection{Brownian excursions and the endpoints}
 
-Write $L_t$ for the last zero of $W$ by time $t>0$. Reversing time
-makes $\min K=1-L_1$. In particular L\'evy's last-zero law
-(\cref{lem_reflection_zeros}\textup{(ii)}) gives
+Write $L_t$ for the last zero of $W$ by time $t>0$. Under time
+reversal the last zero gives the leftmost endpoint, so
+$\min K=1-L_1$. L\'evy's last-zero law
+(\cref{lem_reflection_zeros}\textup{(ii)}) therefore gives
 \[
  \Pr\bigl(K\subseteq[1-u,1]\bigr)=\Pr(L_1\le u)
         =\frac2\pi\arcsin\sqrt u\qquad(0\le u\le1).
 \]
-The limit law of $\min K_n$ follows directly without the Subspace
-Theorem. Indeed $\min K_n\ge1-j/n$ means that $A$ uses only the
-$j$ leading positions. By
-\cref{lem_erasure_monotone,thm_arcsine_leading_digits},
-uniformly for integers $0\le j\le n$,
+The leading digits give the limit law of $\min K_n$ without the
+Subspace Theorem. Indeed, $\min K_n\ge1-j/n$ means that $A$ uses
+only the $j$ leading positions. By
+\cref{lem_erasure_monotone,thm_arcsine_leading_digits}, uniformly
+for integers $0\le j\le n$,
 \[
  \Pr(\min K_n\ge1-j/n)=\frac{\mathcal V_n(j)}{V_n}
                  =\frac2\pi\arcsin\sqrt{j/n}+o(1).
 \]
 Taking $j=\lfloor un\rfloor$ gives $\min K_n\Rightarrow 1-L_1$.
-At $u=1/2$, avoiding $(0,1/2)$ is the event that $K$ lies in
-$[1/2,1]$, since $0\notin K$ almost surely. Thus we recover the
-limiting fraction carried by the high half alone. The law $\alpha$
-of $\min K$ has density
+At $u=1/2$, avoiding $(0,1/2)$ means that $K$ lies in $[1/2,1]$,
+since $0\notin K$ almost surely. This recovers the limiting fraction
+of variance carried by the high half alone. The law $\alpha$ of
+$\min K$ has density
 \[
                   a_0(t)=\frac{1}{\pi\sqrt{t(1-t)}}\qquad(0<t<1).
 \]
@@ -255,13 +272,13 @@ contributes the interval
  [\max(0,v-\ell),v],\qquad
  v=-\ln(1-s),\qquad \ell=\ln(1/\gamma).
 \]
-Two consecutive transformed zeros leave a gap precisely if their
-distance exceeds $\ell$. The geometric count of components and
-the product law for successive gaps follow from the regenerative
-description of these zeros by Gnedin and Pitman
-\cite[\S8.3]{gnedin2005}. We derive both directly from the last-zero
-law, keeping the endpoints in the original bit positions where
-the cells $I_j$ have equal lengths.
+Consecutive transformed zeros leave a gap exactly when their
+distance exceeds $\ell$. The geometric law for the number of
+components and the product law for successive gaps follow from
+the regenerative description of these zeros by Gnedin and Pitman
+\cite[\S8.3]{gnedin2005}. We derive both laws directly from the
+last-zero law in the original coordinates, where the cells $I_j$
+have equal lengths.
 
 A \emph{completed excursion} is an interval $(g,g')$ with
 $0<g<g'<1$ whose endpoints are zeros and whose interior contains
@@ -279,10 +296,16 @@ excursions has density
 \begin{proof}
 For $0<a<b<s<t<1$, at most one completed excursion can start in
 $(a,b]$ and end in $(s,t]$, since it must straddle $s$.
-It occurs precisely if $L_s\in(a,b]$ and a zero occurs in $(s,t]$.
-Also $\{L_t\in(a,b]\}\subseteq\{L_s\in(a,b]\}$. By L\'evy's
-arcsine law in \cref{lem_reflection_zeros}\textup{(ii)}, $L_t$ has density
-$1/(\pi\sqrt{u(t-u)})$ on $(0,t)$. Thus the expected count is
+Such an excursion exists exactly when $L_s\in(a,b]$ and there is
+a zero in $(s,t]$. Among the paths satisfying the first condition,
+we must exclude those with no further zero by the later time.
+These form the smaller event in the inclusion
+\[
+ \{L_t\in(a,b]\}\subseteq\{L_s\in(a,b]\}.
+\]
+By L\'evy's arcsine law in \cref{lem_reflection_zeros}\textup{(ii)},
+$L_t$ has density $1/(\pi\sqrt{u(t-u)})$ on $(0,t)$. The expected
+count is therefore
 \begin{align*}
  \Pr(L_s\in(a,b])-\Pr(L_t\in(a,b])
  &=\int_a^b\frac{1}{\pi\sqrt u}
@@ -294,20 +317,21 @@ cover the open triangle and generate its Borel sets. They are closed
 under nonempty intersections and have finite mass for both measures.
 \end{proof}
 
-Let $M$ count the components of $K$. Put
+Let $M$ be the number of components of $K$ and set
 \[
  p_\gamma=\sqrt{1-\gamma},\qquad q_\gamma=1-p_\gamma,
  \qquad d_k=2k-1\quad(k\ge1).
 \]
-On $M=k$ list the components from right to left as
+On the event $M=k$, we list the components from right to left as
 $[r_{2j-1},r_{2j-2}]$ for $1\le j\le k$, with $r_0=1$. For
-instance, at $k=2$ the components are $[r_1,1]$ and $[r_3,r_2]$,
-with gap $(r_2,r_1)$. Write
+$k=2$, for example, the components are $[r_1,1]$ and $[r_3,r_2]$,
+separated by the gap $(r_2,r_1)$. Write
 \[
  \nu_k(D)=\Pr\bigl(M=k,\ (r_1,\ldots,r_{d_k})\in D\bigr)
 \]
-for the law of the $d_k$ free endpoints restricted to this event,
-without normalizing. Define two measures on $(0,1)$ by
+for the joint law of the $d_k$ free endpoints, restricted to the
+specified component count without normalization. Define two measures
+on $(0,1)$ by
 \[
  H(dt)=\Pr(M=1,\ \min K\in dt),\qquad
  \beta(dz)=b(z)\,dz=\frac{\gamma\,dz}{2(1-\gamma z)^{3/2}}.
@@ -317,8 +341,8 @@ of the left endpoint of a gap to its right endpoint.
 
 \begin{proposition}[Joint law of the endpoints]
 \label{spectral_sample_endpoints}
-Almost surely $K$ has finitely many components, with
-$\Pr(M=k)=p_\gamma q_\gamma^{k-1}$ for $k\ge1$.
+Almost surely $K$ has finitely many components. Their number has
+the geometric law $\Pr(M=k)=p_\gamma q_\gamma^{k-1}$ for $k\ge1$.
 The measure $H$ has a positive density $h$ on $(0,1)$, determined
 by \eqref{spectral_sample_recursion} below. For each $k\ge1$,
 $\nu_k$ is the image of
@@ -343,9 +367,10 @@ and zero mass outside it. The volume of the region is
 \end{proposition}
 
 \begin{proof}
-The excursion intensity counts all gaps. To find the law of the
-first gap in Brownian time, we restart the motion at the end of
-its excursion and subtract the contribution of later gaps.
+We use the excursion intensity to count all gaps. To find the law
+of the first gap in Brownian time, we restart the motion at the end
+of the corresponding excursion and subtract the contribution of
+later gaps.
 
 \emph{From excursions to gaps.}
 The left endpoints $1-s$ contributed by the zeros form a compact
@@ -354,22 +379,25 @@ left endpoints $1-g'$ and $1-g$ there is a gap in $K$ exactly when
 \begin{equation}\label{spectral_sample_gap}
  1-g'<\gamma(1-g).
 \end{equation}
-Indeed the right endpoint $\min(1,r/\gamma)$ is nondecreasing
+Indeed, the right endpoint $\min(1,r/\gamma)$ is nondecreasing
 in the left endpoint $r$. Thus the gap is $((1-g')/\gamma,1-g)$,
-and equality in the comparison leaves no gap. Conversely, take
-any point of $[\min K,1]\setminus K$ and the nearest left endpoint
-on either side. This pair gives precisely such a gap. The
-corresponding $(g,g')$ is a completed excursion almost surely,
-since $W_1\ne0$ and there are positive zeros arbitrarily near zero.
+and equality in the comparison leaves no gap. Conversely, for any
+point of $[\min K,1]\setminus K$, the nearest left endpoints on
+the two sides determine a gap of this form containing the point.
+The corresponding $(g,g')$ is almost surely a completed excursion,
+since $W_1\ne0$ and zeros occur at positive times arbitrarily
+close to zero.
 
 Write the gap as $(yz,y)$, where
 \[
  y=1-g,\qquad z=\frac{1-g'}{\gamma(1-g)} .
 \]
-The pairs in \eqref{spectral_sample_gap} range over $0<y,z<1$.
-Here $g'-g=y(1-\gamma z)$ and the absolute Jacobian from $(y,z)$
-to $(g,g')$ is $\gamma y$. By \cref{lem_excursion_intensity} the
-expected counting measure $\eta$ of gap pairs $(y,z)$ is therefore
+In these coordinates the region defined by \eqref{spectral_sample_gap}
+is the square $0<y,z<1$. Here $g'-g=y(1-\gamma z)$ is the excursion
+length, and the absolute value of the Jacobian determinant from
+$(y,z)$ to $(g,g')$ is $\gamma y$. Hence
+\cref{lem_excursion_intensity} gives the expected counting measure
+$\eta$ of gap pairs $(y,z)$ as
 \begin{equation}\label{spectral_sample_intensity}
  \eta(dy,dz)=a_0(y)b(z)\,dy\,dz,\qquad \eta=\alpha\otimes\beta.
 \end{equation}
@@ -377,74 +405,80 @@ The mass of $\beta$ is
 \[
  \int_0^1 b(z)\,dz=(1-\gamma)^{-1/2}-1=q_\gamma/p_\gamma .
 \]
-This is the expected number of gaps since $\alpha$ has mass one.
-Thus there are almost surely finitely many gaps, numbering $M-1$.
+Since $\alpha$ has mass one, this is also the expected number of
+gaps. Hence the number of gaps is almost surely finite and equals
+$M-1$.
 
 \emph{Restart at the first gap.}
-Let $\tau$ be the first end $g'$ of a completed excursion satisfying
-\eqref{spectral_sample_gap}, with $\tau=\infty$ if there is none.
-For $t<1$ every such excursion completed by $t$ has length greater
-than $(1-\gamma)(1-t)$, so there are only finitely many to consider.
-At each rational in $(0,t)$ with nonzero value, find the preceding
-zero and check whether the next zero has occurred by $t$, including
-$t$. Testing \eqref{spectral_sample_gap} on the two zeros detects
-all such excursions. At $t=1$ take the union over earlier rational
-times. Thus $\tau$ is a stopping time and on $\tau<1$ the first
-gap pair is known at $\tau$. This gap is the rightmost in bit
-positions.
+Let $\tau$ be the earliest time $g'$ at which a completed excursion
+satisfying \eqref{spectral_sample_gap} ends, with $\tau=\infty$ if
+there is none. For $t<1$, each such excursion completed by $t$ has
+length greater than $(1-\gamma)(1-t)$, so only finitely many can
+occur. Every such excursion contains a rational time in $(0,t)$ at
+which the path is nonzero. At each such time we can identify the
+preceding zero and check whether the next zero occurs before $t$
+or at $t$ itself.
+Testing \eqref{spectral_sample_gap} on these two zeros detects all
+qualifying excursions. At $t=1$ we take the union over earlier
+rational times. Thus $\tau$ is a stopping time, and on $\tau<1$ the
+first gap pair is known at $\tau$. In bit positions this gap is the
+rightmost one.
 
 Let $F$ be the law of the first pair $(y,z)$ restricted to $\tau<1$,
 and $G$ its image under $(y,z)\mapsto\gamma yz=1-\tau$.
-For finite measures write $\star$ for the image of their product
-under multiplication. When the second measure is on pairs, multiply
-only the first coordinate, mapping $(t,y,z)$ to $(ty,z)$.
-We claim that
+For finite measures, write $\star$ for the image of their product
+under multiplication. When the second measure is on pairs, the
+multiplication affects only its first coordinate, mapping $(t,y,z)$
+to $(ty,z)$. The gap intensity and the law of the minimum satisfy
 \begin{equation}\label{spectral_sample_restart}
  \eta=F+G\star\eta,\qquad \alpha=H+G\star\alpha .
 \end{equation}
 
-Apply the strong Markov property at $\tau\wedge1$ and Brownian
+We apply the strong Markov property at $\tau\wedge1$ and Brownian
 scaling as in the proof of \cref{lem_reflection_zeros}. On
-$\tau<1$, put $c=1-\tau=\gamma yz$. Conditionally on the past
-through $\tau$, the process
+$\tau<1$, the remaining time is $c=1-\tau=\gamma yz$. Conditional
+on the past through $\tau$, the process
 \[
               \left(\frac{W_{\tau+cs}-W_\tau}{\sqrt c}\right)_{0\le s\le1}
 \]
-is a fresh standard Brownian motion. If $K^*$ is the set it
-generates, then
+is a standard Brownian motion. If $K^*$ is the set generated by
+this process, then
 \[
                K=[y,1]\ \cup\ [c,c/\gamma]\ \cup\ cK^* .
 \]
-Indeed, the zeros through $g$ cover $[y,1]$ without a gap. For
-the remaining zeros all left endpoints scale by $c$. The zero
-at $\tau$ covers $[c,c/\gamma]$, restoring everything cut off at
-the top of $cK^*$. It ends at $c/\gamma=yz<y$. Thus the extension
-leaves the minimum and interior gaps of $cK^*$ unchanged. Relative
-to $K^*$ the minimum and the first coordinate of each gap pair
-are multiplied by $c$, while the ratios stay fixed. Taking expected
-gap counts and the law of the minimum gives
-\eqref{spectral_sample_restart}.
+Indeed, the zeros through $g$ cover $[y,1]$ without a gap. For the
+remaining zeros the left endpoints scale by $c$. The zero at $\tau$
+contributes $[c,c/\gamma]$, restoring the portions of the intervals
+truncated at the upper endpoint of $cK^*$. This interval ends at
+$c/\gamma=yz<y$, so the extension leaves the minimum and interior
+gaps of $cK^*$ unchanged. Passing from $K^*$ to the scaled set
+multiplies the minimum and the first coordinate of each gap pair by
+$c$ and preserves the ratios. Taking expected gap counts and the law
+of the minimum gives \eqref{spectral_sample_restart}.
 
-Subtract the contribution of these subsequent gaps in
-\eqref{spectral_sample_intensity}. We get
+Subtracting the contribution of later gaps from the intensity in
+\eqref{spectral_sample_intensity} gives
 \[
  F=(\alpha-G\star\alpha)\otimes\beta=H\otimes\beta .
 \]
-The events of a first gap and of no gap partition the sample space.
-The masses of $F$ and $H$ therefore add to one, and their ratio
-is $q_\gamma/p_\gamma$. Thus $F$ has mass $q_\gamma$ and $H$
-has mass $p_\gamma$.
+The masses of $F$ and $H$ sum to one because they correspond to
+the complementary events of at least one gap and no gap. By the
+factorization, their ratio is $q_\gamma/p_\gamma$. Thus $F$ has
+mass $q_\gamma$ and $H$ has mass $p_\gamma$.
 
 \emph{Density on the event of one component.}
-Since $H\le\alpha$, it has a density $h$. Substituting
-$F=H\otimes\beta$ into the second identity of
+The restricted law satisfies $H\le\alpha$ and therefore has a
+density $h$.
+Substituting $F=H\otimes\beta$ into the second identity of
 \eqref{spectral_sample_restart} gives
-$\alpha=H+H\star\sigma$, where $\sigma$ is the image of
-$\alpha\otimes\beta$ under $(y,z)\mapsto\gamma yz$.
-Indeed $G\star\alpha$ is the image of
+\[
+ \alpha=H+H\star\sigma,
+\]
+where $\sigma$ is the image of $\alpha\otimes\beta$ under
+$(y,z)\mapsto\gamma yz$. Indeed, $G\star\alpha$ is the image of
 $H(dy)\,\beta(dz)\,\alpha(dt)$ under $(y,z,t)\mapsto y(\gamma zt)$.
-Writing $v=\gamma z$, we obtain for the density of $\sigma$ at
-$0<r<\gamma$
+With the substitution $v=\gamma z$, the density of $\sigma$ at
+$0<r<\gamma$ is
 \[
  \begin{aligned}
  \int_r^\gamma\frac{a_0(r/v)}{2v(1-v)^{3/2}}\,dv
@@ -457,55 +491,62 @@ The last integral is evaluated by differentiating
 $\sqrt{(v-r)/(1-v)}$ with respect to $v$. The density vanishes
 outside $(0,\gamma)$.
 Set $J(v)=\sqrt{\gamma-v}/(1-v)$ for $0<v<\gamma$ and $J(v)=0$
-for $v\ge\gamma$. In $H\star\sigma$ we integrate the density of
-$\sigma$ at $r/t$ against $h(t)\,dt/t$. Taking densities in
-$\alpha=H+H\star\sigma$ and multiplying by $\sqrt r$ yields
+for $v\ge\gamma$. To compute the density of $H\star\sigma$, we
+integrate the density of $\sigma$ at $r/t$ against $h(t)\,dt/t$.
+Taking densities in $\alpha=H+H\star\sigma$ and multiplying by
+$\sqrt r$ gives
 \begin{equation}\label{spectral_sample_recursion}
  \sqrt r\,h(r)=\frac{1}{\pi\sqrt{1-r}}-
  \frac{1}{\pi p_\gamma}\int_0^1
       \frac{h(t)}{\sqrt t}\,J(r/t)\,dt\qquad(0<r<1).
 \end{equation}
-Only $t>r/\gamma$ enters the integral. Thus $h=a_0$ on
-$[\gamma,1)$ and the equation determines $h$ successively on
-$[\gamma^2,\gamma)$, $[\gamma^3,\gamma^2)$ and so on. Initially
-the identity holds almost everywhere. On $r\ge\epsilon>0$ the
-integrand is dominated by a constant times $h(t)$, since $t$
-is bounded away from zero on its support. Hence the right side
-defines a continuous version of $\sqrt r\,h(r)$ on $(0,1)$.
+Only values $t>r/\gamma$ contribute to the integral. Thus $h=a_0$
+on $[\gamma,1)$, and the equation determines $h$ successively on
+$[\gamma^2,\gamma)$, $[\gamma^3,\gamma^2)$ and so on.
+
+The identity so far holds almost everywhere. For $r\ge\epsilon>0$,
+the integrand is bounded by a constant times $h(t)$ because $t$
+is bounded away from zero wherever the integrand is nonzero.
+By dominated convergence the right side defines a continuous version
+of $\sqrt r\,h(r)$ on $(0,1)$.
 Since $2\gamma<1$, the derivative of $J$ on $(0,\gamma)$ has the
-sign of $2\gamma-1-v<0$. The integral is nonincreasing, so the
-right side of \eqref{spectral_sample_recursion} is strictly
-increasing. It is nonnegative almost everywhere and therefore
+sign of $2\gamma-1-v<0$. Hence the integral is nonincreasing, so
+the right side of \eqref{spectral_sample_recursion} is strictly
+increasing. Since it is nonnegative almost everywhere, it is
 positive throughout $(0,1)$.
 
 \emph{All endpoints.}
-If there is no gap, $r_1$ is the minimum and has measure $H$ on
-this event. Otherwise the first gap has endpoints $y_1z_1$ and
-$y_1$, with pair measure $F$. The scale for the next copy is
-$\gamma y_1z_1$. Iterating the restart gives
+If there is no gap, $r_1$ is the minimum and its law restricted to
+this event is $H$. Otherwise the first gap has endpoints $y_1z_1$
+and $y_1$, with pair measure $F$. The next copy of the set is
+scaled by $\gamma y_1z_1$. Iterating the restart gives
 \eqref{spectral_sample_coordinates} with $k-1$ factors $F$ and
 a final factor $H$. The product has mass $p_\gamma q_\gamma^{k-1}$.
-Thus given $M=k$, the $y_j$ and $z_j$ are all independent, with
-respective laws $H/p_\gamma$ and $p_\gamma\beta/q_\gamma$.
+Conditional on $M=k$, the $y_j$ and $z_j$ are therefore independent
+with respective laws $H/p_\gamma$ and $p_\gamma\beta/q_\gamma$.
 
-To invert the map start with $y_1=r_1$, then divide $r_{2j}$ by
-$r_{2j-1}$ and $r_{2j+1}$ by $\gamma r_{2j}$ to get $z_j$ and
-$y_{j+1}$. The inequalities defining $D_k$ put all these ratios in
-$(0,1)$. This gives a triangular bijection from the open unit cube
-in $d_k$ dimensions onto $D_k$, with diagonal derivatives $1$
-followed by the pairs $r_{2j-1},\gamma r_{2j}$.
-Thus the density of $\nu_k$ on $D_k$ is
+To invert the map we first set $y_1=r_1$. Dividing $r_{2j}$ by
+$r_{2j-1}$ and $r_{2j+1}$ by $\gamma r_{2j}$ then gives $z_j$ and
+$y_{j+1}$, respectively. The inequalities defining $D_k$ put all
+these ratios in $(0,1)$. The original map is thus a bijection from
+the open unit cube in $d_k$ dimensions onto $D_k$. Its Jacobian
+matrix is triangular, with diagonal entries $1$ followed by the
+pairs $r_{2j-1},\gamma r_{2j}$. Hence the density of $\nu_k$ on
+$D_k$ is
 \[
  f_k(r)=\frac{\displaystyle\prod_{j=1}^k h(y_j)
                         \prod_{j=1}^{k-1} b(z_j)}
                 {\displaystyle\prod_{j=1}^{k-1}
                          \gamma r_{2j-1}r_{2j}}>0,
 \]
-with respect to $d_k$-dimensional Lebesgue measure. Finally
-$r_i=\gamma^{\lfloor(i-1)/2\rfloor}t_i$ reduces $D_k$ to the simplex
-$1>t_1>\cdots>t_{d_k}>0$. Its volume is $1/d_k!$ and the scale
-factor is $\gamma^{\sum_{i=1}^{d_k}\lfloor(i-1)/2\rfloor}
-=\gamma^{(k-1)^2}$.
+with respect to $d_k$-dimensional Lebesgue measure. To compute the
+volume, we use $r_i=\gamma^{\lfloor(i-1)/2\rfloor}t_i$ to reduce
+$D_k$ to the simplex $1>t_1>\cdots>t_{d_k}>0$. The simplex
+has volume $1/d_k!$, and the volume scale factor is
+\[
+ \gamma^{\sum_{i=1}^{d_k}\lfloor(i-1)/2\rfloor}
+ =\gamma^{(k-1)^2}.\qedhere
+\]
 \end{proof}
 
 The component law in \cref{spectral_sample_endpoints} completes
@@ -514,11 +555,12 @@ In particular $\E M=1/p_\gamma$.
 
 \subsection{The cost of retaining variance}
 
-Group the nonconstant Walsh terms by their patterns. Sums from
+We group the nonconstant Walsh terms by their patterns. Sums from
 distinct groups are orthogonal, so the fraction of variance retained
 by keeping whole groups is the sum of their weights in
-\eqref{spectral_sample_weights}. A single group may contain many
-terms and use many blocks. We count groups.
+\eqref{spectral_sample_weights}. We measure cost by the number of
+groups retained, even when a group contains many terms and uses
+many blocks.
 
 For example, consider the $m$ patterns $\{j,j+1,\ldots,m\}$.
 On $M=1$ the set $K$ is $[r_1,1]$, so its pattern is among these
@@ -526,8 +568,10 @@ for every $m$. Their total limiting weight is therefore at least
 $p_\gamma$. A set with several components also gives such a pattern
 if none of its gaps contains an entire cell.
 
-For the limiting weights $w_m$, let $B_m(L)$ be the greatest mass
-of at most $L$ distinct patterns, for integers $L\ge0$. Put
+For the limiting weights $w_m$, let $B_m(L)$ be the greatest total
+weight of at most $L$ distinct patterns, for each integer $L\ge0$.
+The minimum number of patterns needed to retain a prescribed fraction
+of the variance is
 \[
  N_m(a)=\min\{L:B_m(L)\ge a\}\qquad(0<a\le1).
 \]
@@ -541,7 +585,8 @@ matrix and its rank
  \right)_{\mathcal U,\mathcal U'},\qquad
  R_m=\operatorname{rank}G_m.
 \]
-The limit is entrywise. In terms of the endpoint measures define
+The limit is entrywise. For the endpoint measures we define the
+supremum of the mass under a volume constraint by
 \[
  T_k(u)=\sup\{\nu_k(D):D\subseteq D_k\text{ measurable},\
                                       |D|\le u\}\qquad(u\ge0),
@@ -550,16 +595,20 @@ where $|D|$ is Lebesgue measure in dimension $d_k=2k-1$.
 
 \begin{theorem}[Cost of retaining variance]
 \label{spectral_sample_block_cost}
-For every mark $f$ with $\Vard(f)>0$, take $n\to\infty$ at fixed
-$m$ as above. The following limits hold as $m\to\infty$.
+For every mark $f$ with $\Vard(f)>0$, we first let $n\to\infty$
+with $m$ fixed. The asymptotic statements below concern the limit
+$m\to\infty$.
 \begin{enumerate}
 \item[\textup{(i)}] For fixed $k\ge1$ and integer budgets
 $L_m\ge0$ with $L_m/m^{d_k}\to u\in(0,\infty)$,
 \begin{equation}\label{spectral_sample_optimal}
  B_m(L_m)\longrightarrow 1-q_\gamma^{k-1}+T_k(u).
 \end{equation}
-For fixed $0<a<1$, choose $k$ by
-$1-q_\gamma^{k-1}<a\le1-q_\gamma^k$. Then
+For fixed $0<a<1$, choose $k$ so that
+\[
+ 1-q_\gamma^{k-1}<a\le1-q_\gamma^k.
+\]
+For this choice the cost satisfies
 \[
  N_m(a)\sim u_a m^{2k-1},\qquad
  T_k(u_a)=a-(1-q_\gamma^{k-1}),
@@ -579,18 +628,19 @@ and
 
 The threshold $1-q_\gamma^k$ is the probability that $K$ has at most
 $k$ components. With $k$ components there are $2k-1$ free endpoints
-since the rightmost endpoint is $1$. This accounts for the power
-of $m$ in \textup{(i)}. The first three thresholds are
+because the rightmost endpoint is $1$. Their number determines the
+exponent of $m$ in \textup{(i)}. The first three thresholds are
 $0.890214\ldots$, $0.987947\ldots$ and $0.998676\ldots$.
-Thus for the indicator of visits to $5$, retaining $85\%$ of
-the variance takes order $m$ groups. At $90\%$ the order is $m^3$,
-and at $99\%$ it is $m^5$.
+Thus for the indicator of visits to $5$, the number of groups
+needed to retain $85\%$ of the variance is of order $m$. At
+$90\%$ the number is of order $m^3$, and at $99\%$ it is of
+order $m^5$.
 
 \begin{proof}[Proof of \cref{spectral_sample_block_cost}\textup{(i)}]
-For $k$ components, rounding all free endpoints to grid cells
-places the endpoint vector in a box of volume $m^{-d_k}$. We
-first optimize the choice of boxes, then compare boxes and patterns
-when the grid is fine enough to distinguish the gaps.
+For $k$ components, recording the grid cell of each free endpoint
+locates the endpoint vector in a box of volume $m^{-d_k}$. We first
+maximize the mass of a given number of boxes, then compare boxes
+with patterns when the grid is fine enough to distinguish the gaps.
 
 \emph{Mass in endpoint boxes.}
 Extend the density $f_k$ of \cref{spectral_sample_endpoints} by
@@ -600,89 +650,105 @@ level $t_0$ such that
 \[
  |\{f_k>t_0\}|\le u\le|\{f_k\ge t_0\}|.
 \]
-Such a level exists by taking the infimum of $t$ for which
-$|\{f_k>t\}|\le u$. Take $\{f_k>t_0\}$ and enough of $\{f_k=t_0\}$
-to reach volume $u$, using that Lebesgue measure has no atoms.
-The resulting set meets each $\{f_k>t\}$ in the largest possible
-volume $\min(u,|\{f_k>t\}|)$. Integration in $t$ gives
+One such level is the infimum of the values $t$ for which
+$|\{f_k>t\}|\le u$. Since Lebesgue measure has no atoms, we can
+enlarge $\{f_k>t_0\}$ by just enough of $\{f_k=t_0\}$ to reach
+volume $u$. The resulting set meets each $\{f_k>t\}$ in the largest
+possible volume $\min(u,|\{f_k>t\}|)$. Integrating in $t$ gives
 \[
  T_k(u)=\int_0^\infty \min(u,|\{f_k>t\}|)\,dt
 \]
-also for $u=0$ and $u\ge|D_k|$. This function is continuous by
-dominated convergence. Since $|\{f_k>t\}|\to|D_k|$ as $t\downarrow0$,
-$T_k$ is strictly increasing up to $|D_k|$ and thereafter equals
-$p_\gamma q_\gamma^{k-1}$.
+with the same formula valid for $u=0$ and $u\ge|D_k|$.
+Dominated convergence gives continuity. Since $|\{f_k>t\}|\to|D_k|$
+as $t\downarrow0$, the function $T_k$ is strictly increasing up to
+$|D_k|$ and thereafter equals $p_\gamma q_\gamma^{k-1}$.
 
 Partition the cube into boxes of side $1/m$ and replace $f_k$ by
-its average on each box. The averages converge in $L^1$ to $f_k$
-by approximation by continuous functions. Indeed averaging contracts
-the $L^1$ norm and convergence is uniform for continuous functions.
-For the averaged density, the supremum with volume at most
-$L_m/m^{d_k}$ is attained by the $L_m$ boxes of largest mass,
-or by all boxes if fewer are available. Their masses are unchanged
-by averaging. For every volume bound the difference of the two
-suprema is at most the $L^1$ distance between the densities. Since
-$T_k(L_m/m^{d_k})\to T_k(u)$, the greatest $\nu_k$-mass of at
-most $L_m$ boxes tends to $T_k(u)$.
+its average on each box. The averages converge in $L^1$ to $f_k$.
+To see this, approximate the density by continuous functions.
+Averaging contracts the $L^1$ norm, and the averages of a continuous
+function converge uniformly.
+
+For the averaged density, the supremum over sets of volume at most
+$L_m/m^{d_k}$ is attained by the $L_m$ boxes of largest mass, or by
+all boxes if fewer are available. Averaging preserves the mass of
+each box. For any volume bound the suprema for the original and
+averaged densities differ by at most the $L^1$ distance between
+them. Since $T_k(L_m/m^{d_k})\to T_k(u)$, the greatest $\nu_k$-mass
+of at most $L_m$ boxes tends to $T_k(u)$.
 
 \emph{From boxes to patterns.}
 Almost surely no free endpoint lies on a grid boundary for any $m$,
-by absolute continuity for each count. On $M=j$, the box of the
-endpoint vector determines the pattern of occupied cells. Indeed
-each component occupies all cells from that of its left endpoint
-to that of its right endpoint, with $1$ assigned to cell $m$.
-Conversely, if every gap contains an entire empty cell, the first
-and last cells of each maximal run of occupied cells locate the
-two endpoints of one component. This recovers the box even when
-both endpoints are in one cell. Almost surely there are finitely
-many gaps, each of positive length. Each gap of length greater
-than $2/m$ contains an entire cell, so the condition holds
-eventually almost surely.
+by absolute continuity of the endpoint measures for each component
+count. On $M=j$, the box containing the endpoint vector determines
+the pattern of occupied cells. Each component occupies every cell
+from the one containing its left endpoint to the one containing
+its right endpoint, with $1$ assigned to cell $m$.
 
-For an upper bound on $B_m(L_m)$, include the entire mass of $M<k$
-and discard the event of a gap without an empty cell, of probability
-$o(1)$. At each fixed $j\ge k$ the selected patterns then use at
-most $L_m$ boxes on $M=j$. At $j=k$ these carry at most $T_k(u)+o(1)$.
-For $j>k$ their total volume is at most $L_m m^{-d_j}\to0$.
-Absolute continuity of $\nu_j$ gives mass $o(1)$ for each such $j$.
-Truncating at $j=J>k$ leaves a tail of mass $q_\gamma^J$. Taking
-$m\to\infty$ before $J\to\infty$ removes all counts above $k$.
+Conversely, suppose every gap contains an entire empty cell. Then
+the first and last cells of each maximal run of occupied cells
+locate the two endpoints of one component. This recovers the box
+even when both endpoints lie in the same cell. Almost surely there
+are finitely many gaps, each of positive length. A gap of length
+greater than $2/m$ contains an entire cell, so almost surely the
+condition holds for all sufficiently fine grids.
 
-For a lower bound, take all patterns from $M<k$. These cost at most
-$\sum_{j<k}m^{d_j}=o(m^{d_k})$ groups. With the remaining budget
-take the patterns from the best boxes at $M=k$. The remaining
-budget divided by $m^{d_k}$ still tends to $u$, and coincident
-patterns only reduce the number of groups needed. Since
-$\Pr(M<k)=1-q_\gamma^{k-1}$, this proves \eqref{spectral_sample_optimal}.
+For an upper bound on $B_m(L_m)$, we include the entire mass of
+$M<k$ and allow an error of $o(1)$ for the event that some gap
+contains no empty cell. Outside that event, for each fixed $j\ge k$
+the selected patterns correspond to at most $L_m$ boxes on $M=j$.
+For $j=k$ these boxes carry mass at most $T_k(u)+o(1)$. For $j>k$
+their total volume is at most $L_m m^{-d_j}\to0$. Absolute continuity
+of $\nu_j$ gives mass $o(1)$ for each such $j$. Truncating the sum
+at $j=J>k$ leaves a tail of mass $q_\gamma^J$. Letting $m\to\infty$
+and then $J\to\infty$ shows that the total contribution from counts
+above $k$ tends to zero.
+
+For a lower bound, we take all patterns from $M<k$. The number of
+groups required is bounded by
+\[
+ \sum_{j<k}m^{d_j}=o(m^{d_k}).
+\]
+We spend the remaining budget on patterns from the boxes of largest
+mass for $M=k$. This budget divided by $m^{d_k}$ still tends to $u$,
+and coincident patterns only reduce the number of groups needed.
+Since $\Pr(M<k)=1-q_\gamma^{k-1}$, this proves
+\eqref{spectral_sample_optimal}.
 
 \emph{Inversion at a prescribed fraction.}
-Continuity and strict increase up to $|D_k|$ give the asserted
-unique $u_a$. For each $0<\epsilon<u_a$, the budget
-$\lfloor(u_a-\epsilon)m^{d_k}\rfloor$ eventually gives mass less
+Continuity and strict increase up to $|D_k|$ give existence and
+uniqueness of $u_a$. For each $0<\epsilon<u_a$, the budget
+$\lfloor(u_a-\epsilon)m^{d_k}\rfloor$ eventually yields mass less
 than $a$ by \eqref{spectral_sample_optimal}. Letting $\epsilon$
-decrease to zero gives $\liminf_m N_m(a)/m^{d_k}\ge u_a$.
-If $u_a<|D_k|$, budgets $\lceil(u_a+\epsilon)m^{d_k}\rceil$
+decrease to zero gives
+\[
+ \liminf_m N_m(a)/m^{d_k}\ge u_a.
+\]
+If $u_a<|D_k|$, budgets of $\lceil(u_a+\epsilon)m^{d_k}\rceil$
 give the matching upper bound.
 
 At $a=1-q_\gamma^k$ the limiting mass is constant for
 $u\ge |D_k|$. Convergence to $a$ alone would allow the selected
-mass to fall short of $a$ at every $m$. Take all patterns from
-boxes meeting $D_j$ for $1\le j\le k$. They cover $M\le k$ up
-to a null set, so their mass is at least $a$ for every $m$.
+mass to fall short of $a$ at every $m$. We therefore take all
+patterns from boxes meeting $D_j$ for $1\le j\le k$. They cover
+$M\le k$ up to a null set, so their mass is at least $a$ for
+every $m$.
+
 The boundary of $D_j$ lies in finitely many hyperplanes. Each
-meets $O_j(m^{d_j-1})$ boxes, since fixing the cells of $d_j-1$
-suitable coordinates confines the last coordinate to an interval
-of length $O_j(1/m)$. Counting interior boxes by volume
-gives at most $|D_k|m^{d_k}+O_k(m^{d_k-1})$ patterns in total.
-This proves the upper bound at equality.
+hyperplane meets $O_j(m^{d_j-1})$ boxes, since fixing the cells of
+$d_j-1$ suitable coordinates confines the last coordinate to an
+interval of length $O_j(1/m)$. Adding the boundary boxes to the
+interior boxes counted by volume gives at most
+$|D_k|m^{d_k}+O_k(m^{d_k-1})$ patterns in total. This proves the
+upper bound at the threshold.
 \end{proof}
 
 \subsection{The rank at full variance}
 
 \begin{proof}[Proof of \cref{spectral_sample_block_cost}\textup{(ii)}]
-We express the rank as a count of patterns of positive weight.
-The endpoint restrictions then give a spacing condition on
-successive runs of missing cells.
+The rank equals the number of patterns of positive weight. To count
+these patterns we use the spacing condition that the endpoint
+restrictions impose on successive runs of missing cells.
 
 \emph{Conditional means.}
 Conditional expectation retains exactly the Walsh characters supported
@@ -695,9 +761,10 @@ of $w_{n,m}(\mathcal B)$ over $\mathcal B\subseteq\mathcal U\cap
  Z_{\mathcal U,\mathcal B}=\ind_{\{\mathcal B\subseteq\mathcal U\}}.
 \]
 Both indices range over all subsets, including the empty pattern
-with weight zero. Ordering both by increasing cardinality makes $Z$
-triangular with unit diagonal. Hence $R_m$ counts the positive weights,
-which gives $R_m=N_m(1)$.
+of weight zero. Using the same order of increasing cardinality for
+rows and columns makes $Z$ triangular with unit diagonal and hence
+invertible. Thus $R_m$ counts the patterns of positive weight, so
+$R_m=N_m(1)$.
 
 \emph{Which patterns occur.}
 A pattern has positive mass exactly when it includes $m$ and
@@ -706,58 +773,71 @@ satisfies
 \begin{equation}\label{spectral_sample_runs}
  l-1<\gamma r .
 \end{equation}
-Indeed $K$ meets cell $m$ almost surely. A lower occupied run can
-contain several components. Take the leftmost one meeting that
-run, with endpoints $u,v$. It cannot cross an empty cell. By
-\cref{spectral_sample_endpoints}, almost surely
+Indeed, $K$ meets cell $m$ almost surely. A lower occupied run can
+contain several components. Let $u,v$ be the endpoints of the
+leftmost component meeting the run. This component cannot cross
+an empty cell. By \cref{spectral_sample_endpoints}, almost surely
 \[
                 (l-1)/m\le u<\gamma v\le\gamma r/m ,
 \]
-giving \eqref{spectral_sample_runs}. Conversely, place one component in
-each occupied run, taking its endpoints just above $(l-1)/m$ and
-just below $r/m$, with the top right endpoint fixed at $1$.
-The strict inequalities allow an open set of choices in $D_j$ for
-$j$ runs. The density of $\nu_j$ is positive there.
+giving \eqref{spectral_sample_runs}. Conversely, we can place one
+component in each occupied run by choosing its endpoints just above
+$(l-1)/m$ and just below $r/m$, with the rightmost endpoint fixed
+at $1$. The strict inequalities allow an open set of choices in
+$D_j$ for a pattern with $j$ runs. The density of $\nu_j$ is
+positive there.
 
-Equivalently, cell $m$ is occupied and successive maximal missing
-runs $[a,b],[a',b']$ satisfy $b<\gamma(a'-1)$. The intervening
-occupied run is $[b+1,a'-1]$, and a run starting at cell $1$
-satisfies \eqref{spectral_sample_runs} automatically.
+Equivalently, cell $m$ is occupied and successive maximal runs of
+missing cells $[a,b],[a',b']$ satisfy
+\[
+ b<\gamma(a'-1).
+\]
+Indeed, the intervening occupied run is $[b+1,a'-1]$, and a run
+starting at cell $1$ satisfies \eqref{spectral_sample_runs}
+automatically.
 
 For example, two missing runs first become possible at $m=7$.
-Indeed $1\le b<\gamma(a'-1)\le\gamma(m-2)$, while
-$4\gamma<1<5\gamma$ by $3^2>2^3$ and $3^5<2^8$.
-At $m=7$ the pattern missing just cells $1$ and $6$ works,
-since the intervening occupied run is $[2,5]$.
+Indeed, the spacing condition implies
+\[
+ 1\le b<\gamma(a'-1)\le\gamma(m-2).
+\]
+We have $4\gamma<1<5\gamma$ by $3^2>2^3$ and $3^5<2^8$.
+At $m=7$ the pattern missing just cells $1$ and $6$ satisfies the
+condition since the intervening occupied run is $[2,5]$.
 
 \emph{Counting the patterns.}
-Recall that $\ell=\ln(1/\gamma)$. With $h\ge1$ missing runs,
-the $i$th right endpoint from the left is at most $m\gamma^{h-i}$,
-by working backwards from the last run. In particular
-$h\le1+\ln m/\ell$. Both ends of each run obey the same upper
-bound, so the number of patterns with $h$ missing runs is at most
+Recall that $\ell=\ln(1/\gamma)$. For $h\ge1$ missing runs, the
+right endpoint of the $i$th run from the left is at most
+$m\gamma^{h-i}$ by repeated application of the spacing inequality
+from right to left. In particular $h\le1+\ln m/\ell$. Both
+endpoints of each run satisfy the same upper bound, so the number
+of patterns with $h$ missing runs is at most
 \[
  \prod_{i=1}^h(m\gamma^{h-i})^2
      =\exp\{2h\ln m-\ell h(h-1)\}.
 \]
-This holds for $h=0$ as well. The maximum of the exponent over
+The bound also holds for $h=0$. The maximum of the exponent over
 real $h$ is $(\ln m+\ell/2)^2/\ell$. Summing over the $O(\ln m)$
-possible counts gives $\ln R_m\le(\ln m)^2/\ell+O(\ln m)$.
+possible numbers of missing runs gives
+\[
+ \ln R_m\le(\ln m)^2/\ell+O(\ln m).
+\]
 
-For a lower bound take $b>1/\gamma$ and $1<a<\gamma b$.
-Choose the two integer ends of one missing run in each interval
-$[b^j,ab^j]$, from a sufficiently large fixed $j_0$ through the
-last $j$ with $ab^j<m$. Leave all other cells occupied. Since
-$(\gamma b-a)b^j>\gamma$ for $j\ge j_0$, successive runs satisfy
-the required strict inequality even with the subtraction of one.
-There are $\gg_a b^{2j}$ choices for each run. Summing their
-logarithms up to $j=(\ln m)/\ln b+O_{a,b}(1)$ gives
+For the lower bound, fix $b>1/\gamma$ and $1<a<\gamma b$.
+We choose the two integer endpoints of one missing run in each
+interval $[b^j,ab^j]$, starting at a sufficiently large fixed $j_0$
+and ending at the last $j$ with $ab^j<m$. All other cells are
+occupied. Since $(\gamma b-a)b^j>\gamma$ for $j\ge j_0$, successive
+runs satisfy the strict spacing inequality even after subtracting
+one from the next left endpoint. There are $\gg_a b^{2j}$ choices
+for each run. Summing the logarithms of these counts up to
+$j=(\ln m)/\ln b+O_{a,b}(1)$ gives
 \[
  \liminf_{m\to\infty}\frac{\ln R_m}{(\ln m)^2}\ge\frac1{\ln b}.
 \]
 Letting $b$ decrease to $1/\gamma$ proves the result.
 \end{proof}
 
-The rank here is taken after passage to the limit in the number of
-bits. The argument needs only fixed unions of erased intervals and
-gives no uniform estimate when $m$ grows with $n$.
+We take the rank after letting the number of bits tend to infinity.
+The argument uses only fixed unions of erased intervals and gives
+no uniform estimate when $m$ grows with $n$.

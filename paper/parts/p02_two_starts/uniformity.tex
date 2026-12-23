@@ -6,14 +6,18 @@ $u$ supported on the integers in $[1,N]$, summing first in $k$ gives
  \sum_{x,h,k\in\Z}u(x)u(x+h)u(x+k)u(x+h+k)
     =\sum_{h\in\Z}\left(\sum_{x\in\Z}u(x)u(x+h)\right)^2 .
 \]
-Thus cancellation on these squares controls the mean square of the
-correlation at a shift. We prove cancellation on cubes of every fixed
-dimension for a mark with its natural mean subtracted. We use
+Thus cancellation on squares controls the mean square correlation
+over shifts. For a mark centered at its natural mean, we prove
+cancellation on cubes of every fixed dimension. The proof uses
 convergence to the natural mean in \cref{tracks_label_densities}
 and the arcsine law for the variance of block means in
-\cref{theorem_d_mark_at_related_starts}\textup{(1)}. Continuity of
-the arcsine profile limits how much variance any one binary digit
-can add when the digits are read from the high end.
+\cref{theorem_d_mark_at_related_starts}\textup{(1)}. As we read
+the binary digits from most to least significant, continuity of
+the arcsine profile bounds the contribution of each digit to the
+variance.
+
+For a function of the site at time $k$, we first give a quantitative
+estimate for cube averages on the $2$-adic integers.
 
 We use the uniformity norms of Gowers \cite{gowers2001}. For a bounded
 measurable real function
@@ -23,10 +27,10 @@ $u$ of compact support on an additive group $G$ and $s\ge2$, put
   \int_{G^{s+1}}\prod_{\omega\in\{0,1\}^s}
                u(x+\omega\cdot h)\,dx\,dh .
 \]
-Use counting measure on $\Z$, Lebesgue measure on $\R$ and probability
-Haar measure on the circle and finite groups. Write
-$\Delta_tu(x)=u(x)u(x+t)$ and iterate these operators for a vector
-of increments, with the empty vector acting as the identity. As in
+We use counting measure on $\Z$, Lebesgue measure on $\R$ and
+probability Haar measure on the circle and finite groups. Write
+$\Delta_tu(x)=u(x)u(x+t)$. For a vector of increments we iterate
+this operator, with the empty vector acting as the identity. As in
 the square above, integrating out the last increment gives
 \begin{equation}\label{cube_last_step}
  \|u\|_{U^s(G)}^{2^s}=
@@ -35,19 +39,22 @@ the square above, integrating out the last increment gives
 
 \subsection{Dyadic cells and frequency bands}
 
-Let $M=2^n$, $n\ge1$. Take $G$ to be $\R/\Z$ or its subgroup
-$M^{-1}\Z/\Z$, represented in $[0,1)$. On either group let $A$ be
-constant on each dyadic cell of length $1/M$. Write $\mathcal P_i$
-for averaging on the cells of length $2^{-i}$, as in
-\cref{tracks_rows_and_cells}. Put
+Let $M=2^n$, $n\ge1$, and let $G$ be either $\R/\Z$ or its subgroup
+$M^{-1}\Z/\Z$, with representatives in $[0,1)$. On either group
+let $A$ be constant on each dyadic cell of length $1/M$. Write
+$\mathcal P_i$ for the averaging operator on cells of length $2^{-i}$,
+as in \cref{tracks_rows_and_cells}. Put
 \[
  D_0=\mathcal P_0 A,\qquad
  D_i=\mathcal P_i A-\mathcal P_{i-1} A\quad(1\le i\le n).
 \]
-Let $E_i=\|D_i\|_2^2$ and $B_n=\sum_{i=0}^n E_i^2$.
-The two groups give the same $E_i$ for the same list of cell values.
+Let $E_i=\|D_i\|_2^2$ and define
+\[
+ B_n=\sum_{i=0}^n E_i^2.
+\]
+For a given list of cell values, the $E_i$ are the same on both groups.
 Let $Q_j$ project onto the Fourier frequencies $2^j\le |k|<2^{j+1}$,
-including also $k=0$ for $j=0$. On the grid take representatives
+including $k=0$ for $j=0$. On the grid we use representatives
 $-M/2\le k<M/2$, so the last band is $j=n-1$.
 
 \begin{lemma}[Restriction to an interval]\label{cube_cells}
@@ -62,37 +69,41 @@ We show that
 \[
  \|Q_j(\ind_J D_i)\|_2\ll 2^{-|i-j|/2}\sqrt{E_i} .
 \]
-For $i=j$ use contraction. When $i<j$ translate by $t=2^{-j-2}$,
-taking $t=1/M$ in the last band of the grid. Then
-$|\mathrm e(kt)-1|$ is bounded below on the band. Since
+For $i=j$ the estimate follows by contraction. When $i<j$, translate
+by $t=2^{-j-2}$, taking $t=1/M$ in the last band of the grid. Then
+$|\mathrm e(kt)-1|$ is bounded away from zero on the band. Since
 $t\le2^{-i}$, the squared second norm of the translation difference
-of $D_i$ is $t$ times the sum of squared jumps at successive cell
-boundaries, including the boundary at zero. This is at most
-$4t2^i E_i$. For the product $\ind_J D_i$, the difference falling
-on $\ind_J$ is supported on a set of measure at most $2t$ and its
-term has modulus at most $\|D_i\|_\infty\le 2^{i/2}\sqrt{E_i}$.
-Parseval gives the bound.
+of $D_i$ equals $t$ times the sum of the squared jumps at successive
+cell boundaries, including the boundary at zero. This norm squared
+is at most $4t2^i E_i$. In the translation difference of the product
+$\ind_J D_i$, the term in which the difference acts on $\ind_J$
+has support of measure at most $2t$ and modulus at most
+$\|D_i\|_\infty\le 2^{i/2}\sqrt{E_i}$. Parseval gives the bound.
 
 When $i>j$, at most two cells of length $2^{1-i}$ are cut by the
-endpoints of $J$. The part on these cells has first norm
+endpoints of $J$. The restriction to the cut cells has first norm
 $O(2^{-i/2}\sqrt{E_i})$, which bounds each Fourier coefficient.
-There are $O(2^j)$ frequencies in the band, so these two cells
+Since the band contains $O(2^j)$ frequencies, the cut cells
 contribute $O(2^{(j-i)/2}\sqrt{E_i})$ to the second norm of the
-projection. On each whole cell $D_i$ has mean zero. Thus against
-a test $\psi$ in the band with
-$\|\psi\|_2=1$ we can subtract $\mathcal P_{i-1}\psi$ there.
-Jensen's inequality on each cell gives
+projection. On each whole cell $D_i$ has mean zero. When we test
+against a function $\psi$ in the band with $\|\psi\|_2=1$, we may
+therefore subtract $\mathcal P_{i-1}\psi$ from the test function
+on each whole cell. Jensen's inequality on each cell gives
 \[
  \|\psi-\mathcal P_{i-1}\psi\|_2^2
  \le 2^{i-1}\int_{|t|\le 2^{1-i}}
           \|\psi(\cdot+t)-\psi\|_2^2\,dt
  \ll 2^{2(j-i)} .
 \]
-Here $t$ ranges over real displacements, or grid displacements with
-mass $1/M$ each. Parseval bounds the integrand by $O(2^{2j}t^2)$.
-This proves the estimate by duality. Now sum over $i$ in
-$A=\sum_iD_i$ and use the triangle inequality in $\ell^4$ over the
-offsets $j-i$, since $\sum_{r\in\Z}2^{-|r|/2}<\infty$.
+Here $t$ ranges over real displacements or over grid displacements
+of mass $1/M$ each. Parseval bounds the integrand by $O(2^{2j}t^2)$.
+Duality now gives the estimate for a single projection. Summing
+over $i$ in $A=\sum_iD_i$, we apply the triangle inequality in
+$\ell^4$ to the contributions from the offsets $j-i$. The bound
+follows since
+\[
+ \sum_{r\in\Z}2^{-|r|/2}<\infty.\qedhere
+\]
 \end{proof}
 
 \begin{lemma}[Four comparable frequencies]\label{cube_four_frequencies}
@@ -103,41 +114,44 @@ On either group, for $|u|\le1$ and $s\ge2$,
 \end{lemma}
 
 \begin{proof}
-We add one frequency band at a time. The equations imposed by the
-cube force at least four vertices to have frequencies near the
-largest one. Two applications of independence, each for a pair of
-vertices, then give the fourth power.
+We add one frequency band at a time. The frequency equations for
+the cube force at least four vertices to have frequencies comparable
+in modulus to the largest one. Pairwise independence of the vertices
+then gives the fourth power by Cauchy--Schwarz.
 
 Let $S_j$ have multiplier
 \[
  2(1-|k|/2^{j+1})_+-(1-|k|/2^j)_+ .
 \]
-This equals one for $|k|\le2^j$ and vanishes for $|k|\ge2^{j+1}$.
-On the grid use this formula only for $j\le n-2$ and set $S_{n-1}$
-equal to the identity. In every case $S_ju$ is real and
-$\|S_ju\|_\infty\le3$.
-Indeed the triangular multipliers act by convolution with the
-nonnegative Fej\'er kernels
-$m^{-1}|\sum_{r=0}^{m-1}\mathrm e(rx)|^2$ of mass one.
-On the grid $m\le M/2$ in these convolutions, so the frequencies
-$|k|<m$ in each kernel are distinct modulo $M$.
+The multiplier equals one for $|k|\le2^j$ and vanishes for
+$|k|\ge2^{j+1}$. On the grid we use this formula only for $j\le n-2$
+and take $S_{n-1}$ to be the identity. In every case $S_ju$ is real
+and $\|S_ju\|_\infty\le3$. Indeed, the triangular multipliers act by
+convolution with the nonnegative Fej\'er kernels
+\[
+ m^{-1}|\sum_{r=0}^{m-1}\mathrm e(rx)|^2
+\]
+of mass one. On the grid $m\le M/2$ in these convolutions, so the
+frequencies $|k|<m$ in each kernel are distinct modulo $M$.
 
-Put $C=s+3$ and $c_j=\|S_ju\|_{U^s(G)}^{2^s}$. For $j\ge C$ pass
-from $c_{j-1}$ to $c_j$ by changing one vertex at a time. At the
-changed vertex the factor is $(S_j-S_{j-1})u$, whose multiplier
-vanishes for $|k|\le2^{j-1}$. Split each other factor into
-$S_{j-C}u$ and a remainder. Call the changed factor and all chosen
+Put $C=s+3$ and $c_j=\|S_ju\|_{U^s(G)}^{2^s}$. For $j\ge C$ we
+pass from $c_{j-1}$ to $c_j$ by changing one vertex at a time.
+In each difference the factor at the changed vertex is
+$(S_j-S_{j-1})u$, whose multiplier vanishes for $|k|\le2^{j-1}$.
+Split each other factor into $S_{j-C}u$ and a remainder. In each
+term of the expansion we call the changed factor and the chosen
 remainders the upper factors.
 
-Suppose there are at most three upper factors. Reflect coordinates
-to put the changed vertex at $0$, replacing the corresponding
-increments by their negatives and adding the old increments to $x$.
-This preserves measure. Choose a set $R$ of at most two coordinates
+Suppose a term has at most three upper factors. Reflect coordinates
+to move the changed vertex to $0$, negating the corresponding
+increments and adding their original values to $x$. This change
+preserves measure. Choose a set $R$ of at most two coordinates
 meeting the support $\{i:\omega_i=1\}$ of every other upper vertex
-exactly once. For two such vertices use a common coordinate if possible,
-and otherwise one from each. For one vertex use any coordinate in
-its support, and for none take $R=\varnothing$. In a nonvanishing
-Fourier term, integration in $x$ and then in the increments requires
+exactly once. For two such vertices choose a common coordinate if
+possible, and otherwise one from each support. For a single vertex
+choose any coordinate in its support. If there are no other upper
+vertices, take $R=\varnothing$. For a Fourier term to survive
+integration in $x$ and then in the increments, we must have
 \[
  \sum_\omega k_\omega=0,\qquad
  \sum_\omega\omega_i k_\omega=0\quad(1\le i\le s).
@@ -146,29 +160,406 @@ Subtracting the equations indexed by $R$ from the first gives
 \[
  \sum_\omega\left(1-\sum_{i\in R}\omega_i\right)k_\omega=0 .
 \]
-The coefficient at zero is one, those at the other upper vertices
-vanish and all coefficients have modulus at most one. But
-$|k_0|>2^{j-1}$, while the lower frequencies together have total
-modulus at most $2^s 2^{j-C+1}<2^{j-1}$. On the grid $|k_0|\le M/2$,
-so the sum is nonzero and has modulus less than $M$. Thus it
-cannot vanish modulo $M$ either.
+The coefficient at vertex zero is one and those at the other upper
+vertices vanish. All coefficients have modulus at most one. Since
+$|k_0|>2^{j-1}$ and the sum of the moduli of the lower frequencies
+is at most $2^s 2^{j-C+1}<2^{j-1}$, the weighted sum cannot vanish.
+On the grid $|k_0|\le M/2$, so the weighted sum also has modulus
+less than $M$ and cannot vanish modulo $M$.
 
 In each surviving term retain four upper factors and bound the rest
-by their supremum norms. Pair the four and apply Cauchy--Schwarz.
-Any two distinct vertices have product Haar law, by varying $x$ and
-one increment on which the vertices differ. This bounds the integral
-by a constant times the product of four second norms. Each of the
-four multipliers is bounded and supported on bands $j-C$ through $j$.
-Summing the $O_s(1)$ terms at level $j$ gives
+by their supremum norms. Group the four factors into two pairs and
+apply Cauchy--Schwarz. Varying $x$ and one increment on which two
+vertices differ gives their joint law as product Haar measure.
+Thus the integral is bounded by a constant times the product of
+the four second norms. Each of the four multipliers is bounded and
+supported on bands $j-C$ through $j$. Summing the $O_s(1)$ terms
+at level $j$ gives
 \[
  |c_j-c_{j-1}|\ll_s\left(\sum_{r=j-C}^j\|Q_ru\|_2\right)^4
        \ll_s\sum_{r=j-C}^j\|Q_ru\|_2^4 .
 \]
-For the initial cube of $S_{C-1}u$, stopping earlier on a smaller
-grid, use any four vertices and the bands from zero up to that
-level. Summing gives the claim since each band occurs at most $C+1$
-times. On the circle the cube integrals converge to that of $u$
-since $S_ju\to u$ in second norm and the factors are uniformly bounded.
+For the initial cube of $S_{C-1}u$ we use any four vertices and
+all bands up to the cutoff. On a smaller grid we stop at the last
+available band. Each band occurs at most $C+1$ times in the sum.
+On the circle the cube integrals converge to the cube integral of
+$u$ since $S_ju\to u$ in second norm and the factors are uniformly
+bounded.
+\end{proof}
+
+\subsection{Observing the orbit at a prescribed time}
+
+For a bounded function $g$ of the terminal site, consider $g(T^k x)$
+on $\Z_2$. Each parity branch sends its conditional Haar measure
+to Haar measure, so composition with any iterate preserves the mean.
+We estimate the decay of cube correlations after centering. The
+function $g$ may vary with $k$ and may depend on arbitrarily many
+bits.
+
+We use probability Haar measure. For complex functions we conjugate
+the factor at each vertex of odd weight $|\omega|=\sum_i\omega_i$
+in the definition of $U^s$. Write $\mathcal C$ for conjugation.
+For $s\ge2$ set
+\[
+              \eta_s=\frac{1}{\max(8,2^s)}.
+\]
+
+\begin{theorem}[Cubes at a given date]\label{cube_given_date}
+For $k\ge1$, $s\ge2$ and measurable $g:\Z_2\to\C$ with $|g|\le1$
+and $\int g=0$,
+\[
+                  \|g\circ T^k\|_{U^s(\Z_2)}
+                        \ll_s k^{-\eta_s}.
+\]
+For $s=2,3$ the supremum over these $g$ is of order $k^{-1/8}$.
+\end{theorem}
+
+At orders two and three the lower bound appears in
+\cite[Theorems~2 and~3]{rstation386}, which also gives a logarithmic
+upper bound at order three. The polynomial upper bound at order
+three and decay at higher orders address the first two questions
+of \cite[\S7]{rstation386}. We prove both the upper and the lower
+bounds. For the upper bound, shifting the start by one controls
+the largest frequencies. Multiplying the start by three sends
+lower nonzero frequencies into higher bands. In each comparison
+\cref{eng_pair_lemma} bounds the probability of unequal endpoints.
+
+\begin{lemma}[A cube estimate on the grid]\label{cube_band_power}
+On the grid of order $M=2^n$, for $s\ge2$ and complex $|u|\le1$,
+\[
+       \|u\|_{U^s}^{\max(4,2^{s-1})}
+                         \ll_s\sum_{j=0}^{n-1}\|Q_j u\|_2^4 .
+\]
+\end{lemma}
+
+\begin{proof}
+For any collection of functions $F_\omega$, the absolute value of
+the cube average with the indicated conjugations is at most
+\[
+ \prod_\omega\|F_\omega\|_{U^s}.
+\]
+Indeed, with the other increments fixed, $x,x+h_i$ are independent.
+Cauchy--Schwarz in the other increments bounds the squared modulus
+of the average by the product of two cube averages, each obtained
+by copying one face across coordinate $i$. Repeating the argument
+in the remaining directions proves the inequality. Expanding the
+cube average of a sum then gives the triangle inequality. By
+translation invariance, convolution increases the norm by at most
+a factor equal to the first norm of the kernel.
+
+In the telescoping expansion of \cref{cube_four_frequencies} the
+frequency equations still hold if we reverse the sign of each
+frequency at a conjugated vertex. For $s=2$ the proof applies
+unchanged. For $s\ge3$ select four upper vertices in any surviving
+term. At each vertex the function $F_\omega$ before conjugation is
+a smooth cutoff of $u$ or a difference of two cutoffs. Hence
+\[
+        \|F_\omega\|_\infty\ll1,\qquad
+        \|F_\omega\|_{U^s}\ll\|u\|_{U^s}.
+\]
+At each selected vertex the second norm is
+\[
+ O_s(\sum_{i=j-C}^j\|Q_i u\|_2).
+\]
+
+Three coordinates suffice to distinguish the four vertices.
+At each step choose a coordinate that separates two vertices
+still in the same class. Each split increases the number of classes,
+so at most three steps are needed. If necessary, add unused
+coordinates to bring the total to three and put these coordinates
+first. Write $\omega=(v,w)$, $v\in\{0,1\}^3$. Fix the remaining
+increments $h'$ and put
+\[
+       G_v(x)=\prod_w\mathcal C^{|w|}
+                              F_{v,w}(x+w\cdot h').
+\]
+For fixed $h'$ the three-dimensional cube average is bounded in
+modulus by $\prod_v\|G_v\|_{U^3}$. In each of the four groups
+containing a selected vertex we use $\|G_v\|_{U^3}\le\|G_v\|_2$,
+bounding all but the selected factor by their supremum norms.
+To see the inequality, partition the three-cube into two sets,
+one consisting of $000$ and its three neighbors and the other of
+$111$ and its three neighbors. Within either set the four arguments
+are independent uniform points, since the center and its differences
+determine all four variables bijectively. Cauchy--Schwarz applied
+to the two sets gives the bound.
+
+For each of the remaining four groups,
+\[
+ \E_{h'}\|G_v\|_{U^3}^8
+       \le\prod_w\|F_{v,w}\|_{U^s}^8
+       \ll_s\|u\|_{U^s}^{2^s}.
+\]
+Expanding the left side gives a full $s$-cube with the same function
+at all eight vertices over each $w$, so the cube inequality applies
+again. Hölder's inequality in $h'$ bounds the average of the product
+of these four norms by $O_s(\|u\|_{U^s}^{2^{s-1}})$. For $s=3$
+the same bound holds with no remaining increments. Thus
+\[
+ |c_j-c_{j-1}|\ll_s\|u\|_{U^s}^{2^{s-1}}
+                    \sum_{i=j-C}^j\|Q_i u\|_2^4 .
+\]
+For the initial cube we use any four vertices and all bands up to
+its cutoff. Summing as in \cref{cube_four_frequencies} gives the
+claim after cancellation of the common power of $\|u\|_{U^s}$
+when the norm is nonzero.
+\end{proof}
+
+\begin{proof}[Proof of \cref{cube_given_date}]
+First suppose that $g$ factors through the residues modulo $2^r$.
+We work on the grid of order $M=2^{k+r}$, identifying $x$ with
+$x/M$. We may enlarge $r$ so that $M\ge16$. Set $f=g\circ T^k$ and
+$Df(x)=f(3x)$. Apply \cref{eng_pair_lemma} to $(d,I)=(0,1)$ and
+$(1,0)$. In each comparison the two observations agree whenever
+the sites agree. Thus
+\[
+     \|f(\cdot+1)-f\|_2^2+\|Df-f\|_1\ll k^{-1/2}.
+\]
+Translation by one integer corresponds to one grid spacing.
+Parseval therefore gives
+\[
+ \sum_{|a|\ge M/8}|\widehat f(a)|^2\ll k^{-1/2}.
+\]
+
+For a power of two $1\le L\le M/16$ take the Fej\'er average $P$ with
+multiplier $w(a)=(1-|a|/(3L))_+$. It contracts the supremum norm
+and is self-adjoint. Since $\widehat{Df}(3a)=\widehat f(a)$,
+\[
+ \begin{split}
+ \left|\sum_a (w(a)-w(3a))|\widehat f(a)|^2\right|
+  &=|\langle f,Pf\rangle-\langle Df,PDf\rangle|\\
+  &\le2\|Df-f\|_1 .
+ \end{split}
+\]
+We use centered representatives for $3a$ as well. For $|a|<M/8$
+no reduction modulo the grid order is needed, and the difference
+of the multipliers is nonnegative. The difference is at least
+$1/3$ for $L\le|a|<2L$. The high-frequency estimate bounds the
+total negative contribution. These bands together with those
+starting at $M/8$ or above cover all nonzero frequencies, and
+$\widehat f(0)=0$. Consequently
+\begin{equation}\label{cube_band_size}
+         \max_j\|Q_j f\|_2^2\ll k^{-1/2},\qquad
+         \sum_j\|Q_j f\|_2^4\ll k^{-1/2}\|f\|_2^2 .
+\end{equation}
+Applying \cref{cube_band_power} proves the upper bound on finite
+quotients. For general $g$ the conditional averages on successively
+finer dyadic quotients converge in first norm by density of functions
+constant on cylinders. Composition with $T^k$ preserves first norm.
+Telescoping the cube average bounds its change by $2^s$ times the
+first norm of the difference.
+
+\emph{Sharpness for squares and three-cubes.}
+Put $J=\lfloor\sqrt k\rfloor$ and take $2^r>2\cdot3^{k+J}$,
+enlarging $r$ below. For $y$ uniform modulo $2^r$ write
+\[
+ h_j=3^{k+j},\qquad
+ P_j(y)=\sum_{v=0}^k 2^{-k}\binom{k}{v}
+            \mathrm e(-3^{k+j-v}y/2^r),\qquad P=\sum_{j=0}^{J-1}P_j .
+\]
+The nonnegative coefficients of $P$ sum to $J$. By the binomial
+variance, at least $3J/4$ of this mass lies on the $O(\sqrt k)$
+frequencies arising from $|v-k/2|\le\sqrt k$. Thus
+$\|P\|_2\gg J k^{-1/4}$. By uniqueness of ternary expansion,
+distinct unordered pairs of powers of three have distinct sums.
+The choice of modulus keeps these sums distinct modulo $2^r$.
+Hence $\|P\|_4^4\le2\|P\|_2^4$, and interpolation gives
+$\|P\|_1\ge\|P\|_2/\sqrt2$.
+
+Take $g=\overline P/|P|$ where $P\ne0$ and zero elsewhere.
+Translation by $2^{r-1}$ negates $P$ and hence $g$, so $g$ is
+centered. The word and endpoint formula used for
+\eqref{late_parities_character_sum} gives
+\[
+ \widehat f(h_j)=\E_y g(y)P_j(y)+O(3^{k+J}2^{-r})
+\]
+on the grid of order $2^{k+r}$. For count $v$ the endpoint frequency
+is $h_j3^{-v}=3^{k+j-v}$. Each reversed bit at position $i$
+contributes a phase of absolute argument at most
+$2\pi 3^{k+J}/2^{i+r}$, since all exponents of three here are
+nonnegative. By the choice of the terminal function, summing over
+$j$ and taking $r$ sufficiently large gives
+\[
+ |\sum_j\widehat f(h_j)|\gg J k^{-1/4}.
+\]
+By Hölder's inequality,
+\[
+      \|f\|_{U^2}^4=\sum_a|\widehat f(a)|^4
+                           \gg J/k\gg k^{-1/2}.
+\]
+The identity follows by expanding the square average. In the cube
+inequality of order three, taking $f$ on one face and $1$ on the
+other gives $\|f\|_{U^2}\le\|f\|_{U^3}$.
+\end{proof}
+
+The same power savings hold for real polynomial phases over an
+interval, even though the phase need not be periodic on the grid.
+
+\begin{corollary}[Polynomial phases on intervals]\label{cube_real_twists}
+Suppose $g$ in \cref{cube_given_date} factors through the residues
+modulo $2^r$. Put $M=2^{k+r}$. Let $P$ be a real polynomial of
+degree below $s$ and $I$ an interval of $H\ge1$ consecutive integers.
+With $\rho=\min(1,H/M)$ we have
+\[
+       \frac1H\left|\sum_{x\in I}g(T^k x)\,\mathrm e(P(x))\right|
+          \ll_s
+         \begin{cases}
+           \rho^{-1/2} k^{-1/4},&s=2,\\
+           \rho^{-(s-1)/2^s} k^{-1/2^s},&s\ge3 .
+         \end{cases}
+\]
+\end{corollary}
+
+\begin{proof}
+Write $f=g\circ T^k$ on the grid. For a linear phase
+$P(x)=\beta x+b$ and $H\le M$, pair $\widehat f(a)$ with
+\[
+                 W(a)=M^{-1}\sum_{x\in I}
+                                \mathrm e\big((\beta+a/M)x\big).
+\]
+By \eqref{cube_band_size} it suffices to show that the second
+norms of $W$ on the bands sum to $O(\sqrt\rho)$. Parseval gives
+$\|W\|_{\ell^2}=\sqrt\rho$. This covers the bounded number of bands
+with $2^j$ between $B/4$ and $2B$, where $B$ is the distance from
+$M\beta$ to $M\Z$. The contribution of band zero is $O(\rho)$.
+On every remaining band $a+M\beta$ has distance $\gg2^j$ from
+$M\Z$. The geometric sum therefore gives a second norm of
+\[
+ O(\min(2^{j/2}\rho,2^{-j/2})).
+\]
+Summing separately on either side of $2^j=1/\rho$ gives the
+required bound.
+
+Now suppose $s\ge3$ and $H\le M/2$. Extend $f\,\mathrm e(P)$
+from $I$ by zero to the grid, evaluating the phase at the original
+integer in $I$. The resulting function $F$ satisfies
+\[
+          |\E F|\ll_s \rho^{1-(s+1)/2^s}\|F\|_{U^s}.
+\]
+Place $F$ at the base of the cube and $\ind_{I_t}$ at each vertex
+of weight $t>0$. Here $I_t$ is the set of sums of $t$ members of
+$I$ minus $t-1$ members of $I$, reduced modulo $M$. This set has
+size at most $(2t-1)(H-1)+1$. The cube average is $\rho^s\E F$.
+Given the base in $I$, its neighbors are independent uniform points.
+If all the neighbors lie in $I$, every other indicator equals one.
+If we retain only the base and its neighbors, independence gives
+\[
+ \|\ind_{I_t}\|_{U^s}^{2^s}\le(|I_t|/M)^{s+1}.
+\]
+The desired estimate follows from the cube inequality.
+
+Every cube contributing to $\|F\|_{U^s}$ lifts to an integer cube
+in $I$. The alternating sum on each square face is zero modulo $M$
+and has absolute value at most $2(H-1)<M$, so parallel edges in
+each direction agree. Taking $s$ differences annihilates the
+polynomial, so the phase cancels and $\|F\|_{U^s}=\|\ind_I f\|_{U^s}$.
+Restriction to $I$ preserves the bound on the largest band norm,
+since
+\[
+     \|Q_j(\ind_I Q_l f)\|_2
+                  \ll 2^{-|j-l|/2}\|Q_l f\|_2 .
+\]
+For $|j-l|\le1$ the estimate follows by contraction. Otherwise
+the cyclic distance between frequencies in the two bands is
+$\gg2^{\max(j,l)}$. The geometric sum for $\widehat{\ind_I}$
+therefore bounds every entry of the matrix between these bands by
+$O(2^{-\max(j,l)})$. Summing squares over the $O(2^{j+l})$ entries
+and applying Cauchy--Schwarz proves the estimate. Summing in $l$
+now gives
+\[
+ \max_j\|Q_j(\ind_I f)\|_2^2\ll k^{-1/2}
+\]
+by \eqref{cube_band_size}. The sum of these squares is at most
+$\rho$. Applying \cref{cube_band_power} and dividing the resulting
+bound on $|\E F|$ by $\rho$ gives the assertion for short intervals.
+
+For $H>M/2$ partition $I$ into pieces of $M/2$ points and a possible
+remainder. Since the bound on the unnormalized sum increases with
+the length, the bound for a full piece also covers the remainder.
+\end{proof}
+
+\begin{corollary}[Affine forms at prescribed times]\label{cube_dyadic_forms}
+Let $L_i(x)=a_i\cdot x+b_i$ for $1\le i\le l$, $l\ge3$, with
+fixed nonzero integer rows $a_i$ in $d$ variables, no two of them
+proportional. Let $x$ have Haar law on $\Z_2^d$. For $b_i\in\Z_2$
+and measurable functions $|g_i|\le1$ on $\Z_2$, uniformly in the
+constants, functions and integers $k_i\ge1$,
+\[
+  \E\prod_{i=1}^l g_i(T^{k_i}L_i(x))
+       =\prod_{i=1}^l\int_{\Z_2}g_i
+        +O_{a_1,\ldots,a_l}\big((\min_i k_i)^{-2\eta_{l-1}}\big).
+\]
+In particular this applies to a progression of any fixed length
+at least three with independent Haar first term and difference.
+\end{corollary}
+
+\begin{proof}
+Subtract the means and expand. Each form has uniform law on a
+coset of $2^b\Z_2$, where the row determines $b$. After $b$ steps
+the site has Haar law because the slope in the remaining input
+is odd. Hence terms with a single centered factor vanish once
+all observation times exceed a constant depending on the rows.
+Increasing the error constant covers smaller times.
+
+In each remaining nonconstant term, put two centered factors first.
+After a bounded rescaling we need to estimate
+\[
+ A=\E\prod_i f_i(L_i(x))
+\]
+with $|f_i|\le1$, where $f_1,f_2$ are centered observations
+composed with their iterates. For $i>2$ choose an integer vector
+$v_i$ with
+\[
+        a_i\cdot v_i=0,\qquad u_{pi}=a_p\cdot v_i\ne0
+                                    \quad(p=1,2).
+\]
+Within the rational kernel of $a_i$ the two forbidden kernels
+define proper subspaces. Their union cannot cover the kernel.
+Clearing denominators at a point outside the union gives the
+required vector.
+
+For each $i>2$ in turn, translate $x$ by $t v_i$ with an independent
+Haar variable $t$. Every copy of the $i$th factor is unchanged.
+Averaging in $t$ and applying Cauchy--Schwarz in $x$ and all
+previous increments removes these copies. In the square we absorb
+the first translation into $x$. The second translation then differs
+from the first by an independent Haar multiple of $v_i$.
+
+After $r=l-2$ steps, $|A|^{2^r}$ is bounded by the joint average
+of two cube products. Their bases are $L_p(x)$ and their
+increments are $u_{pi}t_i$ for the same independent Haar $t_i$,
+$i>2$. Choose a nonzero two-column minor of the first two rows
+and let $B$ be its valuation at two. By the adjugate formula the
+joint image of the two linear parts contains $2^B\Z_2^2$. Thus,
+given the two residues $c_p$ modulo $2^B$, the bases are independent
+and uniform in their respective classes. Write $m_p(c_p,t)$ for the
+mean of the $p$th cube product over its class with the increments
+fixed. Cauchy--Schwarz then gives
+\[
+        |A|^{2^r}\le\prod_{p=1}^2
+                    \big(\E_{c,t}|m_p(c_p,t)|^2\big)^{1/2}.
+\]
+Each square gives an $(r+1)$-cube average with the original base
+law and an additional independent increment uniform on $2^B\Z_2$.
+Indeed, a second independent point in the class has the law of
+the first point plus such an increment.
+
+In each average the base and increments are independent. Each is
+uniform on a coset of finite index depending only on the rows.
+By finite Fourier inversion, the density of each such law relative
+to Haar measure is a sum of as many characters as the index, with
+coefficients of modulus one. In the expansion of these densities,
+a character of an increment equals the character at the adjacent
+vertex times the inverse character at the base. All twists can
+therefore be absorbed into the factors.
+Multiplication by a character preserves $U^{r+1}$ since $r+1\ge2$.
+The cube inequality bounds each term for $p$ in absolute value by
+$\|f_p\|_{U^{r+1}}^{2^{r+1}}$. Taking roots gives
+\[
+         |A|\ll_{a_1,\ldots,a_l}
+                   \|f_1\|_{U^{l-1}}\|f_2\|_{U^{l-1}} .
+\]
+Now apply \cref{cube_given_date} and sum over the expansion.
 \end{proof}
 
 \subsection{Integer cubes and real cubes}
@@ -205,8 +596,8 @@ $O_s(B_n)$ and $O_{s,K}(B_n)$, respectively.
 \end{theorem}
 
 \begin{proof}[Proof of \cref{cube_uniformity}]
-By scaling assume $|\widetilde f|\le1$. First we bound $B_n$.
-Orthogonality gives $\sum_i E_i=\|A\|_2^2\le1$ and
+By scaling we may assume $|\widetilde f|\le1$. To bound $B_n$,
+we use orthogonality, which gives $\sum_i E_i=\|A\|_2^2\le1$ and
 \[
  E_0=\left|2^{-n}\sum_{x=0}^{2^n-1}\widetilde f(x)\right|^2,
  \qquad E_i=\mathcal V_n(i)-\mathcal V_n(i-1)\quad(1\le i\le n).
@@ -222,31 +613,33 @@ The increments $a_i$ of its limiting profile satisfy
              \frac{du}{\sqrt{u(1-u)}}
        \ll\frac{1}{\sqrt{n\min(i,n+1-i)}} .
 \]
-Indeed on each half of the interval $[0,1]$ we need only integrate
-the inverse square root of the distance to the nearer endpoint.
-Multiply $E_i\le a_i+2\epsilon_n$ by $E_i$ and use
-$2a_i E_i\le a_i^2+E_i^2$. Summing gives
+On each half of $[0,1]$ it suffices to integrate the inverse square
+root of the distance to the nearer endpoint. Multiplying
+$E_i\le a_i+2\epsilon_n$ by $E_i$ and using
+$2a_i E_i\le a_i^2+E_i^2$ gives, after summation,
 \[
  B_n\le E_0^2+\sum_{i=1}^n a_i^2+4\epsilon_n
      \ll E_0^2+\frac{\ln(2n)}n+\epsilon_n=o(1).
 \]
-There is no rate here for $\epsilon_n$. For convergence alone any
-continuous limiting profile suffices, since then $\max_i E_i=o(1)$.
+This argument gives no rate for $\epsilon_n$. For convergence
+alone any continuous limiting profile suffices, since then
+$\max_i E_i=o(1)$.
 
-To apply the bound on either group, observe that for
-$(s+1)|J|<1$ a cube in $J$ lifts uniquely. Take the base and its
-$s$ neighbors in $J$ and use their differences from the base as
-increments. Every sum lies within $s|J|$ of the base and hence
-cannot be in another integral translate of $J$.
+On either group, if $(s+1)|J|<1$, each cube in $J$ lifts uniquely.
+Represent the base and its $s$ neighbors in $J$ and take their
+differences from the base as increments. Every vertex sum lies
+within $s|J|$ of the base and hence cannot lie in another integral
+translate of $J$.
 
 On the grid take $J=[1/M,N/M]$ with $M=2^n$ as in the first bound.
 Multiplying the integral by $M^{s+1}$ gives the integer cube sum
-exactly. The denominator counts the admissible tuples. There are
-at most $N^{s+1}$ choices for the base and its neighbors, and taking
-$1\le x\le N/2$, $0\le h_i\le N/(2s)$ gives $\gg_s N^{s+1}$
+exactly. The denominator counts admissible tuples. There are at
+most $N^{s+1}$ choices for the base and its neighbors. The choices
+$1\le x\le N/2$, $0\le h_i\le N/(2s)$ give $\gg_s N^{s+1}$
 tuples for $N\ge2$. For $1\le N<2$ the only tuple is
-$(1,0,\ldots,0)$. Thus the ratio is the expectation for a uniform
-tuple. It is $O_s(B_n)$ since $M\asymp_s N$, proving the first
+$(1,0,\ldots,0)$. The ratio is therefore the expected product of
+the centered marks for a uniform admissible tuple. This expectation
+is $O_s(B_n)$ since $M\asymp_s N$, proving the first
 assertion and \cref{theorem_m_three_translates}\textup{(1)}.
 
 On the circle take $J=(Y/M)D$ with the second choice of $M$.
@@ -259,9 +652,8 @@ real integral.
 
 For the Cauchy--Schwarz argument bounding progression averages by
 uniformity norms, see Green and Tao \cite[\S5]{greentao2008}.
-In the following
-estimate the absolute value introduces one more factor, a weight
-on the difference.
+To handle the absolute value in the progression estimate below,
+we introduce a weight on the difference.
 
 \begin{corollary}[Arithmetic progressions]\label{cube_progressions}
 Fix $k\ge2$ and marks $f_0,\ldots,f_{k-1}$. As the integer $N$
@@ -273,19 +665,19 @@ tends to infinity,
            -\prod_{i=0}^{k-1}d(f_i)\right)\right|=o(N^2).
 \]
 Fix a finite set $F$ of positive integers and $0<c<1/(k-1)$.
-For each $1\le h\le cN$ choose $x$ uniformly on the displayed range.
-Averaged over these $h$,
-the total variation distance of the law of
-$(\Lambda_F^{\mathcal C}(x+ih))_{0\le i<k}$ from
-$(\varpi_F^{\mathcal C})^{\otimes k}$ tends to zero.
+For each $1\le h\le cN$ choose $x$ uniformly over the displayed
+range. The average over these $h$ of the total variation distance
+between the law of $(\Lambda_F^{\mathcal C}(x+ih))_{0\le i<k}$
+and $(\varpi_F^{\mathcal C})^{\otimes k}$ tends to zero.
 \end{corollary}
 
 \begin{proof}
-Weight each $h$ by the sign of the inner sum, setting the weight to
-zero elsewhere. Expand about the means and restrict every factor,
-including each constant, to $[1,N]$. Every term left contains at
-least one centered factor. Scale the factors to have modulus at most
-one and take averages modulo
+Weight each $h$ by the sign of the inner sum, setting the weight
+to zero elsewhere. Expand about the means and restrict every
+factor, including each constant, to $[1,N]$. The constant term
+cancels, so every remaining term contains a centered factor.
+After scaling the factors to have modulus at most one, we take
+averages modulo
 \[
  q=1+k!\left\lceil\frac{4(k+1)N}{k!}\right\rceil .
 \]
@@ -295,19 +687,19 @@ entries in $[1,N]$ cannot wrap around the modulus. The sum is
 therefore $q^2$ times the corresponding average, up to the fixed
 scaling factors.
 
-Choose a centered entry at index $j$, put $v=x+jh$ and call its
-restricted function $u(v)$. The remaining factors
-depend on $h$ or on $v+bh$ with $b=i-j\ne0$. Remove these $k$
-factors successively by Cauchy--Schwarz. For the factor depending
-on $h$ keep $h$ fixed, and for a factor depending on $v+bh$ keep
-that argument fixed. In either case $v$ is uniform given the fixed
-argument. Apply Cauchy--Schwarz in that argument and all increments
-already introduced, dropping the bounded factor. In the square the
-second copy of $(v,h)$ differs by a fresh uniform multiple of
-$(1,0)$ or $(1,-1/b)$ respectively. Thus each remaining factor
-still depends on its original form and the increments. Each step
-replaces the factor at $v$ by its multiplicative difference in
-the fresh increment.
+Choose a centered entry at index $j$, put $v=x+jh$ and denote its
+restricted function by $u(v)$. Each remaining factor depends on
+$h$ or on $v+bh$ with $b=i-j\ne0$. We remove these $k$ factors
+successively by Cauchy--Schwarz. For the factor depending on $h$
+we fix $h$, and for a factor depending on $v+bh$ we fix that
+argument. In either case $v$ is uniform conditional on the fixed
+argument. Cauchy--Schwarz in that argument and the previous
+increments removes the bounded factor. In the square the second
+copy of $(v,h)$ differs from the first by an independent uniform
+multiple of $(1,0)$ or $(1,-1/b)$, respectively. Thus each remaining
+factor still depends on its original form and the increments.
+At each step the factor at $v$ is replaced by its multiplicative
+difference in the new increment.
 
 After $k$ steps the $2^k$-th power of the absolute average is at most
 \[
@@ -321,10 +713,11 @@ By \cref{tracks_labels_and_marks} we can take the indicators of
 individual completed labels for the $f_i$. The number of eligible
 $x$ is at least $(1-(k-1)c)N$ for $h\le cN$.
 The average absolute error therefore tends to zero for each tuple
-of labels. Sum over a finite box. Its complement has arbitrarily
-small product mass as the box grows, by \cref{tracks_label_densities},
-and its mean mass under the sampled law converges to the same
-quantity. This proves the total variation assertion.
+of labels, as does the sum of these errors over a fixed finite box. By
+\cref{tracks_label_densities} the product mass outside the box
+can be made arbitrarily small by enlarging the box. For each fixed
+box the mean mass outside it under the sampled law converges to
+that same product mass. This proves the total variation assertion.
 \end{proof}
 
 For example, the number of three-term progressions in $P(5)\cap[1,N]$
@@ -333,22 +726,21 @@ with positive difference is
  d(5)^3\sum_{1\le h\le N/2}(N-2h)+o(N^2)
        =\tfrac14 d(5)^3N^2+o(N^2).
 \]
-Thus the proportion among all such progressions in $[1,N]$ tends
-to $d(5)^3$. At difference one alone it tends to $d(5)$. Indeed
-apply \cref{tracks_interval_absorption} at shifts one and two on
-$[1,N-1)$, with $r=\lfloor(\log_2(N-2))/2\rfloor$. The three
-indicators agree outside $o(N)$ starts. These two proportions differ
-since $0<d(5)<1$ by \cref{mark_five_mean}. The average allows
-exceptional differences.
+Among all such progressions in $[1,N]$ the proportion tends to
+$d(5)^3$. Among those of difference one the proportion tends to
+$d(5)$. Indeed, applying \cref{tracks_interval_absorption} at
+shifts one and two on $[1,N-1)$, with $r=\lfloor(\log_2(N-2))/2\rfloor$,
+shows that the three indicators agree outside $o(N)$ starts.
+The two limits differ since $0<d(5)<1$ by \cref{mark_five_mean},
+so difference one is exceptional in this average.
 
 \subsection{A common change of scale}
 
 For the three prescribed translates in
-\cref{theorem_m_three_translates}\textup{(2)}, the dynamics will give
+\cref{theorem_m_three_translates}\textup{(2)}, the dynamics give
 an average over one real parameter. Taking absolute values inside
-that average introduces an additional factor depending only on
-the parameter. We keep track of it in the following version of
-the Cauchy--Schwarz argument.
+this average introduces a weight depending only on the parameter.
+The following Cauchy--Schwarz estimate bounds the weighted integral.
 
 \begin{lemma}[Weighted products of translates]\label{cube_weighted_forms}
 Fix $\ell\ge2$ and $0=b_1<b_2<\cdots<b_\ell\le B$, with successive
@@ -386,7 +778,8 @@ For $0\le m<\ell$, $h=(h_1,\ldots,h_m)$ and $i>m$ put
 \end{align*}
 The empty list recovers $A_0$. The factors are bounded and the
 integrals are finite. In $A_m$ the factor involving $u$ confines
-$v,h$ to a bounded set, and a remaining form bounds $r$.
+$v,h$ to a bounded set, and the support of any remaining factor
+then bounds $r$.
 
 For $i=m+1<\ell$, change to $(v,y=L_i(v,r))$ and apply
 Cauchy--Schwarz in $(y,h)$ to remove $P_{i,m}$. The two copies
@@ -412,14 +805,17 @@ factor. By \eqref{cube_last_step},
 \]
 For $j<i$, the multipliers $L_i(a_j)$ are $1$ when $j=1$ and
 $1-b_i/b_j$ otherwise. Their moduli are bounded below in terms of
-$a,B$. Hence the support restriction for $i\ge2$ confines $y$
-to an interval of length $K$ and each step to
+$a,B$. Hence the support restriction for $i\ge2$ confines $y$ to
+an interval of length $K$ and each increment to
 $|h_j|\le K/|L_i(a_j)|$ in the squared norms of $P_{i,m}$.
-It also bounds the last cube integral since its base and all
-neighbors lie in that interval. Iterating gives the first estimate.
-For $\ell=3$ we have $\|P_{2,1}\|_2^2=\|p_2\|_2^4$ by integration
-in $h_1$. The denominator in the eighth power is
-$b_2^2 b_3^2|1-b_3/b_2|=b_2 b_3^2(b_3-b_2)$, as claimed.
+The same restriction bounds the last cube integral since the base
+and its neighbors all lie in the supporting interval. Iteration
+gives the first estimate. For $\ell=3$ we have
+$\|P_{2,1}\|_2^2=\|p_2\|_2^4$ by integration in $h_1$. The denominator
+in the eighth power is
+\[
+ b_2^2 b_3^2|1-b_3/b_2|=b_2 b_3^2(b_3-b_2).\qedhere
+\]
 \end{proof}
 
 \begin{example}[Why the third order enters]\label{cube_quadratic}
@@ -438,14 +834,16 @@ the autocorrelation at $h\ne0$ has modulus
             \le\min(1,1/(R|h|))
 \]
 by integration of a linear phase on the overlap. By Plancherel,
-$\|\widehat u\|_4^4$ is the integral of its squared modulus, hence
-$O(1/R)$ on splitting at $|h|=1/R$. The same bound holds for the
-real and imaginary parts of $u$, since conjugation reflects the
-Fourier modulus. For a real function this fourth power equals its
-$U^2(\R)$ fourth power by \eqref{cube_last_step}. Expanding the four
-complex factors into real and imaginary parts leaves at least one
-of the sixteen real integrals of modulus at least $1/16$. This
-example concerns the analytic inequality for general functions.
+$\|\widehat u\|_4^4$ is the integral of the squared modulus of the
+autocorrelation. This integral is $O(1/R)$ by splitting at
+$|h|=1/R$. The same bound holds for the real and imaginary parts
+of $u$, since conjugation reflects the Fourier modulus. For a real
+function the integral of the fourth power of the Fourier modulus
+equals the fourth power of its $U^2(\R)$ norm by
+\eqref{cube_last_step}. Expanding the four complex factors into
+real and imaginary parts gives sixteen real integrals, at least
+one of which has modulus at least $1/16$. This example concerns
+the analytic inequality for general functions.
 \end{example}
 
 \begin{proposition}[Average over the scale]\label{cube_scale_average}
@@ -461,33 +859,37 @@ shifts and exponents, as $L\to\infty$ through real values,
        =o(1).
 \]
 If $|\widetilde f_i|\le1$ for every $i$, the integral is
-$O_{\ell,a,B,I}(B_n^{2/(3\cdot2^\ell)})$. Take $B_n$ from $f_1$
-in the real estimate of \cref{cube_uniformity} with $s=\ell$,
-$Y=2^L$ and $K=\max(1,\max I)$.
-In particular this holds for indicators of sets of completed labels.
+\[
+ O_{\ell,a,B,I}(B_n^{2/(3\cdot2^\ell)}).
+\]
+Here $B_n$ is the quantity for $f_1$ in the real estimate of
+\cref{cube_uniformity} with $s=\ell$, $Y=2^L$ and $K=\max(1,\max I)$.
+In particular the proposition applies to indicators of sets of
+completed labels.
 \end{proposition}
 
 \begin{proof}
 Indicators of sets of completed labels are marks by
 \cref{tracks_labels_and_marks}.
 Scale so that $|\widetilde f_i|\le1$ and denote the displayed
-integral by $W_L$. Put $r=2^t$ and $v=rz$.
-Multiply the inner average by its sign, now a function of $r$.
-Including the normalization, the new measure is
-$dv\,dr/(|I|r^2\ln2)$ on $1/2\le r\le1$, $v\in rI$.
+integral by $W_L$. Set $r=2^t$ and $v=rz$. We multiply the inner
+average by its sign, which now depends only on $r$. Including the
+normalization, the transformed measure is $dv\,dr/(|I|r^2\ln2)$
+on $1/2\le r\le1$, $v\in rI$.
 
 Partition $[1/2,1]$ into $O(1/\eta)$ intervals of length at most
-$\eta$, for $0<\eta\le1$. On a piece $J$ with left endpoint $r_0$
-replace $rI$ by $r_0I$. Each endpoint moves by $O_I(\eta)$, for a
-total error $O_I(\eta)$ over all pieces. The resulting integral on
-$J$ has the form in \cref{cube_weighted_forms}, with
+$\eta$, for $0<\eta\le1$. On a piece $J$ with left endpoint $r_0$,
+replace $rI$ by $r_0I$. Each endpoint moves by $O_I(\eta)$, so
+integration over all pieces gives a total error of $O_I(\eta)$.
+The resulting integral on $J$ has the form in
+\cref{cube_weighted_forms}, with
 \[
  u(v)=\ind_{r_0I}(v)\widetilde f_1(\lfloor 2^L v\rfloor),
  \qquad p_i(y)=\widetilde f_i(\lfloor 2^L3^{d_i}y\rfloor)
-                 \quad(i\ge2)
+                 \quad(i\ge2),
 \]
-where we cut each $p_i$, $i\ge2$, to $[(\min I)/2,\max I+B]$.
-Take $p_1$ to be the sign times $\ind_J(r)/(|I|r^2\ln2)$, so
+where we restrict each $p_i$, $i\ge2$, to $[(\min I)/2,\max I+B]$.
+Taking $p_1$ to be the sign times $\ind_J(r)/(|I|r^2\ln2)$ gives
 $\|p_1\|_2\ll_I\sqrt\eta$.
 
 Apply \cref{cube_uniformity} to $u$ and sum the bounds for the
@@ -503,8 +905,8 @@ marks and hence convergence for all fixed marks.
 For three rows with $|\widetilde f_i|\le1$ the bound is
 $O_{a,B,I}(B_n^{1/12})$. Equal successive gaps, $b_3=2b_2$, are
 allowed. Since $b_1=d_1=0$, the first row depends only on $v$ at
-scale $2^L$. Only this row needs a small cube norm. The scales
-$2^L3^{d_2},2^L3^{d_3}$ need not even grow. The exponents must
-stay fixed during integration. In \cref{sec:three_translates} we
-show how to use this average when the exponents and the scale are
-chosen together.
+scale $2^L$. Only the first row needs a small cube norm, so the
+scales $2^L3^{d_2},2^L3^{d_3}$ need not grow. The exponents must
+remain fixed during integration. In \cref{sec:three_translates}
+we use this average when the exponents and the scale are chosen
+together.

@@ -18,12 +18,14 @@ statement: |
   proper nonempty contiguous subblock exceeds its own ceiling.
   Let M be the maximum number of pairwise disjoint rising
   blocks, allowing adjacency, and put L=2+log_2 x+M. Then
-  N<=C L^2 (ln L)^30. [map: shortcut T]
+  N<=C L^2 (ln L)^8.12/(ln ln(2L))^3 for all L>=2.
+  In particular N<=C L^2 (ln L)^30 after enlarging C.
+  [map: shortcut T]
 status: proved
 tier: 0
 depends_on: []
 created: 2026-12-20T04:42:23Z
-updated: 2026-12-20T04:42:23Z
+updated: 2026-12-23T03:37:38Z
 ---
 
 # theory/g2_divergence/L14152_segment_length_from_disjoint_rising_blocks
@@ -61,8 +63,11 @@ number of pairwise disjoint rising blocks in $[0,N)$. Adjacent
 blocks are allowed, and $M=0$ if there is none. There is an
 absolute constant $C>0$ such that every such segment satisfies
 $$
-             N\le C L^2(\ln L)^{30},\qquad L=2+\log_2 x+M .
+ N\le C L^2\frac{(\ln L)^{8.12}}{(\ln\ln(2L))^3},
+ \qquad L=2+\log_2 x+M .
 $$
+The denominator is positive throughout $L\ge2$, including $x=1$,
+$M=0$. In particular $N\ll L^2(\ln L)^{30}$.
 
 ## What it says
 
@@ -78,34 +83,45 @@ selected blocks. It does not decide whether any orbit escapes.
 
 L13910 counts low visits using minimal excesses with restrictions
 on their lengths and starting values. Here the unrestricted count
-controls the length of the entire segment.
+controls the length of the entire segment. The score
+$J_i-\lambda i$, where $J_i$ counts odd steps before $i$,
+has range greater than one by a specified
+amount on every long enough local block, even with repetitions.
+Distinctness bounds the correction in the height formula when
+combining blocks on the segment.
 
 ## Standing
 
-Proved, tier 0. The accompanying paper states Theorem G(3) at
+Proved, tier 0. The bound is Theorem G(3) at
 `theorem_g_orbits_that_do_not_repeat` in
 `paper/parts/front_matter/introduction.tex`. The
 [[theory/g2_divergence/L14152_segment_length_from_disjoint_rising_blocks/_proof|proof]]
-combines the local variation estimate with a disjoint selection
-of blocks.
+uses the harmonic sum for the height correction, where the
+manuscript uses the uniform bound for distinct sites. The
+formal proposition `Segments.FewRisingBlocks` states the
+consequence with power $30$.
 
 **Dependency roles.** In
 `paper/parts/p05_non_reaching_orbits/rising_blocks.tex`,
-`lem_irrationality_log3_2` supplies the displayed lower bound
-for the local estimate `prop_rising_strip_motion`. The latter
-uses the
-[[../library/khinchin_continued_fractions/theorem_2|determinant identity]],
-[[../library/khinchin_continued_fractions/theorem_8|alternation]] and
-[[../library/khinchin_continued_fractions/theorem_9|error bound]]
-for consecutive convergents to $\lambda$. The library has checked
-these statements. L13910 is a comparison only.
+`lem_irrationality_log3_2` supplies the lower bound on the
+linear form. It controls a rotation grid, separates exponents
+and bounds the value of each factor from below. We derive
+the estimate for signed coefficients by the method of
+[[theory/models_computation/L10895_finite_binary_recurrence_height/_proof|the proof of L10895]]
+without assuming its binary result. Choosing the multiplicities
+and primes in the determinant of `lem_rising_measure` gives the
+iterated logarithm in the lower bound for Mahler measure.
+L13910 is a comparison only.
 
 ## How to verify
 
-Check the spacing and denominator bounds in the local estimate.
-In `prop_rising_strip_variation` check that the last steps of the
-selected blocks meet every allowed rise and that the constant is
-uniform in the length cutoff. Take the limit at fixed $N$.
+Check that the last steps of the selected blocks meet every
+allowed rise. Bound the motion required in either direction
+and sum it over blocks with disjoint increments. For the range
+estimate check the counts at both approximation lengths, cancel
+again after specialization and compare the two Mahler measure
+bounds. Count the roots lost to cancellation before recovering
+the factors. Treat bounded starting exponents separately.
 
 ## Roadmap
 

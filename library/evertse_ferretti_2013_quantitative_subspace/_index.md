@@ -8,7 +8,7 @@ license:
   evertse_ferretti_2013_quantitative_subspace.pdf: reserved
   evertse_ferretti_2013_quantitative_subspace_author_preprint.pdf: unstated
 created: "2026-10-27T00:00:00Z"
-updated: 2026-12-15T16:44:25Z
+updated: 2026-12-22T21:20:15Z
 ---
 
 # Evertse–Ferretti (2013): A further improvement of the Quantitative Subspace Theorem
@@ -106,6 +106,11 @@ at p 579 (file 67), with its height definitions on pp 534–536. The long
 proof of Theorem 2.3 and its full dependencies were not verified. Other
 theorems, including the full filtration results, are not extracted.
 No whole-paper verification or independent acceptance is claimed.
+
+[[../wiki/theory/g1_tower/L765_perron_schedule_seed_transcendence/_index|L765
+uses (1.1) for linear independence of two Perron series values with 1]].
+The forms are fixed over the coefficient field. The argument needs
+only a finite union of proper subspaces, with no bound on their number.
 
 The [[../wiki/research/models_computation/exact_invariants_and_burst_ranks/growing_burst_arithmetic/quantitative_scope|growing-burst quantitative scope calculation]] is a consumer of these
 thresholds, with the independent small-point example recorded as

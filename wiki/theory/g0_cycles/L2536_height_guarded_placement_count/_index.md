@@ -1,6 +1,6 @@
 ---
 name: theory/g0_cycles/L2536_height_guarded_placement_count
-desc: "Open nonvanishing of the full-conductor reset-displacement count inside bounds determined by one positive V source."
+desc: "For two primitive rational V sources, every displacement allowed by the height guard fails the full conductor congruence."
 tags: []
 sources: []
 id: L2536
@@ -14,55 +14,58 @@ statement: |
   cyclically indexed, such that r_i+d_i-d_(i-1)>=0,
   (9/8)^d_i Y_i<(7/6)Y_max, and
   sum_i B_i*(8/9)^d_i=0 mod G, with modular inverses of nine.
-status: open
+status: refuted
+tier: 0
 depends_on: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-12-09T08:08:24Z
+updated: 2026-12-22T21:08:03Z
 ---
 
 # theory/g0_cycles/L2536_height_guarded_placement_count
 
 [[theory/g0_cycles/_index|..]]
 
+[[theory/g0_cycles/L2536_height_guarded_placement_count/_refutation|_refutation]]: Two primitive rational sources of period 58 have no zero residue in the full height bounds. Both admit the same lower-rank binary placement.
+
+[[theory/g0_cycles/L2536_height_guarded_placement_count/evidence/_index|evidence/]]: Exact rotation, height and residue checks for two counterexamples, one common target and a positive control.
+
 ***
 
-This is a source-conditioned, finite-choice sufficient condition for
-[[theory/g0_cycles/L2532_full_conductor_binary_placement/_index|full-conductor binary placement]].
-The [[theory/g0_cycles/L2535_rank_guarded_reset_displacements/_index|displacement criterion]]
-proves closure, conductor retention and strict original-rank descent
-for any solution. Nonvanishing is open; no keystone or strict
-weakening relative to the whole cycle statement is asserted.
+**Standing.** Tier 0 (author-recorded), refuted-as-stated. The
+[refutation](_refutation.md) gives two primitive rational sources
+with $(K,A)=(58,92)$ and $G=275863$. For each, all 138240 vectors
+allowed by the height guard miss the congruence, even before
+imposing nonnegative target runs.
 
-**Finite standing.** Every one of 109 retained singular primitive
+The [[theory/g0_cycles/L2535_rank_guarded_reset_displacements/_index|displacement criterion]]
+proves closure, conductor retention and strict rank descent
+for any solution. Both counterexamples admit the same lower-rank
+target under [[theory/g0_cycles/L2532_full_conductor_binary_placement/_index|L2532's unrestricted binary placement]].
+Their reduced denominator $D/G$ exceeds one.
+
+**Verification.** From the repository root run
+`uv run --no-sync python wiki/theory/g0_cycles/L2536_height_guarded_placement_count/evidence/main.py`.
+The [[theory/g0_cycles/L2536_height_guarded_placement_count/evidence/_index|integer check]]
+reconstructs the cycles, bounds and full counts, checks the common
+target and recovers four solutions on a positive control.
+
+**Other finite cases.** Every one of 109 selected singular primitive
 rational sources has a solution with $0\le d_i\le2$. Eighty-eight
 already have a binary solution. The other 21 have no binary solution,
 but each admits a solution using a value two only where its actual
 height bound permits it. The
 [[theory/g0_cycles/L2535_rank_guarded_reset_displacements/evidence/_index|complete finite count replay]]
 retains the sources and counts every allowed vector in these stated
-windows. These 109 inputs are selected witnesses, not an exhaustive
-source census, and none is an ordinary unit-forcing source.
+windows. None is an ordinary unit-forcing source.
 
 The binary restriction is false even at coprime primitive totals
 $(K,A)=(94,149)$, with source minimum above 1,000. Its full G is
 215663. In that case the guarded three-choice search has exactly
-54 closing vectors. This refutes neither the displayed unrestricted
-height count nor its ordinary-source restriction.
-
-## Exact next link
-
-Prove nonvanishing using the source's full return equation, or find
-a source with zero count after allowing every height-permitted d.
-Every local bound is finite and is computed using exact rational
-inequalities. A transfer recurrence can count jointly by previous
-displacement and the residue of the partial sum modulo G, then impose
-the cyclic last-to-first condition. Reachability separately at prime
-powers is insufficient.
-
-A proof would still leave coverage of arbitrary least-source words
-open. It would not by itself prove L526.
+54 closing vectors. That example rules out binary displacements alone.
 
 ## Roadmap
 
-- [ ] Prove nonvanishing of the height-guarded full-conductor reset-displacement count using the source's full return equation, or exhibit a positive $V$-source with zero count.
-- [ ] Combine a proof with [[theory/g0_cycles/L2535_rank_guarded_reset_displacements/_index|the L2535 displacement criterion]] and separately extend grammar coverage to arbitrary least-source words.
+The universal count is settled. The restriction to ordinary sources
+with $G=D$ and the unrestricted placement question in L2532 remain
+open. The [[research/g0_cycles/higher_support_literal_descent/joint_placements|joint-placement analysis]]
+also leaves coverage of arbitrary least-source words for L526 open.

@@ -1,17 +1,17 @@
 \section{Endpoints of the first-visit laws}\label{sec:profile_endpoints}
 
-We compare the least reciprocal correction $a_n(y)$ at depth $n$
-with the left endpoint $m(y)$ of the first-visit law. At a fixed
-target, $a_n(y)/m(y)$ tends to one off cycles and to zero on cycles.
-If we take the supremum over unit targets above one first, the
-limit is the largest factor from escape in a convergent product
-over components, or one if there is no escape. We obtain this
-product as a limit of finite rational products. This proves
+We compare the least reciprocal correction $a_n(y)$ at depth $n$ with
+the left endpoint $m(y)$ of the first-visit law. At a fixed target,
+$a_n(y)/m(y)$ tends to one off cycles and to zero on cycles. If we first
+take the supremum over unit targets above one, the limit is the largest
+factor contributed by an escaping component, or one if no component
+escapes. These factors occur in a convergent product over components,
+which we obtain as a limit of finite rational products. This proves
 \cref{theorem_n_inverse_duration}\textup{(2) and (3)}.
 
-We first find the sources that maximize the product at every depth
-along their orbits. Their ratios at consecutive depths give the
-component factors. We then let the target vary to compare endpoints,
+We first identify the sources that maximize the product at every depth
+along their orbits. Ratios of maximal products at consecutive depths
+give the component factors. We then vary the target to compare endpoints,
 whole profiles and finite ranks.
 
 \subsection{A fixed target}
@@ -33,16 +33,18 @@ notation of \cref{rank_ordering},
 We call the unique maximizing source $z_n(y)$ the winner at depth
 $n$ for $y$.
 
-For example, take $y=11$ or $29$. Both targets are $2$ modulo
-nine, so the shortest gap $g=1$ gives a unit predecessor
-$(2y-1)/3$. It is the smallest source and wins at depth one
-since $f$ decreases. The two sources are $7$ and $19$, giving
-$a_1(11)=21/22$ and $a_1(29)=57/58$. The same optimal gap gives
-different ratios $a_0/a_1$ in a single residue class.
+For example, take $y=11$ or $29$. Both targets are $2$ modulo nine,
+so the shortest gap $g=1$ gives a unit predecessor $(2y-1)/3$.
+This predecessor is the smallest source and wins at depth one because
+$f$ decreases. The winning sources are $7$ and $19$, respectively, so
+$a_1(11)=21/22$ and $a_1(29)=57/58$. Thus the same optimal gap gives
+different ratios $a_0/a_1$ within one residue class.
 
-The terminal mark at the first visit $t=t_y(x)$, including time
-zero, is $D_x^{(y)}=3^{J_t(x)}x/(2^t y)$. By
-\cref{first_visit_series}, counting all positive starts in the
+The first visit $t=t_y(x)$ may occur at time zero. Its terminal mark is
+\[
+ D_x^{(y)}=3^{J_t(x)}x/(2^t y).
+\]
+By \cref{first_visit_series}, counting all positive starts in the
 visitor set $P(y)$ gives
 \[
  \frac1X\sum_{\substack{x\le X\\x\in P(y)}}
@@ -56,9 +58,10 @@ By \cref{arrival_support}\textup{(a)},
  1\in K'_y\subset[D_*,1],
 \]
 where $D_*>0$ is the absolute bound from
-\cref{lemma_reciprocal_bound_distinct_sites}. This is where the
-restriction to units enters the comparison with the law. An initial
-odd multiple of three has only its doublings as earlier visitors.
+\cref{lemma_reciprocal_bound_distinct_sites}. The support formula
+explains why we optimize over units even though the law counts all
+positive starts. An initial odd multiple of three has only its doublings
+as earlier visitors.
 
 \begin{proposition}[The minimum at a fixed target]\label{endpoint_fixed}
 For every $y\in U$, $a_n(y)$ decreases strictly and
@@ -79,47 +82,46 @@ In particular $a_n(y)\to1$ as $y\to\infty$ for each fixed $n$.
 
 \begin{proof}
 The offset $U_{H_n(x)}(x)$ in \cref{def_state_offset_correction}
-is $y(1-Q_n(x)^{-1})$. The word has $n$ ones, giving
+is $y(1-Q_n(x)^{-1})$. The shortcut word has $n$ ones, which gives
 \eqref{endpoint_offset}. Every unit has a unit predecessor.
-Prepending one to the winner increases the product strictly.
-If $y$ is nonperiodic, every hit is a first hit. Thus the unit
-marks generating $K'_y$ have infimum $\inf_n a_n(y)$, strictly
-below each finite minimum.
+Prepending such a predecessor to the winning path strictly increases
+the product. If $y$ is nonperiodic, every hit is a first hit. The unit
+marks generating $K'_y$ therefore have infimum $\inf_n a_n(y)$.
+Strict decrease puts this infimum below every finite minimum.
 
 If $y$ is periodic, all odd sites on its cycle are units, since
-$S$ takes every odd integer into $U$. Following the cycle backwards
-for $n$ returns gives a product at least $f_{\min}^n$, where
-$f_{\min}>1$ is the least factor on that cycle. For $y=1$ all
-factors can equal $4/3$, the largest possible, so
-$a_n(1)=(3/4)^n$. Restricting the optimization to first visits
-gives limit $m(y)$ even on cycles by
-\cref{odd_depth_support}.
+$S$ takes every odd integer into $U$. The path that follows the cycle
+backward for $n$ returns has product at least $f_{\min}^n$, where
+$f_{\min}>1$ is the least factor on the cycle. For $y=1$ every factor
+can equal $4/3$, the largest possible value, so $a_n(1)=(3/4)^n$.
+If we restrict the optimization to first visits, the limit is $m(y)$
+even on cycles by \cref{odd_depth_support}.
 \end{proof}
 
 \subsection{Maxima on the levels of a component}
 
 To compare consecutive depths we need to know which sources win at
-every depth along their own orbits. The comparison can be made once
-for all sources that eventually meet at equal depths.
+every depth along their own orbits. A single comparison suffices for
+all sources whose orbits eventually meet at equal depths.
 
-In each component $C$ use the unit ray $z_{C,i}=S^iz_{C,0}$,
-$i\ge0$, of \cref{mass_levels}, starting on the cycle if there is
-one. Write $z_i$ locally for the ray sites. A unit $x\in C$ has
-level $j\in\Z$ if
+In each component $C$ we use the unit ray $z_{C,i}=S^iz_{C,0}$,
+$i\ge0$, of \cref{mass_levels}, starting on the cycle if there is one.
+Within the component we write $z_i$ for the ray sites. A unit
+$x\in C$ has level $j\in\Z$ if
 \[
                   S^{i-j}x=z_i\quad\text{for all large }i .
 \]
-Paths in a component meet. Once this equality holds for one $i$,
-it holds for every larger $i$. On escape this gives the unique
-level $L(x)=j$ of \cref{odd_component_law}, since two levels
-would give a repetition. On a cycle with $k_C$ odd sites it gives
-one class of levels modulo $k_C$. We use all integer representatives
-and extend the periodic ray to negative indices. Every level occurs
-by taking unit predecessors of the ray, and a forward step adds one
-to the level.
+Paths in a component meet. Once the equality holds for one $i$,
+it holds for every larger $i$. In an escaping component the level
+$L(x)=j$ of \cref{odd_component_law} is unique, since two levels
+would force a repetition. On a cycle with $k_C$ odd sites the levels
+of a given unit form one residue class modulo $k_C$. We use all integer
+representatives and extend the periodic ray to negative indices.
+Taking unit predecessors of the ray gives every level, and a forward
+step adds one to the level.
 
-On escape let $D_\infty(x)$ be the reciprocal product of $f$ over
-all odd departures from $x$, ignoring initial halvings. Put
+On escape let $D_\infty(x)$ be the reciprocal of the product of $f$
+over all odd departures from $x$, ignoring initial halvings. Put
 \[
  b_C=\inf_{x\in C\cap U}D_\infty(x),\qquad c_i=1/D_\infty(z_i).
 \]
@@ -136,12 +138,11 @@ For a unit $x$ on level $j$ define
  w_j(x)=c_i Q_{i-j}(x)\quad(S^{i-j}x=z_i),\qquad
  w_{C,j}^*=\sup_{x\ \mathrm{on\ level}\ j}w_j(x),
 \]
-where the supremum is over units of $C$. Continuing to the next
-meeting leaves the score unchanged by the recurrence for $c_i$.
-For instance, in the component of $1$ we have $z_i=1$ and
-$c_i=(3/4)^i$. On level zero the scores of $1$ and $5$ are
-$c_0=1$ and $c_1 f(5)=(3/4)(16/15)=4/5$, respectively.
-In general
+where the supremum is over units of $C$. The recurrence for $c_i$
+makes the score independent of the meeting index. For example, in the
+component of $1$ we have $z_i=1$ and $c_i=(3/4)^i$. On level zero the
+scores of $1$ and $5$ are $c_0=1$ and $c_1 f(5)=(3/4)(16/15)=4/5$,
+respectively. In general
 \begin{equation}\label{endpoint_score}
  w_j(x)=f(x)w_{j+1}(Sx),\qquad
  w_j(x)=1/D_\infty(x)\quad\text{on escape}.
@@ -149,8 +150,8 @@ In general
 
 \begin{proposition}[One winner per level]\label{endpoint_levels}
 Each $w_{C,j}^*$ is finite and attained by a unique $x_{C,j}$.
-These are precisely the units maximizing $Q_n$ at their own
-terminal $S^nx$ for every $n$. For fixed $j$,
+The resulting sources are precisely the units that maximize $Q_n$
+at their own target $S^nx$ for every $n$. For fixed $j$, the sequence
 $c_iM_{i-j}^*(z_i)$ is nondecreasing in $i\ge\max(0,j)$ and
 eventually equals $w_{C,j}^*$.
 
@@ -168,20 +169,19 @@ respectively.
 \end{proposition}
 
 \begin{proof}
-We first bound the scores far along the ray. An unattained
-supremum would propagate unchanged in that direction.
+We first bound the scores far along the ray. If a level supremum
+were unattained, every subsequent level would have the same supremum.
 
-Write $w_j^*=w_{C,j}^*$. On escape every score is in $(1,D_*^{-1}]$.
+Write $w_j^*=w_{C,j}^*$. On escape every score lies in $(1,D_*^{-1}]$.
 For each $B$, the units up to $B$ in this component occupy only
-finitely many levels. Beyond these levels every future odd
-departure from a unit is above $B$. By
-\cref{lemma_reciprocal_bound_distinct_sites}, the logarithm of the
-score is then $O(B^{-\beta})$ uniformly. This gives $w_j^*\to1$
-as $j\to+\infty$.
+finitely many levels. From any higher level, every future odd
+departure is above $B$. By \cref{lemma_reciprocal_bound_distinct_sites},
+the logarithm of the score is then $O(B^{-\beta})$ uniformly over
+all higher levels. Hence $w_j^*\to1$ as $j\to+\infty$.
 
-On a cyclic component let $t$ be the first odd entry time of $x$
-on the cycle, in returns. Then $S^tx=z_{j+t}$ by injectivity on
-the cycle. The path up to that first visit has distinct sites, so
+On a cyclic component let $t$ count the odd returns until $x$ first
+enters the cycle. Then $S^tx=z_{j+t}$ by injectivity of the odd return
+map on the cycle. The path up to first entry has distinct sites, so
 \[
  w_j(x)=Q_t(x)c_{j+t}\le D_*^{-1}c_j
 \]
@@ -191,30 +191,31 @@ $w_{j+k_C}(x)=w_j(x)/B_C$ on the same set of sources.
 This proves finiteness, the scaling of $w_j^*$ and both cyclic limits.
 
 By \eqref{endpoint_score}, prepending a unit predecessor gives
-$w_j^*\ge w_{j+1}^*$, strictly if $w_{j+1}^*$ is attained. If $w_j^*$ is
-unattained, a maximizing sequence leaves every finite set. Its
-images have scores tending to $w_j^*$ since $f(x)\to1$.
-Thus $w_{j+1}^*=w_j^*$ and $w_{j+1}^*$ too is unattained. Iteration
-contradicts the limit to the right in both cases. This proves
-attainment and strict decrease. On escape the levels cover all
-units of $C$, so $\sup_j w_j^*=1/b_C$, proving the remaining limit
-and nonattainment of $b_C$.
+$w_j^*\ge w_{j+1}^*$, with strict inequality if $w_{j+1}^*$ is attained.
+If $w_j^*$ is unattained, a maximizing sequence leaves every finite set.
+The scores of its forward images tend to $w_j^*$ since $f(x)\to1$.
+Thus $w_{j+1}^*=w_j^*$, and the strict inequality above rules out
+attainment of $w_{j+1}^*$. Iteration contradicts the limit to the
+right in both cases. Hence the maxima are attained and decrease
+strictly. On escape the levels cover all units of $C$, so
+$\sup_j w_j^*=1/b_C$. Strict decrease now gives the remaining limit
+and shows that no unit attains $b_C$.
 
-The sources with $S^{i-j}x=z_i$ increase as a set with $i$.
-They exhaust level $j$ and their maximum score is
-$c_iM_{i-j}^*(z_i)$. Once a maximizing source is included, equality
-holds permanently. Two maximizing sources would therefore win at
-one common depth and target, contrary to \cref{rank_ordering}.
-This also gives the claimed periodicity of the winners.
-Every prefix of a winning path wins at its own target, since
-an improvement persists under continuation. Thus $x_{C,j}$ wins
-at every depth. Every other source on that level loses at a common
-late meeting with $x_{C,j}$.
+The sets of sources with $S^{i-j}x=z_i$ are nested as $i$ increases.
+They exhaust level $j$ and have maximum score $c_iM_{i-j}^*(z_i)$.
+Once one of these sets contains a maximizing source, the maximum stays
+equal to the level supremum. Two maximizing sources would therefore
+win at the same depth and target, contrary to \cref{rank_ordering}.
+Uniqueness also gives the claimed periodicity of the winners.
+Every prefix of a winning path wins at its own target, since improving
+the prefix would improve the whole path. Thus $x_{C,j}$ wins at every
+depth. Every other source on that level loses when its orbit meets
+that of $x_{C,j}$ at a sufficiently late common depth.
 \end{proof}
 
 \begin{corollary}[Exact growth per lap]\label{endpoint_laps}
-On a cyclic component let $n_C$ be the largest first entry time
-on the odd cycle among the $k_C$ level winners, in returns.
+On a cyclic component let $n_C$ be the largest number of odd returns
+any of the $k_C$ level winners takes to enter the cycle.
 For all $n\ge n_C$ and all cycle targets $z_i$,
 \[
  M_n^*(z_i)=w_{C,i-n}^*/c_i,\qquad
@@ -225,18 +226,18 @@ least factor on the cycle.
 \end{corollary}
 
 \begin{proof}
-The level $i-n$ winner is already on the cycle at depth $n$,
-hence at $z_i$ by the entry formula in \cref{endpoint_levels}.
-This gives the first identity, and the second follows by shifting
-the level by $-k_C$. A winning prefix through first entry at time
-$n_C$ has score $Q_{n_C}$ at least as large as the product along
-the cycle into that site in $n_C$ returns. Its departures are
-distinct, proving the bound.
+The winner on level $i-n$ is on the cycle by depth $n$, hence at
+$z_i$ by the entry formula in \cref{endpoint_levels}. This gives the
+first identity, and the second follows by shifting the level by
+$-k_C$. Consider a winning prefix that first enters the cycle at time
+$n_C$. Its product $Q_{n_C}$ is at least the product along the cycle
+into the same site in $n_C$ returns. The prefix has distinct departures,
+so the distinct-site estimate gives the upper bound.
 \end{proof}
 
 \subsection{Ratios at consecutive depths}
 
-For $n\ge0$ put $d=n+1$ and form the list
+For $n\ge0$ put $d=n+1$ and define
 \begin{align*}
  r_n(y)&=\frac{M_d^*(y)}{M_n^*(y)}=\frac{a_n(y)}{a_d(y)},\\
  V_d&=U\cap[1,6\cdot3^d),\qquad
@@ -247,14 +248,17 @@ On each cycle \cref{endpoint_laps} gives, for $n\ge n_C$,
  r_n(z_i)=\frac{w_{C,i-n-1}^*}{w_{C,i-n}^*},\qquad
  \prod_{i=0}^{k_C-1}r_n(z_i)=B_C .
 \]
-The product telescopes over a period. We need no common starting
-depth for different cycles. At $1$ the ratio is $4/3$ for every
-$n$. We keep it in the list for the product below. It would
-give the maximum at every depth if allowed in $W_n$.
+The product telescopes over a period. The starting depth may vary
+from cycle to cycle. At $1$ the ratio is $4/3$ for every $n$.
+We include this entry in the product below. It would give the maximum
+at every depth if included in $W_n$.
 
 \begin{theorem}[Adjacent ratios]\label{endpoint_adjacent}
-For every $n$ we have $W_n=\max_{y\in U,\ y>1}r_n(y)$. The
-sequence is nonincreasing and all its terms are rational and
+For every $n$,
+\[
+ W_n=\max_{y\in U,\ y>1}r_n(y).
+\]
+These maxima form a nonincreasing sequence of rational numbers
 strictly greater than one.
 
 For any fixed $t>1$ the multiset of $r_n(y)\ge t$ over $y\in U$
@@ -271,9 +275,9 @@ infinitely often.
 \end{theorem}
 
 \begin{proof}
-The useful monotonicity is at a fixed source, allowing its target
-to vary with the depth. We first use it to compare maxima, then
-identify the sources that contribute above a fixed threshold.
+We hold the source fixed and let its target vary with the depth.
+The resulting monotonicity lets us compare maxima and identify
+the sources that contribute above a fixed threshold.
 
 \smallskip
 \noindent\emph{Following the longer winner.}
@@ -286,14 +290,14 @@ Assign to $x\in U$ the number
  \end{cases}
 \]
 All $r_n(y)>1$ by \cref{endpoint_fixed}. Deleting the first edge
-of the longer winner gives a competitor for the shorter maximum.
+of the longer winning path leaves a candidate for the shorter maximum.
 Consequently
 \begin{equation}\label{endpoint_source}
               1\le s_{n+1}(x)\le s_n(x)\le f(x).
 \end{equation}
 For the middle inequality suppose $x$ wins after $d+1$ returns.
-It also wins at $v=S^dx$ after $d$ returns. Append the same last
-edge from $v$ to the depth $n$ winner there to obtain
+It also wins at $v=S^dx$ after $d$ returns. At $v$ we extend the
+winning path of depth $n$ by the same last edge to obtain
 \[
  s_{n+1}(x)=\frac{M_d^*(v)f(v)}{M_d^*(Sv)}
        \le \frac{M_d^*(v)f(v)}{M_n^*(v)f(v)}=s_n(x).
@@ -305,20 +309,20 @@ maximum amounts to excluding source $1$.
 \noindent\emph{Why one list suffices.}
 The $2\cdot3^d$ members of $V_d$ are the least positive odd
 representatives of the unit classes modulo $3^{d+1}$. By
-\eqref{rank_offset} each inverse division consumes one ternary
-digit and the last digit tests the source for membership in $U$.
-Thus the maximizing gap words at both depths are fixed within
-each class. Their offsets $Y_n,Y_d$ are independent of $y$ there.
-Since $M_i^*(y)=y/(y-Y_i)$ for $i=n,d$, we have
+\eqref{rank_offset} each inverse division uses one ternary digit,
+and the last digit determines whether the source belongs to $U$.
+Thus in each class the maximizing gap words at both depths are fixed.
+Their offsets $Y_n,Y_d$ are independent of $y$ within that class.
+Substituting $M_i^*(y)=y/(y-Y_i)$ for $i=n,d$ gives
 \[
  r_n(y)=1+\frac{Y_d-Y_n}{y-Y_d},\qquad Y_d>Y_n
 \]
 by \cref{endpoint_fixed}. The ratio decreases strictly with $y$
 in each class. Thus the list gives exactly the class maxima.
 
-Only the class of $1$ needs a separate comparison when we exclude
-its representative from $W_n$. Take $k=2$ for $d$ even and $k=4$
-for $d$ odd. The integer $u=k2^d-1$ is a unit since
+Excluding the representative of the class of $1$ from $W_n$ leaves
+the other targets in that class to check. Take $k=2$ for $d$ even
+and $k=4$ for $d$ odd. The integer $u=k2^d-1$ is a unit since
 $k2^d\equiv2\pmod3$. Its first $d$ gaps are one, as
 \[
                   S^j u=k3^j2^{d-j}-1\qquad(0\le j\le d)
@@ -326,15 +330,18 @@ $k2^d\equiv2\pmod3$. Its first $d$ gaps are one, as
 by direct substitution. Both the whole path and its suffix of
 length $n$ attain the largest possible offsets $(3/2)^i-1$
 at their respective depths $i=d,n$. Hence
-$W_n\ge r_n(k3^d-1)=f(u)>1+1/(3\cdot2^{n+3})$.
-Any ratio at least $f(u)$ has longer winner $x\le u$ by
+\[
+ W_n\ge r_n(k3^d-1)=f(u)>1+1/(3\cdot2^{n+3}).
+\]
+Any ratio at least $f(u)$ has a longer winning source $x\le u$ by
 \eqref{endpoint_source}. Since $Sx+1\le(3/2)(x+1)$,
 \[
                  S^dx+1\le (3/2)^d(x+1)\le k3^d .
 \]
-Thus every such target belongs to $V_d$. The comparisons are finite
-and rational by \cref{rank_ordering}. This proves the assertion
-about the maximum and, by \eqref{endpoint_source}, its monotonicity.
+Thus $V_d$ contains every target that could match or exceed this
+ratio. The comparisons are finite and rational by \cref{rank_ordering}.
+This proves the formula for the maximum, whose monotonicity follows
+from \eqref{endpoint_source}.
 
 \smallskip
 \noindent\emph{Stabilization with multiplicities.}
@@ -346,18 +353,19 @@ at the two fixed levels $j,j+1$ gives
        =\frac{c_i M_d^*(z_i)}{c_i M_n^*(z_i)}
        =\frac{w_{C,j}^*}{w_{C,j+1}^*} .
 \]
-Every other source eventually loses permanently. For a fixed
-$t>1$, \eqref{endpoint_source} leaves only $x\le1/(3(t-1))$.
-Every such source eventually has $x<2^d$, hence $S^dx\in V_d$
-by the growth bound just proved. Distinct winners have distinct
-targets at equal depths by uniqueness. This proves both assertions
-on multisets, including repeated numerical values.
+Every other source loses at all sufficiently large depths. For a fixed
+$t>1$, \eqref{endpoint_source} limits the possible sources to
+$x\le1/(3(t-1))$. Each such source eventually satisfies $x<2^d$,
+hence $S^dx\in V_d$ by the growth bound just proved. Distinct winners
+have distinct targets at equal depths by uniqueness. Thus both lists
+retain the multiplicity of each numerical value.
 
 The component of $1$ contributes one stable entry, from source $1$.
-After deleting it, every fixed threshold $t>1$ eventually leaves
-an empty list if all starts reach one. Otherwise another component
-supplies a stable ratio above one. Taking this ratio as threshold
-gives eventual constancy of $W_n$. In both cases
+If all starts reach one, then for each fixed threshold $t>1$ the
+list of ratios at or above that threshold is eventually empty after
+we remove this entry. Otherwise another component supplies a stable
+ratio above one. Taking that ratio as the threshold shows that $W_n$
+is eventually constant. In both cases
 \[
  \lim_{n\to\infty}W_n
    =\max\bigl(\{1\}\cup
@@ -372,7 +380,7 @@ The first seven maxima are
  W_0=W_1=W_2=W_3=\frac{22}{21},\qquad
  W_4=W_5=W_6=\frac{94}{93}.
 \]
-Here are the winners and durations in order from depth zero.
+The last two columns list winners and durations by depth, starting at zero.
 \[
 \begin{array}{c|l|l}
  y&z_d(y)&H_d(z_d(y))\\ \hline
@@ -381,19 +389,20 @@ Here are the winners and durations in order from depth zero.
 \end{array}
 \]
 Each new entry is $(2^g v-1)/3$ for the preceding winner $v$
-and the least $g\ge1$ with $2^g v\equiv4,7\pmod9$. To check
-earlier candidates by \eqref{rank_early}, the possible duration
-savings are one or two. For one, the relevant $v$ are
-$13,17,11,161,107,71,47$. All but $13$ are $5\bmod6$ and $13$
-gives the even candidate $2$. For two, only $17,11$ occur, with
-remainders $5,11$ modulo $12$, both above the allowed range.
+and the least $g\ge1$ with $2^g v\equiv4,7\pmod9$. By
+\eqref{rank_early}, an earlier candidate can save only one or two
+steps. For a saving of one step the relevant values of $v$ are
+$13,17,11,161,107,71,47$. All but $13$ are $5\bmod6$, and $13$
+gives the even candidate $2$. Only $17,11$ need to be checked
+for a saving of two steps. Their remainders $5,11$ modulo $12$ both exceed
+the allowed range.
 
 Deleting the first edge gives $r_3(5)=f(7)$ and $r_6(137)=f(31)$.
-The ratios at a fixed target need not decrease. Indeed
+The ratios at a fixed target need not decrease. For example,
 $r_0(5),\ldots,r_3(5)$ are $40/39,52/51,34/33,22/21$.
 The units below $7$ map to $1$, so $W_0\le f(7)$.
 Among units below $31$ only $19,25$ end above $1$ after five
-returns. Indeed $7,11,17,13,5,1$ form one path, and $29$ goes
+returns. The sites $7,11,17,13,5,1$ form one path, and $29$ goes
 to $11$ while $23$ goes through $35,53$ to $5$. At $11$ the paths
 \[
  \begin{aligned}
@@ -402,17 +411,20 @@ to $11$ while $23$ goes through $35,53$ to $5$. At $11$ the paths
  \end{aligned}
 \]
 have respective durations $4,5$ and $6,7$. In each row the second
-source is less than twice the first, so has smaller normalized
-value. Thus $19,25$ already lose on a prefix. By
-\eqref{endpoint_source}, $W_4\le f(31)$. Monotonicity now gives
-both stretches.
+path takes one more step and its source is less than twice the first,
+so the second source has smaller normalized value. Thus $19,25$
+already lose on a prefix. By \eqref{endpoint_source}, $W_4\le f(31)$.
+Monotonicity now gives both stretches.
 \end{example}
 
 \subsection{A product over components}
 
 \begin{theorem}[One period of targets]\label{endpoint_product}
-With $d=n+1$ put $P_n=\prod_{y\in V_d}r_n(y)$, the product of the
-class maxima. Then
+With $d=n+1$, the product of the class maxima is
+\[
+ P_n=\prod_{y\in V_d}r_n(y).
+\]
+Then
 \[
  P_n\longrightarrow
  \mathcal P=
@@ -430,15 +442,15 @@ Every orbit reaches one if and only if $\mathcal P=4/3$.
 
 \begin{proof}
 Stabilization above each fixed threshold leaves open the total
-contribution of the ratios near one. We bound it by counting
-the longer winners in intervals of arbitrary location. For these
-estimates we need only that $V_d$ has $2\cdot3^d$ elements and
-contains every unit up to $3^d$.
+contribution of the ratios near one. We bound this contribution by
+counting the longer winning sources in intervals of arbitrary location.
+The only properties we need of $V_d$ are that it has $2\cdot3^d$
+elements and contains every unit up to $3^d$.
 
 \smallskip
 \noindent\emph{A uniform count.}
 Let $\mathcal X_d=\{z_d(y):y\in V_d\}$. For every half-open
-interval $I$ of length $2^l$, $l\ge0$ integral, we claim
+interval $I$ of length $2^l$ with integer $l\ge0$, we claim
 \begin{equation}\label{endpoint_count}
                    \#(\mathcal X_d\cap I)\le3(2\xi)^l .
 \end{equation}
@@ -450,12 +462,12 @@ their fifth powers satisfy
 \]
 Thus if $3l/5\ge d$, the total count $2\cdot3^d$ suffices.
 
-Suppose $l\ge1$ and $3l/5<d$. Observe $l$ \emph{shortcut} steps.
-At each fixed count $1\le j=J_l(x)\le3l/5$, the odd part of
-$T^lx$ is $S^jx$. This determines $x$ on $\mathcal X_d$ since
-the prefix of length $j$ in returns is optimal and its winner
-is unique. Even when $l>d$, we use this argument only at $j\le d$.
-By the affine formula in \cref{def_state_offset_correction}, the
+Suppose $l\ge1$ and $3l/5<d$. Consider the first $l$ \emph{shortcut}
+steps. For each fixed count $1\le j=J_l(x)\le3l/5$, the odd part
+of $T^lx$ is $S^jx$. At that count the odd part determines $x$ on
+$\mathcal X_d$, since the prefix of $j$ returns is optimal and its
+winner is unique. Even when $l>d$, we use this argument only at
+$j\le d$. By the affine formula in \cref{def_state_offset_correction}, the
 images $T^lx$ at count $j$ lie in an interval of length at most
 $3^j+(3/2)^j-1$. It contains at most $(3/2)3^j$ integers.
 Summing over $j$ gives at most $(9/4)3^{3l/5}$ sources.
@@ -464,9 +476,9 @@ For larger counts use the parity bijection of
 Terras~\cite[Theorem~1.2 and Corollary~1.3]{terras1976} and
 Everett~\cite[Theorem~1]{everett1977}, in the form of
 \cref{lemma_parity_bijection}. The words in $I$ are distinct
-and start with $1$ on $\mathcal X_d$. Weighting by
-$(3/2)^{J_l(x)-3l/5}$ and summing over all words starting with
-$1$ bounds the number by
+and start with $1$ on $\mathcal X_d$. For the larger counts the weight
+$(3/2)^{J_l(x)-3l/5}$ exceeds one, so summing over all words starting
+with $1$ bounds the number of sources with larger counts by
 \[
  (2/3)^{3l/5}(3/2)(5/2)^{l-1}
        =\frac35\left(\frac52(2/3)^{3/5}\right)^l .
@@ -481,22 +493,29 @@ Thus \eqref{endpoint_count} gives
  \sum_{\substack{x\in\mathcal X_d\\2^l\le x<2^{l+1}}}
                     \ln s_n(x)\le \xi^l .
 \]
-Summing gives $\ln P_n\le\sum_{l\ge0}\xi^l=64$. Every depth-$d$
-winner with $x<2^d$ belongs to $\mathcal X_d$, since
-$S^dx+1\le(3/2)^d(x+1)\le3^d$. By \cref{endpoint_adjacent}
-each $s_n(x)$ is eventually constant, equal to one unless $x$
-is a level winner. Thus each fixed interval eventually contributes
-exactly its stable entries. Dominated convergence over the intervals
-gives the limit of the sum. Its terms are nonnegative, so we may
-regroup by components.
+Summing over the intervals gives
+\[
+ \ln P_n\le\sum_{l\ge0}\xi^l=64.
+\]
+Every depth-$d$ winner with $x<2^d$ belongs to $\mathcal X_d$, since
+\[
+ S^dx+1\le(3/2)^d(x+1)\le3^d.
+\]
+By \cref{endpoint_adjacent} each $s_n(x)$ is eventually constant,
+equal to one unless $x$ is a level winner. Thus the contribution of
+each fixed interval eventually stabilizes. Dominated convergence
+over the intervals gives the limit of the sum. Its terms are
+nonnegative, so we may regroup them by component.
 
 On a cycle the ratios telescope over one period to $B_C$.
-On escape their product from level $-j$ through $j$ equals
-$w_{C,-j}^*/w_{C,j+1}^*$ and tends to $1/b_C$ by
-\cref{endpoint_levels}. This proves the product formula. Each
-factor exceeds one, and the cycle $1,2$ gives $4/3$, proving
-the equivalence. At finite depth the \emph{target} $1$ contributes
-$4/3$ already. The same component includes $5$, which also
+On escape their product from level $-j$ through $j$ is
+\[
+ w_{C,-j}^*/w_{C,j+1}^*.
+\]
+This tends to $1/b_C$ by \cref{endpoint_levels}, proving the product
+formula. Each factor exceeds one, and the cycle $1,2$ gives $4/3$,
+which proves the equivalence. At finite depth the \emph{target} $1$
+alone contributes $4/3$. The same component includes $5$, which also
 contributes a ratio strictly above one at every depth.
 
 \smallskip
@@ -504,9 +523,12 @@ contributes a ratio strictly above one at every depth.
 If $x\in\mathcal X_{d+1}$ and $x<2^d$, it wins at depth $d$ by
 the prefix property of \cref{rank_ordering}, hence lies in
 $\mathcal X_d$. Its contribution can only decrease by
-\eqref{endpoint_source}. All sources $x\ge2^d$ together contribute
-at most $\sum_{l\ge d}\xi^l=64\xi^d$ to the new logarithm.
-Summing over future depths gives the stated positive variation.
+\eqref{endpoint_source}. The total contribution of sources $x\ge2^d$
+to the logarithm at the next depth is at most
+\[
+ \sum_{l\ge d}\xi^l=64\xi^d.
+\]
+Summing over future depths gives the stated bound on positive variation.
 Moreover
 \[
  \ln(1-\xi^{d+1})-\ln(1-\xi^d)>(1-\xi)\xi^d
@@ -517,23 +539,24 @@ product therefore decreases strictly and its correction tends to
 one.
 \end{proof}
 
-This estimate controls future increases only. There may still be
-a large late decrease. Even at $d=384$, with $2\cdot3^{384}$ entries,
-the correction factor exceeds $e$. Indeed Bernoulli's inequality
-gives $\xi^{32}>1/2$, so $-4096\ln(1-\xi^{384})>4096\xi^{384}>1$.
-The strict-drop criterion of
-\cref{endpoint_adjacent} concerns the unadjusted maximum $W_n$.
-Both proofs are independent of the first-visit law and of the sharp
-duration estimate.
+The estimate controls future increases only, so a large decrease may
+still occur late. Even at $d=384$, with $2\cdot3^{384}$ entries, the
+correction factor exceeds $e$. Bernoulli's inequality gives
+$\xi^{32}>1/2$, so
+\[
+ -4096\ln(1-\xi^{384})>4096\xi^{384}>1.
+\]
+The strict-drop criterion of \cref{endpoint_adjacent} concerns the
+unadjusted maximum $W_n$. The proofs of the criterion and the product
+formula use neither the first-visit law nor the sharp duration estimate.
 
 \subsection{Moving targets}
 
-Keep the same ray in each escaping component. If $y=z_{C,i}$,
+Fix the same ray as before in each escaping component. If $y=z_{C,i}$,
 a unit source reaching $y$ in $n$ odd returns has level $i-n$.
-This is the same level as in the mass comparison of
-\eqref{odd_level_inclusion}. It may also contain sources that
-join the ray later. We bound the effect of omitting them from
-the maximum.
+This level also appears in the mass comparison of
+\eqref{odd_level_inclusion}. It may contain sources that join the ray
+later. We bound the effect of omitting those sources from the maximum.
 
 \begin{theorem}[The level at a moving target]\label{endpoint_moving}
 As $y\to\infty$ through nonperiodic units, uniformly in $n\ge0$,
@@ -552,9 +575,9 @@ In particular
  1+o(1)&\text{otherwise}.
  \end{cases}
 \end{equation}
-The ratio estimate holds even as $\max(n,y)\to\infty$ through
-these pairs. For a fixed escaping $C$ and an integer $J$, all
-sufficiently large $i$ satisfy
+The ratio estimate holds even as $\max(n,y)\to\infty$ with the target
+restricted to nonperiodic units. For a fixed escaping component $C$ and
+an integer $J$, all sufficiently large $i$ satisfy
 \begin{align*}
  D_\infty(z_{C,i})m(z_{C,i})&=b_C,\\
  \frac{a_n(z_{C,i})}{m(z_{C,i})}&=\frac1{b_C w_{C,i-n}^*}
@@ -563,11 +586,11 @@ sufficiently large $i$ satisfy
 \end{theorem}
 
 \begin{proof}
-The pair estimate follows by taking minima in the support
-comparison of \cref{odd_normalized}. For $a_n$ use its proof
-with unit sources on both sides of \eqref{odd_level_inclusion}.
-All hits are first visits at a nonperiodic target. We give the
-direct comparison of scores to see when equality holds.
+Taking minima in the support comparison of \cref{odd_normalized}
+gives the pair estimate. For $a_n$ the same argument uses unit sources
+on both sides of \eqref{odd_level_inclusion}. Every hit at a
+nonperiodic target is a first visit. A direct comparison of scores
+also gives the conditions for equality.
 
 For $B\ge1$ let $\epsilon=cB^{-\beta}/3$ with $c,\beta$ from
 \cref{lemma_reciprocal_bound_distinct_sites}. On a segment of
@@ -575,30 +598,32 @@ distinct sites with all odd departures above $B$, the product of
 the factors $f$ is at most $e^\epsilon$. This holds on infinite
 segments too, by truncation.
 
-For each start through $B$ discard finitely many targets. If the
-start is eventually periodic, discard its entire forward orbit.
-If it escapes, discard its orbit through a meeting with the chosen
-ray and the prefix of the ray through that meeting. A remaining
-target off the chosen rays has no visitor at most $B$. Hence
-every first-visit mark is at least $e^{-\epsilon}$. This gives
-$m(y)\ge e^{-\epsilon}$ even at periodic targets and, off cycles,
-$m(y)\le a_n(y)\le1$.
+For each start up to $B$ we discard finitely many targets. For an
+eventually periodic start we discard its entire forward orbit.
+For an escaping start we discard its orbit through a meeting with
+the chosen ray, together with the prefix of the ray through that
+meeting. No remaining target off the chosen rays has a visitor at
+most $B$. Hence every first-visit mark is at least $e^{-\epsilon}$.
+This gives $m(y)\ge e^{-\epsilon}$ even at periodic targets and,
+off cycles, $m(y)\le a_n(y)\le1$.
 
 For a remaining target $z_i$ on a chosen escaping ray we have
-$c_i\le e^\epsilon$. Indeed, if a later site on the ray or $z_i$
-itself were at most $B$, the discarded prefix would include $z_i$.
-Every $x\in C\setminus P(z_i)$ also avoids $[1,B]$ forever,
-since each small site of $C$ reaches $z_i$. Thus $1/D_\infty(x)$
-is at most $e^\epsilon$ on these omitted sources.
+$c_i\le e^\epsilon$. If any site on the ray from $z_i$ onward were
+at most $B$, the discarded prefix would include $z_i$. Every
+$x\in C\setminus P(z_i)$ also avoids $[1,B]$ forever, since each
+small site of $C$ reaches $z_i$. Thus $1/D_\infty(x)$ is at most
+$e^\epsilon$ for every omitted source.
 
-On the units in $P(z_i)$ the full score is $c_i/D_x^{(z_i)}$
-by \eqref{odd_product}.
-Its supremum there is $c_i/m(z_i)$ by the unit support formula.
-Restricting to level $i-n$ gives supremum $c_i/a_n(z_i)$, since
-nonrepetition forces the hit to occur at depth $n$. For either
-denominator $v=m(z_i)$ or $a_n(z_i)$ we have
-$1/v\le c_i/v\le e^\epsilon/v$. Since $v\le1$, the upper bound
-also covers all omitted scores. Restoring the omitted units gives
+For units in $P(z_i)$ the full score is $c_i/D_x^{(z_i)}$
+by \eqref{odd_product}. The supremum of these scores is $c_i/m(z_i)$
+by the unit support formula. Restricting to level $i-n$ gives the
+supremum $c_i/a_n(z_i)$, since nonrepetition forces the hit to occur
+at depth $n$. For either denominator $v=m(z_i)$ or $a_n(z_i)$ we have
+\[
+ 1/v\le c_i/v\le e^\epsilon/v.
+\]
+Since $v\le1$, the upper bound also covers all omitted scores.
+Restoring the omitted units gives
 \[
  1\le\frac{m(z_i)}{b_C}\le e^\epsilon,\qquad
  1\le a_n(z_i)w_{C,i-n}^*\le e^\epsilon .
@@ -610,28 +635,29 @@ nonperiodic target both sides of the ratio estimate tend to one
 as $n\to\infty$ by \cref{endpoint_fixed,endpoint_levels}.
 This covers the remaining bounded targets when $\max(n,y)$ grows.
 
-For fixed $C,J$ take $B$ so large that $e^\epsilon<w_{C,J}^*$.
-At every sufficiently late $z_i$ the omitted scores are then
-strictly below $w_{C,j}^*$ for all $j\le J$, and below $1/b_C$.
-The two restricted suprema already give the full values, proving
-the exact identities.
+For fixed $C,J$ choose $B$ so large that $e^\epsilon<w_{C,J}^*$.
+At every sufficiently late $z_i$ the omitted scores are then strictly
+below $w_{C,j}^*$ for every $j\le J$ and below $1/b_C$. Hence both
+restricted suprema equal the corresponding unrestricted suprema,
+which proves the exact identities.
 \end{proof}
 
 \subsection{The support on an escaping component}
 
 Recall the component measure $\sigma_C$ of \cref{odd_component_law}.
-It is the weak empirical limit of $D_\infty(x)$ over all starts in
-$C$ with weight $1/X$ through $X$. Its mass is the component density
-$d_C>0$. On the ray put $\lambda_i=D_\infty(z_i)=1/c_i$ and
+It is the weak limit of the empirical measures of $D_\infty(x)$ in
+$C$, with weight $1/X$ for each start up to $X$. Its mass is the
+component density $d_C>0$. On the ray put
+$\lambda_i=D_\infty(z_i)=1/c_i$ and
 \[
  \widetilde\mu_i=(u\mapsto\lambda_i u)_*\mu_{z_i},\qquad
  \widetilde K_i=\lambda_i K'_{z_i}.
 \]
 By \cref{odd_component_law}, $\lambda_i\uparrow1$ and the measures
 $\widetilde\mu_i$ increase to $\sigma_C$ in total variation.
-The scaling gives exactly $D_\infty$ on the nested sets
-$P(z_i)\uparrow C$. Their densities tend to $d_C$ by the comparison
-with the landing probability in that proof.
+Scaling the first-visit marks gives exactly $D_\infty$ on the nested
+sets $P(z_i)\uparrow C$. Their densities tend to $d_C$ by the
+comparison with the landing probability in that proof.
 
 \begin{proposition}[Support and dimension on escape]
 \label{endpoint_component}
@@ -650,38 +676,37 @@ $\sigma_C/d_C$, for every fixed $P>0$.
 \end{proposition}
 
 \begin{proof}
-By \cref{odd_component_law} the support is the closure of the
-unit marks $D_\infty(x)$, with minimum $b_C$ and Hausdorff
-convergence of $\widetilde K_i$. Since $\lambda_i\to1$, the same
-convergence holds for $K'_{z_i}$. We show that closing the union
-of $\widetilde K_i$ adds just one point.
+By \cref{odd_component_law} the support is the closure of the unit
+marks $D_\infty(x)$ and has minimum $b_C$. The same result gives
+Hausdorff convergence of $\widetilde K_i$. Since $\lambda_i\to1$,
+this convergence also holds for $K'_{z_i}$. It remains to show that
+taking the closure of the union of $\widetilde K_i$ adds just one point.
 
 Each $\widetilde K_i$ is the closure of the unit marks from
 $P(z_i)$ by \cref{arrival_support}\textup{(a)} and \eqref{odd_product}.
-Its maximum is $\lambda_i<1$, so one is a limit point.
-Once $P(z_i)$ contains all members of $C$ through $B$, the
-omitted marks lie in $[e^{-\epsilon},1]$ with
-$\epsilon=cB^{-\beta}/3$ as in \cref{endpoint_moving}.
-Every support point below one therefore belongs to some
-$\widetilde K_i$.
+Its maximum is $\lambda_i<1$, so these maxima approach one from below.
+Once $P(z_i)$ contains all members of $C$ up to $B$, the omitted marks
+lie in $[e^{-\epsilon},1]$ with $\epsilon=cB^{-\beta}/3$ as in
+\cref{endpoint_moving}. For any given support point below one, we can
+choose the cutoff large enough that this interval lies above the point.
+The point therefore belongs to some $\widetilde K_i$.
 
-The displayed countable union is null by
-\cref{arrival_support}\textup{(b)}. Each $\widetilde\mu_i$ vanishes
-on sets of zero Hausdorff measure for the gauge $r(1+\ln(1/r))$
-near zero, since a fixed dilation changes this gauge by at most
-a constant factor. The same holds for $\sigma_C$ by monotone
-convergence. Both nullity assertions pass to the phase
-law, since on $[D_*,1]$ the logarithm is bi-Lipschitz and reduction
-modulo $P$ needs only finitely many pieces. In particular these
-measures have no atoms.
+The displayed countable union has Lebesgue measure zero by
+\cref{arrival_support}\textup{(b)}. Each $\widetilde\mu_i$ vanishes on
+sets of zero Hausdorff measure for the gauge $r(1+\ln(1/r))$ near
+zero, since a fixed dilation changes this gauge by at most a constant
+factor. Monotone convergence gives the same property for $\sigma_C$.
+Both nullity assertions pass to the phase law, since on $[D_*,1]$
+the logarithm is bi-Lipschitz and reduction modulo $P$ requires only
+finitely many pieces. In particular these measures have no atoms.
 
 The dyadic argument in the proof of \cref{arrival_support}\textup{(b)}
-now gives exact dimension one. Normalize to a probability.
+now gives exact dimension one. Normalize the measure to a probability.
 At mesh $\delta=2^{-l}$ the cells of mass above $\delta^b$ and their
 neighbors have total gauge cost $O((l+1)\delta^{1-b})$ for $0<b<1$.
-The cells of mass below $\delta^c$ have total mass
-$O(\delta^{c-1})$ for $c>1$. Both bounds are summable in $l$, as
-required for the almost sure ball estimates there.
+The cells of mass below $\delta^c$ have total mass $O(\delta^{c-1})$
+for $c>1$. Both bounds are summable in $l$, which gives the almost
+sure estimates for balls used in that proof.
 \end{proof}
 
 For the related dimension result at first attainment of an orbit
@@ -689,19 +714,20 @@ minimum, see the discussion before \cref{arrival_support}.
 
 \subsection{One orbit from each component}
 
-The product in \cref{endpoint_product} was obtained by optimizing
-finite inverse paths at many targets. We now obtain the same
-number by optimizing over sets of integers. The constraint uses
-only the forward map $T$. It also describes the supports of the
-laws just considered.
+In \cref{endpoint_product} we obtained the product over components
+as a limit by optimizing finite inverse paths at many targets. The
+same value is a maximum over sets of integers, with a constraint
+involving only the forward map $T$. That constraint also describes the
+supports of the preceding laws.
 
 Here we use \emph{all} of $U_3$, the positive integers prime to
 three, even or odd. Call $E\subseteq U_3$ admissible if $T$ maps
-$E$ injectively into itself. A set is specified by its membership
-bits, one per site. In this topology the admissible sets form a
-compact space. Indeed failure of forward closure or of injectivity
-is witnessed at finitely many sites. The same holds if we require
-$T:E\to E$ to be bijective, since a site has at most two predecessors.
+$E$ injectively into itself. We identify each set with its membership
+bits, one per site. In the product topology the admissible sets form
+a compact space. Indeed, finitely many sites witness any failure of
+forward closure or injectivity.
+Requiring $T:E\to E$ to be bijective also gives a compact space,
+since a site has at most two predecessors.
 
 Put
 \[
@@ -711,8 +737,8 @@ Put
  \qquad F(E)=\prod_{x\in E}p(x).
 \]
 Both $\prod_{x\in E}q(x)$ and $F(E)$ are continuous and positive
-on the admissible sets. Indeed the absolute logarithms are
-bounded by $1/(3x)$ and \eqref{sparse_values_tail} bounds their
+on the admissible sets. The logarithm of each factor has absolute
+value at most $1/(3x)$, and \eqref{sparse_values_tail} bounds the
 tails uniformly. The identity $4Tx+1=3^{e_0(x)}(2x+1)$ gives
 \begin{equation}\label{endpoint_factor}
  q(x)^{-1}=p(x)\frac{h(x)}{h(Tx)},\qquad
@@ -734,34 +760,35 @@ forward tail contained in \emph{all} maximizing sets.
 \end{theorem}
 
 \begin{proof}
-A maximum of $1/F$ exists. Suppose $y\in E\setminus TE$.
-Then $y$ cannot be periodic by forward closure. Choose
-$g\ge1$ such that $2^gy\equiv4$ or $7\bmod9$. This is possible
-since $2$ generates the units modulo nine. Adjoin the odd site
-$(2^gy-1)/3$ and the intervening halvings down to $y$, excluding
-$y$ itself. The new sites are prime to three. None was already
-present, since this would give $y$ a predecessor in $E$.
-The enlarged set is admissible and $1/F$ increases strictly.
+Compactness gives a maximum of $1/F$. Suppose $y\in E\setminus TE$.
+Forward closure rules out periodicity of $y$. Choose $g\ge1$ such
+that $2^gy\equiv4$ or $7\bmod9$. Such a choice exists since $2$
+generates the units modulo nine. Adjoin the odd site $(2^gy-1)/3$
+and the intervening sites along the halvings down to $y$, excluding
+$y$ itself. The new sites are prime to three. None was already present,
+since that would give $y$ a predecessor in $E$. The enlarged set
+is admissible and $1/F$ increases strictly.
 Consequently $TE=E$ at the maximum. By \eqref{endpoint_factor},
 $\prod q\le1/F$ with equality precisely on such sets.
 Hence the two maxima and the maximizing sets agree.
 
-Each component can be optimized separately. Indeed replacing
-the selection on one component cannot cause a collision elsewhere.
-On a cyclic component the only choices are the cycle and the empty
-set, by \cref{lem_sparse_injective_sets}. The cycle contributes
-$B_C>1$ and is always taken.
+We may optimize each component separately. Replacing the selection
+on one component cannot cause a collision elsewhere. On a cyclic
+component the only choices are the cycle and the empty set by
+\cref{lem_sparse_injective_sets}. The cycle contributes $B_C>1$,
+so every maximizer contains it.
 
 On an escaping component $C$, any two selected sites lie on one
-forward path. Their orbits meet, and injectivity lets us cancel
-the shorter time to a meeting. Thus every finite selection in $C$
-lies on the forward orbit of one of its members. On such an orbit
-the product of the $p(x)$ is at least $b_C$, since initial
-halvings do not matter. Passing to the limit over finite selections
-gives $F(E\cap C)\ge b_C$. Conversely, the whole forward orbit of
-any unit in $C$ is admissible. By the definition of $b_C$ the
-best factor is therefore $1/b_C>1$. Regrouping over components
-now gives \eqref{endpoint_two_maxima} by \cref{endpoint_product}.
+forward path. Their orbits meet, and injectivity lets us trace both
+paths back from the meeting until the shorter path reaches its start.
+Thus every finite selection in $C$ lies on the forward orbit of one
+of its members. On that orbit the product of the $p(x)$ is at least
+$b_C$, since initial halvings leave the product unchanged. Passing
+to the limit over finite selections gives $F(E\cap C)\ge b_C$.
+Conversely, the whole forward orbit of any unit in $C$ is admissible.
+By the definition of $b_C$ the largest possible factor is therefore
+$1/b_C>1$. Regrouping over components gives \eqref{endpoint_two_maxima}
+by \cref{endpoint_product}.
 
 On escape the nonempty selection at a maximum is a single
 two-sided orbit by comparability and bijectivity. There are
@@ -769,11 +796,11 @@ infinitely many odd sites in the forward direction since halving
 cannot continue forever. A first odd site would attain $b_C$ at
 a unit, contrary to \cref{endpoint_levels}.
 
-Finally fix any positive start $x$. Every maximizing set meets
-its orbit, since it meets the component of $x$ and is forward
-closed. The open conditions $T^j x\in E$ form an increasing
-cover of the compact space of maximizing sets. Hence a single
-$j$ suffices for all of them. This proves the common tail assertion.
+Fix any positive start $x$. Every maximizing set meets its orbit,
+since the set meets the component of $x$ and is forward closed.
+The open conditions $T^j x\in E$ form an increasing cover of the
+compact space of maximizing sets. The largest index $j$ in a finite
+subcover therefore gives a common tail for all maximizing sets.
 \end{proof}
 
 The equality of the maxima uses no computation. With the estimate
@@ -781,16 +808,16 @@ of \cref{conditional_high} we also have
 \begin{equation}\label{endpoint_total_bound}
           \frac43\le\mathcal P<\frac43 e^{0.165}<\frac85 .
 \end{equation}
-Indeed, remove $1,2$ from a maximizing set. Every remaining
-site exceeds $2^{32}$ by \cref{conditional_product_bound}.
-Sum $-\ln p(x)\le1/(3x)$ over the remaining odd sites.
-For the last comparison use $\ln(6/5)>1/6$.
+Remove $1,2$ from a maximizing set. Every remaining site exceeds
+$2^{32}$ by \cref{conditional_product_bound}. Summing
+$-\ln p(x)\le1/(3x)$ over the remaining odd sites gives the
+exponential bound. The last comparison follows from $\ln(6/5)>1/6$.
 
-Which sites can occur in a maximizing set? Compare the
-left endpoint of the first-visit law scaled by $D_\infty(y)$
-with the left endpoint of the component law. First we express the whole
-supports as products. For $y\in U_3$, including even $y$, put
-$m(y)=\min K'_y$ as before.
+To determine which sites can occur in a maximizing set, we compare
+the left endpoint of the first-visit law scaled by $D_\infty(y)$
+with the left endpoint of the component law. We first express both
+supports in terms of products. For $y\in U_3$, including even $y$,
+put $m(y)=\min K'_y$ as before.
 
 \begin{proposition}[Products on complete paths]\label{endpoint_complete}
 For $y\in U_3$ take all inverse paths $y=y_0,y_1,\ldots$ of
@@ -812,22 +839,23 @@ empty set. Then for $y\in C\cap U_3$,
 \begin{proof}
 The possible sets $A$ are exactly the subsets of
 $U_3\cap(P(y)\setminus\{y\})$ for which $T:A\to A\cup\{y\}$
-is bijective. Indeed the predecessor at each step is unique
-in $A$, and every selected site reaches $y$. The latter condition
-rules out adding unrelated orbits. This family is compact by the
-same finite tests as before. Apply \cref{lem_sparse_counting}
-to $A\cup\{y\}$ with the one exception $y$. Thus $F$ is continuous
-on the family, and \eqref{endpoint_factor} telescopes with a
-single denominator $h(y)$ in the product of $q(x)^{-1}$.
+is bijective. Indeed, each step has a unique predecessor in $A$,
+and every selected site reaches $y$. Requiring every site to reach
+the target rules out unrelated orbits. The same finite tests as
+before show that this family is compact. Applying
+\cref{lem_sparse_counting} to $A\cup\{y\}$ with the single exception
+$y$ gives continuity of $F$ on the family. By \eqref{endpoint_factor},
+telescoping leaves a single denominator $h(y)$ in the product of
+$q(x)^{-1}$.
 
 Truncating an inverse path gives first visits with marks tending
 to $F(A)$. Since $y_i\to\infty$, \cref{arrival_support}\textup{(a)}
-puts every such limit in $K'_y$. Conversely, each generating
-visitor $x\in U_3$ with $x\ge y$ gives an inverse path by continuing
-backwards with all doublings of $x$. The new sites exceed $y$,
-so we still have first visits. No site can repeat on a first
-visit and the doublings do not change the mark. This proves
-equality by compactness.
+puts every such limit in $K'_y$. Conversely, for each generating
+visitor $x\in U_3$ with $x\ge y$, extend the inverse path by repeatedly
+doubling $x$. The new sites exceed $y$, so the extended path still gives
+first visits. No site can repeat before the first hit, and the doublings
+leave the mark unchanged. Compactness gives a closed set of products
+containing all these marks, which proves equality.
 
 On escape, adjoining the forward orbit of $y$ to $A$ gives a
 member of $\mathcal B_C$. Conversely each member containing
@@ -852,51 +880,49 @@ satisfies
 \end{corollary}
 
 \begin{proof}
-Minimize the two products in \cref{endpoint_complete} on $C$.
-A minimizing selection there can replace the selection in
-any global maximizer. Requiring $x$ also requires $Tx$, so
-$d_*(Tx)\le d_*(x)$. Equality is the displayed condition
-since $D_\infty(x)=p(x)D_\infty(Tx)$.
+Minimizing the two products in \cref{endpoint_complete} on $C$ gives
+the first assertion. A minimizing selection on this component can
+replace the selection in any global maximizer. Requiring $x$ also
+requires $Tx$, so $d_*(Tx)\le d_*(x)$. Equality is equivalent to
+the displayed condition since $D_\infty(x)=p(x)D_\infty(Tx)$.
 
-On a maximizing orbit $d_*=b_C$. Conversely, suppose $d_*$
-is constant on a two-sided orbit. It meets a maximizing orbit
-and hence the constant is $b_C$. Each finite part is contained
-in some maximizer, by taking the earliest of its sites. By
-compactness one maximizer contains the whole orbit.
+On a maximizing orbit $d_*=b_C$. Conversely, suppose $d_*$ is constant
+on a two-sided orbit. The orbit meets a maximizing orbit, so the
+constant is $b_C$. For each finite part, a maximizer containing its
+earliest site contains the whole part by forward closure. Compactness
+then gives a single maximizer containing the whole orbit.
 \end{proof}
 
-This argument allows more than one maximizing orbit on a
-component. In that case the intersection of the maximizing
-sets there is a forward ray. Indeed it contains a common tail,
-and if it contained a two-sided orbit there would be no room
-for a different choice. The first site of the common ray must
-have two different predecessors in $U_3$ used by different
-maximizers. At each fixed odd level, only finitely many odd sites
-are used across all maximizers. The conditions specifying the
-chosen odd site on that level are disjoint open sets covering
-a compact space.
+The argument allows more than one maximizing orbit in a component.
+In that case the intersection of the maximizing sets in the component
+is a forward ray. Indeed, the intersection contains a common tail,
+and a shared two-sided orbit would determine the entire selection
+in the component. At the first site of the common ray, two distinct
+predecessors in $U_3$ must occur among the maximizing sets. At each
+fixed odd level, only finitely many odd sites occur across all
+maximizers. The conditions specifying the chosen odd site on that
+level form a disjoint open cover of a compact space, so only finitely
+many are nonempty.
 
 \subsection{A finite graph of first returns}
 
-We give a second rational approximation from above to $\mathcal P$.
-This one uses forward steps from a finite interval. It also works
-when we forbid a site. The latter version tests which sites all
-maximizing sets must contain.
+Forward steps from a finite interval give a second rational
+approximation to $\mathcal P$ from above. We can also forbid a site
+to test whether every maximizing set must contain it.
 
-Put $I_n=U_3\cap[1,2^n]$. At each $x\in I_n$ draw one arrow to
-the first positive return to $I_n$ if it occurs by time $n$.
-Give the arrow its duration in steps of $T$. If there is no
-such return, leave $x$ without an outgoing arrow. A choice of
-vertices is feasible if it is closed under the arrows and no
-two chosen vertices have arrows to the same vertex. Let
+Put $I_n=U_3\cap[1,2^n]$. From each $x\in I_n$ draw an arrow to
+the site of its first positive return to $I_n$ if that return occurs
+by time $n$. Label the arrow with the duration in steps of $T$.
+If there is no such return, leave $x$ without an outgoing arrow.
+A set of vertices is feasible if it is closed under the arrows and
+no two chosen vertices have arrows to the same vertex. Let
 \[
       M_n=\max_{E\ \mathrm{feasible}}\prod_{x\in E}q(x).
 \]
-For example, $I_3=\{1,2,4,5,7,8\}$. We have the cycle $1,2$
-and the path $5\to8\to4\to2$, while $7$ has no return in
-three steps. The best choice is $\{1,2,7\}$ and
-$M_3=(4/3)(30/29)$. The freedom to keep $7$ disappears when
-enough of its orbit is taken into account.
+For example, $I_3=\{1,2,4,5,7,8\}$. The graph contains the cycle $1,2$
+and the path $5\to8\to4\to2$, while $7$ has no return in three steps.
+The best choice is $\{1,2,7\}$ and $M_3=(4/3)(30/29)$. Following
+the orbit of $7$ far enough rules out this extra vertex.
 
 \begin{theorem}[First-return approximation]\label{endpoint_graph}
 For $n\ge1$ the rational numbers
@@ -916,16 +942,16 @@ choices, the same conclusions hold with limit
 
 \begin{proof}
 \emph{Restriction.} For $k\le n$, every arrow at level $k$
-is a path of arrows at level $n$. The intermediate returns
-to $I_n$ split a time at most $k$ into durations at most $n$.
-Thus a feasible choice restricts to one at level $k$. Indeed
-the chosen arrows leading back from a selected site are unique,
-so the preceding visit to $I_k$, if present, is unique. The
-same argument gives feasibility on restriction of an admissible
-set. We will also use the following consequence at level $k$.
-Among chosen starts $x$ with $T^kx\in I_k$, the images $T^kx$
-are chosen and distinct. Reverse the unique arrows until their
-durations add to $k$. This works even on a cycle.
+is a path of arrows at level $n$. Intermediate returns to $I_n$
+split a time at most $k$ into durations at most $n$. Thus any
+feasible choice restricts to a feasible choice at level $k$.
+Tracing the unique incoming arrows among chosen vertices determines
+the preceding visit to $I_k$ whenever it exists. The same argument
+applies to the restriction of an admissible set. At level $k$,
+among chosen starts $x$ with $T^kx\in I_k$, the images $T^kx$
+are chosen and distinct. To recover a start, trace the unique
+incoming arrows backward until their durations sum to $k$.
+This works even on a cycle.
 
 \smallskip
 \noindent\emph{The cost of new sites.}
@@ -936,26 +962,28 @@ For $j\le k$ and $1\le x\le2^k$, the signed form of
 \end{equation}
 Let $A_k=\#(E\cap I_k)$ for a feasible choice at level $n$ and
 let $J$ have the binomial law with $k$ fair trials. Of the $A_k$
-starts at most $A_{k-1}$ land in $I_{k-1}$ after $k$ steps.
-All the others have $3^{J_k(x)}>2^{k-1}$ by \eqref{endpoint_signed}.
-There is at most one start per word, so
+starts at most $A_{k-1}$ land in $I_{k-1}$ after $k$ steps, since
+these images are distinct. All the others have $3^{J_k(x)}>2^{k-1}$
+by \eqref{endpoint_signed}. There is at most one start per parity
+word, so
 \[
       A_k-A_{k-1}\le 2^k p_k,\qquad
       p_k=\Pr(3^J>2^{k-1})\qquad(1\le k\le n).
 \]
 Every new site $x>2^{k-1}$ has $\ln q(x)<1/(4x)<2^{-k-1}$.
 Thus the new sites at level $k$ contribute at most $p_k/2$ to the
-logarithm. Restricting a maximizing choice gives in particular
-$\ln M_k-\ln M_{k-1}\le p_k/2$.
+logarithm of the product. Restricting a maximizing choice gives
+\[
+ \ln M_k-\ln M_{k-1}\le p_k/2.
+\]
 
-To bound $p_k$ take $\lambda=\log_3 2$,
-$t=\lambda/(1-\lambda)$ and $\rho=2^{-\eta}$. Condition on
-the number $J'$ of successes in the first $k-1$ trials.
-If $J'=j$ then the chance of exceeding $\lambda(k-1)$ after
-the last trial is at most $t^{j-\lambda(k-1)}$. Indeed, in the
-intermediate case $j\le\lambda(k-1)<j+1$ this chance is $1/2$,
-less than $1/t$ by \cref{lem_sparse_integer_inequalities}.
-Thus
+To bound $p_k$ take $\lambda=\log_3 2$, $t=\lambda/(1-\lambda)$
+and $\rho=2^{-\eta}$. Condition on the number $J'$ of successes in
+the first $k-1$ trials. Given $J'=j$, the probability of exceeding
+$\lambda(k-1)$ after the last trial is at most $t^{j-\lambda(k-1)}$.
+In the intermediate case $j\le\lambda(k-1)<j+1$ this probability
+is $1/2$, which is less than $1/t$ by
+\cref{lem_sparse_integer_inequalities}. Thus
 \[
       p_k\le\E\,t^{J'-\lambda(k-1)}
          =\left(\frac{1+t}{2t^\lambda}\right)^{k-1}
@@ -968,51 +996,54 @@ Hence for $k\ge2$,
        =15(r^{k-1}-r^k)
        <15\ln\frac{1-r^k}{1-r^{k-1}} .
 \]
-This proves strict decrease and gives a summable bound on
-the logarithms from the successive intervals.
+This proves that the corrected maxima decrease strictly and gives a
+summable bound on the logarithmic contributions of successive intervals.
 
 \smallskip
 \noindent\emph{The limit.}
-Every admissible set restricts to a feasible choice, so the
-limit is at least $\mathcal P$. Conversely take a coordinatewise
-convergent subsequence of finite optimizers, declaring sites
-outside $I_n$ absent. Its limit is admissible. Every fixed
-one-step arrow is present at all sufficiently large levels,
-as are both arrows in any collision. The uniform tail just
-proved passes the products to the limit. Since the correction
-tends to one, the limit is $\mathcal P$. The proof is unchanged
-if a specified site is forbidden, with no extra restriction at
-levels omitting that site.
+Every admissible set restricts to a feasible choice, so the limit
+is at least $\mathcal P$. Conversely, take a coordinatewise convergent
+subsequence of finite optimizers, treating sites outside $I_n$ as
+absent. The limiting set is admissible. Every fixed one-step arrow
+appears at all sufficiently large levels, as do both arrows in any
+collision. The uniform tail bound just proved ensures convergence
+of the products to the product on the limiting set. Since the
+correction tends to one, the limit is $\mathcal P$. The proof is
+unchanged if a specified site is forbidden, with no extra restriction
+at levels that omit that site.
 
 \smallskip
 \noindent\emph{Finding the maximum.}
-To forbid a site, discard it and every vertex leading to it
-along graph arrows. Choose all remaining directed cycles. No chosen path can enter a cycle
-from outside, as it would give a second incoming arrow. In
-each remaining component ending at a vertex without an outgoing
-arrow, take a path of largest product ending there. The best
-product up to $v$ is
+To forbid a site, discard it and every vertex leading to it along
+graph arrows. Choose all remaining directed cycles. A chosen path
+entering a cycle from outside would give a second incoming arrow.
+In each remaining component ending at a vertex without an outgoing
+arrow, take a path of largest product ending there. The largest
+product of a path ending at $v$ is
 \[
  L(v)=q(v)\max\bigl(\{1\}\cup\{L(u):u\to v\}\bigr).
 \]
-Compute once per vertex, beginning at the leaves. Multiplying
-the terminal values and the cycle products costs a linear number
-of rational operations. This counts operations, without bounding
-their bit cost.
+Evaluate this recurrence once per vertex, beginning at the leaves.
+Multiplying the terminal values and the cycle products costs a linear
+number of rational operations. The count gives no bound on the bit
+cost of those operations.
 
-It remains to count the evaluations needed to construct the
-graph. For $j\ge1$, a start requiring step $j+1$ has $T^jx>2^n$, hence
-$J_j(x)>\lambda j$ by \eqref{endpoint_signed} with $k=n$.
-For $1\le j<n$, the fraction of all $2^n$ inputs passing
-this last test is at most $\rho^j$ by the same exponential
-moment. Thus even following the paths separately costs
-at most $2^n\sum_{j\ge0}\rho^j$ evaluations.
+For $j\ge1$, a start needs step $j+1$ in the graph construction only if
+$T^jx>2^n$, hence $J_j(x)>\lambda j$ by \eqref{endpoint_signed}
+with $k=n$. For $1\le j<n$, the same exponential moment bounds the
+fraction of all $2^n$ inputs passing this test by $\rho^j$.
+Thus even when we follow the paths separately, the number of
+evaluations is at most
+\[
+ 2^n\sum_{j\ge0}\rho^j.\qedhere
+\]
 \end{proof}
 
-The estimates control future increases. A large drop could
-still occur late, as distinct paths can first meet far beyond
-the region examined. The following implication identifies
-what an approximation from the other side would give.
+The estimates control future increases. A large drop could still occur
+late, since distinct paths can first meet far beyond the region
+examined. Computable lower bounds converging to the full product
+would let us detect a strict drop in the maximum when a site is
+forbidden.
 
 \begin{corollary}[Conditional decision tests]\label{endpoint_compute}
 If a computable sequence of rational lower bounds tends to
@@ -1025,21 +1056,21 @@ on positive integer inputs.
 \end{corollary}
 
 \begin{proof}
-Forbidding a site $z$ lowers the maximum strictly if and only
-if every maximizer contains $z$, by compactness. Under the
-hypothesis one can recognize strict loss by finding a corrected
-upper bound from \cref{endpoint_graph} for the restricted problem
-below a lower bound for the unrestricted one. For each $x$
-search in parallel for this inequality at $z=T^j x$ for
-$j=0,1,\ldots$. By the common tail in \cref{endpoint_maximum}
-the search halts with some time $b(x)$.
+By compactness, forbidding a site $z$ lowers the maximum strictly
+if and only if every maximizer contains $z$. Under the hypothesis
+we can detect a strict loss when a corrected upper bound from
+\cref{endpoint_graph} for the restricted problem falls below a lower
+bound for the unrestricted problem. For each $x$ we search for this
+inequality in parallel at the sites $z=T^j x$ for $j=0,1,\ldots$.
+The common tail in \cref{endpoint_maximum} ensures that the search
+halts with some time $b(x)$.
 
-Every maximizing set contains $1,2$ and $T^{b(x)}x$. Injectivity
-there shows that $x$ reaches one if and only if
+Every maximizing set contains $1,2$ and $T^{b(x)}x$. Injectivity on
+that set shows that $x$ reaches one if and only if
 $T^{b(x)}x\in\{1,2\}$. For two starts take $j=\max(b(x),b(y))$.
-Agreement at an earlier time persists to $j$, and agreement
-at a later time can be cancelled back to $j$ on a maximizing
-set. Thus a single comparison decides the second question.
+Agreement at an earlier time persists to $j$, and injectivity on a
+maximizing set lets us trace agreement at a later time back to $j$.
+Thus a single comparison decides the second question.
 \end{proof}
 
 These tests require lower bounds converging to the full product.
@@ -1050,11 +1081,11 @@ gives $\mathcal P_z\ge4/3$.
 \subsection{Limits of the whole profile}
 
 For $y\in U$ normalize the first-visit measure to
-$\widehat\mu_y=\mu_y/d(y)$. Fix a clock of \cref{arrival_profile},
+$\widehat\mu_y=\mu_y/d(y)$. Fix a clock as in \cref{arrival_profile},
 with relatively prime nonnegative costs $a,b$ at even and odd
-departures and period $P=b+a(\theta-1)$. Here $P$ denotes the
-period, distinct from the visitor set $P(y)$ and the product $P_n$.
-For $[z]_P\in[0,P)$ denoting reduction modulo $P$, put
+departures and period $P=b+a(\theta-1)$. Here $P$ denotes the period,
+distinct from the visitor set $P(y)$ and the product $P_n$.
+Writing $[z]_P\in[0,P)$ for reduction modulo $P$, define
 \[
  f_P(z)=\frac{P\ln2}{2^P-1}2^{[z]_P},\qquad
  \Omega_{y,P}(z)=\int f_P(z+\log_2u)\,d\widehat\mu_y(u).
@@ -1065,8 +1096,8 @@ mean one over a period. The kernel $f_P$ has a downward jump of
 size $P\ln2$ at zero.
 
 \begin{theorem}[Limits at large targets]\label{endpoint_profiles}
-As $y\to\infty$ in $U$, including periodic targets, the possible
-weak limits of $\widehat\mu_y$ along sequences are exactly
+As $y\to\infty$ in $U$, including periodic targets, the weak
+subsequential limits of $\widehat\mu_y$ are exactly
 \[
  \boldsymbol\delta_1\quad\text{and}\quad
  \sigma_C/d_C\quad(C\ \text{escaping}).
@@ -1092,70 +1123,73 @@ We apply the support and probability comparisons of
 
 \smallskip
 \noindent\emph{The least visitor.}
-From any sequence tending to infinity take a subsequence on
+Every sequence of targets tending to infinity has a subsequence on
 which $\min P(y)\to\infty$ or one fixed start reaches every $y$.
-In the first case all departures before the first hit are at
-least $\min P(y)$. The distinct-site estimate puts the entire
-support in $[1-o(1),1]$. This case occurs unconditionally. For
-$k\ge2$ with $3\nmid k$, the targets
+Indeed, if the minima stay bounded on a subsequence, some start
+recurs infinitely often as the least visitor. In the first case
+all departures before the first hit are at least $\min P(y)$.
+The distinct-site estimate puts the entire support in $[1-o(1),1]$.
+Such a sequence of targets exists unconditionally. For $k\ge2$ with
+$3\nmid k$, the targets
 \[
                          y_k=(4^k-1)/3
 \]
 are units since $4$ has order three modulo nine. They satisfy
-$Sy_k=1$. A start visits at most one such target, so the finitely
-many bounded starts eventually miss them all.
+$Sy_k=1$. A start visits at most one such target, so the starts
+below any fixed bound eventually miss all these targets.
 
-In the second case the fixed visitor has infinitely many images,
-hence escapes. After it meets the chosen ray of its component
-$C$, all subsequent odd sites lie on that ray. Thus eventually
-$y=z_i$ with $i\to\infty$. By \cref{odd_normalized},
-$\widehat\mu_{z_i}\Rightarrow\sigma_C/d_C$ with Hausdorff
-convergence of supports. Every escaping component gives its limit
-this way. For a weakly converging sequence, every subsequence
-therefore has a further subsequence whose supports converge to
-the support of the given limit. This proves support convergence
-on the whole sequence.
+In the second case the fixed visitor has infinitely many images and
+therefore escapes. Once its orbit meets the chosen ray of its component
+$C$, all subsequent odd sites lie on that ray. Thus eventually $y=z_i$
+with $i\to\infty$. By \cref{odd_normalized},
+$\widehat\mu_{z_i}\Rightarrow\sigma_C/d_C$ with Hausdorff convergence
+of supports. Every escaping component gives its limit this way.
+If the measures converge weakly, every subsequence therefore has a
+further subsequence whose supports converge to the support of that
+weak limit. Hence the supports converge along the full sequence.
 
 \smallskip
 \noindent\emph{Convergence on the phase circle.}
 The map $u\mapsto[-\log_2u]_P$ into the circle is continuous on
 $[D_*,1]$. Convolution with a continuous periodic kernel takes weak
-convergence of probabilities to uniform convergence. Indeed its
-translates form a compact family in the uniform norm, so a finite
-net of test functions suffices. Approximate $f_P$ in $L^1$ by
-continuous kernels. Convolution with a probability contracts
-$L^1$, giving the asserted first-norm convergence. Conversely any
-sequence of profiles converging in this norm has a subsequence
-on which the underlying laws converge weakly by compactness. This
-exhausts the possible profile limits.
+convergence of probability measures to uniform convergence.
+The translates of the kernel form a compact family in the uniform
+norm, so a finite net of test functions suffices. We can approximate
+$f_P$ in $L^1$ by continuous kernels. Since convolution with a
+probability measure contracts $L^1$, the profiles converge in that
+norm. Conversely, any sequence of profiles converging in this norm
+has a subsequence on which the underlying laws converge weakly by
+compactness. This accounts for every possible profile limit.
 
-On a fixed ray the normalized scaled laws $\widetilde\mu_i/d(z_i)$ give
-uniform convergence after convolution, by variation convergence
-and boundedness of the kernel. The resulting functions are
+On a fixed ray the normalized scaled laws $\widetilde\mu_i/d(z_i)$
+converge in total variation, so convolution with the bounded kernel
+gives uniform convergence. The resulting functions are
 $\Omega_{z_i,P}(z+\log_2\lambda_i)$. The limit $\Omega_{C,P}$ is
-continuous by dominated convergence, since its phase law has no
-atoms by \cref{endpoint_component}. Thus the translations tending
-to zero can be removed in the uniform norm.
+continuous by dominated convergence, since its phase law has no atoms
+by \cref{endpoint_component}. As the translations tend to zero,
+uniform continuity of the limit gives the same uniform convergence
+for the untranslated profiles.
 
 For the point mass limit the supports shrink to $\{1\}$, and
-$\widehat\mu_y$ has no atom at $1$. Hence $\Omega_{y,P}(0)$
-tends to $f_P(0^-)$, since $\log_2u$ approaches zero from below.
-The difference from $f_P(0)$ tends to the full jump. This is also
-a lower bound in the limit for the essential supremum by continuity
-from the right. The oscillation of $f_P$ bounds every such
-difference from above.
+$\widehat\mu_y$ has no atom at $1$. Hence $\Omega_{y,P}(0)$ tends to
+$f_P(0^-)$, since $\log_2u$ approaches zero from below. The difference
+from $f_P(0)$ tends to the full jump. Right continuity gives the same
+lower bound for the limit inferior of the essential suprema. The
+oscillation of $f_P$ gives the matching upper bound.
 \end{proof}
 
-In the case $\min P(y)\to\infty$ even the unnormalized masses
-$d(y)$ tend to zero. Otherwise, for some $\epsilon>0$ a subsequence
-has $d(y)\ge\epsilon$ and lies in one component $C$, since
+When $\min P(y)\to\infty$, even the unnormalized masses $d(y)$ tend
+to zero. Otherwise, for some $\epsilon>0$ the inequality $d(y)\ge\epsilon$
+holds on a subsequence in a single component $C$, since
 $\sum_C d_C=1$. Fix a unit $v$ there with $d_C-d(v)<\epsilon$,
-taking a cycle site or a sufficiently late ray site. Then
-$P(y)$ meets $P(v)$. Eventually $v$ cannot reach $y$, so $y$
-reaches $v$ and every visitor to $y$ first hits $v$ through $y$.
-Consequently $\mu_v$ dominates the image of $\mu_y$ under
-$u\mapsto D_y^{(v)}u$, by testing nonnegative continuous functions
-at the same cutoff. This puts mass at least $\epsilon$ in intervals
+taking a cycle site or a sufficiently late ray site. Then $P(y)$
+meets $P(v)$. Eventually $v$ cannot reach $y$, so $y$ reaches $v$,
+and every visitor to $y$ first hits $v$ through $y$. Testing
+nonnegative continuous functions at the same cutoff shows that
+$\mu_v$ dominates the image of $\mu_y$ under $u\mapsto D_y^{(v)}u$.
+The diameters of the image supports tend to zero, since the original
+supports shrink to a point and the scaling factors are at most one.
+Thus the fixed measure gives mass at least $\epsilon$ to intervals
 of vanishing length, contrary to the interval bound in
 \cref{arrival_support}.
 
@@ -1171,20 +1205,19 @@ each of the limits
  \widehat\mu_y\Rightarrow\boldsymbol\delta_1,\qquad
  \|\Omega_{y,P}-f_P\|_1\to0
 \]
-where in the last test one can use any one fixed clock.
+for any one fixed clock in the last limit.
 \end{corollary}
 
 \begin{proof}
-The moment identity is that of \cref{mass_first_visit}. The first
-two tests are in \cref{mass_uniformity}. Without escape,
-\cref{endpoint_profiles} gives the last two limits. On an
-escaping ray the limiting support has minimum $b_C<1$, and the
-continuous limiting profile cannot agree almost everywhere with
-$f_P$ because of the jump. For an explicit separation of the
-means take an escaping unit $z$ and $y=S^jz$ with $j\ge1$.
-Every visitor to $z$ reaches $y$ first through $z$. Those starts
-have marks at most $1/f(z)$ at $y$. At a common cutoff they
-therefore give, on passing to the limit,
+The moment identity follows from \cref{mass_first_visit}. The first
+two tests are in \cref{mass_uniformity}. In the absence of escape,
+\cref{endpoint_profiles} gives the last two limits. On an escaping
+ray the limiting support has minimum $b_C<1$, and the continuous
+limiting profile cannot agree almost everywhere with $f_P$ because
+of the jump. To bound the difference of the means explicitly, take
+an escaping unit $z$ and $y=S^jz$ with $j\ge1$. Every visitor to $z$
+reaches $y$ first through $z$. Those starts have marks at most $1/f(z)$
+at $y$. Counting them at a common cutoff and passing to the limit gives
 \[
              1-e_y\ge\frac{d(z)}{(3z+1)d(y)}
                          \ge\frac{d(z)}{3z+1}>0
@@ -1195,9 +1228,8 @@ by \cref{theorem_b_densities}\textup{(1)}.
 \subsection{The two signs of the error}
 
 In the extrema below the targets range over $U\setminus\{1\}$.
-The target $1$ would always give $a_n(1)/m(1)\to0$. Let $\iota$
-be one if there is a cycle other than $1,2$ and zero otherwise.
-Put
+We exclude $1$ because $a_n(1)/m(1)\to0$. Let $\iota$ be one if
+there is a cycle other than $1,2$ and zero otherwise. Put
 \[
  G=\max\bigl(\{1\}\cup\{1/b_C:C\ \text{escaping}\}\bigr).
 \]
@@ -1217,35 +1249,41 @@ $G$ eventually.
 \end{theorem}
 
 \begin{proof}
-For every escaping unit $y$ in $C$ the unit visitors give
-$D_\infty(y)m(y)\ge b_C$, since $D_\infty(x)=D_\infty(y)D_x^{(y)}$
-on $P(y)$. Thus $a_n(y)/m(y)\le1/b_C$. Along the chosen ray
-of $C$, $m(y)\to b_C$ by \cref{endpoint_moving}. At each fixed
-$n$, $a_n(y)\to1$ by \eqref{endpoint_offset}. This proves the
-assertion on escaping targets.
+For every escaping unit $y$ in $C$, comparison over unit visitors gives
+\[
+ D_\infty(y)m(y)\ge b_C,
+\]
+since $D_\infty(x)=D_\infty(y)D_x^{(y)}$ on $P(y)$.
+Thus $a_n(y)/m(y)\le1/b_C$. Along the chosen ray of $C$, we have
+$m(y)\to b_C$ by \cref{endpoint_moving}. At each fixed $n$,
+$a_n(y)\to1$ by \eqref{endpoint_offset}. Hence the ratios approach
+the upper bound along this ray, as required for escaping targets.
 
-Among nonescaping targets $m(y)\to1$ at infinity, even if there
-are infinitely many cycles. Indeed the nonescaping starts in any
-bounded set have only finitely many forward images. For all other
-nonescaping targets the distinct-site bound applies with that set
-excluded. Hence $a_n(y)/m(y)\le1/m(y)=1+o(1)$ there uniformly in
-$n$. On each remaining finite set, the positive part of the excess
-over one tends to zero by \cref{endpoint_fixed}. The unit parents
-of $1$ in \cref{endpoint_profiles} give ratios tending to one
-at every fixed depth. This proves the two upper limits and the
-eventual equality when $G>1$.
+Among nonescaping targets $m(y)\to1$ at infinity, even if there are
+infinitely many cycles. The nonescaping starts in any bounded set
+have only finitely many forward images. For nonescaping targets
+outside those images, the distinct-site bound applies with the
+bounded set excluded. Hence
+\[
+ a_n(y)/m(y)\le1/m(y)=1+o(1)
+\]
+uniformly in $n$. On each remaining finite set, the positive part of
+the excess over one tends to zero by \cref{endpoint_fixed}. The unit
+parents of $1$ in \cref{endpoint_profiles} give ratios tending to one
+at every fixed depth. This proves the two upper limits and eventual
+equality when $G>1$.
 
-Off cycles $a_n(y)\ge m(y)$. Thus the infimum is one at every
-depth if $\iota=0$. If $\iota=1$, at any one odd site of the
-additional cycle the ratio tends to zero.
+Off cycles $a_n(y)\ge m(y)$. Thus if $\iota=0$ the infimum is one
+at every depth. If $\iota=1$, the ratio tends to zero at any odd site
+of the additional cycle.
 \end{proof}
 
 \begin{proof}[Proof of \cref{theorem_n_inverse_duration}\textup{(2) and (3)}]
-The strict decrease and fixed-target limits are
-\cref{endpoint_fixed}, and the two extrema are \cref{endpoint_test}.
-The bounds on $b_C$ follow from the distinct-site estimate on
-escape. The product assertion is \cref{endpoint_product} and
-the maximum assertion is \cref{endpoint_adjacent}.
+The strict decrease and fixed-target limits follow from
+\cref{endpoint_fixed}, and the two extrema from \cref{endpoint_test}.
+The bounds on $b_C$ follow from the distinct-site estimate on escape.
+The product formula follows from \cref{endpoint_product} and the
+maximum formula from \cref{endpoint_adjacent}.
 \end{proof}
 
 To retain the sign while keeping the error bounded, set
@@ -1255,7 +1293,7 @@ To retain the sign while keeping the error bounded, set
 \]
 
 \begin{corollary}[The signed limits]\label{endpoint_trichotomy}
-We have
+The two suprema satisfy
 \[
  R_n^+\downarrow\limsup_{y\to\infty}\frac{1-m(y)}{1+m(y)}
               =\frac{G-1}{G+1}<1,\qquad
@@ -1280,24 +1318,25 @@ uniform convergence is equivalent to absence of escape.
 \end{corollary}
 
 \begin{proof}
-Apply the increasing function $u\mapsto(u-1)/(u+1)$ to the ratios
-in \cref{endpoint_test}. Pointwise decrease gives the indicated
-monotonicities. Take the larger of the two suprema for the absolute
-error. Since $D_*\le a_n(y)+m(y)\le2$, the zero test is unchanged
-for the unscaled difference. On nonperiodic targets only the
-positive sign occurs, and the unit parents of $1$ still give
+Applying the increasing function $u\mapsto(u-1)/(u+1)$ to the ratios
+in \cref{endpoint_test} gives the two limits. Pointwise decrease
+gives the indicated directions of convergence. The larger of the two
+suprema is the supremum of the absolute error. Since
+$D_*\le a_n(y)+m(y)\le2$, the absolute error tends uniformly to
+zero exactly when the unscaled difference does. On nonperiodic targets
+only the positive sign occurs, and the unit parents of $1$ still give
 ratios approaching one.
 \end{proof}
 
 \subsection{Other ranks and the source restriction}
 
 \begin{corollary}[Moving finite ranks]\label{endpoint_ranks}
-At each $n\ge1$ and $y\in U$ rank the odd sources of $S^nx=y$
-by increasing $x2^{-H_n(x)}$. One may first retain any nonempty
-set of classes of this normalized value modulo a power of three.
-Let $\widetilde a_n(y)=Q_n(x)^{-1}$ at any positive integer rank
-in the retained list. The modulus, classes and rank may depend on
-$n,y$.
+For each $n\ge1$ and $y\in U$, rank the odd sources of $S^nx=y$
+by increasing $x2^{-H_n(x)}$. Before ranking, we may restrict this
+normalized value to any nonempty set of residue classes modulo a
+power of three. Define $\widetilde a_n(y)=Q_n(x)^{-1}$ using the
+source at any positive integer rank in the retained list. The modulus,
+classes and rank may depend on $n,y$.
 
 The fixed-target limits in \cref{endpoint_fixed} and the absolute
 trichotomy in \cref{endpoint_trichotomy} hold with $\widetilde a_n$
@@ -1308,21 +1347,23 @@ signed limits are unchanged.
 
 \begin{proof}
 For unit lists \cref{rank_ordering} gives
-$a_n(y)\le\widetilde a_n(y)<a_{n-1}(y)$. The upper endpoint is
-excluded because infinitely many predecessors of the preceding winner
-survive in each allowed class. These inequalities imply strict
-decrease even for moving ranks, and squeezing between consecutive
-depths proves all the stated limits for units.
+\[
+ a_n(y)\le\widetilde a_n(y)<a_{n-1}(y).
+\]
+The upper inequality is strict because each allowed class contains
+infinitely many predecessors of the preceding winner. These inequalities
+give strict decrease even when the rank varies, and comparison with
+the two consecutive depths proves all the stated limits for units.
 
 For arbitrary odd lists put $\alpha(x)=1/f(x)$. The same upper
 bound holds, and deleting the first factor gives the lower bound
 \[
           \alpha(x)a_{n-1}(y)\le\widetilde a_n(y)<a_{n-1}(y).
 \]
-At fixed nonperiodic $y$, each bounded start can hit only once.
-Thus $x\to\infty$ uniformly over the choices as $n\to\infty$.
-At periodic $y$ the upper bound suffices. This proves the
-fixed-target assertions. At fixed $n$ we still have
+At fixed nonperiodic $y$, each start in a bounded set can hit the
+target only once. Thus $x\to\infty$ uniformly over the choices as
+$n\to\infty$. At periodic $y$ the upper bound suffices. This proves the
+fixed-target limits. For fixed $n$, we still have
 $\widetilde a_n(y)\to1$ as $y\to\infty$ by \eqref{endpoint_offset}.
 
 For the absolute error, suppose $y$ is nonperiodic and $n\ge3$.
@@ -1340,40 +1381,39 @@ $\widetilde a_n(y)=\alpha(x)D_v^{(y)}$,
  m(y)\le D_v^{(y)}\le\alpha(v)\alpha(Sv)\le\alpha(x),
  \qquad m(y)^2\le\widetilde a_n(y)\le1 .
 \]
-On this interval $|(\widetilde a_n-m)/(\widetilde a_n+m)|$ is at most
-$(1-m)/(1+m)$, its value at both ends. If there is no
-other cycle, the error tends to zero on each finite set of targets,
-while this bound on the tail gives upper limit at most
-$(G-1)/(G+1)$ by \cref{endpoint_test}. Taking $y\to\infty$
-first at each fixed depth gives the matching lower bound.
-An additional cycle gives absolute limit one at each of its odd
-targets. This proves the trichotomy.
+The maximum of $|(\widetilde a_n-m)/(\widetilde a_n+m)|$ is
+$(1-m)/(1+m)$ at both endpoints. If there is no other
+cycle, the error tends to zero on each finite set of targets. For
+large targets the upper limit is at most $(G-1)/(G+1)$ by
+\cref{endpoint_test}. Taking $y\to\infty$ first at fixed depth
+gives the matching lower bound. At each odd target on an additional
+cycle the absolute error tends to one.
 \end{proof}
 
-The signed comparison uses $\widetilde a_n\ge a_n$ for unit lists.
-At $y=5$ the odd predecessors $(5\cdot2^g-1)/3$ have positive odd gaps
-$g$. The first, $3$, gives $9/10$ while the first unit, $13$,
-gives $a_1(5)=39/40$. Thus this lower bound fails for general
-lists.
+The signed comparison uses $\widetilde a_n\ge a_n$, which may fail
+if we allow nonunits.
+At $y=5$ the odd predecessors $(5\cdot2^g-1)/3$ have positive odd
+gaps $g$. The first, $3$, gives $9/10$, while the first unit,
+$13$, gives $a_1(5)=39/40$.
 
 \subsection{Reading the endpoint from the profile}
 
-The signed limits require no numerical phase estimate. With
-\eqref{endpoint_total_bound}, all the component factors other
-than the one at $1$ have product $3\mathcal P/4<6/5$. Thus
-$G<6/5$ and the middle value in \cref{endpoint_trichotomy} is
-less than $1/11$. We also have $b_C>5/6$ on escape and
-$B_C<6/5$ for every cycle other than $1,2$.
+The signed limits require no numerical phase estimate. By
+\eqref{endpoint_total_bound}, the product of all component factors
+except the one at $1$ is $3\mathcal P/4<6/5$. Thus $G<6/5$ and the
+middle value in \cref{endpoint_trichotomy} is less than $1/11$.
+We also have $b_C>5/6$ on escape and $B_C<6/5$ for every cycle
+other than $1,2$.
 
-The computation has a second use. For any clock we can read
-both the mean and the left endpoint from part of the profile.
-For the shortcut profile $\Omega_y=\Omega_{y,\theta}$ half a
-period suffices.
+For any clock, part of the profile determines the mean and left
+endpoint. Half a period suffices for $\Omega_y=\Omega_{y,\theta}$.
 
 \begin{corollary}[Recovery from a partial period]\label{endpoint_recovery}
-For a unit $y$ put $s_y=-\log_2 m(y)$. With $Q=2^P$ write
-$H(z)=2^{-z}\Omega_{y,P}(z)/\ln Q$. For $\ell_0=\log_2(40/27)$
-and any $L\in[\ell_0,P]$,
+For a unit $y$ put $s_y=-\log_2 m(y)$. With $Q=2^P$ define
+\[
+ H(z)=2^{-z}\Omega_{y,P}(z)/\ln Q.
+\]
+For $\ell_0=\log_2(40/27)$ and any $L\in[\ell_0,P]$,
 \[
  e_y=(Q-1)H(L),\qquad
  s_y=\min\{z\in[0,L]: H(z)=H(L)\}.
@@ -1400,32 +1440,29 @@ The same argument applies to $\sigma_C/d_C$ by
 \cref{endpoint_component}, since $b_C>5/6$.
 \end{proof}
 
-We can even let the clock vary with $y$ in the last test
-of \cref{endpoint_mean}, provided we take the average over the
-period. For every choice of the costs we have
+The clock may vary with $y$ in the last test of \cref{endpoint_mean},
+provided we average over the period. For every choice of costs,
 \begin{equation}\label{endpoint_uniform_clock}
  \frac{1-e_y}{27}\le
  \frac{Q-40/27}{Q-1}(1-e_y)
  \le\frac1{2P}\int_0^P|\Omega_{y,P}(z)-f_P(z)|\,dz
  \le 1-e_y .
 \end{equation}
-Indeed the middle integral divided by two equals the integral
-of the negative part of $\Omega_{y,P}-f_P$, by equal means.
+Since the profiles have equal means, half the mean absolute difference
+equals the mean of the negative part of $\Omega_{y,P}-f_P$.
 On $[\ell_0,P)$ we have $\Omega_{y,P}=e_y f_P$, which gives the
 lower bound since $Q\ge3/2$. For a single $u\in[27/40,1]$ the
 translate $f_P(z+\log_2u)$ is smaller than $f_P(z)$ only on
-$[-\log_2u,P)$ within the period. Integrating the negative part
-of the difference there gives
+$[-\log_2u,P)$ within the period. Integrating the negative part of
+the difference there gives
 \[
  P(1-u)\frac{Q-1/u}{Q-1}\le P(1-u).
 \]
-Average over $u$ for the upper bound. Thus absence of escape is
-equivalent to the vanishing of the mean absolute difference
-for any choice of clocks along the unit targets tending to infinity.
+Averaging over $u$ gives the upper bound. No orbit escapes if and
+only if the mean absolute difference tends to zero for every choice
+of clocks as the unit targets tend to infinity.
 
-The limits in the target concern the profiles obtained after
-the fixed-target limit in $X$. They give no uniform error in the
-date law as the target varies. The finite products and maxima
-can be computed at any fixed depth, but the criteria above give
-no depth at which the fate of all starts is decided. The Collatz
-conjecture remains open.
+We first let $X$ tend to infinity with the target fixed. This gives
+no error bound for the date law uniform in the target. The products
+and maxima are computable at each depth, but the criteria give no
+finite depth at which to decide the Collatz conjecture.

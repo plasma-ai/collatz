@@ -2,30 +2,32 @@
 \label{sec:inverse_frequencies}
 
 The odd starts $29$ and $7$ both reach $11$ in one odd return.
-Since $3\cdot29+1=8\cdot11$ and $3\cdot7+1=2\cdot11$, their
-shortcut durations differ by two. In the squared modulus of
+Since $3\cdot29+1=8\cdot11$ and $3\cdot7+1=2\cdot11$, the paths
+differ in length by two shortcut steps. In the squared modulus of
 $m_1(t)(11)$, the ordered pair $(29,7)$ contributes
 \[
  \frac1{203}\left(\frac{87/88}{21/22}\right)^{\mathrm i t}
      =\frac1{203}\exp\big(\mathrm i t\ln(29/28)\big).
 \]
-The frequency records the ratio of the two starts and the difference
-of their durations. Other pairs can give the same frequency.
-Bounding their contributions will let us determine from a single
-coefficient whether a given start visits one.
+The frequency depends on the ratio of the two starts and the
+difference between their durations. Several ordered pairs can have
+the same frequency. Bounding the contributions of the other pairs
+lets us determine from a single coefficient whether a given start
+visits one.
 
-Keep the odd sites above one, deleting visits to one. In particular,
-odd multiples of three are allowed as starts. Write
+We retain only odd sites above one and remove each path when it
+reaches one. Odd multiples of three are allowed as starts. Write
 \[
  E_n(t)=\|d_n(t)\|_2^2,\qquad
  A_{n,R}(\xi)=\frac1R\int_0^R e^{-\mathrm i t\xi}E_n(t)\,dt
  \qquad(R>0,\ \xi\in\R).
 \]
-Here $d_n=m_{n+1}-m_n$ uses all visits on the two dates, with
-opposite signs. By \cref{mass_norm_limit}, $E_n$ tends to $\mathcal D_2^2$
-uniformly on compact intervals. To prove
-\cref{theorem_o_inverse_mass}\textup{(3)} we need averages on
-intervals of unbounded length.
+In $d_n=m_{n+1}-m_n$, all visits at the later date enter with a
+positive sign and all visits at the earlier date with a negative
+sign. By \cref{mass_norm_limit}, $E_n$ converges to $\mathcal D_2^2$
+uniformly on compact intervals. The proof of
+\cref{theorem_o_inverse_mass}\textup{(3)} requires control of
+averages over intervals of unbounded length.
 
 \subsection{Pairs at a common endpoint}
 
@@ -34,12 +36,12 @@ $I^n_{ef}(x,z;d)$ indicate the two conditions
 \[
  S^{n+e}x=S^{n+f}z>1,\qquad H_{n+e}(x)-H_{n+f}(z)=d .
 \]
-After a meeting the two durations increase by the same amount at
-each further return. Hence this indicator is one on an interval of
-dates, possibly empty or infinite. Its eventual value $I_{ef}(x,z;d)$
-is one precisely when both starts miss one and the conditions hold
-at some $n\ge0$. Since $I^n_{11}=I^{n+1}_{00}$, we have
-$I_{11}=I_{00}$.
+After a meeting, the two durations increase by the same amount at
+each further return. The dates at which the indicator is one
+therefore form an interval, possibly empty or unbounded. Its
+eventual value $I_{ef}(x,z;d)$ is one precisely when neither start
+visits one and the conditions hold at some $n\ge0$. Since
+$I^n_{11}=I^{n+1}_{00}$, we have $I_{11}=I_{00}$.
 
 By \eqref{mass_phase} the term from $x$ in $m_j(t)$ has phase
 $\exp(-\mathrm i t c_j(x))$, where the natural logarithm of the
@@ -50,13 +52,15 @@ correction product is
 \]
 
 \begin{lemma}[Coefficients at finite dates]\label{frequency_coefficients}
-For each $n$, $E_n$ has an absolutely convergent exponential
-series. Its coefficient $B_n(\xi)=\lim_{R\to\infty}A_{n,R}(\xi)$
-is real, even in $\xi$ and zero unless $\exp(\xi)\in\Q$.
-When $\exp(\xi)$ is rational, write it uniquely as $2^{-d}u/v$
-with $d\in\Z$ and $u,v$ coprime positive odd integers.
-For each $e,f$ reduce
-$3^{f-e}u/v=p_{ef}/q_{ef}$ to lowest terms. Then
+For each $n$, $E_n$ has an absolutely convergent exponential series
+with coefficients
+\[
+ B_n(\xi)=\lim_{R\to\infty}A_{n,R}(\xi).
+\]
+The coefficients are real and even in $\xi$ and vanish unless
+$\exp(\xi)\in\Q$. When $\exp(\xi)$ is rational, write it uniquely as
+$2^{-d}u/v$ with $d\in\Z$ and $u,v$ coprime positive odd integers.
+For each $e,f$, write $3^{f-e}u/v=p_{ef}/q_{ef}$ in lowest terms. Then
 \begin{equation}\label{frequency_pairs}
  B_n(\xi)=\sum_{e,f=0}^1\frac{(-1)^{e+f}}{p_{ef}q_{ef}}
   \sum_{a\ge1\ \mathrm{odd}}
@@ -67,32 +71,38 @@ to the same expression with $I_{ef}$ in place of $I^n_{ef}$.
 \end{lemma}
 
 \begin{proof}
-In $E_n(t)$ pair the term at $n+e$ with the conjugate term at
-$n+f$ at the same site. The weight is $(-1)^{e+f}/(xz)$, and
-the frequency is
+In $E_n(t)$ we pair the term from date $n+e$ with the complex
+conjugate of the term from date $n+f$ at the same site. The pair
+has weight $(-1)^{e+f}/(xz)$ and frequency
 \begin{equation}\label{frequency_difference}
  \omega=c_{n+f}(z)-c_{n+e}(x)
     =\ln(3^{e-f}x/z)-(H_{n+e}(x)-H_{n+f}(z))\ln2 .
 \end{equation}
-The absolute weights sum to $\|M_n+M_{n+1}\|_2^2<\infty$ since
-$L_0h\le6h$. Thus we may average termwise. Interchanging the two
-terms negates $\omega$ and preserves the weight.
+The sum of the absolute weights is
+\[
+ \|M_n+M_{n+1}\|_2^2<\infty.
+\]
+Finiteness follows from $L_0h\le6h$, so we may average term by term.
+Interchanging the two terms negates $\omega$ and preserves the
+weight, which proves evenness.
 
-For $\omega=\xi$ the power of two fixes the duration difference
-since $x,z$ are odd. The remaining equation gives
-$x/z=3^{f-e}u/v$, proving \eqref{frequency_pairs}. For fixed $e,f$
-write $p=p_{ef}$, $q=q_{ef}$. Pairs at this frequency with
-$\max(x,z)>X\ge1$ have total absolute weight at most
+For $\omega=\xi$, the power of two fixes the duration difference
+since $x,z$ are odd. The remaining equation gives $x/z=3^{f-e}u/v$,
+so the pairs are odd multiples of the reduced pair. This proves
+\eqref{frequency_pairs}. For fixed $e,f$, write $p=p_{ef}$,
+$q=q_{ef}$. Pairs at this frequency with $\max(x,z)>X\ge1$ have
+total absolute weight at most
 \begin{equation}\label{frequency_tail}
  \frac1{pq}\sum_{a>X/\max(p,q)}a^{-2}\ll\frac1X .
 \end{equation}
-Below the cutoff there are only finitely many ordered pairs and
-choices of $e,f$. Each gives at most one frequency over all dates,
-and its contribution eventually stabilizes. This proves uniform
-convergence.
+At or below the cutoff there are only finitely many ordered pairs
+and choices of $e,f$. For each choice, a pair contributes at most
+one frequency over all dates, and its contribution eventually
+stabilizes. Together with the uniform tail bound, this proves
+uniform convergence.
 \end{proof}
 
-For $u,v$ prime to six the formula becomes
+For $u,v$ prime to six, the formula becomes
 \begin{equation}\label{frequency_units}
  \begin{aligned}
  uvB_n(\xi)=\sum_{a\ge1\ \mathrm{odd}}\frac1{a^2}\big(&
@@ -100,28 +110,32 @@ For $u,v$ prime to six the formula becomes
    &-\tfrac13 I^n_{10}(au,3av;d)-\tfrac13 I^n_{01}(3au,av;d)\big).
  \end{aligned}
 \end{equation}
-The first two indicators can differ. In the opening example
-$u=29$, $v=7$, $d=2$. At $n=0$ a duration difference of two
-rules out $00$ and $01$. The case $10$ requires
-$87a+1=4\cdot21a$, which is impossible. The case $11$ requires
-$87a+1=4(21a+1)$, so $a=1$, which works. Thus
-$203B_0(\ln(29/28))=1$. The common odd path continues from $11$
-through $17,13,5$ to $1$. For $a=1$ the sum of the first two
-indicators at dates $0$ through $5$ is therefore $1,2,2,2,1,0$.
+The first two indicators can differ. In the opening example,
+$u=29$, $v=7$, $d=2$. At $n=0$, a duration difference of two
+rules out $00$ and $01$. The case $10$ would require
+$87a+1=4\cdot21a$, which is impossible. In the case $11$,
+$87a+1=4(21a+1)$ has the unique solution $a=1$, which satisfies
+both meeting conditions. Thus
+\[
+ 203B_0(\ln(29/28))=1.
+\]
+The common odd path continues from $11$ through $17,13,5$ to $1$.
+For $a=1$ the sum of the first two indicators at dates $0$ through
+$5$ is therefore $1,2,2,2,1,0$.
 
 \subsection{Averaging uniformly in the date}
 
 The pair calculation in \cref{frequency_coefficients} gives the
 iterated limit with $R\to\infty$ first. The sum of the absolute
-weights depends on $n$. To reverse the order we use
+weights depends on $n$. To reverse the order, we use
 \cref{mass_source} to approximate the difference of the two inverse
-sums by a finite list of terms. We bound errors in first norm before
-applying further returns, since merging at a common site can increase
-the second norm.
+sums by a finite list of terms. Combining terms at a common site
+can increase the sum of squared moduli, so we bound the sum of the
+absolute errors before applying further returns.
 
 \begin{lemma}[Cutoffs for the inverse sums]\label{frequency_truncation}
 Let $k\ge1$ be an integer and set $r=\min(n,k)$. In each of the
-two sums $m_{n+e}(t)$, $e=0,1$, keep just the terms with
+two sums $m_{n+e}(t)$, $e=0,1$, retain only the terms satisfying
 \[
  x\le2^{20k},\qquad S^{r+e}x\le3^k .
 \]
@@ -138,19 +152,19 @@ Put $\mathsf D_r=d_r(t)-\beta_{r+1}$. By \cref{mass_source},
  \mathsf D_r=\sum_{i=0}^r L_t^{r-i}\psi_i(t),\qquad
  d_n(t)=L_t^{n-r}\mathsf D_r+\sum_{r<i\le n}L_t^{n-i}\psi_i(t)+\beta_{n+1}.
 \]
-The sum over $i>r$ is empty if $n<k$. Otherwise its first norm
-is $O_A(k^{-A})$ by contraction and the source estimate with
-exponent $A+2$, since $(2/3)\exp(1/10)<1$.
+The sum over $i>r$ is empty if $n<k$. Otherwise the sum of its
+absolute values is $O_A(k^{-A})$ by contraction and the source
+estimate with exponent $A+2$, since $(2/3)\exp(1/10)<1$.
 
-We bound the first norm of $\mathsf D_r$ above $3^k$. With the real
-multiplier $\alpha$ in place of $\alpha^{\mathrm i t}$, the source at $i$
-is supported on $y\le3^i$, as in the proof of \cref{mass_source}.
-After $r-i$ more returns these sites are still at most
-$2^{r-i}3^i\le3^k$, since $Sx\le2x$. For the change of multiplier
-at an input $x$ of $\beta_i$ to contribute above $3^k$, we need
-$2^{r-i+1}x>3^k$. Using
+We bound the sum of the absolute values of $\mathsf D_r$ above $3^k$.
+With the real multiplier $\alpha$ in place of $\alpha^{\mathrm i t}$,
+the source at $i$ is supported on $y\le3^i$, as in the proof of
+\cref{mass_source}. After $r-i$ further returns, the images of these
+sites are at most $2^{r-i}3^i\le3^k$, since $Sx\le2x$. Changing
+the multiplier at a site $x$ in the support of $\beta_i$ can affect
+sites above $3^k$ only if $2^{r-i+1}x>3^k$. The bounds
 $|\alpha(x)^{\mathrm i t}-\alpha(x)|\ll(1+|t|)/x$ and
-$|\beta_i(x)|\ll2^i/x$ gives
+$|\beta_i(x)|\ll2^i/x$ give
 \[
  \|\ind_{\{y>3^k\}}\mathsf D_r\|_1
  \ll (1+|t|)\sum_{i=0}^r 2^i\sum_{x>3^k/2^{r-i+1}}x^{-2}
@@ -158,24 +172,27 @@ $|\beta_i(x)|\ll2^i/x$ gives
 \]
 
 If $n\ge k$, then $\|\beta_{n+1}\|_2\ll(2/3)^{k/2}$ and
-$\beta_{r+1}$ vanishes through $3^k$. If $n<k$, we retain the
-part of $\beta_{n+1}$ through $3^k$ at the final date $r=n$.
-The numerator $\Pi_{n+1}-\Pi_n$ has period dividing $3^k$
-and mean square $O(2^{n+1})$ since $\Pi_j$ has mean one
-and maximum at most $2^j$. Summing its square divided by $y^2$
-in blocks of length $3^k$ above $3^k$ costs $O((2/3)^k)$.
-Thus in both cases $d_n(t)$ differs from
-$L_t^{n-r}(\ind_{\{y\le3^k\}}d_r(t))$ by $O_A(k^{-A})$ in
-second norm.
+$\beta_{r+1}$ vanishes at all sites up to $3^k$. If $n<k$, we
+retain the part of $\beta_{n+1}$ on sites up to $3^k$ at the
+final date $r=n$. The numerator $\Pi_{n+1}-\Pi_n$ has period
+dividing $3^k$ and mean square $O(2^{n+1})$, since $\Pi_j$ has
+mean one and maximum at most $2^j$. Summing its square divided by
+$y^2$ in blocks of length $3^k$ above $3^k$ gives a total of
+$O((2/3)^k)$. Thus in both cases the error in approximating $d_n(t)$
+by $L_t^{n-r}(\ind_{\{y\le3^k\}}d_r(t))$ is $O_A(k^{-A})$ in the
+norm specified in the lemma.
 
-It remains to cut the original inputs in $m_j(t)$ for $j=r,r+1$
-on the retained sites. If $x>2^{20k}$ and $y=S^jx\le3^k$, then
-$H_j(x)>(20-\theta)k$ since $x\le2^{H_j(x)}y$.
-Also $Q_j(x)\le(4/3)^j$, so $1/x\le4^j2^{-H_j(x)}/y$.
-The list of $j$ gaps and the endpoint $y$ determine at most one
-input. On the omitted inputs $(4/3)^{H_j(x)-(20-\theta)k}>1$.
-Multiplying by this factor and summing over all gaps bounds the
-omitted first norm by
+We now bound the contribution of large inputs to $m_j(t)$ for
+$j=r,r+1$ on the retained sites. If $x>2^{20k}$ and $y=S^jx\le3^k$,
+then $H_j(x)>(20-\theta)k$ since $x\le2^{H_j(x)}y$. Also
+$Q_j(x)\le(4/3)^j$, so $1/x\le4^j2^{-H_j(x)}/y$. The list of $j$
+gaps and the endpoint $y$ determine at most one input. For every
+omitted input,
+\[
+ (4/3)^{H_j(x)-(20-\theta)k}>1.
+\]
+Multiplying each weight by this factor and summing over all gap
+lists bounds the sum of the omitted absolute weights by
 \[
  \sum_{y\le3^k}\frac{4^j}y(3/4)^{(20-\theta)k}
      \left(\sum_{g\ge1}2^{-g}(4/3)^g\right)^j
@@ -192,9 +209,9 @@ For every fixed $\xi\in\R$,
  \qquad(R\to\infty).
 \]
 For $\exp(\xi)=2^{-d}u/v$ as in \cref{frequency_coefficients}
-and every $\epsilon>0$ this supremum is
+and every $\epsilon>0$, this supremum is
 $O_{u,v,\epsilon}(R^{-1+\epsilon})$, uniformly in $d$.
-The joint limit and both iterated limits exist and agree. In particular
+The joint limit and both iterated limits exist and agree. In particular,
 \[
  B(\xi)=\lim_{R\to\infty}\frac1R\int_0^R
          e^{-\mathrm i t\xi}\mathcal D_2(t)^2\,dt
@@ -203,121 +220,130 @@ The joint limit and both iterated limits exist and agree. In particular
 \end{theorem}
 
 \begin{proof}
-We bound the mean square of any part of the finite list in
-\cref{frequency_truncation}. This lets us remove large inputs
-\emph{before} multiplying by the character of frequency $-\xi$.
-For general $\xi$ this avoids any estimate of how closely the
-frequencies of the list can approach $\xi$.
+We bound the mean square of any subsum formed from the terms in
+\cref{frequency_truncation}. This bound allows us to remove large
+inputs \emph{before} multiplying by the character of frequency
+$-\xi$. For general $\xi$, this avoids estimating how closely the
+frequencies in the original list can approach $\xi$.
 
 \smallskip
 \noindent\emph{Spacing.}
-Expand the squared norm of a sublist. Each pair at a common
-endpoint with nonzero frequency $\omega$ from
-\eqref{frequency_difference} contributes at most
-$2/(Rxz|\omega|)$ in absolute value to the average on $[0,R]$.
-Group the inputs into dyadic intervals
+In the squared norm of a subsum, each pair at a common endpoint
+with nonzero frequency $\omega$ from \eqref{frequency_difference}
+contributes at most $2/(Rxz|\omega|)$ in absolute value to the
+average on $[0,R]$. We group the inputs into dyadic intervals
 $Y\le x<2Y$, $Z\le z<2Z$, taking $Y\ge Z$ by symmetry.
-Fix $z,e,f$. On the circle of length $\ln2$, the points
-$\ln(3^{e-f}x/z)$ have spacing $\gg 1/Y$. Indeed consecutive
-integers in the interval give this spacing, and the largest
-integer is at most $2Y-1$ while twice the smallest is at least $2Y$.
+For fixed $z,e,f$, consider the circle of length $\ln2$. The
+points $\ln(3^{e-f}x/z)$ have spacing $\gg 1/Y$ on this circle.
+Consecutive integers in the interval give this spacing. It also
+holds across the ends of the interval, since the largest integer
+is at most $2Y-1$ and twice the smallest is at least $2Y$.
 
-Every nonzero distance to zero on this circle is also $\gg1/Y$.
-Compare $3^{e-f}x$ and $2^jz$ at the nearest multiple $j\ln2$.
-Since $3^{e-f}x/z>1/6$, we have $j\ge-3$. Multiplying both
-numbers by $24$ gives integers of size $O(Y)$. If distinct,
-their logarithms differ by $\gg1/Y$. A point at zero with $\omega\ne0$ has
-$|\omega|\ge\ln2$. Thus in increasing order the $l$th nonzero
-$|\omega|$ is $\gg l/Y$. Summing $2/(Rx|\omega|)$ over $x$
-costs $O(\ln(2Y)/R)$, and summing $1/z$ over its interval costs
-$O(1)$. The $O(k^2)$ pairs of intervals cost $O(k^3/R)$ in all.
+Each of these points other than zero lies at distance $\gg1/Y$
+from zero on the circle. To see this, compare $3^{e-f}x$ and $2^jz$
+at the nearest multiple $j\ln2$. Since $3^{e-f}x/z>1/6$, we have
+$j\ge-3$. Multiplying both numbers by $24$ gives integers of size
+$O(Y)$. If they are distinct, their logarithms differ by $\gg1/Y$.
+A point at zero with $\omega\ne0$ has $|\omega|\ge\ln2$. Thus in
+increasing order the $l$th nonzero value of $|\omega|$ is $\gg l/Y$.
+The sum of $2/(Rx|\omega|)$ over $x$ is $O(\ln(2Y)/R)$, and the sum
+of $1/z$ over its interval is $O(1)$. The $O(k^2)$ pairs of
+intervals contribute $O(k^3/R)$ in all.
 
 \smallskip
 \noindent\emph{Removal of large inputs.}
-At $\omega=0$ we must have $3^{e-f}x=z$. The absolute weights
-here sum to $O(1)$, or $O(1/X)$ for inputs above $X\ge1$, by
-\eqref{frequency_tail}. Denote by $V(t)$ the sublist of
-$\widetilde d_{n,k}(t)$ with $x>X$. We have proved
+At $\omega=0$ we must have $3^{e-f}x=z$. The sum of the absolute
+weights at this frequency is $O(1)$ and is $O(1/X)$ when restricted
+to pairs with an input above $X\ge1$, by \eqref{frequency_tail}.
+Write $V(t)$ for the part of $\widetilde d_{n,k}(t)$ with $x>X$.
+Combining the two frequency estimates gives
 \[
  \frac1R\int_0^R\|V(t)\|_2^2\,dt\ll X^{-1}+k^3/R
 \]
 and the same bound with $X=1$ for the whole list.
 
-Take $k=\lceil20\ln(R+2)\rceil$. For fixed $X$, all terms with
+Set $k=\lceil20\ln(R+2)\rceil$. For fixed $X$, all terms with
 $x\le X$ pass both cutoffs for large $R$, uniformly in $n$,
 since $S^{r+e}x\le2^{k+1}X$. Write $E_{n,X}$ for the squared
-norm using only these inputs. The whole list has first norm
-$O(k)$ by summing $1/x$ through $2^{20k}$ twice. Thus the error
-in the squared norm in \cref{frequency_truncation} is
-$O_A(k^{1-A})$ throughout $[0,R]$. Removing $V$ now costs at
-most $2\|\widetilde d_{n,k}\|_2\|V\|_2+\|V\|_2^2$ pointwise.
-Cauchy--Schwarz gives
+norm using only these inputs. The absolute weights in the full
+list sum to $O(k)$, since we sum $1/x$ through $2^{20k}$ twice.
+Thus the error in the squared norm in \cref{frequency_truncation}
+is $O_A(k^{1-A})$ throughout $[0,R]$. Removing $V$ introduces a
+further pointwise error of at most
+\[
+ 2\|\widetilde d_{n,k}\|_2\|V\|_2+\|V\|_2^2.
+\]
+Applying Cauchy--Schwarz to the average gives
 \begin{equation}\label{frequency_mean_error}
  \limsup_{R\to\infty}\sup_n\frac1R\int_0^R
        |E_n(t)-E_{n,X}(t)|\,dt\ll X^{-1/2}.
 \end{equation}
 
-For fixed $X$ only finitely many trigonometric polynomials
+For fixed $X$, only finitely many trigonometric polynomials
 $E_{n,X}$ occur, since each pair contributes at a single frequency
-on an interval of dates. Averaging against $e^{-\mathrm i t\xi}$ extracts
-their coefficients uniformly in $n$. By \eqref{frequency_tail}
-these differ from $B_n(\xi)$ by $O(1/X)$. The character has modulus
-one, so \eqref{frequency_mean_error} gives the first assertion on
-letting $X\to\infty$. Together with \cref{frequency_coefficients}
-this proves the joint limit with no restriction on relative growth.
-For fixed $R$, \cref{mass_norm_limit} allows $n\to\infty$ inside
-the integral, giving the other order of limits.
+on an interval of dates. Averaging against $e^{-\mathrm i t\xi}$
+therefore extracts their coefficients uniformly in $n$.
+By \eqref{frequency_tail} these coefficients differ from $B_n(\xi)$
+by $O(1/X)$. Since the character has modulus one,
+\eqref{frequency_mean_error} gives the first assertion as
+$X\to\infty$. Together with \cref{frequency_coefficients}, this
+proves the joint limit for arbitrary relative growth of the two
+parameters. For fixed $R$, \cref{mass_norm_limit} permits passage
+to the limit $n\to\infty$ under the integral, giving the other
+order of limits.
 
 \smallskip
 \noindent\emph{Rate for logarithms of rationals.}
-If $\exp(\xi)=2^{-d}u/v$, apply the spacing argument directly to
-$\omega-\xi$, comparing $3^{e-f}xv$ with $2^jzu$.
-The term $d\ln2$ vanishes on the circle. Thus $j$ is bounded
-below in terms of $u,v$ alone and the cleared integers are $O_{u,v}(Y)$.
-Interchanging the inputs changes $\xi$ to $-\xi$. The contribution
-from $\omega\ne\xi$ is therefore $O_{u,v}(k^3/R)$. Any term omitted
-by the cutoffs has $x>(3/2)^k/2$, so the omitted coefficient at
-$\xi$ is $O((2/3)^k)$ by \eqref{frequency_tail}. Take instead
+If $\exp(\xi)=2^{-d}u/v$, we apply the spacing argument directly to
+$\omega-\xi$ by comparing $3^{e-f}xv$ with $2^jzu$.
+The term $d\ln2$ vanishes on the circle. Thus $j$ is bounded below
+in terms of $u,v$ alone, and the integers obtained by clearing
+denominators are $O_{u,v}(Y)$. Interchanging the inputs changes
+$\xi$ to $-\xi$. The contribution from $\omega\ne\xi$ is therefore
+$O_{u,v}(k^3/R)$. Any term omitted by the cutoffs has
+$x>(3/2)^k/2$, so the omitted coefficient at $\xi$ is $O((2/3)^k)$
+by \eqref{frequency_tail}. To obtain the stated rate, choose
 $k=\lceil R^\eta\rceil$ with $0<3\eta<\epsilon$. Then
-$R\le\exp(k/10)$ for large $R$, and choosing $A$ sufficiently
-large in the error $O_A(k^{1-A})$ proves the rate.
+$R\le\exp(k/10)$ for large $R$, and choosing $A$ large enough in
+the error $O_A(k^{1-A})$ proves the rate.
 \end{proof}
 
-For fixed $X$ the polynomials $E_{n,X}$ eventually agree. By
-\eqref{frequency_mean_error} and compact convergence, their eventual
-values approximate $\mathcal D_2^2$ in mean absolute value as $X\to\infty$.
+For fixed $X$ the polynomials $E_{n,X}$ stabilize as the date
+increases. By \eqref{frequency_mean_error} and uniform convergence
+on compact intervals, the resulting polynomials approximate
+$\mathcal D_2^2$ in mean absolute value as $X\to\infty$.
 This argument gives no pointwise series expansion of $\mathcal D_2^2$.
-At frequency zero $I_{01}(3x,x;0)=I_{10}(x,3x;0)$, so the limit
+At frequency zero, $I_{01}(3x,x;0)=I_{10}(x,3x;0)$, so the limit
 of \eqref{frequency_units} gives
 \[
  0\le B(0)=\sum_{\substack{x\ \mathrm{odd}\\x\text{ misses }1}}
            \frac{2-\tfrac23 I_{10}(x,3x;0)}{x^2}
          \le 2\sum_{x\ge3\ \mathrm{odd}}x^{-2}<\frac12 .
 \]
-The last inequality follows from the telescoping bound below.
-Both equal-date terms contribute here. The coefficient $B(0)$ is
-the mean of $\mathcal D_2^2$, whereas $\mathcal D_2(0)^2$ evaluates
-that function at one point.
+The last inequality follows from the telescoping bound in the next
+proof. Both equal-date terms contribute to the sum. The coefficient
+$B(0)$ is the mean of $\mathcal D_2^2$, whereas $\mathcal D_2(0)^2$
+evaluates that function at one point.
 
 \subsection{Individual starts and cycles}
 
 \begin{theorem}[Recovery of a meeting]\label{frequency_recovery}
-Let $u,v$ be coprime positive integers prime to six, $d\in\Z$
-and $\xi=\ln(u/v)-d\ln2$. Then
+Let $u,v$ be coprime positive integers prime to six, let $d\in\Z$
+and set $\xi=\ln(u/v)-d\ln2$. Then
 \[
  \begin{cases}
    uvB(\xi)>7/6 &\text{if }I_{00}(u,v;d)=1,\\
    uvB(\xi)<1/2 &\text{otherwise}.
  \end{cases}
 \]
-The first case holds precisely when both starts miss one and
-there exists $n\ge0$ with $S^nu=S^nv$ and $H_n(u)-H_n(v)=d$.
+The first case holds precisely when both starts miss one and some
+$n\ge0$ satisfies $S^nu=S^nv$ and $H_n(u)-H_n(v)=d$.
 
-For any $v>1$ prime to six one can choose an integer $b\ge1$ with
+For any $v>1$ prime to six, one can choose an integer $b\ge1$ with
 \[
  u=4^bv+\frac{4^b-1}{3},\qquad \gcd(u,3v)=1 .
 \]
-For every such choice put
+For every such choice, put
 \[
  \xi_v=\ln(u/v)-2b\ln2
     =\ln\left(1+\frac{1-4^{-b}}{3v}\right).
@@ -327,8 +353,8 @@ $uvB(\xi_v)<1/2$ if $v$ visits one.
 \end{theorem}
 
 \begin{proof}
-Since $I_{11}=I_{00}$, taking the limit in \eqref{frequency_units}
-by \cref{frequency_coefficients,frequency_mean} gives
+We use $I_{11}=I_{00}$ in the limit of \eqref{frequency_units}.
+By \cref{frequency_coefficients,frequency_mean},
 \begin{equation}\label{frequency_units_limit}
  \begin{aligned}
  uvB(\xi)=\sum_{a\ge1\ \mathrm{odd}}\frac1{a^2}\big(&
@@ -336,44 +362,52 @@ by \cref{frequency_coefficients,frequency_mean} gives
    &-\tfrac13 I_{10}(au,3av;d)-\tfrac13 I_{01}(3au,av;d)\big).
  \end{aligned}
 \end{equation}
-The two negative terms in parentheses together lie in $[-2/3,0]$.
-Since
+The two negative terms in parentheses have sum in $[-2/3,0]$.
+For the tail we use
 \[
  \sum_{j\ge1}\frac1{(2j+1)^2}
-    <\sum_{j\ge1}\frac1{4j(j+1)}=\frac14 ,
+    <\sum_{j\ge1}\frac1{4j(j+1)}=\frac14 .
 \]
-the contribution of two at $a=1$ guarantees a total greater than
-$2-(2/3)(1+1/4)=7/6$. In its absence the positive terms sum
-to less than $2/4$.
+If the positive term at $a=1$ contributes two, the total is greater
+than $2-(2/3)(1+1/4)=7/6$. Otherwise the remaining positive terms
+sum to less than $2/4$.
 
-The integer $u$ is odd and $u\equiv v+b\bmod3$ by expanding
-$4^b=(1+3)^b$. If $v\equiv1\bmod3$, take $b=1$, so $u=4v+1$.
-If $v\equiv2\bmod3$, take $b=3\varphi(v)-1$ with $\varphi$
-Euler's totient. Then $3\nmid u$, and for each prime $p\mid v$
-we have $p>3$ and $4^b\equiv4^{-1}\not\equiv1\bmod p$ by
-Euler's theorem. Thus $p\nmid u$.
+The integer $u$ is odd, and $u\equiv v+b\bmod3$ follows by
+expanding $4^b=(1+3)^b$. If $v\equiv1\bmod3$, take $b=1$, so
+$u=4v+1$. If $v\equiv2\bmod3$, take $b=3\varphi(v)-1$, where
+$\varphi$ denotes Euler's totient function. Then $3\nmid u$.
+For each prime $p\mid v$ we have $p>3$ and
+$4^b\equiv4^{-1}\not\equiv1\bmod p$ by Euler's theorem.
+Thus $p\nmid u$.
 
-For every admissible $b$, the identity $3u+1=4^b(3v+1)$ gives
-$Su=Sv$ and $g(u)-g(v)=2b$. Both starts are above one and have
-the same odd path from their first return on. If the common
-image is one, both contributions are deleted at that return.
-Thus $I_{00}(u,v;2b)=1$ precisely when $v$ misses one.
+For every admissible $b$ we have
+\[
+ 3u+1=4^b(3v+1).
+\]
+It follows that $Su=Sv$ and $g(u)-g(v)=2b$. Both starts exceed
+one and follow the same odd path from their first return on.
+If the common image is one, both contributions are deleted at
+that return. Thus $I_{00}(u,v;2b)=1$ precisely when $v$ misses one.
 \end{proof}
 
 For $v=5$, the choice $b=2$ would give $85$, which shares a
 factor with $5$. Taking $b=3$ gives $341$ and
 $\xi_5=\ln(341/320)$. For $v=7$ we can take $u=29$.
-At dates $1,2,3$ both positive terms for $a=1$ occur, giving
-$203B_n(\ln(29/28))>7/6$ by the same estimate. Yet
-$203B(\ln(29/28))<1/2$. The rate in \cref{frequency_mean}
-controls the averaging at a given date. It gives no bound on how
-large the date must be to determine the limiting answer.
+At dates $1,2,3$ both positive terms for $a=1$ occur, so the
+same estimate gives
+\[
+ 203B_n(\ln(29/28))>7/6.
+\]
+The limiting coefficient satisfies $203B(\ln(29/28))<1/2$.
+The rate in \cref{frequency_mean} controls the averaging at a fixed
+date. It gives no bound on how late that date must be for the
+coefficient to determine the limiting answer.
 
-Every positive start reduces to this test or a known visit.
-Pass first to the odd part. If it is a multiple of three, its
-next odd return is prime to six. If every orbit visits one,
-all the limiting coefficients vanish by \cref{frequency_coefficients}
-and \cref{frequency_mean}.
+For any positive start, first pass to its odd part. If this is a
+multiple of three, its next odd return is prime to six. We have
+then either reached one or obtained a start to which the test
+applies. If every orbit visits one, all the limiting coefficients
+vanish by \cref{frequency_coefficients} and \cref{frequency_mean}.
 
 \begin{corollary}[Cycles and bounded frequencies]\label{frequency_cycles}
 The set $\{\xi:B(\xi)\ne0\}$ is bounded if and only if the only
@@ -384,54 +418,58 @@ arbitrarily large positive and negative frequencies.
 \end{corollary}
 
 \begin{proof}
-Without an additional cycle every path retained at a finite date
-has distinct shortcut sites. A repetition would put the path on
-the cycle $1,2$, from which it cannot end at an odd site above one.
-By \cref{lemma_reciprocal_bound_distinct_sites}, $0\le c_j(x)\le c_*$
-on these paths for an absolute $c_*$. Thus
-\eqref{frequency_difference} lies in $[-c_*,c_*]$, which also bounds
-the frequencies of the limiting coefficients.
+If there is no additional cycle, every path retained at a finite
+date has distinct shortcut sites. A repetition would put the path
+on the cycle $1,2$, whose only odd site is one. By
+\cref{lemma_reciprocal_bound_distinct_sites}, $0\le c_j(x)\le c_*$
+on these paths for an absolute $c_*$. Thus the frequency in
+\eqref{frequency_difference} lies in $[-c_*,c_*]$. This interval
+also contains every frequency with a nonzero limiting coefficient.
 
-Conversely, take an odd site $z$ of an additional cycle $C$.
-It is prime to three since it is an odd image. Each lap takes
-$k_C$ odd returns and $\ell_C$ shortcut steps, so
+Conversely, let $z$ be an odd site of an additional cycle $C$.
+It is prime to three because it is the image of the preceding odd
+site under the odd return map. Each lap takes $k_C$ odd returns
+and $\ell_C$ shortcut steps, so
 \[
  \ell_C\ln2-k_C\ln3=c_{k_C}(z)>0.
 \]
-We construct a second start reaching $z$ at the same odd date as
-the end of $m$ laps. We will lengthen the final run of halvings
-on the second path while keeping its earlier parities.
+To construct a second start reaching $z$ after the same number of
+odd returns as $m$ laps of the cycle, we lengthen the final run of
+halvings on the second path while preserving its earlier parities.
 
-By \cref{frequency_recovery} choose $w=4^bz+(4^b-1)/3$ prime
-to $3z$. Then $Sw=Sz$ and $g(w)=g(z)+2b$. For $n=mk_C$, $m\ge1$,
-we have $S^nw=z$ and $H=H_n(w)=m\ell_C+2b$. Put
+By \cref{frequency_recovery} we can choose $w=4^bz+(4^b-1)/3$
+prime to $3z$. Then $Sw=Sz$ and $g(w)=g(z)+2b$. For $n=mk_C$,
+$m\ge1$, we have $S^nw=z$ and $H=H_n(w)=m\ell_C+2b$. Define
 \[
  D=2\cdot3^n,\qquad v=w+2^Hz\,\frac{2^D-1}{3^n}.
 \]
 Since $D$ is the totient of $3^{n+1}$, $3^{n+1}\mid 2^D-1$.
 Thus $v$ is an odd integer congruent to $w$ modulo $3z$ and
-modulo $2^H$. In particular it is prime to $3z$.
-By \cref{lemma_parity_bijection} the first $H$ shortcut parities
-agree, with $J_H(v)=J_H(w)=n$, and
+modulo $2^H$. In particular, it is prime to $3z$.
+By \cref{lemma_parity_bijection} the paths from these congruent
+starts have the same first $H$ shortcut parities, with
+$J_H(v)=J_H(w)=n$, and
 \[
  T^Hv=T^Hw+3^nz\,\frac{2^D-1}{3^n}=2^Dz .
 \]
-The next $D$ steps are halvings to $z$. Hence $S^nv=z$ and
-$H_n(v)=H+D$. Both paths miss one, so this meeting gives
-$I_{00}(z,v;-2b-D)=1$. Applying \cref{frequency_recovery}
-to the coprime pair $(z,v)$ gives $zvB(\xi)>7/6$ at
+After $D$ further halvings the path reaches $z$. Hence $S^nv=z$
+and $H_n(v)=H+D$. Since both paths miss one, the meeting gives
+$I_{00}(z,v;-2b-D)=1$. Applying \cref{frequency_recovery} to the
+coprime pair $(z,v)$ gives $zvB(\xi)>7/6$ at
 \[
  \begin{aligned}
  \xi&=\ln(z/v)+(2b+D)\ln2\\
     &\le -m(\ell_C\ln2-k_C\ln3)-\ln(1-2^{-D}).
  \end{aligned}
 \]
-The inequality drops $w$ in the lower bound for $v$. The right
-side tends to $-\infty$, and evenness gives the other direction.
-For these frequencies \eqref{frequency_units_limit} also gives
-$zvB(\xi)<5/2$. Since $2^H>3^n$ we have $v>z(2^D-1)$, so the
-coefficients are $O(2^{-D})$ with $D=2\cdot3^{mk_C}$.
-This proof allows escaping orbits in either case.
+Omitting the positive summand $w$ from the formula for $v$ gives
+the lower bound used in the inequality. The right side tends to
+$-\infty$, and evenness gives nonzero coefficients at arbitrarily
+large positive frequencies. For the frequencies constructed above,
+\eqref{frequency_units_limit} also gives $zvB(\xi)<5/2$. Since
+$2^H>3^n$ we have $v>z(2^D-1)$, so the coefficients are
+$O(2^{-D})$ with $D=2\cdot3^{mk_C}$. Both directions of the
+argument allow escaping orbits.
 \end{proof}
 
 \begin{proof}[Proof of \cref{theorem_o_inverse_mass}\textup{(3)}]
@@ -452,14 +490,14 @@ deleted, we have
 \end{corollary}
 
 \begin{proof}
-Apply the computer-assisted bound \cref{conditional_product_bound}
+The computer-assisted bound \cref{conditional_product_bound} applies
 to the distinct odd departures in the proof of
-\cref{frequency_cycles}. It gives $0\le c_j(x)<\ln(40/27)$.
-In the limit of \eqref{frequency_pairs} only starts
-missing one can contribute. The descent check in the proof of
+\cref{frequency_cycles} and gives $0\le c_j(x)<\ln(40/27)$.
+In the limit of \eqref{frequency_pairs}, only starts that miss one
+can contribute. The descent check in the proof of
 \cref{conditional_product_bound} shows that every positive odd
-integer below $2^{32}$ visits one. Thus all odd departures on
-these paths exceed $2^{32}$, giving $0\le c_j(x)<0.165$.
+integer below $2^{32}$ visits one. Thus every odd departure on a
+path that misses one exceeds $2^{32}$, giving $0\le c_j(x)<0.165$.
 In each case \eqref{frequency_difference} is the difference of
 two numbers in the indicated interval.
 \end{proof}

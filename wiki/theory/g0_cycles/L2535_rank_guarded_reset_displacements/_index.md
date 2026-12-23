@@ -27,7 +27,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-12-09T08:08:24Z
+updated: 2026-12-22T21:08:03Z
 ---
 
 # theory/g0_cycles/L2535_rank_guarded_reset_displacements
@@ -45,10 +45,11 @@ updated: 2026-12-09T08:08:24Z
 the cyclic seam, all target edges and the maximum comparison.
 Nonvanishing of the permitted joint count is not asserted here.
 
-The [[theory/g0_cycles/L2536_height_guarded_placement_count/_index|open count statement]]
-asks whether a qualifying displacement always exists. Its finite
-tests include mixed $V_1,V_2,V_r$ sources with coprime primitive
-totals. They contain no ordinary nontrivial unit-forcing source.
+The [[theory/g0_cycles/L2536_height_guarded_placement_count/_refutation|counterexamples to universal existence]]
+have period 58. Neither admits a qualifying displacement. The 109
+selected sources tested here include mixed $V_1,V_2,V_r$ sources
+with coprime primitive totals. They contain no ordinary nontrivial
+unit-forcing source.
 
 **Verification.** From the repository root run
 `uv run --no-sync python wiki/theory/g0_cycles/L2535_rank_guarded_reset_displacements/evidence/main.py`.
@@ -71,4 +72,7 @@ Arbitrary-source coverage and the whole cycle statement remain open.
 
 ## Roadmap
 
-The stated conditional descent criterion is closed at author standing (tier 0; no independent review or Lean formalization). Proving nonvanishing of the permitted joint modular count in [[theory/g0_cycles/L2536_height_guarded_placement_count/_index|L2536]] and covering arbitrary ordinary sources in [[research/g0_cycles/higher_support_literal_descent/joint_placements|the joint-placement analysis]] remain open.
+The conditional descent criterion is proved at tier 0. Whether every
+singular ordinary source in the grammar admits a qualifying displacement
+remains open. The [[research/g0_cycles/higher_support_literal_descent/joint_placements|joint-placement analysis]]
+also leaves coverage of arbitrary ordinary sources open.

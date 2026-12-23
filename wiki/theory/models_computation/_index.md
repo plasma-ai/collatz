@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:12:20Z
-updated: 2026-12-20T04:42:23Z
+updated: 2026-12-23T07:14:50Z
 ---
 
 # theory/models_computation
@@ -659,6 +659,105 @@ fixed modulus; L139 Corollary S kills it through L138's
 localization). (c-infinite), property (GM): BLOCKED, exact
 obstruction stated. Any surviving MS boundary
 satisfies (GM). Map: shortcut T.
+
+[[theory/models_computation/L14460_power_thresholds_in_the_lowest_burst_layer/_index|L14460_power_thresholds_in_the_lowest_burst_layer/]]: For transport within the lowest burst layer, the resolvent
+on v^(-p) diverges at every active target through p=33/125.
+A ternary average rules out a uniform bound through the root
+of 3^(p-1)=4^p-1. A uniform bound holds from p=109/400.
+
+[[theory/models_computation/L14463_binary_filter_separation_by_minors/_index|L14463_binary_filter_separation_by_minors/]]: At 243/128 the fourfold binary separation bound holds
+through recurrence degree 46. Length at least 8.592
+times the degree suffices in every degree. The general
+fourfold question stays open.
+
+[[theory/models_computation/L14464_structured_binary_filter_separation/_index|L14464_structured_binary_filter_separation/]]: Fourfold separation holds for sparse minimum binary
+recurrences, for filters with only Pisot factors near
+243/128 and for several proportions of cyclotomic factors.
+Repeated factors are allowed. The general problem stays open.
+
+[[theory/models_computation/L14474_two_prime_residue_partitions/_index|L14474_two_prime_residue_partitions/]]: For any fixed two distinct primes, deciding whether a word of
+class transpositions using just these primes in its moduli permutes
+a nontrivial residue partition is Pi^0_1-hard when infinitely
+many blocks are allowed. The reduction never admits a finite
+witness.
+
+[[theory/models_computation/L14475_tower_moduli_for_finite_order_words/_index|L14475_tower_moduli_for_finite_order_words/]]: Finite-order words with letter moduli dividing 24 times a power
+of three require residue partitions with a non-elementary number
+of blocks and a non-elementary maximum modulus for finite witnesses.
+The lower bounds also hold when infinitely many blocks are allowed.
+
+[[theory/models_computation/L14476_one_prime_class_transposition_orbits/_index|L14476_one_prime_class_transposition_orbits/]]: For class transpositions with all moduli powers of one prime,
+finiteness of the group, torsion and finiteness of every orbit
+coincide and are decidable. Transitivity on the nonnegative
+support is decidable too. A separate test decides both
+readings of the residue partition question for a word. With
+arbitrary moduli three generators are necessary and
+sufficient for an example of transitivity.
+
+[[theory/models_computation/L14477_class_transposition_generator_bounds/_index|L14477_class_transposition_generator_bounds/]]: Transitivity on the nonnegative support is Pi^0_2-complete
+for every fixed generator count at least 14. With moduli
+using only two and three the same holds from 104, and
+finiteness of every integer orbit is Pi^0_2-complete from 88.
+
+[[theory/models_computation/L14478_mahler_counts_in_rational_bases/_index|L14478_mahler_counts_in_rational_bases/]]: For reduced bases p/q between one and two with q at least three,
+a sixth moment lowers the exponent for counting generalized Z-numbers
+in translated intervals. The bounds also count distinct floors in a
+finite test. Near one the exponent can approach half the usual
+logarithmic exponent. Existence stays open.
+
+[[theory/models_computation/L14479_mahler_three_halves_count/_index|L14479_mahler_three_halves_count/]]: In any translated interval of length X at least one, Mahler
+Z-numbers at base 3/2 number O(X^0.498914). The same bound
+counts distinct integer parts in a finite test. It uses the
+finite-place Subspace Theorem and a fourfold integer certificate.
+Whether any Z-number exists remains open.
+
+[[theory/models_computation/L14480_three_order_three_words_in_dyadic_class_transpositions/_index|L14480_three_order_three_words_in_dyadic_class_transpositions/]]: Two words g and h in four dyadic class transpositions
+have order three, as does gh. Yet the subgroup contains
+a copy of Z squared. This gives a counterexample to a
+three-word test for finiteness in every Brin-Thompson
+group nV. The subgroup itself has an element of infinite order.
+
+[[theory/models_computation/L14481_slope_bounds_for_periodic_groups_of_residue_class_permutations/_index|L14481_slope_bounds_for_periodic_groups_of_residue_class_permutations/]]: In a finitely generated periodic group of residue-class-wise
+affine permutations, the smaller of the two reduced slope
+terms must be unbounded unless the group is finite. A signed
+version bounds the growth of the prime valuations and the
+moduli needed for words. This leaves the general periodic
+subgroup problem for class transpositions open.
+
+[[theory/models_computation/L14486_residue_mixing_and_valleys_of_the_1932_permutation/_index|L14486_residue_mixing_and_valleys_of_the_1932_permutation/]]: For Collatz's 1932 permutation, a relative error bound for
+passage between residue classes is exact when their moduli
+share no prime above three. No nonzero power permutes a
+nontrivial partition into sets each containing a residue
+class. Finite cycles obey a primitive word condition and a
+sign rule at valleys. Finiteness of the orbit of eight stays open.
+
+[[theory/models_computation/L14487_uniform_bounds_for_three_class_transpositions/_index|L14487_uniform_bounds_for_three_class_transpositions/]]: Three individual class transpositions have a uniform finite group
+bound in several classes. Infinite groups in these classes have
+words of bounded length and infinite order. For aligned powers of
+one integer, including all powers of one prime with arbitrary other
+factors in the moduli, the test decides whether every orbit is
+finite. General triples remain outside the result.
+
+[[theory/models_computation/L14491_infinite_periodic_subgroup_of_brin_2v/_index|L14491_infinite_periodic_subgroup_of_brin_2v/]]: Three involutions in Brin's 2V generate an infinite group
+in which every element has finite order. A reversible
+machine and a local color test realize a ternary tree action
+on uncut lines. A uniform bound at the cuts handles all
+binary streams, including those encoding invalid colors.
+
+[[theory/models_computation/L14492_effective_counts_for_twelve_rational_bases/_index|L14492_effective_counts_for_twelve_rational_bases/]]: Explicit upper bounds count integer parts that survive
+a finite fractional-part test for twelve rational bases.
+At base 3/2 the bound on any translated interval of
+length X at least one is 180000 X^(log_2(3/2)-0.0072488).
+
+[[theory/models_computation/L14498_class_transposition_transitivity/_index|L14498_class_transposition_transitivity/]]: Transitivity on the nonnegative support is Pi^0_2-complete
+from eleven class transpositions, with just one target varying.
+With only two and three in the moduli, 68 suffice with two
+targets varying. The three-generator case remains open.
+
+[[theory/models_computation/L14499_coupled_mahler_count/_index|L14499_coupled_mahler_count/]]: In every translated interval of length X at least one, the number
+of Mahler Z-numbers at base 3/2 is O(X^0.485938). A finite test
+gives the same bound for distinct integer parts. Two integer
+certificates control the initial blocks and the final segment.
 
 [[theory/models_computation/L17_tag_system_equivalence/_index|L17_tag_system_equivalence/]]: L17 (tag system equivalence): De Mol's 2-tag system D (P(a) = bc,
 P(b) = a, P(c) = aaa) run from a^n computes the shortcut map T

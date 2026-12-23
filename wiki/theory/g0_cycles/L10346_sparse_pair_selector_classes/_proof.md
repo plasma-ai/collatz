@@ -4,7 +4,7 @@ desc: Subunit pair certificates for bounded descents and sparse comparisons with
 tags: []
 sources: []
 created: '2026-10-29T23:48:52Z'
-updated: 2026-11-26T21:53:56Z
+updated: 2026-12-22T23:17:52Z
 ---
 
 # theory/g0_cycles/L10346_sparse_pair_selector_classes/_proof
@@ -21,8 +21,9 @@ its exponents are >=2, some pair i!=j has
     0 < core_6(y_i-y_j) < 1.
 
 This is the pair-certificate assertion, not merely exclusion of an
-integer cycle. It proves L10345 on this subdomain. No claim of priority
-over the known literature on bounded ascent counts is made.
+integer cycle. It proves the subunit pair conclusion of L10345 on
+this subdomain. No claim of priority over the known literature on
+bounded ascent counts is made.
 
 **Reduction by a failed certificate.** Suppose all pair cores are >=1.
 Let m be the number of descent letters; m is positive since D>0, and
@@ -245,9 +246,10 @@ exactly the structure of the adjacent-redistribution lemma, with E=(K/d)E_0. Pos
 whole D makes D_0>0, and nonzero prefix difference makes the blocks
 nonconstant. The conclusion follows from (P5).
 
-This closes an unbounded-descent class of L10345; the proof does not
-assume that a sparse prefix comparison means few descent letters.
-That assumption would have discarded precisely the new case.
+This proves the subunit pair conclusion of L10345 for a class with
+unboundedly many descent letters. The proof does not assume that a
+sparse prefix comparison means few descent letters. That assumption
+would have discarded precisely the new case.
 
 
 The evidence paths are relative to `wiki/research/g0_cycles/shared_integer_values/weighted_thresholds/rotation_pairs/selector_classes`. The nonlinear local cost U is not a premise.

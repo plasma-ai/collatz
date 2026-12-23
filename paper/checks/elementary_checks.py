@@ -275,17 +275,23 @@ def _exponents() -> None:
     print('floor(10^10 lim ln(D)/n)', _floor(*rate), 'exponent', exponent)
 
     # compare exponents of b = ln B
-    m, q, e = Fraction('4.01'), Fraction('5.02'), 30
-    assert e - m == Fraction('25.99') > 6 * kappa
-    assert 4 < Fraction('4.001') < Fraction('4.005') < m
-    assert m - Fraction('4.005') == Fraction('0.005')
-    assert Fraction('4.001') - 3 == Fraction('1.001')
-    assert 2 * m - e == Fraction('-21.98') < -1
-    assert m - q == Fraction('-1.01') < -1
-    assert kappa * q == Fraction('20.6824')
-    assert kappa * q + m - e < 0
-    assert kappa * q + 2 * m - e == Fraction('-1.2976') < 0
-    assert (kappa + 1) * q + m - e == Fraction('-0.2876') < 0
+    assert 30 / kappa > 7 > kappa
+    assert 4 + kappa == Fraction('8.12')
+    assert (4 + kappa) / 2 == Fraction('4.06')
+
+    # count coefficients and equations in rising_strip_fraction
+    cutoff = Fraction(3, 4)
+    unknowns = 2 * 20 * cutoff
+    equations = 2 * 26 * (1 - cutoff)
+    assert (unknowns, equations) == (30, 13)
+    assert 10 * unknowns > 13 * equations
+    assert 8 * (1 - cutoff) == 2
+    assert 2 * (20 + 26) < 10**4
+    assert 25 < 1000 * log2[0]
+
+    # count distinct roots lost to a resultant in rising_recover_factors
+    specialization = 12
+    assert specialization - 2 > 2 + 2
 
 
 def _rising_words() -> None:

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-03T17:44:56Z
-updated: 2026-12-20T20:10:44Z
+updated: 2026-12-22T20:57:32Z
 ---
 
 # research/g2_divergence/positive_density_constant
@@ -67,15 +67,19 @@ ideal is a constant and cutoff small enough to write down. Lowering the top
 exponent of a triple tower does not count. The fixed-target form, targets t
 with 3 ∤ t, is secondary.
 
-**Current status.** [[theory/models_computation/tao_power_rate/L14009_variable_inversion_density/_index|L14009]] (tier 0), under the stated
-receiver, expansion and counting assumptions, gives density above $2^{-42608}$ for visits to one and at least
-$\lfloor N/2^{42802}\rfloor$ odd starts in $(N/3,N)$ reaching
+**Current status.** [[theory/models_computation/tao_power_rate/L14009_variable_inversion_density/_index|L14009]] (tier 0)
+gives density above $2^{-25908}$ for visits to one under the starting
+deficits, adaptive transfer, binary likelihood and limiting count
+assumptions. With a visit pack
+of discrepancy at most $13119$ in place of the limiting input, at least
+$\lfloor N/2^{26102}\rfloor$ odd starts $x$ in $(N/3,N)$ reach
 one within $10.42818\ln x$ ordinary steps and $3.47606\ln x$
 Syracuse steps, for every positive integer $N$. The
-[[research/g2_divergence/positive_density_constant/variable_inversions|variable-count argument]]
-uses two tests at each of six receiver precisions and assumes
-the counting estimates for every extension passing either test. The timed bound
-uses a visit pack with discrepancy at most $26119$.
+[[research/g2_divergence/positive_density_constant/variable_inversions|two-test argument]]
+gives exponents 42608 and 42802 under its own assumptions. It uses two
+tests at each of six receiver precisions and requires the counting
+estimates on every extension of any class passing either test.
+For timing it uses discrepancy at most $26119$.
 
 At slightly shorter deadlines, [[theory/models_computation/tao_power_rate/L13795_explicit_first_visit_bound/_index|L13795]]
 (tier 0) gives at least $\lfloor N/2^{2^{32}}\rfloor$ odd starts $x$

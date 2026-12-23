@@ -4,7 +4,7 @@ desc: "Literal higher-support transport and block descent toward the whole posit
 tags: []
 sources: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-29T20:11:52Z
+updated: 2026-12-22T21:08:03Z
 ---
 
 # research/g0_cycles/higher_support_literal_descent
@@ -25,7 +25,7 @@ updated: 2026-10-29T20:11:52Z
 
 [[research/g0_cycles/higher_support_literal_descent/grouped_runs|grouped_runs]]: Grouping long V blocks with heavy V_1 runs removes the two-prime dictionary obstruction on an unbounded source class; mixed V_2 and reset coverage remain open.
 
-[[research/g0_cycles/higher_support_literal_descent/joint_placements|joint_placements]]: Full-conductor counts need coupled choices; source-height reset bounds give a literal rank certificate and a live finite selection problem.
+[[research/g0_cycles/higher_support_literal_descent/joint_placements|joint_placements]]: Full-conductor counts need coupled choices. Reset height bounds certify rank descent but can exclude every solution on rational sources.
 
 [[research/g0_cycles/higher_support_literal_descent/paired_return_packets/_index|paired_return_packets/]]: Buffered actual return words close ordinary lower-period targets on explicit source classes; changed boundaries repair a common-chart obstruction while general source coverage remains open.
 
@@ -390,8 +390,10 @@ all of $G_V$. Binary moves give a uniform $27/28$ shifted-maximum
 bound but their count can vanish. Allowing a value two where the
 height margin permits it repairs all 21 binary failures among 109
 retained primitive sources. The
-[[theory/g0_cycles/L2536_height_guarded_placement_count/_index|universal guarded count]]
-remains open, especially at $G_V=D$. The
+[[theory/g0_cycles/L2536_height_guarded_placement_count/_refutation|two period-58 counterexamples]]
+show that even the full height bounds can exclude every solution
+when $G_V<D$. Both admit an unrestricted placement of lower rank.
+The ordinary case $G_V=D$ remains open. The
 [[research/g0_cycles/higher_support_literal_descent/joint_placements|joint-placement analysis]]
 states the exact failures, repairs and next input. Mixed-tail
 grouping remains another construction, and arbitrary exponent words

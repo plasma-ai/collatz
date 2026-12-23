@@ -10,7 +10,7 @@ tier: 0
 depends_on:
 - L328
 created: '2026-10-29T22:30:00Z'
-updated: 2026-10-29T22:37:41Z
+updated: 2026-12-22T21:09:56Z
 ---
 
 # theory/g0_cycles/L10341_two_disagreement_cycle_exclusion
@@ -33,4 +33,7 @@ The [[research/g0_cycles/shared_integer_values/weighted_thresholds/rotation_pair
 
 ## Roadmap
 
-The restricted [[theory/g0_cycles/L10345_three_disagreement_pair_selector/_index|three-disagreement selector]] remains open. There is no supplier placing every flat record or least ordinary cycle in the class excluded here.
+[[theory/g0_cycles/L10345_three_disagreement_pair_selector/_index|L10345
+excludes up to four disagreements]] by finding a pair with core below
+one. Applying this to all flat records or least ordinary cycles would
+require a separate bound on their disagreements.

@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T20:24:11Z
-updated: 2026-10-22T05:04:36Z
+updated: 2026-12-22T21:20:15Z
 ---
 
 # Corvaja–Zannier (2005): S-unit points on analytic hypersurfaces
@@ -156,11 +156,12 @@ repair is not in print, and the rest of the proof has not been
 re-verified in the exact S-unit case.
 
 **Corpus use.**
-[[../wiki/theory/g1_tower/L765_perron_schedule_seed_transcendence/_index|L765]]
-proposed Theorem 1, at a place above 2 with its four height hypotheses
-checked, as the input to its value step. Its independent review found
-that appeal to the general theorem defective, and L765 stays open, the
-exact-unit consequence it needs an explicit unproved obligation. The
+The [[../wiki/theory/g1_tower/L765_perron_schedule_seed_transcendence/evidence/verify/_index|adverse
+review of L765]] concerns the use of Theorem 1 at a place above 2
+in the submitted value argument. The
+[[../wiki/theory/g1_tower/L765_perron_schedule_seed_transcendence/_proof|direct
+proof of L765]] uses the finite-place Subspace Theorem and growing
+valuation gaps, avoiding the coset conclusion. The
 [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/primitive_matrix_transcendence|conditional
 primitive-matrix argument]] keeps that exact-unit, integer-value coset
 conclusion as its stated premise.

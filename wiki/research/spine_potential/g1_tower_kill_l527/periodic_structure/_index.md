@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-28T21:43:06Z
-updated: 2026-10-29T07:41:49Z
+updated: 2026-12-22T21:08:24Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/periodic_structure
@@ -63,6 +63,9 @@ The target is open.
    [[theory/g1_tower/L10767_integer_cycle_bank_spread/_index|L10767]] forces,
    for $d\ge2048$, bank ratio $W=\max m_i/\min m_i$ to satisfy
    $W>3^d/(4d)^{16}$ and $\ln W>d^2/(720\ln d)$.
+   [[theory/g1_tower/L10769_single_drop_unit_toll_obstruction/_index|L10769]]
+   requires at least two letters above $h$ for every $d\ge2$, even when the
+   floor varies with depth.
    [[theory/g1_tower/L10772_bounded_drop_depth_obstruction/_index|L10772]]
    forces the number of above-floor letters to grow with $d$ at fixed $h$;
    in particular two drops at floor one are impossible for $d\ge213$.

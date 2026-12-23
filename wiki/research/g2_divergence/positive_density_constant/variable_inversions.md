@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-20T04:11:06Z
-updated: 2026-12-20T20:10:44Z
+updated: 2026-12-22T20:57:32Z
 ---
 
 # Variable odd counts in the inverse tree
@@ -16,13 +16,27 @@ updated: 2026-12-20T20:10:44Z
 
 ***
 
-Five working proofs give explicit bounds for visits to one.
+Six working proofs give explicit bounds for visits to one.
 Write $\rho$ for natural density among all positive integers and
 $A(N)$ for the count of odd $v\in(N/3,N)$ meeting the deadlines
 $\lfloor10.42818\ln v\rfloor$ ordinary steps and
 $\lfloor3.47606\ln v\rfloor$ odd returns.
 
-The latest working text, *A timed Collatz density bound with
+The [[theory/models_computation/tao_power_rate/L14009_variable_inversion_density/adaptive|adaptive argument]]
+uses the first count to select the second duration. The remaining
+precision determines which of 165 continuations are available.
+Under its [[theory/models_computation/tao_power_rate/L14009_variable_inversion_density/inputs|input hypotheses]]
+the bounds are
+$$
+ \rho>2^{-25908},\qquad A(N)\ge\lfloor N/2^{26102}\rfloor
+ \quad(N\in\mathbb Z_{>0}).
+$$
+Both require the starting deficits and binary likelihood estimates.
+The first uses a central mass and prefix shape assumed separately
+on the accepted family. The second uses a visit pack with discrepancy
+at most $13119$ at level at least $135000$.
+
+The two-test argument, *A timed Collatz density bound with
 exponent 42,802*, gives
 $$
  \rho>2^{-42608},\qquad A(N)\ge\lfloor N/2^{42802}\rfloor

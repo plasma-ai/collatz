@@ -4,7 +4,7 @@ desc: "Finite interpretation obstructions and exact certificates for excluding r
 tags: []
 sources: []
 created: 2026-10-26T00:00:00Z
-updated: 2026-12-01T02:13:10Z
+updated: 2026-12-23T07:18:27Z
 ---
 
 # theory/models_computation/non_well_founded_loop_exclusion
@@ -19,6 +19,10 @@ entries of any size and integer constants of any sign. So the signed
 loop certificate for the cycles of the shortcut map does not exist.
 Dimensions two, three and four also have direct proofs by finite orbit
 segments.
+
+[[theory/models_computation/non_well_founded_loop_exclusion/L14493_weights_on_consecutive_digits/_index|L14493_weights_on_consecutive_digits/]]: For any base, if a sum of real weights on consecutive digit
+windows plus a bounded correction never increases under large
+shortcut steps, the weights telescope.
 
 [[theory/models_computation/non_well_founded_loop_exclusion/L5350_affine_arctic_dimension_obstruction/_index|L5350_affine_arctic_dimension_obstruction/]]: A finite orbit-comparison graph excludes affine max-plus Lyapunov interpretations in dimensions one, two and three.
 

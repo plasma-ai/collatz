@@ -27,18 +27,18 @@ statement: |
   tends to infinity as m tends to infinity. [map: shortcut T]
 status: proved
 tier: 0
-depends_on: []
+depends_on: [L14402]
 created: 2026-12-20T04:42:23Z
-updated: 2026-12-20T04:42:23Z
+updated: 2026-12-23T03:37:38Z
 ---
 
 # theory/g2_divergence/L14151_complexity_and_initial_height_of_a_segment
 
 [[theory/g2_divergence/_index|..]]
 
-[[theory/g2_divergence/L14151_complexity_and_initial_height_of_a_segment/_proof|_proof]]: Use the height bound on subwords that stay high. At all
-lengths this gives geometric descent. At one length count
-the distinct low inputs between descents.
+[[theory/g2_divergence/L14151_complexity_and_initial_height_of_a_segment/_proof|_proof]]: Apply the finite factor profile at one length and then at
+an arbitrarily small fixed proportion of the word. Test
+long prefixes to obtain the assertion for the infinite word.
 
 ***
 
@@ -94,22 +94,21 @@ Proved, tier 0. This is Theorem G(2) at
 `theorem_g_orbits_that_do_not_repeat` in
 `paper/parts/front_matter/introduction.tex`. The
 [[theory/g2_divergence/L14151_complexity_and_initial_height_of_a_segment/_proof|proof]]
-deduces both finite tests from a height estimate and applies
-part 2 to increasing prefixes.
+deduces both tests from [[theory/g2_divergence/L14402_factor_counts_and_initial_height/_index|L14402]]. The constant in part 2 can
+be any $c''>c'+C(c)$ with $C$ as in that lemma.
 
-**Dependency roles.** The
-[[../library/evertse_ferretti_2013_quantitative_subspace/equation_1_1|Subspace Theorem of Schmidt and Schlickewei]]
-over $\mathbb Q$ at $\infty,2,3$ gives the height estimate for
-repeated summands. The library has checked its statement. The
-paper proves the parity correspondence and the factor count
-argument directly. L13796 is a comparison only.
+**Dependency roles.** L14402 bounds the number of distinct
+length-$m$ factors in a segment when $m/n$ tends to a fixed
+positive proportion. Its proof uses the Subspace Theorem.
+L13796 is a comparison only.
 
 ## How to verify
 
 In `paper/parts/p05_non_reaching_orbits/factor_complexity.tex`
-check the fixed number of summands in `factor_complexity_parity_sum`
-and the last height in `prop_complexity_high_segments`. In part 2
-count only $n-m+1$ starts and include the last incomplete interval.
+apply `factor_complexity_profile` with $m=\lfloor\alpha n\rfloor$
+for the first test. For the second, first truncate the word to
+$\lceil c''m\rceil$ inputs. The difference between $n$ and $N$
+matters only at the truncation.
 
 ## Roadmap
 

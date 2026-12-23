@@ -4,7 +4,7 @@ desc: "Exact unit transport, finite-residue landing obstructions, and the remain
 tags: []
 sources: []
 created: 2026-10-25T00:00:00Z
-updated: 2026-10-25T01:38:01Z
+updated: 2026-12-22T21:08:49Z
 ---
 
 # research/spine_potential/adjacent_pair_trace/arithmetic_correction/full_unit_transport
@@ -17,7 +17,8 @@ The target is convergence of every positive integer under the shortcut
 and original-weight sketch]] supplies the least-bad adjacent pair and the
 open cumulative payment. This page tests the full unit cofactor and
 separates valid reductions from stronger, unpaid estimates. All arguments
-have author standing. No external theorem is a premise.
+have author standing. The comparison with L1408 uses its first-visit
+and coalescence argument.
 
 Write c_t(x)=A_t(x)-t/2, a(x)=v_2(x+1), b(x)=v_3(x+1), and
 u(x)=(x+1)/(2^a*3^b). For an original pair n,n+1 retain
@@ -420,9 +421,11 @@ prefix of length ell within the initial horizon exposes events in that
 prefix only. It does not cover every later event of the integer it
 specifies. In fact the known n=156977263 witness has initial larger
 window horizon 56, yet its upper drift at time 506 is 599/2. Its full
-input-length parity prefix uniquely specifies n. A reachability pump
-is one possible way to refute every constant in L1408, not a proved
-necessary form of every counterfamily. L1408 remains open.
+input-length parity prefix uniquely specifies n. The
+[[theory/models_computation/pair_trace/L1408_maximum_clock_payment/_index|refutation of L1408]]
+constructs converging adjacent pairs reaching (233,1,D) with D
+arbitrarily large. The term at lag 17 then forces unbounded jumps
+for every nonnegative height coefficient.
 
 ## Controls and the exact remaining link
 
@@ -443,8 +446,8 @@ still keeps one ordinary positive integer, its good neighbor and one
 original annulus at every horizon. The missing bound is the surviving
 energy or signed record payment for that same fixed annulus. Its
 per-annulus O_N(1+H) version is convergence-equivalent. The uniform
-ZA, L1408, Usharp and LOG-U proposals are unproved sufficient suppliers;
-none is refuted in its full existential form here.
+ZA, Usharp and LOG-U proposals remain open. The upper start in the
+L1408 family descends at step one, before the jump.
 
 The [unit and bounded-range evidence](evidence/full_unit/_index.md)
 checks the exact transports, elementary correction failures, active

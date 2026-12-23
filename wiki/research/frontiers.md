@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:40:29Z
-updated: 2026-12-20T20:10:44Z
+updated: 2026-12-22T21:20:15Z
 ---
 
 # research/frontiers
@@ -907,10 +907,15 @@ $\lfloor N/2^{2^{32}}\rfloor$ odd starts $x$ in $(N/4,N)$ reaching
 one within $3\ln x/\ln(4/3)$ ordinary steps for every positive integer
 $N$ (tier 0). At the slightly longer deadlines of
 $10.42818\ln x$ ordinary steps and $3.47606\ln x$ odd returns,
-[[theory/models_computation/tao_power_rate/L14009_variable_inversion_density/_index|L14009]] (tier 0, conditional on the stated receiver, expansion and counting inputs)
-gives at least $\lfloor N/2^{42802}\rfloor$ odd starts in $(N/3,N)$ for every $N$.
-Its separate limiting argument gives density above $2^{-42608}$
-for visits to one. A separate route via Lau's bound remains of interest.
+[[theory/models_computation/tao_power_rate/L14009_variable_inversion_density/_index|L14009]] (tier 0) gives at least
+$\lfloor N/2^{26102}\rfloor$ odd starts in $(N/3,N)$ for every
+positive integer $N$ under the starting deficits, adaptive transfer,
+binary likelihood and visit pack hypotheses. With the central mass and prefix shape in place of
+the pack, the limiting argument gives density above $2^{-25908}$ for
+visits to one. The two-test version gives exponents 42802 and 42608,
+respectively, under its own hypotheses.
+
+A separate route via Lau's bound remains of interest.
 Lau's D_A = 2^(2^(2^163)) (claims checked; proof not verified) spends
 two of its three levels on a full residue period of seeds, a cost that Shaik's
 root pool also pays. The attack reduces the seed for the target 1 to an
@@ -1980,16 +1985,17 @@ separate passing grade retain the exact scope and helper-method
 qualification. This supplies a TIF* instance for one designed word;
 it does not settle the other word families or the full horn.
 
-[[theory/g1_tower/L765_perron_schedule_seed_transcendence/_index|L765's
-finite-cone value-independence statement remains open]]. Its direct
-recurrence, functional and literal DIV*/TENDING arguments are separate
-from the failed general analytic source inference. The
+[[theory/g1_tower/L765_perron_schedule_seed_transcendence/_index|L765
+proves linear independence of 1 and both individual series values
+over the algebraic numbers on its finite cone]] at tier 0. The words
+satisfy DIV*/TENDING and have transcendental seeds. A putative
+relation would put a tail and finitely many subsequent terms in
+one of finitely many proper subspaces by the finite-place Subspace
+Theorem. Growing valuation gaps exclude every fixed relation.
+The adverse review concerns a different argument. Its
 [[theory/g1_tower/L765_perron_schedule_seed_transcendence/_refutation|common-scale
-family]] contradicts the printed near-unit theorem but is not an
-exact-unit family for fixed S, so it does not refute L765's statement.
-An exact-unit replacement is a precise arithmetic obligation. The
-separate seed theorem below does not establish independence of the
-two individual series values with 1.
+family]] contradicts the general near-unit theorem proposed for a
+coset argument. The direct proof avoids that theorem.
 
 The
 [[theory/g1_tower/L821_primitive_matrix_seed_transcendence/_index|primitive-matrix
@@ -2007,8 +2013,8 @@ tail of L765's cone. L823 also proves seed transcendence for every
 paired-dyadic word with arbitrary bounded positive gaps. Their
 [[theory/g1_tower/L823_lacunary_run_seed_transcendence/evidence/verify/_index|whole-conclusion
 review and passing grade]] retain the polynomial-boundary correction,
-with L823 accepted before L821. The stronger independence conclusions
-and source concern of L765 remain separate.
+with L823 accepted before L821. These reviews do not cover L765's
+separate independence proof.
 
 [[theory/g1_tower/L822_cascade_tower_seed_irrationality/_index|L822]]
 proves irrationality of THEOREM T's literal cascade-tower seed at

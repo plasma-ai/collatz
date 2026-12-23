@@ -3,11 +3,11 @@ name: theory/models_computation/tao_power_rate/L14009_variable_inversion_density
 title: "Inputs from the binary inverse tree"
 desc: |
   Each proof uses the same set for its lift and its counting input.
-  The two strongest timed estimates use a shorter visit pack.
+  Each timed estimate specifies its clock level and discrepancy.
 tags: []
 sources: []
 created: 2026-12-20T04:11:06Z
-updated: 2026-12-20T20:10:44Z
+updated: 2026-12-22T20:57:32Z
 ---
 
 # Inputs from the binary inverse tree
@@ -16,9 +16,21 @@ updated: 2026-12-20T20:10:44Z
 
 ***
 
-The five versions of L14009 use binary logarithms and the shortcut
+The six versions of L14009 use binary logarithms and the shortcut
 $T$ which halves even inputs and sends odd inputs to $(3x+1)/2$.
 The finite replay does not rebuild Rahil Banthia's external proofs.
+
+For exponents **25908 and 26102** use the [starting table and
+transfer hypotheses](continuation.md) and the [binary likelihood
+inequalities](comparison.md). The common set $F$ consists of all
+2400-trit extensions of accepted classes in that calculation. Use
+the central mass and prefix shape below for the limiting clause.
+In particular the interval beginning at $59/64$ is an independent
+hypothesis on this family. The [shifted strip](continuation.md)
+beginning at $a_*$ is disjoint from it.
+For the timed clause use the [pack with discrepancy 13119](terminal.md)
+whenever $N\ge 2^{135002}t$. Both hypotheses apply to every
+$t\ge1024$ in the indicated classes.
 
 For exponents **42608 and 42802** take $F$ to be all 2400-trit
 extensions accepted at any of the [six precisions](receivers.md)

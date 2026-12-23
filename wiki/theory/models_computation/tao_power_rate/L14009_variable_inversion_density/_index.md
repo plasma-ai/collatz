@@ -2,8 +2,8 @@
 name: theory/models_computation/tao_power_rate/L14009_variable_inversion_density
 desc: |
   Under the stated hypotheses the natural density of visits to one
-  exceeds 2^(-42608). With the shorter visit pack at least
-  floor(N/2^42802) odd starts in (N/3,N) meet both logarithmic
+  exceeds 2^(-25908). With the corresponding visit pack at least
+  floor(N/2^26102) odd starts in (N/3,N) meet both logarithmic
   deadlines for every positive N.
 tags: []
 sources: []
@@ -12,7 +12,13 @@ statement: |
   Let rho be the natural density of positive integers visiting one.
   Let A(N) count odd integers v in (N/3,N) visiting one within both
   floor(10.42818 ln v) ordinary steps and floor(3.47606 ln v) Syracuse
-  steps. Use the score, support and expansion hypotheses of
+  steps. For (p,q)=(25908,26102) take one family of accepted unit
+  classes at 2230, 2260, 2280, 2300, 2340 and 2400 trits, and F
+  the union of their extensions to 2400 trits. Assume the starting
+  deficits and transfer hypotheses of continuation.md and the
+  binary likelihood bounds of comparison.md. Use the visit pack
+  of terminal.md (2D-B <= 13119 for N >= 2^135002 t) for timing.
+  For the other pairs use the score, support and expansion hypotheses of
   receivers.md. For (p,q)=(42608,42802) use both tests of
   eighteen.md at threshold 4.352 with the indicated moments and
   cutoffs. Take F to be the union of all 2400-trit extensions
@@ -34,7 +40,7 @@ status: proved
 tier: 0
 depends_on: [L13778, L13795]
 created: 2026-12-20T04:11:06Z
-updated: 2026-12-20T20:10:44Z
+updated: 2026-12-22T20:57:32Z
 ---
 
 # theory/models_computation/tao_power_rate/L14009_variable_inversion_density
@@ -43,6 +49,9 @@ updated: 2026-12-20T20:10:44Z
 
 [[theory/models_computation/tao_power_rate/L14009_variable_inversion_density/_proof|_proof]]: First crossings supply incomparable receivers with a large reciprocal
 sum. A timed count and a harmonic count use that sum in different ways.
+
+[[theory/models_computation/tao_power_rate/L14009_variable_inversion_density/adaptive|adaptive]]: The second duration depends on the first mark count. Testing several
+continuations on each endpoint gives exponents 25908 and 26102.
 
 [[theory/models_computation/tao_power_rate/L14009_variable_inversion_density/address|address]]: A sumset estimate on thirteen-mark words gives lower bounds on
 reaching the 41-trit address before adjoining the next 559 trits.
@@ -58,6 +67,12 @@ of its own carries. The first 26 bits still use a restricted summand.
 
 [[theory/models_computation/tao_power_rate/L14009_variable_inversion_density/coarse|coarse]]: An 800-bit preparation gives a second receiver test with spectral
 bound .143852. This test uses one binary cut below 2276 trits.
+
+[[theory/models_computation/tao_power_rate/L14009_variable_inversion_density/comparison|comparison]]: Stationary reversal gives product moments and the cost of the
+first count. Two binary likelihood inequalities are inputs.
+
+[[theory/models_computation/tao_power_rate/L14009_variable_inversion_density/continuation|continuation]]: A table of starting deficits and the eighteen-class transfer give
+165 continuation bounds on the same receiver family.
 
 [[theory/models_computation/tao_power_rate/L14009_variable_inversion_density/deadline|deadline]]: A discrepancy at most 26119 turns a path from a receiver into a
 timed count under a weaker lower bound on its logarithmic size.
@@ -75,7 +90,7 @@ arrival windows and direct prices lower it to 4.352.
 limiting and timed exponents are 42608 and 42802 respectively.
 
 [[theory/models_computation/tao_power_rate/L14009_variable_inversion_density/evidence/_index|evidence/]]: Integer and interval checks for the binary rows, the tree estimates,
-all five sweeps and the final exponents.
+all six sweeps and the final exponents.
 
 [[theory/models_computation/tao_power_rate/L14009_variable_inversion_density/five|five]]: The two layouts of a 186-step row control the noise left by a 31-step row.
 The remaining interval comes from five copies of the short translations.
@@ -90,7 +105,10 @@ The result gives starting cells for both transfers.
 for the binomial profiles of the 342 policies.
 
 [[theory/models_computation/tao_power_rate/L14009_variable_inversion_density/inputs|inputs]]: Each proof uses the same set for its lift and its counting input.
-The two strongest timed estimates use a shorter visit pack.
+Each timed estimate specifies its clock level and discrepancy.
+
+[[theory/models_computation/tao_power_rate/L14009_variable_inversion_density/interval|interval]]: A sumset with a small fraction of holes controls the entropy
+cost of the first window for either output digit.
 
 [[theory/models_computation/tao_power_rate/L14009_variable_inversion_density/lift|lift]]: An auxiliary label and an integer representative allow every row
 to act without changing the low bits used by later rows.
@@ -137,6 +155,9 @@ At 7108 trits and 170686 shortcuts the deficit exceeds 739.9 bits.
 [[theory/models_computation/tao_power_rate/L14009_variable_inversion_density/tangent|tangent]]: A convex variational estimate survives mixing histories. The
 modified deficits telescope, leaving a single loss at the first endpoint.
 
+[[theory/models_computation/tao_power_rate/L14009_variable_inversion_density/terminal|terminal]]: Choosing the terminal date before comparing the active masses
+allows a discrepancy of 13119 at a smaller clock level.
+
 [[theory/models_computation/tao_power_rate/L14009_variable_inversion_density/tilted|tilted]]: A change of variance function improves the starting bounds when
 very few inputs fail. The last window uses a profile of radius 14.
 
@@ -145,6 +166,9 @@ over actual starting integers transfers the segment bounds to the tree.
 
 [[theory/models_computation/tao_power_rate/L14009_variable_inversion_density/variance|variance]]: At 6860 trits and 103757 shortcuts the deficit exceeds the required
 662.0205 bits. The resulting exponents are 97425 and 97619.
+
+[[theory/models_computation/tao_power_rate/L14009_variable_inversion_density/weighted|weighted]]: Weighting the head collision by the count displacement bounds
+the loss in the terminal test for horizons from 960000.
 
 [[theory/models_computation/tao_power_rate/L14009_variable_inversion_density/windows|windows]]: Entropy gains over three windows bound the initial smoothing cost.
 The main path starts with five doublings.
@@ -164,29 +188,35 @@ $v\in(N/3,N)$ that visit one within both
 $\lfloor10.42818\ln v\rfloor$ ordinary steps and
 $\lfloor3.47606\ln v\rfloor$ Syracuse steps. Call this count $A(N)$.
 
-At each of [six precisions](receivers.md) allow either of the
-[two receiver tests](eighteen.md) at threshold $4.352$. Assume
-their stated score moments, support and expansion bounds. Under
+Fix the [common receiver family and starting bounds](continuation.md)
+at six precisions. Assume the indicated transfer hypotheses and
+the [binary comparison bounds](comparison.md). Under
 the [central mass and shape hypotheses](inputs.md) the natural
 density satisfies
 $$
- \boxed{\rho>2^{-42608}}.
+ \boxed{\rho>2^{-25908}}.
 $$
-Under the [shorter visit pack hypothesis](deadline.md) the
+Under the [visit pack hypothesis at level 135000](terminal.md) the
 timed bound is
 $$
- \boxed{A(N)\ge\lfloor N/2^{42802}\rfloor\quad(N\ge1)}.
+ \boxed{A(N)\ge\lfloor N/2^{26102}\rfloor\quad(N\ge1)}.
 $$
 Each counting hypothesis must hold on every extension of an
 accepted residue. The limiting estimate does not need the pack.
-For the tests at $4.755$ the [proof guide](_proof.md) gives
+The [two tests at threshold 4.352](eighteen.md) with their own
+inputs give $42608,42802$. For the tests at $4.755$ the [proof guide](_proof.md) gives
 $48938,49132$ and $97425,97619$. It also covers the two earlier
 [input sets](inputs.md).
 
 ## What it says
 
 In each proof one family of incomparable lifts gives both estimates.
-The [strongest estimate](eighteen.md) keeps the final class
+The [adaptive count](adaptive.md) chooses the second sweep length
+after observing the first mark count. The remaining trits determine
+which continuations are available. Trying them in order of cost
+uses their individual failure bounds even when failures overlap.
+
+The [eighteen-class estimate](eighteen.md) keeps the final class
 modulo 27 through a comparison of binary words. This makes
 it possible to bound [all discarded openings together](discard.md).
 The two receiver tests supply alternative paths. Only the better
@@ -210,7 +240,7 @@ numbers of odd departures and sum reciprocals. This saves 194 bits.
 ## What it does not give
 
 The result concerns target one. It gives neither density one nor
-the exponent 42608 for every timed interval. It does not provide
+the exponent 25908 for every timed interval. It does not provide
 counts in prescribed classes or at the exact critical deadlines.
 
 ## What was on file and what is new
@@ -270,12 +300,19 @@ roles of Banthia's ledger, binary expansion and counting results.
 
 Read [the proof](_proof.md) alongside the [input list](inputs.md).
 The [[theory/models_computation/tao_power_rate/L14009_variable_inversion_density/evidence/_index|finite replay]] checks the
-finite inequalities, including all five deficit recurrences. Its
+finite inequalities, including the continuation recurrence. Its
 reduced mode omits the large calculations.
 
 ## Roadmap
 
-For the strongest bound, check the cited external laws against
+For the adaptive count, verify the starting deficits from the
+seven projections, the binary predictor estimates and the
+[weighted clock comparison](weighted.md) on the indicated family.
+The limiting count also needs the [central mass and shape](inputs.md)
+for every representative in that family, including the offset
+condition starting at $59/64$. The timed count needs the
+[visit pack](terminal.md) on that family.
+For the two-test bound, check the cited external laws against
 the two preparations and the revised calendar. In particular
 check the passage from the forecast to the central mass and to
 the [shorter pack](deadline.md) on every extension in the union.

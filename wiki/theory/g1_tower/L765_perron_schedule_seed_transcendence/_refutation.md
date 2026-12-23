@@ -3,19 +3,19 @@ name: theory/g1_tower/L765_perron_schedule_seed_transcendence/_refutation
 desc: |
   Failure of L765's supplied general analytic source inference.
   A common-scale family satisfies the printed near-unit hypotheses
-  while escaping the coset and finite-ratio conclusions. The exact-unit
-  L765 statement remains unresolved.
+  while escaping the coset and finite-ratio conclusions. The direct
+  Subspace Theorem proof of L765 avoids that inference.
 tags: []
 sources: []
 created: 2026-10-20T12:30:00Z
-updated: 2026-10-20T12:59:25Z
+updated: 2026-12-22T21:19:24Z
 ---
 
 # theory/g1_tower/L765_perron_schedule_seed_transcendence/_refutation
 
-**Scope.** This is an argument-failure account by Plasma AI, not a
-counterexample to [L765](_index.md). The original [_proof.md](_proof.md)
-is retained. Its value-independence step invokes the general Theorem 1
+**Scope.** This account concerns the
+[submitted proof](evidence/assets/verification_2026_10_20/reviewed/assets/proof.md)
+of [L765](_index.md). Its value-independence step invokes the general Theorem 1
 of Corvaja–Zannier, *S-unit points on analytic hypersurfaces* (2005).
 The family below defeats that printed formulation, its Lemma 3, and
 the first conclusion of Proposition 3. It does not have exact units
@@ -110,10 +110,11 @@ fixed finite S, and it is not a counterexample to L765. The direct
 recurrence, literal-seed, functional-independence, and DIV*/TENDING
 arguments do not use this failed inference.
 
-A replacement exact-unit implication can instead be posed using the
-small-sum theorem at the chosen place and projective finiteness for
-nondegenerate zero sums of exact units. Those are explicit arithmetic
-obligations, not a repaired general source theorem supplied by this
-account. L821's separate seed-transcendence proof through L823 also
-does not establish independence of the two individual values with 1.
-The complete L765 statement therefore remains open.
+The [review's third derivation](evidence/assets/verification_2026_10_20/reviewed/derivations.md)
+assumes a small-sum theorem at the chosen place and projective
+finiteness for nondegenerate zero sums of exact units. The
+[direct proof of L765](_proof.md) applies the finite-place Subspace
+Theorem instead. Section 7 rules out each exceptional subspace by
+the growing valuation gaps. It leaves the general exact-unit coset
+question open. L821's separate proof through L823 gives seed
+transcendence without the individual-value independence.

@@ -2,11 +2,11 @@
 name: theory/models_computation/tao_power_rate/L14009_variable_inversion_density/evidence
 desc: |
   Integer and interval checks for the binary rows, the tree estimates,
-  all five sweeps and the final exponents.
+  all six sweeps and the final exponents.
 tags: []
 sources: []
 created: 2026-12-20T04:11:06Z
-updated: 2026-12-20T20:10:44Z
+updated: 2026-12-22T16:11:01Z
 ---
 
 # theory/models_computation/tao_power_rate/L14009_variable_inversion_density/evidence
@@ -41,6 +41,50 @@ bound through height 9000. The [calendar calculation](util/calendar_bounds.py)
 reads [calendar.txt](assets/calendar.txt) to bound early and late
 errors in the [shorter clock argument](../deadline.md). These
 scalar bounds do not establish the visit pack.
+
+## Adaptive count
+
+The quick and full checks both run [the scalar calculation](util/adaptive.py)
+and [the terminal comparison](util/terminal.py), which includes the
+[calendar check](util/calendar_bounds.py). The [segment bounds](util/segments.py)
+use first height 270, initial allowance 20000 and retained mass $.19$
+for the adaptive row. The [stationary table](assets/stationary.txt)
+lists integer weights and mark flows by residue modulo $3^7$.
+Its scale cancels. Check the stationarity equations, the cost of
+observing the first count, the reset, the 110 ranges of remaining
+precision, the moment divisors and the final inequalities with
+integer roots and rational outward rounding.
+
+The full check adds the following calculations.
+
+* [Product coefficients](util/products.py) and [17-trit maxima](util/products.cpp)
+  give the four exponential moments in [the comparison](../comparison.md).
+* [The first 42 positions](util/bridge.cpp) use a count modulo
+  six in the last 34 forward steps. The conditional probability
+  recursion rounds down in units of $2^{-45}$ with error at most
+  $m/2^{45}$ after $m$ steps. Bound the opposite branch probability
+  from both sides, then propagate signed bounds on 13 trits.
+  Group by eight trits and use common multipliers on 88 bias
+  intervals. Floating point proposes the multipliers. The upper
+  estimates use their rounded integer values.
+* [Logarithm bounds](util/grid.py) and [hinge costs](util/hinges.cpp)
+  use 97 thresholds, 210 reverse steps at 11 trits and 60 more
+  at 17 trits after adding the preceding prices and the density
+  correction. The full numerator includes the grid unit $2^{20}$.
+  The replay checks these finite prices. The likelihood estimates
+  for arbitrary binary laws remain hypotheses.
+* [The sumset calculation](util/interval.cpp) checks the two
+  correction intervals for [seven marks](../interval.md).
+  The [transfer](util/whole.cpp) uses the same 61 rows and opening
+  weights as the eighteen-class check. Its fourth argument selects
+  the extra first-window option and checks every $(q,C,e)$ in the
+  [165 continuations](assets/continuations.txt) against the recurrence.
+  The [starting triples](assets/starts.txt) are maxima of the
+  preparation bounds with dominated rows omitted as described
+  in [the starting calculation](../continuation.md). Both tables
+  give precision, duration and deficit in units of $2^{-16}$ bits.
+  The starting inequalities, their applicability to every lift
+  and the two counting laws are inputs.
 
 ## From the native grid to the two calendars
 

@@ -1,24 +1,24 @@
 \section{The landing law and natural densities}
 \label{sec:landing_law_and_densities}
 
-The first minimum of $2^{t/16}T^tx$ selects one site on every orbit.
-Its limiting law gives the natural density of every invariant set.
-A mark can change along a step only at one of finitely many sites,
-its defects. To recover its value at the start, we stop earlier if
-we encounter a defect on the way to the minimum.
+The label of a start is the site at which $2^{t/16}T^tx$ first
+attains its minimum. The limiting law of the label gives the natural
+density of every invariant set. A mark can change only on departure
+from one of its finitely many defects. To recover the initial value of
+the mark, we stop at the first defect if the orbit reaches one by the
+time of the minimum.
 
-We prove \cref{theorem_a_typical_orbit}\textup{(2)} and
-\cref{theorem_b_densities} in two steps. First we prove convergence
-in total variation by averaging over the parity of the start. This
-uses the residue estimate modulo three and requires no lower bound
-for first visits. Next we estimate individual masses by counting
-strict arrivals. For the lower bound we choose the time and the
-odd count together to put the start in a prescribed interval. For
-the upper bound we count strict arrivals through a size cutoff
-using \eqref{strict_uniform_upper}. Among T1--T3,
-T1 suffices for B(1)--(2) and the small moduli in
-\cref{landing_small_moduli}. For B(3) in the full range,
-\cref{class_supply_completion} also uses T2 and T3.
+The proofs of \cref{theorem_a_typical_orbit}\textup{(2)} and
+\cref{theorem_b_densities} have two parts. Averaging over the parity
+of the start gives convergence in total variation. This part uses the
+residue estimate modulo three and requires no lower bound for first
+visits. We then bound the individual masses by counting strict arrivals.
+For the lower bound we choose the arrival time and the number of odd
+steps together so that the start lies in a prescribed interval. For
+the upper bound we use \eqref{strict_uniform_upper} to count strict
+arrivals up to a given size. Among T1--T3, T1 suffices for B(1)--(2)
+and the small moduli in \cref{landing_small_moduli}. For B(3) in the
+full range, \cref{class_supply_completion} also uses T2 and T3.
 
 \subsection{When to stop the orbit}
 
@@ -30,14 +30,14 @@ and $\Lambda(x)=T^tx$, as in \cref{def_label_and_heads}. Put
  \heads_0=\{z\ge1:\Lambda(z)=z\},\qquad
  \heads=\heads_0\cap U_3 .
 \]
-For any set $E$ of positive integers, let $t_E(x)$ be the time of the
-first visit to $E$, counting time zero, and $\Lambda_E(x)$ the site
-visited then. If the orbit avoids $E$, put $t_E(x)=\infty$ and
-$\Lambda_E(x)=\mathrm{none}$.
+For any set $E$ of positive integers, let $t_E(x)$ be the time
+of the first visit to $E$, counting time zero, and let $\Lambda_E(x)$
+be the site of that visit. If the orbit avoids $E$, put
+$t_E(x)=\infty$ and $\Lambda_E(x)=\mathrm{none}$.
 
-For a finite set $F$ the \emph{stopped label} records the first site
-in $F$ if reached by the landing time, and the label otherwise.
-Thus
+For a finite set $F$, the \emph{stopped label} records the first
+site of the orbit in $F$ if the visit occurs by the landing time.
+Otherwise it records the label. Thus
 \[
  t_F^*(x)=\min\{t_F(x),\tlab(x)\},\qquad
  \Lambda_F^*(x)=T^{t_F^*(x)}x .
@@ -55,10 +55,10 @@ The two paths
       \longrightarrow2\longrightarrow1
  \end{aligned}
 \]
-both continue around $1,2,1$. Their first visits to $1$ have tilted
-values $2^{4/16}$ and $2^{5/16}$ respectively. Both are below $2$,
-every earlier tilted value is at least $2$, and later visits to
-$1$ have larger weight. Thus for $F=\{5\}$ we have
+both continue around the cycle $1,2,1$. At the first visit to $1$ the
+tilted values are $2^{4/16}$ and $2^{5/16}$, respectively. Both are
+below $2$, whereas every earlier tilted value is at least $2$. Later
+visits to $1$ have greater weight. Thus for $F=\{5\}$ we have
 \[
  \begin{array}{c|cccc}
   x&\tlab(x)&\Lambda(x)&\Lambda_F^*(x)&\Lambda_F(x)\\ \hline
@@ -66,9 +66,10 @@ $1$ have larger weight. Thus for $F=\{5\}$ we have
   32&5&1&1&\mathrm{none}
  \end{array}
 \]
-The label alone loses the visit to $5$. The stopped label retains
-it because the first path starts at $5$. In \cref{mark_five_mean}
-we will see that this loss persists at positive density.
+The two paths have the same label, so the label alone misses the visit
+to $5$. The stopped labels distinguish the paths because the first
+starts at $5$. By \cref{mark_five_mean}, the label misses such visits
+for a set of starts of positive density.
 \end{example}
 
 \begin{lemma}[Elementary facts on the label]\label{label_facts}
@@ -85,63 +86,74 @@ For $0\le k\le t$ we have $\Lambda(T^kx)=\Lambda(x)$ and
 $\tlab(T^kx)=t-k$.
 \item[(d)] If $3\mid z$ then $P(z)=\{2^hz:h\ge0\}$.
 \item[(e)] For some absolute $0<\epsilon_0<1$ and all $N\ge1$,
-$\#(\heads_0\cap[1,N])\ll N^{1-\epsilon_0}$.
+\[
+ \#(\heads_0\cap[1,N])\ll N^{1-\epsilon_0}.
+\]
 \end{enumerate}
 \end{lemma}
 
 \begin{proof}
-For $s>16\log_2x$ the tilted value is at least $2^{s/16}>x$,
-proving (a). Every earlier tilted value strictly exceeds the one
-at the first minimum, giving the inequality in (c). For $s\ge k$,
+For $s>16\log_2x$ the tilted value is at least $2^{s/16}>x$.
+This proves (a). The inequality in (c) follows because every tilted
+value before the first minimum strictly exceeds it. For $s\ge k$,
 \[
  2^{s/16}T^sx
    =2^{k/16}\bigl(2^{(s-k)/16}T^{s-k}(T^kx)\bigr).
 \]
-When $k\le t$ the earliest minimum on this tail occurs at $s=t$.
-This proves both identities in (c).
+For $k\le t$ the first minimum on this tail still occurs at $s=t$.
+The constant factor leaves the minimizing site unchanged, and time on
+the tail is measured from its start. This gives both identities in (c).
 
-Taking $k=t$ shows that $\Lambda(x)$ is fixed by the label. Conversely
-a fixed point $z$ has $\tlab(z)=0$, since any positive return time
-to $z$ gives a tilted value greater than $z$. For $k<t$ we have
+Taking $k=t$ shows that $\Lambda(x)$ is fixed by the label. Conversely,
+a fixed point $z$ has $\tlab(z)=0$, since a return to $z$ at positive
+time gives a tilted value greater than $z$. For $k<t$ we have
 $\tlab(T^kx)=t-k>0$, so the orbit first hits $\heads_0$ at $t$.
-Halving multiplies the tilted value by $2^{-15/16}<1$, excluding
-even fixed points. This proves (b). An odd step gives a value
-congruent to $2$ modulo three, and halving preserves coprimality to
-three. Every path to a multiple of three must therefore consist
-entirely of halvings, proving (d).
+Halving multiplies the tilted value by $2^{-15/16}<1$, so no even
+integer is a fixed point of the label. This proves (b).
 
-For (e), sample the integers in $[2^n,2^{n+1})$. Their first $n$
-parities run through all words by \cref{lemma_parity_bijection}.
-By \cref{lem_binomial_estimates}\textup{(iii)} the number with
-$J_n(x)>0.57n$ is at most
-$2^n\exp(-2(0.07)^2 n)\ll 2^{(1-\epsilon_0)n}$ for some
-$0<\epsilon_0<1$. For every other start, the affine formula and
-offset bound in \cref{def_state_offset_correction} give
+An odd step gives a value congruent to $2$ modulo three, and halving
+preserves coprimality to three. Thus a path ending at a multiple of
+three consists entirely of halvings, which proves (d).
+
+For (e), consider the integers in $[2^n,2^{n+1})$. By
+\cref{lemma_parity_bijection}, their first $n$ parities run through
+all words. By \cref{lem_binomial_estimates}\textup{(iii)}, the number
+of starts with $J_n(x)>0.57n$ is at most
+\[
+ 2^n\exp(-2(0.07)^2 n)\ll 2^{(1-\epsilon_0)n}
+\]
+for some $0<\epsilon_0<1$. For every other start, the affine formula
+and offset bound in \cref{def_state_offset_correction} give
 \[
  T^nx\le 2\cdot3^{J_n(x)}+(3/2)^{J_n(x)}\le3\cdot3^{0.57n}.
 \]
-Since $0.57\theta+1/16<1$, for large $n$ these starts have
-$2^{n/16}T^nx<2^n\le x$. Only the exceptional words can give fixed
-points. Summing the geometric bounds over the octaves proves (e).
+Since $0.57\theta+1/16<1$, for large $n$ these starts satisfy
+$2^{n/16}T^nx<2^n\le x$. Hence only the exceptional words can give
+fixed points in these octaves. Summing the geometric bounds over the
+octaves proves (e).
 \end{proof}
 
 \subsection{Averaging over the first step}
 
-For real $w\ge0$ we use the uniform laws on the positive integers
-through $2^w$ and in the octave $\mathcal I_w=[2^w,2^{w+1})$.
-On either interval, the even steps halve the scale. The odd steps
-multiply it by $3/2$ up to endpoint rounding and impose a residue
-class modulo three. Once we remove this restriction, the logarithm
-of the scale changes by $-1$ or $\theta-1$ with nearly equal
-probabilities. We first bound the accumulation of errors under
-iteration of this averaging rule.
+For real $w\ge0$ we sample uniformly either from the positive
+integers through $2^w$ or from those in the octave
+$\mathcal I_w=[2^w,2^{w+1})$. In either case an even step halves
+the scale. An odd step multiplies the scale by $3/2$ up to endpoint
+rounding and restricts the image to one residue class modulo three.
+Once we remove the class restriction, the logarithm of the scale
+changes by $-1$ or $\theta-1$ with nearly equal probabilities. The
+number of visits of the corresponding fair walk to each unit interval
+controls the accumulated error in iterating this rule.
 
 \begin{lemma}[Averaging along the fair walk]\label{walk_averaging}
 Let $w_0=w\in\R$ and let $(w_i)_{i\ge0}$ have independent increments
 equal to $-1$ and $\theta-1$ with probability $1/2$ each.
 \begin{enumerate}
 \item[(a)] For every interval $I$ of length one,
-$\E\,\#\{i\ge0:w_i\in I\}\ll1$ uniformly in $w$ and $I$.
+\[
+ \E\,\#\{i\ge0:w_i\in I\}\ll1
+\]
+uniformly in $w$ and $I$.
 \item[(b)] Let $r\ge2$, let $0\le m\le1$ on $[r-1,\infty)$ and
 suppose that, for $w>r$,
 \begin{equation*}
@@ -156,27 +168,29 @@ where $E$ is nonnegative and nonincreasing on $[r,\infty)$. Then
 \end{lemma}
 
 \begin{proof}
-Conditional on the time and position of a first visit to $I$, a
-return $j\ge1$ steps later requires the sum of $j$ fresh increments
-to be at least $-1$. The sum has law $-j+\theta B_j$ for a fair
-binomial count $B_j$ of length $j$, and has mean $-\gamma j$.
-The conditional return probability is at most
+Condition on the time and position of the first visit to $I$. A
+return $j\ge1$ steps later requires the sum of the next $j$ increments
+to be at least $-1$. This sum has law $-j+\theta B_j$, where $B_j$
+counts successes in $j$ independent fair trials. The sum has mean
+$-\gamma j$. The conditional probability of a return is at most
 \[
  \exp\left(-\frac{2(\gamma j-1)_+^2}{j\theta^2}\right)
 \]
-by \cref{lem_binomial_estimates}\textup{(iii)}. The sum over $j$
-is finite, proving (a) after including the first visit.
+by \cref{lem_binomial_estimates}\textup{(iii)}. These bounds are
+summable over $j$. Adding one for the first visit gives (a).
 
-For (b) start above $r$ and stop at the first $i=\tau$ with
+For (b), start above $r$ and let $i=\tau$ be the first time with
 $w_i\le r$. The negative drift gives $\tau<\infty$ almost surely,
 and $r-1<w_\tau\le r$ since the only downward increment is $-1$.
-Iterate the inequality to $\min(\tau,n)$ and let $n$ tend to
-infinity. Bounded convergence for $m$ and monotone convergence
-for the errors give
+We iterate the inequality up to $\min(\tau,n)$ and let $n$ tend
+to infinity. Bounded convergence for $m$ and monotone convergence
+for the accumulated errors give
 \begin{equation*}
  m(w)\le\E m(w_\tau)+\E\sum_{i<\tau}E(w_i).
 \end{equation*}
-Apply (a) to the intervals $(r+j,r+j+1]$ to obtain (b).
+On each interval $(r+j,r+j+1]$, the error is bounded by its value
+at the left endpoint. By (a), the expected number of visits to each
+interval is uniformly bounded. Summing over the intervals proves (b).
 \end{proof}
 
 \begin{lemma}[Starts that meet a finite set early]\label{early_defect_count}
@@ -184,25 +198,29 @@ For a finite set $F$ of positive integers and an integer $t\ge0$, put
 \begin{equation*}
  E_t(F)=\{x\ge1:T^sx\in F\text{ for some }0\le s<t\}.
 \end{equation*}
-Then $\#E_t(F)\le\#F\,(2^t-1)$. If a random positive integer has
-no atom larger than $\mu_0$, the probability of this event is at most
-$\mu_0\#F\,2^t$. For a mark $f$ write
-$F_f=\{x\ge1:f(Tx)\ne f(x)\}$ for its set of defects. Then
-$f(T^tx)=f(x)$ off $E_t(F_f)$.
+Then $\#E_t(F)\le\#F\,(2^t-1)$. If the law of a random positive
+integer has no atom larger than $\mu_0$, the probability of membership
+in this set is at most $\mu_0\#F\,2^t$. For a mark $f$, write
+\[
+ F_f=\{x\ge1:f(Tx)\ne f(x)\}
+\]
+for its set of defects. Then $f(T^tx)=f(x)$ off $E_t(F_f)$.
 \end{lemma}
 
 \begin{proof}
 The only possible preimages of $y$ are $2y$ and $(2y-1)/3$.
-Thus $y$ has at most $2^s$ preimages at time $s$. Sum over $y\in F$
-and $0\le s<t$. The last assertion follows by applying the equality
-of the mark at each successive step.
+Thus $y$ has at most $2^s$ preimages at time $s$. Summing over
+$y\in F$ and $0\le s<t$ gives the count. Multiplying by the largest
+atom gives the probability bound. Outside the exceptional set, no
+step starts at a defect, so the mark retains its initial value.
 \end{proof}
 
 \begin{lemma}[One-step averaging]\label{one_step_averaging}
-Let $G$ have countable range on the positive integers and suppose
-$G(Tx)=G(x)$ for $x$ outside a set $E$. Write $\mu_w$ for its law
-under $\Pr_w$ and $\mu_w^\circ$ for its law on a uniform integer in
-$\mathcal I_w$. For either family of laws put
+Let $G$ be a function on the positive integers with countable range.
+Suppose that $G(Tx)=G(x)$ for $x$ outside a set $E$. Write $\mu_w$
+for the law of this function under $\Pr_w$ and $\mu_w^\circ$ for
+its law under uniform sampling from $\mathcal I_w$. For either family
+of laws put
 \[
  \mathcal R_w(\mu)=\lVert 2\mu_w-\mu_{w-1}-\mu_{w+\theta-1}\rVert_1
  \qquad(w\ge1).
@@ -233,25 +251,25 @@ then for $w-u\ge1$,
 \end{lemma}
 
 \begin{proof}
-It suffices to prove (c). In (a) use $K=\epsilon=1$, and in (b)
-take $u=0$, $K=\max(1,M)$. Set $t=w-u$. We treat large $t$ since
-each first norm is at most four.
+It suffices to prove (c). Part (a) follows with $K=\epsilon=1$,
+and (b) with $u=0$, $K=\max(1,M)$. Set $t=w-u$. Since each first
+norm is at most four, it suffices to consider large $t$.
 
-For either sampling interval, replacing $G(x)$ by $G(Tx)$ costs at
-most twice the probability of $x\in E$ in first norm. The interval
-has $\asymp2^w$ integers, all below $2^{w+1}$, so this cost is
-$O(K2^{-\epsilon t})$. Each parity has probability $1/2+O(2^{-w})$.
-The even starts give the uniform law at height $w-1$. The odd
-branch $x\mapsto 3x/2+1/2$ gives the uniform law in the class
-$2\bmod3$ at height $w+\theta-1$ up to at most one integer at
-each endpoint. These rounding errors cost $O(2^{-w})$.
+On either sampling interval, replacing $G(x)$ by $G(Tx)$ changes
+the law in first norm by at most twice the probability of $x\in E$.
+The interval contains $\asymp2^w$ integers, all below $2^{w+1}$,
+so the error is $O(K2^{-\epsilon t})$. Each parity has probability
+$1/2+O(2^{-w})$. The even starts give the uniform law at height
+$w-1$. The odd branch $x\mapsto 3x/2+1/2$ gives the uniform law
+in the class $2\bmod3$ at height $w+\theta-1$, up to at most one
+integer at each endpoint. These rounding errors cost $O(2^{-w})$.
 
-We remove the class condition after a delay $d=\lfloor\sqrt t\rfloor$.
-Let $y$ be uniform on the interval at height $w+\theta-1$, either
-with or without the class condition. Both laws have largest atom
-$O(2^{-w})$. Since $Ty\le2y$, every site before time $d$ lies in
-$[1,2^{w+d+2}]$. Apply \cref{early_defect_count} to the part of $E$
-in this interval. Under either law,
+To remove the class restriction, we wait $d=\lfloor\sqrt t\rfloor$
+steps. Let $y$ be uniform on the interval at height $w+\theta-1$,
+either with or without the restriction. Under both laws the largest
+atom is $O(2^{-w})$. Since $Ty\le2y$, every site before time $d$
+lies in $[1,2^{w+d+2}]$. Applying \cref{early_defect_count} to
+the part of $E$ in this interval gives, under either law,
 \[
  \begin{aligned}
  \Pr\{G(y)\ne G(T^dy)\}
@@ -259,26 +277,29 @@ in this interval. Under either law,
  &\ll K2^{-\epsilon t+2d}.
  \end{aligned}
 \]
-This estimate includes starts below $2^u$ even on the full initial
-interval.
+For the full initial interval this estimate already includes the
+starts below $2^u$.
 
-The unrestricted interval contains $\asymp2^w$ integers, at least
-$\max(3,2^d)$ for large $t$ since $w\ge t$. Apply
-\cref{eng_residue_lemma}\textup{(iii)} with exponent $2A$.
-The two laws of $Z_d(y)=(T^dy,J_d(y))$ differ in first norm by
-$O_A(d^{-2A})=O_A(t^{-A})$. Projecting onto $G(T^dy)$ cannot
-increase the distance. Both replacement errors and the rounding
-errors are $O_{A,K,\epsilon}(t^{-A})$, uniformly in $u$, giving (c).
+The unrestricted interval contains $\asymp2^w$ integers. This number
+is at least $\max(3,2^d)$ for large $t$ since $w\ge t$. Thus
+\cref{eng_residue_lemma}\textup{(iii)} with exponent $2A$ bounds
+the first norm of the difference between the two laws of
+$Z_d(y)=(T^dy,J_d(y))$ by
+\[
+ O_A(d^{-2A})=O_A(t^{-A}).
+\]
+Projecting onto $G(T^dy)$ cannot increase the distance. The errors
+from the first step, the delay and endpoint rounding are all
+$O_{A,K,\epsilon}(t^{-A})$, uniformly in $u$. This proves (c).
 \end{proof}
 
 \subsection{The landing law}
 
-After $n$ steps of averaging the possible heights are
-$w-n+\theta j$ for $0\le j\le n$. We will compare laws started at
-different heights by varying both $n$ and $j$ by bounded integers.
-The following property of $\theta$ allows us to bring the two
-heights arbitrarily close. It will also let us place predecessors in
-a prescribed interval.
+After $n$ averaging steps the possible heights are $w-n+\theta j$
+for $0\le j\le n$. To compare laws at different starting heights,
+we adjust both $n$ and $j$ by bounded integers. The rotation property
+of $\theta$ below lets us bring the resulting heights arbitrarily
+close. We also use it to place predecessors in a prescribed interval.
 
 \begin{lemma}[Bounded gaps for a rotation]
 \label{landing_law_and_densities_rotation}
@@ -294,44 +315,49 @@ By the pigeonhole principle there is a positive integer $D$ for which
 the distance $h$ from $D\theta$ to the nearest integer satisfies
 $0<h<\delta$. The multiples $kD\theta$ for
 $0\le k\le\lfloor1/h\rfloor$ have circular gaps at most $h$ modulo
-one, since they proceed by steps of $h$ in one of the two directions.
-The same holds after any translation. Take
+one, since they advance by $h$ in one of the two directions. Every
+translate therefore meets the prescribed open interval. Translating
+by the phase at the start of a block gives the assertion with
 $b=1+D\lfloor1/h\rfloor$.
 \end{proof}
 
-Tao \cite[arXiv:1909.03562v7, Proposition~1.11]{tao2022} compared
-the first passage locations of the odd orbit into a growing initial
-interval from two scales of logarithmically distributed odd starts.
-Mazur's preprint \cite[Theorem~3.1]{mazur2026a} compares uniform and
-logarithmic sampling on those blocks.
+Tao \cite[arXiv:1909.03562v7, Proposition~1.11]{tao2022} considered
+odd starts distributed logarithmically at two scales and compared
+the locations at which the odd orbit first enters a growing initial
+interval. Mazur's preprint \cite[Theorem~3.1]{mazur2026a} compares
+uniform and logarithmic sampling on those blocks.
 
 Valbuena's preprint \cite[Proposition~5 and Theorem~16]{valbuena2026basins}
-gives natural densities for fixed targets and convergence in total
-variation for the component of a uniform start. Every invariant set
-is a union of components, so this includes the uniformity in (e)
-below. Leen \cite[version~2, Theorems~1--2 and
+gives natural densities for fixed targets and proves convergence in
+total variation of the law of the component of a uniform start.
+Every invariant set is a union of components, so this convergence
+implies the uniformity in (e) below. Leen \cite[version~2, Theorems~1--2 and
 Corollary~1.3]{leen2026brownian} also gives densities for fixed
 targets and invariant sets. His law for the unweighted orbit minimum,
-for which he credits Valbuena, gives the component masses by grouping
-minima by component. Truncating to finitely many minima costs at most
-the minimum tail \cite[Corollary~10.2]{leen2026brownian}, uniformly
-over unions of components.
+for which he credits Valbuena, gives the mass of each component by
+summing the probabilities of its possible minima. If one retains
+only finitely many minima, the error is bounded by the tail of the
+minimum law
+\cite[Corollary~10.2]{leen2026brownian}, uniformly over unions of
+components.
 
-One can also deduce the existence of mark means from Leen's results.
-Take a cutoff above all defects and partition starts by their first
-shortcut site at or below the cutoff, allowing failure. Each cell is
-invariant above the cutoff under $\Col$, since the extra even site
-after an odd departure above the cutoff is also above it. Thus each
-cell has a density by \cite[Theorem~2]{leen2026brownian}. A mark is
-constant on each cell with an entrance. As the cutoff grows, the
-density of the failure cell tends to zero by the minimum law, proving
-the claim by boundedness. We give an independent proof using the
-tilted minimum.
+Leen's results also imply the existence of mark means. Fix a cutoff
+above all defects and group starts by the first site of the shortcut
+orbit at or below the cutoff. Put starts that never enter in a
+separate cell. Each cell is invariant above the cutoff under $\Col$,
+since the extra even site after an odd departure above the cutoff is
+also above it. Thus each cell has a density by
+\cite[Theorem~2]{leen2026brownian}. Before the first entrance,
+every step starts above the cutoff. The mark therefore equals its
+value at the entrance site throughout the corresponding cell. By the
+minimum law, the density of the cell with no entrance tends to zero
+as the cutoff grows. Since the mark is bounded, this proves existence
+of its mean. We give an independent proof using the tilted minimum.
 
 \begin{proposition}[The landing law in total variation]\label{landing_law}
-Let $x$ have law $\Pr_v$, with $v$ tending to infinity through the
-reals. For each fixed finite set $F$ of positive integers the following
-hold.
+Let $x$ have law $\Pr_v$ and let $v$ tend to infinity through the
+reals. The following assertions hold for each fixed finite set $F$
+of positive integers.
 \begin{enumerate}
 \item[(a)] The law of $\Lambda_F^*(x)$ converges in total variation
 to a probability $\varpi_F^*$ on $\heads_0\cup F$.
@@ -354,24 +380,28 @@ The supremum is over real marks.
  \sup_B\bigl|\Pr_v\{x\in B\}-d(B)\bigr|\longrightarrow0 .
 \end{equation*}
 Natural density is countably additive on disjoint invariant sets.
-In particular the law of $C(x)$ converges in total variation to
-$(d_C)_C$ and $\sum_C d_C=1$.
+In particular, the law of $C(x)$ converges in total variation to
+$(d_C)_C$, and
+\[
+ \sum_C d_C=1.
+\]
 \end{enumerate}
 \end{proposition}
 
 \begin{proof}
-We first show that changing the starting height by a bounded amount
-has vanishing effect on the law of the stopped label. The negative
-drift then allows us to compare arbitrarily distant starting heights
-by stopping the averaging walk in a common interval of length one.
+We first show that a bounded change in the starting height has a
+vanishing effect on the law of the stopped label. To compare starting
+heights arbitrarily far apart, we use the negative drift to stop the
+averaging walk in a common interval of length one.
 
 \paragraph{The averaging identity.}
-By \cref{stopped_label,label_facts}, the stopped label is the first
-site in $\heads_0\cup F$, which every orbit reaches. Hence
+By \cref{stopped_label,label_facts}, the stopped label records the
+first visit to $\heads_0\cup F$, which every orbit reaches. Thus
 $G=\Lambda_F^*$ satisfies $G(Tx)=G(x)$ off $\heads_0\cup F$.
-By \cref{label_facts}\textup{(e)} this exceptional set has
-$O_F(N^{1-\epsilon_0})$ members through $N$. Write $\alpha_w$ for
-the law of $G$ under $\Pr_w$. By \cref{one_step_averaging}\textup{(b)},
+By \cref{label_facts}\textup{(e)}, this exceptional set contains
+$O_F(N^{1-\epsilon_0})$ integers through $N$. Write $\alpha_w$ for
+the law of $G$ under $\Pr_w$. Then \cref{one_step_averaging}\textup{(b)}
+gives
 \begin{equation}\label{landing_law_and_densities_average}
  \Bigl\lVert\alpha_w-\tfrac12\bigl(\alpha_{w-1}
                          +\alpha_{w+\theta-1}\bigr)\Bigr\rVert_1
@@ -385,12 +415,13 @@ with
 \[
  0\le i<b(\delta),\qquad |u-\ell+\theta i|<\delta .
 \]
-Only finitely many pairs are needed, independently of $w$. Take
-$n=\lfloor w/2\rfloor$. Iterate
+Only finitely many pairs are needed, independently of $w$. With
+$n=\lfloor w/2\rfloor$, we iterate
 \eqref{landing_law_and_densities_average} for $n$ steps from $w$
 and $n+\ell$ steps from $w+u$. For large $w$ every intermediate
-height is at least $w/3$. Each iteration costs $O_F(w^{-2})$ in
-first norm. Thus for fair binomial counts $B_k$ of lengths $k$,
+height is at least $w/3$, so each step contributes $O_F(w^{-2})$
+in first norm. Summing these errors gives, for fair binomial counts
+$B_k$ of lengths $k$,
 \[
  \begin{aligned}
  \bigl\|\alpha_w-\E\alpha_{w-n+\theta B_n}\bigr\|_1
@@ -400,17 +431,18 @@ first norm. Thus for fair binomial counts $B_k$ of lengths $k$,
  \end{aligned}
 \]
 
-Couple the two counts so that $B_{n+\ell}=B_n+i$ except with
-probability $O_{M,\delta}(n^{-1/2})$. Indeed, a unit translation of
-a binomial law costs exactly its largest mass in total variation,
-by summing the differences on either side of a mode. For the shorter
-length $\min(n,n+\ell)$ this costs $O(n^{-1/2})$ by
-\cref{lem_binomial_estimates}\textup{(ii)}. The longer law is a
-mixture of translates of the shorter by integers from $0$ to
-$|\ell|$, by adding $|\ell|$ independent bits. The distance between
-the laws of $B_{n+\ell}$ and $B_n+i$ is therefore
-$O((|\ell|+i)n^{-1/2})$ for either sign of $\ell$. Match their
-common masses.
+We can couple the two counts so that $B_{n+\ell}=B_n+i$ except with
+probability $O_{M,\delta}(n^{-1/2})$. To see this, translate a binomial
+law by one. The total variation distance to the original law equals
+its largest mass, since the differences telescope on each side of
+a mode. For the shorter length $\min(n,n+\ell)$ this distance is
+$O(n^{-1/2})$ by \cref{lem_binomial_estimates}\textup{(ii)}.
+The law for the longer length is a mixture of translates of the
+shorter law by integers from $0$ to $|\ell|$, obtained by adding
+$|\ell|$ independent bits. Hence the total variation distance between
+the laws of $B_{n+\ell}$ and $B_n+i$ is
+$O((|\ell|+i)n^{-1/2})$ for either sign of $\ell$. Matching their
+common masses gives the claimed coupling.
 
 On a match the two heights differ by less than $\delta$. For
 $0\le a\le b$ we have
@@ -419,12 +451,14 @@ $0\le a\le b$ we have
    =1-\frac{\lfloor2^a\rfloor}{\lfloor2^b\rfloor}
    \ll b-a+2^{-a}.
 \]
-On a failure use the bound one. Comparing the two averages gives
+When the coupling fails, the total variation distance is at most
+one. Comparing the two averages gives
 \[
  \limsup_{w\to\infty}\sup_{|u|\le M}
        \dTV(\alpha_{w+u},\alpha_w)\ll\delta
 \]
-with an absolute implied constant. Let $\delta$ decrease to zero.
+with an absolute implied constant. Letting $\delta$ tend to zero
+gives the desired uniformity for bounded changes of height.
 
 \paragraph{The Cauchy criterion.}
 Fix a large $r$. By \eqref{landing_law_and_densities_average}
@@ -436,30 +470,30 @@ $E(w)=c(F)w^{-2}$ for a constant $c(F)$. Hence
  \le \sup_{r-1\le w\le r}\dTV(\alpha_w,\alpha_r)+O_F(r^{-1})
   \longrightarrow0
 \]
-as $r\to\infty$ by the bounded changes of height just proved.
-Since total variation is half the first norm, we have a Cauchy
-family in $\ell^1(\heads_0\cup F)$. Its limit is nonnegative and
-has mass one.
-In particular no mass is lost to labels tending to infinity. This
-proves (a).
+as $r\to\infty$, by the estimate for changes of height of at most
+one. Total variation is half the first norm, so the laws form a
+Cauchy family in $\ell^1(\heads_0\cup F)$. Its limit
+is nonnegative and has mass one, so no mass is lost to labels tending
+to infinity. This proves (a).
 
 \paragraph{Functions of the stopped label.}
-Take $F=\varnothing$. By \cref{label_facts}\textup{(d)} a fixed
+Take $F=\varnothing$. By \cref{label_facts}\textup{(d)}, each
 multiple of three has only $O(1+\log_2 X)$ predecessors through $X$,
-so its limiting label mass is zero. There are only countably many
-such sites, proving (b).
+so its limiting label mass is zero. Countable additivity gives zero
+mass to the set of all multiples of three. This proves (b).
 
-For general $F$ put $y=\Lambda_F^*(x)$. No departure before this stop
-lies in $F$, and we stop no later than the first tilted minimum.
-Therefore
+For general $F$, put $y=\Lambda_F^*(x)$. Before the stop, no step
+starts in $F$, and the stop occurs no later than the first tilted
+minimum. Hence
 \[
  \Lambda_F(x)=\Lambda_F(y),\qquad \Lambda(x)=\Lambda(y),\qquad
  f(x)=f(y)
 \]
-for $f$ as in (d). The first identity includes both a hit at the
-stop and a failure to visit $F$ at any time. Applying these functions
-to the stopped label contracts total variation, proving (c) and the
-law assertion of (d). For bounded real $f$ we have
+for $f$ as in (d). The first identity holds even if the orbit reaches
+the set at the stop or never visits $F$. Applying a function to the
+stopped label cannot increase total variation distance. This proves
+(c) and the convergence in total variation in (d). For bounded real $f$
+we have
 \[
  \left|\E_v f(x)-\sum_y f(y)\varpi_F^*(y)\right|
       \le 2\lVert f\rVert_\infty\,\dTV(\alpha_v,\varpi_F^*).
@@ -474,9 +508,10 @@ invariant $B$. Consequently
  \sup_B|\Pr_v(B)-\varpi(B)|
    \le \dTV\bigl(\mathcal L(\Lambda(x)),\varpi\bigr)\to0,
 \]
-where the law on the right uses $\Pr_v$. This identifies $d(B)$
-and gives countable additivity on disjoint invariant sets. Since
-$C(x)=C(\Lambda(x))$, the component law follows as well.
+where the law on the right uses $\Pr_v$. The limit identifies $d(B)$
+and gives countable additivity on disjoint invariant sets. Applying
+the component map to the label gives the convergence of the component
+law, since $C(x)=C(\Lambda(x))$.
 \end{proof}
 
 \begin{remark}[Consequences for sampling]\label{landing_law_uses}
@@ -489,17 +524,17 @@ are invariant, so their densities $\rho$ and $\delta_e$ exist. By
 \cref{lemma_trichotomy} the density of starts entering another cycle
 is $\delta_c=1-\rho-\delta_e$.
 
-The quantitative estimate in \cref{sec:entrance_rates} allows the
-defects to move. Let $u\ge0$, $\#F\le2^u$ and $h=v-u\ge1$.
-For $N\ge1$ we have
+The estimate in \cref{sec:entrance_rates} allows the set of defects
+to vary in size and location. Let $u\ge0$, $\#F\le2^u$ and
+$h=v-u\ge1$. For $N\ge1$ we have
 \[
  \#\bigl((\heads_0\cup F)\cap[1,N]\bigr)
  \ll N^{1-\epsilon_0}+\min(N,2^u)
  \ll 2^{\epsilon_0u}N^{1-\epsilon_0}
 \]
-by \cref{label_facts}\textup{(e)}. Thus the general defect estimate
-of \cref{entrance_upper}, using
-\cref{one_step_averaging}\textup{(c)}, gives
+by \cref{label_facts}\textup{(e)}. The general defect estimate in
+\cref{entrance_upper} therefore applies. Together with
+\cref{one_step_averaging}\textup{(c)}, it gives
 \[
  \dTV\bigl(\mathcal L(\Lambda_F^*(x)),\varpi_F^*\bigr)
  \ll D(h)\ll h^{-25/206}
@@ -507,13 +542,13 @@ of \cref{entrance_upper}, using
 \]
 with $D$ as in \cref{theorem_entrance_rate}. For the power bound,
 \cref{entrance_powers} uses \cref{lem_irrationality_log3_2} to take
-$\tau=4.12$. The constant is effective in principle.
-The same bounds hold for the joint law above and for the error
-of the mean in \cref{landing_law}\textup{(d)}. In particular the errors tend to
-zero uniformly for $\#F\le M(v)$ whenever $M(v)=o(2^v)$, with each
-law compared to its own limit. Only the number of defects matters
-for this estimate. It bounds absolute error and gives no deadline
-for visiting a target.
+$\tau=4.12$. The implied constant is effective in principle.
+The same bounds apply to the joint law above and to the error in
+the mean in \cref{landing_law}\textup{(d)}. In particular, the errors
+tend to zero uniformly for $\#F\le M(v)$ whenever $M(v)=o(2^v)$,
+with each law compared to its own limit. The defect set enters the
+estimate only through its size. The estimate controls absolute
+error and gives no deadline for reaching a target.
 
 Let $\lVert f\rVert_\infty\le1$ and $F_f\subseteq F$. Endpoint
 rounding gives
@@ -521,51 +556,53 @@ rounding gives
  \int_0^1 f(\lfloor2^vs\rfloor)\,ds=\E_v f(x)+O(2^{-v})
 \]
 since $f(0)=0$. The mean among odd starts also differs from $d(f)$ by
-$O(h^{-25/206})$. Indeed, from the full sum subtract the even sum
+$O(h^{-25/206})$. To isolate the odd starts, we subtract from the
+full sum the even contribution
 \[
  \sum_{2y\le 2^v} f(2y)=\sum_{y\le 2^{v-1}}f(y)+O(2^u)
 \]
-and use the bound at heights $v$ and $v-1$ for $h\ge2$. For
-$1\le h<2$ use boundedness. For fixed $a>1$ and $X=2^v$, partial
-summation of the same estimate through $Y\in[X,aX]$ gives
+and apply the bound at heights $v$ and $v-1$ when $h\ge2$. For
+$1\le h<2$ the claim follows from boundedness. For fixed $a>1$
+and $X=2^v$, partial summation of the same estimate for the full
+sum through $Y\in[X,aX]$ gives
 \[
  \sum_{X<x\le aX}\frac{f(x)}x=d(f)\ln a+O_a(h^{-25/206}).
 \]
-Scaling gives the corresponding limits for every fixed mark.
+Rescaling the mark gives the corresponding limits for all fixed marks.
 
 Uniform convergence can fail when $\#F$ is proportional to the
-sample size. For every integer $m\ge1$ the mark
-$f=\ind_{[1,6m]}$ has mean zero and average one through $6m$.
+sample size. For every integer $m\ge1$, the mark
+$f=\ind_{[1,6m]}$ has natural mean zero and average one through $6m$.
 Its defects are precisely the $3m$ even integers in $(6m,12m]$ and
-the $m$ odd integers in $(4m,6m]$. Thus even at $X=12m$, where
-$X/\#F_f=3$, the error is $1/2$.
+the $m$ odd integers in $(4m,6m]$. At $X=12m$ we have
+$X/\#F_f=3$, yet the error is still $1/2$.
 \end{remark}
 
 \subsection{First visits in a prescribed time window}
 
-We now estimate how many starts reach a given target. The existence
-of a density at each target gives no lower bound uniform in the
-target. Wirsching \cite[preliminary version, Definition~1]{wirsching2003}
-asked for a common lower density bound $c/y$ for noncyclic targets
-$y$ prime to three. For fixed targets prime to three the preprints
-of Mazur \cite[Theorem~1.1]{mazur2026c}, Lau
-\cite[Theorem~1.3]{lau2026} and Shaik \cite[Theorem~I.2]{shaik2026}
-give positive lower density under the ordinary map. Apply these
-results at $2y$ to obtain positivity for $P(y)$, since even if
-the shortcut omits $2y$, that step ends at $y$. Valbuena obtains
+The existence of individual predecessor densities does not imply a
+uniform lower bound.
+Wirsching \cite[preliminary version, Definition~1]{wirsching2003} asked for
+a common lower density bound $c/y$ for noncyclic targets $y$ prime to
+three. For fixed targets prime to three, the preprints of Mazur
+\cite[Theorem~1.1]{mazur2026c}, Lau \cite[Theorem~1.3]{lau2026} and
+Shaik \cite[Theorem~I.2]{shaik2026} give positive lower density under
+the ordinary map. Applying these results at $2y$ gives positivity for
+$P(y)$. Even when the shortcut skips $2y$, the step ends at $y$.
+Valbuena obtains
 positivity for each shortcut target prime to three in
 \cite[Theorem~17]{valbuena2026basins} and the uniform bound
 $d(y)\gg1/y$ on $U_3$ in \cite[Theorem~22]{valbuena2026october}.
 
 The preprint of \texttt{u/fourier\_wren}
 \cite[version~3, Theorem~1 and \S3]{fourierwren2026a} states the
-uniform bound $\gg X/y$ for the cumulative count. Its proof also
-gives the count on $(X/2,X]$. Indeed, for large $X/y$ it supplies
-$\gg X/y$ distinct odd predecessors through $X$ by reduction to a
-nonperiodic odd target at most $22y$. Send each such predecessor $a$
-to the unique $2^k a\in(X/2,X]$. The odd part recovers $a$, and
-each lifted start still reaches $y$. For bounded $X/y\ge1$ one
-can lift $y$ itself.
+uniform bound $\gg X/y$ for the cumulative count. The proof also
+gives the count on $(X/2,X]$. For large $X/y$ it supplies
+$\gg X/y$ distinct odd predecessors through $X$ by reducing to a
+nonperiodic odd target at most $22y$. Each such predecessor $a$
+has a unique lift $2^k a\in(X/2,X]$. The odd part recovers $a$,
+so the lifts are distinct and each still reaches $y$. For bounded $X/y\ge1$,
+lifting $y$ itself suffices.
 
 For odd $a\in U_3$ with $a\le M$, the preprint of
 \texttt{u/lyapunov\_weaver}
@@ -575,31 +612,30 @@ whose first odd site in $[1,M]$ is $a$. Banthia's repository note
 \cite[Landings/Landing.lean, lines~63--67, and
 Landings/FirstAt.lean, lines~18--22]{banthia2026} gives an explicit
 lower bound for first entrance into $[1,y]$ at $y$ with $3\nmid y$
-under an ordinary-time deadline.
+by a deadline measured in steps of the ordinary map.
 
-For the comparison without a prescribed class, the relevant estimates
-in the two preprints are the fixed-total bound
-\cite[\S4.3, (4.3)]{fourierwren2026a} and the bound on retained words
-\cite[Lemma~13 and Appendix~A]{lyapunovweaver2026d}. The latter
-controls the offset and the partial multipliers on a fixed ternary
-class. For extra digits above one fixed invertible ternary class
-see the preprint of \texttt{u/lyapunov\_weaver} and
-\texttt{u/fourier\_wren}
-\cite[version~2, Lemma~7, (76)]{lyapunovweaver2026e}. See
-\cref{sec:related_work} for the comparison of the time, position
-and path bounds and the ranges for powers of two and three.
+For counts without a prescribed class, the relevant estimates are
+the fixed-total bound \cite[\S4.3, (4.3)]{fourierwren2026a} and a bound
+on retained words \cite[Lemma~13 and Appendix~A]{lyapunovweaver2026d}.
+The bound on retained words controls the offset and the partial
+multipliers on a fixed ternary class. For extra digits above one
+fixed invertible ternary class, see the preprint of
+\texttt{u/lyapunov\_weaver} and \texttt{u/fourier\_wren}
+\cite[version~2, Lemma~7, (76)]{lyapunovweaver2026e}.
+In \cref{sec:related_work} we compare the time, position and path bounds
+and the ranges for powers of two and three.
 
-Our count uses \cref{eng_first_visit_supply} at fixed time and
-odd count. The only input for which the full range of prescribed
-classes requires the Subspace Theorem is the comparison in
-\cref{class_supply_completion}. We identify its place in the proof
-so the unrestricted bound can be read independently.
+We apply \cref{eng_first_visit_supply} with both the time and the
+number of odd steps fixed. For the full range of prescribed classes,
+only the comparison in \cref{class_supply_completion} requires the
+Subspace Theorem. The unrestricted count is independent of this
+comparison.
 
 \begin{proposition}[Starting interval, time window and residue class]
 \label{predecessor_density_bound}
 Let $y\in U_3$, let $X\ge y$ be real and put $L=\log_2(X/y)$.
-Count positive integers $x$ whose first visit to $y$ at time
-$H=t_y(x)<\infty$ is strict, in the sense that
+We count positive integers $x$ for which the first visit to $y$
+occurs at time $H=t_y(x)<\infty$ and is strict in the sense that
 \begin{equation}\label{landing_law_and_densities_tilt}
  T^sx>2^{(H-s)/16}y\qquad(0\le s<H).
 \end{equation}
@@ -612,9 +648,9 @@ class $a\bmod m$, where
  m=2^jq\le(X/y)^{1-\epsilon},\qquad
  |2J_j(a)-j|\le K\sqrt L .
 \end{equation*}
-Read $J_j(a)$ from any positive representative.
-For all sufficiently large $L$ at least $c'X/(my)$ such starts
-satisfy
+The value of $J_j(a)$ can be computed from any positive
+representative. For all sufficiently large $L$, at least $c'X/(my)$
+such starts satisfy
 \begin{equation}\label{landing_law_and_densities_window}
  \begin{gathered}
   \alpha X<x\le X,\qquad x\equiv a\pmod m,\\
@@ -642,26 +678,26 @@ $f(x)=f(y)$.
 \end{proposition}
 
 \begin{proof}
-We sum over $\asymp\sqrt L$ odd counts $n$, choosing one time $H$
-for each. We want $y2^H/3^n$ close to $X$ and $|H-2n|=O(\sqrt n)$.
-Solving $H-\theta n=L$ and $H=2n$ gives the centers $n=L/(2\gamma)$
-and $H=L/\gamma$. We must allow room both for rounding $H$ and for
-the offset of the trajectory.
+We sum over $\asymp\sqrt L$ values of the odd count $n$, with one
+arrival time $H$ for each. We need $y2^H/3^n$ close to $X$ and
+$|H-2n|=O(\sqrt n)$. Solving $H-\theta n=L$ and $H=2n$ gives the
+centers $n=L/(2\gamma)$ and $H=L/\gamma$. We leave room for both
+the rounding of $H$ and the offset of the trajectory.
 
 \paragraph{Choice of the counts.}
-For (a), first choose $0<\zeta\le1/4$ and $0<\delta<1$ so that
-$(1-\zeta)2^{-\delta}>\alpha$. Choose $u'_1,u'_2$ at the trisection
-points of $(u_1,u_2)$. Take integers $n$ satisfying
+For (a), choose $0<\zeta\le1/4$ and $0<\delta<1$ so that
+$(1-\zeta)2^{-\delta}>\alpha$. Let $u'_1,u'_2$ be the trisection
+points of $(u_1,u_2)$. Among the integers $n$ satisfying
 \[
  u'_1\sqrt L\le\theta\left(n-\frac{L}{2\gamma}\right)
                          \le u'_2\sqrt L
 \]
-and retain those with $b_n=\{L+\theta n\}\in(0,\delta)$. The interval
+we retain those with $b_n=\{L+\theta n\}\in(0,\delta)$. The interval
 for $n$ has length $(u'_2-u'_1)\sqrt L/\theta$. By
 \cref{landing_law_and_densities_rotation}, each block of $b(\delta)$
-consecutive integers in this interval gives at least one retained
-$n$. Thus there are $\gg\sqrt L$ choices uniformly in the phase
-of $L$.
+consecutive integers in this interval contains at least one retained
+$n$. Counting disjoint blocks gives $\gg\sqrt L$ choices uniformly
+in the phase of $L$.
 
 For each retained $n$ take $H=\lfloor L+\theta n\rfloor$. Since
 $2\gamma=2-\theta$,
@@ -670,44 +706,45 @@ $2\gamma=2-\theta$,
  H-\frac L\gamma&=\theta\left(n-\frac{L}{2\gamma}\right)-b_n,\\
  H-2n&=L-2\gamma n-b_n .
 \end{align*}
-The second line gives the strict time bounds in
+The second identity gives the strict time bounds in
 \eqref{landing_law_and_densities_window} once
-$(u'_1-u_1)\sqrt L>\delta$. The third gives $|H-2n|=O(\sqrt n)$
-since $n\asymp L$.
+$(u'_1-u_1)\sqrt L>\delta$. The third identity gives
+$|H-2n|=O(\sqrt n)$ since $n\asymp L$.
 
 \paragraph{Count in the prescribed class.}
-By \cref{lemma_parity_bijection}, $i=J_j(a)$ is fixed throughout
-the class. The balance hypothesis gives $|2i-j|=O(\sqrt n)$, so
-the time and prefix displacements both meet the central bounds of
-\cref{eng_first_visit_supply} with a common $A$ depending only on
-$u_1,u_2,K$. For large $L$ we have $2^{-\sqrt n}\le\zeta$ and
+By \cref{lemma_parity_bijection}, $i=J_j(a)$ is constant throughout
+the class. The balance hypothesis gives $|2i-j|=O(\sqrt n)$. Thus
+the time deviation and the parity imbalance of the prefix satisfy
+the central bounds of \cref{eng_first_visit_supply} with a common
+$A$ depending only on $u_1,u_2,K$. For large $L$ we have
+$2^{-\sqrt n}\le\zeta$ and
 \[
  (1-\epsilon/2)\log_2(2^H/3^n)-\log_2 m
  \ge (\epsilon/2)L-(1-\epsilon/2)\delta>0 .
 \]
-Let $M_n$ count the starts in the class with $T^Hx=y$,
-$J_H(x)=n$, satisfying \eqref{landing_law_and_densities_tilt} and
+Let $M_n$ count the starts in the class that satisfy $T^Hx=y$,
+$J_H(x)=n$, \eqref{landing_law_and_densities_tilt} and
 \[
  (y-\zeta)\frac{2^H}{3^n}<x<y\frac{2^H}{3^n}.
 \]
-Take $\epsilon/2$ in place of $\epsilon$ and lower cutoff
-$2^{-\sqrt n}$ for the width in \cref{eng_first_visit_supply}.
-This gives
+Using $\epsilon/2$ in place of $\epsilon$ and the lower cutoff
+$2^{-\sqrt n}$ for the width, we obtain from
+\cref{eng_first_visit_supply} the bound
 \begin{equation}\label{landing_class_count}
  M_n\gg\frac{\zeta\,2^H}{3^n m\sqrt n}\gg\frac{X}{my\sqrt L}.
 \end{equation}
 
-This is the only step in (a) that needs a comparison of classes.
-The modulus after the prescribed prefix is $Q=3^i q$ by
-\cref{ll_words_progressions}. For instance, restricting to odd
-starts fixes the first parity and imposes the class $2\bmod3$
-on the image, even though $q=1$. For $Q=1$ the guarded count
+Only this step in (a) requires a comparison of classes. After the
+prescribed prefix the modulus is $Q=3^i q$ by
+\cref{ll_words_progressions}. For example, restricting to odd starts
+fixes the first parity and puts the image in the class $2\bmod3$
+even though $q=1$. For $Q=1$ the guarded count
 \eqref{first_arrivals_uniform_guard} follows from
-\cref{ll_guarded_counts}. \Cref{fa_trivial_class} also covers
-small $Q$. In the full range \cref{class_supply_completion}
-supplies that count using the pair estimate and the Subspace
-Theorem. \Cref{first_visit_guard_reduction} gives the same
-deduction of \eqref{landing_class_count} in each case.
+\cref{ll_guarded_counts}. \Cref{fa_trivial_class} also covers small
+$Q$. In the full range, \cref{class_supply_completion} gives the
+guarded count using the pair estimate and the Subspace Theorem.
+\Cref{first_visit_guard_reduction} then yields
+\eqref{landing_class_count} in each case.
 
 Since $y\ge1$ and $0<b_n<\delta$, every start counted in
 \eqref{landing_class_count} satisfies
@@ -715,40 +752,41 @@ Since $y\ge1$ and $0<b_n<\delta$, every start counted in
  \alpha X<(1-\zeta)2^{-\delta}X
        <(y-\zeta)\frac{2^H}{3^n}<x<y\frac{2^H}{3^n}\le X .
 \]
-The strict path bound forces first arrival at $H$. Each start
-therefore determines both $H$ and $n=J_H(x)$, even for a periodic
-target. Summing the disjoint counts proves (a).
+The strict path bound makes the visit at $H$ the first one. Each
+start therefore determines both $H$ and $n=J_H(x)$, even for a
+periodic target. The counts are disjoint, so summing them proves (a).
 
 \paragraph{All scales without a class restriction.}
 For (b) take $m=1$, $\alpha=1/2$, $(u_1,u_2)=(-1,1)$, $K=0$,
 $\epsilon=1/2$ and the empty set of primes. Here $Q=1$, so
-\cref{fa_trivial_class} suffices. One may use $\zeta=1/4$ and
-$\delta=1/2$ since $3/(4\sqrt2)>1/2$. Every three consecutive
-$n$ in the chosen interval include a retained phase. Indeed, the
-circular gaps between $0,2\theta-3,\theta-1$ in that order are
-$2\theta-3$, $2-\theta$ and $2-\theta$, all less than $1/2$ since
-$3/2<\theta<5/3$.
-This proves the count for $L\ge L_0$ with an absolute $L_0>0$.
+\cref{fa_trivial_class} suffices. We may take $\zeta=1/4$ and
+$\delta=1/2$ since $3/(4\sqrt2)>1/2$. We retain at least one
+$n$ in every block of three consecutive integers in the chosen
+interval. Indeed, the circular gaps between $0,2\theta-3,\theta-1$
+in that order are $2\theta-3$, $2-\theta$ and $2-\theta$, all
+less than $1/2$ since $3/2<\theta<5/3$. This proves the count for
+$L\ge L_0$ with an absolute $L_0>0$.
 
 For $0\le L<L_0$ set $H=\lfloor L\rfloor$ and $x=2^Hy$. Then
 $X/2<x\le X$, and for $0\le s<H$ the site $2^{H-s}y$ strictly
-exceeds $2^{(H-s)/16}y$. This includes $H=0$ with no earlier sites,
-in particular $x=y$ when $X=y$. Decrease $c$ to at most $2^{-L_0}$
-so that this one start suffices throughout the bounded range.
+exceeds $2^{(H-s)/16}y$. When $H=0$ there are no earlier sites.
+In particular, $x=y$ when $X=y$. Reducing $c$ to at most $2^{-L_0}$
+makes this single start sufficient throughout the bounded range.
 
-The count used no limiting law. To pass to density, apply
-\cref{landing_law}\textup{(d)} to $\ind_{P(y)}$, whose only possible
-defect is $y$. The count through $X$ dominates that on $(X/2,X]$,
-giving $d(y)\ge c/y$. For $3\mid y$, \cref{label_facts}\textup{(d)}
+The count uses no limiting law. To pass to density, we
+apply \cref{landing_law}\textup{(d)} to $\ind_{P(y)}$, whose only
+possible defect is $y$. The count through $X$ is at least the count
+on $(X/2,X]$. After division by the upper endpoint, the limit
+gives $d(y)\ge c/y$. For $3\mid y$, \cref{label_facts}\textup{(d)}
 gives $d(y)=0$.
 
 \paragraph{The suffix.}
-All tilted values before $H$ strictly exceed $2^{H/16}y$. Those
-from $H$ onward are $2^{H/16}$ times the tilted values from $y$,
-whose minimum is at most $y$. This proves
-\eqref{landing_law_and_densities_suffix}, including the choice of
-the earliest minimum. If every defect lies below $y$, all departures
-before $H$ avoid them, so $f(x)=f(y)$.
+Every tilted value before $H$ strictly exceeds $2^{H/16}y$. From
+$H$ onward the tilted values are $2^{H/16}$ times those on the
+orbit of $y$, whose tilted minimum is at most $y$. Thus the first
+minimum occurs on the suffix, and its position there gives
+\eqref{landing_law_and_densities_suffix}. If every defect lies below
+$y$, no step before $H$ starts at a defect, so $f(x)=f(y)$.
 \end{proof}
 
 \begin{proof}[Proof of \cref{theorem_b_densities}]
@@ -756,11 +794,11 @@ Part \textup{(a)} of \cref{predecessor_density_bound} gives
 \textup{(3)} in the full range of classes. Part \textup{(b)} and
 \cref{label_facts}\textup{(d)} give \textup{(1)}.
 For \textup{(2)}, let $B$ be a nonempty invariant set. Its density
-exists by \cref{landing_law}\textup{(e)}. The integer $b=\min B$
-is odd, since otherwise $b/2\in B$.
-Hence $y=Tb=(3b+1)/2$ belongs to $B$, is
+exists by \cref{landing_law}\textup{(e)}. Its least member $b=\min B$
+is odd, since otherwise $b/2\in B$ would contradict minimality.
+By invariance, $y=Tb=(3b+1)/2$ belongs to $B$. This target is
 congruent to $2$ modulo three and satisfies $y\le2b$.
-As $P(y)\subseteq B$,
+Since $P(y)\subseteq B$,
 \begin{equation*}
  d(B)\ge d(y)\ge\frac{c}{2\min B}.
 \end{equation*}
@@ -776,13 +814,13 @@ then depend only on $\alpha,u_1,u_2,K$.
 \end{corollary}
 
 \begin{proof}
-With $\epsilon_*$ from \cref{eng_residue_lemma} put
+With $\epsilon_*$ from \cref{eng_residue_lemma}, put
 $\delta_4=\epsilon_*(4)/512$ and
-$\delta_0=\min(1/4,\delta_4/(2\theta))$. Use the same
-choices as for \eqref{landing_class_count}, with $\epsilon=1/2$.
-After the first $j$ steps the scale exponent is
-$N_{H-j}=(H-j)-\theta(n-i)$ and the modulus is $Q=3^i q$.
-Since $i=J_j(a)\le j$ and $j\le\delta_0 L$, we have
+$\delta_0=\min(1/4,\delta_4/(2\theta))$. We make the same choices
+as for \eqref{landing_class_count}, with $\epsilon=1/2$. After the
+first $j$ steps, the scale exponent is $N_{H-j}=(H-j)-\theta(n-i)$
+and the modulus is $Q=3^i q$. Since $i=J_j(a)\le j$ and
+$j\le\delta_0 L$, we have
 \[
  \begin{aligned}
   N_{H-j}&=L-b_n-j+\theta i\ge L/2,\\
@@ -790,20 +828,20 @@ Since $i=J_j(a)\le j$ and $j\le\delta_0 L$, we have
  \end{aligned}
 \]
 for large $L$. Thus \cref{fa_trivial_class} gives
-\eqref{landing_class_count} uniformly in $q$ in the stated range.
-The same sum over $n$ proves the assertion.
+\eqref{landing_class_count} uniformly over all $q$ in the stated
+range. Summing this bound over $n$ as before proves the corollary.
 \end{proof}
 
 The constant $c'$ in \cref{predecessor_density_bound}\textup{(a)}
-is effective in principle. One can use half the lower bound for
-the main term in \eqref{first_arrivals_uniform_guard} once the
-error is small enough, and find the rotation bound by finite search.
-The error estimates give an effective threshold for $Q=1$
-and in \cref{landing_small_moduli}.
-In particular the absolute $c$ in
-\cref{predecessor_density_bound}\textup{(b)} is effective in principle.
-We do not evaluate it. In the full range of (a) on a fixed set of
-primes, \cref{class_supply_completion} gives no effective threshold.
+is effective in principle. Once the error is small enough, one can
+use half the lower bound for the main term in
+\eqref{first_arrivals_uniform_guard}. A finite search gives the
+rotation bound. The error estimates give an effective threshold for
+$Q=1$ and in \cref{landing_small_moduli}. In particular, the absolute
+$c$ in \cref{predecessor_density_bound}\textup{(b)} is effective in
+principle, though we do not evaluate it. For the full range of (a)
+on a fixed set of primes, \cref{class_supply_completion} gives no
+effective threshold.
 
 \begin{corollary}[Lower bound for the landing law]
 \label{landing_law_lower_bound}
@@ -820,29 +858,31 @@ In particular $\varpi(z)\ge c/z$ and
 \begin{proof}
 Every strict arrival at a head $z$ has label $z$ by
 \eqref{landing_law_and_densities_suffix}. The count in
-\cref{predecessor_density_bound}\textup{(b)} gives the stated
-bound on $(X/2,X]$. Include these starts in $[1,X]$, divide by $X$
-and use \cref{landing_law}\textup{(b)} to get $\varpi(z)\ge c/z$.
+\cref{predecessor_density_bound}\textup{(b)} gives the stated bound
+on $(X/2,X]$. We count these starts in $[1,X]$, divide by $X$
+and apply \cref{landing_law}\textup{(b)} to obtain $\varpi(z)\ge c/z$.
 
 The integer $1$ is a head since its tilted value at time zero is
 $1$ and every later value exceeds $1$. Every start landing at $1$
 is a visitor. The event $\Lambda_{\{1\}}(x)=1$ is exactly $x\in V$,
-and $V$ is invariant since the orbit of $1$ returns to $1$. Apply
-\cref{landing_law}\textup{(c), (e)}.
+and $V$ is invariant since the orbit of $1$ returns to $1$. The
+remaining assertions follow from \cref{landing_law}\textup{(c), (e)}.
 \end{proof}
 
 For fixed $y\in U_3$ one can also obtain a lower density bound
 without choosing times by rotation. By \cref{strict_size_law},
 the strict arrivals at $y$ have density
-$\int dB_y(U)/(\kappa(y-U))\ge B_y((0,1/4))/(\kappa y)\gg1/y$,
-where $\kappa=\gamma\ln2$ and we used \cref{strict_bands_measure}.
-The rotation argument gives the count on $(X/2,X]$ for every
-$X\ge y$.
+\[
+ \int dB_y(U)/(\kappa(y-U))\ge B_y((0,1/4))/(\kappa y)\gg1/y,
+\]
+where $\kappa=\gamma\ln2$ and the last bound follows from
+\cref{strict_bands_measure}. The rotation argument gives the count
+on $(X/2,X]$ for every $X\ge y$.
 
 Mazur's preprint \cite[Corollary~1.2]{mazur2026c} gives the
-dichotomy for misses in lower density. See also the density-one
-criterion in Lau's preprint \cite[Corollary~1.6]{lau2026}.
-Existence of the natural density also follows from Valbuena
+dichotomy for misses in lower density. For a density-one criterion,
+see Lau's preprint \cite[Corollary~1.6]{lau2026}. The existence of
+the natural density follows also from Valbuena
 \cite[Theorem~16]{valbuena2026basins} or Leen
 \cite[Theorem~2]{leen2026brownian}.
 
@@ -858,7 +898,10 @@ The Collatz conjecture is equivalent to each of the open assertions
 \begin{proof}
 The complement of $V$ is invariant with density $1-\rho$ by
 \cref{landing_law}\textup{(e)}. If it has a least member $b$,
-\cref{theorem_b_densities}\textup{(2)} gives $1-\rho\ge c/(2b)>0$.
+\cref{theorem_b_densities}\textup{(2)} gives
+\[
+ 1-\rho\ge c/(2b)>0.
+\]
 This proves both equivalences by \cref{lemma_trichotomy}.
 \end{proof}
 
@@ -867,7 +910,7 @@ another cycle, since each event is invariant. The lower bound
 decreases with the unknown least miss. It gives no upper bound on
 that integer and leaves open whether $\rho=1$.
 
-We return to \cref{landing_five_paths}. Counting visits to $5$
+In the example of \cref{landing_five_paths}, counting visits to $5$
 from the label alone underestimates their density.
 
 \begin{corollary}[Passing through five]\label{mark_five_mean}
@@ -880,17 +923,21 @@ It satisfies
 \end{corollary}
 
 \begin{proof}
-By \cref{landing_five_paths} neither $5$ nor $32$ reaches the
-other. A start visiting both would have to visit one of them first,
+By \cref{landing_five_paths}, neither $5$ nor $32$ reaches the
+other. An orbit visiting both would pass from one to the other,
 so $P(5)$ and $P(32)$ are disjoint. Both targets are prime to three.
-Apply \cref{predecessor_density_bound}\textup{(b)} to both for the
-first bounds. Membership in $P(5)$ is unchanged by a step from any
+By \cref{predecessor_density_bound}\textup{(b)}, the first target
+gives the lower bound and the second gives the upper bound by
+disjointness. Membership in $P(5)$ is unchanged by a step from any
 $x\ne5$, while $5\in P(5)$ and $T5=8\notin P(5)$.
 
 Every start with $\Lambda(x)\in P(5)$ reaches $5$. The strict
-arrivals at $5$ are further members of $P(5)$, since
-\eqref{landing_law_and_densities_suffix} and \cref{landing_five_paths}
-give $\Lambda(x)=\Lambda(5)=1\notin P(5)$ on these paths.
+arrivals at $5$ are additional members of $P(5)$. Indeed, on these paths
+\eqref{landing_law_and_densities_suffix}
+and \cref{landing_five_paths} give
+\[
+ \Lambda(x)=\Lambda(5)=1\notin P(5).
+\]
 There are at least $cX/5$ such starts through $X\ge5$ by
 \cref{predecessor_density_bound}\textup{(b)}. Dividing by $X$ and
 using \cref{landing_law}\textup{(b), (d)} proves the second bound.
@@ -898,10 +945,9 @@ using \cref{landing_law}\textup{(b), (d)} proves the second bound.
 
 \subsection{The mass of a head}
 
-At a fixed point of the label, the strict arrivals give exactly the
-starts with that label. The size estimate for strict arrivals is
-uniform in the target. This lets us sum over labels even before
-passing to the limit.
+At any fixed point of the label, the strict arrivals are exactly the
+starts with that label. Since the bound for their number is uniform
+in the target, we can sum over labels before passing to the limit.
 
 \begin{theorem}[Masses of heads]\label{landing_law_upper_bound}
 There are absolute constants $0<c\le c'$ such that for every
@@ -925,7 +971,10 @@ For every invariant set $B$,
  c\sum_{z\in B\cap\heads}\frac1z
        \le d(B)\le c'\sum_{z\in B\cap\heads}\frac1z .
 \]
-In particular $\sum_{z\in\heads}1/z\le1/c$.
+In particular,
+\[
+ \sum_{z\in\heads}1/z\le1/c.
+\]
 \end{theorem}
 
 \begin{proof}
@@ -933,19 +982,19 @@ By \cref{label_facts}\textup{(b), (c)}, if $\Lambda(x)=z$ then
 $z\in\heads_0$ and the path first reaches $z$ at time $\tlab(x)$
 with the strict inequalities \eqref{landing_law_and_densities_tilt}.
 Conversely, for $z\in\heads_0$ a strict arrival at $z$ has label $z$.
-Indeed, every earlier tilted value exceeds the arrival value and
-every later one is at least as large since $\tlab(z)=0$.
-This comparison also covers the empty path $x=z$.
-Thus for $z\in\heads_0$ the set counted in
-\eqref{landing_finite_count} consists of the members of
-$\mathcal A_z$ from \cref{strict_size_law} through $X$.
+Every earlier tilted value exceeds the arrival value, and every later
+one is at least as large because $\tlab(z)=0$. This comparison also
+covers the empty path $x=z$. Thus for $z\in\heads_0$ the set counted in
+\eqref{landing_finite_count} consists of the elements of
+$\mathcal A_z$ from \cref{strict_size_law} that are at most $X$.
 The uniform bound \eqref{strict_uniform_upper} proves
-\eqref{landing_finite_count}. For $z\notin\heads_0$ the count is zero.
+\eqref{landing_finite_count}.
+For $z\notin\heads_0$ the count is zero.
 
 To prove \eqref{landing_label_tail}, take $X=2^v$ and sum
-\eqref{landing_finite_count} on the intervals $[2^j Z,2^{j+1}Z)$
-for $j\ge0$. Include the multiples of three in $\heads_0$ here.
-Since $\lfloor X\rfloor\ge X/2$ for $X\ge1$,
+\eqref{landing_finite_count} over the labels in $[2^j Z,2^{j+1}Z)$
+for $j\ge0$. At finite height we include the multiples of three in
+$\heads_0$. Since $\lfloor X\rfloor\ge X/2$ for $X\ge1$,
 \[
  \begin{aligned}
  \Pr_v\{\Lambda(x)\ge Z\}
@@ -958,32 +1007,32 @@ Since $\lfloor X\rfloor\ge X/2$ for $X\ge1$,
 by \cref{label_facts}\textup{(e)}. The same estimate holds for the
 limit by \cref{landing_law}\textup{(b)}.
 
-For each fixed $z$, divide \eqref{landing_finite_count} by $X$
-and let $X$ tend to infinity. This gives $\varpi(z)\le c'/z$.
+For each fixed $z$, we divide \eqref{landing_finite_count} by $X$
+and let $X$ tend to infinity to obtain $\varpi(z)\le c'/z$.
 \Cref{landing_law_lower_bound} gives the lower bound on $\heads$,
 and \cref{landing_law}\textup{(b)} gives zero mass elsewhere.
-Finally, by \cref{landing_law}\textup{(e)},
+For an invariant set, \cref{landing_law}\textup{(e)} gives
 \[
  d(B)=\varpi(B)=\sum_{z\in B\cap\heads}\varpi(z).
 \]
-Sum the two mass bounds in this identity and then take $B$ to be
-all positive integers to obtain the reciprocal sum bound.
+Summing the two mass bounds gives the density bounds. Taking $B$
+to be the set of all positive integers gives the reciprocal sum bound.
 \end{proof}
 
 \begin{proof}[Proof of \cref{theorem_a_typical_orbit}\textup{(2)}]
-The two limits and the identity for invariant sets are
-\cref{landing_law}\textup{(b), (c), (e)}. The two mass bounds are
-\cref{landing_law_upper_bound}.
+The two limits and the identity for invariant sets follow from
+\cref{landing_law}\textup{(b), (c), (e)}. The two mass bounds follow
+from \cref{landing_law_upper_bound}.
 \end{proof}
 
 \begin{remark}[Scope of the bounds]\label{landing_law_scope}
-The upper bound in \eqref{landing_finite_count} uses strict arrival.
-Even the limiting predecessor densities $d(y)$ admit no uniform
-upper bound $c'/y$ on $U_3$. For odd $j\ge1$, $2^j-1\equiv1\pmod3$.
-The sites from this start through step $j$ are
-$3^i2^{j-i}-1$ for $0\le i\le j$. Indeed each is odd for $i<j$,
-and applying the odd branch gives the next one. Thus a visit to
-$2^j-1$ implies a visit to $3^j-1$, and
+The upper bound in \eqref{landing_finite_count} requires strict
+arrival. For unrestricted visits, even the limiting predecessor
+densities $d(y)$ admit no uniform upper bound $c'/y$ on $U_3$.
+For odd $j\ge1$, $2^j-1\equiv1\pmod3$. The sites from this start
+through step $j$ are $3^i2^{j-i}-1$ for $0\le i\le j$. Each is odd
+for $i<j$, so the odd branch gives the next site. Thus every visit
+to $2^j-1$ leads to a visit to $3^j-1$, and
 \cref{predecessor_density_bound}\textup{(b)} gives
 \[
  (3^j-1)d(3^j-1)\ge c\,\frac{3^j-1}{2^j-1}\longrightarrow\infty .
@@ -992,30 +1041,34 @@ $2^j-1$ implies a visit to $3^j-1$, and
 The lower bounds depend on the map at small sites. Changing only
 $T(2)$ to $2$ leaves $1$ fixed by the label but removes all its
 predecessors except itself. Changing only $T(5)$ to $5$ preserves
-the set $P(5)$, since the orbit is unchanged up to its first visit
-to $5$, and makes that set the basin of a fixed point. For the
+$P(5)$ because the orbit is unchanged up to its first visit to $5$.
+With this change the set is the basin of a fixed point. For the
 original map the bounds leave open whether $\rho=1$.
 \end{remark}
 
 \subsection{Marks in odd residue classes}
 
 Leen \cite[Theorem~3]{leen2026brownian} treats fixed moduli.
-For estimates in individual classes on an octave see
+For estimates in individual classes on an octave, see
 \texttt{u/lyapunov\_weaver}
 \cite[Proposition~1 and Corollary~2]{lyapunovweaver2026clocks}.
 For sets invariant outside a finite set, Petojevi\'c and Tamura
 \cite[Theorem~13.30]{petojevictamura2026} compare the frequency
-through $X$ in each class with the overall frequency through $X$,
-for moduli up to a power of $X$ depending on the desired error.
-Here we allow any interval of consecutive positive integers. We
-use the residue estimate after a delay short enough to control the
-effect of defects on either average.
+through $X$ in each class with the overall frequency through $X$.
+They allow moduli up to a power of $X$ whose exponent depends on
+the desired error. Here we allow any interval of consecutive
+positive integers. We apply the residue estimate after
+a delay short enough to control the effect of defects on both the
+class average and the full interval average.
 
 \begin{proposition}[Marks in odd residue classes]\label{odd_residue_classes}
 For every $A>0$ there exists $\kappa_A>0$ with the following
 property. Let $I$ consist of $D\ge2$ consecutive positive integers,
 let $1\le q\le D^{\kappa_A}$ be odd and let $a\in\Z$. Write
-$I_a=\{x\in I:x\equiv a\bmod q\}$. For every mark $f$,
+\[
+ I_a=\{x\in I:x\equiv a\bmod q\}.
+\]
+For every mark $f$,
 \begin{equation*}
  \left|\frac{1}{\#I_a}\sum_{x\in I_a} f(x)
            -\frac{1}{D}\sum_{x\in I} f(x)\right|
@@ -1024,23 +1077,26 @@ $I_a=\{x\in I:x\equiv a\bmod q\}$. For every mark $f$,
 \end{proposition}
 
 \begin{proof}
-Take $\epsilon_*$ from \cref{eng_residue_lemma} at exponent $A$.
-Set $\kappa_A=\epsilon_*/4$ and $t=\lceil(\log_2D)/4\rceil$.
-Then $q\le 2^{\epsilon_*\min(t,\log_2D)}$ and
-$\#I_a\ge\lfloor D/q\rfloor\ge D/(2q)$.
+Let $\epsilon_*$ be the constant in \cref{eng_residue_lemma} for
+exponent $A$. Set $\kappa_A=\epsilon_*/4$ and
+$t=\lceil(\log_2D)/4\rceil$. Then $q\le 2^{\epsilon_*\min(t,\log_2D)}$,
+as required by the lemma. The class size satisfies
+\[
+ \#I_a\ge\lfloor D/q\rfloor\ge D/(2q).
+\]
 
 By \cref{early_defect_count}, $f(x)=f(T^tx)$ except on at most
-$2^t\#F_f\le2D^{1/4}\#F_f$ starts. Even if all these starts lie in
-$I_a$, the cost of replacement in the two averages is
+$2^t\#F_f\le2D^{1/4}\#F_f$ starts. Even if all the exceptions lie
+in $I_a$, the replacement error in either average is
 \[
  \ll \lVert f\rVert_\infty\#F_f D^{1/4}\frac qD
  \le \lVert f\rVert_\infty\#F_f D^{-1/2}
 \]
-since $\kappa_A<1/4$. Now $f(T^tx)$ depends only on $Z_t(x)$.
-By \cref{eng_residue_lemma} the two averages of this function differ
-by $O_A(\lVert f\rVert_\infty(\log_2D)^{-A})$, since
-$\min(t,\log_2 D)\ge(\log_2 D)/4$. The replacement error satisfies
-the required bound as well.
+since $\kappa_A<1/4$. The delayed value $f(T^tx)$ depends only on
+$Z_t(x)$. By \cref{eng_residue_lemma}, the two averages of this
+function differ by $O_A(\lVert f\rVert_\infty(\log_2D)^{-A})$,
+since $\min(t,\log_2 D)\ge(\log_2 D)/4$. Adding the replacement
+errors gives the stated bound.
 \end{proof}
 
 For an estimate averaged over classes that allows arbitrary moduli,

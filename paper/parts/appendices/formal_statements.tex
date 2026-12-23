@@ -1,9 +1,8 @@
 \clearpage
 \section{Proofs, arithmetic checks and formal statements}\label{sec:formal_statements}
 
-The first column refers to the statements in \cref{sec:introduction}.
-The second column locates the proofs, including the reductions from
-stronger results in the body. The third states their scope.
+The tables list the scope and proofs of results in
+\cref{sec:introduction}, including reductions.
 
 \begin{center}
 \small
@@ -45,31 +44,31 @@ I(1)--(2) & \cref{sec:automatic_relations} & Independent heads and aligned digit
 \end{center}
 
 \noindent\textbf{Further results.}
-For the density criterion see \cref{misses_dichotomy}.
-For two binary lengths see \cref{critical_time_plateau,critical_time_atom}.
-Changing one digit and taking the largest rise are treated in
-\cref{spectrum_one_digit} and \cref{largest_rise_law,rise_numerical}.
-For testing a single start with late parities see
-\cref{lifts_parity_criterion}. The criteria using powers of $4/3$
-and one-sided changes of inverse masses are in
-\cref{geometric_progressions_visitors,mass_one_sided}, respectively.
+See \cref{misses_dichotomy} for the density criterion and
+\cref{critical_time_plateau,critical_time_atom} for equal binary lengths.
+For single digit changes see \cref{spectrum_one_digit}, and for
+the largest rise see \cref{largest_rise_law,rise_numerical}.
+The criterion in \cref{lifts_parity_criterion} tests a start by its
+late parities. The tests using powers of $4/3$ and one-sided changes in
+inverse masses are in \cref{geometric_progressions_visitors,mass_one_sided},
+respectively.
 
 \begin{remark}[Scope of the computations]\label{machine_checked_scope}
-Seven programs reproduce the longer finite calculations. They use
-Python~3.9 or later with its standard library and assertions enabled.
+The nine programs use Python~3.9 or later with assertions enabled.
+Three also require a C++ compiler with $128$-bit integers.
 \end{remark}
 
 \smallskip
-\noindent\texttt{check\_rates.py} computes the six residue sums for
-\cref{lem_hypercontractive_digits} with bounds on rounding and
-truncation losses. It also checks the numerical margins for the
-lengths and entropy exponent in E(2) and E(3)(b).
+\noindent\texttt{check\_rates.py} verifies the three-point inequality and
+the rounding bounds in \cref{lem_hypercontractive_digits}. It calls
+\texttt{rates.cpp} (C++17) for the ternary correlations. It also checks
+the four matching margins and the entropy exponent in E(2).
 
 \smallskip
 \noindent\texttt{moment.py} constructs the array for G(1) in
-\cref{lem_sparse_certificate}. It uses floating point to find a
-candidate and integers to check positivity and the $2^{21}$
-inequalities in \eqref{sparse_values_integer_test}.
+\cref{lem_sparse_certificate}. A floating-point search finds a candidate.
+Integer arithmetic verifies positivity and the $2^{21}$ inequalities
+in \eqref{sparse_values_integer_test}.
 
 \smallskip
 \noindent\texttt{elementary\_checks.py} counts the late visits in
@@ -79,12 +78,19 @@ and G(3). The estimate in \cref{lem_irrationality_log3_2} enters both
 the power bound on the entrance error and the two-sided mixture tests.
 
 \smallskip
-The separate orbit table in \cref{scope_and_open_problems_strict}
-can be checked directly by the displayed runs of steps.
+\noindent\texttt{parity.py} checks the central sum, the three block
+maxima and the middle range in \cref{late_explicit_profile}.
+\texttt{survivors.py} checks the two factors and the error bounds
+in \cref{stop_phase_five}. The two programs compile their companion
+files with C++17 and C++20, respectively.
+
+\smallskip
+The procedure in \cref{scope_and_open_problems_strict} verifies the
+orbit table in that example.
 
 \clearpage
 \noindent\textbf{First visits and Theorems J--O.}
-The first-visit law uses first visits even on cycles.
+The first-visit law counts only the first visit, even on a cycle.
 The optimization in N and the sums in O(2)--(3) allow repeated visits.
 
 \begin{center}
@@ -136,14 +142,16 @@ O(3) & \cref{frequency_mean,frequency_recovery} & Frequencies and individual sta
 \noindent\texttt{half\_arc.py} checks the two estimates of
 \cref{conditional_high,conditional_product_bound}. The bound for
 large sites uses the elementary count of \cref{lem_sparse_counting}.
-The estimates give the joint bounds of \cref{cor_sparse_joint},
-the upper bound in \eqref{endpoint_total_bound}, the separation
-of counts in \eqref{conditional_read_counts}, the half-period formula
-\eqref{conditional_exponential}, the values at $1/\sqrt3$ and the
-comparison with $c_y^\flat$ in the introduction, the bound in \cref{ex_first_date},
-the constant threshold one in \cref{critical_time_unit,opening_measurements}, the
-frequency bounds in \cref{frequency_range} and the recovery
-formula in \cref{endpoint_recovery}. They also give the gap
+These estimates give the joint bounds in \cref{cor_sparse_joint},
+the upper bound in \eqref{endpoint_total_bound} and the separation
+of counts in \eqref{conditional_read_counts}. They also give the
+ordinary date in \cref{stop_ordinary_clock} and the half-period
+formula \eqref{conditional_exponential}. In the introduction they
+yield the values at $1/\sqrt3$ and the comparison with $c_y^\flat$.
+Further consequences include the bound in \cref{ex_first_date},
+the constant threshold of one in \cref{critical_time_unit,opening_measurements},
+the frequency bounds in \cref{frequency_range} and the recovery
+formula in \cref{endpoint_recovery}. The same estimates give the gap
 in \eqref{conditional_start_gap} and the uniform comparison in
 \eqref{endpoint_uniform_clock}. The least period,
 phase criterion and translation theorem have analytic proofs.
@@ -166,10 +174,10 @@ numerators and computes the optimal offsets of the last six gaps.
 \clearpage
 \subsection{Formal statements}
 
-For each result the tables give the corresponding claim in the
-mathematical ledger and its definition as a proposition in Lean.
-Type checking these definitions does not prove the propositions
-or verify that they agree with the printed assertions.
+For each result listed below, the tables identify the claim in the
+mathematical ledger and the proposition defined in Lean. Type checking
+these definitions neither proves the propositions nor verifies that
+they agree with the printed assertions.
 
 The shared definitions are in \texttt{Common.lean}. We omit the
 prefix \texttt{Collatz.Paper} throughout the tables. For example,
@@ -196,9 +204,9 @@ D(4) & L14139 & \texttt{Marks.Residues}\\
 D(5) & L14140 & \texttt{Spectral.SpectralSample}\\
 D(6) & L14141 & \texttt{Marks.GeometricProgressions}\\
 E(1) & L14142 & \texttt{Parity.StoppingTimes}\\
-E(2) & L14143 & \texttt{Parity.Rates}, \texttt{Parity.InfiniteStopping}\\
+E(2) & L14501 & \texttt{Parity.Rates}, \texttt{Parity.InfiniteStopping}\\
 E(3)(a) & L14144 & \texttt{Parity.BallotContinuations}\\
-E(3)(b) & L14145 & \texttt{Parity.CountContinuations}\\
+E(3)(b) & L14501 & \texttt{Parity.CountContinuations}\\
 E(4) & L13853(3) & \texttt{Parity.Excursions}\\
 F(1) & L14146 & \texttt{Tree.LocalLimit}\\
 F(2) & L14147 & \texttt{Tree.UniformFirstVisits}\\
@@ -216,21 +224,24 @@ I(2) & L14156 & \texttt{Comparisons.SynchronousComparisons}\\
 \end{tabular}
 \end{center}
 
-For A(2)--(3) the definitions cover the limiting laws and the
-bounds on limiting head masses. The finite counts, tail estimate
-and error bound following A are further results of the proofs.
-In B(1)--(2), \texttt{Starts.TheoremB} uses a single lower bound
-constant. In the tree corollary the uniform lower and upper bounds
-imply the rates of both maxima. Indeed, at a fixed depth $H$ each
-count takes values in $\{0,\ldots,2^H\}$. For H, \texttt{Comparisons.Cycles}
+For A(2)--(3), the definitions cover the limiting laws and the bounds
+on limiting head masses. The proofs also give the finite counts, tail
+estimate and error bound following A. For B(1)--(2),
+\texttt{Starts.TheoremB} uses one constant for all the lower bounds.
+In the tree corollary, the uniform lower and upper bounds imply the
+rates of both maxima. The maxima exist because at each fixed depth
+$H$ the counts take values in $\{0,\ldots,2^H\}$. For G(2), the
+formal statement asserts the existence of $c''$ and omits the profile
+in \cref{factor_complexity_profile}. For G(3),
+\texttt{Segments.FewRisingBlocks} records the consequence
+$N\ll L^2(\ln L)^{30}$. For H, \texttt{Comparisons.Cycles}
 also appears as a conjunct in \texttt{Comparisons.ChristoffelPairs}.
 
 \clearpage
 \noindent\textbf{First visits and Theorems J--O.}
-For the first-visit statements, \texttt{Arrival.CorrectionLaw}
-fixes the measure using the limit of weighted point masses.
-The claim for J below uses the assertions about the two leading
-classes in L14157.
+For the first-visit statements, \texttt{Arrival.CorrectionLaw} defines
+the measure as the limit of weighted point masses. The entry for J
+uses the assertions in L14157 about the two leading classes.
 
 \begin{center}
 \small
@@ -265,28 +276,44 @@ O(3) & L14171 & \texttt{Mass.FrequencyTest}\\
 \end{center}
 
 \texttt{Decoding.InverseReading} states mutual singularity and
-measurable recovery for each fixed positive real period. The
-separation on closed supports, uniqueness among all paths and
-recovery with noise go further
-(\cref{decode_separation,decode_path,decode_nearest}).
-\texttt{Mixture.PhaseMixtures} concerns countably supported
-probabilities. Only one needs the $I_1$ bound for identification.
-The results on unknown targets, integral tests, two-sided
-bounds and common slopes in \cref{sec:clock_mixtures} go beyond
-this statement.
+measurable recovery for each fixed positive real period. The paper
+also proves separation on closed supports, uniqueness among all paths
+and recovery with noise (\cref{decode_separation,decode_path,decode_nearest}).
+\texttt{Mixture.PhaseMixtures} concerns countably supported probability
+measures. For identification, it suffices that one of the two measures
+satisfy the $I_1$ bound. The results on unknown targets, integral tests,
+two-sided bounds and common slopes in \cref{sec:clock_mixtures} lie
+outside this formal statement.
 
-In \texttt{Rigidity.DateCounts} a single threshold on the starting
-point works for every clock and date in the cancellation alternative.
-The other alternative gives a lower bound on the number of dates
-with a specified discrepancy, for every fixed window and congruence class.
-In \texttt{Translation.ProfileShifts} the quotient in part~(2) is
-represented by the image of the sum of the two spaces under the
-quotient map. The coefficients in part~(3) have finite support.
+In the cancellation alternative of \texttt{Rigidity.DateCounts}, a
+single threshold on the starting point works for every clock and date.
+For each fixed window and congruence class, the other alternative
+bounds from below the number of dates with a specified discrepancy.
+In part~(2) of \texttt{Translation.ProfileShifts}, the image of the
+sum of the two spaces under the quotient map represents the quotient.
+The coefficients in part~(3) have finite support.
 
-In N and O a unit is a positive integer prime to six. N optimizes
-over unit sources. The maximum over forward orbits and the graph
-of first returns in \cref{endpoint_maximum,endpoint_graph} are
-additional results in the paper. The reciprocal sums in O include all odd
-sources. Part~(1) of O uses first visits, whereas parts~(2) and~(3)
-include repeated visits. In part~(3) the averaging range and the
-depth tend to infinity independently.
+In N and O, a unit is a positive integer prime to six. N optimizes
+over unit sources. The paper also gives the maximum over forward
+orbits and the graph of first returns in
+\cref{endpoint_maximum,endpoint_graph}. The reciprocal sums in O
+include all odd sources. Part~(1) counts first visits, whereas
+parts~(2) and~(3) include repeated visits. In part~(3), the averaging
+range and the depth tend to infinity independently.
+
+The proofs indexed below have no separate formal statements.
+See L14176 for character and Fourier sums, L14177 for weighted levels
+and the Bergman quotient, L14178 for inverse certificates and L14179
+for slow first visits. L14180--L14185 cover, in order, the change of
+clock at first descent, first coalescence, cubes at a given date,
+first entries by class, counts before first descent and Fourier
+coefficients on surviving words.
+
+L14300 treats large classes of word numerators. Inverse strings give
+block and entropy bounds and a Grundy word count (L14301--L14303).
+For the parity sign, see the shifted binomial law (L14304), the first
+coefficient (L14305) and larger windows (L14306). See L14307 for
+nonvanishing at multiplier five, L14308 for sparse inputs and L14047
+for signed roots. L14400 covers strengths (\cref{ph_strength}) and
+L14401 covers permanent disagreement
+(\cref{pair_absolute_gap,pair_law_fixed_shift}).

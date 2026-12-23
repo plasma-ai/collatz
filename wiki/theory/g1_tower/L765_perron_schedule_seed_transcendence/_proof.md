@@ -1,14 +1,14 @@
 ---
 name: theory/g1_tower/L765_perron_schedule_seed_transcendence/_proof
 desc: |
-  Proof of the finite-cone Perron theorem: exact word and joint carrier,
-  functional independence, TENDING membership, finite intersections with
-  proper torus cosets, and value independence from the arbitrary-place
-  S-unit theorem with explicit projective-height control.
+  The run sums give the seed identity. The finite-place Subspace
+  Theorem confines a tail and a fixed number of terms to finitely
+  many proper subspaces under a putative value relation. Growing
+  valuation gaps exclude each subspace.
 tags: []
 sources: []
 created: 2026-10-20T01:15:00Z
-updated: 2026-10-20T01:20:11Z
+updated: 2026-12-22T21:23:32Z
 ---
 
 # theory/g1_tower/L765_perron_schedule_seed_transcendence/_proof
@@ -17,7 +17,9 @@ The setting and conclusion are those of
 [[theory/g1_tower/L765_perron_schedule_seed_transcendence/_index|L765]].
 All bounds below concern one fixed pair of initial vectors. No uniform
 constant over the whole family is claimed. Fix an embedding of the
-algebraic numbers into C_2.
+algebraic numbers into C_2. Section 7 uses the finite-place Subspace
+Theorem directly on the two series. The torus calculation in Section 6
+is separate.
 
 ## 1. The recurrence and the finite cone
 
@@ -30,8 +32,10 @@ The ordinary matrix action shifts the state of U_{j+5}=U_{j+1}+U_j.
 Its characteristic polynomial is p(X)=X^5-X-1 and its determinant is 1.
 It is primitive: its directed graph is strongly connected and has cycles
 of lengths 4 and 5. For an entirely finite certificate, all entries of
-M^17 are positive. Consequently the Perron eigenvalue rho is real,
-rho>1, simple, and strictly larger in modulus than the other eigenvalues.
+M^17 are positive. The polynomial has a unique positive root rho>1,
+since it is negative on [0,1] and strictly increasing thereafter.
+Any root z satisfies |z|^5<=|z|+1, so |z|<=rho. Equality forces z
+positive by equality in the triangle inequality for z+1.
 
 The polynomial p is irreducible over Q. Modulo 3, its value is 2 at each
 element of F_3. Its remainders modulo the three monic irreducible quadratics
@@ -44,7 +48,9 @@ Positive right and left Perron eigenvectors are
     v=(1,rho,rho^2,rho^3,rho^4)^t,
     ell=(1,rho^4,rho^3,rho^2,rho)^t.
 
-For every fixed column b with positive rational entries,
+By irreducibility in characteristic zero the five roots are distinct.
+Diagonalizing M, the projection onto the rho eigenspace is
+v ell^t/(ell^t v). Thus for every fixed positive rational column b,
 
     M^k b = rho^k v (ell^t b)/(ell^t v) + o(rho^k).            (1)
 
@@ -172,7 +178,7 @@ matrices have determinant 1. Thus the system has an explicit analytic
 gauge to the identity and no orbit singularities. Formula (7) fixes the
 gauge convention without identifying the two equal-radius variable
 blocks as two systems for a purity theorem. The value argument below
-uses their additive equations directly.
+uses the two evaluated series directly.
 
 ## 4. Functional linear independence
 
@@ -194,8 +200,8 @@ j, and none of its monomials can cancel against another summand of
 proves P_2=0, and then P_0=0.
 
 In particular, every nonzero constant linear combination of F_1 and
-F_2 is a nonpolynomial power series. This last, weaker fact suffices
-for the value argument; no finite rank test supplies either conclusion.
+F_2 is a nonpolynomial power series. Section 7 proves independence
+at alpha separately.
 
 ## 5. DIV* and the TENDING horn on the literal word
 
@@ -262,117 +268,132 @@ nonzero, and instead
 The last column is strictly positive, so (2) again applies.
 Consequently a nontrivial character cannot take a fixed value at
 infinitely many alpha_k. If that value occurs at one of these rational
-points it is itself rational; its two valuations in (13)–(14) are
-fixed, which contradicts their unbounded absolute values.
+points it is itself rational. Its two valuations are fixed, whereas
+at least one of (13) and (14) grows without bound in absolute value.
 
 A proper coset of a connected algebraic subgroup of G_m^10 has a
-nontrivial character constant on it. Thus its intersection with the
-orbit is finite. In particular no finite union of proper cosets
-covers an infinite tail of the orbit. This conclusion uses both
-valuation blocks; contraction in one scalar weight alone would not
-establish it.
+nontrivial character constant on it. Indeed, choose a nonzero Laurent
+polynomial vanishing on the coset with as few terms as possible.
+There are at least two terms. Translation by any subgroup element
+multiplies all terms by the same scalar, since otherwise subtracting
+a scalar multiple would cancel one term without canceling all of them.
+The ratio of two distinct monomials is therefore constant on the coset.
+Thus its intersection with the orbit is finite. In particular no finite
+union of proper cosets covers an infinite tail of the orbit.
 
 ## 7. Value independence at the place above 2
 
-Use [[../library/corvaja_zannier_2005_ens/_index|Corvaja–Zannier,
-Theorem 1, printed page 78]], with its notation on page 77.
-Its input is an algebraic-coefficient power series analytic near zero
-over the completion at a fixed place nu of a number field K, and
-points beta_k in (K^*)^n tending to zero at that place, with
-f(beta_k) in K. Besides near-S-unit coordinates, the theorem requires
-the sum of coordinate heights to be bounded by a constant times
--log max_i |beta_{k,i}|_nu; the outside-S height of the values must
-be little-o of the projective point height, and their ordinary height
-must be big-O of that projective height. It concludes that finitely
-many torus cosets cover the points and that f restricts to a
-polynomial on each coset. The place is arbitrary in the published
-statement; the coefficients must be algebraic.
+Write the terms from Section 2 in increasing order of 2-adic valuation,
 
-Suppose, seeking a contradiction, that
+    Y_j=2^{r_j+d_j}/3^{A_{j+1}},   X_j=2^{r_{j+1}}/3^{A_{j+1}}.
 
-    lambda_0+lambda_1 F_1(alpha)+lambda_2 F_2(alpha)=0       (15)
+By Section 3, sum X_j=c F_1(alpha) and sum Y_j=c F_2(alpha), where
+c is a nonzero rational. Thus a dependence would give
 
-with algebraic lambda_i, not all zero. Then lambda_1 and lambda_2
-are not both zero. Put f=lambda_1 F_1+lambda_2 F_2 and
-eta=-lambda_0. Choose a number field K containing these three
-numbers, with its induced place nu above 2. Choose S containing
-all archimedean places, all places above 2 and 3, and the finitely
-many denominator places of the lambda_i. Iterating the additive
-functional equations gives
+    lambda_0 + sum_{j>=0} (lambda_1 X_j + lambda_2 Y_j) = 0  (15)
 
-    f(alpha_k)=eta-sum_{i=0}^{k-1}
-                        (lambda_1 (alpha_i)_1
-                         +lambda_2 (alpha_i)_6).           (16)
+with algebraic coefficients and at least one of lambda_1, lambda_2
+nonzero. Fix these coefficients. Let K be the number field they
+generate in C_2, v its induced place above 2, and S the archimedean
+places, the places over 2 and 3, and all denominator places of the
+coefficients. Both X_j and Y_j are S-units. Write |.|_u for the
+extension of the usual absolute value at p raised to
+[K_u:Q_p]/[K:Q], also at infinity. With natural logarithms and
+v_2(2)=1 we have
 
-Thus every f(alpha_k) is in O_{K,S}. The coordinates of alpha_k
-are S-units, so their outside-S heights and the outside-S heights
-of their inverses vanish. This verifies the theorem's condition (1).
+    -log |x|_v = gamma v_2(x),  gamma = [K_v:Q_2] log(2)/[K:Q] > 0.
 
-Here are the other height checks; h denotes absolute logarithmic
-Weil height, and h(alpha_k) denotes the PROJECTIVE height of its
-ten coordinates, without an extra coordinate 1.
+**Valuation gaps.** In the order Y_j, X_j, Y_{j+1}, the consecutive
+2-adic valuation differences are g_j and d_{j+1}. Both tend to
+infinity. For any fixed finite set of nonzero coefficients in K,
+these gaps eventually exceed the spread of the coefficient valuations.
+Thus on a sufficiently late tail, even after deleting arbitrary terms
+and multiplying each remaining term by any of those coefficients,
+the valuations strictly increase. They tend to infinity for an
+infinite series. Every nonempty such sum, finite or infinite, has
+the valuation of its first term.
 
-First, (1) and (5) give upper bounds O(rho^k) for every coordinate
-height, and a lower bound by a positive multiple of rho^k for every
-coordinate's 2-adic valuation. Normalizing the chosen place with
-respect to K multiplies its logarithm by a fixed positive constant.
-Therefore
+**Height of the tail.** By (15),
 
-    sum_i h((alpha_k)_i)=O(rho^k),
-    -log max_i |(alpha_k)_i|_nu >> rho^k.                   (17)
+    T_k = sum_{j>=k} (lambda_1 X_j + lambda_2 Y_j)
+        = -lambda_0 - sum_{j<k} (lambda_1 X_j + lambda_2 Y_j). (16)
 
-This verifies condition (2), as well as convergence to zero. The
-coordinate heights themselves tend to infinity, so the zero
-outside-S heights also give the required little-o statements.
+The finite expression makes T_k an S-integer in K. The infinite one
+and the valuation gaps give, after dropping zero terms,
 
-Second, the ratio of coordinates 2 and 1 is
+    -log |T_k|_v >= gamma r_k - O(1)                         (17)
 
-    (alpha_k)_2/(alpha_k)_1
-       =2^{N_{k+2}-N_{k+1}}/3^{W_{k+2}-W_{k+1}}
-       =2^{d_{k+1}+g_{k+1}}/3^{d_{k+1}}.
+for all sufficiently large k. Write H(a)=product_u max(1,|a|_u) for
+scalar height. Every unit in the finite sum has real size at most
+2^{r_k} and denominator dividing 3^{A_k}. At each place first bound
+the coefficients by max(1,|lambda_0|_u,|lambda_1|_u,|lambda_2|_u).
+At infinity the remaining factor is at most (2k+1) 2^{r_k}, raised
+to the local normalizing power. At finite places it is at most
+|3^{-A_k}|_u by the ultrametric inequality. The local normalizing
+powers sum to one over each rational place. Multiplying gives
 
-Both exponents are positive. These numerator and denominator
-powers are coprime, and hence the ratio has height
+    log H(T_k) <= r_k log 2 + A_k log 3 + log(2k+1) + O(1)
+               <= 4 r_k                                     (18)
 
-    max((d_{k+1}+g_{k+1}) log 2, d_{k+1} log 3) >> rho^k.
+eventually, since A_k<=r_k and r_k>=2k.
 
-The height of a coordinate ratio is at most the projective height
-of the whole point: apply the product formula to its denominator
-coordinate in the sum of local maxima. It follows that
+**One fixed system of forms.** Choose a positive multiple J of five
+such that 2^{J/5}>16/gamma. Since r_{k+5}=r_k+r_{k+1}+N_0,
+we have r_{k+5}>2r_k and R=r_{k+J}>16 r_k/gamma for k>=1.
+Take the vector xi=xi(k) in K^n, n=2J+1, with coordinates
 
-    h(alpha_k) >> rho^k.                                  (18)
+    xi_0=T_k,   xi_{2i+1}=Y_{k+i},   xi_{2i+2}=X_{k+i}  (0<=i<J).
 
-This lower bound cannot be replaced merely by a lower bound for
-the sum of coordinate heights.
+Its projective height H_p(xi) is the product of the maximum coordinate
+norms ||xi||_u over all places. It is at most the product of the scalar
+heights. Each unit has scalar height at most 3^R, by its numerator
+and denominator. Hence log H_p(xi)<=B R for B=4+2J log 3 and large k.
+With epsilon=gamma/(4B), (17) and (18) give
 
-Third, the elementary height inequalities for sums and products
-applied to (16) and (17) give
+    log H(T_k) + epsilon log H_p(xi)
+        <= 4 r_k + gamma R/4 < gamma R/2 < -log |T_{k+J}|_v  (19)
 
-    h(f(alpha_k))=O(k+sum_{i<k}rho^i)=O(rho^k)
-                 =O(h(alpha_k)).                          (19)
+for all sufficiently large k.
 
-Condition (4) follows. Since f(alpha_k) is an S-integer, its
-outside-S height is zero, which gives condition (3) by (18).
+Use coordinate forms at every u in S except that at v we replace
+the zeroth form by
 
-For completeness the nonzero-value convention causes no problem.
-The summand valuations strictly increase in each of F_1(alpha_k)
-and F_2(alpha_k), giving
+    Z_0 - sum_{0<=i<J} (lambda_2 Z_{2i+1} + lambda_1 Z_{2i+2}).
 
-    v_2(F_1(alpha_k))=N_{k+1},
-    v_2(F_2(alpha_k))=N_k+d_k.
+Its value at xi is T_{k+J}. The coefficient of Z_0 is 1, so the
+forms remain independent even if one stream has coefficient zero.
+All the forms L_{u,i} are fixed as k varies. Outside S the maximum
+norm of xi is one, since T_k is integral there and all the other
+coordinates are units. Each unit has product of norms one over S
+by the product formula. Thus the normalized product is
 
-Their difference is g_k->infinity. If both coefficients in f
-are nonzero, for all sufficiently large k the second term has
-strictly smaller valuation after coefficient multiplication; their
-sum is then nonzero. If one coefficient is zero the same conclusion
-is immediate. Discarding finitely many indices is harmless.
+    product_{u in S} [(product_{0<=i<n} |L_{u,i}(xi)|_u) / ||xi||_u^n]
+      = H_p(xi)^{-n} |T_{k+J}|_v product_{u in S, u!=v} |T_k|_u
+      <= H_p(xi)^{-n} |T_{k+J}|_v H(T_k)
+      < H_p(xi)^{-n-epsilon}
 
-All hypotheses of Corvaja–Zannier's theorem are now verified.
-Section 6 rules out a finite cover of this tail by proper cosets.
-One coset in the conclusion must therefore be the full G_m^10.
-The conclusion on that coset says f is a polynomial, also as a
-formal power series. This contradicts Section 4. Thus (15) is
-impossible and the three values are linearly independent over Qbar.
+by (19). The [[../library/evertse_ferretti_2013_quantitative_subspace/equation_1_1|finite-place
+Subspace Theorem in Evertse and Ferretti (2013), Section 1.1,
+equation (1.1)]] puts these nonzero vectors in finitely many proper
+K-linear subspaces. We use the qualitative statement on pages 513–514.
+The library checked the statement against the print and did not verify
+the theorem's proof.
+
+**Excluding the subspaces.** One fixed nonzero K-linear form
+sum_i beta_i Z_i must vanish on xi(k) for infinitely many k. Expand
+beta_0 T_k using the infinite sum in (16). In the first J blocks
+the coefficients of Y_{k+i} and X_{k+i} become
+
+    beta_{2i+1}+beta_0 lambda_2,   beta_{2i+2}+beta_0 lambda_1.
+
+If beta_0 is nonzero, at least one stream survives beyond these
+blocks. If beta_0 is zero, some displayed coefficient is nonzero.
+After dropping zeros, all coefficients belong to a fixed finite set,
+including beta_0 lambda_2 and beta_0 lambda_1 when nonzero.
+Apply the valuation-gap argument with this set, now that the form
+is fixed. For every sufficiently large k the resulting nonempty
+series is nonzero, a contradiction. This rules out (15) and proves
+the claimed linear independence of the three values.
 
 Finally, if nu(w) were algebraic, (6) would be a nontrivial
 algebraic linear relation with coefficients 1+nu(w), c, -c.
@@ -383,13 +404,9 @@ so the asserted TIF* conclusion follows.
 ## Scope and standing
 
 This is an author proof at tier 0. The
-[[research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/source_audit|source
-audit distinguishes the inspected published proof from imported
-Subspace Theorem and S-unit-equation inputs, and records the unresolved
-concern about printed Lemma 3]]. Whether that concern affects the
-exact-unit consequence used here remains unsettled. The value argument
-retains that consequence as a premise; this source qualification is
-not a refutation of the claim or a verified repair. No full C_2 version
-of AF admissibility condition (c), no general Mahler lifting
-theorem, and no conclusion on L527 outside this finite cone is used
-or supplied.
+[reviewed argument](evidence/assets/verification_2026_10_20/reviewed/assets/proof.md)
+uses a general analytic coset theorem in Section 7. The
+[common-scale counterexample](_refutation.md) defeats that inference.
+The direct application of the Subspace Theorem above needs no coset
+theorem, Mahler lifting theorem or general nonvanishing condition over
+C_2. It gives no conclusion on L527 outside this finite cone.

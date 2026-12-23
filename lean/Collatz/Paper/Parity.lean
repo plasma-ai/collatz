@@ -45,7 +45,7 @@ def StoppingTimes : Prop :=
 /-- E(2). Uniform logarithmic counts for both size tests. -/
 def Rates : Prop :=
   ∀ ε : ℝ, 0 < ε → ∀ᶠ X : ℝ in atTop,
-    ∀ n : ℕ, (n : ℝ) ≤ (87 / 59 : ℝ) * log2 X → ∀ strict : Bool,
+    ∀ n : ℕ, (n : ℝ) ≤ (142 / 95 : ℝ) * log2 X → ∀ strict : Bool,
       let N := survivors strict X n
       0 < N ∧ |log2 N - (log2 X - eta * n)| ≤ ε * log2 X
 
@@ -53,7 +53,7 @@ def Rates : Prop :=
 def InfiniteStopping : Prop :=
   ∀ ε : ℝ, 0 < ε → ∀ᶠ X : ℝ in atTop,
     (count (starts X) (fun x => stoppingTimeSet x = ∅) : ℝ) ≤
-      X ^ (1 - (87 / 59 : ℝ) * eta + ε)
+      X ^ (1 - (142 / 95 : ℝ) * eta + ε)
 
 open scoped Classical in
 /-- The starts in the progression satisfying the conditioning event `p`.
@@ -82,7 +82,7 @@ def CountContinuations : Prop :=
   ∀ K₀ : ℕ, ∀ ε : ℝ, 0 < ε → ∀ᶠ m : ℕ in atTop, 1 ≤ m →
     ∀ x₀ K k : ℕ, 1 ≤ x₀ → K ≤ K₀ → m / 2 ≤ k → k ≤ ⌈lam * m⌉₊ →
       let S := slice x₀ K m fun x => oddSteps x m = k
-      S.Nonempty ∧ ∀ ℓ : ℕ, 87 * ℓ ≤ 28 * m → ∀ w : Word ℓ,
+      S.Nonempty ∧ ∀ ℓ : ℕ, 142 * ℓ ≤ 47 * m → ∀ w : Word ℓ,
         let p := prob S (Follows m w)
         (2 : ℝ) ^ (-(ℓ : ℝ) - ε * m) ≤ p ∧ p ≤ (2 : ℝ) ^ (-(ℓ : ℝ) + ε * m)
 

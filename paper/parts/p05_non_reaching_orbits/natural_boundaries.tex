@@ -1,7 +1,7 @@
 \section{Natural boundaries}\label{sec:natural_boundaries}
 
-For a positive integer $x$ let $r_x$ be the radius of convergence of
-the series of its shortcut iterates,
+For a positive integer $x$, let $r_x$ be the radius of convergence of
+the generating function for its shortcut iterates,
 \[
                   F_x(z)=\sum_{n\ge0}(T^nx)z^n .
 \]
@@ -9,19 +9,19 @@ Since $Tv+1\le3(v+1)/2$ for positive integers $v$, we have
 \[
   1\le T^nx\le(3/2)^n(x+1)-1,\qquad 2/3\le r_x\le1 .
 \]
-At $x=5$, for instance, the orbit begins $5,8,4,2,1$ and repeats
-$1,2$ from time four on. Hence
+For example, the orbit of $x=5$ begins $5,8,4,2,1$ and repeats the
+pair $1,2$ from time four onward. Hence
 \[
            F_5(z)=5+8z+4z^2+2z^3+z^4\frac{1+2z}{1-z^2}.
 \]
-Its radius is one, and its only singularities are the poles at
-$1$ and $-1$. On an escaping orbit every point of the convergence
-circle would be singular, even if $r_x<1$.
+This function has radius of convergence one. Its only singularities
+are the poles at $1$ and $-1$. For an escaping orbit, every point
+of the circle of convergence would be singular, even if $r_x<1$.
 
 \subsection{Three choices of time}
 
-Fix odd integers $a\ge3$ and $b$, and $\epsilon\in\{0,1\}$. On
-signed integers put
+Fix odd integers $a\ge3$ and $b$, and $\epsilon\in\{0,1\}$. Define
+the full map on the integers by
 \[
  T^{(\epsilon)}_{a,b}(v)=
  \begin{cases}
@@ -29,33 +29,34 @@ signed integers put
  (av+b)/2^\epsilon & \text{if $v$ is odd}.
  \end{cases}
 \]
-For $a=3$ and $b=1$ the choices $\epsilon=0,1$ give the ordinary
-and shortcut maps on positive integers. For both choices the next
-odd site after an odd $v$ is
+For $a=3$ and $b=1$, the choices $\epsilon=0,1$ give the ordinary
+and shortcut maps on positive integers, respectively. For either
+choice, the next odd site after an odd $v$ is the odd return
 \[
                  S_{a,b}(v)=\frac{av+b}{2^{\nu_2(av+b)}}
                  \qquad(av+b\ne0).
 \]
-If $av+b=0$ the full orbit stays at zero from the next step on,
-and the odd return is undefined.
+If $av+b=0$, the full orbit reaches zero in one step and stays
+there. The odd return is then undefined.
 
-For any infinite orbit $\mathbf v=(v_n)_{n\ge0}$ of a full map or
-of the odd return write
+For any infinite orbit $\mathbf v=(v_n)_{n\ge0}$ under a full map
+or the odd return, write
 \[
          F_{\mathbf v}(z)=\sum_{n\ge0}v_nz^n,\qquad
          r^{-1}=\limsup_{n\to\infty}|v_n|^{1/n}.
 \]
 A zero tail gives a polynomial and $r=\infty$. Otherwise $0<r\le1$.
-Indeed $|v_{n+1}|\le a|v_n|+|b|$ gives at most exponential growth,
-and infinitely many coefficients have modulus at least one.
+The bound $|v_{n+1}|\le a|v_n|+|b|$ gives at most exponential growth,
+so the radius is positive. Infinitely many coefficients have modulus
+at least one, so the radius is at most one.
 
 \begin{definition}[Natural boundaries and gaps]\label{def_boundary_gaps}
 For a power series of radius $0<r<\infty$, the circle $|z|=r$ is a
 \emph{natural boundary} if the sum on $|z|<r$ has no holomorphic
 continuation through any point of the circle. A \emph{gap} of a
 distribution on the unit circle $\mathbb T$ is a nonempty open arc
-on which it vanishes, that is, it pairs to zero with every smooth
-test function supported in that arc.
+on which the distribution vanishes. Equivalently, the distribution
+pairs to zero with every smooth test function supported in the arc.
 \end{definition}
 
 \begin{theorem}[Natural boundary]\label{thm_natural_boundary}
@@ -70,10 +71,11 @@ $F_x$ has radius $r_x\in[2/3,1]$. It is rational if the orbit is
 eventually periodic. If $x$ escapes, $|z|=r_x$ is a natural boundary.
 \end{theorem}
 
-For every choice of $a,b$ and clock the natural boundary conclusion
-is conditional on a nonrepeating orbit. We give no such integer
-start. The example after \cref{lem_boundary_period} gives a natural
-boundary for a series built directly from the two shortcut slopes.
+For each choice of $a,b$ and clock, the natural boundary conclusion
+requires a nonrepeating orbit. We exhibit no integer whose orbit
+has this property. The example after \cref{lem_boundary_period}
+gives a natural boundary for a series constructed from the two
+shortcut slopes.
 
 \begin{proof}[Proof of \cref{theorem_g_orbits_that_do_not_repeat}\textup{(4)}]
 By \cref{lemma_trichotomy} a positive orbit that is not eventually
@@ -81,19 +83,20 @@ periodic escapes. Apply the second paragraph of
 \cref{thm_natural_boundary}.
 \end{proof}
 
-For integer coefficients and radius one, the P\'olya--Carlson theorem
-\cite[Theorem~2.2]{bell2015b} gives a natural boundary as soon as
-one excludes rationality. At smaller radii, rescaling the variable
-to give radius one can destroy integrality of the coefficients.
-We use the arithmetic of the ratios of successive terms instead.
-A continuation would force the branch choices to repeat on a tail.
+For a series with integer coefficients and radius one, the
+P\'olya--Carlson theorem \cite[Theorem~2.2]{bell2015b} gives a
+natural boundary once rationality is excluded. At smaller radii,
+rescaling the variable to give radius one can destroy the
+integrality of the coefficients. We use the arithmetic of ratios
+of successive coefficients to show that holomorphic continuation
+would force the branch choices to repeat on a tail.
 
 \subsection{From a series to branch choices}
 
-The following lemma isolates the two estimates we need from an
-orbit. The first describes successive ratios up to a relative error.
-The second controls differences on blocks where the main terms in
-those ratios multiply to one.
+The transfer lemma requires two estimates on the orbit. The first
+approximates successive ratios with a relative error tending to zero.
+The second bounds the difference between the coefficients at the
+ends of a block when the main terms in the ratios multiply to one.
 
 \begin{lemma}[Transfer]\label{lem_boundary_transfer}
 Let $A_n>0$ with $\limsup_{n\to\infty} A_n^{1/n}=1$. Fix an
@@ -110,41 +113,50 @@ $c_p>0$ and $0<\varrho_p<1$ such that
        \quad\Longrightarrow\quad
            |A_{n+p}-A_n|\le c_p\varrho_p^n .
 \end{equation}
-If $\sum_{n\ge0}A_nz^n$ continues holomorphically through a
-nonempty open arc of $\mathbb T$, then $(m_n)$ is eventually
-periodic.
+If the series
+\[
+             \sum_{n\ge0}A_nz^n
+\]
+continues holomorphically through a nonempty open arc of $\mathbb T$,
+then $(m_n)$ is eventually periodic.
 \end{lemma}
 
-We first deduce the theorem. We then prove the lemma by passing to
-two-sided limits of translates of the coefficients.
+We first deduce the theorem from the lemma, then prove the lemma
+by taking two-sided limits of translates of the coefficients.
 
 \begin{proof}[Proof of \cref{thm_natural_boundary}]
-An eventual period $p$ gives a polynomial plus a polynomial
-divided by $1-z^p$, by geometric summation. Otherwise no two
-$v_n$ coincide. In particular $|v_n|\to\infty$, since bounded
-intervals contain only finitely many integers.
+If the orbit has eventual period $p$, summing the geometric series
+gives a polynomial plus a polynomial divided by $1-z^p$. Suppose
+now that the orbit is not eventually periodic. No two $v_n$ coincide,
+since a repeated value would give a periodic tail. Thus
+$|v_n|\to\infty$, as bounded intervals contain only finitely many
+integers.
 
 \emph{Normalization.}
-For large $|v|$ the sign of $av+b$ agrees with that of $v$.
-All divisions preserve the sign, so we may discard a finite
-prefix, reindex and put $y_n=|v_n|>0$ on a tail of constant sign.
-This changes the series only by removing a polynomial, dividing by
-a power of $z$ and possibly changing sign. It preserves the radius
-and all arcs of continuation. Write
+For large $|v|$, the sign of $av+b$ agrees with that of $v$. Since
+division by a power of two preserves the sign, the orbit has a tail
+of constant sign. Discard a finite prefix, reindex the tail and set
+$y_n=|v_n|>0$. These operations subtract a polynomial from the
+series, divide by a power of $z$ and possibly change the sign. They
+preserve the radius and all arcs of continuation. Write
 \[
    \beta=\limsup_{n\to\infty}y_n^{1/n}=1/r,\qquad
    A_n=\beta^{-n}y_n .
 \]
-Thus $1\le\beta<\infty$ and $\limsup A_n^{1/n}=1$. The series
-of the $A_n$ is that of the $y_n$ evaluated at $z/\beta$. Any continuation
-of $F_{\mathbf v}$ through a point of $|z|=r$ would give a nonempty
-arc of continuation of $\sum_{n\ge0}A_nz^n$ on $\mathbb T$.
+Thus $1\le\beta<\infty$ and $\limsup A_n^{1/n}=1$. The generating
+function of the $A_n$ is the generating function of the $y_n$
+evaluated at $z/\beta$. A continuation of $F_{\mathbf v}$ through
+a point of $|z|=r$ would therefore allow the series
+\[
+                    \sum_{n\ge0}A_nz^n
+\]
+to continue through a nonempty arc of $\mathbb T$.
 
 \emph{The slopes.}
-Let $c_n$ be the slope of the affine branch used at $v_n$ and
-put $r_n=c_n/\beta$. For the full map write $e_n=v_n\bmod2$.
-For the odd return write $h_n=\nu_2(av_n+b)\ge1$. The parameters
-in \eqref{natural_boundaries_approximate} are
+Let $c_n$ be the slope of the affine branch used at $v_n$ and set
+$r_n=c_n/\beta$. Write $e_n=v_n\bmod2$ for the parity in the full
+map and $h_n=\nu_2(av_n+b)\ge1$ for the division exponent in the odd
+return. The parameters in \eqref{natural_boundaries_approximate} are
 \[
 \begin{array}{c|c|cccc}
  & c_n & k_0 & \alpha & \tau & m_n\\ \hline
@@ -153,10 +165,10 @@ in \eqref{natural_boundaries_approximate} are
  S_{a,b}&a\,2^{-h_n}&2&a/\beta&-1&h_n
 \end{array}
 \]
-Indeed $A_{n+1}/(r_n A_n)$ is one at an even departure and
-$1+b/(av_n)$ at an odd departure. In the latter quotient the
-division by $2^{h_n}$ cancels even if $h_n$ is unbounded.
-This proves the relative estimate since $|v_n|\to\infty$.
+The quotient $A_{n+1}/(r_n A_n)$ equals one at an even departure and
+$1+b/(av_n)$ at an odd departure. For the odd return, the factor
+$2^{h_n}$ cancels from the quotient even if $h_n$ is unbounded.
+Since $|v_n|\to\infty$, this gives the required relative estimate.
 
 The absolute error $|y_{n+1}-c_n y_n|$ is at most $|b|$ and
 $c_n\le a$. Iterating over any fixed $p\ge1$ gives
@@ -164,33 +176,33 @@ $c_n\le a$. Iterating over any fixed $p\ge1$ gives
  \left|A_{n+p}-A_n\prod_{i=0}^{p-1}r_{n+i}\right|
        \le \beta^{-n-p}|b|\sum_{i=0}^{p-1}a^i .
 \]
-When $\beta>1$ this proves \eqref{natural_boundaries_equality}
-with $\varrho_p=\beta^{-1}$. When $\beta=1$ its premise is
-impossible. A block with an odd departure has an uncanceled factor
-$a$ in the numerator of its slope and only powers of two in the
-denominator. A block of even steps has slope $2^{-p}$.
+For $\beta>1$, this proves \eqref{natural_boundaries_equality} with
+$\varrho_p=\beta^{-1}$. For $\beta=1$, the product of the normalized
+slopes cannot equal one. A block with an odd departure has an
+uncanceled factor $a$ in the numerator of its slope and only powers
+of two in the denominator. A block of even steps has slope $2^{-p}$.
 
 \emph{Repetition of branches.}
 Under the continuation assumption, \cref{lem_boundary_transfer}
-now gives a period $p$ on a tail starting at $n_0$. For the full
-map the periodic data are the parities. For odd returns the data
-are the exponents $h_n$, since all the sites are odd. In either
-case the same affine map acts on the signed states over successive
-blocks of $p$ steps. Its slope is $a^h/2^k$ with $h\ge0$ and
+gives a period $p$ on a tail starting at $n_0$. The periodic data
+are the parities for the full map and the exponents $h_n$ for the
+odd return, where all sites are odd. In either case, the same affine
+map acts on the signed states in each successive block of $p$ steps.
+Its slope is $a^h/2^k$ with $h\ge0$ and
 $k\ge1$. Each odd return includes a halving, as does each full step
 when $\epsilon=1$. When $\epsilon=0$, each odd step has an even
 successor, so the repeating block contains a halving even if its
 last step is odd.
 
-Differences of two states to which we apply this affine map are
-multiplied by its slope. Thus for every $j\ge0$,
+Each application of the affine map multiplies the difference
+between two states by its slope. Thus for every $j\ge0$,
 \[
   v_{n_0+(j+1)p}-v_{n_0+jp}
        =(a^h/2^k)^j(v_{n_0+p}-v_{n_0}).
 \]
 The left side is integral and $a$ is odd, so $2^{kj}$ divides
-$v_{n_0+p}-v_{n_0}$ for all $j$. This forces a repetition,
-contrary to the choice of the orbit. The case of $T$ follows
+$v_{n_0+p}-v_{n_0}$ for all $j$. The difference must be zero,
+contradicting the absence of repetitions. The case of $T$ follows
 by taking $(a,b,\epsilon)=(3,1,1)$ and using the bounds for $r_x$
 at the start of the section.
 \end{proof}
@@ -218,49 +230,52 @@ $p$ places apart. Given \textup{(b)}, put $D=z\,d/dz$. Then
 \[
                   L=\sum_{j=0}^d z^{d-j}P_j(D-j)
 \]
-is a nonzero differential operator. On a monomial $z^m$ the
-summands have distinct output degrees $m+d-j$, and some
-$P_j(m-j)$ is nonzero for all large $m$. The coefficient of
-$z^{n+d}$ in $LF_x$ is exactly the sum in \textup{(b)}, so
+is a nonzero differential operator. For a monomial $z^m$, the
+nonzero images under the summands have distinct degrees $m+d-j$,
+and at least one $P_j(m-j)$ is nonzero for all large $m$. The
+coefficient of $z^{n+d}$ in $LF_x$ is the sum in \textup{(b)}, so
 $LF_x$ is a polynomial. Differentiating enough times annihilates
 that polynomial. The resulting differential operator is nonzero
 since its leading coefficient is still that of $L$.
 
 Finally, a linear differential equation as in \textup{(c)} allows
 continuation through any point of $|z|=r_x$ where its leading
-coefficient is nonzero. Indeed, in a small disk about such a
-point the coefficients after division are holomorphic, so the
-solution extends there from any point of its intersection with
-$|z|<r_x$. The leading coefficient has only finitely many zeros.
-Thus \cref{thm_natural_boundary} gives \textup{(a)}.
+coefficient is nonzero. Dividing by the leading coefficient gives
+holomorphic coefficients in a small disk about that point. The
+solution extends throughout the disk from any point where the disk
+meets $|z|<r_x$. Since the leading coefficient has only finitely
+many zeros, \cref{thm_natural_boundary} gives \textup{(a)}.
 \end{proof}
 
-Every cycle would pass this test, including any cycle other than
-$\{1,2\}$. Whether any positive integer escapes is open.
+Every cycle satisfies the recurrence criterion, including any cycle
+other than $\{1,2\}$. Whether any positive integer escapes is open.
 
 \subsection{Limits with a gap}
 
-It remains to prove \cref{lem_boundary_transfer}. We will choose a
-spacing $P$ and study $A_{n+P}-A_n$. If the differences decay
-exponentially, the $A_n$ converge along each residue class modulo
-$P$. Otherwise we select translates on which a difference survives
-normalization. An arc of continuation forces a gap in the resulting
-two-sided sequence. We will choose $P$ so that this gap forces the
-same difference to vanish.
+To prove \cref{lem_boundary_transfer}, we fix a spacing $P$ and
+study the differences $A_{n+P}-A_n$. If they decay exponentially,
+the $A_n$ converge along each residue class modulo $P$. Otherwise
+we select translates for which a normalized difference has a
+nonzero limit. An arc of continuation forces a gap in the resulting
+two-sided sequence. We choose $P$ in advance so that the gap forces
+this same limit to vanish.
 
 For a two-sided sequence $\mathbf B=(B_j)_{j\in\Z}$ of at most
-polynomial growth, write $\mu_{\mathbf B}=\sum_{j\in\Z}B_je^{ijt}$
-for the distribution on $\mathbb T$ given on smooth periodic tests by
+polynomial growth, define the distribution
+\[
+              \mu_{\mathbf B}=\sum_{j\in\Z}B_je^{ijt}
+\]
+on $\mathbb T$ by its action on smooth periodic test functions,
 \[
  \langle\mu_{\mathbf B},f\rangle
      =\sum_{j\in\Z}B_j\int_{-\pi}^{\pi}e^{ijt}f(t)\,\frac{dt}{2\pi}.
 \]
-Write $K_{\mathbf B}$ for its closed support, the complement of the
-union of all gaps. We say that $\mathbf B$ has a gap if its
-distribution does. For $P\ge1$ an integer put
-$\Omega_P=\{\zeta:\zeta^P=1\}$. If $|B_j|\ll(1+|j|)^M$,
-integration by parts $M_0>M+1$ times at each nonzero frequency
-gives absolute convergence and the estimate
+Let $K_{\mathbf B}$ be the closed support of this distribution,
+the complement of the union of all gaps. We say that $\mathbf B$
+has a gap if its distribution does. For an integer $P\ge1$, put
+$\Omega_P=\{\zeta:\zeta^P=1\}$. If $|B_j|\ll(1+|j|)^M$, choose
+an integer $M_0>M+1$. Integrating by parts that many times at each
+nonzero frequency gives absolute convergence and the estimate
 \begin{equation}\label{natural_boundaries_order}
  |\langle\mu_{\mathbf B},f\rangle|
            \le c\max_{0\le j\le M_0}\|f^{(j)}\|_\infty .
@@ -278,27 +293,32 @@ Pairing $\mu_{\mathbf B}$ with $(1-ze^{-it})^{-1}$ gives
   \sum_{j\ge0}B_jz^j\quad (|z|<1),\qquad
        -\sum_{j<0}B_jz^j\quad (|z|>1).
 \]
-The functions continue to one another across a gap. Indeed,
-near any point of the gap insert a smooth cutoff in $t$ equal
-to one near $K_{\mathbf B}$ and zero near that point. This leaves
+The two functions continue to one another across a gap. For each
+point in the gap, insert a smooth cutoff in $t$ equal to one near
+$K_{\mathbf B}$ and zero near the chosen point. The cutoff leaves
 the pairing unchanged off $\mathbb T$ and makes it holomorphic
-across the circle there by \eqref{natural_boundaries_order}.
-Shifting indices multiplies the distribution by an exponential,
-preserving the gap. Shift until one of the two series vanishes.
-The other then vanishes by continuation.
+near that point by \eqref{natural_boundaries_order}. Shifting the
+indices multiplies the distribution by an exponential and preserves
+the gap. Since the sequence vanishes on a half-line, a shift makes
+one of the two series identically zero. The other then vanishes by
+continuation.
 \end{proof}
 
 Agmon \cite[Theorem~IV]{agmon1949} used normalized two-sided limits
-for Dirichlet series. For bounded coefficients Breuer and
+for Dirichlet series. For bounded coefficients, Breuer and
 Simon \cite[Theorem~1.3]{breuer2011} continue the two series of
-each such limit across the arc. Our rescaled coefficients may
-be unbounded or tend to zero. We use binomial weights to select
+each such limit across the arc. Since our rescaled coefficients
+may be unbounded or tend to zero, we use binomial weights to select
 a limit with a nonzero central term.
 
 \begin{lemma}[Selection of a two-sided limit]\label{lem_boundary_selection}
-Suppose $g(z)=\sum_{j\ge0}d_jz^j$ has radius one and continues
-holomorphically through a nonempty open arc $I$ of $\mathbb T$.
-There are indices $n\to\infty$ with $|d_n|^{1/n}\to1$ such that
+Suppose the series
+\[
+                     g(z)=\sum_{j\ge0}d_jz^j
+\]
+has radius one and continues holomorphically through a nonempty
+open arc $I$ of $\mathbb T$. There are indices $n\to\infty$ with
+$|d_n|^{1/n}\to1$ such that
 \[
        \frac{d_{n+l}}{|d_n|}\longrightarrow E_l\qquad(l\in\Z),
            \qquad |E_l|\le1,\quad |E_0|=1,
@@ -307,54 +327,58 @@ and $\mu_{\mathbf E}$ vanishes on $I$.
 \end{lemma}
 
 \begin{proof}
-The binomial weights concentrate near their central index and have
-a generating function that is exponentially small away from angle
-zero. We use these properties in turn.
+We use the concentration of the binomial weights near their central
+index to choose the translates. To prove the gap, we use the
+exponential decay of their generating function away from angle zero.
 
 \emph{Choosing the index.}
-By the radius assumption take $m\to\infty$ with $\ln|d_m|=o(m)$
-and choose $n$ by
+The radius assumption gives indices $m\to\infty$ with
+$\ln|d_m|=o(m)$. For each such index, choose $n$ by
 \[
  p_{m,j}=4^{-m}\binom{2m}{j},\qquad
  D_m=\max_{0\le j\le2m}p_{m,j}|d_j|=p_{m,n}|d_n| .
 \]
-We have $p_{m,m}\ge1/(2m+1)$ and
-$\max_{j\le2m}|d_j|\le e^{o(m)}$, since for every $\delta>0$
-we have $|d_j|\le e^{\delta j}$ for all large $j$. Thus
-$\ln D_m=o(m)$ and $\ln|d_n|=o(m)$. For $0\le h\le m$,
+The central weight is maximal, so $p_{m,m}\ge1/(2m+1)$. Also,
+\[
+                     \max_{j\le2m}|d_j|\le e^{o(m)},
+\]
+since for every $\delta>0$ we have $|d_j|\le e^{\delta j}$ for all
+large $j$. Thus $\ln D_m=o(m)$ and $\ln|d_n|=o(m)$. For $0\le h\le m$,
 \[
  \frac{p_{m,m\pm h}}{p_{m,m}}
     =\prod_{j=1}^h\left(1-\frac{2j-1}{m+j}\right)
                    \le e^{-h^2/(2m)} .
 \]
-Consequently $n/m\to1$, and for each fixed $l$ the successive
-binomial ratios give $p_{m,n+l}/p_{m,n}\to1$. Consider the
-trigonometric polynomials
+At any fixed positive relative distance from the center, the weights
+decay exponentially, so the maximum cannot occur there. Thus
+$n/m\to1$, and for each fixed $l$ the successive binomial ratios
+give $p_{m,n+l}/p_{m,n}\to1$. Consider the trigonometric polynomials
 \[
              D_m^{-1}e^{-int}\sum_{j=0}^{2m}p_{m,j}d_j e^{ijt}.
 \]
-Each Fourier coefficient has modulus at most one and the constant
-coefficient has modulus one. On a subsequence they converge at
-every index. By the ratio estimate the limits are the stated
-$E_l$. The polynomials converge to $\mu_{\mathbf E}$ on smooth
-tests by absolute summability of the Fourier coefficients of a test.
+Each Fourier coefficient has modulus at most one, and the constant
+coefficient has modulus one. A diagonal subsequence gives convergence
+at every index. By the ratio estimate, the limits are the stated
+$E_l$. Since the Fourier coefficients of each smooth test function
+are absolutely summable, the polynomials converge to $\mu_{\mathbf E}$
+on these tests.
 
 \emph{Vanishing on the arc.}
-On each closed subarc $I'$ of $I$ the polynomials tend uniformly
-to zero. In fact, by Cauchy's formula the sum before multiplication
-by $D_m^{-1}e^{-int}$ is
+On each closed subarc $I'$ of $I$, the polynomials tend uniformly
+to zero. By Cauchy's formula, the weighted sum before multiplication
+by $D_m^{-1}e^{-int}$ equals
 \[
   \frac{1}{2\pi i}\int_\Gamma
       g(z)\left(\frac{1+e^{it}/z}{2}\right)^{2m}\frac{dz}{z}.
 \]
-Choose a contour about zero just outside $\mathbb T$ on a
-neighborhood of $I'$ and just inside elsewhere, joining these
-portions in the region of continuation. For $e^{it}\in I'$ the
-modulus of the base of the power is uniformly below one on the
-outer portion. The rest of the contour has positive angular
-separation from $I'$, so the same holds there for sufficiently
-small inward displacement. The exponential bound absorbs
-$D_m^{-1}=e^{o(m)}$. This proves vanishing on $I$.
+Take a contour around zero that runs just outside $\mathbb T$ on a
+neighborhood of $I'$ and just inside elsewhere. Join the two portions
+in the region of continuation. For $e^{it}\in I'$, the base of the
+power has modulus uniformly less than one on the outer portion.
+The rest of the contour is separated from $I'$ by a positive angle,
+so the modulus is uniformly less than one there too if the inward
+displacement is small enough. The exponential decay absorbs
+$D_m^{-1}=e^{o(m)}$. Thus the limiting distribution vanishes on $I$.
 \end{proof}
 
 \begin{lemma}[No exponential decay]\label{lem_boundary_no_decay}
@@ -367,42 +391,50 @@ $j\in\Z$, then every entry is nonzero and
 \end{lemma}
 
 \begin{proof}
-The one-sided bound turns one exponentially small coefficient into a
-long interval of small coefficients. We interpolate them by an entire
-function whose logarithm rules out infinitely many such intervals.
+The one-sided bound implies that an exponentially small coefficient
+has a long interval of small coefficients immediately to its left.
+We interpolate the coefficients by an entire function. A bound on
+the weighted integral of the negative part of the logarithm rules
+out infinitely many such intervals.
 
 \emph{An integrable logarithm.}
 A zero would force all earlier entries to vanish, contrary to
-\cref{lem_boundary_half_line}. Rotate the support away from the
-cut at $\pm\pi$, changing only the phases of the coefficients.
-Take a smooth function $0\le f_0\le1$ supported in $(-\pi,\pi)$
-and equal to one near $K_{\mathbf B}$ in these coordinates.
-Put
+\cref{lem_boundary_half_line}. The gap lets us rotate the support
+away from the cut at $\pm\pi$. This changes only the phases of the
+coefficients. In these coordinates, choose a smooth function
+$0\le f_0\le1$ supported in $(-\pi,\pi)$ and equal to one near
+$K_{\mathbf B}$. Define the interpolating function by
 \[
            \mathcal L(z)=\langle\mu_{\mathbf B},f_0(t)e^{-izt}\rangle .
 \]
-By \eqref{natural_boundaries_order}, $\mathcal L$ is entire,
-$\mathcal L(j)=B_j$ for the rotated coefficients and
-$|\mathcal L(z)|\le c'(1+|z|)^{M_0}e^{\pi|\Im z|}$. Writing
-$\ln^-v=\max(0,-\ln v)$ for $v>0$ and $\ln^-0=+\infty$, we have
+By \eqref{natural_boundaries_order}, $\mathcal L$ is entire and
+$\mathcal L(j)=B_j$ for the rotated coefficients. Moreover,
+\[
+         |\mathcal L(z)|\le c'(1+|z|)^{M_0}e^{\pi|\Im z|}.
+\]
+Writing $\ln^-v=\max(0,-\ln v)$ for $v>0$ and $\ln^-0=+\infty$, we have
 \begin{equation}\label{natural_boundaries_integral}
             \int_{\R}\frac{\ln^-|\mathcal L(u)|}{1+u^2}\,du<\infty .
 \end{equation}
-Indeed $\mathcal L(z)e^{i\pi z}/(z+i)^{M_0+1}$ is bounded and
-analytic in the upper half-plane. Map the disk conformally onto
-that half-plane, taking zero to a point $u_0+iv_0$ where the
-quotient is nonzero. The mean inequality for the logarithm of
-its modulus and its upper bound give a uniform bound on the
-circle means of the negative part. Fatou's lemma gives the same
-bound on the boundary. The image of angular measure has density
-proportional to $((u-u_0)^2+v_0^2)^{-1}$, comparable to
-$(1+u^2)^{-1}$. Since $|u+i|\ge1$ on the real line, this proves
+The function
+\[
+                \mathcal L(z)e^{i\pi z}/(z+i)^{M_0+1}
+\]
+is bounded and analytic in the upper half-plane. Map the disk
+conformally onto that half-plane, taking zero to a point $u_0+iv_0$
+where the quotient is nonzero. The logarithm of the modulus is
+bounded above, and the mean inequality bounds its circle means
+below. Thus the circle means of the negative part are uniformly
+bounded. Fatou's lemma gives the same bound on the boundary. The
+image of angular measure has density proportional to
+$((u-u_0)^2+v_0^2)^{-1}$, comparable to $(1+u^2)^{-1}$. Since
+$|u+i|\ge1$ on the real line, this proves
 \eqref{natural_boundaries_integral}.
 
 \emph{Interpolation between the integers.}
-To pass from small values at consecutive integers to the interval
-between them, for $|s|\le1/2$ convolve $f_0(t)e^{-ist}$ on
-$\mathbb T$ with the kernel
+We need a bound between consecutive integers when the values at
+the integers are small. For $|s|\le1/2$, convolve $f_0(t)e^{-ist}$
+on $\mathbb T$ with the kernel
 \[
               W_m(t)=p_{m,m}^{-1}\cos^{2m}(t/2),
               \qquad p_{m,m}=4^{-m}\binom{2m}{m}.
@@ -416,16 +448,16 @@ most one. On a fixed neighborhood of $K_{\mathbf B}$,
  a_{m,s}=\int_{-\pi}^{\pi} W_m(v)e^{isv}\,\frac{dv}{2\pi}
                      \longrightarrow1
 \]
-uniformly in $s$, with some $c_1>0$. The error bound holds through
-$M_0$ derivatives in $t$. For small $|v|$ the translated function
-there is exactly $e^{-is(t-v)}$, and the remaining integral has
-exponentially small mass with all these derivatives of the function
-bounded.
+uniformly in $s$, for some $c_1>0$. The error bound holds through
+$M_0$ derivatives in $t$. For small $|v|$, the translated function
+on this neighborhood is exactly $e^{-is(t-v)}$. Elsewhere the
+kernel has exponentially small mass, and the derivatives of the
+translated function up to the indicated order are bounded.
 
-Multiply by $e^{-ijt}$ and pair with $\mu_{\mathbf B}$, inserting
-a second smooth cutoff supported in this neighborhood and equal to
-one near $K_{\mathbf B}$. By \eqref{natural_boundaries_order},
-for large $m$,
+Multiply the approximation by $e^{-ijt}$ and pair both sides with
+$\mu_{\mathbf B}$. In the pairing, insert a second smooth cutoff
+supported in this neighborhood and equal to one near $K_{\mathbf B}$.
+The estimate \eqref{natural_boundaries_order} gives, for large $m$,
 \[
  |\mathcal L(j+s)|\le 2\sum_{|h|\le m}|B_{j+h}|
                   +c_2(1+|j|)^{M_0} e^{-c_1m}.
@@ -434,32 +466,39 @@ Here the sum bounds the pairing with $e^{-ijt}Q_{m,s}$, and
 $|a_{m,s}|\ge1/2$ accounts for the factor two.
 
 \emph{Ruling out small coefficients.}
-If the conclusion fails, polynomial growth gives
-$|B_n|\le e^{-\varepsilon n}$ for some $\varepsilon>0$ and arbitrarily
-large $n$. Choose $0<\delta<1/2$ with
-$\delta|\ln c|<\varepsilon/2$. Iterating the hypothesis backwards
-gives $|B_j|\le e^{-\varepsilon n/2}$ on $[(1-\delta)n,n]$.
-Take $m=\lfloor\delta n/4\rfloor$. For $u$ in the middle third of
-this interval let $j$ be a nearest integer to $u$. Since
-$m+1/2<\delta n/3$ for large $n$, every index in the preceding
-sum is in the interval. Thus $|\mathcal L(u)|\le e^{-\varepsilon' n}$
-for some $\varepsilon'>0$. The middle third has length $\delta n/3$
+Polynomial growth already gives a sublinear upper bound for the
+logarithm. If the conclusion fails, then $|B_n|\le e^{-\varepsilon n}$
+for some $\varepsilon>0$ and arbitrarily large $n$. Choose
+$0<\delta<1/2$ with $\delta|\ln c|<\varepsilon/2$. Iterating the
+hypothesis backward gives
+\[
+                     |B_j|\le e^{-\varepsilon n/2}
+\]
+for every integer in $[(1-\delta)n,n]$.
+Set $m=\lfloor\delta n/4\rfloor$. For $u$ in the middle third of
+this interval, let $j$ be a nearest integer to $u$. Since
+$m+1/2<\delta n/3$ for large $n$, all indices in the interpolation
+bound lie in the interval. Hence $|\mathcal L(u)|\le e^{-\varepsilon' n}$
+for some $\varepsilon'>0$. The middle third has length $\delta n/3$,
 and $1+u^2\le 1+n^2$ there. Its contribution to
 \eqref{natural_boundaries_integral} is therefore at least
-$\delta\varepsilon' n^2/(3(1+n^2))$.
-Taking a disjoint subsequence gives a contradiction.
+\[
+                 \delta\varepsilon' n^2/(3(1+n^2)).
+\]
+These lower bounds stay away from zero. Choosing a subsequence of
+disjoint middle thirds contradicts finiteness of the integral.
 \end{proof}
 
 \subsection{Periodicity from the ratios}
 
-A gap gives a quadratic upper bound with negative leading term
-for the logarithm of a Hankel determinant. When the ratios are
-powers of an integer times a common factor, divisibility gives a
-competing lower bound for every nonzero determinant.
-For P\'olya's determinant inequality in terms of conformal radius
-see Bell, Gunn, Nguyen and Saunders
-\cite[Theorem~2.3 in arXiv:2206.00862v1]{bell2023}. We prove
-the estimate needed here directly.
+A gap gives a quadratic upper bound with negative leading term for
+the logarithm of the modulus of a Hankel determinant. When the ratios
+are powers of an integer times a common factor, divisibility gives
+a competing lower bound for every nonzero determinant. For
+P\'olya's determinant inequality in terms of conformal radius, see
+Bell, Gunn, Nguyen and Saunders
+\cite[Theorem~2.3 in arXiv:2206.00862v1]{bell2023}. We prove the
+estimate we need directly.
 
 \begin{lemma}[Hankel determinants]\label{lem_boundary_hankel}
 If $\mathbf B$ has at most polynomial growth and a gap, then for
@@ -470,38 +509,41 @@ some $c>0$ and all large $n$,
 \end{lemma}
 
 \begin{proof}
-We may suppose the support is nonempty, since otherwise every
-coefficient vanishes. First construct a monic polynomial $Q$ of
-positive degree $d$ such that $|Q(e^{-it})|<1$ on $K_{\mathbf B}$.
-Choose $e^{it_0}$ in the gap. For large $d$ the trigonometric
-polynomial $1-W_d(t-t_0)$ has mean zero and is positive on $K_{\mathbf B}$,
-using the kernel in the proof of \cref{lem_boundary_no_decay}.
-It is $\Re Q_0(e^{it})$ for a polynomial $Q_0$ of degree at most
-$d$ with $Q_0(0)=0$, by doubling the coefficients of its positive
-frequencies. Then
+We may assume the support is nonempty, since otherwise every
+coefficient vanishes. We seek a monic polynomial $Q$ of positive
+degree $d$ such that $|Q(e^{-it})|<1$ on $K_{\mathbf B}$. Choose
+$e^{it_0}$ in the gap. For large $d$, the trigonometric polynomial
+$1-W_d(t-t_0)$ has mean zero and is positive on $K_{\mathbf B}$ by
+the kernel estimate in the proof of \cref{lem_boundary_no_decay}.
+Doubling the coefficients of the positive frequencies expresses
+this trigonometric polynomial as $\Re Q_0(e^{it})$, where $Q_0$
+has degree at most $d$ and $Q_0(0)=0$. The polynomial
 \[
                      Q(z)=z^d(1-\varepsilon Q_0(1/z))
 \]
-works for small $\varepsilon>0$, since
-$|1-\varepsilon Q_0|^2=1-2\varepsilon\Re Q_0+\varepsilon^2|Q_0|^2$
-and $\Re Q_0$ has positive minimum on the support.
+has the required properties for small $\varepsilon>0$, since
+\[
+       |1-\varepsilon Q_0|^2=1-2\varepsilon\Re Q_0+\varepsilon^2|Q_0|^2
+\]
+and $\Re Q_0$ has a positive minimum on the support.
 
-Write $q=e^{-it}$. Each entry $B_{i+j}$ pairs $\mu_{\mathbf B}$
-with $q^i q^j$. In column $j=kd+r$ with $0\le r<d$, replace
-$q^j$ by $q^rQ(q)^k$. This triangular change preserves the
+Write $q=e^{-it}$. Each entry $B_{i+j}$ is the pairing of
+$\mu_{\mathbf B}$ with $q^i q^j$. In column $j=kd+r$ with $0\le r<d$,
+replace $q^j$ by $q^rQ(q)^k$. This triangular change preserves the
 determinant because the new polynomial is monic of degree $j$.
 Insert a smooth cutoff equal to one near $K_{\mathbf B}$ and
 supported where $|Q(q)|\le\varrho$ for some $0<\varrho<1$.
-The entries are now bounded by $c'(1+n)^{M_0}\varrho^k$ by
-\eqref{natural_boundaries_order}. Each derivative costs at most
-a factor of order $n$ and removes at most one factor $Q(q)$.
-Consequently
+The entries in this column are bounded by $c'(1+n)^{M_0}\varrho^k$
+by \eqref{natural_boundaries_order}. Each differentiation introduces
+at most a factor of order $n$ and removes at most one factor $Q(q)$.
+Expanding the determinant gives
 \[
  \left|\det(B_{i+j})_{0\le i,j<n}\right|
       \le n!\big(c'(1+n)^{M_0}\big)^n
                         \varrho^{\sum_{j<n}\lfloor j/d\rfloor}.
 \]
-The sum in the exponent is $n^2/(2d)+O(n)$.
+The sum in the exponent is $n^2/(2d)+O(n)$, whereas the logarithm
+of the prefactor grows subquadratically.
 \end{proof}
 
 \begin{lemma}[Periodicity from integer-power ratios]
@@ -517,18 +559,23 @@ Then $\mathbf B$ is periodic and $\log_{k_0}\alpha$ is rational.
 \end{lemma}
 
 \begin{proof}
-We first force all sufficiently large Hankel determinants to
-vanish. This gives a linear recurrence, from which we recover
-a periodic sequence of ratios.
+Once the Hankel determinants vanish at all sufficiently large
+sizes, the coefficients satisfy a linear recurrence. We use this
+recurrence to prove eventual periodicity of the ratios.
 
 \emph{A common divisor.}
-Normalize $B_0=1$. For $j\ge0$ write
-$B_j=k_0^{L_j}\alpha^{-j}$ with $L_j=\sum_{i=0}^{j-1}m_i$.
-Since the ratios are at least
-$1/\alpha$, \cref{lem_boundary_no_decay} rules out exponential
-decay. Polynomial growth bounds the other direction. Thus
-$L_j-j\log_{k_0}\alpha=\log_{k_0}B_j=o(j)$ as $j\to+\infty$.
-Separating off finitely many initial indices gives
+Normalize $B_0=1$. For $j\ge0$, write $B_j=k_0^{L_j}\alpha^{-j}$
+with
+\[
+                         L_j=\sum_{i=0}^{j-1}m_i.
+\]
+Since the ratios are at least $1/\alpha$, \cref{lem_boundary_no_decay}
+rules out exponential decay. Polynomial growth gives the upper
+bound. Together they yield
+\[
+          L_j-j\log_{k_0}\alpha=\log_{k_0}B_j=o(j)
+\]
+as $j\to+\infty$. Separating off finitely many initial indices gives
 \[
             M(n)=\max_{0\le j<2n}|L_j-j\log_{k_0}\alpha|=o(n).
 \]
@@ -537,79 +584,102 @@ Multiplying rows and columns by powers of $\alpha$ gives
  \alpha^{n(n-1)}\det(B_{i+j})_{0\le i,j<n}
                    =\det(k_0^{L_{i+j}})_{0\le i,j<n}\in\Z.
 \]
-Each term on the right is up to sign a power of $k_0$ of exponent
-at least $n(n-1)\log_{k_0}\alpha-nM(n)$, since along any
-permutation the indices sum to $n(n-1)$. The smallest power among
-the terms divides all of them. If the Hankel determinant is
-nonzero, it therefore has modulus at least $k_0^{-nM(n)}$.
+Up to sign, each term in the determinant on the right is a power
+of $k_0$ with exponent at least
+\[
+                 n(n-1)\log_{k_0}\alpha-nM(n),
+\]
+since the indices along any permutation sum to $n(n-1)$. The
+smallest power divides every term and hence the determinant.
+Dividing out the row and column factors shows that the original
+Hankel determinant, if nonzero, has modulus at least $k_0^{-nM(n)}$.
 This contradicts \cref{lem_boundary_hankel} for large $n$.
 
 \emph{A linear recurrence.}
-Let $d$ be the last size with a nonzero determinant, which exists
-since $B_0=1$. Define the linear functional $\ell(z^j)=B_j$ on
-polynomials. Invertibility at size $d$ gives a monic polynomial
-$Q$ of degree $d$ with $\ell(z^iQ)=0$ for $0\le i<d$.
-If $s\ge d$ is the first index where this fails, use the basis
+Let $d$ be the largest size with a nonzero determinant. Such a
+size exists since $B_0=1$. Define a linear functional on polynomials
+by $\ell(z^j)=B_j$. Invertibility at size $d$ gives a monic
+polynomial $Q$ of degree $d$ with $\ell(z^iQ)=0$ for $0\le i<d$.
+If $s\ge d$ is the first index where this pairing is nonzero, use
+the basis
 \[
             1,z,\ldots,z^{d-1},Q,zQ,\ldots,z^{s-d}Q
 \]
 for the bilinear form $(f,g)\mapsto\ell(fg)$ on polynomials of
-degree at most $s$. The determinant is still the Hankel determinant
-of size $s+1$ by triangularity. The two groups are orthogonal
+degree at most $s$. The change of basis is triangular with diagonal
+entries one, so the determinant is still the Hankel determinant
+of size $s+1$. The two groups of basis elements are orthogonal
 since each cross term has index at most $s-1$. The first block
-is invertible by definition of $d$. The second has entries
+is invertible by the definition of $d$. The second has entries
 $\ell(z^{i+j}Q^2)$, zero for $i+j<s-d$ and equal to
-$\ell(z^sQ)\ne0$ for $i+j=s-d$. This block too is invertible,
-contradicting the choice of $d$.
+$\ell(z^sQ)\ne0$ for $i+j=s-d$. Its antidiagonal is nonzero and
+all entries above it vanish. Hence the second block is invertible
+as well, contradicting the choice of $d$.
 
 We have proved $\ell(z^iQ)=0$ for all $i\ge0$. Expanding $Q$
 gives a linear recurrence of order $d$ with constant coefficients
 for $(B_j)_{j\ge0}$.
 
 \emph{The ratios.}
-The sequence $u_j=\alpha^jB_j=k_0^{L_j}$ also satisfies a
-recurrence of order $d$ with constant coefficients. Write it as
-$u_{j+d}=\sum_{i<d}c_i u_{j+i}$ for $j\ge0$. Because $u_j$ is
-nondecreasing, $u_{j+d}/u_{j+d-1}\le\sum_{i<d}|c_i|$. All but the
-first $d-1$ ratios therefore lie in a fixed finite set of powers of
-$k_0$. Dividing the recurrence by $u_{j+d-1}$ shows that the preceding
-$d-1$ ratios determine the next one. For $d=1$ the ratio is constant.
-For $d>1$ some list of $d-1$ consecutive ratios must recur, with
-the same successors each time. Thus $(m_j)_{j\ge0}$ is eventually
-periodic.
+The sequence $u_j=\alpha^jB_j=k_0^{L_j}$ also satisfies a recurrence
+of order $d$ with constant coefficients. Write the recurrence as
+\[
+                    u_{j+d}=\sum_{i<d}c_i u_{j+i}
+\]
+for $j\ge0$. Since $u_j$ is nondecreasing,
+\[
+                    u_{j+d}/u_{j+d-1}\le\sum_{i<d}|c_i|.
+\]
+All but the first $d-1$ ratios therefore lie in a fixed finite set
+of powers of $k_0$. Dividing the recurrence by $u_{j+d-1}$ shows
+that the preceding $d-1$ ratios determine the next one. For $d=1$,
+the ratio is constant. For $d>1$, some block of $d-1$ consecutive
+ratios must recur, and each occurrence has the same successors.
+Thus $(m_j)_{j\ge0}$ is eventually periodic.
 
-If a period of length $q$ has sum $h$, then
-$B_{j+q}/B_j=k_0^h/\alpha^q$ on the tail. By
-\cref{lem_boundary_no_decay} this constant is one, so
-$\log_{k_0}\alpha=h/q$. Subtract from $\mathbf B$ the periodic
-extension of its tail. A $q$-periodic sequence has Fourier
-support in $\Omega_q$, since multiplication of its distribution
-by $e^{-iqt}-1$ gives zero. The difference still has a gap
-after deleting these finitely many points from the original arc.
-It vanishes on a half-line, so \cref{lem_boundary_half_line}
-shows it is zero everywhere.
+If the exponents in a period of length $q$ sum to $h$, then
+\[
+                        B_{j+q}/B_j=k_0^h/\alpha^q
+\]
+on the tail. By \cref{lem_boundary_no_decay}, this constant is one,
+so $\log_{k_0}\alpha=h/q$. Subtract from $\mathbf B$ the periodic
+extension of its tail. A $q$-periodic sequence has Fourier support
+in $\Omega_q$, since multiplying its distribution by $e^{-iqt}-1$
+gives zero. Removing these finitely many points from the original
+gap leaves an open subarc that is a gap for the difference.
+The difference vanishes on a half-line, so
+\cref{lem_boundary_half_line} shows that it vanishes everywhere.
 \end{proof}
 
-For example, set $B_j=3^{\lfloor j\lambda\rfloor}2^{-j}$ for
-$j\in\Z$, where $\lambda=\log_3 2$. These numbers lie in $(1/3,1]$.
+For example, let
+\[
+                     B_j=3^{\lfloor j\lambda\rfloor}2^{-j}
+\]
+for $j\in\Z$, where $\lambda=\log_3 2$. These numbers lie in $(1/3,1]$.
 Since $0<\lambda<1$, the successive ratios are $1/2$ or $3/2$.
 A gap would force $\log_3 2$ to be rational, contrary to unique
 factorization. The unit circle is also a natural boundary for
-$\sum_{j\ge0}B_jz^j$. Apply \cref{lem_boundary_transfer} with
-$k_0=3$, $\alpha=2$ and $\tau=1$. No
-nonempty product of successive ratios equals one, and the frequency
-of $3/2$ among the first $n$ ratios is $\lfloor n\lambda\rfloor/n$.
-Its irrational limit rules out eventual periodicity. This example
+\[
+                         \sum_{j\ge0}B_jz^j.
+\]
+Indeed, \cref{lem_boundary_transfer} applies with $k_0=3$,
+$\alpha=2$ and $\tau=1$, since no nonempty product of successive
+ratios equals one. The frequency of $3/2$ among the first $n$
+ratios is $\lfloor n\lambda\rfloor/n$. The irrational limit of
+these frequencies rules out eventual periodicity. This example
 uses the two shortcut slopes without assuming that any integer
 orbit follows the prescribed branches.
 
 \subsection{A period fixed before taking limits}
 
-The distribution associated to $(B_{j+P}-B_j)_{j\in\Z}$ is
-$(e^{-iPt}-1)\mu_{\mathbf B}$. If this product vanishes on an arc
-$I$, then $\mu_{\mathbf B}$ vanishes on $I\setminus\Omega_P$ but
-could still have support at points of $I\cap\Omega_P$. We need one
-spacing that works with these exceptions.
+The distribution associated with $(B_{j+P}-B_j)_{j\in\Z}$ is
+\[
+                    (e^{-iPt}-1)\mu_{\mathbf B}.
+\]
+If this product vanishes on an arc $I$, then $\mu_{\mathbf B}$
+vanishes on $I\setminus\Omega_P$ but may still have support at
+points of $I\cap\Omega_P$. We need a single spacing that gives
+periodicity for every sequence allowed by these exceptions.
 
 \begin{lemma}[A uniform period]\label{lem_boundary_uniform_period}
 Fix $k_0,\alpha$ as in \cref{lem_boundary_period} and a nonempty
@@ -620,163 +690,182 @@ and $K_{\mathbf B}\cap I\subseteq\Omega_P$ is $P$-periodic.
 \end{lemma}
 
 \begin{proof}
-The preceding lemma gives periodicity for each eligible sequence.
-We bound the orders of the roots of unity that can occur in its
-Fourier support outside $\Omega_P$.
+The preceding lemma gives a period for each sequence separately.
+To obtain a common period, we bound the orders of the roots of
+unity that can occur in the Fourier support outside $\Omega_P$.
 
 \emph{Conjugates in the support.}
 For any $P$ and any sequence meeting the hypotheses, an open
 subarc of $I$ avoiding $\Omega_P$ is a gap. Hence
 \cref{lem_boundary_period} applies. If $\log_{k_0}\alpha$ is
-irrational, any $P$ works. Otherwise $\alpha$ is algebraic, and
-on normalizing $B_0=1$ all entries lie in the fixed number field
-$F=\Q(\alpha)$. For a sequence of period $q$, finite Fourier
-inversion gives
+irrational, there are no such sequences and any $P$ works.
+Otherwise $\alpha$ is algebraic. After normalization to $B_0=1$,
+all entries lie in the fixed number field $F=\Q(\alpha)$.
+For a sequence of period $q$, finite Fourier inversion gives
 \[
   K_{\mathbf B}=\left\{\zeta\in\Omega_q:
                    \sum_{j=0}^{q-1}B_j\zeta^j\ne0\right\}.
 \]
-In particular all conjugates over $F$ of a point of
-$K_{\mathbf B}$ also belong to $K_{\mathbf B}$.
+Since the coefficients lie in the field, all conjugates over $F$
+of a point of $K_{\mathbf B}$ also belong to $K_{\mathbf B}$.
 
 \emph{Conjugates in the arc.}
-For all sufficiently large $R$, each primitive $R$th root of
-unity has a conjugate over $F$ in $I$. To see this, put
-$\zeta_m=e^{2\pi i/m}$. The intersection of $F$ with the union
-of the cyclotomic fields lies in $\Q(\zeta_{M_1})$ for some
-fixed $M_1$, by taking a finite rational basis of the intersection.
-Put $g=\gcd(M_1,R)$. For $\gcd(u,R)=1$, the conjugates over $F$
-of $\zeta_R^u$ include all
+For all sufficiently large $R$, each primitive $R$th root of unity
+has a conjugate over $F$ in $I$. Write $\zeta_m=e^{2\pi i/m}$.
+The intersection of $F$ with the union of the cyclotomic fields
+lies in $\Q(\zeta_{M_1})$ for some fixed $M_1$. Indeed, a finite
+rational basis of the intersection lies in a single cyclotomic
+field by taking a common multiple of the orders. Set
+$g=\gcd(M_1,R)$. For $\gcd(u,R)=1$, the conjugates over $F$ of
+$\zeta_R^u$ include all
 \[
        \zeta_R^v,\qquad \gcd(v,R)=1,\qquad v\equiv u\pmod g .
 \]
-Indeed there exists a unit modulo $\operatorname{lcm}(M_1,R)$
-congruent to $vu^{-1}$ modulo $R$ and to one modulo $M_1$.
-The associated automorphism of the cyclotomic field $E$ of
-that order fixes $F\cap E$. It extends to $FE$ fixing $F$,
-since the restriction of $\operatorname{Gal}(FE/F)$ to $E$
-has fixed field $F\cap E$.
+The congruence on the exponents ensures that there is a unit
+modulo $\operatorname{lcm}(M_1,R)$ congruent to $vu^{-1}$ modulo
+$R$ and to one modulo $M_1$. The corresponding automorphism of the
+cyclotomic field $E$ of that order fixes $F\cap E$. This
+automorphism extends to $FE$ fixing $F$, since the restriction
+of $\operatorname{Gal}(FE/F)$ to $E$ has fixed field $F\cap E$.
 
-Take an interval of exponents of length $\delta R$ mapping
-into $I$, for a fixed $\delta>0$. Inclusion--exclusion over
-the primes dividing $R$ but not $g$ counts the allowed $v$
-in this interval as
+Choose an interval of exponents of length $\delta R$ mapping into
+$I$, for a fixed $\delta>0$. By inclusion--exclusion over the
+primes dividing $R$ but not $g$, the number of allowed $v$ in this
+interval is
 \[
      \frac{\delta R}{g}
         \prod_{\substack{p\mid R\\p\nmid g}}(1-1/p)
                             +O(2^{\omega_{\mathrm{pr}}(R)}),
 \]
 where $\omega_{\mathrm{pr}}(R)$ counts distinct prime factors.
-The main term is at least $\delta\phi_{\mathrm E}(R)/M_1$ with
-$\phi_{\mathrm E}$ Euler's totient. The ratio
-$\phi_{\mathrm E}(R)/2^{\omega_{\mathrm{pr}}(R)}$ tends to infinity.
-Indeed its factor for $p^e$ is $p^{e-1}(p-1)/2$, at least one
-except possibly at two and unbounded as $p^e\to\infty$. The
-largest prime power dividing $R$ tends to infinity with $R$.
-Thus the count is positive for all sufficiently large $R$.
+The main term is at least $\delta\phi_{\mathrm E}(R)/M_1$, where
+$\phi_{\mathrm E}$ is Euler's totient. The ratio
+\[
+                \phi_{\mathrm E}(R)/2^{\omega_{\mathrm{pr}}(R)}
+\]
+tends to infinity. The factor for $p^e$ is $p^{e-1}(p-1)/2$,
+which is at least one except possibly for the prime two and grows
+without bound as $p^e\to\infty$. The largest prime power dividing
+$R$ tends to infinity with $R$. Thus the count is positive for all
+sufficiently large $R$.
 
 \emph{Choice of spacing.}
-Take $P$ to be the least common multiple of all positive orders
-up to this threshold. A point of $K_{\mathbf B}$ of order not
-dividing $P$ would have a conjugate in $I$ of that same order,
-contrary to the hypothesis. Hence $K_{\mathbf B}\subseteq\Omega_P$,
-giving $P$-periodicity by finite Fourier inversion.
+Take $P$ to be the least common multiple of all positive orders up
+to this threshold. A point of $K_{\mathbf B}$ of order not dividing
+$P$ would have a conjugate in $I$ of the same order. That conjugate
+would be in the support, contrary to the hypothesis on the arc.
+Hence $K_{\mathbf B}\subseteq\Omega_P$, and finite Fourier inversion
+gives $P$-periodicity.
 \end{proof}
 
 \subsection{Differences at the chosen spacing}
 
 \begin{proof}[Proof of \cref{lem_boundary_transfer}]
 A single periodic limit of translates need not make the original
-sequence eventually periodic. We choose the spacing of a difference
-so that any surviving difference contradicts the prescribed period
-of the limit.
+sequence eventually periodic. We choose the spacing before taking
+limits so that a nonzero normalized difference would contradict
+the prescribed period of the limit.
 
 \emph{Choosing the spacing.}
-Let $I$ be an arc of continuation. Take $P$ from
-\cref{lem_boundary_uniform_period} for $I$ if $\tau=1$ and for
-the reflected arc $\{\bar z:z\in I\}$ if $\tau=-1$. Put
+Let $I$ be an arc of continuation. Choose $P$ by
+\cref{lem_boundary_uniform_period}, using $I$ for $\tau=1$ and
+the reflected arc $\{\bar z:z\in I\}$ for $\tau=-1$. Define
 \[
              d_n=A_{n+P}-A_n,\qquad
              u_n=\prod_{i=0}^{P-1}r_{n+i}.
 \]
-Writing $G(z)=\sum_{n\ge0}A_nz^n$, we have
+With
+\[
+                       G(z)=\sum_{n\ge0}A_nz^n,
+\]
+the difference series satisfies
 \[
  \sum_{n\ge0}d_nz^n
        =z^{-P}\left(G(z)-\sum_{j<P} A_jz^j\right)-G(z).
 \]
 Thus the difference series has radius at least one and continues
-through $I$. We show that radius greater than one gives eventual
-$P$-periodicity of $(m_n)$ and that radius one leads to a
-contradiction. By \eqref{natural_boundaries_approximate} the ratio
-$A_{n+1}/A_n$ is bounded below by a positive constant for
+through $I$. A radius greater than one will give eventual
+$P$-periodicity of $(m_n)$, while radius one will lead to a
+contradiction. Both cases use \eqref{natural_boundaries_approximate}.
+The ratio $A_{n+1}/A_n$ is bounded below by a positive constant for
 $\tau=1$ and bounded above for $\tau=-1$.
 
 \emph{Radius greater than one.}
 If the difference series has radius greater than one, then
-$|d_n|=O(\varrho^n)$ for some $0<\varrho<1$. Summing along each residue
-class modulo $P$ gives a limit for $A_n$ there with error
-$O(\varrho^n)$.
-The limits cannot all vanish since $\limsup A_n^{1/n}=1$.
-A zero limit would force the preceding limit to vanish when
-$\tau=1$, or the next limit when $\tau=-1$. Propagation around the $P$
-classes would make all the limits zero. Hence all are positive.
-In each residue class $A_{n+1}/A_n$ tends to a finite
-positive limit and so does $r_n$. Its possible values form a
-geometric sequence with no accumulation point in $(0,\infty)$.
-Hence $m_n$ is eventually constant in each residue class.
+$|d_n|=O(\varrho^n)$ for some $0<\varrho<1$. Summing the differences
+along each residue class modulo $P$ shows that $A_n$ converges in
+that class with error $O(\varrho^n)$. The limits cannot all vanish
+since $\limsup A_n^{1/n}=1$. By the ratio bound, a zero limit would
+force the preceding limit to vanish for $\tau=1$, or the next limit
+for $\tau=-1$. Repeating the argument around the $P$ classes would
+make all the limits zero. Hence all are positive. In each residue
+class, $A_{n+1}/A_n$ tends to a finite positive limit, and so does
+$r_n$. The possible values of this last ratio form a geometric
+sequence with no accumulation point in $(0,\infty)$. Thus $m_n$
+is eventually constant in each residue class.
 
 \emph{Radius one.}
-Now take the difference series to have radius one. Choose indices
-$n$ and a limit $\mathbf E$ for $d_n$ by \cref{lem_boundary_selection}. For
-all large selected $n$ we have $u_n\ne1$ by
-\eqref{natural_boundaries_equality} and $|d_n|^{1/n}\to1$.
-The numbers $u=(k_0^h/\alpha^P)^\tau$, $h\in\Z_{\ge0}$, other
-than one satisfy $|u-1|\ge c(1+u)$ for a fixed $c>0$, since
-the quotient $|u-1|/(1+u)$ tends to one as $u$ tends to zero
-or infinity. Write
-$A_{n+P}/A_n=u_n(1+\delta_n)$ with $\delta_n\to0$, using
-\eqref{natural_boundaries_approximate} over the fixed block.
-For large selected $n$ we have
+Suppose now that the difference series has radius one. Choose
+indices $n$ and a limit $\mathbf E$ of normalized translates of
+$d_n$ by \cref{lem_boundary_selection}. For all sufficiently large
+selected $n$, we have $u_n\ne1$. Otherwise
+\eqref{natural_boundaries_equality} would give exponential decay
+along a subsequence, contradicting $|d_n|^{1/n}\to1$.
+The possible products $u=(k_0^h/\alpha^P)^\tau$, $h\in\Z_{\ge0}$,
+form a geometric sequence. For all values other than one, we have
+\[
+                       |u-1|\ge c(1+u)
+\]
+for a fixed $c>0$. Indeed, the quotient $|u-1|/(1+u)$ tends to one
+as $u$ tends to zero or infinity, leaving only finitely many other
+values to check. Write
+\[
+                    A_{n+P}/A_n=u_n(1+\delta_n)
+\]
+with $\delta_n\to0$, using \eqref{natural_boundaries_approximate}
+over the fixed block. For large selected $n$, we have
 \[
          \frac{|d_n|}{A_n}
               \ge |u_n-1|-u_n|\delta_n|
               \ge \tfrac c2(1+u_n).
 \]
 Thus $A_n+A_{n+P}=O(|d_n|)$ even if the products are unbounded.
-The one-sided bound on successive ratios controls all intermediate
-terms by the same estimate, starting at the right endpoint for
-$\tau=1$ and at the left for $\tau=-1$.
+The one-sided ratio bound gives the same estimate for every
+intermediate term. It propagates backward from the right endpoint
+for $\tau=1$ and forward from the left endpoint for $\tau=-1$.
 
 \emph{A limit of the original terms.}
-For fixed $l\in\Z$ we can now bound $A_{n+l}/|d_n|$ by starting
-in $[n,n+P)$ and telescoping in steps of $P$. Each difference
-divided by $|d_n|$ tends to an entry of $\mathbf E$ of modulus
-at most one. Extracting a common subsequence gives
+For fixed $l\in\Z$, we bound $A_{n+l}/|d_n|$ by starting at the
+index in $[n,n+P)$ in the same residue class and telescoping in
+steps of $P$. Each difference divided by $|d_n|$ tends to an entry
+of $\mathbf E$ of modulus at most one. A diagonal subsequence gives
 \[
        B_l=\lim\frac{A_{n+l}}{|d_n|},\qquad
        0\le B_l\le c'(1+|l|),\qquad E_l=B_{l+P}-B_l .
 \]
-In particular $|B_P-B_0|=1$. Since
-$\mu_{\mathbf E}=(e^{-iPt}-1)\mu_{\mathbf B}$ vanishes on $I$,
-we have $K_{\mathbf B}\cap I\subseteq\Omega_P$. A zero of
-$\mathbf B$ would propagate to a half-line by the one-sided
-ratio bound. A subarc of $I$ avoiding $\Omega_P$ is a gap,
-so \cref{lem_boundary_half_line} would give $\mathbf B=0$.
-Thus every $B_l$ is positive.
+In particular, $|B_P-B_0|=1$. Since
+\[
+              \mu_{\mathbf E}=(e^{-iPt}-1)\mu_{\mathbf B}
+\]
+vanishes on $I$, we have $K_{\mathbf B}\cap I\subseteq\Omega_P$.
+If one entry of $\mathbf B$ were zero, the one-sided ratio bound
+would force a whole half-line of zeros. A subarc of $I$ avoiding
+$\Omega_P$ is a gap, so \cref{lem_boundary_half_line} would give
+$\mathbf B=0$, contradicting the nonzero difference. Thus every
+$B_l$ is positive.
 
 \emph{Recovering the ratios.}
 At each fixed shift, the ratio in
-\eqref{natural_boundaries_approximate} now tends to a finite
-positive value in the same geometric sequence. For $\tau=1$
-this gives \eqref{natural_boundaries_ratios} for $(B_l)$.
-For $\tau=-1$, the reversed sequence has ratios
-$B_{-l-1}/B_{-l}$, the reciprocals of the limiting forward ratios
-at $-l-1$. These satisfy \eqref{natural_boundaries_ratios}, and
-the support of the reversed sequence is the reflection of
-$K_{\mathbf B}$.
-\Cref{lem_boundary_uniform_period} gives $B_P=B_0$ in either
-case, a contradiction. Thus the difference series has radius
-greater than one and $(m_n)$ is eventually $P$-periodic.
+\eqref{natural_boundaries_approximate} tends to a finite positive
+value in the same geometric sequence. For $\tau=1$, this gives
+\eqref{natural_boundaries_ratios} for $(B_l)$. For $\tau=-1$, the
+reversed sequence has ratios $B_{-l-1}/B_{-l}$, the reciprocals
+of the limiting forward ratios at $-l-1$. These reciprocals satisfy
+\eqref{natural_boundaries_ratios}, and the support of the reversed
+sequence is the reflection of $K_{\mathbf B}$.
+\Cref{lem_boundary_uniform_period} gives $B_P=B_0$ in either case,
+contradicting the nonzero difference. Thus the difference series
+has radius greater than one and $(m_n)$ is eventually $P$-periodic.
 \end{proof}
 
 \begin{remark}[Prior work]\label{rem_boundary_prior_work}
@@ -787,16 +876,17 @@ on a divergent forward trajectory for the shortcut $3x+b$ maps
 with $b\equiv\pm1\pmod6$. Their boundary theorems concern inverse
 orbits.
 
-For the full maps $T^{(\epsilon)}_{a,b}$ the rationality question
+For the full maps $T^{(\epsilon)}_{a,b}$, the rationality question
 alone has an elementary answer. A rational series gives a nonzero
 linear relation among a fixed number of consecutive values on a
-tail. These integer rows have the same rank over $\Q$ and $\C$,
-so the relation can be taken integral and primitive. Reducing
-modulo two, the parity at the last odd coefficient is determined
-by earlier bits. A fixed finite list of bits thus determines its
-successor, giving eventually periodic parities. One can also use
-Fatou's denominator argument \cite[pp.~369--370]{fatou1906}.
-Given there for radius one, it yields an integral polynomial
+tail. The integer rows formed by these values have the same rank
+over $\Q$ and $\C$, so the relation can be taken integral and
+primitive. Modulo two, the relation determines the parity at its
+last odd coefficient from the preceding bits.
+A fixed number of consecutive bits thus determines the next bit,
+so the parities are eventually periodic. One can also use Fatou's
+denominator argument \cite[pp.~369--370]{fatou1906}. The argument
+is stated for radius one, but it yields an integral polynomial
 denominator with constant term one at any radius.
 
 Periodic parities on a tail of a full map force repetition by
@@ -814,10 +904,10 @@ for odd sites sampled at any fixed stride of odd returns.
 \Cref{cor_boundary_recurrence} concerns the shortcut clock.
 The online preprint of u/cassian\_mahler
 \cite[Theorems~1 and~3]{rstation369} treats meromorphic continuation
-to a larger disk for all three clocks. On orbits that never repeat
-it gives a natural boundary at radius one and bounds on the singular
-set at smaller radii for the shortcut and unshortened series.
-\Cref{thm_natural_boundary} excludes continuation through even
-one open arc at the actual radius for each of the three series
-on a nonrepeating orbit.
+to a larger disk for all three clocks. On nonrepeating orbits, the
+preprint gives a natural boundary at radius one and bounds on the
+singular set at smaller radii for the shortcut and unshortened
+series. \Cref{thm_natural_boundary} excludes continuation through
+any open arc of the circle of convergence for each of the three
+series on a nonrepeating orbit.
 \end{remark}

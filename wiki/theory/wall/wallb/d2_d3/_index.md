@@ -10,12 +10,19 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:20:00Z
-updated: 2026-12-09T05:59:14Z
+updated: 2026-12-23T01:03:31Z
 ---
 
 # theory/wall/wallb/d2_d3
 
 [[theory/wall/wallb/_index|..]]
+
+[[theory/wall/wallb/d2_d3/L14374_delayed_rank_descent/_index|L14374_delayed_rank_descent/]]: Every rank that eventually respects large size ratios within each
+residue and valuation class has many starts with no lower rank
+through a deadline beyond the binary length. The counting exponent
+is sharp as a guarantee over all such ranks.
+This rules out the one-hop score of L247 without deciding its
+chain supply hypothesis.
 
 [[theory/wall/wallb/d2_d3/L195_instrument_crosscheck/_index|L195_instrument_crosscheck/]]: L195 (door-2 instrument): fresh exact evaluator (exact window increments,
 s1/s2/s2a schedules, symbolic a + b log2(3) arithmetic) matches the

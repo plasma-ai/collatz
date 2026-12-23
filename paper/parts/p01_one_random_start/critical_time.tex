@@ -1,14 +1,15 @@
 \section{The law at the critical time}\label{sec:critical_time}
 
-Under fair parities each shortcut step adds $-1$ or $\theta-1$
-to the walk height, where $\theta=\log_2 3$. In $2m$ steps the
-mean loss is $2\gamma m=(2-\theta)m$ and the mean odd count is $m$.
-For each positive integer $x\le2^{2\gamma m}=(4/3)^m$, read the
-binary length of $2^nT^nx$ when $J_n(x)=m$. The length is the same
-at every such $n$. After subtracting $2m+1$, we see fluctuations
-of order $\sqrt m$ from complete laps of a cycle. At integer
-precision we can also detect the contribution from escaping
-orbits, if there are any.
+With fair parities, each shortcut step changes the height of the walk
+by $-1$ or $\theta-1$, where $\theta=\log_2 3$. In $2m$ steps the mean
+loss in height is $2\gamma m=(2-\theta)m$ and the mean number of odd
+departures is $m$.
+For each positive integer $x\le2^{2\gamma m}=(4/3)^m$, we consider the
+binary length of $2^nT^nx$ at any time when $J_n(x)=m$. This length is
+independent of the choice of $n$. After we subtract $2m+1$, complete
+laps of a cycle account for fluctuations of order $\sqrt m$. At integer
+precision the length also detects the contribution of escaping orbits,
+if any.
 
 \subsection{The odd-return clock}
 
@@ -16,14 +17,20 @@ For example, the shortcut path from $7$ begins
 \[
  7,\ 11,\ 17,\ 26,\ 13,\ 20,\ 10,\ 5,\ 8,\ 4,\ 2,\ 1 .
 \]
-At times $3$ and $4$ it has made three odd departures. We read
-$2^3\cdot26=2^4\cdot13=208$ at both times. At time $4$ the next
-departure is odd, so the new value is $3\cdot208+2^4=640$.
-The exponent $4$ is the valuation of $208$ itself.
+At times $3$ and $4$ the path has made exactly three odd departures.
+The common value at these times is
+\[
+ 2^3\cdot26=2^4\cdot13=208.
+\]
+The odd departure at time $4$ changes this value to $3\cdot208+2^4=640$.
+The exponent $4$ is the valuation of $208$.
 
 \begin{definition}[The odd-return clock]\label{odd_return_clock}
-For a positive integer $x$ put $R(x)=3x+2^{\nu_2(x)}$. For integers
-$j\ge0$ write
+For a positive integer $x$, define
+\[
+ R(x)=3x+2^{\nu_2(x)}.
+\]
+For integers $j\ge0$, write
 \[
  \ell_j(x)=\nu_2(R^jx),\qquad
  u_j(x)=2^{-\ell_j(x)}R^jx,\qquad F_j(x)=4^{-j}R^jx,
@@ -32,10 +39,10 @@ and put
 \[
  L_j(x)=\lfloor\log_2 R^jx\rfloor-2j=\lfloor\log_2 F_j(x)\rfloor.
 \]
-Thus $L_j$ is the binary length of $R^jx$ less $2j+1$.
-Recall that $C(x)$ consists of all starts whose orbits meet that
-of $x$, possibly at different times. For each component $C$ define
-the scale
+Thus $L_j$ is the binary length of $R^jx$ minus $2j+1$.
+The component $C(x)$ consists of all starts whose orbits meet the orbit
+of $x$, possibly at different times. For each component $C$, define the
+scale
 \[
  a_C=
  \begin{cases}
@@ -47,10 +54,10 @@ Here $p_C=k_C/\ell_C$ is the fraction of odd sites on a cycle
 of shortcut length $\ell_C$ with $k_C$ odd sites.
 \end{definition}
 
-An even step leaves $2^nT^nx$ fixed. At an odd step its valuation
-is $n$ and its update is $R$. Thus $R^jx=2^nT^nx$ whenever
-$J_n(x)=j$. In particular $u_0$ is the odd part of $x$, and
-$R^{j+1}x=2^{\ell_j}(3u_j+1)$ gives
+An even step leaves $2^nT^nx$ unchanged. At an odd step this quantity
+has valuation $n$, so the step applies $R$ to it. Thus $R^jx=2^nT^nx$
+whenever $J_n(x)=j$. In particular, $u_0$ is the odd part of $x$.
+The identity $R^{j+1}x=2^{\ell_j}(3u_j+1)$ gives
 \[
  u_j=S^ju_0=T^{\ell_j}x,\qquad
  \ell_j=\nu_2(x)+H_j(u_0),\qquad J_{\ell_j}(x)=j .
@@ -67,23 +74,24 @@ above, factoring out the powers of two gives
    L_j&2&2&2&1&1&1
  \end{array}
 \]
-If $x$ first reaches $1$ at time $t=t_1(x)$, then
-$R^{J_t(x)}x=2^t$ and each further return multiplies this value
-by four. Thus the length stays at the excess of even over odd
-departures on the way to $1$,
+If $x$ first reaches $1$ at time $t=t_1(x)$, then $R^{J_t(x)}x=2^t$.
+Each subsequent return multiplies this value by four. The adjusted
+length therefore remains equal to the excess of even over odd
+departures up to the first visit to $1$,
 \[
  L_m(x)=t-2J_t(x)\qquad(m\ge J_t(x)).
 \]
 For $7$ this is $11-2\cdot5=1$.
 
-Write the correction through $j$ odd departures as
+The multiplicative correction through $j$ odd departures is given by
 \[
  Q_j(x)=\prod_{i=0}^{j-1}\left(1+\frac1{3u_i(x)}\right),
  \qquad \log_2 Q_j(x)=\mathcal E_{\ell_j(x)}(x).
 \]
-This uses the odd part of an even start in the product. Recall that
-$\Delta_i(x)=2J_i(x)-i$. By \cref{def_state_offset_correction}
-and $2^{\ell_j-2j}=2^{-\Delta_{\ell_j}(x)}$ we have
+For an even start, the first factor uses the odd part of the start.
+Recall that $\Delta_i(x)=2J_i(x)-i$. Combining
+\cref{def_state_offset_correction} with
+$2^{\ell_j-2j}=2^{-\Delta_{\ell_j}(x)}$ gives
 \begin{equation}\label{critical_time_products}
  \begin{aligned}
  \log_2 F_j(x)&=\log_2 x-2\gamma j+\log_2 Q_j(x),\\
@@ -94,7 +102,7 @@ The ratio $F_{j+1}/F_j=(3+1/u_j)/4$ lies in $(3/4,1]$.
 In particular $L_j$ is nonincreasing and $L_j\le\log_2x$.
 
 On a cycle, the mean number of $T$-steps between successive odd sites
-is $1/p_C$. The product over a lap gives
+is $1/p_C$. Taking logarithms of the product over one lap gives
 \[
  \frac1{p_C}
    =\theta+\frac1{k_C}\sum_{y}\log_2\left(1+\frac1{3y}\right),
@@ -113,23 +121,22 @@ since $(34/33)^9<4/3$.
 Sinai~\cite[arXiv version, Theorem~3.1]{sinai2003} and Kontorovich
 and Sinai~\cite[arXiv version, Theorem~3.2, one interval]{kontorovich2002}
 studied Gaussian fluctuations of the logarithmic displacement under
-odd returns. In that limit one first takes relative density among
-starts prime to six for a fixed number of returns. Here the sample
-size and the number of returns grow together.
+odd returns. They first take relative density among starts prime to
+six, holding the number of returns fixed. Here the sample size and the
+number of returns grow together.
 
 \begin{theorem}[The law at the critical time]\label{critical_time_law}
-For each integer $m\ge1$ choose $x$ uniformly from
+For each integer $m\ge1$, choose $x$ uniformly from
 $1,\ldots,N_m$, where $N_m=\lfloor(4/3)^m\rfloor$.
-Let $\mathcal C$ have law $(d_C)$, where $d_C$ is the natural
-density of $C$. Let $Z$ be an independent centered normal variable
-of variance $2$.
-With $y_+=\max(y,0)$, as $m\to\infty$,
+Let $\mathcal C$ have law $(d_C)$, where $d_C$ is the natural density
+of $C$. Let $Z$ be an independent centered normal variable of variance
+$2$. With $y_+=\max(y,0)$, we have as $m\to\infty$
 \begin{equation}\label{critical_time_joint}
  \bigl(C(x),L_m(x)/\sqrt m\bigr)
     \ \Longrightarrow\ \bigl(\mathcal C,a_{\mathcal C}Z_+\bigr),
 \end{equation}
 where the component space has the discrete topology.
-For absolute $b,b'>0$,
+There are absolute constants $b,b'>0$ such that
 \[
  \Pr\{L_m(x)\ge t\}\le b'\exp(-bt^2/m)
                        \qquad(m\ge1,\ t\ge0).
@@ -141,21 +148,20 @@ For each fixed $c>0$, uniformly for integers $1\le k\le c\log_2 m$,
 \end{equation}
 \end{theorem}
 
-On the component of $1$ the limiting scaled length is $Z_+$. On every
-cyclic component it vanishes with probability $1/2$, and on escape
-it vanishes with probability one. The atom at zero therefore has
-mass $(1+\delta_e)/2$, where $\delta_e$ is the density of escaping
-starts. The weak limit alone leaves open how often
-the integer length is negative, zero or positive near this atom.
-The distribution of the scales $a_{\mathcal C}$ also occurs in
-\cref{critical_law_and_spectrum}.
+On the component of $1$, the limiting scaled length is $Z_+$. It is
+zero with probability $1/2$ on each cyclic component and with probability
+one on escape. The atom at zero therefore has mass $(1+\delta_e)/2$,
+where $\delta_e$ is the density of escaping starts. The weak limit alone
+does not say how much of this mass comes from negative, zero or positive
+integer lengths. The law of the random scale $a_{\mathcal C}$ also
+appears in \cref{critical_law_and_spectrum}.
 
 The weak limit \eqref{critical_time_joint} also follows by a change
 of clock from Leen's law at the minimum
 \cite[Corollary~1.1 and Lemma~7.1]{leen2026brownian}, as explained
-in \cref{sec:related_work}. We use the coupling to keep the error
-in the logarithm small enough for integer thresholds. The tail and
-moment bounds will require a separate count.
+in \cref{sec:related_work}. The coupling keeps the error in the
+logarithm small enough to resolve integer thresholds. The tail and
+moment bounds require a separate count.
 
 \begin{lemma}[The correction along laps]\label{lap_correction}
 Let $\iota(x)$ be the first index $j$ for which $u_j(x)$ is periodic,
@@ -170,12 +176,13 @@ with main term zero on escape.
 \begin{proof}
 The initial nonperiodic segment and the final incomplete lap each
 contribute $O(1)$ by \cref{lemma_reciprocal_bound_distinct_sites}.
-For this bound one can include the even sites between distinct odd
-departures, since a repeated even site would repeat the following odd
-site. Each full lap contributes the stated mean times its number of
-odd steps. The mean times the number of odd steps in an incomplete
-lap is bounded by the correction on a full lap. This too is $O(1)$
-by the same bound, applied to one period with its endpoint omitted.
+We may include the even sites between distinct odd departures in
+this bound, since a repeated even site would force the next odd site
+to repeat. Each full lap contributes the mean correction per odd step
+times the number of odd steps in the lap. Applying the same mean to
+the odd steps in an incomplete lap gives at most the correction on a
+full lap. That correction is $O(1)$ by the same bound applied to one
+period with its endpoint omitted.
 \end{proof}
 
 \subsection{The length after a restart}
@@ -186,34 +193,37 @@ writing
  A_i=\sum_{j=1}^i\xi_j,\qquad B_i=2A_i-i,\qquad
  v_i=v-i+\theta A_i=v-\gamma i+\tfrac\theta2 B_i.
 \]
-Stop at $\tau=\min\{i:v_i\le r\}$ and write $x'$ for the final
-restart. Given all the bits, $x'$ has law $\Pr_{v_\tau}$ with
-$r-1<v_\tau\le r$. This conditional law holds before excluding
-any exceptional events. Write $P=x'/2^{v_\tau}$.
+We stop the walk at $\tau=\min\{i:v_i\le r\}$ and denote the final
+restart by $x'$. Given all the bits, $x'$ has law $\Pr_{v_\tau}$ with
+$r-1<v_\tau\le r$. This conditional law holds before we exclude any
+exceptional events. Write $P=x'/2^{v_\tau}$ for the restart fraction.
 
-At height $v=2\gamma m$ the exact identity
+At the starting height $v=2\gamma m$, the odd count at the crossing
+can fall short of the target or exceed it. The signed difference
+satisfies the identity
 \[
- 2\gamma(m-A_\tau)=v_\tau-B_\tau
+ 2\gamma(m-A_\tau)=v_\tau-B_\tau.
 \]
-measures how many odd departures are left at the crossing. To use it
-we must allow the delay before the two paths agree. We need two
-estimates. A bound on the absolute length will hold even for paths
-that enter their cycles late. Approximating the length by a multiple
-of the walk will require excluding those late entries.
+We must also account for the delay between the crossing and the
+meeting of the two paths. The bound on the absolute value of the
+length allows paths that enter their cycles late. The approximation
+in terms of the walk and the component scale excludes these late
+entries.
 
 \begin{lemma}[Restart at the critical time]\label{critical_restart}
-For large $m$ take $v=2\gamma m$, $r=m^{1/4}$ and $Y=-B_{2m}$.
-Put $s=(m-A_\tau)_+$ and $b=\lceil c_0r^{1/8}\rceil$ for the
-delay constant $c_0$ of \eqref{fair_walk_coupling_tail}.
+For large $m$, let $v=2\gamma m$, $r=m^{1/4}$ and $Y=-B_{2m}$.
+Set $s=(m-A_\tau)_+$ and $b=\lceil c_0r^{1/8}\rceil$, where $c_0$
+is the delay constant in \eqref{fair_walk_coupling_tail}.
 There are events $\mathcal N_m,\mathcal N'_m$ such that
 \[
  \Pr(\mathcal N_m)=O_A(m^{-A})\quad(A>0),\qquad
  \Pr(\mathcal N'_m\mid \xi_1,\xi_2,\ldots)=o(1),
 \]
-uniformly in the bits for the second estimate. Outside $\mathcal N_m$
-the two paths meet at times $\tau+b$ and $b$ with odd counts
-$A_\tau+J_b(x')$ and $J_b(x')$, respectively. All sites up to and
-including the meeting exceed $2^{r/2}$. In particular $C(x)=C(x')$.
+where the second estimate is uniform in the bits. Outside
+$\mathcal N_m$, the two paths meet at times $\tau+b$ and $b$ with
+odd counts $A_\tau+J_b(x')$ and $J_b(x')$, respectively. Every site
+on either path up to and including the meeting exceeds $2^{r/2}$.
+In particular, $C(x)=C(x')$.
 Uniformly outside $\mathcal N_m$,
 \begin{equation}\label{critical_time_restart}
  \begin{aligned}
@@ -236,32 +246,35 @@ We match the logarithms at the delayed meeting. The corrections
 are negligible before that meeting and identical afterwards.
 
 \paragraph{The crossing time and the odd count.}
-Require success in \cref{fair_walk_coupling} and impose the bounds
+We require the coupling in \cref{fair_walk_coupling} to succeed and
+impose the bounds
 \[
  \begin{aligned}
  v-\log_2x&\le r/8, & v_\tau-\log_2x'&\le r/8,\\
  |\tau-2m|&\le m^{2/3}, & |B_\tau-B_{2m}|&\le m^{5/12}.
  \end{aligned}
 \]
-Let $\mathcal N_m$ be the event that any requirement fails. The
-coupling failure costs $O_A(m^{-A})$ by taking exponent $4A$ at
-height $r$. Uniform sampling of $x$ and conditional uniform
-sampling of $x'$ give the first two bounds except on a set of
-probability $O(2^{-r/8})$.
-For the third, we have $v_i=\gamma(2m-i)+(\theta/2)B_i$. By reflection
-and the binomial tail bound
+Let $\mathcal N_m$ be the event that at least one requirement fails.
+The probability of coupling failure is $O_A(m^{-A})$ by taking the
+exponent $4A$ at height $r$. Since $x$ is uniform and $x'$ is
+conditionally uniform given the bits, the first two bounds hold
+except on a set of probability $O(2^{-r/8})$.
+To bound the crossing time, write
+\[
+ v_i=\gamma(2m-i)+(\theta/2)B_i.
+\]
+By reflection and the binomial tail bound
 (\cref{lem_reflection_zeros,lem_binomial_estimates}),
 $\max_{i\le3m}|B_i|\le m^{3/5}$ except with probability
 $O(\exp(-c_2m^{1/5}))$ for some $c_2>0$. At distance $m^{2/3}$
 from $2m$, the drift dominates both this fluctuation and $r$.
-Thus the crossing is in the stated interval for large $m$.
-Applying the same maximal bound to the increments in each direction
-from $2m$ over $\lceil m^{2/3}\rceil$ steps gives the last bound
-with failure probability
-$O(\exp(-c_3m^{1/6}))$ for some $c_3>0$. Thus the same $\mathcal N_m$
-works for every $A$. The identity
-$2\gamma(m-A_\tau)=v_\tau-B_\tau$ gives the signed estimate in
-\eqref{critical_time_restart}.
+Thus the crossing lies in the stated interval for large $m$.
+To bound the increment, we apply the same maximal inequality in each
+direction from $2m$ over $\lceil m^{2/3}\rceil$ steps. The last
+bound then fails with probability $O(\exp(-c_3m^{1/6}))$ for some
+$c_3>0$. Thus the same event $\mathcal N_m$ works for every $A$.
+The identity $2\gamma(m-A_\tau)=v_\tau-B_\tau$ gives the signed
+count estimate in \eqref{critical_time_restart}.
 
 \paragraph{Matching the logarithms.}
 Up to $\tau$,
@@ -271,29 +284,32 @@ correction give
  \log_2 T^ix
     \ge v_i-r/8-O\bigl((1+v_i)^{1/4}\bigr).
 \]
-Since $v_i>r-1$ through $\tau$, and a step loses at most one bit, all
-sites from $x$ through $\tau+b$ exceed $2^{r/2}$ for large $m$.
-The same holds from $x'$ through $b$. Put $j=J_b(x')$.
-By \eqref{fair_walk_coupling_tail} the positions agree at
+We have $v_i>r-1$ through time $\tau$, and each step loses at most
+one bit. Thus every site on the path from $x$ through time $\tau+b$
+exceeds $2^{r/2}$ for large $m$. The same lower bound holds on the
+path from $x'$ through time $b$. Let $j=J_b(x')$.
+By \eqref{fair_walk_coupling_tail}, the two paths agree at times
 $\tau+b$ and $b$, with odd counts $A_\tau+j$ and $j$. Taking
 logarithms of the common position and using
 $v_\tau=v-\tau+\theta A_\tau$ gives
 \begin{equation}\label{critical_time_match}
  \log_2x-v+\log_2 Q_{A_\tau+j}(x)=\log_2 P+\log_2 Q_j(x').
 \end{equation}
-Both log products are $O(m2^{-r/2})$. If $m\ge A_\tau+j$, add
-the same $m-A_\tau-j$ subsequent corrections to each side. The
-products then run through counts $m$ and $s=m-A_\tau$.
-If $m<A_\tau+j$, then $s\le j$ and each shortened log product is
-between zero and its value in \eqref{critical_time_match}.
-In either case \eqref{critical_time_products} gives the length
-estimate in \eqref{critical_time_restart}.
+The logarithms of both products are $O(m2^{-r/2})$. If $m\ge A_\tau+j$,
+the paths agree for the next $m-A_\tau-j$ odd departures, so we add
+the same corrections to both sides. The two products then extend to
+odd counts $m$ and $s=m-A_\tau$, respectively. If $m<A_\tau+j$, then
+$s\le j$ and the logarithm of each truncated product lies between zero
+and its value in \eqref{critical_time_match}. In either case,
+\eqref{critical_time_products} gives the logarithmic estimate in
+\eqref{critical_time_restart}.
 
 \paragraph{The two exceptional sets.}
-Off $\mathcal N_m$ we have $|2\gamma s-Y_+|\ll m^{5/12}$ and
-$-r/8\le\log_2 P\le0$. Since $0\le\log_2 Q_s(x')\le2\gamma s$
-and the floor costs at most one, this gives the first bound in
-\eqref{critical_time_envelopes}.
+Outside $\mathcal N_m$, taking positive parts gives
+$|2\gamma s-Y_+|\ll m^{5/12}$, and we have $-r/8\le\log_2 P\le0$.
+Together with $0\le\log_2 Q_s(x')\le2\gamma s$, these estimates give
+the first bound in \eqref{critical_time_envelopes}, since taking the
+floor changes the logarithm by at most one.
 
 Take $\mathcal N'_m$ to be the event that $C(x')$ is cyclic and
 $\iota(x')>5r$. By \cref{visit_deadlines}\textup{(b)}, its conditional
@@ -303,23 +319,28 @@ the first odd site at or after $n$ is periodic and has index
 $J_n(x')\le n$.
 
 Outside $\mathcal N'_m$, \cref{lap_correction} gives
-$\log_2 Q_s(x')=2\gamma a_{C(x')}s+O(1+r)$, including on escape.
-This proves the second bound in \eqref{critical_time_envelopes}.
+\[
+ \log_2 Q_s(x')=2\gamma a_{C(x')}s+O(1+r),
+\]
+including on escape. Combining this with the estimates outside the
+first exceptional set proves the second bound in
+\eqref{critical_time_envelopes}.
 \end{proof}
 
 \begin{proof}[Proof of the weak limit in \cref{critical_time_law}]
-Given the bits, the law of $C(x')$ is within $o(1)$ of $(d_C)$
-in total variation by \cref{landing_law}\textup{(e)}, uniformly for
-$r-1<v_\tau\le r$. Since $Y$ is a sum of $2m$ independent fair
-signs and is determined by the bits, the central limit theorem gives
+Given the bits, the law of $C(x')$ is within $o(1)$ of $(d_C)$ in
+total variation by \cref{landing_law}\textup{(e)}, uniformly for
+$r-1<v_\tau\le r$. The bits determine $Y$, a sum of $2m$ independent
+fair signs. Combining the uniform conditional estimate with the central
+limit theorem gives
 \[
  (C(x'),Y/\sqrt m)\ \Longrightarrow\ (\mathcal C,Z)
 \]
 with independent coordinates in the limit.
-By \cref{critical_restart} both exceptions have probability $o(1)$,
-and $D_m/\sqrt m\to0$. We obtain \eqref{critical_time_joint}
-jointly with $Y/\sqrt m\Rightarrow Z$. The deadline estimate for
-$\mathcal N'_m$ supplies no rate in this argument.
+By \cref{critical_restart}, both exceptional events have probability
+$o(1)$ and $D_m/\sqrt m\to0$. The length approximation therefore gives
+\eqref{critical_time_joint} jointly with $Y/\sqrt m\Rightarrow Z$.
+The deadline estimate for $\mathcal N'_m$ gives no rate here.
 \end{proof}
 
 \begin{corollary}[A change of starting height]
@@ -333,13 +354,15 @@ $(2\gamma m-v)/\sqrt m\to u\in\R$. Then
 \end{corollary}
 
 \begin{proof}
-Put $w_m=2\gamma m-v$. The shift $-w_m=O(\sqrt m)$ in the walk
-height is smaller than $m^{2/3}$, so the same crossing bounds and
-meeting argument apply. There are two changes in
-\eqref{critical_time_restart}. The exact count identity becomes
-$2\gamma(m-A_\tau)=w_m+v_\tau-B_\tau$. Also the left side of
-\eqref{critical_time_match}, with the product taken through $m$,
-is $\log_2 F_m(x)+w_m$. Hence
+Let $w_m=2\gamma m-v$. The shift $-w_m=O(\sqrt m)$ in the height of
+the walk is smaller in magnitude than $m^{2/3}$, so the same crossing
+bounds and meeting argument apply. In the derivation of
+\eqref{critical_time_restart}, the exact count identity becomes
+\[
+ 2\gamma(m-A_\tau)=w_m+v_\tau-B_\tau.
+\]
+The left side of \eqref{critical_time_match}, with the product taken
+through $m$ odd departures, is $\log_2 F_m(x)+w_m$. Hence
 \[
  L_m(x)+w_m=a_{C(x')}(Y+w_m)_++O(m^{5/12})
 \]
@@ -350,10 +373,11 @@ $\sqrt m$ gives the result.
 
 \subsection{Two readings on the same sample}
 
-Return to $v=2\gamma m$. Comparing $L_m$ and $L_{m+3}$ on the
-same starts $1,\ldots,N_m$ tells us whether the odd path has
-reached $1$ by index $m+2$. A sufficiently large first reading
-certifies entry into a cycle.
+At $v=2\gamma m$, we compare $L_m$ and $L_{m+3}$ on the common
+sample $1,\ldots,N_m$. For each start, the comparison determines
+whether the odd path has reached $1$ by index $m+2$. A sufficiently
+large first reading certifies that the path has already entered a
+cycle.
 
 \begin{lemma}[Equality of two lengths]\label{critical_time_plateau}
 For every positive integer $x$ and every integer $n\ge0$,
@@ -362,30 +386,37 @@ For every positive integer $x$ and every integer $n\ge0$,
  \quad\Longleftrightarrow\quad u_{n+2}(x)=1
  \quad\Longleftrightarrow\quad R^{n+2}x\text{ is a power of two}.
 \]
-For $m\ge1$ put $h_m=\lceil\log_2(m+1)/6\rceil$.
+For $m\ge1$, define the threshold
+\[
+ h_m=\lceil\log_2(m+1)/6\rceil.
+\]
 If $x\le N_m$ and $L_m(x)\ge h_m$, then $u_m(x)$ is periodic.
-On this event equality at $n=m$ identifies the cycle of $1$ and
-a strict drop identifies a different cycle.
+Under these conditions, equality at $n=m$ identifies the cycle of $1$,
+and a strict decrease identifies a different cycle.
 \end{lemma}
 
 \begin{proof}
-If $u_{n+2}=1$, then $F_{n+3}=F_{n+2}$ is a power of two with
-integer exponent, possibly negative. Also
-$F_{n+2}>(3/4)^2F_n>F_n/2$. Thus the floors agree.
-Otherwise $u_n,u_{n+1}\ge7$ and $u_{n+2}\ge5$. Indeed every odd
-successor is prime to three and the odd path from $3$ runs through
-$5$ to $1$. Hence
+If $u_{n+2}=1$, then $F_{n+3}=F_{n+2}$ is a power of two with a
+possibly negative integer exponent. Moreover,
+\[
+ F_{n+2}>(3/4)^2F_n>F_n/2.
+\]
+By monotonicity, both endpoint values lie in the same dyadic interval,
+so their logarithms have the same floor.
+Otherwise $u_n,u_{n+1}\ge7$ and $u_{n+2}\ge5$. Indeed, every odd
+successor is prime to three and the odd path from $3$ passes through
+$5$ on its way to $1$. Hence
 \[
  \frac{F_{n+3}}{F_n}\le
  \left(\frac{11}{14}\right)^2\frac45=\frac{121}{245}<\frac12 .
 \]
-This forces a drop. The power of two criterion follows from the
-definition of $u_{n+2}$.
+Thus the length decreases strictly. The last equivalence follows
+from the definition of $u_{n+2}$.
 
-If $u_m$ is nonperiodic, the first $m$ odd departures are distinct
-and greater than one. In increasing order the $j$th is at least
-$2j+1$ for $1\le j\le m$. By the midpoint inequality for $1/t$
-on each interval $[j,j+1]$,
+If $u_m$ is nonperiodic, the first $m$ odd departure sites are
+distinct and greater than one. The $j$th smallest of these sites is
+at least $2j+1$ for $1\le j\le m$. Applying the midpoint inequality
+to $1/t$ on each interval $[j,j+1]$ gives
 \[
  \ln Q_m(x)<\frac13\sum_{j=1}^m\frac1{2j+1}
           \le\frac16\ln(m+1).
@@ -401,16 +432,20 @@ $1$.
 
 \subsection{The distribution at integer precision}
 
-At a fixed integer threshold $q$ the event $L_m<q$ is exactly
-$F_m<2^q$. On escape the bounded logarithmic correction vanishes
-after division by $\sqrt m$, but it can still affect this event.
-We keep its law with the full weight of the escaping starts.
+For a fixed integer $q$, the event $L_m<q$ is equivalent to $F_m<2^q$.
+On escape, the bounded logarithmic correction vanishes after division
+by $\sqrt m$ but can still affect the threshold event. We therefore
+retain the full mass of the escaping starts in the law of the
+correction.
 
 \begin{lemma}[The correction on escape]\label{critical_time_escape}
-For each escaping start $x$ the limit
-$D_\infty(x)=\lim_{j\to\infty}Q_j(x)^{-1}$ exists in $[D_*,1]$ for an absolute $D_*>0$. There is a
-finite measure $\nu_e$ on this interval, of mass $\delta_e$, such
-that as $w\to\infty$,
+For each escaping start $x$, define
+\[
+ D_\infty(x)=\lim_{j\to\infty}Q_j(x)^{-1}.
+\]
+This limit exists and lies in $[D_*,1]$ for an absolute $D_*>0$.
+There is a finite measure $\nu_e$ on this interval with mass $\delta_e$
+such that as $w\to\infty$,
 \[
  \Pr_w\{x\text{ escapes},\ D_\infty(x)\in\cdot\}
           \ \Longrightarrow\ \nu_e .
@@ -420,32 +455,33 @@ then $0<\varepsilon_e<\delta_e$.
 \end{lemma}
 
 \begin{proof}
-On escape all sites are distinct. By
-\cref{lemma_reciprocal_bound_distinct_sites} the increasing log
-products are bounded uniformly, and omitting all factors from odd
-sites above $B$ costs $O(B^{-\beta})$ in the logarithm. This gives
-the limit and the absolute lower bound.
+On escape, all sites are distinct. By
+\cref{lemma_reciprocal_bound_distinct_sites}, the logarithms of the
+products increase and are uniformly bounded. Omitting all factors
+from odd sites above $B$ changes the logarithm by $O(B^{-\beta})$.
+These bounds give the limit and the absolute lower bound.
 
-For fixed $B$ record the truncated reciprocal product on escape
-and a separate symbol on cyclic components. The record is unchanged
-by $T$ off $[1,B]$. Its law therefore converges in total variation
-by \cref{landing_law}\textup{(d)}. The uniform truncation bound
-and uniform continuity on $[D_*,1]$ now give convergence against
-every continuous test by letting $B\to\infty$. Compactness gives
-the asserted weak limit, and the constant test gives its mass.
+For fixed $B$, record the truncated reciprocal product on escape and
+a separate symbol on cyclic components. Applying $T$ outside $[1,B]$
+leaves this record unchanged. Its law therefore converges in total
+variation by \cref{landing_law}\textup{(d)}. Every continuous test
+function on $[D_*,1]$ is uniformly continuous, so the uniform
+truncation bound gives convergence against each such function as
+we let $B\to\infty$. Compactness gives the weak limit, and testing
+against the constant function one gives its mass.
 
-If an orbit escapes, choose an odd successor $z$ on it, so
-$3\nmid z$. Every visitor to $z$ escapes and the departure from
-$z$ gives $D_\infty\le3z/(3z+1)$. By
-\cref{theorem_b_densities}\textup{(1)} the visitors have positive
-density. The closed interval $[D_*,3z/(3z+1)]$ therefore has
-positive $\nu_e$-mass, proving both strict inequalities.
+If an orbit escapes, choose an odd successor $z$ on it, so $3\nmid z$.
+Every start whose orbit visits $z$ escapes, and the factor at $z$
+gives $D_\infty\le3z/(3z+1)$. By
+\cref{theorem_b_densities}\textup{(1)}, these starts have positive
+density. The closed interval $[D_*,3z/(3z+1)]$ therefore has positive
+$\nu_e$-mass, which proves both strict inequalities.
 \end{proof}
 
 \begin{theorem}[The atom at zero and the two readings]
 \label{critical_time_atom}
-Use the sample of \cref{critical_time_law} and put
-$\varepsilon_e=\int t\,d\nu_e(t)$ for the measure of
+With the sampling of \cref{critical_time_law}, let
+$\varepsilon_e=\int t\,d\nu_e(t)$ for the measure in
 \cref{critical_time_escape}. For each fixed integer $q$,
 \begin{equation}\label{critical_time_integer}
  \lim_{m\to\infty}\Pr\{L_m<q\}
@@ -469,8 +505,9 @@ In particular, for each fixed integer $k\ge1$,
 \]
 The last limit is positive if and only if some orbit escapes.
 
-Let $\rho$ be the density reaching $1$ and
-$\delta_c=1-\rho-\delta_e$ the density entering other cycles.
+Let $\rho$ be the density of starts that reach $1$ and
+$\delta_c=1-\rho-\delta_e$ the density of starts that enter other
+cycles.
 With $h_m$ as in \cref{critical_time_plateau},
 \[
  \begin{aligned}
@@ -479,74 +516,79 @@ With $h_m$ as in \cref{critical_time_plateau},
  \Pr\{L_m<h_m\}&\longrightarrow(1+\delta_e)/2 .
  \end{aligned}
 \]
-The first limit also holds without $L_m\ge h_m$.
+The limit for equal lengths also holds without $L_m\ge h_m$.
 \end{theorem}
 
 \begin{proof}
-We separate the two signs of $Y=-B_{2m}$. On the negative side
-we can use the restart fraction $P$ alone. On the positive side
-we need the correction on escape and the scaled length on cyclic
-components. We work with the measures restricted to these events,
-without dividing by their probabilities.
+We distinguish the two signs of $Y=-B_{2m}$. On the negative side
+the restart fraction $P$ alone suffices. On the positive side we use
+the correction for escaping orbits and the scaled length for cyclic
+components. Each of the three restricted measures has total mass
+equal to the probability of its event.
 
 \paragraph{The restart fraction.}
-Given the bits, $P$ tends in law to the uniform distribution on
-$[0,1]$. On escaping restarts the joint limit is
+Given the bits, $P$ converges in law to the uniform distribution on
+$[0,1]$. For escaping restarts, the joint limit is
 \[
  \Pr\{x'\text{ escapes},\ (P,D_\infty(x'))\in\cdot
        \mid \xi_1,\xi_2,\ldots\}
  \ \Longrightarrow\ du\otimes\nu_e
 \]
-with $du$ Lebesgue measure on $[0,1]$. Indeed, for fixed $0<z\le1$,
-restricting to $P\le z$ takes the fraction
-$\lfloor z2^{v_\tau}\rfloor/\lfloor2^{v_\tau}\rfloor=z+o(1)$
-and changes the sampling height to $v_\tau+\log_2 z$.
-\Cref{critical_time_escape} at this height gives the joint limit
-by testing intervals $[0,z]$ against continuous functions of the
-second coordinate. Both convergences are uniform in the bits since
-$v_\tau>m^{1/4}-1$. We apply them before discarding any failures.
+where $du$ is Lebesgue measure on $[0,1]$. For fixed $0<z\le1$,
+the fraction of the sample with $P\le z$ is
+\[
+ \lfloor z2^{v_\tau}\rfloor/\lfloor2^{v_\tau}\rfloor=z+o(1).
+\]
+This restriction changes the sampling height to $v_\tau+\log_2 z$.
+\Cref{critical_time_escape} at this height gives the joint limit by
+testing products of indicators of intervals $[0,z]$ in the first
+coordinate and continuous functions of the second. Both limits are
+uniform in the bits since $v_\tau>m^{1/4}-1$. We take these limits
+before excluding any failures.
 
-Fix $\epsilon>0$. We first let $m\to\infty$ off the strip
-$|Y|\le\epsilon\sqrt m$, then let $\epsilon\downarrow0$.
-The strip has limiting probability $\Pr\{|Z|\le\epsilon\}$, which
-tends to zero. Each side has weight tending to $1/2$ in these
-successive limits.
+Fix $\epsilon>0$. We first let $m\to\infty$ outside the strip
+$|Y|\le\epsilon\sqrt m$ and then let $\epsilon\downarrow0$.
+The limiting probability of the strip is $\Pr\{|Z|\le\epsilon\}$,
+which tends to zero. In these successive limits the mass on each
+side tends to $1/2$.
 
 \paragraph{The negative side.}
-On $Y<-\epsilon\sqrt m$ outside $\mathcal N_m$ we have
+On $Y<-\epsilon\sqrt m$ outside $\mathcal N_m$, we have
 $A_\tau\ge m+3$ for large $m$ by \eqref{critical_time_restart}.
-Thus $u_{m+2}(x)$ is among the odd departures before the meeting
-and exceeds $2^{r/2}$. Equality of the two lengths is impossible.
-Also $s=0$, so $F_m=P\,2^{o(1)}$ and $L_m<h_m$ for large $m$.
-Since the sign test depends only on the bits, the limiting law of
-$F_m$ restricted to $Y<0$ is half of uniform measure on $[0,1]$.
+Thus $u_{m+2}(x)$ is an odd departure site before the meeting and
+exceeds $2^{r/2}$. The two lengths must differ. Also $s=0$, so
+$F_m=P\,2^{o(1)}$ and $L_m<h_m$ for large $m$. Since the bits
+determine the sign, the limiting law of $F_m$ restricted to $Y<0$
+is half the uniform measure on $[0,1]$.
 
 \paragraph{The positive side on cycles.}
-On $Y>\epsilon\sqrt m$ outside the two exceptional sets, for each
-fixed cyclic component $C=C(x')$,
+On $Y>\epsilon\sqrt m$ outside both exceptional sets, we have for
+each fixed cyclic component $C=C(x')$
 \[
  L_m(x)\ge a_C\epsilon\sqrt m-D_m .
 \]
-This exceeds $h_m=o(\sqrt m)$ eventually because $a_C>0$.
-Take a finite list of cyclic components whose densities sum to
-within an arbitrarily small error of $1-\delta_e$.
-By \cref{landing_law}\textup{(e)} the omitted cyclic mass is
-uniformly small under the original conditional law given the
-bits. Thus no positive lower bound on $a_C$ common to all cycles
-is required. Since $C(x)=C(x')$ off $\mathcal N_m$, the limiting
-masses on this side from the component of $1$ and from other
-cycles are $\rho/2$ and $\delta_c/2$, respectively.
-\Cref{critical_time_plateau} distinguishes them. Escape permits
-neither equality nor $L_m\ge h_m$, and the negative side excludes
-equality even without the threshold. Since $L_{m+3}\le L_m$,
-equality and a strict drop partition $\{L_m\ge h_m\}$.
-Subtracting both limits from one gives
-$\Pr\{L_m<h_m\}\to1-(\rho+\delta_c)/2=(1+\delta_e)/2$.
+The lower bound eventually exceeds $h_m=o(\sqrt m)$ because $a_C>0$.
+Choose finitely many cyclic components whose densities sum to within
+an arbitrarily small error of $1-\delta_e$. By
+\cref{landing_law}\textup{(e)}, the omitted cyclic components have
+uniformly small mass under the original conditional law given the
+bits. The finite choice thus avoids any need for a common positive
+lower bound on $a_C$. Since $C(x)=C(x')$ outside $\mathcal N_m$,
+the component of $1$ and the other cycles contribute limiting masses
+of $\rho/2$ and $\delta_c/2$, respectively, on this side.
+\Cref{critical_time_plateau} distinguishes these two cases. Escape
+permits neither equality nor $L_m\ge h_m$, and on the negative side
+equality has limiting mass zero even without the threshold. Since
+$L_{m+3}\le L_m$, equality and a strict decrease partition
+$\{L_m\ge h_m\}$. Subtracting the two limiting masses from one gives
+\[
+ \Pr\{L_m<h_m\}\to1-(\rho+\delta_c)/2=(1+\delta_e)/2.
+\]
 
-For moving $q$, keep the full scaled length here. By the joint
-convergence with $Y/\sqrt m$ in the proof of
-\eqref{critical_time_joint}, the limiting distribution function
-of $L_m/\sqrt m$ restricted to $Y>0$ and cyclic $C(x')$ is
+When $q$ varies, we need the distribution of the scaled length on
+this part of the sample. By the joint convergence with $Y/\sqrt m$
+in the proof of \eqref{critical_time_joint}, the limiting distribution
+function of $L_m/\sqrt m$ restricted to $Y>0$ and cyclic $C(x')$ is
 \[
  t\longmapsto\sum_{C\ \mathrm{cyclic}}d_C\Pr\{0<a_C Z<t\}.
 \]
@@ -554,52 +596,59 @@ It is continuous, since each $a_C$ in the sum is positive and
 the weights are summable.
 
 \paragraph{The positive side on escape.}
-On $Y>\epsilon\sqrt m$ outside $\mathcal N_m$ we have
-$s\gg_\epsilon\sqrt m$. For escaping $x'$ we claim that
+On $Y>\epsilon\sqrt m$ outside $\mathcal N_m$, we have
+$s\gg_\epsilon\sqrt m$. For escaping $x'$ on this event, we claim
 \[
- F_m(x)=P/D_\infty(x')+o_{\Pr}(1)
+ F_m(x)=P/D_\infty(x')+o_{\Pr}(1).
 \]
-on this event. Fix $B$ and apply \cref{visit_deadlines}\textup{(a)}
-to each singleton through $B$ at height $v_\tau$. With probability
-$1-o(1)$, uniformly given the bits, every such site ever visited
-by $x'$ is first visited by shortcut time $\lfloor5r\rfloor$.
-On escape there are no repeats. At most $\lfloor5r\rfloor+1<s$
-odd departures occur through that time, including a possible
-departure at the deadline. All omitted odd sites in $Q_s(x')$
-therefore exceed $B$. By \cref{lemma_reciprocal_bound_distinct_sites}
-the remaining log product is $O(B^{-\beta})$. Letting $m$ and then
-$B$ tend to infinity in \eqref{critical_time_restart} proves the
-claim, since the products are uniformly bounded.
+For fixed $B$, apply \cref{visit_deadlines}\textup{(a)} to each
+singleton through $B$ at height $v_\tau$. With conditional probability
+$1-o(1)$ uniformly in the bits, the orbit of $x'$ has visited all
+such sites it will ever reach by shortcut time $\lfloor5r\rfloor$.
+On escape, no site repeats. At most $\lfloor5r\rfloor+1<s$ odd
+departures occur by that time, including a possible departure at
+the deadline. Thus every odd site omitted from $Q_s(x')$ exceeds
+$B$. By \cref{lemma_reciprocal_bound_distinct_sites}, the logarithm
+of the product of the omitted factors is $O(B^{-\beta})$. Since the
+products are uniformly bounded, letting $m$ and then $B$ tend to
+infinity in \eqref{critical_time_restart} proves the claim.
 
 The joint law of the restart fraction and the reciprocal product
-now gives the limiting measure of $F_m$ on $Y>0$ and escape as
-the image of $\tfrac12\,du\otimes\nu_e$ under $(u,t)\mapsto u/t$.
-It has no atoms because the uniform coordinate gives zero mass
-to each equality $u=ct$.
+gives the limiting measure of $F_m$ on $Y>0$ and escape. It is the
+image of $\tfrac12\,du\otimes\nu_e$ under $(u,t)\mapsto u/t$.
+This measure has no atoms, since for each fixed second coordinate
+the uniform measure assigns mass zero to the singleton $u=ct$.
 
 \paragraph{Combining the three measures.}
-Each limiting distribution function is continuous and the respective
-total masses converge. Thus each convergence of distribution
-functions is uniform, also with strict cutoffs. Indeed one may
-partition the line into finitely many intervals of arbitrarily
-small limiting mass and use monotonicity between endpoints.
-Evaluate the two laws of $F_m$ at $2^q$ and the law of
-$L_m/\sqrt m$ on the remaining part at $q/\sqrt m$.
-Since $\Pr\{Y=0\}=o(1)$, this gives the uniform formula. At fixed
-$q$ the cyclic sum tends to zero, proving
-\eqref{critical_time_integer}. For $q\le0$ we have
-$\Psi_L(q)=2^{q-1}(1+\varepsilon_e)$. Differences at consecutive
-integers give the stated masses. In the formula for $L_m=0$ the
-integrand is positive for $0<t<1$ and vanishes at $t=1$. The
-criterion for escape follows from \cref{critical_time_escape}.
+All three limiting distribution functions are continuous, and the
+total masses converge in each case. The distribution functions
+therefore converge uniformly, even for strict inequalities. Indeed,
+we can partition the line into finitely many intervals of arbitrarily
+small limiting mass and use monotonicity between the endpoints.
+We evaluate the two distribution functions for $F_m$ at $2^q$ and
+the distribution function for $L_m/\sqrt m$ on the cyclic part of
+the positive side at $q/\sqrt m$.
+Since $\Pr\{Y=0\}=o(1)$, this gives the uniform additive estimate.
+For fixed $q$, the cyclic sum tends to zero, proving
+\eqref{critical_time_integer}. For $q\le0$ the formula reduces to
+\[
+ \Psi_L(q)=2^{q-1}(1+\varepsilon_e).
+\]
+Taking differences at consecutive integers gives the stated masses.
+In the formula for $L_m=0$, the integrand is positive for $0<t<1$
+and vanishes at $t=1$. The criterion for escape follows from
+\cref{critical_time_escape}.
 \end{proof}
 
 The limiting masses at $-1,-2,\ldots$ sum to $(1+\varepsilon_e)/2$.
-In the absence of escape they account for the whole scaled atom.
-In particular the weak limit assigns probability one to $[0,\infty)$,
-although $\Pr\{L_m\ge0\}\to(1-\varepsilon_e)/2\le1/2$.
-The uniform estimate in \cref{critical_time_atom} gives no relative
-error for a moving atom of vanishing mass.
+If no orbit escapes, they account for the entire atom at zero in
+the scaled limit. In particular, the weak limit assigns probability
+one to $[0,\infty)$, although
+\[
+ \Pr\{L_m\ge0\}\to(1-\varepsilon_e)/2\le1/2.
+\]
+The uniform estimate in \cref{critical_time_atom} gives no control
+of the relative error for a moving atom whose mass tends to zero.
 
 \begin{corollary}[A threshold of one]\label{critical_time_unit}
 Using the computed bound of \cref{conditional_product_bound}, one
@@ -615,24 +664,31 @@ may replace $h_m$ by $1$ in
 \end{corollary}
 
 \begin{proof}
-If $u_m$ is nonperiodic then the path to it is a first visit.
-By \cref{conditional_product_bound},
-$F_m\le Q_m<40/27<2$ for $x\le N_m$. Thus $L_m\ge1$ certifies
-periodicity. The proof of the three limiting fractions used only
-this implication and $1\le h_m=o(\sqrt m)$.
+If $u_m$ is nonperiodic, the orbit visits it for the first time at
+this return. By \cref{conditional_product_bound},
+\[
+ F_m\le Q_m<40/27<2
+\]
+for $x\le N_m$. Thus $L_m\ge1$ implies periodicity. The proof of the
+three limiting fractions uses only this implication and
+$1\le h_m=o(\sqrt m)$.
 
-On escape the same bound holds through every finite number of odd
-departures, so $\nu_e$ is supported on $[27/40,1]$. Hence
-$\min(1,2^q t)=1$ on the support for $q\ge1$. Subtract consecutive
-values in \eqref{critical_time_integer}. The product bound is
-never needed on repeated laps.
+On escape, the product bound holds through every finite number of
+odd departures, so $\nu_e$ is supported on $[27/40,1]$. Hence
+$\min(1,2^q t)=1$ on the support for $q\ge1$. The stated masses
+follow by subtracting consecutive values in
+\eqref{critical_time_integer}. The argument never uses the product
+bound on repeated laps.
 \end{proof}
 
-Zero would be too low a threshold even on the prescribed sample.
-Take $m=12$ and $x=31=N_{12}$, since
-$31\cdot3^{12}<4^{12}<32\cdot3^{12}$. Iterating
-$u_{j+1}=(3u_j+1)/2^{g(u_j)}$ gives the following successive
-gaps, one digit per return, with their final odd sites and times.
+A threshold of zero fails even on the prescribed sample. Consider
+$m=12$ and $x=31=N_{12}$, where $31\cdot3^{12}<4^{12}<32\cdot3^{12}$.
+The successive gaps follow by iterating
+\[
+ u_{j+1}=(3u_j+1)/2^{g(u_j)}.
+\]
+The table gives one digit per return and records the final odd site
+and shortcut time for each row.
 \[
  \begin{array}{c|r|r|r}
  \text{indices }j&g(u_j)\text{ in order}&
@@ -644,26 +700,28 @@ gaps, one digit per return, with their final odd sites and times.
  \end{array}
 \]
 Thus $R^{12}x=263\cdot2^{16}$ and $R^{15}x=445\cdot2^{20}$.
-Both odd parts lie in $[2^8,2^9)$, so $L_{12}=0$ and
-$L_{15}=-2$, yet $R^{39}x=2^{67}$.
+Both odd parts lie in $[2^8,2^9)$, so $L_{12}=0$ and $L_{15}=-2$.
+Since $R^{39}x=2^{67}$, the orbit eventually reaches one. The strict
+decrease therefore rules out periodicity at the first reading.
 
 \subsection{Control of the moments}
 
-It remains to prove the upper tail and the moment formula in
+We still need the upper tail and the moment formula in
 \cref{critical_time_law}. For fixed $k$, the pointwise bound
 $|L_m|\le 1+2\gamma m$ from \eqref{critical_time_products} and
-monotonicity suffices on $\mathcal N_m$. After division by $m^k$
-it costs $O_{A,k}(m^{k-A})$. No fixed $A$ suffices in this
-estimate when $k$ grows. To control the length even on coupling
-failure we count starts with a large excess of even over odd
-steps anywhere on their orbit.
+monotonicity suffices on $\mathcal N_m$. After division by $m^k$,
+the contribution of this event to the moment is $O_{A,k}(m^{k-A})$.
+No fixed $A$ suffices in this estimate when $k$ grows. To control
+the length even when the coupling fails, we count starts for which
+the excess of even over odd steps becomes large at some point on
+the orbit.
 
 \begin{lemma}[The largest even excess]\label{even_excess_tail}
 For every positive integer $x$,
 \[
  0\le M(x):=\sup_{i\ge0}(-\Delta_i(x))\le\log_2x.
 \]
-There are absolute $c,c'>0$ such that
+There are absolute constants $c,c'>0$ such that
 \[
  p(v,t):=\Pr_v\{M(x)\ge t\}\le c'\exp(-ct^2/v)
           \qquad(v\ge1,\ t\ge0).
@@ -671,11 +729,12 @@ There are absolute $c,c'>0$ such that
 \end{lemma}
 
 \begin{proof}
-The coupling gives the bound up to $t^2/v$ of order $\ln v$.
-For larger deviations we stop at a fixed loss in logarithmic
-height and count the possible prefixes for each endpoint. The
-smaller height improves the exponential bound enough to absorb
-the cost of this count.
+The coupling gives the bound when $t^2/v$ is at most a constant
+multiple of $\ln v$. For larger deviations we stop when the loss in
+logarithmic height reaches a fixed fraction of the starting height.
+We count the possible prefixes for each endpoint. The smaller height
+improves the exponential bound enough to offset the cost of this
+count.
 
 \paragraph{Pointwise bound and moderate deviations.}
 The quantity $2^{-\Delta_i(x)}T^ix$ stays fixed at an even step
@@ -683,11 +742,11 @@ and is multiplied by $(3+1/u)/4\le1$ at an odd step from $u$.
 Since $T^ix\ge1$, the pointwise bound follows. It suffices to
 consider $0<t\le v$.
 
-For large $v$ apply \cref{fair_walk_coupling} with $r=v^{1/4}$.
-The event $\tau>10v$ has exponentially small probability in $v$,
-by testing $v_{\lfloor10v\rfloor}$ with the binomial tail bound.
-Otherwise $v_i\ll v$ through $\tau$. On coupling success the count
-estimate gives, for all $i\ge0$,
+For large $v$, apply \cref{fair_walk_coupling} with $r=v^{1/4}$.
+The probability of $\tau>10v$ is exponentially small in $v$ by the
+binomial tail bound applied to $v_{\lfloor10v\rfloor}$. Otherwise
+$v_i\ll v$ through time $\tau$. If the coupling also succeeds, the
+count estimate gives, for all $i\ge0$,
 \[
  \Delta_i(x)=B_{i\wedge\tau}+\Delta_{(i-\tau)_+}(x')+O(v^{1/4}).
 \]
@@ -701,22 +760,26 @@ such that for each fixed $K>0$,
  p(v,t)\ll_K\exp(-c_4t^2/v)
              \qquad(t^2/v\le K\ln v).
 \end{equation}
-For $t\le\sqrt v$ the trivial bound suffices. For larger $t$ compare
-the maximum with $t/2$ and choose the exponent $A$ of the coupling
-failure bound $O_A(v^{-A/4})$ after fixing $K$.
+For $t\le\sqrt v$, the trivial bound suffices. For larger $t$, we
+compare the walk maximum with $t/2$, which exceeds the error term
+for large heights. We choose the exponent $A$ in the coupling failure
+bound $O_A(v^{-A/4})$ after fixing $K$ so that this term is negligible
+throughout the indicated range.
 
 \paragraph{Counting paths to a smaller height.}
-Put $f_i=i-\theta J_i(x)$ and let $l$ be the first
-$i\le\lfloor v\rfloor$ with $f_i\ge v/10$.
-Except on an event of probability $O(\exp(-c_5t^2/v))$, with
-absolute $c_5>0$, this crossing exists and
-$\max_{i\le\lfloor v\rfloor}(-\Delta_i(x))\le t/50$.
-Indeed each word of $\lfloor v\rfloor$ parities has at most two
-representatives by \cref{lemma_parity_bijection}, so the word
-distribution is bounded by twice the fair law. For the crossing
-use the binomial bound at the last time, since the fair mean of
-$f_i$ is $\gamma i$ and $\gamma>1/5$. For the maximum use
-reflection again.
+Let $f_i=i-\theta J_i(x)$ and let $l$ be the first index
+$i\le\lfloor v\rfloor$ with $f_i\ge v/10$. Except on an event of
+probability $O(\exp(-c_5t^2/v))$ for an absolute $c_5>0$, this
+crossing exists and
+\[
+ \max_{i\le\lfloor v\rfloor}(-\Delta_i(x))\le t/50.
+\]
+Indeed, each word of $\lfloor v\rfloor$ parities has at most two
+representatives by \cref{lemma_parity_bijection}, so its probability
+is at most twice its probability under the fair law. The binomial
+bound at the final time controls the probability of failing to cross,
+since the fair mean of $f_i$ is $\gamma i$ and $\gamma>1/5$.
+Reflection again gives the bound on the maximum.
 
 At the crossing $v/10\le f_l<v/10+1$. Write $j=J_l(x)$ and let
 $0\le i_1<\cdots<i_j<l$ be the odd departure times. The affine
@@ -729,10 +792,11 @@ since $J_{i_a}=a-1$ and $f_{i_a}<v/10$. Thus for large $v$,
 \[
  y\le2^{0.9v}+v/3\le2^{v'},\qquad v'=0.9v+1.
 \]
-For fixed $l,j,y$, the integer $N$ is fixed modulo $3^j$ by
-$2^ly=3^jx+N$. Each possible $N$ determines the word by
-\cref{lem_word_numerator} and the equation determines $x$.
-Since $0\le N\le(v/3)2^l$, the number of starts per triple is at most
+For fixed $l,j,y$, the residue of $N$ modulo $3^j$ is determined by
+$2^ly=3^jx+N$. Each possible value of $N$ determines the word by
+\cref{lem_word_numerator}, and the equation determines $x$.
+Since $0\le N\le(v/3)2^l$, the number of starts for each triple is
+at most
 \[
  1+(v/3)2^l3^{-j}\ll v2^{v/10}.
 \]
@@ -742,74 +806,87 @@ integers,
 \[
  \Pr_v\{l\text{ exists},\ T^lx\in E\}\ll v^3\Pr_{v'}(E).
 \]
-Outside the exceptional event, $M(x)\ge t$ forces
-$M(y)\ge49t/50$. Indeed the prefix contributes at most $t/50$
-and $-\Delta_{l+i}(x)=-\Delta_l(x)-\Delta_i(y)$ for every
-$i\ge0$. Thus for absolute $c_6,c_7$,
+Outside the exceptional event, $M(x)\ge t$ forces $M(y)\ge49t/50$.
+Indeed, the prefix contributes at most $t/50$, and thereafter
+\[
+ -\Delta_{l+i}(x)=-\Delta_l(x)-\Delta_i(y)
+\]
+for every $i\ge0$. Thus for absolute constants $c_6,c_7$,
 \begin{equation}\label{critical_time_recursion}
  p(v,t)\le c_6 e^{-c_5t^2/v}+c_7v^3p(v',49t/50).
 \end{equation}
 
 \paragraph{Induction on the height.}
 Choose $0<c<\min(c_4,c_5)$. For all large $v$ we have
-$(49/50)^2v/v'>1.04$ and $v'\le v-1$. Fix $K$ large enough that
-$c_7v^3\exp(-0.04cK\ln v)\le1/2$ there, increasing the lower
-threshold for $v$ if necessary. Induct on $\lceil v\rceil$.
-For $t^2/v>K\ln v$ the second term of \eqref{critical_time_recursion}
-is at most half the desired bound. Taking $c'\ge2c_6$ large enough
-for \eqref{critical_time_moderate} and bounded $v$ closes the induction.
+$(49/50)^2v/v'>1.04$ and $v'\le v-1$. Choose $K$ large enough that
+\[
+ c_7v^3\exp(-0.04cK\ln v)\le1/2
+\]
+throughout this range, increasing the lower threshold for $v$ if
+necessary. We proceed by induction on $\lceil v\rceil$.
+For $t^2/v>K\ln v$, the induction hypothesis bounds the second
+term of \eqref{critical_time_recursion} by half the desired bound.
+Choosing $c'\ge2c_6$ large enough to cover
+\eqref{critical_time_moderate} and bounded $v$ completes the induction.
 \end{proof}
 
 \begin{proof}[Completion of the proof of \cref{critical_time_law}]
-We first bound the norms needed on the exceptional events. We then
-compare the fair walk with a Gaussian before inserting the random
-component scale.
+We first bound the norms that control the contribution of the
+exceptional events. We then compare the moments of the fair walk
+with the Gaussian moments before accounting for the random component
+scale.
 
 \paragraph{Tails and norms.}
-Return to $v=2\gamma m$ and the coupling of \cref{critical_restart}.
-When we iterate the recurrence in \eqref{critical_time_products},
-the weights on the terms $2^{-\Delta_{\ell_j}(x)}$ sum to
+We use $v=2\gamma m$ and the coupling of \cref{critical_restart}.
+Iterating the recurrence in \eqref{critical_time_products} gives
+weights on the terms $2^{-\Delta_{\ell_j}(x)}$ that sum to
 $1-(3/4)^m$. Hence
 \[
  2^{-v}x\le F_m(x)\le 2^{-v}x+2^{M(x)}\le1+2^{M(x)}.
 \]
-Consequently $-1-(v-\log_2x)\le L_m(x)\le1+M(x)$.
-The upper tail follows from \cref{even_excess_tail} at $t-1$
-for $t\ge2$ and $v\ge1$, enlarging the prefactor for $t<2$
-or $v<1$.
+Taking logarithms and then floors gives
+\[
+ -1-(v-\log_2x)\le L_m(x)\le1+M(x).
+\]
+The upper tail follows from \cref{even_excess_tail} at $t-1$ for
+$t\ge2$ and $v\ge1$. We enlarge the prefactor for $t<2$ or $v<1$.
 
-Fix $c>0$ and put $p=2k$ with $1\le k\le c\log_2 m$.
-Integrating the tails from \cref{even_excess_tail},
-the fair binomial bound for $Y_+$ and
-$\Pr_v\{v-\log_2x>t\}\le2^{1-t}$ for $t\ge0$ yields
+Fix $c>0$ and let $p=2k$ with $1\le k\le c\log_2 m$.
+We combine \cref{even_excess_tail} and the fair binomial bound for
+$Y_+$ with the sampling estimate
+\[
+ \Pr_v\{v-\log_2x>t\}\le2^{1-t}
+\]
+for $t\ge0$. Integrating these tail bounds yields
 \begin{equation}\label{critical_time_norms}
  \|L_m\|_{2p}+\|Y_+\|_{2p}\ll\sqrt{mp}+p\ll\sqrt{mp}.
 \end{equation}
-Indeed integrating $2pt^{2p-1}$ against a tail $O(e^{-dt^2/v})$
-with $d>0$ gives $O((v/d)^p p!)$, and the exponential tail gives
-$O((\ln 2)^{-2p}(2p)!)$. In particular at fixed $p$ the powers
-$(L_m/\sqrt m)^p$ are uniformly integrable, so the weak limit
-already gives their limiting means. We need a comparison uniform
-in $p$ for \eqref{critical_time_moments}.
+Integrating $2pt^{2p-1}$ against a tail $O(e^{-dt^2/v})$ with
+$d>0$ gives $O((v/d)^p p!)$. The exponential tail contributes
+$O((\ln 2)^{-2p}(2p)!)$. For fixed $p$, the powers
+$(L_m/\sqrt m)^p$ are therefore uniformly integrable, so the weak
+limit determines their limiting means. The comparison must be
+uniform in $p$ to give \eqref{critical_time_moments}.
 
 \paragraph{The fair walk moment.}
-By the even normal moments and Stirling's formula,
+The even moments of a normal variable and Stirling's formula give
 \[
  G_p=\E\bigl[(\sqrt m Z_+)^p\bigr]
        =\frac{m^k(2k)!}{2\,k!},\qquad G_p^{1/p}\asymp\sqrt{mp}.
 \]
-We have
+The corresponding moment of the fair walk satisfies
 \begin{equation}\label{critical_time_pairings}
  1-O(k^2/m)\le\prod_{i=0}^{k-1}\left(1-\frac{i}{2m}\right)
         \le\frac{\E Y_+^p}{G_p}\le1.
 \end{equation}
-In the expansion of the even moment of $Y$, terms with an odd
-multiplicity vanish. Replacing the $2m$ independent signs by
-independent standard normals weakly increases every surviving term.
-For the lower bound keep just the terms with $k$ distinct indices,
-each used twice. There are $(2k)!/(2^kk!)$ pairings and
-$(2m)(2m-1)\cdots(2m-k+1)$ assignments of distinct indices.
-Symmetry halves both even moments when taking the positive parts.
+In the expansion of the even moment of $Y$, a term vanishes if
+any index occurs an odd number of times. Replacing the $2m$
+independent signs by independent standard normals does not decrease
+any surviving term. For the lower bound we retain only the terms
+with $k$ distinct indices, each used twice. There are
+$(2k)!/(2^kk!)$ pairings and $(2m)(2m-1)\cdots(2m-k+1)$ assignments
+of distinct indices. By symmetry, taking positive parts halves both
+even moments.
 
 \paragraph{Inserting the component.}
 Set $Y_*=a_{C(x')}Y_+$. Outside $\mathcal N_m\cup\mathcal N'_m$,
@@ -817,31 +894,32 @@ Set $Y_*=a_{C(x')}Y_+$. Outside $\mathcal N_m\cup\mathcal N'_m$,
 \[
  |L_m^p-Y_*^p|\le pD_m(Y_++D_m)^{p-1}.
 \]
-We have $\|Y_++D_m\|_p\le G_p^{1/p}+D_m$ by
-\eqref{critical_time_pairings}. Put
+The triangle inequality gives $\|Y_++D_m\|_p\le G_p^{1/p}+D_m$
+by \eqref{critical_time_pairings}. Set
 \[
  u=pD_m/G_p^{1/p}\ll\sqrt p\,m^{-1/12}=o(1).
 \]
-Thus the expectation of the bound divided by $G_p$ is at most
-$u(1+u/p)^{p-1}=o(1)$ uniformly in the stated range.
+After division by $G_p$, the expectation of this upper bound is at
+most $u(1+u/p)^{p-1}=o(1)$ uniformly in the stated range.
 
-On $\mathcal N'_m\setminus\mathcal N_m$ use $2(Y_++D_m)^p$.
-Its integral on this event is bounded by
+On $\mathcal N'_m\setminus\mathcal N_m$, the absolute error is at
+most $2(Y_++D_m)^p$. The integral of this bound over the event is
+at most
 \[
  2\E\bigl[(Y_++D_m)^p\Pr(\mathcal N'_m\mid\xi_1,\xi_2,\ldots)\bigr]
       =o(G_p),
 \]
 since $Y_+$ is determined by the bits, the conditional probability
 is uniformly $o(1)$ and $(1+u/p)^p\le e^u$.
-We have no such conditional bound on $\mathcal N_m$. Instead
-apply Cauchy--Schwarz and \eqref{critical_time_norms}. The integral of
-$|L_m|^p+Y_+^p$ there is at most $O_A(m^{-A/2})c_8^p G_p$ for some
-constant $c_8$. This is $o(G_p)$ on choosing $A$ sufficiently large
-in terms of $c$ in the moment range.
+For $\mathcal N_m$ we have no such conditional bound. By
+Cauchy--Schwarz and \eqref{critical_time_norms}, the integral of
+$|L_m|^p+Y_+^p$ over this event is $O_A(m^{-A/2})c_8^p G_p$ for
+some constant $c_8$. This is $o(G_p)$ if we choose $A$ sufficiently
+large in terms of the constant $c$ governing the range of moments.
 
-Finally $0\le a_C^p\le1$. Uniform conditional convergence of the
-component law in total variation, as in the proof of
-\eqref{critical_time_joint}, gives
+Since $0\le a_C^p\le1$, we can apply the uniform conditional
+convergence of the component law in total variation as in the proof
+of \eqref{critical_time_joint}. This gives
 \[
  \E L_m^p=\E[Y_*^p]+o(G_p)
          =\E[Y_+^p]\sum_C d_Ca_C^p+o(G_p).
@@ -871,17 +949,21 @@ to $\rho$.
 
 \begin{proof}
 Taking $k=1,2$ in \eqref{critical_time_moments} gives the limits
-$\E U^2$ and $6\E U^4$ for $\E L_m^2/m$ and $\E L_m^4/m^2$.
-Every component has positive density by
-\cref{theorem_b_densities}\textup{(2)}. In particular
-$\E U^2\ge\Pr\{U=1\}=\rho>0$, so the ratio is eventually defined.
-The variable $U$ equals one precisely on the component of $1$,
-is strictly between zero and one on any other cyclic component,
-and is zero on escape. Thus $\E U^2=1$ and $\Var(U^2)=0$ each force
-all starts to reach $1$, and conversely. Only other cycles can
-make $\E U^2>\rho$. Finally $U^{2k}$ tends boundedly to
-$\ind_{\{U=1\}}$, giving the growing-order assertion by the
-uniform moment formula.
+$\E U^2$ and $6\E U^4$ for $\E L_m^2/m$ and $\E L_m^4/m^2$,
+respectively. Every component has positive density by
+\cref{theorem_b_densities}\textup{(2)}. In particular,
+\[
+ \E U^2\ge\Pr\{U=1\}=\rho>0,
+\]
+so the ratio is eventually defined.
+The variable $U$ equals one precisely on the component of $1$, lies
+strictly between zero and one on any other cyclic component, and
+vanishes on escape. Since the value one has positive probability,
+$\E U^2=1$ and $\Var(U^2)=0$ are each equivalent to every start
+reaching $1$. Only other cycles can make $\E U^2>\rho$.
+Finally, $U^{2k}$ is bounded by one and converges to $\ind_{\{U=1\}}$.
+Bounded convergence and the uniform moment formula give the result
+for growing orders.
 \end{proof}
 
 Thus either of the open inequalities

@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:40:29Z
-updated: 2026-12-05T03:44:34Z
+updated: 2026-12-22T21:20:15Z
 ---
 
 # research/verification_obligations
@@ -107,14 +107,16 @@ address the repaired forms, not merely rerun checks on earlier inputs.
 
 **Perron seed arithmetic.** The
 [[theory/g1_tower/L765_perron_schedule_seed_transcendence/_index|finite-cone
-value-independence claim]] remains open. Its
+value-independence claim]] has an author proof at tier 0. Its
 [[theory/g1_tower/L765_perron_schedule_seed_transcendence/evidence/verify/_index|whole-conclusion
-review and passing contract grade]] retain the adverse verdict
-**proof defective; statement unresolved**. The general near-unit source
-inference has an explicit common-scale counterexample. The fixed-S
-exact-unit specialization and L765's statement are not refuted. The
-separate arithmetic repair still requires its two unexamined original
-arithmetic proofs; no favorable whole-statement warrant is supplied.
+review and passing contract grade]] concern the submitted coset
+argument. A common-scale counterexample defeats its general near-unit
+inference and leaves the exact-unit specialization open. The
+[[theory/g1_tower/L765_perron_schedule_seed_transcendence/_proof|direct
+proof in Section 7]] uses the finite-place Subspace Theorem instead.
+An independent review of this proof must check the coefficient field,
+local normalization, fixed block count and exclusion of every exceptional
+subspace for the unchanged statement.
 
 [[theory/g1_tower/L821_primitive_matrix_seed_transcendence/_index|L821]]
 uses a distinct argument through

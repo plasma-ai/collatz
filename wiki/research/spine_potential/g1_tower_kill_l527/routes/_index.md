@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-22T21:29:39Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes
@@ -241,8 +241,10 @@ density-free orbit-value floors; quadratic (f^2, L+1) realizer-plane
 exclusion and two-window progress orders stay open. No L527 proof.
 
 [[research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/_index|perron_orbit_theta_stratum/]]: Finite S-unit approximation proves seed transcendence on the
-positive-run, positive-gap primitive-matrix stratum at tier 1. A general cluster-ratio theorem supplies the arithmetic
-step; alternative coset and Mahler imports retain their own gaps.
+positive-run, positive-gap primitive-matrix stratum at tier 1.
+On the finite cone a direct Subspace Theorem argument gives
+individual-value independence at tier 0. The alternative coset
+and Mahler arguments retain their own gaps.
 
 [[research/spine_potential/g1_tower_kill_l527/routes/pin_deficit_ledger/_index|pin_deficit_ledger/]]: Pin-deficit ledger route on gap g1: the seed-free 3-adic mantissa
 pin composed with the exact drift identity certifies per-word

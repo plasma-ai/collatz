@@ -4,7 +4,7 @@ desc: "Positive integer witnesses and scoped obstructions for adjacent odd-count
 tags: []
 sources: []
 created: 2026-10-24T14:56:03Z
-updated: 2026-12-19T03:54:20Z
+updated: 2026-12-23T04:56:43Z
 ---
 
 # theory/models_computation/pair_trace
@@ -131,7 +131,9 @@ updated: 2026-12-19T03:54:20Z
 
 [[theory/models_computation/pair_trace/L1407_minimum_clock_obstruction/_index|L1407_minimum_clock_obstruction/]]: A positive family with one terminal endpoint defeats every finite minimum-endpoint window with fixed run-end height credit.
 
-[[theory/models_computation/pair_trace/L1408_maximum_clock_payment/_index|L1408_maximum_clock_payment/]]: Open bounded-drift payment for a finite future maximum whose horizon follows the larger positive endpoint.
+[[theory/models_computation/pair_trace/L1408_maximum_clock_payment/_index|L1408_maximum_clock_payment/]]: The window of twice the larger endpoint's bit length has unbounded
+upward jumps. The same converging adjacent pairs defeat every
+nonnegative height coefficient.
 
 [[theory/models_computation/pair_trace/L1409_first_descent_obstruction/_index|L1409_first_descent_obstruction/]]: First-descent odd-count surplus defeats every quadratic logarithm with an arbitrary finite-valued correction of the two endpoint valuations.
 
@@ -143,6 +145,16 @@ windows in L7785 remain open.
 [[theory/models_computation/pair_trace/L1410_near_return_chains/_index|L1410_near_return_chains/]]: Near-return chains exclude locally controlled subcubic-log landing corrections even with arbitrary valuation and fixed-modulus dependence.
 
 [[theory/models_computation/pair_trace/L1411_cubic_landing_counterexample/_index|L1411_cubic_landing_counterexample/]]: An exact very close near-return refutes the zero-allowance landing correction 8(log x)^3.
+
+[[theory/models_computation/pair_trace/L14352_least_starts_at_a_common_date/_index|L14352_least_starts_at_a_common_date/]]: Keep the least start at each endpoint after t shortcuts.
+One block of 2^t starts determines the exact logarithmic
+correction to their reciprocal sum for any growing cutoff.
+The corrected limit vanishes exactly under full convergence.
+
+[[theory/models_computation/pair_trace/L14467_ordered_windows_by_distinct_images/_index|L14467_ordered_windows_by_distinct_images/]]: The ordered endpoint inequality holds at every length
+on the first 29 strips, covering all windows through 49
+steps. A separate sufficient condition for uniform decay
+uses the number of distinct images of an initial interval.
 
 [[theory/models_computation/pair_trace/L6000_finite_prefix_reciprocal_bound/_index|L6000_finite_prefix_reciprocal_bound/]]: Every finite nonrepeating shortcut orbit has an explicit uniform reciprocal bound, including the terminal-segment correction.
 

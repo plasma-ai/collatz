@@ -8,7 +8,7 @@ desc: >-
 tags: []
 sources: []
 created: 2026-10-27T09:07:01Z
-updated: 2026-10-29T22:37:41Z
+updated: 2026-12-22T21:09:56Z
 ---
 
 # research/g0_cycles/shared_integer_values/weighted_thresholds
@@ -37,7 +37,7 @@ updated: 2026-10-29T22:37:41Z
 
 [[research/g0_cycles/shared_integer_values/weighted_thresholds/root_continuation|root_continuation]]: Integral cut roots realize their local prefixes, large closed-source affine classes can share one root, and global continuation or distinct-class incompatibility remains open.
 
-[[research/g0_cycles/shared_integer_values/weighted_thresholds/rotation_pairs/_index|rotation_pairs/]]: Shared rotation differences exclude two disagreement cuts and expose a restricted three-site cancellation problem.
+[[research/g0_cycles/shared_integer_values/weighted_thresholds/rotation_pairs/_index|rotation_pairs/]]: Shared rotation differences exclude up to four unequal prefix cuts on nontrivial positive integer cycles.
 
 ***
 

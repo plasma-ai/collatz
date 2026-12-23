@@ -15,7 +15,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-24T20:45:00Z
-updated: 2026-10-24T21:07:24Z
+updated: 2026-12-22T21:08:49Z
 ---
 
 # theory/models_computation/pair_trace/L1407_minimum_clock_obstruction
@@ -69,9 +69,9 @@ This theorem refutes placing run-end height credit inside the finite
 future maximum in the
 [[research/spine_potential/adjacent_pair_trace/arithmetic_correction/future_boundary_payments|arithmetic
 boundary-payment attempt]]. The example h(x)=2 bit_length(x), psi(j)=j
-includes every fixed beta>=0. The repair using the larger endpoint is
-[[theory/models_computation/pair_trace/L1408_maximum_clock_payment/_index|open
-at a different boundary estimate]].
+includes every fixed beta>=0.
+[[theory/models_computation/pair_trace/L1408_maximum_clock_payment/_index|The doubled larger-endpoint clock also fails]]
+by a separate construction with both endpoints bounded at the jump.
 
 The counterfamilies vary their positive initial integer. They do not refute
 a bound whose constant may depend on that original integer or a fixed
@@ -87,6 +87,5 @@ exact square increases, and local energy calculus without floating arithmetic.
 
 ## Roadmap
 
-The stated uniform exclusion has an author proof. A clock retaining the
-unsettled endpoint, or a payment accumulated on the fixed original orbit,
-needs its own estimate; neither is excluded by this theorem.
+The stated uniform exclusion has an author proof. A payment accumulated
+on a fixed original orbit still needs its own estimate.

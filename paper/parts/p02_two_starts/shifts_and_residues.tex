@@ -1,19 +1,18 @@
 \section{Macroscopic shifts and residue classes}
 \label{sec:shifts_and_residues}
 
-Take $X=2^m$ and choose an integer $x$ uniformly in $[X,2X)$.
-The starts $x$ and $x+X$ have the same $m$ lowest bits. Thus their
-first $m$ parities agree and
+Let $X=2^m$ and choose an integer $x$ uniformly from $[X,2X)$.
+Since $x$ and $x+X$ have the same $m$ lowest bits, their first
+$m$ parities agree and
 \[
  T^m(x+X)=T^mx+3^{J_m(x)}
 \]
-by \cref{lemma_parity_bijection}. Yet the probability that both
+by \cref{lemma_parity_bijection}. Even so, the probability that both
 orbits pass through $5$ tends to $p^2$, where $p=d(5)\in(0,1)$
-by \cref{mark_five_mean}. We prove this independence for every
-prescribed shift comparable with $X$, uniformly in the shift.
-We then use it to determine how much a residue of $x$ reveals
-about a mark, for every positive integer modulus. These are
-parts~\textup{(2)} and~\textup{(4)} of
+by \cref{mark_five_mean}. We prove asymptotic independence uniformly
+over prescribed shifts comparable to $X$. We then determine how much
+the residue of $x$ modulo any positive integer reveals about a mark.
+The shift and residue laws give parts~\textup{(2)} and~\textup{(4)} of
 \cref{theorem_d_mark_at_related_starts}.
 
 \subsection{The law at a prescribed shift}
@@ -39,44 +38,45 @@ $0<a<b_0$. Let $x$ be uniform on the integers in $XI_0$. Then
  \right)\longrightarrow0
  \qquad(X\to\infty).
 \]
-Either endpoint may be included or excluded.
+Either endpoint of the sampling interval may be included or excluded.
 \end{proposition}
 
-The example shows why we must keep the joint law of the odd
-counts. After $n$ steps the two slopes are $3^{J_n}2^{-n}$ with
-the respective counts. We can sample these counts together and
-apply the resulting slopes to translates of a single fresh real
-point. The Fourier estimate in \cref{prop_low_frequency_mass}
-justifies this restart in \cref{prop_real_interval_restart}.
-We give both results for any fixed number of arguments, to use
-them also for \cref{theorem_m_three_translates}.
+In the opening example the odd counts agree throughout the common
+parity word. We therefore keep their joint law. After $n$ steps the
+slope of each path is $3^{J_n}2^{-n}$ with its own odd count.
+We sample the counts jointly and apply the resulting slopes to
+translates of a single new real point. The Fourier estimate in
+\cref{prop_low_frequency_mass} justifies this restart in
+\cref{prop_real_interval_restart}. We prove both results for any fixed
+number of arguments so that they also apply to
+\cref{theorem_m_three_translates}.
 
-For two arguments, if the exponents of three separate by much
-more than the square root of the remaining height, two independent
-normal displacements suffice (\cref{lem_separated_scales}).
-Otherwise we follow the first height down to an interval of
-length one (\cref{lem_band_reduction}). Its position there varies
-the translation between the arguments. Averaging this translation
-in \eqref{shifts_and_residues_averaged} is where we use $h/X\ge a$.
-For the pair, Fourier decay under dilation gives this average
-independently of the arcsine law.
+For a pair of arguments, two independent normal displacements
+suffice when the exponents of three differ by much more than the
+square root of the remaining height (\cref{lem_separated_scales}).
+Otherwise we follow the first height down to an interval of length
+one (\cref{lem_band_reduction}). The translation between the
+arguments varies with the point of entry. To average over this
+translation in \eqref{shifts_and_residues_averaged}, we use
+$h/X\ge a$. For a pair, Fourier decay under dilation gives this
+average independently of the arcsine law.
 
 Throughout, height means a binary logarithm up to a bounded error.
-A start at height $H$ avoids $F$ through $s$ steps once $H-s$
-is sufficiently large, since $T^jx\ge2^{-j}x$ for $x>0$
-(\cref{tracks_avoiding_finite_sets}). We check this margin each
-time we compare labels by making paths meet.
+A start at height $H$ avoids $F$ through $s$ steps provided that
+$H-s$ is sufficiently large, since $T^jx\ge2^{-j}x$ for $x>0$
+(\cref{tracks_avoiding_finite_sets}). We check this condition whenever
+we compare labels by making two paths meet.
 
 \subsection{Low frequencies of the odd counts}
 
-Let $n\ge2$ be even and $y$ uniform modulo $2^n$. Take
-$-2^{n-1}\le r<2^{n-1}$ integral and put
+Let $n\ge2$ be even and $y$ uniform modulo $2^n$. For each integer
+$-2^{n-1}\le r<2^{n-1}$ define
 \[
  \widetilde G(r)=\E\,G(y)\,\mathrm e(-ry/2^n).
 \]
-For a rational with odd denominator use its residue modulo $2^n$
-before dividing by $2^n$ in a character. Write $[\cdot]^\pm_{2^n}$
-for the representative in $[-2^{n-1},2^{n-1})$.
+In a character, we reduce a rational with odd denominator modulo $2^n$
+before dividing by $2^n$. Write $[\cdot]^\pm_{2^n}$ for the
+representative in $[-2^{n-1},2^{n-1})$.
 
 \begin{proposition}[Low frequencies of joint counts]
 \label{prop_low_frequency_mass}
@@ -97,14 +97,14 @@ and $\psi$,
 
 A typical slope after $n$ steps has binary logarithm near
 $-\gamma n$. To separate the counts from averages on intervals
-a little longer than $2^{\gamma n}$ we need cancellation at the
+a little longer than $2^{\gamma n}$, we need cancellation at the
 frequencies in \eqref{shifts_and_residues_low}. We seek translations
-which change the corresponding characters but usually preserve
-all the counts. The translations $(4/3)^p$ preserve the first
-$2p$ parities and give a displacement $3^{J_{2p}-p}$ at time
-$2p$ on an input of slope one. Thus the logarithmic size of
-the displacement is controlled by a centered count, as needed
-for \cref{eng_pair_lemma}.
+that change the corresponding characters while usually preserving
+all the counts. Translation by $(4/3)^p$ preserves the first
+$2p$ parities. For an input of slope one, the displacement is
+$3^{J_{2p}-p}$ at time $2p$. Hence a centered count controls the
+logarithmic size of the displacement, as required by
+\cref{eng_pair_lemma}.
 
 For a frequency $r$ in the sum, put $a_p=(4/3)^p$,
 $p\ge0$, and define
@@ -112,10 +112,10 @@ $p\ge0$, and define
  q_p=2^{-n}[ra_p]^\pm_{2^n},\qquad c_p=4q_p-3q_{p+1}.
 \]
 The $c_p$ are integers of absolute value at most three, since
-$4a_p=3a_{p+1}$ and $-1/2\le q_p<1/2$. Also $q_0\ne0$ and
-$q_p=0$ for $p\ge n/2$, so a first nonzero $c_j$ exists.
-The denominator of $q_j$ divides $2^{n-2j}$. As
-$\log_2(4/3)=2\gamma$,
+$4a_p=3a_{p+1}$ and $-1/2\le q_p<1/2$. Since $q_0\ne0$ and
+$q_p=0$ for $p\ge n/2$, some digit must be nonzero. Let $c_j$
+be the first such digit. The denominator of $q_j$ divides $2^{n-2j}$.
+As $\log_2(4/3)=2\gamma$,
 \[
  2^{-(n-2j)}\le |q_j|=(4/3)^j|q_0|\le2^{-n^{0.8}}.
 \]
@@ -142,66 +142,73 @@ The threshold $L_0(P)$ is ineffective.
 \end{lemma}
 
 \begin{proof}
-The Subspace Theorem prevents the nonzero terms from clustering
-in too few short intervals. We apply it with $P$ fixed.
-Order the nonzero terms by increasing exponent of four. Join
-successive terms whose exponents differ by at most $L/P$. There
-are at most $P+1$ groups. For the $i$th group with first and last
-exponents $s_i,t_i$ put $w_i=t_i-s_i$. Its sum has the form
+We apply the Subspace Theorem with $P$ fixed to rule out clustering
+of the nonzero terms in too few short intervals. Order the nonzero
+terms by increasing exponent of four. Start a new group whenever
+successive exponents differ by more than $L/P$. There are at most
+$P+1$ groups. If the first and last exponents in group $i$ are
+$s_i,t_i$, put $w_i=t_i-s_i$. The sum over this group has the form
 \[
  x_i=4^{s_i}3^{L-1-t_i}u_i,\qquad
  0<|u_i|\le12\cdot4^{w_i},\qquad \nu_2(u_i)\le1.
 \]
-The size bound follows by a geometric sum. Modulo four the first
-term in $u_i$ is a nonzero digit times a power of three, and
-every later term vanishes. The last group, say
-the $k$th, has $t_k=L-1$ since $c_j\ne0$.
+Summing a geometric progression gives the size bound. Modulo four,
+the first term in $u_i$ is a nonzero digit times a power of three,
+and every later term vanishes. If the last group is the $k$th, then
+$t_k=L-1$ since $c_j\ne0$.
 
 Suppose $\sum_iw_i\le L/1000$ along a sequence $L\to\infty$.
-Pass to a subsequence with fixed $k$. For the vector $(x_i)$ the
-product of the absolute values of the coordinate forms over
-$\infty,2,3$ is at most $\prod_i |u_i|$. At infinity replace the
-last form by the sum, retaining independence. Since
-$|x_k|\ge4^{L-1-w_k}$, this multiplies the product by at most
-$8(3/4)^L4^{w_k}$. Hence the new product is at most
+Pass to a subsequence with fixed $k$. At the vector $(x_i)$, the
+product of the absolute values of the coordinate forms over the
+places $\infty,2,3$ is at most $\prod_i |u_i|$. At infinity replace
+the last coordinate form by the sum of the coordinates. The forms
+remain independent. Since $|x_k|\ge4^{L-1-w_k}$, the replacement
+multiplies the product by at most $8(3/4)^L4^{w_k}$. Hence the new
+product is at most
 \[
  2^{-(2-\theta)L+4L/1000+O_P(1)}<2^{-L/3}
 \]
-for large $L$, using $\theta<8/5$. Yet $\max_i|x_i|\le12\cdot4^L$
-and the valuations $2s_i+\nu_2(u_i)$ differ pairwise by more than
-$2L/P-1$. By \cref{eng_separation}\textup{(b)} there is no fixed
-nontrivial rational relation on an infinite subsequence. For
-$k\ge2$, part \textup{(a)} with denominator one and exponent
-$1/8$ bounds the product below by $(12\cdot4^L)^{-1/8}>2^{-L/3}$
-for large $L$. For $k=1$ it gives a positive constant lower
-bound. Both contradict the product estimate.
+for large $L$, since $\theta<8/5$. We also have
+$\max_i|x_i|\le12\cdot4^L$, and the valuations $2s_i+\nu_2(u_i)$
+differ pairwise by more than $2L/P-1$. By
+\cref{eng_separation}\textup{(b)}, no fixed nontrivial rational
+relation holds on an infinite subsequence. For $k\ge2$, part
+\textup{(a)} with denominator one and exponent $1/8$ gives the
+lower bound
+\[
+ (12\cdot4^L)^{-1/8}>2^{-L/3}
+\]
+for large $L$. For $k=1$ it gives a positive constant lower bound.
+Both lower bounds contradict the product estimate.
 
 Thus the gaps of length at most $L/P$ have total length greater
-than $L/1000$. Returning to the original order and omitting the
-initial $\lceil L/10000\rceil$ positions and a possible crossing
-gap loses at most $L/10000+1+L/P$. The remaining gaps have total
-length at least $L/2000$. The occupied cells, enlarged by
-$\lceil L/P\rceil$ on either side, cover them. Each enlarged cell
-has length at most $6L/P$ for $L\ge P$, so at least $P/12000$
-of the at most $P$ cells are occupied.
+than $L/1000$. In the original order, discard the first
+$\lceil L/10000\rceil$ positions and any gap crossing the resulting
+boundary. This removes at most $L/10000+1+L/P$ from the total gap
+length. The remaining gaps have total length at least $L/2000$.
+Enlarging each occupied cell by $\lceil L/P\rceil$ on either side
+covers these gaps. Each enlarged cell has length at most $6L/P$
+for $L\ge P$, so at least $P/12000$ of the at most $P$ cells are
+occupied.
 \end{proof}
 
 \begin{proof}[Proof of \cref{prop_low_frequency_mass}]
-We group frequencies by the first nonzero digit position $j$.
-For each group we use several independent translations. Their
-mixed difference detects the whole group by Parseval, but can
-be nonzero only if a sequence of comparisons fails.
+We group frequencies by the position $j$ of the first nonzero digit.
+Parseval bounds the Fourier mass of each group in terms of a mixed
+difference along independent translations. For that difference to
+be nonzero, at least one comparison must fail in each interval along
+a single branch.
 
 \paragraph{A common family of translations.}
-Fix $j$. Take all powers of $10^5$ in $[n^{0.7},n^{0.8}/10]$
-in increasing order $L_1,\ldots,L_m$. Thus
+For fixed $j$, list all powers of $10^5$ in $[n^{0.7},n^{0.8}/10]$
+in increasing order as $L_1,\ldots,L_m$. Thus
 \[
  m=\frac{0.1\log_2 n}{\log_2(10^5)}+O(1).
 \]
 Choose $P$ large in terms of $c,\ell$ and then let $n$ grow.
-For each $i$ choose a uniform cell in \cref{lem_occupied_cells}
-for $L_i$, independently, with endpoints $p_i,t_i$ inclusive.
-Using fresh independent fair bits $\xi_{i,p}$ form
+Independently for each $i$, choose a cell uniformly from those in
+\cref{lem_occupied_cells} for $L_i$. Denote its inclusive endpoints
+by $p_i,t_i$. With independent fair bits $\xi_{i,p}$ drawn afresh, set
 \[
  V_i=\sum_{p=p_i}^{t_i+1}\xi_{i,p}a_p .
 \]
@@ -212,25 +219,26 @@ frequency in its group. For each such frequency,
  \E\left|\mathrm e\bigl(r[V_i]_{2^n}/2^n\bigr)-1\right|^2
        \ge c_0>0
 \]
-with $c_0$ absolute. Indeed $c_p\ne0$ forces at least one of
-$|q_p|,|q_{p+1}|$ to be at least $1/7$. Since the sum includes
-the position just beyond the cell, on an occupied cell the mean
-character over the fair bits has modulus at most $\cos(\pi/7)$.
-Such a cell has probability at least $1/12000$ for large $n$.
-Writing $\mathcal D_vG(y)=G(y+v)-G(y)$, Parseval and independence
-bound the mass in \eqref{shifts_and_residues_low} for this $j$ by
+with $c_0$ absolute. Indeed, $c_p\ne0$ forces at least one of
+$|q_p|,|q_{p+1}|$ to be at least $1/7$. The sum includes the
+position just beyond the cell. Hence on an occupied cell the mean
+of the character over the fair bits has modulus at most $\cos(\pi/7)$.
+The probability of choosing an occupied cell is at least $1/12000$
+for large $n$. Write $\mathcal D_vG(y)=G(y+v)-G(y)$. By Parseval
+and independence, the mass in \eqref{shifts_and_residues_low} for
+this $j$ is at most
 \begin{equation}\label{shifts_and_residues_mixed}
  c_0^{-m}\E\|\mathcal D_{V_1}\cdots\mathcal D_{V_m}G\|_2^2,
 \end{equation}
 where the norm uses uniform probability modulo $2^n$.
 
 \paragraph{One comparison interval.}
-Fix the cells and their bits. For difference $i$ use the bits
-of $y$ from time $2p_i$ up to time $2p_{i+1}$, with last end
-time $n$. Each interval has length at least $8L_i$. Indeed
-$p_{i+1}-j\ge10L_i$, $p_i-j<L_i$ and
-$n-2p_m\ge n^{0.8}-2L_m\ge8L_m$. If $s$ is the end time,
-all later shifts vanish modulo $2^s$.
+Fix the cells and their bits. For the $i$th difference, read the
+bits of $y$ from time $2p_i$ up to time $2p_{i+1}$, taking the end
+time of the last interval to be $n$. Each interval has length at
+least $8L_i$, since $p_{i+1}-j\ge10L_i$, $p_i-j<L_i$ and
+$n-2p_m\ge n^{0.8}-2L_m\ge8L_m$. If $s$ is the end time, all
+later shifts vanish modulo $2^s$.
 
 Take any translate $Y$ of $y$ by a subset of the preceding
 shifts. In row $k$ compare the paths from
@@ -249,52 +257,60 @@ $v\ge0$ integral and
 \[
  v+\log_2(2+|u|)\ll n^{0.65}+L_i/P+1 .
 \]
-Indeed for $l=t_i+1-p_i\le\lceil L_i/P\rceil$ the sum multiplied
-by $3^l$ is an integer bounded by $4^{l+1}$. The fixed multiplier
+Indeed, let $l=t_i+1-p_i\le\lceil L_i/P\rceil$. Multiplying the sum
+by $3^l$ gives an integer bounded by $4^{l+1}$. The fixed multiplier
 $\alpha_k$ adds only $\log_2\alpha_k$ to the logarithmic bound
 and requires no extra factor in the denominator.
 
-Conditional on the bits read, the first state has uniform
-remaining bits since its slope in the unread quotient is the odd
-integer $\alpha_k3^{H+e_k}$. By \cref{pair_low_digits} we may use an integer
-lift of this state, keeping the exact rational displacement.
-Apply \cref{eng_pair_lemma} with $d=0$ and $I=u/3^v\in\Z[1/3]$.
-Its denominator exponent satisfies $\beta\le v$, so the bound
-including the term $\sqrt\beta$ gives
+Conditional on the bits already read, the remaining bits of the
+first state are uniform because its slope in the unread quotient
+is the odd integer $\alpha_k3^{H+e_k}$. By \cref{pair_low_digits}
+we may use an integer lift of this state while retaining the exact
+rational displacement. Apply \cref{eng_pair_lemma} with $d=0$ and
+$I=u/3^v\in\Z[1/3]$. The denominator exponent of the intercept
+satisfies $\beta\le v$. Including the term $\sqrt\beta$ gives
 \[
  \Pr(\text{failure to coalesce by }s\mid y\bmod 2^{2p_i})
      \ll\sqrt{\frac{1+v+\log_2(2+|u|)}{L_i}} .
 \]
-This also holds for zero displacement, when failure is impossible.
-Since $L_i\ge n^{0.7}$, if all the prefix counts satisfy their
-bounds, the conditional probability that at least one comparison
-fails is at most $c_1\ell/\sqrt P$ with $c_1$ absolute, for
-large $n$ at fixed $P$. This is a union bound on the rows.
+The bound also holds for zero displacement, when failure is impossible.
+Suppose all prefix counts satisfy their bounds. Since $L_i\ge n^{0.7}$,
+a union bound over the rows shows that the conditional probability of
+at least one failure is at most $c_1\ell/\sqrt P$, with $c_1$ absolute,
+for large $n$ at fixed $P$.
 
 \paragraph{Cancellation and conditioning.}
-Success or failure is known at time $s$. On success in every row,
-each compared pair has both equal sites and equal counts at $s$.
-Adding a later shift $V$ changes the two sites in row $k$ by
-the same amount $\alpha_k3^{J_s+e_k}V/2^s$, since $2^s$ divides $V$
-in $\Z_2$ and the count $J_s$ is common. The same holds for any
-sum of later shifts. Consequently the two values of $G$ agree
-for every later choice.
+By time $s$ we know whether each comparison has succeeded. On success
+in every row, the two paths in each pair have the same site and the
+same count at $s$. Adding a later shift $V$ changes both sites in
+row $k$ by
+\[
+ \alpha_k3^{J_s+e_k}V/2^s.
+\]
+Indeed, $2^s$ divides $V$ in $\Z_2$ and the count $J_s$ is common
+to the two paths. The same holds for any sum of later shifts.
+Consequently the two values of $G$ agree for every choice of later
+shifts.
 
 A nonzero mixed difference therefore requires a branch with a
-failure in every interval. Indeed success in the first interval
-would cancel the entire difference. Otherwise one of the two
-remaining mixed differences is nonzero, and we continue with
-it. Each choice of adding or omitting a shift is common to all
-rows, so there are at most $2^m$ branches.
+failure in every interval. Success in the first interval would
+cancel the entire difference. Otherwise at least one of the two
+remaining mixed differences is nonzero. Repeat the argument for
+such a difference. The choice to add or omit each shift is common
+to all rows, so there are at most $2^m$ branches.
 
 On a fixed branch the translates are deterministic. Each prefix
 count is marginally binomial since the input in that row has
 uniform low bits. By \cref{lem_binomial_estimates} the probability
-of any bad prefix is $O(\ell m\exp(-c_2n^{0.12}))$. At the start
-of an interval earlier failures and the current prefix bounds
-are known. Thus successive conditioning bounds the probability
-of failure in every interval with all prefixes good by
-$(c_1\ell/\sqrt P)^m$. No future prefix is conditioned on.
+that any prefix count violates its bound is
+\[
+ O(\ell m\exp(-c_2n^{0.12})).
+\]
+At the start of each interval we know all earlier failures and
+whether the current prefix counts satisfy their bounds. Successive
+conditioning therefore bounds the probability of failure in every
+interval with all prefix bounds satisfied by $(c_1\ell/\sqrt P)^m$.
+We never condition on a future prefix.
 
 Since the squared difference is at most $4^m$,
 \eqref{shifts_and_residues_mixed} is at most
@@ -302,9 +318,10 @@ Since the squared difference is at most $4^m$,
  (8/c_0)^m\left((c_1\ell/\sqrt P)^m+
                    O(\ell m\exp(-c_2n^{0.12}))\right).
 \]
-Taking $P$ sufficiently large gives $O_{c,\ell,\boldsymbol\alpha}(n^{-c})$ even
-after summing over at most $n$ choices of $j$. The threshold
-inherits the ineffectivity of \cref{lem_occupied_cells}.
+For sufficiently large $P$ the bound is
+$O_{c,\ell,\boldsymbol\alpha}(n^{-c})$ even after summing over at
+most $n$ choices of $j$. The threshold inherits the ineffectivity
+of \cref{lem_occupied_cells}.
 \end{proof}
 
 \subsection{Restarting on a real interval}
@@ -316,9 +333,12 @@ $1\le i\le\ell$. Write
  \qquad \widetilde f_i=f_i-\varpi^{\mathcal C}_F(\mathcal S_i).
 \]
 Extend $f_i$ by zero on the nonpositive integers before centering.
-Take $\mathbf d\in\Z^\ell$, $\mathbf b\in[0,b_0]^\ell$ with
-$d_1=b_1=0$ and write $D(\mathbf d)=\max_i d_i-\min_i d_i$.
-For $z$ uniform with respect to length on $I_0$ and $w$ real put
+Let $\mathbf d\in\Z^\ell$ and $\mathbf b\in[0,b_0]^\ell$ satisfy
+$d_1=b_1=0$. Define the spread by
+\[
+ D(\mathbf d)=\max_i d_i-\min_i d_i.
+\]
+For $z$ uniform with respect to length on $I_0$ and $w$ real, set
 \begin{equation}\label{shifts_and_residues_real}
  \Xi_\ell(w,\mathbf d,\mathbf b)
    =\E_z\prod_{i=1}^{\ell}
@@ -329,10 +349,10 @@ We keep $\mathbf b$ fixed through the restarts. All estimates
 are uniform in the indicated range of $\mathbf b$. No separation
 of its coordinates is needed for the restart.
 
-Two comparisons allow us to remove the additive part of the
-iterate and to round the counts. The first permits the exponent
-to depend on the word of the path being compared. The second
-will apply after sampling a fresh point.
+Two comparisons let us remove the additive part of the iterate
+and round the counts. In the first, the exponent may depend on the
+parity word of the path under consideration. The second applies
+after we sample a new real point.
 
 \begin{lemma}[One-path comparisons]\label{lem_one_path_comparisons}
 Let $f$ be the indicator of any set of $F$-labels.
@@ -354,8 +374,8 @@ $O((1+\E|H-r|)/\sqrt w)$,
 \begin{equation}\label{shifts_and_residues_meeting}
  T^{n+m}x=T^m x',\qquad J_{n+m}(x)=r+J_m(x').
 \end{equation}
-Both paths up to these dates have binary logarithms at least
-$w_1-n-m-O(1)$. This includes $n=0$.
+Up to the respective times in this identity, both paths have binary
+logarithms at least $w_1-n-m-O(1)$. This includes $n=0$.
 \item[\textup{(b)}] Let $z$ be uniform on a fixed nondegenerate
 compact interval of positive reals, or on any of its translates
 by $b\in[0,b_0]$. For $v\in\R$, $h\in\Z$ and
@@ -371,11 +391,11 @@ enters only through the thresholds on $w$ and $H_0$.
 \end{lemma}
 
 \begin{proof}
-For \textup{(a)} condition first on the fractional part $\phi$ of
-$y$. Then $\lfloor y\rfloor$ is uniform on consecutive integers,
-so the first $n+m$ low bits, $m=\lfloor w/4\rfloor$, differ from
-uniform in total variation by $O(2^{n+m-w_1})$. Given the first
-$n$ bits, the integers
+For \textup{(a)}, first condition on the fractional part $\phi$ of
+$y$. Then $\lfloor y\rfloor$ is uniform on consecutive integers.
+The law of its $n+m$ lowest bits, with $m=\lfloor w/4\rfloor$,
+differs from the uniform law by $O(2^{n+m-w_1})$ in total variation.
+Given the first $n$ bits, the integers
 \[
  \begin{aligned}
  T^n\lfloor y\rfloor&=3^H2^{-n}(y-\phi)+U_n(\lfloor y\rfloor),\\
@@ -390,15 +410,15 @@ terms in $y$ gives
  \frac{|I|}{1+3^{|H-r|}}
      \le 1+U_n(\lfloor y\rfloor)+3^H2^{-n}.
 \]
-For fair bits the smaller-slope input has $m$ uniform low bits,
-so \cref{eng_pair_lemma} applies with offset $|H-r|$.
-On coalescence the two sites agree. The smaller-slope path
-makes $|H-r|$ more odd steps during this comparison, giving
-\eqref{shifts_and_residues_meeting} in either ordering of the slopes.
-This gives equal values in \eqref{shifts_and_residues_round}
-by \cref{tracks_avoiding_finite_sets}. Indeed the starting heights
-are at least $w_1-O(1)$ and $w_1-n-O(1)$ for lengths $n+m$ and
-$m$, respectively.
+For fair bits the input with smaller slope has $m$ uniform low bits,
+so \cref{eng_pair_lemma} applies with offset $|H-r|$. At coalescence
+the two sites agree, and the path with smaller slope has taken
+$|H-r|$ more odd steps during the comparison. This proves
+\eqref{shifts_and_residues_meeting} for either ordering of the slopes.
+The two values in \eqref{shifts_and_residues_round} then agree by
+\cref{tracks_avoiding_finite_sets}. Indeed, the starting heights are
+at least $w_1-O(1)$ and $w_1-n-O(1)$ for paths of lengths $n+m$
+and $m$, respectively.
 
 Uniform bits give fair parity words by \cref{lemma_parity_bijection},
 so $\E 3^H=2^n$ and $\E\sqrt{U_n}\ll1$.
@@ -409,11 +429,11 @@ For the second bound the recursion of
  \frac{1+\sqrt3}{2\sqrt2}\,\E\sqrt{U_i}+1
 \]
 with coefficient less than one. These two bounds control the
-mean square root of the logarithm in the pair estimate. The
-coalescence test depends only on the $n+m$ bits at fixed $\phi$,
-by \cref{pair_low_digits}. Returning to the actual bits costs
-$O(2^{n+m-w_1})$ in that probability and $O(n2^{n-w_1})$ in
-the mean of $|H-r|$. This proves \eqref{shifts_and_residues_round}.
+expectation of the square root of the logarithm in the pair estimate.
+The coalescence test depends only on the $n+m$ bits at fixed $\phi$
+by \cref{pair_low_digits}. Returning to the actual bit law costs
+$O(2^{n+m-w_1})$ in the coalescence probability and $O(n2^{n-w_1})$
+in the mean of $|H-r|$. This proves \eqref{shifts_and_residues_round}.
 
 For \textup{(b)} condition on the fractional part of the smaller
 real argument. The larger floor is $3^{|h|}$ times the smaller
@@ -424,9 +444,9 @@ same avoidance argument applies.
 \end{proof}
 
 \paragraph{The count experiment.}
-At the current parameters choose the least index $p$ minimizing
-$d_p$. This choice precedes all random draws. For
-$y=2^w3^{d_p}(z+b_p)$ put
+For the current parameters, let $p$ be the least index minimizing
+$d_p$. We choose this index before any random draws. For
+$y=2^w3^{d_p}(z+b_p)$ define
 \[
  e_i=d_i-d_p,\qquad c_i=2^w3^{d_i}(b_i-b_p),\qquad
  I_i(\phi)=\lfloor3^{e_i}\phi+c_i\rfloor .
@@ -445,12 +465,11 @@ uniform modulo $2^n$, independently. Run the $\ell$ paths from
  x_i=3^{e_i}u+I_i(\phi),\qquad J_i=J_n(x_i)
                     \quad(1\le i\le\ell).
 \end{equation}
-Here and below $J_i$ in a tuple denotes the count for row $i$
-over the whole block. Conditional on $\phi$ each word separately
-consists of independent fair bits by \cref{lemma_parity_bijection}.
-The joint law can depend on all the intercepts. For instance,
-if $\mathbf d=\mathbf0$ and all $2^wb_i$ are integer multiples
-of $2^n$, all words agree.
+In a tuple, $J_i$ denotes the count in row $i$ over the whole block.
+Conditional on $\phi$, the bits within each parity word are independent
+and fair by \cref{lemma_parity_bijection}. The joint law of the words
+can depend on all the intercepts. For instance, if $\mathbf d=\mathbf0$
+and all $2^wb_i$ are integer multiples of $2^n$, all words agree.
 
 \begin{proposition}[Restart on a real interval]
 \label{prop_real_interval_restart}
@@ -470,21 +489,21 @@ experiment. Row one sets the new height, even when $p\ne1$.
 \end{proposition}
 
 \begin{proof}
-We first round the actual counts and average the resulting
-functions on short intervals in $y$. We then smooth the count
-events against these averages. This separates the real point from
-the whole count vector and lets us restore the exact exponents.
+We first round the observed counts and average the resulting functions
+on short intervals in $y$. Smoothing the indicators of the count
+events against these averages separates the real point from the joint
+count vector. We can then restore the exact exponents.
 
 \paragraph{1. Rounding the actual counts.}
-In row $i$ let $C_i$ be the count at the original floor. Retain
-$|C_i-n/2|\le w^{0.51}$ and round $C_i$ to the nearest multiple
+In row $i$ let $C_i$ be the count at the original floor. When
+$|C_i-n/2|\le w^{0.51}$, round $C_i$ to the nearest multiple
 $r_i$ of $\lceil w^{0.49}\rceil$, breaking ties upward. Otherwise
-set $r_i=C_i$. Each marginal is binomial up to exponentially small
-endpoint errors, since its interval has length comparable to
-$2^{w+\theta d_i}$. By \cref{lem_binomial_estimates} discarding
-all tuples with any count outside the retained range costs
-$O_\ell(\exp(-c w^{0.02}))$. Each row has $O(w^{0.02})$ retained
-rounded choices, all in $[0,n]$ for large $w$.
+set $r_i=C_i$. Each count has a binomial law up to exponentially
+small endpoint errors, since the corresponding interval has length
+comparable to $2^{w+\theta d_i}$. By \cref{lem_binomial_estimates},
+discarding tuples with any count outside the retained range costs
+$O_\ell(\exp(-c w^{0.02}))$. Each row has $O(w^{0.02})$ possible
+rounded values in the retained range, all in $[0,n]$ for large $w$.
 
 Apply \eqref{shifts_and_residues_round} to each row with its own
 rounding rule. In the product we can multiply each real argument
@@ -498,17 +517,18 @@ Divide the range of $y$ into consecutive bins of length
 \[
  B_1=2^{\gamma n+2n^{0.8}} .
 \]
-The range has length comparable to $2^{w+\theta d_p}$, so we
-can discard end fragments at exponentially small cost. Until we
-restore them take $y$ uniform on the union of the full bins.
-For row $i$ and a fixed retained rounded value $r$ write
+The range has length comparable to $2^{w+\theta d_p}$, so discarding
+the end fragments introduces an exponentially small error. Until
+we restore those fragments, let $y$ be uniform on the union of the
+full bins. For row $i$ and a fixed retained rounded value $r$, write
 \[
  A_{i,r}(y)=\widetilde f_i
    \bigl(\lfloor3^r2^{-n}(3^{e_i}y+c_i)\rfloor\bigr).
 \]
-Let $\bar A_{i,r}$ be its mean with respect to length on each
-bin. Its real argument traverses length $L_1$ on one bin and
-length $L_2$ on the union of full bins, where
+Let $\bar A_{i,r}$ denote the mean of this function on each bin
+with respect to length. The argument of the floor ranges over an
+interval of length $L_1$ on a single bin and of length $L_2$ on
+the union of the full bins, where
 \[
  \log_2 L_1=2n^{0.8}+\theta(r-n/2+e_i),\qquad L_2>2^{w/2}.
 \]
@@ -516,14 +536,15 @@ Indeed $e_i\le w^{0.62}$ and $|r-n/2|\le 2w^{0.51}$, so
 $n^{0.8}\le\log_2 L_1\le3n^{0.8}$ eventually. The full image
 has length comparable to $2^{w+\theta d_i-n+\theta r}$.
 
-Choose a bin uniformly and take two independent uniform real
-points in it. Each specified pair of floors in row $i$ has
-probability $O(1/(L_1 L_2))$. A unit interval meets at most two
-bin interiors in the new coordinate and the number of bins is
-$L_2/L_1$. The floors differ by $O(L_1)$. For each possible
-difference drop the bin restriction and count on the full range
-of the first floor. By \cref{eng_pair_lemma} on
-$\lfloor w/4\rfloor$ bits the fraction with different labels is
+Choose a bin uniformly, then draw two independent uniform real
+points in that bin. In row $i$ the probability of any specified
+pair of floors is $O(1/(L_1 L_2))$. Indeed, a unit interval in
+the new coordinate meets at most two bin interiors, and there
+are $L_2/L_1$ bins. The two floors differ by $O(L_1)$. For each
+possible difference, drop the bin restriction and let the first
+floor range over its full interval. By \cref{eng_pair_lemma} on
+$\lfloor w/4\rfloor$ bits, the fraction of pairs with different
+labels is
 \[
  O\left(\sqrt{\frac{1+\log_2 L_1}{w}}\right)=O(w^{-0.1}).
 \]
@@ -533,29 +554,29 @@ even after such a shift, are at least $w-n-O(w^{0.62})$, so
 $O(L_1)$ differences, each with $O(L_2w^{-0.1})$ bad pairs,
 gives probability $O(w^{-0.1})$ of unequal indicator values.
 
-This probability equals $\E|A_{i,r}-\bar A_{i,r}|$, since both
-quantities in a bin of indicator mean $q$ are $2q(1-q)$.
-Consequently
+This probability equals $\E|A_{i,r}-\bar A_{i,r}|$. Conditional on
+a bin in which the indicator has mean $q$, both the disagreement
+probability and the mean absolute deviation are $2q(1-q)$. Hence
 \[
  \E\bigl[\ind_{\{|C_i-n/2|\le w^{0.51}\}}
           |A_{i,r_i}-\bar A_{i,r_i}|\bigr]
  \le \sum_r \E|A_{i,r}-\bar A_{i,r}|\ll w^{-0.08},
 \]
-where the sum is over the retained rounded choices in this row.
-This permits the actual selection by $C_i$. We sum the cost over
-rows, without multiplying the numbers of rounded choices.
+where the sum runs over the retained rounded values in this row.
+The bound allows the choice to depend on $C_i$. Thus we sum the
+errors over the rows without counting all tuples of rounded values.
 
 \paragraph{3. Separating the counts from the bins.}
 For a fixed retained tuple $\mathbf h$ of exact counts, let
-$W_{\mathbf h}(y)$ be the product of the corresponding bin
-averages. Form these averages before conditioning on $\{y\}=\phi$.
-Given $\phi$,
-$u=\lfloor y\rfloor$ is uniform on a consecutive integer range
-of length comparable to $2^{w+\theta d_p}$. The event
-$\mathbf C=\mathbf h$ is a periodic test $G_\phi(u)$ of the
-form in \cref{prop_low_frequency_mass}, by the floor identity
-above. Indeed $e_i\le w^{0.62}\le n^{0.65}$ eventually since
-$n\ge0.02w$. Write $p_{\mathbf h}(\phi)$ for its period mean.
+$W_{\mathbf h}(y)$ be the product of the corresponding bin averages.
+We form these averages before conditioning on $\{y\}=\phi$.
+Conditional on $\phi$, the integer $u=\lfloor y\rfloor$ is uniform
+on a consecutive range of length comparable to $2^{w+\theta d_p}$.
+By the floor identity above, the indicator of $\mathbf C=\mathbf h$
+is a periodic function $G_\phi(u)$ of the form in
+\cref{prop_low_frequency_mass}. Indeed, $e_i\le w^{0.62}\le n^{0.65}$
+eventually since $n\ge0.02w$. Write $p_{\mathbf h}(\phi)$ for the
+mean of this indicator over a period.
 
 We bound the average of $G_\phi-p_{\mathbf h}(\phi)$ against
 $W_{\mathbf h}(u+\phi)$. Smooth the centered test over integer
@@ -572,21 +593,21 @@ outside \eqref{shifts_and_residues_low} the multiplier satisfies
  \left|\frac1M\sum_{j=0}^{M-1}\mathrm e(jr/2^n)\right|
        \ll \frac{2^n}{M|r|}\ll 2^{-n^{0.8}/2}.
 \]
-On the remaining nonzero frequencies use
-\cref{prop_low_frequency_mass} with $c=2\ell+4$. By Parseval
-the smoothed test has mean square $O_\ell(n^{-2\ell-4})$ on a
-period, hence also on the integer range since the period occupies
-an exponentially small fraction of it. Cauchy--Schwarz gives
-error $O_\ell(n^{-\ell-2})$ per exact tuple, enough to sum over
-$(n+1)^\ell$ tuples. In particular we never divide by the
-probability of a count tuple.
+For the remaining nonzero frequencies, apply
+\cref{prop_low_frequency_mass} with $c=2\ell+4$. By Parseval the
+smoothed test has mean square $O_\ell(n^{-2\ell-4})$ over a period.
+The same bound holds on the integer range because one period occupies
+an exponentially small fraction of that range. Cauchy--Schwarz gives
+an error of $O_\ell(n^{-\ell-2})$ per exact tuple. We can sum this
+bound over $(n+1)^\ell$ tuples without dividing by the probability
+of any tuple.
 
-At fixed $\phi$ the mean of $W_{\mathbf h}(u+\phi)$ on the integer
-range differs from its real mean by $O(1/B_1)$, by rounding at
-the bin boundaries. The period probabilities sum to at most one,
-and the original fractional part differs from uniform in total
-variation by $O(2^{-w-\theta d_p})$ by counting unit intervals.
-Thus, with sums over the retained tuples,
+For fixed $\phi$, the mean of $W_{\mathbf h}(u+\phi)$ over the
+integer range differs from its real mean by $O(1/B_1)$ because of
+rounding at the bin boundaries. The period probabilities sum to at
+most one. Counting unit intervals shows that the law of the original
+fractional part differs from uniform by $O(2^{-w-\theta d_p})$ in
+total variation. Thus, summing over the retained tuples,
 \[
  \sum_{\mathbf h}\E\bigl[\ind_{\{\mathbf C=\mathbf h\}}
                                   W_{\mathbf h}(y)\bigr]
@@ -598,13 +619,14 @@ The right side samples \eqref{shifts_and_residues_experiment}
 independently of the real point in the bin averages.
 
 \paragraph{4. Restoring the exact counts.}
-Undo the bin averages by the same marginal bounds on this
-independent point. Restore the end fragments and use the binomial
-marginals to restore the tails. For each fixed tuple use
-\eqref{shifts_and_residues_modulus} to undo rounding on the
-independent point. The exponents change by $O(w^{0.49})$ at
-heights at least $w-n-O(w^{0.62})$, for a cost
-$O_\ell(w^{-0.01})$. The arguments before flooring are now
+By the same marginal bounds, we can replace the bin averages by
+the functions with rounded exponents evaluated at the independent
+point. We restore the end fragments and then the tails, using the
+binomial marginals. For each fixed tuple,
+\eqref{shifts_and_residues_modulus} allows us to reverse the
+rounding at the independent point. The exponents change by
+$O(w^{0.49})$ at heights at least $w-n-O(w^{0.62})$, at a cost
+of $O_\ell(w^{-0.01})$. The arguments before flooring are now
 \[
   2^{w-n}3^{d_i+J_i}(z+b_i)
      =2^{w'}3^{d_i'}(z+b_i).
@@ -612,23 +634,23 @@ $O_\ell(w^{-0.01})$. The arguments before flooring are now
 This proves \eqref{shifts_and_residues_restart}.
 \end{proof}
 
-At each repetition we choose the row of least slope anew and
-recompute the intercepts at the new parameters. The estimate
-compares averages of the product. It gives no assertion of
-independence between the original point and its observed counts.
+At each restart we select the row of least slope anew and recompute
+the intercepts at the new parameters. The estimate compares averages
+of the product. It does not imply that the original point and its
+observed counts are independent.
 
 \subsection{Separated scales}
 
-Iteration down to a fixed fraction of the initial height gives
-a normal limit on any collection of rows whose exponents are
-mutually far apart. We state the resulting comparison also for
-subsequences on which two limiting displacements agree.
+Iterating the restart down to a fixed fraction of the initial height
+gives a normal limit for any collection of rows whose exponents are
+mutually far apart. The comparison also applies along subsequences
+on which two limiting displacements agree.
 
 \begin{lemma}[Accumulated counts at separated exponents]
 \label{lem_shifts_normal_counts}
-Let $w\to\infty$, $D(\mathbf d)=o(w^{0.62})$ and fix a sufficiently
+Let $w\to\infty$ with $D(\mathbf d)=o(w^{0.62})$ and fix a sufficiently
 small $\delta>0$. There are deterministic even block lengths
-$n_1,\ldots,n_m$ with $m$ fixed at this $\delta$ and
+$n_1,\ldots,n_m$, with $m$ fixed for this $\delta$, such that
 \[
  w_* = w-\gamma\sum_{j=1}^m n_j=\delta w+O_\delta(1).
 \]
@@ -656,11 +678,11 @@ with error $o(1)$. All assertions allow varying $\mathbf b$.
 \end{lemma}
 
 \begin{proof}
-Two rows in one block read the same bits. The product of their
-parity signs at each time is known before reading the next bit.
-We show that the average of these products vanishes for each
-separated pair. This determines the conditional variance needed
-for the joint normal limit.
+Two rows in one block read the same bits. At each step the product
+of their parity signs is known before the next bit is read. For
+each separated pair we show that the average of these products
+tends to zero. This determines the conditional variance needed for
+the joint normal limit.
 
 \paragraph{One block.}
 Fix the fractional part in \eqref{shifts_and_residues_experiment}.
@@ -673,10 +695,11 @@ bits of $u$, each parity is the next bit or its complement. Put
  \varepsilon^{ik}_t=(-1)^{\xi_{i,t}+\xi_{k,t}} .
 \]
 The gap $g_t$ is a martingale with increments bounded by one.
-Stopping $(g_t-g)^2-t$ at the first exit of $|g_t|$ from
-$[|g|/2,2|g|]$ or at $n$ bounds the exit probability by
-$4n/g^2=o(1)$, since the stopped square has expectation at most
-$n$ by the conditional variance bound.
+Stop $(g_t-g)^2-t$ when $|g_t|$ first leaves $[|g|/2,2|g|]$
+or at time $n$, whichever comes first. The exit probability is
+at most $4n/g^2=o(1)$, since the conditional variance bound gives
+an expectation of at most $n$ for the squared displacement at the
+stopping time.
 
 For $t+l<n$ and $l\ge\epsilon n$ with $\epsilon>0$ fixed,
 condition on the first $t$ bits. Both states are affine in the
@@ -691,21 +714,26 @@ of $\varepsilon^{ik}_{t+l}$ is at most
    =\erfc\left(\frac{\min_{r\in\Z}|g_t-2^{l-1}r|}{\sqrt l}\right)+o(1).
 \]
 On $|g|/2\le |g_t|\le2|g|$ the minimum is $|g_t|$ for large $w$,
-since $|g|\le w^{0.62}$. The bound there is uniformly $o(1)$ by
-the separation of the pair. Since $\varepsilon^{ik}_t$ is already known,
-these lags together contribute $o(1)$ to the second moment of
-$n^{-1}\sum_{t<n}\varepsilon^{ik}_t$, including the exit probability.
+since $|g|\le w^{0.62}$. Separation makes the bound uniformly
+$o(1)$ on this event. Since $\varepsilon^{ik}_t$ is already known,
+the long lags, even after accounting for exits, contribute $o(1)$
+to the second moment of
+\[
+ n^{-1}\sum_{t<n}\varepsilon^{ik}_t.
+\]
 Shorter lags contribute $O(\epsilon+1/n)$. Letting $\epsilon$
-decrease proves convergence of the average to zero in second norm.
+decrease proves convergence of the average to zero in mean square.
 
 It follows that the block counts satisfy
 \begin{equation}\label{shifts_and_residues_normal}
  \mathcal L\left(\left(\frac{J_i-n/2}{\sqrt n}\right)_{i\in K}\right)
        \Rightarrow \bigotimes_{i\in K}N(0,1/4).
 \end{equation}
-Indeed, for fixed real coefficients $a_i$, the increment
-$D_t=n^{-1/2}\sum_{i\in K}a_i(\xi_{i,t}-1/2)$ has conditional
-mean zero and conditional variance
+Indeed, for fixed real coefficients $a_i$, define the increment
+\[
+ D_t=n^{-1/2}\sum_{i\in K}a_i(\xi_{i,t}-1/2).
+\]
+It has conditional mean zero and conditional variance
 \[
  v_t=\frac1{4n}\left(\sum_{i\in K}a_i^2+
        2\sum_{\substack{i,k\in K\\i<k}}a_i a_k \varepsilon^{ik}_t\right).
@@ -713,47 +741,50 @@ mean zero and conditional variance
 The conditional mean $q_t$ of $\exp(\mathrm iD_t)$ is
 $1-v_t/2+O_{\mathbf a}(n^{-3/2})$. Thus $\prod_{t<n}q_t$
 tends in probability to $\exp(-\sum_{i\in K}a_i^2/8)$ and
-its reciprocal stays bounded. The exponential of $\mathrm i$
-times the running sum divided by the running product is a
-bounded martingale of mean one. Multiplying back gives the
-limiting characteristic function. Bounded marginal second
-moments give tightness, so \cref{lem_probability_compactness}
-and uniqueness of characteristic functions prove
-\eqref{shifts_and_residues_normal}. This proof is uniform in
-the intercepts, including the choice of fractional part.
+its reciprocal stays bounded. Take the exponential of $\mathrm i$
+times the running sum of increments. Dividing this exponential by
+the running product of the conditional means gives a bounded
+martingale of mean one. Multiplying by the product and taking
+expectations gives the limiting characteristic function. Bounded
+marginal second moments give tightness, so
+\cref{lem_probability_compactness} and uniqueness of characteristic
+functions prove \eqref{shifts_and_residues_normal}. The argument
+is uniform in the intercepts, including the choice of fractional
+part.
 
 \paragraph{Successive blocks.}
-Choose $m$ nearest to $\ln\delta/\ln(1-\gamma/20)$,
-$r=\delta^{1/m}$ and $n_j$ nearest even to
+Choose $m$ nearest to $\ln\delta/\ln(1-\gamma/20)$, set
+$r=\delta^{1/m}$ and let $n_j$ be the even integer nearest to
 $(1-r)r^{j-1}w/\gamma$. These lengths give the asserted $w_*$.
 As $\delta\downarrow0$, $(1-r)/\gamma\to1/20$, strictly inside
-$(0.02,0.2)$. At fixed small $\delta$ run all $m$ experiments,
-even after a failure of a restart hypothesis. Each row separately
-concatenates independent fair words, since its next word is
-uniform conditional on the past. This gives the asserted
-marginal moments.
+$(0.02,0.2)$. For fixed small $\delta$ we run all $m$ experiments
+even if a restart hypothesis fails. Within each row the successive
+words are independent and fair, since each new word is uniform
+conditional on the past. This gives the asserted marginal moments.
 
-At the start of block $j$ the deviations of the height from
-$r^{j-1}w$ and of each gap from its initial value are tight
-after division by $\sqrt w$. Thus with probability tending to
-one all lengths are admissible at the actual heights, and so
-are all spreads since $D(\mathbf d)=o(w^{0.62})$. To compare
-integrals we stop at the first failure of either bound and pay
-at most twice its probability. Otherwise the errors in
-\eqref{shifts_and_residues_restart} add in expectation, since
-each is an estimate at the current parameters conditional on
-the previous experiments. Their total is $o(1)$ at fixed
-$\delta$. This proves \eqref{shifts_and_residues_iterated}.
+At the start of block $j$, the deviations of the height from
+$r^{j-1}w$ and of each gap from its initial value are tight after
+division by $\sqrt w$. With probability tending to one, all lengths
+are therefore admissible at the actual heights. The spreads are
+also admissible with probability tending to one, since
+$D(\mathbf d)=o(w^{0.62})$. We stop comparing integrals at the first
+failure of either bound. The resulting error is at most twice the
+probability of such a failure. Up to that time the errors in
+\eqref{shifts_and_residues_restart} add in expectation because the
+estimate holds at the current parameters conditional on the previous
+experiments. Their total is $o(1)$ at fixed $\delta$. This proves
+\eqref{shifts_and_residues_iterated}.
 
 For the pairs in $K$, all absolute gaps at block starts lie
 between half and twice their initial values with probability
 tending to one. Hence the conditional characteristic function
-in block $j$ converges in probability to the one in
-\eqref{shifts_and_residues_normal} with arguments scaled by
-$\lim_{w\to\infty}\sqrt{n_j/w}$. Boundedness gives convergence
-in first mean. Conditioning from the last block to the first
-allows these replacements successively. The variances add to
-$v_\delta$ in the limit.
+in block $j$ converges in probability to the characteristic
+function of the normal law in \eqref{shifts_and_residues_normal},
+with arguments scaled by $\lim_{w\to\infty}\sqrt{n_j/w}$.
+By boundedness the expected absolute difference tends to zero.
+Conditioning from the last block to the first, we can replace
+each conditional characteristic function by its limit in turn.
+The limiting variances sum to $v_\delta$.
 
 \paragraph{Testing the limiting displacements.}
 Suppose $\mathbf A/\sqrt w\Rightarrow\mathbf Z$. Restrict both
@@ -766,14 +797,14 @@ arguments before flooring are
 \[
  2^{w_*}3^{d_i+A_i}(z+b_i).
 \]
-Here $A_i$ is integral by evenness of the lengths. Within each
-cell use a single representative, multiplying its coordinates
-by $\sqrt w$ and taking floors. All heights on the box are
-$\delta w+o(w)$. By \eqref{shifts_and_residues_modulus} the
-integrated cost of using these representatives for either law
-is $O_\ell(\eta/\sqrt\delta)+o(1)$. Let the mesh decrease and
-the box grow at fixed $\delta$, using the second moments for
-the tails. This proves the substitution.
+Each $A_i$ is an integer since the block lengths are even.
+Choose a single representative in each cell, multiply its coordinates
+by $\sqrt w$ and take floors. All heights in the box are
+$\delta w+o(w)$. By \eqref{shifts_and_residues_modulus}, using these
+representatives under either law changes the integral by at most
+$O_\ell(\eta/\sqrt\delta)+o(1)$. At fixed $\delta$, let the mesh
+decrease and the box grow. The second moments control the tails,
+which completes the substitution.
 \end{proof}
 
 \begin{lemma}[Separated scales]\label{lem_separated_scales}
@@ -802,23 +833,24 @@ this gives
                  \big]+o(1).
 \end{aligned}
 \end{equation}
-The product is taken at a common $z$. Its second factor has
-modulus at most one. Replacing the variance of $Z_1$ by
-$1/(4\gamma)$ costs $O(\delta)$ in total variation, since the
-derivative of the normal density in the variance has bounded
-first norm on compact positive variance intervals. Now
-\cref{tracks_normal_averages} applies with parameter $w$,
-height $w_*$ and this fixed variance. The upper limit of the
-second norm of the first factor on $I_0$ tends to zero as
-$\delta\downarrow0$. Cauchy--Schwarz proves the lemma.
+Both factors are evaluated at the same $z$. The second has modulus
+at most one. Replacing the variance of $Z_1$ by $1/(4\gamma)$ costs
+$O(\delta)$ in total variation. Indeed, the derivative of the normal
+density with respect to the variance has a uniformly bounded absolute
+integral whenever the variance lies in a compact subinterval of the
+positive reals. We can now apply \cref{tracks_normal_averages} with
+parameter $w$, height $w_*$ and this fixed variance. The upper limit
+of the root mean square of the first factor on $I_0$ tends to zero
+as $\delta\downarrow0$. Cauchy--Schwarz proves the lemma.
 \end{proof}
 
 \subsection{First entry into a band of heights}
 
 The first height in \eqref{shifts_and_residues_restart} follows
 a walk with independent increments $-1+\theta\xi$ for fair bits
-$\xi$. We need a bound on where this walk first enters a given
-band. We then reduce the original integral to that band.
+$\xi$. To reduce the original integral to a band of heights, we
+bound the distribution of the point at which the walk first enters
+the band.
 
 \begin{lemma}[Phase of first entry]\label{lem_phase_first_entry}
 Fix $\bar w>0$. Start the walk at $N>\bar w$ and let $\bar w+s$
@@ -833,9 +865,12 @@ with an absolute constant $c$.
 \begin{proof}
 The negative drift $-\gamma$ ensures a crossing almost surely,
 and the last step down has size one. If the number of ones at
-the crossing is $k$, the time must be
-$t=\lceil N-\bar w+\theta k\rceil$. Thus the probability of
-this count is at most $\Pr(\operatorname{Bin}(t,1/2)=k)$.
+the crossing is $k$, the crossing time is
+\[
+ t=\lceil N-\bar w+\theta k\rceil.
+\]
+The probability of this count is therefore at most
+$\Pr(\operatorname{Bin}(t,1/2)=k)$.
 For $N\ge2\bar w$ and $0\le k\le10N$ we have $t\asymp N$ and
 \[
  k-t/2=\gamma(k-k_*)+O(1),\qquad
@@ -850,25 +885,26 @@ For $k>10N$ we have $t\asymp k$ and $k-t/2\gg k$, so the same
 binomial estimate gives an exponentially small total.
 
 Group the indices into blocks of $\lfloor\sqrt N\rfloor$ on
-either side of $k_*$. In each full block the fractional parts
-of $N-\bar w+\theta k$ are asymptotically uniform, uniformly in
-the initial phase, since $\theta$ is irrational. Indeed each
-fixed nonconstant harmonic has bounded geometric sum. Approximate
-an interval indicator above and below by continuous periodic
-functions with integrals arbitrarily close, and these uniformly
-by trigonometric polynomials. Here $s$ is the fractional part
-minus one, except at an integer where it is zero. Including
-endpoints, the fraction eligible in each block is at most
-$|\mathcal J|+o(1)$. A partial block can be enlarged for this
-count. At block distance $j$ from the center the maximum of the
+either side of $k_*$. In each full block the fractional parts of
+$N-\bar w+\theta k$ are asymptotically uniform, uniformly in the
+initial phase, since $\theta$ is irrational. Indeed, the geometric
+sum for each fixed nonconstant harmonic is bounded. To pass to
+intervals, bound the indicator above and below by continuous
+periodic functions with arbitrarily close integrals. Approximate
+both functions uniformly by trigonometric polynomials. The phase
+$s$ equals the fractional part minus one, except at an integer,
+where it is zero. Thus the fraction of indices in each block
+that give a phase in the interval is at most $|\mathcal J|+o(1)$,
+including the endpoints. We can enlarge a partial block for this
+count. At block distance $j$ from the center, the maximum of the
 Gaussian bound times the block length is $O(\exp(-c'j^2))$.
-Summing gives the assertion.
+Summing over the blocks gives the assertion.
 \end{proof}
 
-The next step uses a bound on the integral at large spread.
-For two rows \cref{lem_separated_scales} supplies it. For three
-rows a large spread can leave two exponents close, so the bound
-will require a separate proof.
+Reducing the integral to a band requires a bound at large spread.
+For two rows, \cref{lem_separated_scales} supplies this bound. For
+three rows, two exponents can remain close even at large spread,
+so the bound requires a separate proof.
 
 \begin{lemma}[Reduction to a band]\label{lem_band_reduction}
 For the fixed rows in \eqref{shifts_and_residues_real}, assume
@@ -898,22 +934,22 @@ $\bar w\to\infty$.
 \end{lemma}
 
 \begin{proof}
-Use restarts until the first height is just above the band.
-Then use the same multiplier in every row to complete the
-crossing without changing any exponent gap.
+We restart until the first height is just above the band. To
+complete the crossing while preserving every exponent gap, we
+apply the same multiplier to all rows.
 
 \paragraph{Descent by blocks.}
-Start at $w=N$, $\mathbf d=\mathbf0$. While $w>1.02\bar w$ use
-\eqref{shifts_and_residues_restart} with $n$ nearest even to
-$w/20$. At the first updated height $w\le1.02\bar w$ use one
-extra block of even length nearest to
+Start at $w=N$, $\mathbf d=\mathbf0$. While $w>1.02\bar w$, apply
+\eqref{shifts_and_residues_restart} with $n$ the even integer nearest
+to $w/20$. At the first updated height $w\le1.02\bar w$, use one
+extra block whose length is the even integer nearest to
 \[
              (w-\bar w-\bar w^{0.75})/\gamma.
 \]
-In each block discard outcomes with any count more than
-$w^{0.51}$ from $n/2$. On retained counts stop if the new spread
-satisfies $D(\mathbf d')>(w')^{0.6}$. Thus every new application
-of the restart starts with $D(\mathbf d)\le w^{0.6}$.
+In each block discard outcomes with any count more than $w^{0.51}$
+from $n/2$. For the remaining outcomes, stop if the new spread
+satisfies $D(\mathbf d')>(w')^{0.6}$. Thus every restart begins
+with $D(\mathbf d)\le w^{0.6}$.
 
 On retained counts each regular block multiplies the first height
 by $1-\gamma/20+O(w^{-0.49})$. Since $0.2<\gamma<0.22$ by
@@ -929,17 +965,18 @@ Whenever we stop for a large spread on retained counts,
 \[
  (w')^{0.6}<D(\mathbf d')\le w^{0.6}+2w^{0.51}\le2(w')^{0.6},
 \]
-where $w$ denotes the preceding height. Indeed the spread can
-increase by at most the largest difference of two block counts.
-Thus \eqref{shifts_and_residues_spread} bounds the remaining
-integral there by $o_{\bar w}(1)$, since
-$D(\mathbf d')/\sqrt{w'}>(w')^{0.1}$. The first stop events
-are disjoint, so this bound is charged once.
+where $w$ denotes the preceding height. Indeed, the spread increases
+by at most the largest difference between two block counts. Thus
+\eqref{shifts_and_residues_spread} bounds the remaining integral at
+such a stop by $o_{\bar w}(1)$, since
+$D(\mathbf d')/\sqrt{w'}>(w')^{0.1}$. The events of first stopping
+in different blocks are disjoint, so the same bound holds for their
+total contribution.
 
-On histories still running there are boundedly many regular
-blocks per dyadic height band. The sum of the restart errors
-and discarded probabilities is therefore bounded by a constant
-depending on $\ell,I_0,b_0$ times
+Before stopping, each history has only a bounded number of regular
+blocks in each dyadic height band. The sum of the restart errors
+and the probabilities of discarded outcomes is therefore bounded
+by a constant depending on $\ell,I_0,b_0$ times
 \[
  \sum_{j\ge0}\left((2^j\bar w)^{-0.009}
           +\exp\bigl(-c(2^j\bar w)^{0.02}\bigr)\right)
@@ -958,46 +995,49 @@ satisfy
  t\le\lceil3\bar w^{0.75}/\gamma\rceil,\qquad
  |r-t/2|\le\bar w^{0.43}.
 \]
-Indeed the probability that the centered count ever exceeds
-$\bar w^{0.43}$ in absolute value up to this time is
-$O(\bar w^{0.75-0.86})$, by \cref{lem_probability_stopping}
-applied to its square minus one quarter of the elapsed time.
-Otherwise the mean drift forces the crossing by then.
+Indeed, the probability that the centered count exceeds
+$\bar w^{0.43}$ in absolute value at any step up to the stated
+time bound is $O(\bar w^{0.75-0.86})$ by
+\cref{lem_probability_stopping} applied to its square minus one
+quarter of the elapsed time. Otherwise the mean drift forces a
+crossing by then.
 
-Fix the retained $t,r$, independently of the real point in the
-integral remaining after the extra block. Apply
-\eqref{shifts_and_residues_round} on every row, taking $n=t$
-and the same deterministic exponent $r$. The height parameter
-is the actual $w$ after the extra block. The row heights differ
-by $O(w^{0.6})$ and $t=o(w)$. Each actual count $H$ satisfies
-$\E|H-r|\ll 1+\sqrt t+\bar w^{0.43}$ by its marginal binomial
-law up to exponentially small error. Thus we may multiply all
-real arguments by $3^r2^{-t}$ at cost $O_\ell(\bar w^{-0.07})$.
-Even after these $t$ steps the heights for the final comparisons
-are at least $\bar w-O(\bar w^{0.75})$, so the paths avoid $F$
-as required.
+Fix the retained values $t,r$, which are independent of the real
+point in the integral after the extra block. Apply
+\eqref{shifts_and_residues_round} to every row with $n=t$ and the
+same deterministic exponent $r$. Use the actual height $w$ after
+the extra block. The row heights differ by $O(w^{0.6})$ and
+$t=o(w)$. Each actual count $H$ has a binomial marginal law up to
+exponentially small error, so
+\[
+ \E|H-r|\ll 1+\sqrt t+\bar w^{0.43}.
+\]
+Thus we may multiply all real arguments by $3^r2^{-t}$ at cost
+$O_\ell(\bar w^{-0.07})$. Even after these $t$ steps the heights
+for the final comparisons are at least $\bar w-O(\bar w^{0.75})$,
+so the paths avoid $F$ as required.
 
 \paragraph{First entry.}
-The words of row one followed by the continuation form a sequence
-of independent fair bits if we continue freely after any discard
-or stop. Indeed each block length is determined by the past and
-the next word of row one is conditionally uniform. Discard also
-histories on which this walk already crossed $\bar w$ inside an
-earlier block. A regular block could do so only from
-$w\le2\bar w$, since the height drops by at most one per step.
-There are boundedly many such blocks. Given the starting
-parameters of each, the expected heights throughout it are at
-least $1.008\bar w$. The maximal bound for the centered count
-therefore gives probability $O(1/\bar w)$ per block. In the
-extra block the minimum expected height is
-$\bar w+\bar w^{0.75}+O(1)$, giving probability
-$O(\bar w^{-0.5})$ by the same bound.
+Extend the walk with independent fair bits after any discard or
+stop. The words of row one followed by the continuation then form
+a sequence of independent fair bits. Indeed, each block length is
+determined by the past and the next word of row one is conditionally
+uniform. Discard also any history in which this walk crossed $\bar w$
+inside an earlier block. Since the height drops by at most one per
+step, a regular block can contain such a crossing only if it starts
+at $w\le2\bar w$. There are only a bounded number of such blocks.
+Conditional on the starting parameters of each block, the expected
+heights throughout it are at least $1.008\bar w$. The maximal bound
+for the centered count therefore gives a crossing probability of
+$O(1/\bar w)$ per block. In the extra block the minimum expected
+height is $\bar w+\bar w^{0.75}+O(1)$, so the same bound gives a
+crossing probability of $O(\bar w^{-0.5})$.
 
-On the remaining event $\mathcal E$ the terminal height is
-the first entrance $\bar w+s$ of this fair walk. The unchanged
-spread is at most $w^{0.6}\le2(\bar w+s)^{0.6}$. Keeping the
-measure on $\mathcal E$ without normalization gives both the
-domination and \eqref{shifts_and_residues_reduce}.
+On the remaining event $\mathcal E$, the terminal height is the
+first entry height $\bar w+s$ of this fair walk. The unchanged
+spread is at most $w^{0.6}\le2(\bar w+s)^{0.6}$. Restricting the
+measure to $\mathcal E$ without normalizing it gives both the
+claimed domination and \eqref{shifts_and_residues_reduce}.
 \end{proof}
 
 \begin{corollary}[Averaging over the entry height]
@@ -1036,24 +1076,24 @@ fixed $B,\epsilon$.
 Bound the remaining absolute value by the sum over all
 $O_\ell((1+B/\epsilon)^{\ell-1})$ representatives. At fixed
 $\bar w$ the summands are continuous in $(s,\mathbf b)$ by
-bounded convergence in $z$, since floor boundaries have measure
-zero. Along any sequence on which $\mathbf b$ converges in
-$\mathcal B$ the functions of $s$ therefore converge uniformly.
-Upper sums and \cref{lem_phase_first_entry,lem_band_reduction}
-bound the upper limit as $N\to\infty$ of the integral of a
-nonnegative continuous function against the retained measure by
-$c$ times its Lebesgue integral. Apply this to the limiting sum.
-Compactness gives the bound uniformly over $\mathcal B$.
-By the hypothesis this bound tends to zero as $\bar w\to\infty$
-at fixed $B,\epsilon$. Decrease $\epsilon$ and then increase $B$.
+bounded convergence in $z$, since the floor boundaries have measure
+zero. Along any sequence for which $\mathbf b$ converges in
+$\mathcal B$, the functions of $s$ therefore converge uniformly.
+By upper sums and \cref{lem_phase_first_entry,lem_band_reduction},
+the integral of any nonnegative continuous function against the
+retained measure has upper limit as $N\to\infty$ at most $c$
+times its Lebesgue integral. Apply this bound to the limiting sum.
+Compactness makes the bound uniform over $\mathcal B$. By hypothesis
+it tends to zero as $\bar w\to\infty$ at fixed $B,\epsilon$.
+Finally let $\epsilon$ decrease and then $B$ increase.
 \end{proof}
 
 \subsection{Averaging the remaining translation}
 
-We return to two rows. The first centered label has small Fourier
-transform even at frequencies growing with the dilation. The key
-is that a fixed change of scale by a power of two or three costs
-little in first mean.
+We return to two rows. The Fourier transform of the first centered
+label indicator is small even at frequencies that grow with the
+dilation. A fixed change of scale by a power of two or three has
+a small effect on the indicator in mean absolute value.
 
 \begin{lemma}[Fourier decay of a dilated label]
 \label{lem_dilated_fourier_decay}
@@ -1067,36 +1107,40 @@ For any fixed compact interval $D_0\subset(0,\infty)$,
 \end{lemma}
 
 \begin{proof}
-On a bounded set of frequencies approximate the exponentials by
-step functions on a common partition. The conclusion follows from
-\cref{tracks_label_densities} on the finitely many subintervals.
+For frequencies in a bounded set, approximate the exponentials by
+step functions on a common partition. Applying
+\cref{tracks_label_densities} on the finitely many subintervals
+gives the required convergence on this set.
 
-For any fixed $q=2^j3^k$ with integral $j,k$, the substitution
-$v\mapsto qv$ in the indicator costs $o(1)$ in first norm on
-$D_0$. For a factor of three use \eqref{shifts_and_residues_modulus}.
-For a factor of two write $m=\lfloor\varsigma v\rfloor$.
-The new floor is $2m$ or $2m+1$, and $f_1(2m)=f_1(m)$ for all
-large $\varsigma$ since $2m\notin F$. On the whole integer range
-at this doubled scale, a shift of one gives unequal labels on
-proportion $o(1)$ by \cref{eng_pair_lemma} over
+For any fixed $q=2^j3^k$ with integers $j,k$, the substitution
+$v\mapsto qv$ in the indicator gives an integrated absolute
+difference of $o(1)$ on $D_0$. For a factor of three, use
+\eqref{shifts_and_residues_modulus}. For a factor of two, write
+$m=\lfloor\varsigma v\rfloor$. The new floor is $2m$ or $2m+1$,
+and $f_1(2m)=f_1(m)$ for all large $\varsigma$ since $2m\notin F$.
+On the full integer range at the doubled scale, shifting an input
+by one changes its label for a proportion $o(1)$ of inputs. This
+follows from \cref{eng_pair_lemma} over
 $\lfloor(\log_2\varsigma)/2\rfloor$ steps and
-\cref{tracks_avoiding_finite_sets}. Restriction to even inputs
-costs at most a bounded factor. A change of variable gives the
-inverse dilations, and finitely many applications give $q$.
+\cref{tracks_avoiding_finite_sets}. Restricting to even inputs
+increases the bound by at most a constant factor. A change of
+variable gives the inverse dilations, and finitely many applications
+give the result for $q$.
 
-Fix $0<\epsilon<1/2$ and an integer $m\ge1$. By irrationality of
-$\theta$, there are $m$ distinct such $q$ within $\epsilon$ of
-one. Make the substitution in the indicator for each of them
-and change the integration variable to $qv$. Averaging gives
-the original integral up to $O_{D_0}(\epsilon)+o(1)$ as
+Fix $0<\epsilon<1/2$ and an integer $m\ge1$. Since $\theta$ is
+irrational, there are $m$ distinct such $q$ within $\epsilon$ of
+one. For each, make the substitution in the indicator and then
+change the integration variable to $qv$. After averaging, the
+original integral differs by at most $O_{D_0}(\epsilon)+o(1)$ from
 \[
  \int_{D_0}\widetilde f_1(\lfloor\varsigma v\rfloor)
                  \frac1m\sum_q\mathrm e(\xi v/q)\,dv.
 \]
 The endpoint and Jacobian errors are uniform in $\xi$. As
-$|\xi|\to\infty$, the exponentials for distinct $q$ have inner
-products tending to zero. Thus Cauchy--Schwarz bounds the upper
-limit along any sequence with $\varsigma,|\xi|\to\infty$ by
+$|\xi|\to\infty$, the inner products of the exponentials for
+distinct $q$ tend to zero. Thus along any sequence with
+$\varsigma,|\xi|\to\infty$, Cauchy--Schwarz bounds the upper limit
+of the absolute value of the original integral by
 $O_{D_0}(\epsilon+m^{-1/2})$. Let $\epsilon$ decrease and $m$
 increase.
 \end{proof}
@@ -1114,11 +1158,11 @@ Put $r=2^s$, $v=rz$ in \eqref{shifts_and_residues_real}. Then
   \widetilde f_1(\lfloor2^{\bar w}v\rfloor)\,
   \widetilde f_2(\lfloor2^{\bar w}3^d(v+rb)\rfloor)\,dv.
 \]
-Here $1/2\le r\le1$ and $ds=dr/(r\ln2)$. On a fixed partition
-of this range of mesh at most $\epsilon$, freeze the endpoints
-of $rI_0$ at the left end of each part, at cost $O_{I_0}(\epsilon)$.
-For each resulting fixed interval $D_0$ let $u_1$ be the first
-factor restricted to $D_0$. Let $u_2(v)$ be
+Here $1/2\le r\le1$ and $ds=dr/(r\ln2)$. Fix a partition of
+this range with mesh at most $\epsilon$. On each part, replace the endpoints
+of $rI_0$ by their values at the left endpoint of the part. The
+error is $O_{I_0}(\epsilon)$. For each resulting fixed interval $D_0$, let
+$u_1$ be the first factor restricted to $D_0$. Let $u_2(v)$ be
 $\widetilde f_2(\lfloor2^{\bar w}3^d v\rfloor)$ restricted to a
 fixed compact positive interval containing all the arguments
 $v+rb$ in use. Extend both functions by zero elsewhere. With
@@ -1127,10 +1171,11 @@ Fourier kernel $\mathrm e(-\xi v)$, Plancherel gives
  \int_\R\left|\int_\R u_1(v)u_2(v+t)\,dv\right|^2dt
  \le\|\widehat u_1\|_\infty^2\|u_2\|_2^2=o(1)
 \]
-by \cref{lem_dilated_fourier_decay} and the uniform second norm
-bound for $u_2$. The substitution $t=rb$ has inverse derivative
-at most $1/a$. Apply Cauchy--Schwarz on each part and then let
-$\epsilon$ decrease. This proves \eqref{shifts_and_residues_averaged}.
+by \cref{lem_dilated_fourier_decay} and the uniform bound on the
+integral of the square of $u_2$. The inverse derivative of the
+substitution $t=rb$ is at most $1/a$. We can therefore apply
+Cauchy--Schwarz on each part and then let $\epsilon$ decrease.
+This proves \eqref{shifts_and_residues_averaged}.
 
 By \cref{lem_separated_scales} we have
 \eqref{shifts_and_residues_spread} for two rows. Thus
@@ -1140,58 +1185,62 @@ $\mathcal B=\{0\}\times[a,b_0]$ gives
             \sup_{a\le b\le b_0}|\Xi(N,0,b)|\longrightarrow0 .
 \]
 
-Set $N=\log_2X$ and $b=h/X$. The second floor is exactly the
-first plus $h$, since $h$ is integral. The law of the first
-floor differs from the integer sample by $O_{I_0}(1/X)$ in
-total variation. The two marginals have the prescribed limits
-by \cref{tracks_label_densities}. For the moving interval $XI_0+h$
-this is uniform by approximating the two scaled endpoints on a
-fixed fine grid and charging the end strips by length. Expanding
-the centered product now proves the limit for each pair of label
-sets. Take a finite set of labels with total mass at least
-$1-\epsilon$. Sum the errors for individual pairs on its square,
-and bound the probability off this square by the two marginal
-tails. Let $\epsilon$ decrease to zero to obtain total variation.
+Set $N=\log_2X$ and $b=h/X$. Since $h$ is integral, the
+second floor is exactly the first plus $h$. The law of the first
+floor differs from the uniform law on the sampled integers by
+$O_{I_0}(1/X)$ in total variation. The two marginals have the
+prescribed limits by \cref{tracks_label_densities}. For the moving
+interval $XI_0+h$, convergence is uniform because we can approximate
+both scaled endpoints on a fixed fine grid and bound the errors
+by the lengths of the end strips. Expanding the centered product
+now gives the limit for each pair of label sets. Choose a finite
+set of labels of total mass at least $1-\epsilon$. On its square,
+sum the errors for individual pairs. Outside the square, bound the
+probability by the sum of the two marginal tails. Letting $\epsilon$
+decrease to zero gives convergence in total variation.
 \end{proof}
 
 \begin{proof}[Proof of \cref{theorem_d_mark_at_related_starts}\textup{(2)}]
-For a fixed finite vector $\mathbf f$ take $F$ to contain the
+For a fixed finite vector $\mathbf f$, choose $F$ to contain the
 defects of all its entries. Apply \cref{prop_label_shift_law}
 with $I_0=[1,2]$, omitting the right endpoint. By
-\cref{tracks_labels_and_marks} the required pair of vectors is
-the image of the label pair under the same vector of functions
-on each coordinate. The product law maps to $\mu\otimes\mu$
-and total variation contracts under images. This also proves
-the assertion on every $XI_0$ of the proposition.
+\cref{tracks_labels_and_marks} we obtain the required pair of
+vectors by applying the same vector of functions to each label.
+This map sends the product law to $\mu\otimes\mu$, and total
+variation contracts under the map. The argument applies to every
+$XI_0$ in the proposition.
 \end{proof}
 
-The lower bound on the shift matters. At $h=1$ the two labels
-agree with probability tending to one by the same argument as
-for doubling in \cref{lem_dilated_fourier_decay}. In fact this
-holds for any prescribed positive integer shift $h=X^{o(1)}$.
-Apply \cref{neighbours_coalesce}\textup{(i)} through $2X$ at time
+The shift law cannot hold uniformly over all positive shifts.
+For $h=1$ the two labels agree with probability tending to one by
+the doubling argument in
+\cref{lem_dilated_fourier_decay}. The same conclusion holds for every
+prescribed positive integer shift $h=X^{o(1)}$. Apply
+\cref{neighbours_coalesce}\textup{(i)} through $2X$ at time
 $\lfloor(\log_2 X)/2\rfloor$ and restrict to $[X,2X)$. Both paths
-avoid $F$ up to that time. This excludes independence for the mark
-$\ind_{P(5)}$, whose mean lies strictly between zero and one by
-\cref{mark_five_mean}. We give no general law for prescribed
-$h=o(X)$. The results in \cref{sec:short_intervals} concern
-coalescence over a whole interval of shifts.
+avoid $F$ up to that time. Agreement with probability tending to one
+rules out independence for the mark $\ind_{P(5)}$, whose mean lies
+strictly between zero and one by \cref{mark_five_mean}. We give no
+general law for prescribed $h=o(X)$. The results in
+\cref{sec:short_intervals} concern coalescence over a whole interval
+of shifts.
 
 \subsection{Residue classes}
 
 Suppose $X=2Q$ with $Q$ a positive integer. Each class modulo
 $Q$ in $[X,2X)$ consists of a pair $u,u+Q$, where
-$X\le u<3X/2$. A uniform redraw from the class of a uniform
-$x$ repeats $x$ with probability $1/2$. Otherwise the smaller
-point is uniform on the integers of $[X,3X/2)$, so
-\cref{prop_label_shift_law} applies with $h=X/2$. For passage
-through $5$ the probability that both orbits visit $5$ therefore
-tends to $(p+p^2)/2$, with $p=d(5)$. The probability of equal
-answers tends to
+$X\le u<3X/2$. Choose $x$ uniformly from the full interval, then
+draw again uniformly from its class. The second draw repeats $x$
+with probability $1/2$. Otherwise the smaller point is uniform on
+the integers in $[X,3X/2)$, so \cref{prop_label_shift_law} applies
+with $h=X/2$. For the mark recording passage through $5$, the
+probability that both orbits visit $5$ therefore tends to
+$(p+p^2)/2$, with $p=d(5)$. The probability that the two marks
+agree tends to
 \[
  \tfrac12+\tfrac12\bigl(p^2+(1-p)^2\bigr)=1-p(1-p).
 \]
-This includes agreements between distinct starts.
+The second term accounts for agreement between distinct starts.
 
 For $Q=X^{o(1)}$ the translation argument in Leen's preprint
 \cite[Lemma~4.1, (14), and Theorem~7.1]{leen2026joint} gives the independent
@@ -1200,15 +1249,15 @@ integer $Q\ge1$, chosen before sampling, with no restriction
 on its prime factors or its growth.
 
 \begin{proof}[Proof of \cref{theorem_d_mark_at_related_starts}\textup{(4)}]
-We count the diagonal exactly. For the other pairs we need
-the shift law on intervals whose endpoints can vary with $Q$.
+We compute the weight of the diagonal exactly. For distinct starts
+we need the shift law on intervals whose endpoints can vary with $Q$.
 
-Let $\mathcal I=[X,2X)\cap\Z$, $L=|\mathcal I|$ and let $x$ be
-uniform on $\mathcal I$. For an integer $Q\ge1$ let $m(x)$ be
-the size of the class of $x$ in $\mathcal I$. Given $x\bmod Q$,
-draw $x'$ independently and uniformly in that class, allowing
-$x'=x$. Write $g=f-d(f)$ for a bounded real mark $f$. Conditional
-independence gives
+Write $\mathcal I=[X,2X)\cap\Z$, $L=|\mathcal I|$ and choose $x$
+uniformly from $\mathcal I$. For an integer $Q\ge1$, let $m(x)$
+be the size of the class of $x$ in $\mathcal I$. Conditional on
+$x\bmod Q$, draw $x'$ independently and uniformly from that class,
+allowing $x'=x$. Write $g=f-d(f)$ for a bounded real mark $f$.
+Conditional independence gives
 \begin{equation}\label{shifts_and_residues_pairs}
 \begin{aligned}
  \E\bigl(\E(f(x)\mid x\bmod Q)-d(f)\bigr)^2
@@ -1227,21 +1276,21 @@ $\min(Q,L)$ occupied classes because $\mathcal I$ consists of
 consecutive integers.
 
 \paragraph{Moving intervals.}
-Fix $0<\epsilon<1$. For integers $\epsilon L\le h\le L$
-and every interval of consecutive integers $\mathcal K\subseteq
-\mathcal I$, uniformly in both,
+Fix $0<\epsilon<1$. Uniformly over integers $\epsilon L\le h\le L$
+and intervals of consecutive integers $\mathcal K\subseteq
+\mathcal I$, we have
 \begin{equation}\label{shifts_and_residues_moving}
        \sum_{u\in\mathcal K}g(u)g(u+h)=o(L).
 \end{equation}
-Indeed $|L-X|\le1$, so $\epsilon X/2\le h\le2X$ eventually.
-For fixed scaled endpoints this follows from
-\cref{prop_label_shift_law} by boundedness and
-$d(g)=0$. Approximate the endpoints of $\mathcal K/X$ by a
-fixed grid of mesh $\epsilon'$ in $[1,2]$. The cost is
-$O_f(\epsilon' L+1)$, including intervals contained in one grid
-cell. First let $X$ grow and then let $\epsilon'$ decrease.
-Similarly, by subtracting partial sums using the natural means
-of $f$ and $f^2$, we have uniformly in $\mathcal K$
+Indeed, $|L-X|\le1$, so $\epsilon X/2\le h\le2X$ eventually.
+For fixed scaled endpoints the estimate follows from
+\cref{prop_label_shift_law} by boundedness and $d(g)=0$. Approximate
+the endpoints of $\mathcal K/X$ on a fixed grid of mesh $\epsilon'$
+in $[1,2]$. The error is $O_f(\epsilon' L+1)$, even for intervals
+contained in a single grid cell. First let $X$ grow and then let
+$\epsilon'$ decrease. For the diagonal, subtracting partial sums
+and using the natural means of $f$ and $f^2$ gives, uniformly in
+$\mathcal K$,
 \begin{equation}\label{shifts_and_residues_diagonal}
         \sum_{u\in\mathcal K}g(u)^2
                      =|\mathcal K|\Vard(f)+o(L).
@@ -1258,23 +1307,25 @@ weight error is
       \frac1L\sum_{u\in\mathcal I}|1-Qm(u)/L|=O(Q/L)
 \]
 since $m(u)=L/Q+O(1)$. There are at most $1+2\epsilon L/Q$
-choices of $t$ with $|t|Q\le\epsilon L$. Their total cost is
-$O_f(\epsilon+Q/L)$. For each of the other $O(L/Q)$ shifts
-take the smaller point first. By \eqref{shifts_and_residues_moving}
-the numerator sum on the common range is $o(L)$ uniformly, so
-their total is $o(1)$. Decreasing $\epsilon$ gives $o(1)$ for
-the entire expression, and $w_Q\to0$ in this case.
+choices of $t$ with $|t|Q\le\epsilon L$. These shifts contribute
+$O_f(\epsilon+Q/L)$ in total. For each of the remaining $O(L/Q)$
+shifts, take the smaller point first. By
+\eqref{shifts_and_residues_moving} the sum of the numerators over
+the common range is $o(L)$ uniformly in the shift. With the new
+weights, the total contribution from these shifts is $o(1)$.
+Letting $\epsilon$ decrease gives $o(1)$ for the entire expression.
+In this case $w_Q\to0$.
 
-If $Q/L$ stays bounded away from zero, there are boundedly many
-shifts.
-Also $m(u)$ is constant on boundedly many intervals, since it
-counts the translates of $\mathcal I$ by multiples of $Q$ that
-contain $u$. Each nonzero shift has size at least a fixed
-positive multiple of $L$. Thus \eqref{shifts_and_residues_moving}
-on the pieces of constant weight gives $o(1)$ in total off the
-diagonal. On the diagonal \eqref{shifts_and_residues_diagonal}
-gives $w_Q\Vard(f)+o(1)$, also when $Q\ge L$ and every occupied
-class is a singleton.
+If $Q/L$ stays bounded away from zero, the number of shifts is
+bounded. Moreover, $m(u)$ is constant on each of a bounded number
+of intervals, since it counts the translates of $\mathcal I$ by
+multiples of $Q$ that contain $u$. Each nonzero shift has size at
+least a fixed positive multiple of $L$. Applying
+\eqref{shifts_and_residues_moving} on the intervals of constant
+weight therefore gives a total contribution of $o(1)$ off the
+diagonal. On the diagonal, \eqref{shifts_and_residues_diagonal}
+gives $w_Q\Vard(f)+o(1)$. This includes the case $Q\ge L$, when
+every occupied class is a singleton.
 
 The two cases prove, uniformly over all $Q\ge1$,
 \[
@@ -1285,14 +1336,14 @@ The final replacement costs $O_f(1/X)$ uniformly. For a binary
 mark of mean $p$ the variance is $p(1-p)$.
 
 \paragraph{The joint law.}
-The pair $(x,x')$ is exchangeable with uniform marginals. As
-$\E f(x)=d(f)+o(1)$, the covariance differs from the first line
-of \eqref{shifts_and_residues_pairs} by $o(1)$. Thus along every
-sequence of moduli the polarization argument of
-\cref{erased_digits_joint_law} applies with the same weight
-$w_Q$ for every mark. For a fixed finite vector
-$\mathbf f$ of natural law $\mu$, writing $\Delta_\mu$ for the
-law of two copies of one draw, we obtain
+The pair $(x,x')$ is exchangeable with uniform marginals. Since
+$\E f(x)=d(f)+o(1)$, the covariance of the two mark values differs
+from the first line of \eqref{shifts_and_residues_pairs} by $o(1)$.
+Thus along every sequence of moduli the polarization argument of
+\cref{erased_digits_joint_law} applies with the same weight $w_Q$
+for every mark. Fix a finite vector $\mathbf f$ with natural law
+$\mu$. Write $\Delta_\mu$ for the joint law of two copies of the same
+draw. We obtain
 \[
  \sup_{Q\ge1}\dTV\left(\mathcal L(\mathbf f(x),\mathbf f(x')),
                w_Q\Delta_\mu+(1-w_Q)\mu\otimes\mu\right)=o(1).
@@ -1301,18 +1352,20 @@ Replacing $w_Q$ by $\min(1,Q/X)$ changes this distance by at
 most $|L-X|/\max(L,X)=O(1/X)$ uniformly in $Q$.
 \end{proof}
 
-For either experiment the error in expectation is at most twice
-the total variation distance, uniformly over all functions of the
-pair bounded by one in absolute value. Such a function may vary
-with $X$ and the shift or modulus. The scalar residue estimate
-is also uniform for functions of a fixed vector bounded by one,
-since the product after centering is bounded by four.
+For either experiment, the error in expectation is at most twice
+the total variation distance for every function of the pair bounded
+by one in absolute value. The function may vary with $X$ and the
+shift or modulus. The scalar residue estimate is also uniform over
+all functions bounded by one in absolute value and evaluated on
+a fixed vector of marks, since the product after centering is
+bounded by four.
 
 Both joint laws are uniform over choices of marks whose defects
-are contained in a common fixed $F$. Indeed, encode its countable
-label set injectively in $[0,1]$. This gives a single mark by
-\cref{tracks_labels_and_marks}. Every vector of such marks is an
-image of this one, so the same total variation bounds apply.
+lie in a common fixed $F$. Indeed, an injection of the corresponding
+countable label set into $[0,1]$ gives a single mark by
+\cref{tracks_labels_and_marks}. Every vector of such marks is a
+function of this single mark, so the same total variation bounds
+apply.
 
 \begin{corollary}[When the residue is uninformative]
 \label{cor_shifts_residue_criterion}
@@ -1327,18 +1380,19 @@ if and only if $Q=o(X)$ or $\mu$ is a point mass.
 \end{corollary}
 
 \begin{proof}
-In either case \cref{theorem_d_mark_at_related_starts}\textup{(4)}
-gives mean square convergence of the conditional probability of
-each atom to its mass. Apply Cauchy--Schwarz on finitely many
-atoms carrying mass at least $1-\epsilon$. The expected conditional
-mass of the other values is their marginal mass, at most
+Under either condition in the corollary,
+\cref{theorem_d_mark_at_related_starts}\textup{(4)} gives convergence
+in mean square of the conditional probability of each atom to its
+mass. Apply Cauchy--Schwarz to the errors on a finite set of atoms
+carrying mass at least $1-\epsilon$. The expected conditional mass
+of the remaining values equals their marginal mass, which is at most
 $\epsilon+o(1)$ by \cref{tracks_label_densities}. Let $\epsilon$
 decrease to zero.
 
-Conversely if $\mu$ is not a point mass, choose an atom of mass
-$q\in(0,1)$. Its indicator is a mark. The square of the error
-in its conditional probability is bounded by the conditional
-total variation distance. Thus
+Conversely, if $\mu$ is not a point mass, choose an atom of mass
+$q\in(0,1)$. Its indicator is a mark. The conditional total variation
+distance bounds the squared error in the conditional probability
+of this atom. Thus
 \[
  q(1-q)\min(1,Q/X)+o(1)
  \le \E\,\dTV\bigl(\mathcal L(\mathbf f(x)\mid x\bmod Q),\mu\bigr),
@@ -1346,14 +1400,13 @@ total variation distance. Thus
 forcing $Q=o(X)$ if the right side tends to zero.
 \end{proof}
 
-The conclusion averages over the residue observed under the
-uniform choice of $x$. It gives no bound uniform in individual
-classes. The scalar estimate has an additive error and gives
-no relative error bound when $Q=o(X)$.
+The conclusion averages over the residue obtained by choosing $x$
+uniformly. It gives no uniform bound for individual classes. The
+error in the scalar estimate is additive and gives no relative
+error bound when $Q=o(X)$.
 
-These conclusions apply also to marks of any map of the positive
-integers into themselves agreeing with $T$ outside a finite set.
-The sites where the maps differ can be added to the defects.
-For marks depending only on the component of $T$ the laws are
-trivial if every orbit reaches one. Whether this happens remains
-open.
+These conclusions also apply to marks of any map from the positive
+integers to themselves that agrees with $T$ outside a finite set.
+We can add the sites where the maps differ to the defects. For marks
+depending only on the component of $T$, the laws are trivial if
+every orbit reaches one. Whether this happens remains open.

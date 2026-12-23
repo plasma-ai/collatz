@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-12-16T02:56:19Z
+updated: 2026-12-23T04:56:43Z
 ---
 
 # theory/g1_tower
@@ -210,7 +210,8 @@ updated: 2026-12-16T02:56:19Z
 
 [[theory/g1_tower/L10768_floor_safe_prefix_strip_obstruction/_index|L10768_floor_safe_prefix_strip_obstruction/]]: All independently selectable floor-safe prefix strips fail at sufficiently large native depth.
 
-[[theory/g1_tower/L10769_single_drop_unit_toll_obstruction/_index|L10769_single_drop_unit_toll_obstruction/]]: A constant floor with one large drop cannot close at native depth at least 256.
+[[theory/g1_tower/L10769_single_drop_unit_toll_obstruction/_index|L10769_single_drop_unit_toll_obstruction/]]: For multiplier 3^d and toll +1, no positive integer cycle at depth d >= 2
+has all exponents equal to a floor h except for at most one larger exponent.
 
 [[theory/g1_tower/L10770_bounded_spread_clock_coprimality/_index|L10770_bounded_spread_clock_coprimality/]]: Integer spacing makes a bounded-spread primitive unit-toll cycle have coprime period and total clock.
 
@@ -1032,6 +1033,46 @@ argument gives the case of radius one.
 [[theory/g1_tower/L13880_differential_independence_of_dilations/_index|L13880_differential_independence_of_dilations/]]: If even inputs on a positive shortcut orbit have lower
 frequency zero, the formal derivatives of all positive
 integer dilations are jointly algebraically independent.
+
+[[theory/g1_tower/L14347_entry_height_for_equal_weight_pieces/_index|L14347_entry_height_for_equal_weight_pieces/]]: Suppose a logarithmic-depth plateau uses at most floor(d/4)
+different complete pieces of 2d letters, each with d long
+gaps. The entry height excludes infinitely many such depths
+for one fixed seed. At selected depths a prefix of 64 percent
+suffices.
+
+[[theory/g1_tower/L14384_even_departures_above_a_floor/_index|L14384_even_departures_above_a_floor/]]: Bound reciprocal heights at even departures by averaging a
+rotation on log heights. At floor 2^71 this leaves 73 of the
+485 candidate odd counts through 10^12 for a mantissa return.
+The leading coefficient is sharp for varying segments without
+the return condition.
+
+[[theory/g1_tower/L14386_equal_odd_parts_between_single_halvings/_index|L14386_equal_odd_parts_between_single_halvings/]]: Before two consecutive even inputs, equal odd parts of x+1
+at odd run starts require over ten million odd departures
+and at least 45 run transitions if every shifted run start
+after the first through the second exceeds 2^41. The transition
+bound uses L328. Smaller minima are outside the result.
+
+[[theory/g1_tower/L14387_local_changes_in_odd_run_length/_index|L14387_local_changes_in_odd_run_length/]]: Suppose the odd run lengths on one positive shortcut orbit
+are eventually nondecreasing and tend to infinity, with fixed
+even gaps. When the blocks meeting [m,6m) have full length
+at most the square root of m, the change count there has a
+logarithmic lower bound in terms of m and the even count.
+
+[[theory/g1_tower/L14465_period_and_spread_of_unit_toll_cycles/_index|L14465_period_and_spread_of_unit_toll_cycles/]]: For positive integer cycles with multiplier 3^d and toll
++1, the logarithmic spread has a lower bound linear in the
+logarithm of the least period, with positive coefficient
+from depth 76. At floor one, at most two drops are
+impossible from depth 212. Arbitrary drop counts remain.
+
+[[theory/g1_tower/L14488_output_pairs_on_deep_anchor_windows/_index|L14488_output_pairs_on_deep_anchor_windows/]]: Consecutive deep anchor hops must use different pairs of
+output mantissa and gap up to an explicit length. Testing
+the next gap modulo eight cuts the leading count of pairs
+from 5MG/24 to 5MG/96 as both caps grow.
+
+[[theory/g1_tower/L14489_sharp_twin_anchor_cost/_index|L14489_sharp_twin_anchor_cost/]]: A sharp lower bound on deep arrival mass between
+anchors for the reflected map. The exact maximum odd
+count in a range of masses gives violations of the
+rate 41A>17O at every depth drop of at least three.
 
 [[theory/g1_tower/L1450_unequal_toll_pair_exclusion/_index|L1450_unequal_toll_pair_exclusion/]]: The fixed-gap schedule d_next = ceil(6d/5), g = ceil(3d/10)
 has no nonnegative integer realizer. An unequal-toll determinant
@@ -2764,10 +2805,10 @@ admits a long recentered periodic row with a signed literal exit.
 [[theory/g1_tower/L764_balanced_literal_orbit/_index|L764_balanced_literal_orbit/]]: A finite rational run orbit has proper polynomial lifts with one
 shared denominator, balanced coefficients and five-valued carries.
 
-[[theory/g1_tower/L765_perron_schedule_seed_transcendence/_index|L765_perron_schedule_seed_transcendence/]]: Open finite-cone value-independence claim with direct DIV*/TENDING
-and functional arguments. The supplied proof's general analytic
-source inference fails; the required exact-unit value consequence
-remains an explicit unresolved arithmetic obligation.
+[[theory/g1_tower/L765_perron_schedule_seed_transcendence/_index|L765_perron_schedule_seed_transcendence/]]: On a finite cone of Perron schedules the two series values and 1
+are linearly independent over the algebraic numbers by the finite-place
+Subspace Theorem. The words satisfy DIV*/TENDING and have
+transcendental 2-adic seeds.
 
 [[theory/g1_tower/L766_height_adapted_rational_model_exit/_index|L766_height_adapted_rational_model_exit/]]: A rational seed in the logarithmic-depth family has real shifted
 size comparable to its prefix multiplier. At windows chosen from

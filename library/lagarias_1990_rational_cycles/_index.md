@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-05T00:00:00Z
-updated: 2026-11-25T05:13:14Z
+updated: 2026-12-22T22:40:38Z
 ---
 
 # Lagarias (1990): rational cycles
@@ -22,7 +22,7 @@ updated: 2026-11-25T05:13:14Z
 
 Jeffrey C. Lagarias, *The set of rational cycles for the 3x+1 problem*, Acta Arithmetica **56**(1) (1990), 33–53. DOI: [10.4064/aa-56-1-33-53](https://doi.org/10.4064/aa-56-1-33-53). The edition is the original journal digitization; no separate deposit date or later revision is established here.
 
-**Read status: claims checked** for the odd-denominator rational domain and Theorem 2.1, with introductory context on pages 34–35, and for the page-37 dichotomy and Corollary 2.1b (page 38). Journal pages 34–38 were inspected visually; the proof of Corollary 2.1b was read but not verified. The scan places two journal pages on each PDF page and has no useful text layer. The full paper and its proofs are not independently verified.
+**Read status: claims checked** for the odd-denominator rational domain and Theorem 2.1, with introductory context on pages 34–35, for the page-37 dichotomy and Corollary 2.1b (page 38), and for the definition of $F(n,M)$ and the Equidistribution Conjecture (4.2a–b) on page 47. Journal pages 34–38 and 47 were inspected visually; the proof of Corollary 2.1b was read but not verified. The scan places two journal pages on each PDF page and has no useful text layer. The full paper and its proofs are not independently verified.
 
 The paper extends the shortcut map to rationals with odd denominator and identifies the periodic point attached to every finite parity word. [[lagarias_1990_rational_cycles/theorem_2_1|Theorem 2.1]] gives an explicit numerator divided by a difference of powers of two and three. The period named in that theorem permits a smaller least period when the parity word repeats. This convention matters when counting primitive cycles.
 

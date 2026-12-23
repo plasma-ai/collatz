@@ -1,24 +1,25 @@
 \section{Sparse values}\label{sec:sparse_values}
 
-How many times can a single path visit $[1,X]$ before it repeats
-a site? For pairwise distinct positive integers $x_0,\ldots,x_N$
-with $x_{i+1}=Tx_i$ for $0\le i<N$,
+We count visits to $[1,X]$ along a path before its first repetition.
+For pairwise distinct positive integers $x_0,\ldots,x_N$ with
+$x_{i+1}=Tx_i$ for $0\le i<N$,
 \cref{theorem_g_orbits_that_do_not_repeat}\textup{(1)} gives
 \[
  \#\{0\le i\le N:x_i\le X\}\le 10X^{1-\eta}
  \qquad(X\ge1).
 \]
 Here $\theta=\log_2 3$, $\lambda=1/\theta=\log_3 2$ and
-$1-\eta=H_2(\lambda)$. The threshold $\lambda$ comes from the
-multiplier $3^{J_k}2^{-k}$. Its logarithm per step is
-$\theta J_k/k-1$ in base two, which changes sign as the odd
-fraction crosses $\lambda$.
-The explicit bound uses the parity bijection, the affine formula
-and a binomial tail. It also counts all positive periodic points
-together. A second argument gives $O_s(X^s)$ for every
-$s>s_0=0.9082961851\ldots$ with an ineffective constant.
-It uses a twelfth moment bounded by integer inequalities and
-the Subspace Theorem at infinity, two and three.
+$1-\eta=H_2(\lambda)$. To see why $\lambda$ is the threshold,
+consider the multiplier $3^{J_k}2^{-k}$. Its base-two logarithm per
+step is $\theta J_k/k-1$, which changes sign when the fraction of
+odd departures crosses $\lambda$.
+The parity bijection, the affine formula and a binomial tail give the
+explicit bound, which also applies to the set of all positive periodic
+points. A second argument bounds the number of visits by $O_s(X^s)$
+for every $s>s_0=0.9082961851\ldots$. The implied constant is
+ineffective. The proof combines a twelfth moment estimate verified by
+integer inequalities with the Subspace Theorem at infinity, two and
+three.
 
 \subsection{An elementary bound at the entropy exponent}
 
@@ -26,18 +27,19 @@ On the segment
 \[
  10\longmapsto5\longmapsto8\longmapsto4\longmapsto2\longmapsto1
 \]
-only $10$ and $5$ have at least four steps left. Their words $0100$
-and $1000$ give the distinct images $2$ and $1$. Allowing departures
-from the last site would already give $T1=T4=2$. In general,
-deleting the last $k$ sites as possible starts ensures that
-the images after $k$ steps are still distinct.
+only $10$ and $5$ have at least four steps left. Their parity words
+$0100$ and $1000$ give the distinct images $2$ and $1$. If we allowed
+a departure from the last site, even the one-step images would fail
+to be distinct, since $T1=T4=2$. In general, excluding the last $k$
+sites as starts ensures that the images after $k$ steps are distinct.
 
-Take $k\ge2$ and count the remaining starts $1\le y\le2^k$.
-The first $k$ parities determine $y$. At most $\lambda(k-2)$
-odd departures guarantee $T^k y\le2^{k-2}$. Thus we can count
-these starts by counting sites two scales down. For the other
-starts we allow one per word with more than $\lambda(k-2)$ ones.
-The shift by two costs a factor less than two in the bound.
+For $k\ge2$ consider the remaining starts $1\le y\le2^k$.
+The first $k$ parities determine $y$. If at most $\lambda(k-2)$
+departures are odd, then $T^k y\le2^{k-2}$. We can therefore bound
+the number of such starts by the number of sites up to this smaller
+cutoff. Each other start accounts for a distinct word with more than
+$\lambda(k-2)$ ones. Shifting the threshold by two steps costs a
+factor of less than two in the bound on the number of words.
 
 \begin{lemma}[Integer inequalities]\label{lem_sparse_integer_inequalities}
 We have
@@ -62,20 +64,23 @@ The integer comparisons used here are
 \end{array}
 \]
 The program \texttt{elementary\_checks.py} verifies all seven
-comparisons by repeated squaring and multiplication of integers. Both sides of the last comparison
-have $26{,}052$ decimal digits.
+comparisons by repeated squaring and integer multiplication. The two
+sides of the last comparison each have $26{,}052$ decimal digits.
 
 By (C1) and (C5),
-$5/8<306/485<\lambda<12/19<2/3$. Since
+\[
+ 5/8<306/485<\lambda<12/19<2/3.
+\]
+Since
 \[
  485H_2(306/485)
    =485\log_2 485-306\log_2 306-179\log_2 179,
 \]
 the last comparison in (C5) gives $H_2(306/485)<19/20$.
-Also $H_2(2/3)=\theta-2/3>9/10$ by (C2). Now $H_2$ decreases on
-$[1/2,1]$, which proves the bounds on $\eta=1-H_2(\lambda)$.
-The last two inequalities follow from (C3) and
-$2^{-(1-\eta)}<2^{-9/10}<27/50$ by (C4).
+By (C2), $H_2(2/3)=\theta-2/3>9/10$. Since $H_2$ decreases on
+$[1/2,1]$, these estimates give the bounds on $\eta=1-H_2(\lambda)$.
+The third inequality follows from (C3). For the fourth, (C4) gives
+$2^{-(1-\eta)}<2^{-9/10}<27/50$.
 \end{proof}
 
 \begin{lemma}[Remainder bound]\label{lem_sparse_remainder_bound}
@@ -84,9 +89,9 @@ $T^k y\le3^{J_k(y)}$.
 \end{lemma}
 
 \begin{proof}
-Use Everett's identity \cite[Theorem~1, (4)]{everett1977} on
-the signed extension in \cref{lemma_parity_bijection}. Since
-nonpositive integers stay nonpositive,
+We apply Everett's identity \cite[Theorem~1, (4)]{everett1977} to
+the signed extension in \cref{lemma_parity_bijection}. Since this
+extension preserves nonpositivity,
 \[
        T^ky=T^k(y-2^k)+3^{J_k(y)}\le3^{J_k(y)} .
        \qedhere
@@ -102,9 +107,9 @@ For every integer $k\ge2$,
 \end{lemma}
 
 \begin{proof}
-Set $q=\lambda/(1-\lambda)>1$. Give each word of length $k$
-weight $q^{|w|_1-\lambda(k-2)}$, greater than one on the set
-in question. Summing all weights gives
+Set $q=\lambda/(1-\lambda)>1$. Assign each word of length $k$ the
+weight $q^{|w|_1-\lambda(k-2)}$. Every word counted by the lemma
+has weight greater than one, so summing over all words gives
 \[
  E_k\le q^{-\lambda(k-2)}(1+q)^k
       =q^{2\lambda}2^{kH_2(\lambda)} .
@@ -113,8 +118,8 @@ Now $q^{2\lambda}<(12/7)^{24/19}<2$ by
 \cref{lem_sparse_integer_inequalities}.
 \end{proof}
 
-The exception allowed in the next lemma accounts for the last
-site. Taking no exception lets us treat any number of cycles at once.
+The last site of a finite segment is the one possible exception in
+the next lemma. A union of cycles needs no exception.
 
 \begin{lemma}[Counting values]\label{lem_sparse_counting}
 Let $\mathcal S'\subseteq\mathcal S\subseteq\Z_{>0}$ with
@@ -133,44 +138,50 @@ and
 \end{lemma}
 
 \begin{proof}
-Starting at $y\in\mathcal S$, follow the orbit as long as the current
-point lies in $\mathcal S'$. For each $j\ge0$ at most one start can
-first reach $\mathcal S\setminus\mathcal S'$ at time $j$. Indeed, there
-is at most one possible endpoint, and each of the $j$ preceding points
-is determined by injectivity on $\mathcal S'$. Summing over $0\le j<k$
-shows that at most $k$ starts fail to have their first $k$ departures
-in $\mathcal S'$. On the remaining starts $T^k$ takes values in
-$\mathcal S$ and is injective by the same backward argument.
+From each $y\in\mathcal S$ follow the orbit while it remains in
+$\mathcal S'$. For each $j\ge0$ at most one start can first reach
+$\mathcal S\setminus\mathcal S'$ at time $j$. There is at most one
+possible endpoint, and each of the $j$ preceding points is determined by
+injectivity on $\mathcal S'$. Summing over $0\le j<k$ excludes at most
+$k$ starts. For each remaining start the first $k$ departures all
+lie in $\mathcal S'$. On these starts $T^k$ takes values in $\mathcal S$
+and is injective by the same backward argument.
 
-Put $A_k=\#(\mathcal S\cap[1,2^k])$. For $k\ge2$ we claim that
+Write
+\[
+ A_k=\#(\mathcal S\cap[1,2^k]).
+\]
+For $k\ge2$ we claim that
 \begin{equation}\label{sparse_values_recursion}
  A_k\le A_{k-2}+E_k+k.
 \end{equation}
-Discard the at most $k$ starts just described. Among the remaining
-$y\le2^k$, at most $E_k$ satisfy $3^{J_k(y)}>2^{k-2}$, since
-\cref{lemma_parity_bijection} gives them distinct words of length $k$.
-For every other $y$ we have
+We exclude at most $k$ starts as above. Among the remaining starts
+$y\le2^k$, at most $E_k$ satisfy $3^{J_k(y)}>2^{k-2}$. Indeed,
+\cref{lemma_parity_bijection} assigns them distinct words of
+length $k$. For every other $y$ we have
 \[
  T^k y\le3^{J_k(y)}\le2^{k-2}
 \]
-by \cref{lem_sparse_remainder_bound}. These images are distinct
-members of $\mathcal S$, proving \eqref{sparse_values_recursion}.
+by \cref{lem_sparse_remainder_bound}. Since these images are distinct
+members of $\mathcal S$, the first term on the right of
+\eqref{sparse_values_recursion} counts all of them.
 
 We prove the first inequality of \eqref{sparse_values_counts}
-by induction, the cases $k=0,1$ being immediate. Put $r=27/50$.
-By \cref{lem_sparse_integer_inequalities}, $2^{-(1-\eta)}<r$.
+by induction. The cases $k=0,1$ are immediate. For $r=27/50$,
+\cref{lem_sparse_integer_inequalities} gives $2^{-(1-\eta)}<r$.
 For $k\ge2$ the induction hypothesis, \eqref{sparse_values_recursion}
 and \cref{lem_sparse_heavy_words} give
 \[
  \frac{A_k}{2^{(1-\eta)k}}
  <5r^2+2+kr^k\le7r^2+2<5 ,
 \]
-since the consecutive ratios for $kr^k$ are at most $3r/2<1$.
+since $kr^k$ is largest at the first index in this range. Indeed,
+the ratio of successive terms is at most $3r/2<1$.
 
 For real $X\ge1$ take $k=\lceil\log_2 X\rceil$. Then $2^k<2X$, so
 the second bound in \eqref{sparse_values_counts} follows from
-$5\cdot2^{1-\eta}<10$. Finally, by nonnegativity, even for infinite
-$\mathcal S$ we have
+$5\cdot2^{1-\eta}<10$. Nonnegativity allows us to interchange the sum
+and the integral even for infinite $\mathcal S$, giving
 \[
  \sum_{\substack{y\in\mathcal S\\ y\ge X}}\frac1y
  =\int_X^\infty\frac{\#(\mathcal S\cap[X,u])}{u^2}\,du
@@ -180,11 +191,9 @@ $\mathcal S$ we have
 \]
 \end{proof}
 
-To bound the whole reciprocal sum, we can sum the recursion
-before estimating the binomial tail. What matters is the
-\emph{sum} of the tail probabilities over all lengths.
-This is the expected
-time a random walk spends in a half-line.
+For the full reciprocal sum, we sum the recursion over the lengths
+before estimating the binomial tail. The sum of the tail probabilities
+is the expected time a random walk spends in a half-line.
 
 \begin{proposition}[A bound from the parity walk]\label{prop_sparse_walk}
 Under the hypotheses of \cref{lem_sparse_counting},
@@ -195,19 +204,20 @@ Under the hypotheses of \cref{lem_sparse_counting},
 \end{proposition}
 
 \begin{proof}
-Let $Y_0=0$ and give $Y_k$ independent increments $D$ taking the
-values $1,1-\theta$ with equal probabilities. Thus
-$\E D=\gamma$ and $\E\,2^{-D}=1$.
-Let $b_k=2^{-k}A_k$ as in \eqref{sparse_values_recursion}.
-Since $2^{-k}E_k=\Pr(Y_k<2)$, dividing the recursion by
-$2^k$ gives
+Let $Y_0=0$ and let $Y_k$ be a random walk with independent increments
+distributed as $D$, which takes the values $1,1-\theta$ with equal
+probabilities. Then $\E D=\gamma$ and $\E\,2^{-D}=1$.
+Write $b_k=2^{-k}A_k$ for the normalized counts in
+\eqref{sparse_values_recursion}. Since $2^{-k}E_k=\Pr(Y_k<2)$,
+dividing the recursion by $2^k$ gives
 \[
  b_k\le\tfrac14 b_{k-2}+k2^{-k}+\Pr(Y_k\le2)
  \qquad(k\ge3).
 \]
 
-The two expectations above suggest a linear function on the
-left and an exponential on the right. Set
+The two expectations suggest using a linear function on the left
+to obtain a constant expected decrease and an exponential on the
+right to keep the expectation from increasing. We take
 \[
  f(y)=\begin{cases}
  4-y,& y\le2,\\
@@ -216,21 +226,28 @@ left and an exponential on the right. Set
  \qquad
  \E f(y+D)\le f(y)-\gamma\,\ind_{\{y\le2\}}.
 \]
-To see the inequality, the line is the chord of the exponential
-between $2$ and $3$. From $y\le2$ the walk cannot jump past $3$,
-so after one step the line is an upper bound. From $y>2$ use the
-exponential as upper bound, since the line lies below it to the
-left of $2$. Telescoping and using $f\ge0$ gives
-$\sum_{k\ge0}\Pr(Y_k\le2)\le f(0)/\gamma=4/\gamma$.
+The line is the secant of the exponential through the points at $2$
+and $3$. By convexity it lies above the exponential between them.
+From $y\le2$ the walk cannot jump past $3$, so the line bounds the
+function from above after one step. From $y>2$ the exponential gives an
+upper bound, since the line lies below it to the left of $2$. Taking
+expectations and telescoping, we obtain from $f\ge0$ that
+\[
+ \sum_{k\ge0}\Pr(Y_k\le2)\le f(0)/\gamma=4/\gamma.
+\]
 
-Put $B=\sum_{k=1}^n b_k$ for $n\ge3$.
-The first three probabilities, at $k=0,1,2$, are all one. Since
-$b_1+b_2\le2$ and $\sum_{k\ge3}k2^{-k}=1$, we get
+Consider the partial sum
+\[
+ B=\sum_{k=1}^n b_k
+\]
+for $n\ge3$. The probabilities at $k=0,1,2$ are all one. Summing
+the recursion from the third step onward and using $b_1+b_2\le2$
+and $\sum_{k\ge3}k2^{-k}=1$ gives
 \[
  B\le 2+\tfrac14 B+1+\frac4\gamma-3 .
 \]
-Let $n\to\infty$. Each $x$ contributes at least $1/x$ to
-this sum, including $x=1$. Thus the bound follows, with
+As $n\to\infty$, each $x$ contributes at least $1/x$ to the limiting
+sum, including $x=1$. This proves the stated bound, since
 $\gamma>7/34$ by $3^{17}<2^{27}$.
 \end{proof}
 
@@ -251,17 +268,20 @@ For every real $X\ge1$, \eqref{sparse_values_tail} gives
 \[
  \sum_{i:\,x_i\ge X}\frac1{x_i}\le\frac{10}{\eta}X^{-\eta}.
 \]
-In particular the reciprocal sum on the segment is at most
-$10/\eta<200$, including when $N=0$.
+In particular, the reciprocal sum on the segment is at most
+$10/\eta<200$, even when $N=0$.
 Every finite prefix of an escaping orbit is a non-repeating segment
 by \cref{lemma_trichotomy}. Taking $X=1$ and letting the prefix
 length tend to infinity gives
-$\sum_{t\ge0}1/(T^t x)\le10/\eta<200$ for every escaping start $x$.
+\[
+ \sum_{t\ge0}1/(T^t x)\le10/\eta<200
+\]
+for every escaping start $x$.
 \end{proof}
 
 \subsection{Growth and the coefficient stopping time}
 
-For a path of $t$ steps from $m$, suppose the $t$ departures
+Consider a path of $t$ steps from $m$. Suppose the $t$ departures
 are distinct and every odd departure is at least $M\ge1$. Applying
 \eqref{sparse_values_tail} to the segment of departures gives
 \begin{equation}\label{sparse_values_product_tail}
@@ -271,13 +291,15 @@ are distinct and every odd departure is at least $M\ge1$. Applying
  \le\frac13\sum_{\substack{0\le j<t\\T^jm\ge M}}\frac1{T^jm}
  \le\frac{10}{3\eta}M^{-\eta}.
 \end{equation}
-Here $\ln(1+v)\le v$ for $v\ge0$, and the sums are empty for
+Here we used $\ln(1+v)\le v$ for $v\ge0$. The sums are empty for
 $t=0$. Thus in \cref{lemma_reciprocal_bound_distinct_sites} we may
 take $c=10/\eta$ and $\beta=\eta$ for the reciprocal sum. In base
 two the correction satisfies
-$\mathcal E_t(m)\le 10M^{-\eta}/(3\eta\ln2)$.
-This applies to one lap of a cycle even though its endpoint
-repeats the start.
+\[
+ \mathcal E_t(m)\le 10M^{-\eta}/(3\eta\ln2).
+\]
+The bound holds for one lap of a cycle because the departures are
+distinct even though the endpoint repeats the start.
 
 The \emph{coefficient stopping time} of a positive integer $m$ is the
 least integer $t\ge1$ with $3^{J_t(m)}<2^t$, or $\infty$ if there
@@ -288,8 +310,10 @@ is at most $\tdown(m)$. Terras conjectured equality for every $m\ge2$
 \cite[Proposition~1.8 and Conjecture~2.9]{terras1976}.
 
 \begin{corollary}[Coefficient stopping time]\label{cor_coefficient_stopping}
-Let $m$ be a positive integer. For integers $t\ge0$ put
-$\psi_t(m)=J_t(m)\ln3-t\ln2$.
+Let $m$ be a positive integer. For integers $t\ge0$ define
+\[
+ \psi_t(m)=J_t(m)\ln3-t\ln2.
+\]
 \begin{enumerate}
 \item[\textup{(a)}] If the coefficient stopping time of $m$ is infinite,
 then $T^tm>m$ for all $t\ge1$ and $m$ escapes.
@@ -314,7 +338,8 @@ The product formula following \cref{def_state_offset_correction} gives
  =\sum_{\substack{0\le j<t\\ T^jm\ \mathrm{odd}}}
     \ln\left(1+\frac1{3T^jm}\right).
 \end{equation}
-This is nonnegative and nondecreasing. For integers $u\ge0$ and $j\ge1$,
+The sum is nonnegative and nondecreasing in time. For integers
+$u\ge0$ and $j\ge1$,
 \[
  \psi_{u+j}(m)-\psi_u(m)=\psi_j(T^um)\ne0,
 \]
@@ -323,20 +348,24 @@ since $3^{J_j(T^um)}$ is odd and $2^j$ is even.
 In (a), $\psi_t(m)>0$ for all $t\ge1$, so \eqref{sparse_values_logarithm}
 gives $T^tm>m$. If the orbit were bounded, it would enter a cycle
 $C$ at some time $u$ by \cref{lemma_trichotomy}. Each lap would add
-$k_C\ln3-\ell_C\ln2=-(\ln2)\mathcal E_C<0$ to $\psi_t(m)$, contradicting
-positivity after sufficiently many laps.
+\[
+ k_C\ln3-\ell_C\ln2=-(\ln2)\mathcal E_C<0
+\]
+to $\psi_t(m)$. After sufficiently many laps this would contradict
+positivity.
 
-In (b) the departures are distinct. At $M=1$,
+In (b) the departures are distinct. With $M=1$,
 \eqref{sparse_values_product_tail} bounds the sum in
 \eqref{sparse_values_logarithm} by $10/(3\eta)<67$.
-Since $T^tm\to\infty$ by \cref{lemma_trichotomy}, this implies
+Since $T^tm\to\infty$ by \cref{lemma_trichotomy}, it follows that
 $\psi_t(m)\to+\infty$. For each integer $t_0\ge0$ the minimum of
-$\psi_t(m)$ over $t\ge t_0$ is therefore attained, at a unique
-$u\ge t_0$. Then $\psi_j(T^um)>0$ for every $j\ge1$. This gives
-the first inequality in (b), and (a) gives the second. Such $u$ are
-arbitrarily large. Thus any escape supplies a positive start
-with infinite coefficient stopping time, and (a) gives the converse.
-This proves (c).
+$\psi_t(m)$ over $t\ge t_0$ is therefore attained. The nonzero
+differences above imply that the minimizing time $u\ge t_0$ is
+unique. Hence $\psi_j(T^um)>0$ for every $j\ge1$, giving the first
+inequality in (b). Part (a) gives the second. These times $u$ are
+arbitrarily large. Thus every escaping orbit contains a positive
+integer with infinite coefficient stopping time. By (a) every
+such integer escapes. This proves (c).
 \end{proof}
 
 \subsection{Periodic points}
@@ -358,13 +387,14 @@ Suppose $y\in\mathcal S$ has a bounded orbit and is not periodic.
 By \cref{lemma_trichotomy} there is a first time $j\ge1$ at which
 $z=T^j y$ is periodic.
 For a period $p$ of $z$, both $T^{p-1}z$ and $T^{j-1}y$ belong to
-$\mathcal S$. Only the first is periodic, yet both map to $z$.
-This contradicts injectivity.
+$\mathcal S$. The predecessor on the cycle is periodic, whereas
+the predecessor at the first entry is not. Since both map to $z$,
+injectivity fails.
 
 The map $T$ permutes each cycle. Each escaping forward orbit has
 distinct terms, so $T$ maps it injectively into itself. The cycles
 are disjoint, escaping orbits meet no cycle, and orbits from different
-components are disjoint. This proves both examples.
+components are disjoint. Hence the map is injective on both unions.
 \end{proof}
 
 \begin{corollary}[Periodic points]\label{cor_periodic_points}
@@ -390,13 +420,19 @@ to $\mathcal S$.
 
 \subsection{A bound for many orbits together}
 
-Write $R(E)=\sum_{x\in E}1/x$. The difference
-$2/x-1/(Tx)$ removes the cost of every even step. Combined with
-the computed product estimate, this gives a bound on all the
-cycles and one orbit in every escaping component at once.
+For a set of positive integers write
+\[
+ R(E)=\sum_{x\in E}1/x.
+\]
+The difference $2/x-1/(Tx)$ vanishes at every even site. Together
+with the computed product estimate, this cancellation gives a bound
+for all cycles and one orbit from each escaping component combined.
 
 \begin{corollary}[Reciprocals and total cycle gap]\label{cor_sparse_joint}
-For every non-repeating segment, $\sum_{i=0}^N1/x_i<4$.
+For every non-repeating segment,
+\[
+ \sum_{i=0}^N1/x_i<4.
+\]
 If $E$ is a set of positive integers disjoint from $\{1,2\}$
 and $T$ maps $E$ injectively into itself, then
 \begin{equation}\label{sparse_joint_reciprocals}
@@ -411,57 +447,64 @@ other than $\{1,2\}$ we have
 \end{corollary}
 
 \begin{proof}
-Put $g(x)=2/x-1/(Tx)$. This vanishes on even sites. At odd sites
+The function $g(x)=2/x-1/(Tx)$ vanishes at even sites. At odd sites
 \[
  g(x)=\frac{4+2/x}{3x+1}
      \le(4+2/x)\ln\left(1+\frac1{3x}\right).
 \]
-On a segment we have exactly
+On a segment, telescoping gives
 \[
        \sum_{i=0}^N\frac1{x_i}
         =\frac2{x_N}-\frac1{x_0}+\sum_{i<N}g(x_i).
 \]
-If the segment departs from $1$, it can only be $1,2$, since
-$2$ is the only predecessor of $1$. Otherwise all odd departures
-are at least three. Thus \cref{conditional_product_bound} bounds
-the sum by
+A non-repeating segment that departs from $1$ must be $1,2$, since
+$2$ is the only predecessor of $1$. In every other case the odd
+departures are at least three. Thus \cref{conditional_product_bound}
+bounds the reciprocal sum by
 \[
    2+\frac{14}3\ln(40/27)<4,
 \]
 using $\exp(3/7)>1+3/7+(3/7)^2/2>3/2$.
 
-For the set $E$ all sites exceed $A=2^{32}$ by descent in
-\cref{conditional_product_bound}. Now $R(E)<\infty$ by
-\cref{cor_periodic_points}. By injectivity and
-\cref{conditional_high},
+Every element of $E$ exceeds $A=2^{32}$ by the descent assertion in
+\cref{conditional_product_bound}. Also, $R(E)<\infty$ by
+\cref{cor_periodic_points}. Injectivity and \cref{conditional_high}
+give
 \[
  R(E)+R(E\setminus TE)
    =2R(E)-R(TE)=\sum_{x\in E}g(x)
    \le (4+2/A)\sum_{\substack{x\in E\\x\ \mathrm{odd}}}
                   \frac1{3x}<\frac23 .
 \]
-Take the union of the cycles other than $\{1,2\}$ for $E$.
-Adding $1+1/2$ gives the claimed periodic bound. By the product
-of the step ratios over each lap, the left side of
+Take the union of all cycles other than $\{1,2\}$ for $E$.
+Adding $1+1/2$ gives the claimed bound for all periodic points.
+Multiplying the step ratios over each lap shows that the left side of
 \eqref{sparse_joint_gap} is
-$\sum_{x\in E,\,x\ \mathrm{odd}}\ln(1+1/(3x))$.
-Apply \cref{conditional_high} again and use $\ln2>2/3$.
+\[
+ \sum_{x\in E,\,x\ \mathrm{odd}}\ln(1+1/(3x)).
+\]
+The two inequalities follow from \cref{conditional_high} and
+$\ln2>2/3$.
 \end{proof}
 
-In \eqref{sparse_joint_reciprocals} one can take all these cycles
-together with one forward orbit from each escaping component, by
-\cref{lem_sparse_injective_sets}. The initial site of each such
-orbit counts twice. For one escaping start $m$, the error in
-\cref{cor_coefficient_stopping}\textup{(b)} is less than $0.165$
-at every time, by \cref{conditional_high} on its orbit.
+In \eqref{sparse_joint_reciprocals} we may include all cycles other
+than the trivial cycle together with one forward orbit from each
+escaping component, by \cref{lem_sparse_injective_sets}. The initial
+site of each such orbit counts twice. For an escaping start $m$, the
+logarithmic error in \cref{cor_coefficient_stopping}\textup{(b)}
+is less than $0.165$ at every time by \cref{conditional_high}
+applied to its orbit.
 
-Take a finite signed sum $(L,K)=\sum_C\epsilon_C(\ell_C,k_C)$
+Consider a finite signed sum
+\[
+ (L,K)=\sum_C\epsilon_C(\ell_C,k_C)
+\]
 over distinct cycles other than $\{1,2\}$ with $\epsilon_C=\pm1$.
-Then $|L-\theta K|<1/4$ by positivity and \eqref{sparse_joint_gap}.
-Thus $L$ is the nearest integer to $\theta K$ and $K$ the nearest
-integer to $L/\theta$. For a nonempty sum with all signs positive,
-even allowing $\{1,2\}$, we have $0<L-\theta K<1$ since the extra
-gap is $2-\theta$. Hence
+We have $|L-\theta K|<1/4$ by positivity of the individual gaps
+and \eqref{sparse_joint_gap}. Thus $L$ is the nearest integer to $\theta K$
+and $K$ the nearest integer to $L/\theta$. For any nonempty sum
+with all signs positive, even one including $\{1,2\}$, we have
+$0<L-\theta K<1$ since the additional gap is $2-\theta$. Hence
 \[
  L=\lceil\theta K\rceil,\qquad K=\lfloor L/\theta\rfloor .
 \]
@@ -484,20 +527,22 @@ $\lambda<53/84$, so
  <\frac{37}2<5^{84/46}.
 \]
 Thus $2^{46\eta}<5$. To check the real threshold by rational
-arithmetic, for $x>1$ put $t=(x-1)/(x+1)$. Summing a geometric
+arithmetic, let $x>1$ and set $t=(x-1)/(x+1)$. A geometric
 majorant for the tail of the power series for
 $\ln((1+t)/(1-t))$ gives
 \begin{equation}\label{sparse_values_log_bounds}
  0<\ln x-2\sum_{l=0}^{31}\frac{t^{2l+1}}{2l+1}
    \le \frac{2t^{65}}{65(1-t^2)} .
 \end{equation}
-Enclose $\lambda=\ln2/\ln3$ between consecutive multiples of
-$10^{-14}$ and bound $1-H_2$ at those two arguments using
-\eqref{sparse_values_log_bounds} on $1/p$, $1/(1-p)$ and $2$.
-By monotonicity this bounds $\eta$. The program
+We enclose $\lambda=\ln2/\ln3$ between consecutive multiples of
+$10^{-14}$ and bound $1-H_2$ at both endpoints by applying
+\eqref{sparse_values_log_bounds} to $1/p$, $1/(1-p)$ and $2$.
+Monotonicity then gives bounds on $\eta$. The program
 \texttt{elementary\_checks.py} obtains
-$0.0500444728\le\eta<0.0500444729$ and verifies
-$9.55<10^{1/\eta-19}<9.65$ by comparing logarithms.
+\[
+ 0.0500444728\le\eta<0.0500444729
+\]
+and verifies $9.55<10^{1/\eta-19}<9.65$ by comparing logarithms.
 The bounds allow both further cycles and escaping orbits.
 If the conjecture holds, the assertions about escaping starts
 are vacuous. The finite segment bounds still apply.
@@ -513,15 +558,15 @@ Here the bound $10X^{1-\eta}$ applies to all terms of each
 non-repeating segment.
 
 Garcia and Tal \cite[Theorem~1 and Corollary~1]{garcia1999} proved
-that every orbit has Banach density zero. In their equivalence relation
-two points are equivalent if their iterates agree at some common time.
-Their bound \cite[Proposition~1 and (6)]{garcia1999}
-for a complete set of representatives,
-using Heppner's estimate \cite[Satz~1]{heppner1978}, gives
-$O(X^{1-\delta})$ points in any interval of length $X$ for some
-$\delta>0$. Each set in \cref{lem_sparse_injective_sets} extends to
-such a set of representatives, since all iterates are injective on it.
-Thus their estimate already implies convergence of the reciprocal sum
+that every orbit has Banach density zero. They call two points
+equivalent if their iterates agree at some common time. Their bound
+\cite[Proposition~1 and (6)]{garcia1999} for a complete set of
+representatives uses Heppner's estimate \cite[Satz~1]{heppner1978}.
+Their bound gives $O(X^{1-\delta})$ points in any interval of length
+$X$ for some $\delta>0$. All iterates are injective on each set in
+\cref{lem_sparse_injective_sets}, so its points are pairwise
+inequivalent. Such a set extends to a complete set of representatives.
+Their estimate therefore implies convergence of the reciprocal sum
 on every escaping orbit and on all periodic points together.
 The finite segment at the beginning of this section shows why
 arbitrary non-repeating segments need a separate argument.
@@ -550,9 +595,12 @@ also credits Thwaites \cite{thwaites1985} for the cycle identity
 \cite[p.~56]{eliahou1993}. For a non-repeating segment of $j\ge1$
 steps with $1\le q=J_j(x_0)\le\lambda j$, Rozier
 \cite[Theorem~2.6]{rozier2017} gives $x_0\ge j^{-1/6}2^{j-\theta q}$.
-The reciprocal convergence above implies boundedness of the correction
-on an escaping orbit. Here the bound $10/(3\eta)$ is uniform.
-In particular $\liminf_{t\to\infty}J_t(m)/t\ge\lambda$ on escape,
+Convergence of the reciprocal sum implies that the correction is
+bounded on each escaping orbit. The bound $10/(3\eta)$ here is
+uniform over these orbits. In particular, on every escaping orbit,
+\[
+ \liminf_{t\to\infty}J_t(m)/t\ge\lambda,
+\]
 as stated by Lagarias \cite[(2.31)]{lagarias1985} and proved by
 Monks and Yazinski
 \cite[Theorem~2.7(b) and (4.3) in the authors' preprint]{monks2004}.
@@ -566,13 +614,12 @@ at $y=2$, $k=1$.
 
 \subsection{A moment for pairs of words}
 
-To improve the exponent we count distinct images after many more
-steps than the length of the input in bits. The parity bijection
-still describes a short interval of steps once we know the low
-bits at its start. We will compare two paths on several such
-intervals. For each interval we need to count pairs of starting
-residues with a given difference when both words have a fixed
-odd count.
+To improve the exponent we count distinct images after a number of
+steps much larger than the bit length of the input. We compare two
+paths over several short intervals. On each interval the low bits
+of the two starting sites determine the parity words by the parity
+bijection. We need to count pairs of starting residues with a given
+difference for which both words have a prescribed odd count.
 
 For example, modulo four the residues $0,1,2,3$ give words
 $00,10,01,11$, since their first images are $0,2,1,5$.
@@ -581,17 +628,16 @@ one modulo four the odd counts are
 \[
  (0,1),\quad(1,1),\quad(1,2),\quad(2,0).
 \]
-Weight an ordered pair of counts $(a,a')$ by $z^{a+a'}$ with
-$z>0$. The sum of the weights is $z+2z^2+z^3$. Dividing it by
-$z^2$ gives an upper bound on the number of pairs with both
-counts one. Only the residue pair $(1,2)$ has these counts.
-The residue pair $(3,0)$ has counts $(2,0)$ and contributes the
-same weight $z^2$.
+Give each ordered pair of counts $(a,a')$ weight $z^{a+a'}$ with
+$z>0$. The four weights sum to $z+2z^2+z^3$. Dividing by $z^2$
+bounds the number of pairs for which both counts are one. Only
+the residue pair $(1,2)$ qualifies, but the pair $(3,0)$ with
+counts $(2,0)$ contributes the same weight $z^2$.
 
-We sum the $j$th powers of these weighted counts over differences.
-We also allow one start to be multiplied by $3^\Delta$, since
-taking the first step at different parities changes the relative
-multiplier. For integers $j,B\ge1$ and $\Delta\in\Z$, put
+We sum the $j$th powers of these weighted counts over all differences.
+We allow a factor $3^\Delta$ on one start because the relative
+multiplier changes when the two starts have opposite parities.
+For integers $j,B\ge1$ and $\Delta\in\Z$, put
 \[
  \Gamma_{B,\Delta}(h;z)
    =\sum_{y\bmod 2^B}z^{J_B(y)+J_B(3^\Delta y+h)},\qquad
@@ -635,9 +681,12 @@ For $c=0,1$ use $q=\lfloor w/2\rfloor+cP_d$ and define
       & w\ \text{odd}.
  \end{cases}
 \]
-Define $\mathcal O(\mathsf V)=
-((M_0\mathsf V)^j+(M_1\mathsf V)^j)^{1/j}$ entrywise. If
-$\mathsf V>0$ and $\mathcal O(\mathsf V)\le\Lambda_0\mathsf V$
+Define the operator entrywise by
+\[
+ \mathcal O(\mathsf V)=
+   ((M_0\mathsf V)^j+(M_1\mathsf V)^j)^{1/j}.
+\]
+If $\mathsf V>0$ and $\mathcal O(\mathsf V)\le\Lambda_0\mathsf V$
 entrywise for some $\Lambda_0>0$, then for $B\ge d$
 \[
  A_{j,B}(z)\ll\Lambda_0^{jB},\qquad
@@ -657,20 +706,19 @@ if at every entry
 \end{lemma}
 
 \begin{proof}
-First we derive the exact recursions. To iterate them with
-boundedly many indices, we keep $d$ bits of the difference and
-one residue of $\Delta$. The two values of $c$ supply the bit
-needed after division by two.
+To iterate the exact recursions with a fixed number of indices,
+we retain $d$ bits of the difference and one residue of $\Delta$.
+The two values of $c$ supply the bit needed after division by two.
 
 \emph{The parity split.}
 Write $t=3^\Delta$ and $t'=3^{\Delta-1}$ modulo $2^B$.
-Split the sum over $y$ by parity, using $J_B(2a)=J_{B-1}(a)$ and
+We split the sum over $y$ by parity using $J_B(2a)=J_{B-1}(a)$ and
 $J_B(2a+1)=1+J_{B-1}(3a+2)$. For $y=2a$ the first image is $a$.
 The image of $ty+h$ is $ta+q$ when $h=2q$ and $3ta+3q+2$ when
-$h=2q+1$. In the latter case the second orbit contributes an
-initial odd departure. For $y=2a+1$ the first image $b=3a+2$ runs
-bijectively modulo $2^{B-1}$. Modulo the same power of two the two
-possibilities for the other image are
+$h=2q+1$. Only in the latter case does the second orbit start with
+an odd departure. For $y=2a+1$ the first image $b=3a+2$ runs
+through all residues modulo $2^{B-1}$ exactly once. Modulo the same
+power of two the other image satisfies
 \begin{align*}
  T(t(2a+1)+2q)
    &\equiv 3ta+3q+3s_{\mathrm e}(\Delta)+2
@@ -692,18 +740,22 @@ class of $w$ modulo $2^d$ inside $\Z/2^B\Z$, and put
   =\max_{\Delta\equiv r\bmod P_d}
      \left(\sum_{h\in C_B(w)}\Gamma_{B,\Delta}(h)^j\right)^{1/j}.
 \]
-Only finitely many values occur since $3^\Delta\bmod 2^B$ is periodic.
-For $B>d$, as $h$ runs through $C_B(w)$, $\lfloor h/2\rfloor$ runs
-once through the disjoint union of the two classes
-$C_{B-1}(\lfloor w/2\rfloor+cP_d)$, $c=0,1$. On each class the
-affine arguments in (a) map the quotient bijectively to the classes
-in the definition of $M_c$, since their slopes are odd. Minkowski's
-inequality on this class bounds the $\ell^j$ norm of the sum in (a)
-by $(M_c\overline W_{B-1})(r,w)$. In the odd case the two maxima
-have indices $r+1$ and $r-1$.
+The maximum is over finitely many values because $3^\Delta\bmod 2^B$
+is periodic.
+For $B>d$, as $h$ runs through $C_B(w)$, the quotient
+$\lfloor h/2\rfloor$ runs once through the disjoint union of
+$C_{B-1}(\lfloor w/2\rfloor+cP_d)$, $c=0,1$. On each of these two
+classes the affine maps in (a) have odd slopes, so they are
+bijections onto the respective classes in the definition of $M_c$.
+On each class Minkowski's inequality bounds the $\ell^j$ norm of
+the sum in (a) by $(M_c\overline W_{B-1})(r,w)$. In the odd case
+the two maxima have indices $r+1$ and $r-1$.
 
-Sum the $j$th powers over $c$, take the $j$th root and maximize over
-$\Delta$. This gives $\overline W_B\le\mathcal O(\overline W_{B-1})$.
+Summing the $j$th powers over $c$, taking the $j$th root and
+maximizing over $\Delta$ gives
+\[
+ \overline W_B\le\mathcal O(\overline W_{B-1}).
+\]
 Choose $c'>0$ with $\overline W_d\le c'\mathsf V$. By monotonicity
 and positive homogeneity,
 \[
@@ -743,27 +795,27 @@ For every integer $B\ge1$,
 \end{lemma}
 
 \begin{proof}
-We use \cref{lem_sparse_correlation_operator}\textup{(c)} with
+We apply \cref{lem_sparse_correlation_operator}\textup{(c)} with
 $d=11$, $j=12$, $(u,v)=(41,25)$, $p_0=2307770049$ and $q_0=10^6$.
-It suffices to find one positive integer array of size
+It suffices to find a positive integer array of size
 $1024\times2048$ satisfying \eqref{sparse_values_integer_test}
-at all $2^{21}$ entries. The program \texttt{moment.py} finds
-such an array and checks it as follows.
+at all $2^{21}$ entries. The program \texttt{moment.py} finds a
+suitable array and verifies every entry.
 
-\emph{Search.} Start at $d=4$ with every entry equal to one.
-Apply $\mathcal O$ repeatedly, dividing the result by
-its largest entry after each application. Use 70 applications at
-each of $d=4,5,6$, then 50 at each of $d=7,8,9,10$, then 70 at
-$d=11$. At each increase of $d$, lift the array by reducing both
-indices modulo their old periods. Multiply the final array by $10^9$
-and round each entry to the nearest integer to obtain $\mathsf V$.
-This search uses floating-point arithmetic. The argument does
-not require different implementations to propose the same integers.
+\emph{Search.} The program starts at $d=4$ with every entry equal to
+one. After each application of $\mathcal O$ it divides the array by
+its largest entry. It uses 70 applications at each of $d=4,5,6$,
+50 at each of $d=7,8,9,10$ and 70 at $d=11$. At each increase of
+$d$ it lifts the array by reducing both indices modulo their old
+periods. It multiplies the final array by $10^9$ and rounds each
+entry to the nearest integer to obtain $\mathsf V$. The search uses
+floating-point arithmetic. The proof does not depend on different
+implementations producing identical arrays.
 
-\emph{Verification.} Check the dimensions and require every entry
-to be a positive integer.
-For each $0\le r<1024$, $0\le w<2048$ and $c=0,1$, take
-$q=\lfloor w/2\rfloor+1024c$ and compute
+\emph{Verification.} The program checks the dimensions and verifies
+that every entry is a positive integer. For each $0\le r<1024$,
+$0\le w<2048$ and $c=0,1$, it sets
+$q=\lfloor w/2\rfloor+1024c$ and computes
 \[
  A_c(r,w)=
  \begin{cases}
@@ -773,38 +825,42 @@ $q=\lfloor w/2\rfloor+1024c$ and compute
        &w\ \text{odd}.
  \end{cases}
 \]
-Read the indices modulo $1024$ and $2048$, respectively. Reduce the
-powers in the shifts modulo $4096$, using $3^{-1}\equiv2731$ since
-$3\cdot2731=2\cdot4096+1$. The verification recomputes the two entries
-and compares $10^{72}(A_0^{12}+A_1^{12})$ with
-$(2307770049\mathsf V)^{12}$ using integers of arbitrary precision.
+The program reads the indices modulo $1024$ and $2048$, respectively.
+It reduces the powers in the shifts modulo $4096$, using
+$3^{-1}\equiv2731$ since $3\cdot2731=2\cdot4096+1$. It recomputes
+both entries and compares $10^{72}(A_0^{12}+A_1^{12})$ with
+$(2307770049\mathsf V)^{12}$ using arbitrary-precision integers.
 All the inequalities hold.
 
 For one such array the smallest entry is $a=314662283$ and the
 largest is $10^9$. The ratio of the left side to the right side
-of \eqref{sparse_values_integer_test} is largest at $(0,0)$.
-Even there it is at most $((a-2759)/(a+2759))^{12}$.
-Both comparisons use only cross multiplication. Thus the test still
-passes if we change each entry independently by an integer of
-absolute value at most $2759$. The coefficients in $A_c$ are
-positive, so its new value is at most $1+2759/a$ times the old
-one. Each entry of $\mathsf V$ stays at least $1-2759/a$ times
-its old value.
+of \eqref{sparse_values_integer_test} attains its maximum at
+$(0,0)$. This maximum is at most $((a-2759)/(a+2759))^{12}$.
+Both comparisons use only cross multiplication. The test therefore
+still passes if each entry changes independently by an integer of
+absolute value at most $2759$. Indeed, the positive coefficients in
+$A_c$ bound its new value by $1+2759/a$ times its old value. Each
+entry of $\mathsf V$ remains at least $1-2759/a$ times its old value.
 
-Only the integer checks enter the bound. They give
+The bound depends only on the integer checks. They give
 $\Lambda_0=2307770049/625000000=2^{2f}$ in
-\cref{lem_sparse_correlation_operator}\textup{(b)}, hence
-$A_{12,B}(z)\ll\Lambda_0^{12B}=2^{24fB}$.
+\cref{lem_sparse_correlation_operator}\textup{(b)}, so
+\[
+ A_{12,B}(z)\ll\Lambda_0^{12B}=2^{24fB}.\qedhere
+\]
 \end{proof}
 
 Two lower bounds explain the choice of weight. For general $j,z$,
 the parity bijection gives $\Gamma_{B,0}(0;z)=(1+z^2)^B$ and
-$\sum_h\Gamma_{B,0}(h;z)=(1+z)^{2B}$. The term at zero gives
-$A_{j,B}(z)\ge(1+z^2)^{jB}$. The power mean inequality gives
-$A_{j,B}(z)\ge 2^B(2^{-B}(1+z)^{2B})^j$.
-Taking $jB$th roots and letting $B\to\infty$ in these bounds and
-\cref{lem_sparse_correlation_operator}\textup{(b)} gives
-$\Lambda_0\ge 1+z^2$ and $\Lambda_0\ge 2^{1/j}(1+z)^2/2$.
+$\sum_h\Gamma_{B,0}(h;z)=(1+z)^{2B}$. The term at zero alone gives
+$A_{j,B}(z)\ge(1+z^2)^{jB}$. Applying the power mean inequality to
+all differences gives
+\[
+ A_{j,B}(z)\ge 2^B(2^{-B}(1+z)^{2B})^j.
+\]
+We take roots of order $jB$ and let $B\to\infty$ in both estimates
+and in \cref{lem_sparse_correlation_operator}\textup{(b)}.
+This gives $\Lambda_0\ge 1+z^2$ and $\Lambda_0\ge 2^{1/j}(1+z)^2/2$.
 For $j=12$ and $z=41/25$ both lower bounds exceed $0.999$ times
 the certified value, as one checks by taking twelfth powers.
 
@@ -825,20 +881,25 @@ of edges is at most $\sqrt{P_{\mathrm L}P_{\mathrm R}}$.
 \end{lemma}
 
 \begin{proof}
-Each left vertex of positive degree has at least as many partners
-as the largest degree of its neighbors, hence at least their mean
-degree. Summing over left vertices gives
-$P_{\mathrm L}\ge\sum_{uv}\deg(v)/\deg(u)$, over edges with $u$ on
-the left. The analogous sum for $P_{\mathrm R}$ has reciprocal summands.
-Apply Cauchy--Schwarz.
+Fix a left vertex of positive degree. For each of its neighbors,
+all left vertices adjacent to that neighbor are partners of the
+fixed vertex. The number of partners is therefore at least the
+largest degree of its neighbors, hence at least their mean degree.
+Summing over left vertices gives
+\[
+ P_{\mathrm L}\ge\sum_{uv}\deg(v)/\deg(u),
+\]
+where the sum runs over edges with $u$ on the left. The analogous
+sum for $P_{\mathrm R}$ has reciprocal summands, so Cauchy--Schwarz
+gives the bound.
 \end{proof}
 
-We call a pair $(y,v)$ in $(\Z/2^B\Z)\times\Z$ a symbol.
-Differences of symbols use subtraction in this group. We will
-choose $v$ to record a rounded increment. At a fixed position
-it will be a function of $y$, so keeping it adds no symbols.
-It can still give information about a \emph{difference} of symbols
-that is lost in the difference of the residues.
+We call a pair $(y,v)$ in $(\Z/2^B\Z)\times\Z$ a symbol and
+subtract symbols in this group. The integer $v$ will record a
+rounded increment. At each fixed position the rounded increment
+is a function of $y$, so recording it does not increase the number
+of possible symbols. The difference of the rounded increments can
+still carry information that the difference of the residues loses.
 
 \begin{lemma}[Projecting differences]\label{lem_sparse_projections}
 Let $B,n\ge1$ be integers. Partition $1,\ldots,n$ into two
@@ -866,15 +927,14 @@ H\"older's inequality across the twelve lists on each side.
 
 Write $L$ for the left set of indices and $L_1,\ldots,L_{12}$ for
 its lists. For an ordered pair of left vertices sharing a neighbor,
-extend their difference by zeros on the right. The two edges
-through that neighbor realize it as a difference of two vectors
-of $\mathcal U$.
-The set of all these extended differences is
+extend their difference by zeros on the right. The two edges through
+that neighbor give two vectors of $\mathcal U$ whose difference is
+the extended vector. The set of all such differences is
 $\mathcal D=\mathcal D_{L^c}$.
-Write $N_i(u)$ for the number of ordered pairs of symbols from
-position $i$ with difference $u$. Given the difference vector,
-we may overcount the vertex pairs by choosing such a pair of
-symbols independently at each left position. Thus
+Write $N_i(u)$ for the number of ordered pairs of symbols at
+position $i$ with difference $u$. For each difference vector we
+bound the number of vertex pairs from above by choosing the pair
+of symbols independently at each left position. Thus
 \begin{align*}
  P_{\mathrm L}
  &\le \sum_{\mathbf u\in\mathcal D}
@@ -884,11 +944,11 @@ symbols independently at each left position. Thus
              \prod_{i\in L_t}N_i(\mathbf u_i)^{12}\right)^{1/12}\\
  &\le M\prod_{i\in L}\left(\sum_u N_i(u)^{12}\right)^{1/12}.
 \end{align*}
-Indeed, the projection of $\mathcal D$ on $L_t$ has multiplicity
-at most $M$. After collecting equal projections we can sum over
-all differences on that list. The twelve factors $M^{1/12}$
-give just $M$. This step counts distinct differences regardless
-of how many common neighbors realize one pair.
+For the last inequality, the projection of $\mathcal D$ onto $L_t$
+has multiplicity at most $M$. After collecting equal projections
+we may sum over all differences on that list. The twelve factors
+$M^{1/12}$ give $M$. Each difference occurs once in the original
+sum, regardless of how many common neighbors realize a pair.
 
 Let $\mathcal A_i$ be the set of residues at $i$. Each gives
 exactly one symbol there. For $h\bmod 2^B$ we have
@@ -909,19 +969,19 @@ The same bounds apply on the right. Taking the square root of
 $P_{\mathrm L}P_{\mathrm R}$ gives the assertion.
 \end{proof}
 
-Suppose the sides have equal sizes and the lists on each side
-have equal sizes. Write $\mu$ for the fraction of positions in
-a whole side and one opposite list, and $\mu'$ for the fraction
-left over. Thus
+Suppose the sides are equally large and all lists on each side have
+the same size. Write $\mu$ for the fraction of all positions in
+one whole side and one opposite list, and $\mu'$ for the remaining
+fraction. Thus
 \[
  \mu=\frac12+\frac1{24}=\frac{13}{24},
  \qquad \mu'=1-\mu=\frac{11}{24}.
 \]
-The exponent $1/24$ in \cref{lem_sparse_projections} comes from
-H\"older with twelve factors and the square root in the graph bound.
-For comparison, with $z=1$ the moment would contribute
-$A_{12,B}(1)^{1/24}=2^{\mu B}$ per position. The gain from $z>1$
-will come from the factor $z^{-q_i}$ when the odd counts are large.
+The exponent $1/24$ in \cref{lem_sparse_projections} comes from the
+twelve factors in H\"older's inequality and the square root in the
+graph bound. When $z=1$ the moment contributes
+$A_{12,B}(1)^{1/24}=2^{\mu B}$ per position. For $z>1$ the factor
+$z^{-q_i}$ gives a saving when the odd counts are large.
 
 \subsection{Distinct images after a linear number of steps}
 
@@ -945,35 +1005,38 @@ or $m_0$ in general.
 \begin{proof}
 We select one start per image and find a large family whose
 logarithmic heights follow a common function of time. We record
-$B$ low bits at each of $n$ times near future minima of that
-function. Separation of the resulting differences will let us
-apply \cref{lem_sparse_projections}.
+$B$ low bits at each of $n$ times when this function is close to
+its infimum over all later times. A separation argument bounds
+the number of ways to complete a partially specified difference,
+as required by \cref{lem_sparse_projections}.
 
-To see the origin of $s_0$, consider a family whose heights stay
-at $2^{m+o(m)}$ on the time scale of $m$ steps. In each observed
-interval of $B$ steps the multiplier then has logarithm $o(m)$,
-so $q_i=B/\theta+o(m)$. The moment bound per position is
+To see how $s_0$ arises, suppose the heights stay at $2^{m+o(m)}$
+over times of order $m$. On each observed interval of $B$ steps
+the logarithm of the multiplier is then $o(m)$, so
+$q_i=B/\theta+o(m)$. The contribution per position from the moment
+bound is
 \[
  2^{fB-q_i\log_2 z}=2^{(f-\varsigma)B+o(m)}.
 \]
-Separation will require slightly more than $m$ bits at the
-$\mu n$ observed positions, so we take $\mu nB$ just above $m$.
-At the limiting ratio $nB/m=1/\mu$ the exponent is $s_0$.
-For a rising minimum we take more observations. The rise also
-forces more odd steps in total, increasing the saving from
+Separation requires slightly more than $m$ bits in total at the
+$\mu n$ observed positions. We therefore take $\mu nB$ just above
+$m$. At the limiting ratio $nB/m=1/\mu$ the exponent is $s_0$.
+When the future minimum rises, we need more observations. The rise
+also forces more odd steps in total, increasing the saving from
 the factors $z^{-q_i}$.
 
-The two comparisons controlling these effects, and the one
-needed for summability, are
+The first two inequalities below control the number of observations
+and the saving from odd steps. The third gives the comparison we
+need for summability.
 \begin{equation}\label{sparse_values_constants}
  \mu'(\theta-1)<\mu,\qquad \mu's_0<\varsigma,\qquad
  0<s_0<0.9083<10/11 .
 \end{equation}
-These are scalar checks separate from the integer array in
-\cref{lem_sparse_certificate}. Use \eqref{sparse_values_log_bounds}
-for each logarithm. For a ratio take opposite endpoints of the
-bounds for numerator and denominator, and for $f-\varsigma$
-use opposite endpoints again. The program
+These scalar comparisons are independent of the integer array in
+\cref{lem_sparse_certificate}. We bound each logarithm by
+\eqref{sparse_values_log_bounds}. For a ratio we use opposite
+endpoints of the intervals for the numerator and denominator.
+We again use opposite endpoints for $f-\varsigma$. The program
 \texttt{elementary\_checks.py} obtains
 \[
  \begin{array}{c|rrr}
@@ -986,23 +1049,23 @@ $\varsigma-\mu's_0>0.033$.
 
 \medskip
 \noindent\emph{Step 1. A common height profile.}
-For fixed $m$, taking a further image cannot increase cardinality.
-Thus, writing
+For fixed $m$, further iteration cannot increase the number of
+distinct images. Write
 \[
  \alpha_k=\limsup_{m\to\infty}m^{-1}\log_2 I_k(m),
- \qquad \alpha=\lim_{k\to\infty}\alpha_k
+ \qquad \alpha=\lim_{k\to\infty}\alpha_k.
 \]
-we have $1\ge\alpha_k\downarrow\alpha\ge0$. Suppose that
-$\alpha>s_0$. We construct large families of starts with distinct
+Then $1\ge\alpha_k\downarrow\alpha\ge0$. Suppose for a contradiction
+that $\alpha>s_0$. We seek large families of starts with distinct
 images whose logarithmic heights approach a single function of time.
 
-Fix a positive integer horizon $D$ and $0<\delta<1$. Choose an integer $k'$
-with $(1-\delta)\alpha_{k'}\le(1-\delta/2)\alpha$, then fix an
-integer $k>D+k'$. Put $m'=\lceil(1-\delta)m\rceil$ and
-$\chi=\delta\alpha/16$. On $[0,D]$ the $1$-Lipschitz functions
-with initial value in $[-1,0]$ form a compact set in the uniform norm
-by Arzel\`a--Ascoli. Cover it by $N$ balls of radius $\delta$.
-We can take $m$ arbitrarily large with
+Fix a positive integer horizon $D$ and $0<\delta<1$. Choose an integer
+$k'$ with $(1-\delta)\alpha_{k'}\le(1-\delta/2)\alpha$, then an
+integer $k>D+k'$. Set $m'=\lceil(1-\delta)m\rceil$ and
+$\chi=\delta\alpha/16$. On $[0,D]$ the $1$-Lipschitz functions with
+initial value in $[-1,0]$ form a compact set in the uniform norm by
+Arzel\`a--Ascoli. We can therefore cover this set by $N$ balls of
+radius $\delta$. For arbitrarily large $m$ we have
 \begin{align*}
  \big|m^{-1}\log_2 I_k(m)-\alpha_k\big|&\le\chi,\\
  m^{-1}\log_2 I_{k'}(m')&\le (1-\delta)\alpha_{k'}+\chi,\\
@@ -1011,13 +1074,13 @@ We can take $m$ arbitrarily large with
 Only the first condition requires a subsequence. The second follows
 from the limsup for $k'$ and $m'/m\to1-\delta$.
 
-Choose one start per image at time $km$. At each $0\le r\le Dm$
-the starts satisfying $T^rx\le2^{m'}$ number at most $I_{k'}(m')$.
-Indeed $km-r\ge k'm'$ since $m'\le m$. From those sites the next
-$k'm'$ steps give at most $I_{k'}(m')$ images, and each can give
-only one final image. The final images are distinct by the choice
-of representatives. This argument does not require the individual
-paths to be free of repetitions. Delete all such starts. Since
+Choose one start per image at time $km$. For each $0\le r\le Dm$,
+the number of starts with $T^rx\le2^{m'}$ is at most $I_{k'}(m')$. Indeed,
+$km-r\ge k'm'$ since $m'\le m$. From these sites the next $k'm'$
+steps give at most $I_{k'}(m')$ images, each of which determines
+a single final image. The final images are distinct by construction,
+even if individual paths have repetitions. We discard every start
+that visits such a site during the given time interval. Since
 $\delta\alpha/2=8\chi$, we have removed at most
 \[
  (Dm+1)I_{k'}(m')\le2^{(\alpha-6\chi)m}
@@ -1025,18 +1088,23 @@ $\delta\alpha/2=8\chi$, we have removed at most
 out of at least $2^{(\alpha-\chi)m}$. For each remaining start
 interpolate $m^{-1}\log_2 T^r x-1$ linearly at the times $r/m$.
 Each function has initial value in $[-\delta,0]$ and is bounded below
-by $-\delta$. Its slopes are $-1$ on even steps and between $\theta-1$
-and $\theta-1+2^{-m'}$ on odd steps, since the excess over $\theta-1$
-is $\log_2(1+1/(3T^rx))\le 1/(3T^rx\ln2)$. For large $m$ these functions
-belong to the compact set above. Keeping a largest part in one ball
-leaves at least $2^{(\alpha-2\chi)m-1}$ starts.
+by $-\delta$. The slopes are $-1$ on even steps and lie between
+$\theta-1$ and $\theta-1+2^{-m'}$ on odd steps. Indeed, on an odd
+step the excess over $\theta-1$ is
+\[
+ \log_2(1+1/(3T^rx))\le 1/(3T^rx\ln2).
+\]
+For large $m$ these functions belong to the compact set above.
+We retain the largest subfamily covered by a single ball. This leaves
+at least $2^{(\alpha-2\chi)m-1}$ starts.
 
-Now let $D\to\infty$ and $\delta\downarrow0$, choosing $k',k,N$
-before $m$ for each pair and taking $m$ strictly increasing.
-Select one function from each retained family. By compactness and
-a diagonal subsequence, these functions converge locally uniformly.
-The diameter of each family in uniform norm is at most $2\delta$.
-Since $k\to\infty$ and $\alpha_k\to\alpha$, we obtain
+Let $D\to\infty$ and $\delta\downarrow0$. For each pair choose
+$k',k,N$ before $m$, with the successive values of $m$ strictly
+increasing. Select one function from each retained family. By
+compactness these functions converge locally uniformly along a
+diagonal subsequence. The other functions have the same limit
+because the diameter of each family in the uniform norm is at most
+$2\delta$. Since $k\to\infty$ and $\alpha_k\to\alpha$, we obtain
 families $\mathcal F_m$ of cardinality $2^{(\alpha+o(1))m}$ and
 a function $F$ such that
 \begin{equation}\label{sparse_values_profile}
@@ -1048,14 +1116,14 @@ a function $F$ such that
  \end{gathered}
 \end{equation}
 The convergence is uniform over each family and over bounded time
-intervals. Discarding the interpolation costs at most $1/m$.
-We now use only this profile, the lower bound $T^rx>2^{m'}$
-through time $Dm$ and the cardinality of the family.
+intervals. Removing the interpolation changes the normalized height
+by at most $1/m$. In what follows we need only this profile, the
+lower bound $T^rx>2^{m'}$ through time $Dm$ and the family size.
 
-For a member $x$ put $L_r=3^{J_r(x)}2^{-r}$ and $W_r=T^rx/L_r$.
-The point of dividing by $L_r$ is that the normalized site
-$W_r$ changes very little when $L_r$ is large. In fact
-$L_{r+1}=3^{e_r(x)}L_r/2$, so the step rule gives
+For a member $x$ write $L_r=3^{J_r(x)}2^{-r}$ and $W_r=T^rx/L_r$.
+Dividing by $L_r$ gives a normalized site $W_r$ whose increments
+are small when $L_r$ is large. Indeed, $L_{r+1}=3^{e_r(x)}L_r/2$,
+so the step rule gives
 \[
  W_{r+1}-W_r=\frac{e_r(x)}{3L_r}.
 \]
@@ -1077,20 +1145,20 @@ Fix a sufficiently large integer $K$ and put
 \[
  b=K^{-2},\qquad \epsilon=b^3,\qquad R=24K .
 \]
-We use intervals of length $b$ in scaled time and group them in
-blocks of $R$. The tolerance $\epsilon$ allows us to work with
-infima that need not be attained. We choose $n$ of order $1/b$,
-so $n\epsilon=O(K^{-4})$ and $Rb=24/K$ will both be smaller than
-the margin $K^{-1/2}$ in the separation argument.
+We group intervals of length $b$ in scaled time into blocks of $R$.
+The tolerance $\epsilon$ accommodates infima that need not be
+attained. We choose $n$ of order $1/b$, so the two errors
+$n\epsilon=O(K^{-4})$ and $Rb=24/K$ are both smaller than the
+margin $K^{-1/2}$ in the separation argument.
 Starting at $\tau_1=0$, choose finite times $\tau_{i+1}\ge\tau_i+b$
 with
 \[
  F(\tau_{i+1})\le\inf_{t\ge\tau_i+b}F(t)+\epsilon .
 \]
-Write $F_i=F(\tau_i)$, $h_i=\inf_{t\ge\tau_i}F(t)$,
-and distinguish the rise $d_i=h_{i+1}-h_i$ in the future infimum
-from the change $w_i=F(\tau_i+b)-F_i$ on the interval itself.
-We have
+Write $F_i=F(\tau_i)$ and $h_i=\inf_{t\ge\tau_i}F(t)$.
+We compare the rise $d_i=h_{i+1}-h_i$ in the future infimum
+with the change $w_i=F(\tau_i+b)-F_i$ over the interval itself.
+These quantities satisfy
 \begin{equation}\label{sparse_values_minima}
  \begin{gathered}
  0\le F_i-h_i\le\epsilon,\qquad
@@ -1099,105 +1167,117 @@ We have
  F(t)\ge h_{i+1}-\epsilon\qquad(t\ge\tau_i+b).
  \end{gathered}
 \end{equation}
-Indeed $F_1=h_1=0$, and the infimum after $\tau_i+b$ lies between
-$F_{i+1}-\epsilon$ and $h_{i+1}\le F_{i+1}$. It is at most
-$h_i+(\theta-1)b$ by translating each $t\ge\tau_i$ forward by $b$ in
-\eqref{sparse_values_profile}. Evaluating the lower bound at
-$\tau_i+b$ gives the estimate for $w_i$.
+Indeed, $F_1=h_1=0$, and the infimum after $\tau_i+b$ lies between
+$F_{i+1}-\epsilon$ and $h_{i+1}\le F_{i+1}$. This infimum is at most
+$h_i+(\theta-1)b$, as we see by translating each $t\ge\tau_i$ forward
+by $b$ in \eqref{sparse_values_profile}. Evaluating the last lower
+bound at $\tau_i+b$ gives the estimate for $w_i$.
 
-Each observed position will save $b$ in the exponent of the
-product in \eqref{sparse_values_product}. Each omitted position
-will cost $d_i$. We arrange to observe at least the fraction
-$\mu$ of the positions while missing at most the fraction $\mu'$
-of the total rise, up to an error $O(Rb)$.
+Each observed position saves $b$ in the exponent of the product
+in \eqref{sparse_values_product}, and each omitted position costs
+$d_i$. We observe at least the fraction $\mu$ of the positions and
+omit at most the fraction $\mu'$ of the total rise, up to an error
+of $O(Rb)$.
 
-Take the least positive multiple $n$ of $R$ with
-$\mu nb\ge1+\mu' h_{n+1}+K^{-1/2}$. This exists with $nb=O(1)$,
-since $\mu nb-\mu' h_{n+1}$ is at least
-$nb(\mu-\mu'(\theta-1)-\mu'\epsilon/b)$, with the parenthesis bounded
-away from zero by \eqref{sparse_values_constants}. Set
+Let $n$ be the least positive multiple of $R$ satisfying
+\[
+ \mu nb\ge1+\mu' h_{n+1}+K^{-1/2}.
+\]
+Such a choice exists with $nb=O(1)$. Indeed, the difference
+$\mu nb-\mu' h_{n+1}$ is at least
+\[
+ nb(\mu-\mu'(\theta-1)-\mu'\epsilon/b),
+\]
+and the factor in parentheses is bounded away from zero by
+\eqref{sparse_values_constants}. Write
 $H=h_{n+1}=\sum_{i=1}^n d_i$. Comparing with $n-R$ and using the
 monotonicity of the $h_i$ gives
 \begin{equation}\label{sparse_values_budget}
  1+\mu'H+K^{-1/2}\le\mu nb
    \le 1+\mu'H+K^{-1/2}+24\mu/K.
 \end{equation}
-Here $\mu Rb=24\mu/K$ is the most that one further block can add
-to the left-hand side of the defining inequality. The times
-through $\tau_{n+1}$ are now fixed. We need no uniform upper
-bound on their spacing. From here on $o(1)$ is as $m\to\infty$
-along the sequence in Step~1, for fixed $F,K$ and these times.
-All such estimates are uniform over members of the family and
-over the finitely many choices of observed positions.
+Adding one block increases the left side of the defining inequality
+by at most $\mu Rb=24\mu/K$. The times through $\tau_{n+1}$ are now fixed.
+We need no uniform upper bound on their spacing. From now on $o(1)$
+refers to the limit $m\to\infty$ along the sequence in Step~1,
+with $F,K$ and these times fixed. All such estimates are uniform
+over the family and the finitely many choices of observed positions.
 
 Divide the $n$ indices into consecutive blocks of $R$ indices.
-In each block assign them alternately to the left and right sides.
-Choose the orientation so that the heavier part in weights $d_i$ goes
-to the side with smaller total weight so far. The new imbalance
-is the absolute difference between the old imbalance and the
-imbalance of this block. It never exceeds the largest block
-weight, which is $O(Rb)$. Each side thus has $n/2$ indices and
-weight $H/2+O(Rb)$.
+Within each block assign the indices alternately to the left and
+right sides. Choose which side goes first so that the heavier of the
+two classes, with weights $d_i$, goes to the side with smaller
+total weight so far. The new imbalance is the absolute difference between
+the previous imbalance and that of the block. It never exceeds the
+largest block weight, which is $O(Rb)$. Each side therefore has
+$n/2$ indices and weight $H/2+O(Rb)$.
 
 Since $24$ divides $n$, we can sort each side by decreasing weight
-and divide it into batches of twelve. Form twelve lists by taking the same
-rank from every batch. The total of the drops from first to last
-within the batches is at most the largest individual weight, so the
-list weights differ by $O(b)$. Each list contains $n/24$ indices with
-total weight $H/24+O(Rb)$. One whole side together with one list
-from the other therefore contains $\mu n$ indices and omits weight
-at most $\mu'H+O(Rb)$. The sorting is only for constructing the
-lists. Within a block the sides still alternate in time order.
+and divide it into batches of twelve. Form twelve lists by taking
+the same rank from each batch. The sum of the drops from first to
+last within the batches cannot exceed the total drop along the
+sorted side, hence is at most the largest individual weight. Thus
+the list weights differ by $O(b)$. Each list contains $n/24$ indices
+with total weight $H/24+O(Rb)$. One whole side together with one
+list from the other contains $\mu n$ indices and omits weight at
+most $\mu'H+O(Rb)$. We use the sorted order only to form the lists.
+In time order the sides still alternate within each block.
 
 \medskip
 \noindent\emph{Step 3. Symbols and intervening steps.}
-Put $r_i=\lfloor\tau_i m\rfloor$ for $1\le i\le n+1$ and
-$B=\lfloor bm\rfloor$. Thus $r_i+B\le r_{i+1}$. For all large $m$
-we have $B\ge1$ and $D>\tau_{n+1}$, so the whole construction is
-within the time interval of Step~1. Pass to a largest subfamily
-with fixed counts
+Set $r_i=\lfloor\tau_i m\rfloor$ for $1\le i\le n+1$ and
+$B=\lfloor bm\rfloor$. Then $r_i+B\le r_{i+1}$. For all large $m$
+we have $B\ge1$ and $D>\tau_{n+1}$, so all observation intervals
+lie within the time horizon of Step~1. We retain a largest subfamily
+with fixed values of the counts
 \[
  a_i=J_{r_i}(x)\quad(1\le i\le n+1),\qquad
  q_i=J_{r_i+B}(x)-a_i\quad(1\le i\le n).
 \]
-There are only polynomially many choices in $m$ for fixed $F,K$.
-Thus fixing these counts costs $o(m)$ bits in the logarithm
-of the family size. Write $y_i=T^{r_i}x=L_{r_i} W_{r_i}$, where
-$L_{r_i}=3^{a_i}2^{-r_i}$ is now common to the family.
-At index $i\le n$ attach to $x$ the symbol
+The number of possible count vectors is polynomial in $m$ for fixed
+$F,K$. Fixing the counts therefore reduces the binary logarithm
+of the family size by $o(m)$. Write $y_i=T^{r_i}x=L_{r_i} W_{r_i}$,
+where the multiplier $L_{r_i}=3^{a_i}2^{-r_i}$ is now common to the
+family. At position $i\le n$ we assign to $x$ the symbol
 \[
  (y_i\bmod 2^B,v_i),\qquad
  v_i=\left\lfloor2^{mh_{i+1}}
            \big(W_{r_i+B}-W_{r_i}\big)\right\rfloor .
 \]
-At $n+1$ attach just the residue $y_{n+1}\bmod 2^B$.
+At $n+1$ we record only the residue $y_{n+1}\bmod 2^B$.
 The residue at $i$ fixes the next $B$ parities. Since $L_{r_i}$ is
-fixed, they determine every subsequent $L_r$ in that interval.
-The increment formula therefore determines $v_i$ from the same residue.
+fixed, these parities determine every subsequent $L_r$ in that
+interval. The increment formula therefore determines $v_i$ from the
+same residue.
 
 Although $v_i$ uses only $B$ steps, it approximates the scaled
-increment all the way to the next observation.
+increment over the entire interval up to the next observation.
 For $r_i+B\le l<r_{i+1}$, \eqref{sparse_values_minima} and the
-Lipschitz bound give $F(l/m)\ge h_{i+1}-\epsilon-O(1/m)$. The error
-allows for rounding the two terms in $r_i+B$. Thus each increment
-after those first $B$ steps has size at most
+Lipschitz bound give
+\[
+ F(l/m)\ge h_{i+1}-\epsilon-O(1/m).
+\]
+The error accounts for rounding the two terms in $r_i+B$.
+Each increment after the first $B$ steps therefore has size at most
 $2^{(-h_{i+1}+\epsilon+o(1))m}$ by \eqref{sparse_values_affine}.
-There are $O_{F,K}(m)$ steps in the gap. Including the rounding
-error of less than one in $v_i$ gives
+Summing over the $O_{F,K}(m)$ intervening steps and allowing for
+the rounding error of less than one in $v_i$ gives
 \begin{equation}\label{sparse_values_symbol}
  \left|v_i-2^{mh_{i+1}}\big(W_{r_{i+1}}-W_{r_i}\big)\right|
  \le 2^{(\epsilon+o(1))m}.
 \end{equation}
-If the orientation changes between blocks, two successive indices
-can lie on the same side. We fix the first symbol of each block
-so that observing one whole side and the fixed positions leaves
-no two consecutive indices unobserved. We also fix the residue at
-$n+1$ so that it is always observed, even when we compare only the
-first $n$ symbols to distinguish starts. Keep a largest subfamily
-with these data fixed. The loss in the binary logarithm of its
-size is at most
-$(n/R+1)B=O(m/K)$. Write $\mathcal F'_m$ for the remaining family.
-Thus
+When the orientation changes between blocks, two successive indices
+can lie on the same side. We fix the first symbol of each block.
+Observing these fixed positions together with either side then
+leaves no two consecutive indices unobserved. We also fix the
+residue at $n+1$ so that we always observe it, even when comparing
+only the first $n$ symbols to distinguish starts. We keep a largest
+subfamily with these data fixed. The loss in the binary logarithm
+of the family size is at most
+\[
+ (n/R+1)B=O(m/K).
+\]
+Writing $\mathcal F'_m$ for the remaining family, we obtain
 \begin{equation}\label{sparse_values_size}
  m^{-1}\log_2\#\mathcal F'_m\ge\alpha-O(K^{-1})-o(1).
 \end{equation}
@@ -1205,18 +1285,17 @@ Thus
 \medskip
 \noindent\emph{Step 4. Separation at the observed positions.}
 Let $\mathcal J$ consist of the fixed positions (including $n+1$),
-one whole side, one list from the other side and any further
-indices we wish to include. We use two kinds of differences.
-To distinguish starts we compare the symbols of two members of
-$\mathcal F'_m$. To bound the number of possible completions in
-\cref{lem_sparse_projections} we compare two such differences,
-using four members. In either case subtract the residue entries
+one whole side, one list from the other side and any additional
+indices. To distinguish starts, we compare the symbols of two
+members of $\mathcal F'_m$. To bound the number of completions in
+\cref{lem_sparse_projections}, we compare two such differences,
+using four members. In both cases we subtract the residue entries
 modulo $2^B$ and the integer entries in $\Z$.
 
 Suppose the resulting vector vanishes on $\mathcal J$. For each
-$i$ let $\xi_i$ be the corresponding signed sum of the actual
-integers $y_i$ and put $\Xi_i=\xi_i/L_{r_i}$, the same signed sum
-of the $W_{r_i}$. We claim that for all sufficiently large $m$
+$i$ let $\xi_i$ be the corresponding signed sum of the integers
+$y_i$. Then $\Xi_i=\xi_i/L_{r_i}$ is the same signed sum of the
+$W_{r_i}$. We claim that for all sufficiently large $m$
 \begin{equation}\label{sparse_values_separation}
  \xi_i=0\qquad(i\in\mathcal J).
 \end{equation}
@@ -1229,25 +1308,27 @@ Together with \eqref{sparse_values_affine} this yields
  \Xi_i\in 2^{r_i+B}3^{-a_i}\Z,\qquad
  |\Xi_i|\le 2^{(1+o(1))m}.
 \]
-For $i\in\mathcal J$ with $i\le n$ the second entries give
-the following bound for \emph{any} $j$ with $i<j\le n+1$.
+For $i\in\mathcal J$ with $i\le n$, the second entries give a bound
+valid for every $j$ with $i<j\le n+1$.
 \begin{equation}\label{sparse_values_difference}
  |\Xi_j-\Xi_i|\le 2^{(-h_{i+1}+\epsilon+o(1))m}.
 \end{equation}
-Indeed, for $j=i+1$ this follows from \eqref{sparse_values_symbol}
-because the signed sum of the $v_i$ vanishes. For the remaining
-steps \eqref{sparse_values_minima} gives
-$F(l/m)\ge h_{i+1}-\epsilon-O(1/m)$ for $l\ge r_{i+1}$.
-By \eqref{sparse_values_affine} each increment through $r_j$
-is at most $2^{(-h_{i+1}+\epsilon+o(1))m}$, and the number of
-steps is $O_{F,K}(m)$. In particular we may skip any number of
+For $j=i+1$ this follows from \eqref{sparse_values_symbol} because
+the signed sum of the $v_i$ vanishes. For the remaining steps,
+\eqref{sparse_values_minima} gives
+\[
+ F(l/m)\ge h_{i+1}-\epsilon-O(1/m)
+\]
+for $l\ge r_{i+1}$. By \eqref{sparse_values_affine} each increment
+through $r_j$ is at most $2^{(-h_{i+1}+\epsilon+o(1))m}$.
+There are $O_{F,K}(m)$ such steps, so we may skip any number of
 intermediate observations in \eqref{sparse_values_difference}.
 
-We first force \emph{one} observed coordinate to vanish. Suppose
-to the contrary that for arbitrarily large $m$ some such
-combination has $\Xi_i\ne0$ at every $i\in\mathcal J$. Choose
-one witness at each such $m$ and pass to a subsequence with
-$\mathcal J$ fixed.
+We first show that at least one observed coordinate vanishes.
+Suppose instead that for arbitrarily large $m$ some combination
+has $\Xi_i\ne0$ at every $i\in\mathcal J$. Choose one such
+combination for each of these $m$ and pass to a subsequence on
+which $\mathcal J$ is fixed.
 
 For any $I\subseteq\mathcal J$ containing $n+1$ let $i^+$ denote
 the successor of $i<n+1$ in $I$, in time order. Consider
@@ -1256,16 +1337,18 @@ the successor of $i<n+1$ in $I$, in time order. Consider
  \left(\prod_{i\in I}|\Xi_i|_2|\Xi_i|_3\right)
  |\Xi_{n+1}|\prod_{\substack{i\in I\\i\le n}}|\Xi_{i^+}-\Xi_i| .
 \]
-At two and three these are the coordinate forms. At infinity
-the last coordinate and the successive differences determine
-the vector by backward substitution. Thus the forms at each
-place are rational and linearly independent.
+At two and three we use the coordinate forms. At infinity the
+last coordinate and successive differences determine the vector
+by backward substitution. The forms at each place are therefore
+rational and linearly independent.
 
-Take first $I=\mathcal J$. The two finite factors at $i$ give
-at most $2^{-r_i-B}3^{a_i}$, with
-$\theta a_i-r_i=\log_2 L_{r_i}=mF_i+o(m)$. For the real factors
-use \eqref{sparse_values_difference} and
-$|\Xi_{n+1}|\le 2^{(1+o(1))m}$. We obtain
+First take $I=\mathcal J$. The product of the two finite factors
+at $i$ is at most $2^{-r_i-B}3^{a_i}$, where
+\[
+ \theta a_i-r_i=\log_2 L_{r_i}=mF_i+o(m).
+\]
+For the real factors we use \eqref{sparse_values_difference} and
+$|\Xi_{n+1}|\le 2^{(1+o(1))m}$. Thus
 $\mathcal P(\mathcal J)\le 2^{mE}$ with
 \begin{align}
  E&=1+\sum_{i\in\mathcal J}(F_i-b)
@@ -1276,34 +1359,37 @@ $\mathcal P(\mathcal J)\le 2^{mE}$ with
   &\le -K^{-1/2}+O(K^{-1})+o(1).
  \label{sparse_values_product}
 \end{align}
-For the middle line, each observed $i\le n$ contributes at most
-$-b-d_i+2\epsilon$. The last contributes at most $H-b+\epsilon$,
-so only the omitted part of $H=\sum_{i=1}^n d_i$ remains.
-The last line uses $\#\mathcal J\ge\mu n$,
-\eqref{sparse_values_budget} and the omitted weight bound
-$\mu'H+O(Rb)$, with $Rb=24/K$ and $n\epsilon=O(K^{-4})$.
+In the middle line each observed $i\le n$ contributes at most
+$-b-d_i+2\epsilon$. The last index contributes at most $H-b+\epsilon$.
+The observed rises therefore cancel all but the omitted part of
+$H=\sum_{i=1}^n d_i$. The last line uses $\#\mathcal J\ge\mu n$,
+\eqref{sparse_values_budget} and the bound $\mu'H+O(Rb)$ on the
+omitted weight, with $Rb=24/K$ and $n\epsilon=O(K^{-4})$.
 
-For large fixed $K$ we thus have $\mathcal P(\mathcal J)\le 2^{-cm}$
-with some $c>0$ and all sufficiently large $m$ in the subsequence.
-For any surviving set $I$ the vector
+For sufficiently large fixed $K$ we obtain
+$\mathcal P(\mathcal J)\le 2^{-cm}$ for some $c>0$ and all
+sufficiently large $m$ in the subsequence. For every surviving
+set of indices $I$ the vector
 \[
  Y_I=3^{a_{n+1}}(\Xi_i)_{i\in I}
 \]
-is integral by monotonicity of the $a_i$. Clearing the denominators
+is integral by monotonicity of the $a_i$. Clearing denominators
 leaves the product unchanged by \eqref{separation_lemmas_scaling},
-since $|3|\,|3|_2\,|3|_3=1$. The size bound for all the $\Xi_i$
-gives $\lVert Y_I\rVert_\infty\le 2^{c'm}$ with $c'>0$ fixed,
-since $a_{n+1}\le r_{n+1}\le \tau_{n+1}m$.
+since $|3|\,|3|_2\,|3|_3=1$. The size bound on the $\Xi_i$ gives
+\[
+ \lVert Y_I\rVert_\infty\le 2^{c'm}
+\]
+for some fixed $c'>0$, since $a_{n+1}\le r_{n+1}\le \tau_{n+1}m$.
 
-Whenever $I$ is fixed with $\#I\ge2$ and
-$\mathcal P(I)\le 2^{-cm}$, the product is at most
-$\lVert Y_I\rVert_\infty^{-c/c'}$. Apply
-\cref{eng_subspace_theorem} with these forms at $\infty,2,3$.
-The nonzero $Y_I$ lie in finitely many proper rational subspaces.
-A vanishing difference is allowed, since it already puts the
-vector in the kernel of a fixed nonzero rational form. On an
-infinite subsequence one subspace suffices. Choosing an equation
-of that space and clearing its denominators gives
+Fix $I$ with $\#I\ge2$. Whenever $\mathcal P(I)\le 2^{-cm}$,
+the product is at most $\lVert Y_I\rVert_\infty^{-c/c'}$.
+We apply \cref{eng_subspace_theorem} with these forms at
+$\infty,2,3$. The nonzero $Y_I$ lie in finitely many proper
+rational subspaces. A vanishing difference already puts the
+vector in the kernel of a fixed nonzero rational form. One of the
+subspaces contains the vectors along an infinite subsequence.
+Choosing one of the defining equations of this subspace and
+clearing denominators gives
 \[
  \sum_{i\in I} c_i\Xi_i=0,\qquad c_i\in\Z,
 \]
@@ -1312,10 +1398,10 @@ Subspace Theorem supplies no effective threshold for separation.
 
 \medskip
 \noindent\emph{Step 5. Eliminating coordinates.}
-A relation need not involve every coordinate. We will use its
-last nonzero coefficient to improve a bound at three, then delete
-one coordinate without losing the strict exponential saving
-in \eqref{sparse_values_product}.
+The relation may omit some coordinates. Its last nonzero coefficient
+lets us improve a bound at three and then delete a coordinate while
+preserving the strict exponential saving in
+\eqref{sparse_values_product}.
 
 Partition the observed indices into consecutive groups, initially
 singletons. Let $I$ contain the last index of each group, so
@@ -1335,9 +1421,9 @@ $\mathcal P(I)\le 2^{U(I)+o(m)}$, where
 Initially $U(\mathcal J)=mE+o(m)$ by \eqref{sparse_values_product}.
 
 Let $j$ be the last index with $c_j\ne0$. Since $c_j\Xi_j\ne0$,
-some earlier coefficient is nonzero. Let $i$ be the immediate
-predecessor of $j$ in $I$, even if $c_i=0$. By the ultrametric
-inequality at three and monotonicity of the $a'_l$,
+some earlier coefficient is nonzero. We use the immediate predecessor
+$i$ of $j$ in $I$, even when $c_i=0$. The ultrametric inequality at
+three and monotonicity of the $a'_l$ give
 \[
  |\Xi_j|_3
  \le\max_{\substack{l\in I\\l<j}}
@@ -1355,9 +1441,9 @@ $i$ and delete $i$. The two differences starting at $p$ and $i$
 become the single difference $\Xi_j-\Xi_p$, which still satisfies
 the bound at $p$ in \eqref{sparse_values_difference}.
 
-In general, the same observation handles the predecessor of $i$
-if it exists. The last index $n+1$ is never deleted. Using the old
-values of $a'_i,a'_j$, we obtain the following changes in $U$.
+In general, if $i$ has a predecessor, the bound at that predecessor
+still applies to the new difference. We never delete the last index
+$n+1$. With the old values of $a'_i,a'_j$, the changes in $U$ are
 \[
  \begin{array}{lr}
  \text{Operation} & \text{Increase in the logarithmic bound}\\ \hline
@@ -1369,8 +1455,9 @@ values of $a'_i,a'_j$, we obtain the following changes in $U$.
        & m(h_{i+1}-\epsilon).
  \end{array}
 \]
-There is no division by a possibly vanishing difference. The old
-group of $j$ began at or after $i+1$. Thus $a'_j\ge a_{i+1}$, and
+These changes involve no division by a difference that could vanish.
+The old group of $j$ began at or after $i+1$. Thus $a'_j\ge a_{i+1}$,
+and
 \[
  \theta a_{i+1}
    =r_{i+1}+mF_{i+1}+o(m)
@@ -1383,29 +1470,32 @@ Adding the three changes gives
   \le -\epsilon m+o(m).
 \]
 There are at most $n$ deletions, with $n$ fixed before $m$ grows.
-Consequently the exponent stays strictly negative, reducing
-$c$ if needed. While the dimension is at least two, Step~4
-now gives the next fixed relation on a further subsequence.
-In dimension one the remaining integer $y=3^{a_{n+1}}\Xi_{n+1}$
-is nonzero and satisfies $|y|\,|y|_2\,|y|_3\ge1$ by factorization.
+Thus the exponent remains strictly negative throughout, after
+decreasing $c$ if necessary. As long as the dimension is at least
+two, Step~4 supplies another fixed relation on a further subsequence.
+In dimension one the remaining integer $y=3^{a_{n+1}}\Xi_{n+1}$ is
+nonzero, so prime factorization gives
+\[
+ |y|\,|y|_2\,|y|_3\ge1.
+\]
 This contradicts the product bound. Hence for all sufficiently
-large $m$ every combination under consideration has at least one
-zero on $\mathcal J$.
+large $m$ every combination under consideration vanishes at least
+once on $\mathcal J$.
 
 \medskip
 \noindent\emph{Step 6. Propagation and completions.}
-Take an observed $j$ with $\Xi_j=0$. At any earlier observed
-index $i$, multiply \eqref{sparse_values_difference} by
-$L_{r_i}=2^{(F_i+o(1))m}$ to get
+Choose an observed index $j$ with $\Xi_j=0$. For each earlier
+observed index $i$, multiplying \eqref{sparse_values_difference}
+by $L_{r_i}=2^{(F_i+o(1))m}$ gives
 \[
  |\xi_i|\le 2^{(F_i-h_{i+1}+\epsilon+o(1))m}
  \le 2^{(2\epsilon+o(1))m}<2^B .
 \]
-Divisibility forces $\xi_i=0$. From any vanishing observed index
-$i$, the next observed index $j$ is at most $i+2$, by alternation
-within blocks and the fixed first indices. Thus
-$F_j\le h_{i+1}+(\theta-1)b+2\epsilon$ by
-\eqref{sparse_values_minima}, and
+Divisibility forces $\xi_i=0$. Suppose the signed sum vanishes at an
+observed index $i$. The next observed index $j$ is at most $i+2$.
+This follows from alternation within blocks and the fixed first
+index of every block. Thus $F_j\le h_{i+1}+(\theta-1)b+2\epsilon$
+by \eqref{sparse_values_minima}, and
 \[
  |\xi_j|\le 2^{(F_j-h_{i+1}+\epsilon+o(1))m}
    \le 2^{((\theta-1)b+3\epsilon+o(1))m}<2^B .
@@ -1413,44 +1503,45 @@ $F_j\le h_{i+1}+(\theta-1)b+2\epsilon$ by
 Here $(\theta-1)b+3\epsilon<b$ for large $K$. Again $2^B\mid\xi_j$ forces
 $\xi_j=0$. Iteration proves \eqref{sparse_values_separation}.
 
-For a difference $\mathbf u$ of two members' symbol vectors, fixing
-its restriction to $\mathcal J$ leaves at most
+Let $\mathbf u$ be the difference of two symbol vectors in the
+family. Fixing its restriction to $\mathcal J$ leaves at most
 \begin{equation}\label{sparse_values_completions}
  2^{(3n\epsilon+o(1))m}
 \end{equation}
-possible full differences. Compare each completion with a fixed
-one, applying \eqref{sparse_values_separation} for the
-four members. Each omitted index $i$ has $i-1,i+1\in\mathcal J$.
-By \eqref{sparse_values_difference} at $i-1$,
+possible full differences. We compare each completion with one
+fixed completion and apply \eqref{sparse_values_separation} to
+the four members involved. Every omitted index $i$ has
+$i-1,i+1\in\mathcal J$. By \eqref{sparse_values_difference} at $i-1$,
 \[
  |\xi_i|\le 2^{(F_i-h_i+\epsilon+o(1))m}
           \le 2^{(2\epsilon+o(1))m}.
 \]
-This leaves $2^{(2\epsilon+o(1))m}$ choices at most for $\xi_i$.
-Each fixes the residue difference relative to the chosen
-completion and also fixes $\Xi_i$. Since $\Xi_{i+1}=0$,
-\eqref{sparse_values_symbol} confines the signed sum of the $v_i$
-to within $2^{(\epsilon+o(1))m}$ of $-2^{mh_{i+1}}\Xi_i$.
-There are at most $2^{(\epsilon+o(1))m}$ integer choices. Multiply
-these bounds over the at most $n$ omitted indices.
+There are at most $2^{(2\epsilon+o(1))m}$ choices for $\xi_i$.
+Each choice determines the residue difference relative to the
+fixed completion and also determines $\Xi_i$. Since $\Xi_{i+1}=0$,
+\eqref{sparse_values_symbol} places the signed sum of the $v_i$
+within $2^{(\epsilon+o(1))m}$ of $-2^{mh_{i+1}}\Xi_i$.
+This leaves at most $2^{(\epsilon+o(1))m}$ integer choices for the
+signed sum. Multiplying the two bounds over at most $n$ omitted
+indices proves the completion bound.
 
 \medskip
 \noindent\emph{Step 7. Counting the family.}
-Take the set $\mathcal U$ of vectors of the first $n$ symbols
-on $\mathcal F'_m$. If two members give the same vector, their
-symbols agree also at $n+1$ by construction. Apply
-\eqref{sparse_values_separation} with every index observed.
-Since $r_1=0$, we have $x-x'=\xi_1=0$. Thus
+Let $\mathcal U$ be the set of vectors of the first $n$ symbols
+for members of $\mathcal F'_m$. If two members give the same
+vector, their symbols also agree at $n+1$ by construction. We
+may therefore apply \eqref{sparse_values_separation} with every
+index observed. Since $r_1=0$, we have $x-x'=\xi_1=0$. Thus
 $\#\mathcal U=\#\mathcal F'_m$.
 
-Every vector difference vanishes at the fixed positions. If it
-vanishes on one side, specifying its restriction to one opposite
-list therefore fixes it on a set $\mathcal J$ of the required kind.
-By \eqref{sparse_values_completions} we can take
+Every vector difference vanishes at the fixed positions. If the
+difference vanishes on one side, its restriction to one opposite
+list therefore determines its values on a set $\mathcal J$ of the
+required kind. By \eqref{sparse_values_completions} we may take
 $M=2^{(3n\epsilon+o(1))m}$ in \cref{lem_sparse_projections}.
-At each $i\le n$ we have $J_B(y_i)=q_i$, and $v_i$ is determined
-by $y_i\bmod 2^B$ by Step~3. The projection lemma followed by
-\cref{lem_sparse_certificate} gives
+At each $i\le n$ we have $J_B(y_i)=q_i$, and Step~3 shows that
+$v_i$ is determined by $y_i\bmod 2^B$. The projection lemma and
+\cref{lem_sparse_certificate} now give
 \begin{align*}
  \#\mathcal F'_m
     &\le M A_{12,B}(z)^{n/24}z^{-\sum_{i=1}^n q_i},\\
@@ -1466,11 +1557,14 @@ By \eqref{sparse_values_affine} and the Lipschitz bound on $F$,
  \theta q_i-B=\log_2(L_{r_i+B}/L_{r_i})=mw_i+o(m).
 \]
 Since $\log_2 z=\theta\varsigma$, the contribution of position
-$i$ divided by $m$ is $b(f-\varsigma)-\varsigma w_i+o(1)$.
-Compare with \eqref{sparse_values_size} and let $m\to\infty$
-at fixed $K$. Now $\sum_i w_i\ge H-2n\epsilon$ by
-\eqref{sparse_values_minima}, and \eqref{sparse_values_budget}
-bounds $\mu nb$ from above. We conclude
+$i$ divided by $m$ is
+\[
+ b(f-\varsigma)-\varsigma w_i+o(1).
+\]
+We compare with \eqref{sparse_values_size} and let $m\to\infty$
+with $K$ fixed. The lower bound $\sum_i w_i\ge H-2n\epsilon$
+follows from \eqref{sparse_values_minima}, and
+\eqref{sparse_values_budget} bounds $\mu nb$ from above. Hence
 \begin{align*}
  \alpha
  &\le nb(f-\varsigma)-\varsigma\sum_{i=1}^n w_i
@@ -1481,9 +1575,10 @@ bounds $\mu nb$ from above. We conclude
 \end{align*}
 The last inequality uses $H\ge0$ and \eqref{sparse_values_constants}.
 All implied constants here are independent of $K$, since $nb=O(1)$
-and $Rb=24/K$. Letting $K\to\infty$ contradicts $\alpha>s_0$.
-Thus $\alpha\le s_0$. For $s>s_0$ choose $k$ with $\alpha_k<s$.
-The definition of the limsup gives the stated bound.
+and $Rb=24/K$. Letting $K\to\infty$ contradicts $\alpha>s_0$,
+so $\alpha\le s_0$. For $s>s_0$ we may therefore choose $k$ with
+$\alpha_k<s$. By the definition of the limsup the required bound
+then holds for all sufficiently large input lengths.
 \end{proof}
 
 \begin{corollary}[An exponent below entropy]\label{cor_sparse_below_entropy}
@@ -1501,24 +1596,27 @@ forward orbit from each escaping component.
 
 \begin{proof}
 Let $k,m_0$ be the multiplier and threshold in
-\cref{thm_sparse_distinct_images}. Take
-$m=\max(m_0,\lceil\log_2 X\rceil)$. At most $km$ starts in $A$ meet
-$A\setminus A'$ before step $km$. For each first hitting time there
-is at most one such start by injectivity along the preceding steps.
-The remaining starts in $A\cap[1,X]$ have distinct images after $km$
-steps. Hence
+\cref{thm_sparse_distinct_images}. Set
+$m=\max(m_0,\lceil\log_2 X\rceil)$. At most $km$ starts in $A$
+reach $A\setminus A'$ before step $km$. For each first hitting time,
+injectivity along the preceding steps determines the start uniquely
+if it exists. The remaining starts in $A\cap[1,X]$ have distinct
+images after $km$ steps. Hence
 \[
  \#(A\cap[1,X])\le km+I_k(m)\le km+2^{sm}\ll_s X^s .
 \]
-For $t>s>s_0$ sum over $[2^jX,2^{j+1}X)$ to get
+For $t>s>s_0$ we sum over the intervals $[2^jX,2^{j+1}X)$ to obtain
 \[
  \sum_{\substack{a\in A\\a\ge X}}a^{-t}\ll_s
    \sum_{j\ge0}(2^{j+1}X)^s(2^jX)^{-t}\ll_{s,t}X^{s-t}.
 \]
 For $t=1$ this bounds the reciprocal tail by $O_s(X^{s-1})$
 whenever $s_0<s<1$. Taking $X=1$ and $s=(s_0+t)/2$ gives
-$\sum_{a\in A}a^{-t}\ll_t1$ for every $t>s_0$. For $t=10/11$
-the constant is absolute.
+\[
+ \sum_{a\in A}a^{-t}\ll_t1
+\]
+for every $t>s_0$. In particular, for $t=10/11$ the constant is
+absolute.
 
 For a segment omit its last term from the domain $A'$. This proves
 the last assertion of
@@ -1533,14 +1631,14 @@ By \cref{lem_sparse_integer_inequalities} and $2^{19}<3^{12}$,
 \]
 For $s\ge1-\eta$ the count in \cref{lem_sparse_counting} has
 constant $10$. The improvement for $s_0<s<1-\eta$ uses two
-separate inputs. The finite check in \cref{lem_sparse_certificate}
-gives the stated value of $f$. The use of \cref{eng_subspace_theorem}
-in Steps~4 and~5 is ineffective. Even apart from this, compactness
-and passage to subsequences give no rate of decrease of
-$\alpha_k$ to $\alpha$. We thus obtain neither an effective
-choice of $k(s),m_0(s)$ nor effective implied constants in
-\cref{cor_sparse_below_entropy} in general. The argument gives
-no estimate at $s=s_0$ and makes no claim of optimality.
-Counting distinct images does not bound the number of starts
-per image. Both escaping orbits and further cycles remain possible.
+separate results. The finite check in \cref{lem_sparse_certificate}
+gives the stated value of $f$. The application of
+\cref{eng_subspace_theorem} in Steps~4 and~5 is ineffective.
+Independently, compactness and passage to subsequences give no
+rate at which $\alpha_k$ decreases to $\alpha$. Thus in general
+we have neither an effective choice of $k(s),m_0(s)$ nor effective
+implied constants in \cref{cor_sparse_below_entropy}. The argument
+gives no estimate at $s=s_0$ and makes no claim of optimality.
+Counting distinct images does not bound the number of starts per
+image. Both escaping orbits and further cycles remain possible.
 \end{remark}

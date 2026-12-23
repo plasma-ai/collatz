@@ -1,7 +1,7 @@
-"""Finite exact counterexample to the unit-drift strengthening of L1408.
+"""Exact window comparisons for L1408 at both terminal phases.
 
-This does not prove or refute the open larger-constant claim. Full check;
-no external inputs, output files, floating logarithms or convergence premise.
+The written proof supplies unbounded reachability. Full check only,
+with no external inputs, output files or floating logarithms.
 """
 
 from fractions import Fraction as F
@@ -50,19 +50,35 @@ def main():
     check.check('exact current configurations',rows[16] == (233,2,5) and rows[17] == (350,1,6))
     check.check('strict unit-drift violation for every nonnegative coefficient',
                 F(201-102,2)>1 and 10935>2673>1)
+    path = [233]
+    for _ in range(54):
+        path.append(step(path[-1]))
+    check.check('first visit to one from 233',1 not in path[:-1] and path[-1] == 1)
+    check.check('nine-step iterates',path[::9] == [233,334,479,2051,325,53,1])
+    counts = [sum(x%2 for x in path[i:i+9]) for i in range(0,54,9)]
+    check.check('odd departures from 233 to one',counts == [6,6,7,4,4,2] and sum(counts) == 29)
     # Exact affine-in-D certificate at the fixed gate, for every D>=5.
-    gate = []
-    x,y,u = 233,2,0
-    for j in range(20):
-        r = a(x)-a(y)
-        gate.append((2*u+r,2*u*u+2*u*r+r*r-2*j,product(x,y)))
-        u += x%2-y%2
-        x,y = step(x),step(y)
-    check.check('old gate polynomial envelope for D>=5',
-                all(b<=6 and 10*b+c<=52 for b,c,p in gate[:17])
-                and any((b,c)==(6,-8) for b,c,p in gate[:17]))
-    check.check('old gate height envelope',max(p for b,c,p in gate[:17]) == 2673)
-    check.check('new gate polynomial and product witness',gate[17] == (11,39,10935))
+    for phase,slope,offset,witness in ((1,5,-15,(10,34,10935)),(2,6,-8,(11,39,10935))):
+        gate = []
+        x,y,u = 233,phase,0
+        check.check(f'window horizons {phase}',2*max(x,y).bit_length() == 16
+                    and 2*max(step(x),step(y)).bit_length() == 18)
+        for j in range(20):
+            r = a(x)-a(y)
+            gate.append((2*u+r,2*u*u+2*u*r+r*r-2*j,product(x,y)))
+            u += x%2-y%2
+            x,y = step(x),step(y)
+        check.check(f'old gate polynomial envelope for D>=5 phase {phase}',
+                    all(b<=slope and 10*b+c<=10*slope+offset for b,c,p in gate[:17])
+                    and any((b,c)==(slope,offset) for b,c,p in gate[:17]))
+        check.check(f'old gate height envelope {phase}',max(p for b,c,p in gate[:17]) == 2673)
+        check.check(f'new gate polynomial and product witness {phase}',gate[17] == witness)
+        if phase == 1:
+            for lo,hi,b,c,p in ((0,1,0,0,1053),(2,8,3,5,2673),(9,9,2,-16,1005),
+                                 (10,13,4,-10,1701),(14,16,5,-15,1917)):
+                block = gate[lo:hi+1]
+                check.check(f'lag table {lo} to {hi}',all(row[0] == b for row in block)
+                            and max(row[1] for row in block) == c and max(row[2] for row in block) == p)
     for n,t,old,new in ((156977263,506,6702,7301),(844995354,178,2723,4274)):
         large = trace(n,t+100)
         maxima = []
@@ -103,7 +119,7 @@ def main():
             step(x,mult,offset) == cycle[(j+1)%len(cycle)] for j,x in enumerate(cycle)))
     check.check('control frequency separation',F(1)-F(2,3) == F(1,3) and F(2,5)-F(3,7) == -F(1,35))
     print('Exact simultaneous maxima, boundary identity, terminal time, calibration and cyclic controls checked.')
-    print('The larger uniform constant in L1408 remains open.')
+    print('Both terminal phases checked. Unbounded reachability uses the written proof.')
     return check.finish()
 
 

@@ -1,54 +1,56 @@
 \section{Reading first visits backwards}\label{sec:decoding_first_visits}
 
-If we know the target and the last odd predecessor, we can divide
-its contribution out of the correction. The problem is to find
-that predecessor in the first place. At $1$ the identity
+Given the target and the last odd predecessor, we can divide the
+predecessor's contribution out of the correction. The inverse problem
+is to identify that predecessor from the correction. At $1$ the identity
 \[
                \mu_1=S_{15/16}\mu_5+\mu_{32}
 \]
-follows by sorting the paths at $8$. We will prove that the
-two summands are mutually singular. The same argument at each
-branch determines the entire past almost surely. Even a logarithm
-known only modulo a fixed period suffices. Here $S_r$ multiplies
-the variable by $r$, as in \cref{theorem_inverse_reading}.
+follows by grouping paths according to how they reach $8$. We will
+prove that the two summands are mutually singular. Applying the same
+argument at each branch recovers the entire past almost surely, even
+if we know the logarithm of the correction only modulo a fixed period.
+Here $S_r$ multiplies the variable by $r$, as in
+\cref{theorem_inverse_reading}.
 
-The distinction we need is stronger than mutual singularity.
-A measure can give full mass to a set of measure zero for a
-second law while both have the same closed support. Here one
-branch gives zero mass even to the closed support of the other.
+One branch gives zero mass to the closed support of the other.
+This property is stronger than mutual singularity. Two mutually
+singular measures can have the same closed support even though one
+gives full mass to a set of measure zero for the other.
 
-We start with a comparison of two visits that keeps both dates
-and odd counts. Then we approximate corrections by integer paths
-at scale $Y$, with error $O(1/Y)$. A typical correction has
-many such approximations. At a point of a closed support we
-can count on only one, possibly at a larger scale. To exclude
-even this one match, we group the possible paths by their
-initial counts and let them run on the same low binary digits.
-This leaves few enough distinct states to apply the comparison.
-We then recover an entire path and study the laws at different
-clocks and targets in \cref{sec:clock_mixtures}.
+We first compare two visits, keeping track of both dates and odd
+counts. We then approximate corrections by integer paths at scale
+$Y$ with error $O(1/Y)$. A typical correction has many such
+approximations. At an arbitrary point of the closed support we can
+guarantee only one, possibly at a larger scale. To rule out even
+a single match, we group the candidate paths by their initial counts
+and use the same low binary digits for all paths in a group. This
+reduces the number of distinct states enough to apply the comparison.
+We then recover the entire path. In \cref{sec:clock_mixtures} we study
+the laws at different clocks and targets.
 
 \subsection{Two first visits}
 
-For this section fix $y_1,y_2\in U_3$. On a first visit to $y_i$
-write $t_i(x)=t_{y_i}(x)$, $j_i(x)=J_{t_i(x)}(x)$ and
-$D_i(x)=D_x^{(y_i)}$. The comparison and
-separation estimates treat two cases.
+Fix $y_1,y_2\in U_3$ throughout this section. For a first visit to $y_i$,
+write $t_i(x)=t_{y_i}(x)$ for the date, $j_i(x)=J_{t_i(x)}(x)$ for
+the odd count and $D_i(x)=D_x^{(y_i)}$ for the correction. The
+comparison and separation estimates cover two cases.
 \[
  \begin{array}{ll}
  \text{same target} & y_1=y_2,\\
  \text{disjoint branches} & P(y_1)\cap P(y_2)=\varnothing .
  \end{array}
 \]
-In the latter case a single path cannot visit both targets.
-In the former, two paths which meet before either visit must
-agree from the meeting to the target.
+When the targets coincide, two paths that meet before either visit
+agree from the meeting to the target. For disjoint branches no single
+path can visit both targets.
 
-Let $U$ be uniform on $[1,2)$. Take fixed coefficients $c_i$ of
-one of the following kinds.
+Let $U$ be uniform on $[1,2)$. Fix coefficients $c_i$ satisfying one
+of the following conditions.
 \begin{enumerate}
-\item Two relatively prime positive integers prime to six.
-\item $c_1=1$ and $c_2$ a positive irrational.
+\item The coefficients are relatively prime positive integers, each
+coprime to six.
+\item $c_1=1$ and $c_2$ is a positive irrational.
 \end{enumerate}
 For real $w$ and integral $d_1,d_2$ put
 \[
@@ -56,8 +58,9 @@ For real $w$ and integral $d_1,d_2$ put
  G=d_1+j_1(X_1)-d_2-j_2(X_2),\qquad
  L=t_1(X_1)-t_2(X_2).
 \]
-Record $(G,L)$ on two visits and one extra symbol otherwise.
-Write $\mathcal R(w,d)$ for this law, where $d=(d_1,d_2)$.
+If both visits occur, record $(G,L)$. Otherwise record a single extra
+symbol. Write $\mathcal R(w,d)$ for the law of this record, where
+$d=(d_1,d_2)$.
 Call a recorded pair \emph{aligned} if $c_1=c_2$, $y_1=y_2$
 and $(G,L)=(0,0)$.
 
@@ -67,8 +70,8 @@ Fix $C>0$ and suppose that
 \[
              |w-B|+\max_i |d_i|\le C\sqrt B .
 \]
-There are integers $B$ tending to infinity along which, uniformly
-in these parameters,
+Along some sequence of integers $B$ tending to infinity, the following
+limit holds uniformly in the parameters satisfying this bound.
 \[
  \sup_{h\in\Z}
  \Pr\{\text{both visits occur},\ G=h,\ \text{the pair is not aligned}\}
@@ -78,24 +81,26 @@ For integral $c_i$ this holds along all positive integers $B$.
 In the irrational case the sequence may depend on $C$ and $c_2$.
 \end{lemma}
 
-We do not condition on the two visits. We will only need a
-sequence of heights because a common part of two limiting
-measures would persist at every sufficiently fine resolution.
+We do not condition on the two visits. A sequence of heights
+suffices because a common part of two limiting measures
+would persist at every sufficiently fine resolution.
 
 \subsection{Counts on two scales}
 
-As in \cref{prop_real_interval_restart} we replace the counts
-on a block by counts drawn independently of a new real point.
-We give the estimates since we now keep the two differences,
-allow a very short block in proportion to $w$ and allow an
-irrational ratio. In the last case it will be possible to draw
-the two counts independently of \emph{each other}.
+As in \cref{prop_real_interval_restart}, we replace the counts on a
+block by counts drawn independently of a fresh real point. We give
+the estimates here because we retain both the date and count
+differences, the block may be short relative to $w$, and the ratio
+may be irrational. For an irrational ratio we can also draw the two
+counts independently of \emph{each other}.
 
-Use an even block length $n$ with $w\ge95n$ and
-$\max_i|d_i|\le n^{0.60}$. In the irrational case take reduced
-fractions $a/q$ with $|c_2-a/q|<q^{-2}$ and $q\to\infty$, and put
-$n=2\lfloor(\log_2 q)/100\rfloor$. Thus $50n\le\log_2 q<50n+100$.
-Write
+Let $n$ be an even block length with $w\ge95n$ and
+$\max_i|d_i|\le n^{0.60}$. In the irrational case choose reduced
+fractions $a/q$ with $|c_2-a/q|<q^{-2}$ and $q\to\infty$, and set
+\[
+ n=2\lfloor(\log_2 q)/100\rfloor.
+\]
+Then $50n\le\log_2 q<50n+100$. Write
 \[
  p=\min_i d_i,\qquad b_i=d_i-p,\qquad
  s_i=c_i3^{b_i},\qquad t=2^w3^pU,\qquad N=2^n .
@@ -110,13 +115,12 @@ $\operatorname{Bin}(n,1/2)$ variables $H_1,H_2$.
 \end{itemize}
 Both choices have the same binomial marginals.
 
-Round an integer $h$ within $n^{0.51}$ of $n/2$ to the nearest
-multiple of $\lceil n^{0.49}\rceil$, breaking ties upward.
-Else replace it by $n/2$. Write $R_n(h)$ for this operation.
-Each possible output has a bounded number of intervals of inputs.
-There are $O(n^{0.02})$ outputs. Use consecutive bins of length
-$L_0$ on the interval of $t$, with a possible shorter last bin,
-where
+If an integer $h$ lies within $n^{0.51}$ of $n/2$, round it to the
+nearest multiple of $\lceil n^{0.49}\rceil$, breaking ties upward.
+Otherwise replace it by $n/2$. Denote the result by $R_n(h)$. The
+preimage of each value is a union of a bounded number of intervals.
+There are $O(n^{0.02})$ possible values. Use consecutive bins of length
+$L_0$ on the range of $t$, allowing a shorter final bin, where
 \[
              L_0=2^{\gamma n+2n^{0.8}},\qquad
              M=2^{\gamma n+1.5n^{0.8}} .
@@ -131,90 +135,101 @@ The error is uniform under the preceding assumptions.
 \end{lemma}
 
 \begin{proof}
-It suffices to test each possible rounded pair against an arbitrary
-weight $A(t)$, bounded by one and constant in each bin, at a cost
-$o(n^{-0.04})$ per pair. We can also change an entire joint law
-at any one step by $o(1)$ in total variation.
+For each rounded pair we test its indicator against an arbitrary
+weight $A(t)$ bounded by one and constant on each bin. An error of
+$o(n^{-0.04})$ per pair suffices after summing over the pairs.
+When we compare whole joint laws in a single step, an error of
+$o(1)$ in total variation suffices.
 
 \smallskip
 \noindent\emph{Integral coefficients.}
 Apply \cref{prop_low_frequency_mass} with odd multipliers
 $\alpha_i=c_i$ and exponents $b_i$.
 
-Condition on $\phi=\{t\}$. For the uniform integer part of $t$
-the two rows have slopes $s_i$ and intercepts
-$\lfloor s_i\phi\rfloor$. Here $b_i\le2n^{0.60}\le n^{0.65}$
-for large $n$. Average the rounded pair indicator over the first
-$\lfloor M\rfloor$ nonnegative integer translates. In the
-expectation against $A$ this costs $O(M/L_0)$ at bin boundaries.
+Conditional on $\phi=\{t\}$, the integer part of $t$ is uniform.
+As functions of this integer, the two rows have slopes $s_i$ and
+intercepts $\lfloor s_i\phi\rfloor$. Here
+$b_i\le2n^{0.60}\le n^{0.65}$ for large $n$. Average the indicator
+of the rounded pair over the first $\lfloor M\rfloor$ nonnegative
+integer translates. In the expectation against $A$, the error at bin
+boundaries is $O(M/L_0)$.
+
 The smoothed indicator differs from its period mean in normalized
-$L^2$ by $O(n^{-4})$. Indeed, below the frequency cutoff in
-\eqref{shifts_and_residues_low} take exponent eight there.
-Above it the smoothing multiplier is $O(2^{-n^{0.8}/2})$
-by a geometric sum. Apply Parseval, then use that the interval of
-the integer part contains exponentially many periods. The bin
-law on this lattice differs from the real bin law by
+$L^2$ by $O(n^{-4})$. Below the frequency cutoff we use
+\eqref{shifts_and_residues_low} with exponent eight. Above the cutoff
+a geometric sum bounds the smoothing multiplier by
+$O(2^{-n^{0.8}/2})$. The estimate follows from Parseval's identity
+since the range of the integer part contains exponentially many
+periods. The bin law on this lattice differs from the real bin law by
 $O(1/L_0)$ in total variation.
 
-Finally, in the period mean we may delete the two intercepts at
-cost $o(1)$ for the whole joint law, uniformly in $\phi$.
-The unshifted inputs have uniform low bits. Apply
-\cref{pair_low_digits,eng_pair_lemma} with zero count gap and
-shifts of logarithmic size $O(n^{0.60})$. Except on mass
-$O(n^{-0.20})$ the counts after $n$ steps are unchanged.
-This leaves the specified joint law of the $H_i$.
+We may omit both intercepts from the period mean with an error of
+$o(1)$ in total variation for the joint law, uniformly in $\phi$.
+The unshifted inputs have uniform low bits. We apply
+\cref{pair_low_digits,eng_pair_lemma} with zero count gap and shifts
+of logarithmic size $O(n^{0.60})$. Except on a set of probability
+$O(n^{-0.20})$, removing the intercepts leaves both counts after $n$
+steps unchanged. The resulting joint law is that of the $H_i$.
 
 \smallskip
 \noindent\emph{Irrational ratio.}
-For a fixed rounded pair, let $F_i(x)$ be the indicator of its
-row condition on $J_n(\lfloor x\rfloor)$, periodic of period $N$.
-Let $\mu$ be the product of the two period means. We must bound
+Fix a rounded pair. Let $F_i(x)$ indicate that the count
+$J_n(\lfloor x\rfloor)$ rounds to the specified value in the
+corresponding row. Each indicator has period $N$. Let $\mu$ be the product
+of the two period means. We must bound
 \[
       \E_t A(t)\bigl(F_1(s_1t)F_2(s_2t)-\mu\bigr).
 \]
-We can change the second speed from $s_2$ to $3^j s_2$ and
-average over $0\le j<J=\lfloor n^{1/4}\rfloor$. Here and below
-only the speed in the test changes. The bins stay fixed.
+In the test we replace the second speed $s_2$ by $3^j s_2$ and
+average over $0\le j<J=\lfloor n^{1/4}\rfloor$, keeping the bins
+fixed throughout.
 
-To see the cost, fix the fractional part $\phi$ of $s_2t$.
-The two integer inputs have the form $x,3^j x+\lfloor3^j\phi\rfloor$.
-The first $n$ bits of $x$ are uniform up to exponentially small
-error. By \cref{eng_pair_lemma}, the old count equals the new count
-plus $j$ except on mass $O((1+j)/\sqrt n)$. Crossing any endpoint
-of the rounding condition then costs at most the same order by
-the binomial atom bound. These estimates use just the second row
-before multiplication by the first row and $A$. The change costs
+To estimate the error, fix the fractional part $\phi$ of $s_2t$.
+The original and modified inputs to the second row have the form
+\[
+ x,3^j x+\lfloor3^j\phi\rfloor.
+\]
+The first $n$ bits of $x$ are uniform up to an exponentially small
+error. By \cref{eng_pair_lemma}, the original count equals the
+modified count plus $j$ except on a set of probability
+$O((1+j)/\sqrt n)$. The binomial atom bound gives the same order
+of error for crossing an endpoint of a rounding interval. These
+estimates concern only the second row. Multiplication by the first
+indicator and $A$ cannot increase the error, so the change costs
 $O(n^{-1/4})$.
 
 For each $j$ average the centered product over translations
-$t\mapsto t+v$ for $0\le v\le M$, at cost $O(M/L_0)$.
-By Cauchy--Schwarz it suffices to bound the square root of the mean
-over $j$ of the second moments of these averages.
+$t\mapsto t+v$ with $0\le v\le M$, at cost $O(M/L_0)$.
+By Cauchy--Schwarz it suffices to estimate the second moments of
+these translation averages. We take the mean over $j$ and then
+the square root.
 
 \smallskip
 \noindent\emph{Two independent circles.}
-In the second moment we may replace
-$(s_1t,3^j s_2t)\bmod N$ by two independent uniform points
-on circles of length $N$, retaining the same speeds for the
-translations. The error is exponentially small. In fact, expand
-the square at two fixed translations. In each row the test of
-the initial point is a product of at most two translated indicators
-and has variation $O(N)$ on the circle.
+In the second moment we may replace $(s_1t,3^j s_2t)\bmod N$
+by two independent uniform points on circles of length $N$, keeping
+the same translation speeds. The error is exponentially small.
+To estimate it, expand the square at two fixed translations. In
+each term the dependence on the initial point of each row is through
+a product of at most two translated indicators. This product has
+variation $O(N)$ on the circle.
 
-Write $t=N(l+\phi)$, $l$ integral and $0\le\phi<1$. Drop the
-end fragments and group $l$ in blocks of $q$ consecutive integers.
-The cost is $O(Nq\,2^{-w+O(n^{0.60})})$. At fixed $\phi$ the
-first point is constant in each block since $c_1=1$ makes
-$s_1=3^{b_1}$ integral.
-In units of the circumference the second point advances by
-$3^{b_2+j}c_2$. Keeping its initial point fixed, substitute
-$a/q$ for $c_2$ in the increment. The new points form a repeated
+Write $t=N(l+\phi)$ with $l$ integral and $0\le\phi<1$. Group
+$l$ into blocks of $q$ consecutive integers, discarding the end
+fragments at cost $O(Nq\,2^{-w+O(n^{0.60})})$. For fixed $\phi$
+the first point is constant within each block because $c_1=1$
+makes $s_1=3^{b_1}$ integral.
+
+In units of the circumference, the second point advances by
+$3^{b_2+j}c_2$. Keep the initial point fixed and substitute $a/q$
+for $c_2$ in the increment. The resulting points form a repeated
 uniform grid of mesh $\gcd(3^{b_2+j},q)/q\le3^{b_2+j}/q$ since
-$a$ is prime to $q$. Each point moves by at most $3^{b_2+j}/q$. Thus their original proportion
-in any arc differs from normalized length by $O(3^{b_2+j}/q)$.
-The second-row test makes error $O(N3^{b_2+j}/q)$, uniformly
-in the translations. Integrating in $\phi$ now makes the first
-point uniform as well.
+$a$ is prime to $q$. Each point moves by at most $3^{b_2+j}/q$.
+Thus the proportion of the original points in any arc differs
+from its normalized length by $O(3^{b_2+j}/q)$. The variation
+bound gives an error of $O(N3^{b_2+j}/q)$ for the second-row test,
+uniformly in the translations. Integrating in $\phi$ makes the
+first point uniform as well.
 
 \smallskip
 \noindent\emph{Near cancellation of two frequencies.}
@@ -226,21 +241,23 @@ the two circles is bounded by
  |\widehat F_1(k_1)|^2 |\widehat F_2(k_2)|^2
  \min\left\{1,\frac{1}{M^2|s_1\xi_1+3^js_2\xi_2|^2}\right\}.
 \]
-The Fourier masses here are independent of $j$. Terms with
-$0<|\xi_i|\le2^{-\gamma n-n^{0.8}}$ in either row cost
-$O(n^{-8})$ in total. Indeed a coefficient equals the discrete
-coefficient times $\int_0^1\mathrm e(-\xi_i u)\,du$.
-Apply \cref{prop_low_frequency_mass} to the discrete test,
-repeating the row and ignoring the second count.
+The Fourier masses are independent of $j$. Terms with
+$0<|\xi_i|\le2^{-\gamma n-n^{0.8}}$ in either row contribute
+$O(n^{-8})$ in total. Each Fourier coefficient on the circle is
+the corresponding discrete coefficient times
+$\int_0^1\mathrm e(-\xi_i u)\,du$. For the discrete test we apply
+\cref{prop_low_frequency_mass}, repeating the row and ignoring the
+second count.
 
-For two remaining nonzero frequencies at most one $j$ gives
-a ratio of the two magnitudes $|s_1\xi_1|,|3^js_2\xi_2|$
-between $3/4$ and $4/3$. Otherwise the absolute sum is at least
-a quarter of the larger modulus. This bound also holds with only
-one frequency nonzero. As $s_i\ge\min(1,c_2)$, the mean multiplier
-in the display is $O(J^{-1}+2^{-n^{0.8}})$. The sum of the products
-of Fourier masses is at most one. Taking the square root gives
-$O(n^{-1/8})$ per rounded pair, sufficient even after summation.
+Fix two remaining nonzero frequencies. For at most one $j$ is
+the ratio of the magnitudes $|s_1\xi_1|,|3^js_2\xi_2|$ between
+$3/4$ and $4/3$. For every other index the modulus of the sum is at
+least a quarter of the larger magnitude. The same lower bound holds
+when only one frequency is nonzero. Since $s_i\ge\min(1,c_2)$, the
+mean of the displayed multiplier over the indices is
+$O(J^{-1}+2^{-n^{0.8}})$. The products of Fourier masses sum to
+at most one. Taking the square root gives $O(n^{-1/8})$ per rounded
+pair, so the sum over all pairs tends to zero.
 \end{proof}
 
 \subsection{Restart with both differences intact}
@@ -257,52 +274,58 @@ of $H$.
 \end{lemma}
 
 \begin{proof}
-We check that the comparisons of
-\cref{lem_one_path_comparisons} preserve the record. Put
-$r_i=R_n(C_i)$, $V_i=\lfloor 3^{r_i}2^{-n}s_i t\rfloor$ and
-$m_0=\lfloor w/4\rfloor$. Except on probability
+We check that the comparisons in \cref{lem_one_path_comparisons}
+preserve the record. For $r_i=R_n(C_i)$ define
+\[
+ V_i=\lfloor 3^{r_i}2^{-n}s_i t\rfloor.
+\]
+Set $m_0=\lfloor w/4\rfloor$. Except on an event of probability
 $O((1+\E|C_i-r_i|)/\sqrt w)$ we have
 \begin{equation}\label{decode_dates}
  T^{n+m_0}X_i=T^{m_0}V_i,\qquad
  J_{n+m_0}(X_i)=r_i+J_{m_0}(V_i).
 \end{equation}
-This is \eqref{shifts_and_residues_meeting} with $y=s_i t$.
-Each $s_i t$ has logarithmic height $w+O(n^{0.60})$, so the
-$n+m_0$ bits are uniform up to an exponentially small error.
-The count tails are therefore binomial up to this error. The
-exceptional probability is $O(n^{-0.01})$ by the mesh size.
-Throughout the comparison both sites have logarithmic height at
-least $w-n-m_0-O(n^{0.60})$, by halving. Neither target can have
-been visited by its corresponding path. Hence the two visits or
-misses are preserved, with $n$ added to both dates and $r_i$ added
-to count $i$ on passing back from $V_i$ to $X_i$.
+These identities follow from \eqref{shifts_and_residues_meeting}
+with $y=s_i t$. Each $s_i t$ has logarithmic height
+$w+O(n^{0.60})$, so the $n+m_0$ bits are uniform up to an
+exponentially small error. The count tails are binomial up to
+the same error. Together with the rounding mesh this bounds the
+exceptional probability by $O(n^{-0.01})$. Each step retains at least half
+the current value, so both sites have logarithmic height at
+least $w-n-m_0-O(n^{0.60})$ throughout the comparison. Neither path
+can yet have reached its target. Visits and misses are therefore
+preserved. We add $n$ to both visit dates and $r_i$ to count $i$
+when passing from $V_i$ to $X_i$.
 
-Draw $t'$ uniformly in the bin of $t$, using the same point for
-both rows. We may ignore the last incomplete bin at exponentially
-small cost. For any \emph{fixed} rounding $r_i$, the image of a
-bin under $3^{r_i}2^{-n}s_i t$ has length $L_1$ with
-$\log_2 L_1=2n^{0.8}+O(n^{0.60})$. The whole image has length
-$L_2>2^{w/2}$. A given ordered pair of floors at $t,t'$ has
-probability $O(1/(L_1L_2))$, by the two uniform draws. For each
-of $O(L_1)$ possible integer differences the number of pairs on
-the full range failing the comparison at $m_0$ with zero count
-gap is $O(L_2 n^{-0.1})$ by \cref{eng_pair_lemma}. Indeed the
-logarithm of the shift size is $O(n^{0.8})$. The two floors
-therefore give the same visit record except on mass $O(n^{-0.1})$.
-Sum over $O(n^{0.02})$ choices per row before using the actual
-roundings. The total error tends to zero.
+Draw $t'$ uniformly in the bin of $t$, using the same point for both
+rows. The incomplete final bin has exponentially small probability.
+For any \emph{fixed} rounded value $r_i$, the image of a full bin under
+$3^{r_i}2^{-n}s_i t$ has length $L_1$ with
+$\log_2 L_1=2n^{0.8}+O(n^{0.60})$. The image of the full interval
+has length $L_2>2^{w/2}$. The two uniform draws give any ordered
+pair of floors at $t,t'$ probability $O(1/(L_1L_2))$. For each of
+the $O(L_1)$ possible integer differences, the number of pairs in
+the full range that fail the comparison at $m_0$ with zero count
+gap is $O(L_2 n^{-0.1})$ by \cref{eng_pair_lemma}. Indeed, the
+logarithm of the shift size is $O(n^{0.8})$. Summing over the
+differences, we find that the two floors give different visit
+records with probability at most $O(n^{-0.1})$. We sum over the
+$O(n^{0.02})$ choices per row before substituting the actual rounded
+values. The total error tends to zero.
 
 The new record depends only on the rounded pair and the resampled
-point. By \cref{decode_bins} replace the pair by $(R_n(H_i))_{i=1,2}$
-and use the full uniform interval independently. We can now undo
-the rounding. Given $H$, compare the floors with exponents
-$H_i$ and $R_n(H_i)$ on this new interval. For
+point. By \cref{decode_bins} we may replace the pair by
+$(R_n(H_i))_{i=1,2}$ and draw the point independently from the
+full uniform interval.
+
+To undo the rounding, condition on $H$ and compare the floors with
+exponents $H_i$ and $R_n(H_i)$ on the new interval. For
 $g=|H_i-R_n(H_i)|$ the larger floor is $3^g$ times the smaller
-plus an integer in $[0,3^g)$ fixed by the smaller fractional
-part. By \cref{eng_pair_lemma} they agree in site and adjusted
-count at $m_0$ except on probability $O((1+g)/\sqrt w)$.
-This costs $O(n^{-0.01})$ on average. Even the extreme exponents
-in $[0,n]$ leave enough height. Finally
+plus an integer in $[0,3^g)$ determined by the fractional part of
+the smaller argument. By \cref{eng_pair_lemma} the paths agree in
+site and adjusted count at $m_0$ except on an event of probability
+$O((1+g)/\sqrt w)$. This probability averages to $O(n^{-0.01})$.
+Even the extreme exponents in $[0,n]$ leave enough height. Finally,
 \[
             2^{-n}3^{H_i}2^w3^{d_i}
                  =2^{w-\gamma n}3^{d_i+H_i-n/2}.
@@ -311,105 +334,121 @@ The common additions $n$ and $n/2$ cancel in the differences.
 \end{proof}
 
 \begin{proof}[Proof of \cref{decode_comparison}]
-Run $m$ blocks with $m$ fixed for now. For integral coefficients
-take $n$ the largest even integer at most $B/(100+m\gamma)$.
-For an irrational coefficient use the block lengths from the
-approximations and take $B=\lceil(100+m\gamma)n\rceil$. In both
-cases $B=(100+m\gamma)n+O_m(1)$.
+Run $m$ blocks with $m$ fixed. For integral coefficients let $n$ be
+the largest even integer at most $B/(100+m\gamma)$. For an irrational
+coefficient use the block lengths from the rational approximations
+and set $B=\lceil(100+m\gamma)n\rceil$. In both cases
+\[
+ B=(100+m\gamma)n+O_m(1).
+\]
 
-Iterate \cref{decode_restart} with fresh words or binomials.
-The height parameter stays above $95n$ for large $n$. In each
-row the successive increments are centered fair binomials of
-length $n$, independent of the history. The initial exponents
-are $O_{C,m}(\sqrt n)$, so leaving $[-n^{0.60},n^{0.60}]$ at any
-stage costs $o(1)$. On that event stop comparing the records but
-continue the auxiliary draws to the end. All other errors
-add to $o(1)$ by uniformity and the fixed number of blocks.
+Iterate \cref{decode_restart} with fresh words or binomial draws.
+The height parameter stays above $95n$ for large $n$. In each row
+the increments are centered fair binomials of length $n$, each
+independent of the history. Since the initial exponents are
+$O_{C,m}(\sqrt n)$, the probability that either exponent leaves
+$[-n^{0.60},n^{0.60}]$ at any stage is $o(1)$. If this happens, we
+stop comparing the records but continue the auxiliary draws to the
+end. The other errors sum to $o(1)$ because the estimates are uniform
+and the number of blocks is fixed.
 
-Write $d_i^*$ for the resulting exponents. On histories that
-stayed within the exponent window the two terminal inputs use
-one fresh uniform point and individually fill intervals
-$[2^{v_i},2^{v_i+1})$ up to rounding, where
+Write $d_i^*$ for the resulting exponents. For each history that
+stays within the exponent window, both terminal inputs use the same
+fresh uniform point. Each input is uniform up to rounding on its
+interval $[2^{v_i},2^{v_i+1})$, where
 \[
         v_i=w-m\gamma n+\log_2 c_i+\theta d_i^*=100n+o(n).
 \]
-By \cref{arrival_profile} with the odd clock, outside probability
-$\eta$ in each row the remaining count on a visit is
-$v_i/(2\gamma)+O_\eta(\sqrt n)$. Apply the estimate up to the
-upper end of the interval, losing a factor at most $2+o(1)$
-in exceptional probability. The profile is bounded for each
-fixed target and the errors are summable over dates with total
-absolute error tending to zero. The constant is independent of
-$m$ since $90n\le v_i\le110n$ eventually. As
-$1+\theta/(2\gamma)=1/\gamma$, the two visits then give
+By \cref{arrival_profile} with the odd clock, except on an event
+of probability at most $\eta$ in each row, the remaining count on
+a visit is
+\[
+ v_i/(2\gamma)+O_\eta(\sqrt n).
+\]
+We apply the estimate up to the upper endpoint of the interval,
+which increases the bound on the exceptional probability by a factor
+of at most $2+o(1)$. For each fixed target the profile is bounded,
+and the absolute errors summed over dates tend to zero. The implied
+constant is independent of $m$ since $90n\le v_i\le110n$ eventually.
+Using $1+\theta/(2\gamma)=1/\gamma$ on the event of two visits gives
 \[
                   G=(d_1^*-d_2^*)/\gamma+O_\eta(\sqrt n).
 \]
 
-In the irrational case the exponent difference is a translate
-of a fair binomial of length $2mn$. Its largest atom has mass
-$O(1/\sqrt{mn})$. Thus for prescribed $G$ we have an upper
-limit of $2\eta+O_\eta(1/\sqrt m)$.
+In the irrational case the exponent difference is a translate of a
+fair binomial of length $2mn$. Its largest atom has mass
+$O(1/\sqrt{mn})$. For any prescribed value of $G$, the upper limit
+of the probability that both visits occur with that value is at most
+$2\eta+O_\eta(1/\sqrt m)$.
 
-For integral coefficients use \cref{tracks_coalescing_rows} at
-scale $n$. At each stage write the word $W$ as
-$3^{\lceil n^{2/3}\rceil+p}W_*\bmod 2^n$ with $W_*$ fresh and
-uniform. This gives the two rows $c_i$ with initial exponents
-$d_i$ at that stage. Pass to a subsequence on which the original
-$d_i/\sqrt n$ converge. By
-\cref{tracks_coalescing_rows_supplements} the limit composes over
-these $m$ stages. For $c_1\ne c_2$ the rows belong to different
-groups. Then $(d_1^*-d_2^*)/\sqrt n$ tends to a shifted normal of
-variance $m/2$. For $c_1=c_2$ the part of the limit away from
-zero is dominated by this normal, since the motions are independent
-until meeting.
+For integral coefficients we use \cref{tracks_coalescing_rows} at
+scale $n$. At each stage represent the word $W$ by
+\[
+ 3^{\lceil n^{2/3}\rceil+p}W_*\bmod 2^n
+\]
+with $W_*$ fresh and uniform. This gives the two rows $c_i$ with
+initial exponents $d_i$ for that stage. Pass to a subsequence on
+which the original $d_i/\sqrt n$ converge. By
+\cref{tracks_coalescing_rows_supplements} the limiting law is
+obtained by composing the transitions over the $m$ stages. If
+$c_1\ne c_2$, the rows belong to different groups and
+$(d_1^*-d_2^*)/\sqrt n$ converges in distribution to a shifted
+normal of variance $m/2$. For $c_1=c_2$ the part of the limit away
+from zero is dominated by this normal law, since the motions are
+independent until they meet.
 
-Thus for unequal coefficients we have the same upper limit as
-before. For equal coefficients this bound applies on
-$|d_1^*-d_2^*|\ge a\sqrt n$ for any fixed $a>0$. Indeed we test
-intervals of bounded length on the scaled line. Pass to a further
-subsequence on which the centers converge in the extended line
-and use the closed interval bound or tightness. For equal
-coefficients on the remaining event, compare the two terminal
-floors directly, conditional on the exponents. As in the last
-comparison of \cref{decode_restart}, with $n$ steps the cost of
-failure is $O(a)+o(1)$. On success there is one common site before
-either target, with equal adjusted counts. Disjoint branches are
-impossible and at the same target the two recorded differences
-vanish.
+For unequal coefficients we therefore obtain the same upper bound
+as in the irrational case. For equal coefficients the bound applies
+on $|d_1^*-d_2^*|\ge a\sqrt n$ for any fixed $a>0$. In both cases
+we test intervals of bounded length on the scaled line. Pass to a
+further subsequence on which their centers converge in the extended
+real line. For a finite limit we use the closed interval bound, and
+for an infinite limit we use tightness.
+
+For equal coefficients on the remaining event, condition on the
+exponents and compare the two terminal floors directly. As in the
+last comparison of \cref{decode_restart}, the probability of failure
+after $n$ steps is $O(a)+o(1)$. On success the paths meet with equal
+adjusted counts before either reaches its target. Two visits on
+disjoint branches are then impossible. For a common target both
+recorded differences vanish.
 
 Let $a$ tend to zero, then take $\eta$ small and $m$ large.
 The subsequence argument gives uniformity in the initial parameters
-and the prescribed count difference. For integral coefficients
-the estimates apply for all sufficiently large $B$ at each fixed
-tolerance. In the irrational case choose increasing heights along
-the available sequence for each successive tolerance. This proves
-the lemma.
+and the prescribed count difference. For integral coefficients the
+estimates apply for all sufficiently large $B$ at each fixed
+tolerance. In the irrational case take successively smaller tolerances,
+choosing a larger height each time from the corresponding sequence.
 \end{proof}
 
 \subsection{Recognizing a correction at finite precision}
 
-Return to one target $y\in U_3$. Write $\lambda_y=\mu_y/d(y)$
-and, on a visit, $j(x)=J_{t_y(x)}(x)$ and $D(x)=D_x^{(y)}$.
-We seek approximations to $u\in\R$ by values of $D$ at scale
-$Y=2^B$ with $B$ a positive integer. Put $m=B/(2\gamma)$.
-Give each match a weight according to its odd count and set
+For one target $y\in U_3$, write $\lambda_y=\mu_y/d(y)$ for the
+normalized law and, on a visit, $j(x)=J_{t_y(x)}(x)$ and
+$D(x)=D_x^{(y)}$. We seek approximations to $u\in\R$ by values of
+$D$ at scale $Y=2^B$ with $B$ a positive integer. With
+$m=B/(2\gamma)$ we weight each match according to its odd count
+and define
 \begin{equation}\label{decode_test}
  A_{y,B}(u)=\frac1{\sqrt B}
   \sum_{\substack{Y\le z\le4Y,\ z\in P(y)\\
                    t_y(z)\le 2B/\gamma,\ |D(z)-u|\le10/Y}}
         \left(1+\frac{|j(z)-m|}{\sqrt B}\right)^{-2}.
 \end{equation}
-The time cutoff makes the test finite. By the uniform lower
-bound $D(z)\ge D_*>0$ from \cref{lemma_reciprocal_bound_distinct_sites},
+The time cutoff lets us evaluate the test in finitely many steps.
+By the uniform lower bound $D(z)\ge D_*>0$ from
+\cref{lemma_reciprocal_bound_distinct_sites},
 \[
         t_y(z)-\theta j(z)=\log_2(z/y)-\log_2 D(z)
                           =B+O_y(1).
 \]
-Thus for each count there are boundedly many dates, and for
-each date and count, boundedly many matching integers. Indeed
-$z=y2^{t_y(z)}3^{-j(z)}D(z)$ with multiplier $O_y(Y)$.
-The test is bounded uniformly in $B,u$, and counts with
+Thus each count admits only a bounded number of dates. For a fixed
+date and count, only a bounded number of integers can match, since
+\[
+ z=y2^{t_y(z)}3^{-j(z)}D(z)
+\]
+and the multiplier of the correction is $O_y(Y)$. It follows that
+the test is bounded uniformly in $B,u$ and that counts with
 $|j(z)-m|>K\sqrt B$ contribute $O_y(1/K)$ for $K\ge1$.
 
 \begin{lemma}[Integer representatives]\label{decode_representative}
@@ -424,15 +463,17 @@ of discard is less than $\epsilon$. On retention we have
        \Pr(x=v)\ll_y 1/Y\quad\text{for each integer }v .
  \end{gathered}
 \]
-The last bound is on the original probability space.
+The last bound is for the original probability measure, before
+conditioning on retention.
 \end{lemma}
 
 \begin{proof}
-Take $v_0$ uniform in $P(y)\cap[1,X]$ and first let $X\to\infty$
-with $Y>y$ fixed. Ignore $v_0\le Y$. Up to but excluding first
-entry into $[1,Y]$, take the earliest minimum of $2^{i/16}T^iv_0$
-and call its site $x$. This is a strict arrival at $x$ in the
-sense of \eqref{strict_bands_rows}, including time zero.
+Draw $v_0$ uniformly from $P(y)\cap[1,X]$ and first let $X\to\infty$
+with $Y>y$ fixed. Ignore $v_0\le Y$. Among the times strictly before
+first entry into $[1,Y]$, choose the first time at which
+$2^{i/16}T^iv_0$ attains its minimum. Denote the site by $x$. The
+arrival at $x$ is strict in the sense of \eqref{strict_bands_rows},
+including when the minimum occurs at time zero.
 By \eqref{strict_uniform_upper} and $d(y)>0$, the probability
 of any such $x$ is $O_y(1/x)$. Multiplication along the two parts
 of the path gives
@@ -449,23 +490,25 @@ $(3+1/Y)/2$. Thus
 \[
            J_h(x)\log_2(3+1/Y)\ge15h/16 .
 \]
-For large $Y$ this requires $J_h(x)\ge0.55h$. The parity
-bijection and binomial tails give $O(e^{-ch})$ for the fraction
-of the interval meeting this condition. Multiplying by the bound
-per site shows that the mass of these intervals has uniformly
-summable tails.
+For large $Y$ this requires $J_h(x)\ge0.55h$. By the parity
+bijection and binomial tail bounds, only a fraction $O(e^{-ch})$
+of the integers in the interval satisfy this condition. Summing the
+probability bound per site over these integers gives uniformly
+summable tails for the masses of the intervals.
 
-Retain a fixed number of intervals and then use the odd clock
-in \cref{arrival_profile} up to each right endpoint. At each,
-the count center is $m+O_{h,y}(1)$ and the scale is of order
-$\sqrt B$. By the same bound per site we can discard the counts
-outside a sufficiently large fixed window with arbitrarily small
-additional loss. Choose the two losses with sum less than
-$\epsilon$. Take a subsequential joint limit of $D(v_0)$ and the
-retained site or discard symbol. At fixed $B$ this second variable
-has finite range. The mark restriction is closed and the first
-marginal tends to $\lambda_y$ by \cref{first_visit_series}.
-This proves the assertion.
+Retain a fixed number of intervals and apply the odd clock estimate
+in \cref{arrival_profile} up to the right endpoint of each. The
+count is centered at $m+O_{h,y}(1)$ on a scale of order $\sqrt B$.
+By the same bound per site, discarding counts outside a sufficiently
+large fixed window costs arbitrarily little additional probability.
+Choose the interval and count cutoffs so that the combined loss is
+less than $\epsilon$.
+
+Take a subsequential joint limit of $D(v_0)$ and the retained site
+or discard symbol. For fixed $B$ the second variable has finite
+range. The restriction on the mark is closed, so it persists in the
+limit. The first marginal tends to $\lambda_y$ by
+\cref{first_visit_series}.
 \end{proof}
 
 \begin{lemma}[Matches at the true correction]\label{decode_good}
@@ -484,22 +527,22 @@ take
           s=\lfloor\theta l\rfloor+h,\qquad
           q=3^l2^{-s}x,\qquad z=\lfloor q\rfloor .
 \]
-Then $Y<q<4Y$. To count failures work on the entire interval
-$I_h$ with uniform weight. On fixing $x=2^s v+r$ modulo $2^s$
-with $0\le r<2^s$, the sites $T^s x,z$ have slopes
-$3^{J_s(r)},3^l$ in $v$. The intercepts have logarithmic sizes
-$O_C(1+l)$ by the elementary bound $T^s r\le 2^s r$.
-Express the site with larger slope as a power of three times
-the other plus an integer. In \cref{eng_pair_lemma} both
-the count gap and $\ln(2+|I|)$ are $O_C(1+l)$.
-The smaller slope is odd and $v$ ranges over exactly
-$2^{B-\lfloor\theta l\rfloor}$ consecutive integers. Thus its
-site has uniform low bits through $b=\lfloor B/4\rfloor$ steps.
+Then $Y<q<4Y$. To count failures, give uniform weight to the entire
+interval $I_h$. Write $x=2^s v+r$ and fix the residue modulo $2^s$,
+where $0\le r<2^s$. The sites $T^s x,z$ have slopes $3^{J_s(r)},3^l$
+in $v$. The intercepts have logarithmic sizes $O_C(1+l)$ by the
+elementary bound $T^s r\le 2^s r$. Express the site with larger
+slope as a power of three times the other plus an integer. In
+\cref{eng_pair_lemma} both the count gap and $\ln(2+|I|)$ are
+$O_C(1+l)$. The smaller slope is odd and $v$ ranges over exactly
+$2^{B-\lfloor\theta l\rfloor}$ consecutive integers. Thus the site
+with smaller slope has uniform low bits through $b=\lfloor B/4\rfloor$
+steps.
 
 Except on a fraction $O_C((1+l)/\sqrt B)$ of $I_h$, we have
-$T^{s+b}x=T^bz$ and $J_{s+b}(x)=l+J_b(z)$. Throughout these
-steps the sites stay above $y$. For a successful retained site
-we therefore have
+$T^{s+b}x=T^bz$ and $J_{s+b}(x)=l+J_b(z)$. Both paths stay above
+$y$ throughout these steps. For each retained site where the
+comparison succeeds, it follows that
 \[
  t_y(z)=t_y(x)-s,\qquad j(z)=j(x)-l,\qquad D(z)=D(x)\,z/q .
 \]
@@ -508,12 +551,13 @@ The count is within $(C+1)\sqrt B$ of $m$, so the date is
 $B/\gamma+O_{C,y}(\sqrt B)$ and meets the cutoff. Different
 successful $l$ give different counts and hence different $z$.
 
-By the bound on the mass of a retained site, the expected
-fraction of failed trials on retention, counting zero on discard,
-is $O_{C,y}(a+B^{-1/2})$. Take $a$ small, then $B$ large.
-Except on further mass less than $\epsilon/2$, at least half the
-trials succeed. Each success has weight at least $(C+2)^{-2}$
-before division by $\sqrt B$. This proves the lower bound.
+Set the fraction of failed trials to zero on discard. By the mass
+bound for a retained site, the expected fraction of failures is
+$O_{C,y}(a+B^{-1/2})$. Choose $a$ small and then $B$ large. Except
+on an additional set of probability less than $\epsilon/2$, at least
+half the trials succeed on retention. Each success has weight at
+least $(C+2)^{-2}$ before division by $\sqrt B$, so these distinct
+matches give the required lower bound.
 \end{proof}
 
 \subsection{Separation under changes of scale}
@@ -540,24 +584,30 @@ $w$ in $l$ steps is \emph{strict} if
 \[
        T^lz=w,\qquad T^{l-i}z>2^{i/16}w\quad(1\le i\le l).
 \]
-Then $l=t_w(z)$. Write $\mathcal A_w$ for these starts.
-For $w\in P(y_2)$ the condition $t_2(z)=t_w(z)+t_2(w)$ says
-that the strict path followed by the fixed suffix from $w$ gives
-a first visit to $y_2$.
+Then $l=t_w(z)$. Write $\mathcal A_w$ for the set of such starts.
+For $w\in P(y_2)$ the identity
+\[
+ t_2(z)=t_w(z)+t_2(w)
+\]
+means that appending the fixed suffix from $w$ to the strict path
+gives a first visit to $y_2$.
 
 \begin{lemma}[A pair of integer representatives]
 \label{decode_closed_reduction}
 Let $y_1,y_2\in U_3$ and $\alpha>0$. Suppose
-$(S_\alpha\lambda_{y_1})(K_{y_2})>0$. There are $w\in P(y_2)$,
-constants $C,D>0$ and an integer $k\ge0$ with the following
-property. For positive integers $B$ put
+\[
+ (S_\alpha\lambda_{y_1})(K_{y_2})>0.
+\]
+There exist a site $w\in P(y_2)$, constants $C,D>0$ and an integer
+$k\ge0$ with the following property. For positive integers $B$ put
 \[
     Y=2^B,\qquad m=B/(2\gamma),\qquad
     t=2^{B+k}U,\qquad x=\lfloor t\rfloor ,
 \]
-where $U$ is uniform on $[1,2)$. For all large $B$, with
-probability at least a fixed $p_0>0$, we have $x\in P(y_1)$,
-$|j_1(x)-m|\le C\sqrt B$ and some $z\in\mathcal A_w$ satisfies
+where $U$ is uniform on $[1,2)$. For all sufficiently large $B$,
+the following event has probability at least a fixed $p_0>0$.
+We have $x\in P(y_1)$ and $|j_1(x)-m|\le C\sqrt B$, and there exists
+$z\in\mathcal A_w$ such that
 \[
  \begin{gathered}
     Y<z\le YB^D,\qquad t_2(z)=t_w(z)+t_2(w),\\
@@ -578,8 +628,9 @@ $R\ge1$, we have
  \end{array}\right\}
  \ll_{w,M} e^{-cR^2}+B^{-M}.
 \end{equation}
-Indeed, put $l=t_w(z)$ and $j=J_l(z)$. Halving and strictness
-give $l\asymp B$. By \eqref{first_arrivals_uniform_size},
+Write $l=t_w(z)$ and $j=J_l(z)$. Halving gives a lower bound on the
+length and strictness gives an upper bound, so $l\asymp B$. By
+\eqref{first_arrivals_uniform_size},
 \[
  l-\theta j=\log_2(z/w)-\log_2 D_z^{(w)}=H+O_w(1).
 \]
@@ -599,58 +650,64 @@ Hence \eqref{first_arrivals_uniform_gaussian} gives
  (p_{l-a}*D_a^I)(j)
     \ll_w B^{-1/2}\exp\bigl(-c(j-H/(2\gamma))^2/B\bigr).
 \]
-There are $O_w(1)$ lengths per count. Summing the Gaussian
-tail over counts and the errors over $O(B)$ lengths proves
+There are $O_w(1)$ lengths per count. Summing the Gaussian tail
+over counts and the errors over $O(B)$ lengths proves
 \eqref{decode_strict_tail}. The same bound holds for the
-unconditional probability with $z=\lfloor2^H U\rfloor$, since each integer
-has mass at most $2^{-H}$. With $t_2(z)=t_w(z)+t_2(w)$ imposed
-as a further event, we can use $j_2(z)$ in the bound since it
-equals $J_{t_w(z)}(z)+j_2(w)$.
+unconditional probability when $z=\lfloor2^H U\rfloor$, since
+each integer has mass at most $2^{-H}$. If we also require
+$t_2(z)=t_w(z)+t_2(w)$ in the event, we may use $j_2(z)$ in the
+bound. The suffix contributes a fixed count, so the total is
+$J_{t_w(z)}(z)+j_2(w)$.
 
 \smallskip
 \noindent\emph{A fixed site on the second path.}
-Put $\sigma=S_\alpha\lambda_{y_1}$ and
+Let $\sigma=S_\alpha\lambda_{y_1}$ and define the gauge
 $g(h)=h(1+\ln(1/h))$ near zero. By
 \cref{arrival_support}\textup{(b)}, $\sigma$ vanishes on sets of
-zero Hausdorff measure for this gauge, since fixed dilation
+zero Hausdorff measure for this gauge, since a fixed dilation
 changes $g$ by a bounded factor near zero. In particular $\sigma$
-is atomless. If $|I_n|\to0$ and $\sum_n g(|I_n|)<\infty$ for
-intervals $I_n$, then $\sigma(\limsup_n I_n)=0$ by covering
-the limsup with each tail.
+is atomless. Suppose $|I_n|\to0$ and
+\[
+ \sum_n g(|I_n|)<\infty
+\]
+for a sequence of intervals $I_n$. Then $\sigma(\limsup_n I_n)=0$,
+since every tail covers the limsup and the gauge cost of the tail
+tends to zero.
 
 By \cref{profile_closure}, the part of $K_{y_2}$ outside
-$\bigcup_w K_{y_2,w}$ has Hausdorff dimension less than one.
-It has zero measure for the gauge $g$ since $g(h)=O_s(h^s)$
-for every $s<1$. Thus for some fixed $w\in Z_{y_2}$ we have
-$\sigma(K_{y_2,w})=p>0$.
+$\bigcup_w K_{y_2,w}$ has Hausdorff dimension less than one. This
+remainder has zero measure for the gauge $g$ since $g(h)=O_s(h^s)$
+for every $s<1$. The positive mass hypothesis therefore gives a
+fixed $w\in Z_{y_2}$ with $\sigma(K_{y_2,w})=p>0$.
 
 \smallskip
 \noindent\emph{Size and count of the second representative.}
-Outside the countable set of
-finite marks, approximate $r\in K_{y_2,w}$ by $D_2(v)$ with $v\to\infty$
-and cut site $w$. For fixed $Y>w$ and $v>Y$, take the earliest
-minimum of $2^{i/32}T^iv$ up to but excluding first entry into
-$[1,Y]$. Call this site $z$. Entry occurs by the visit to $w$
-since $Y>w$. Thus the path from $z$ to $w$ remains
-strict and $t_2(z)=t_w(z)+t_2(w)$. At distance $i\ge1$ back
-from $z$ the site exceeds $2^{i/32}z$. The product formula
-therefore gives
+Exclude the countable set of finite marks. Approximate
+$r\in K_{y_2,w}$ by $D_2(v)$ with $v\to\infty$ and cut site $w$.
+For fixed $Y>w$ and $v>Y$, choose the first time at which
+$2^{i/32}T^iv$ attains its minimum over the times strictly before
+entry into $[1,Y]$. Denote the site by $z$. Entry occurs by the
+visit to $w$ since $Y>w$. Thus the path from $z$ to $w$ remains
+strict and $t_2(z)=t_w(z)+t_2(w)$. At distance $i\ge1$ back from
+$z$ the site exceeds $2^{i/32}z$. The product formula therefore
+gives
 \[
        0\le D_2(z)-D_2(v)\le A/z,\qquad
        A=\frac13\sum_{i\ge1}2^{-i/32}.
 \]
 Index the sites by distance back from $w$. At distance $i$ the
-quantity minimized is proportional to $2^{-i/32}$ times the
-site. The site just before entry is at most $2Y$. Comparing
-with it and using strictness at $l=t_w(z)$ gives
+quantity minimized is proportional to $2^{-i/32}$ times the site.
+The last site before entry is at most $2Y$. Comparing the minimum
+with the value there and using strictness at $l=t_w(z)$ gives
 \[
                 2^{l/32}w<2^{-l/32}z\le2Y .
 \]
-Thus $z\le4Y^2/w$. Passing to a subsequence with constant $z$
-gives $|D_2(z)-r|\le A/z$.
+Thus $z\le4Y^2/w$. Only finitely many sites are possible, so we can
+pass to a subsequence with constant $z$ and obtain
+$|D_2(z)-r|\le A/z$.
 
-If $2^hY<z\le2^{h+1}Y$ with integer $h\ge0$, halving keeps
-the path above $Y$ through step $h$. The second minimum gives
+If $2^hY<z\le2^{h+1}Y$ with integer $h\ge0$, halving keeps the
+path above $Y$ through step $h$. The minimizing property gives
 $T^hz\ge2^{-h/32}z$. Each odd step has multiplier at most
 $(3+1/Y)/2$, so
 \[
@@ -663,13 +720,14 @@ of radius $A/z$ about their marks have total gauge cost
 $O((B+h)e^{-ch})$. This is summable over $B$ and
 $h\ge D_0\ln B$ for fixed $D_0$ sufficiently large.
 
-In the remaining $O(\ln B)$ octaves put $H=B+h$. Since
-$H/(2\gamma)=m+O(\ln B)$, at most $O_w(2^H B^{-5})$ of these
-starts have $|j_2(z)-m|>B^{0.55}$ by \eqref{decode_strict_tail}
-with $R=B^{0.05}/2$ and $M=5$. Their intervals have total
-gauge cost $O_w(B^{-4})$ per octave, again summable. Thus for
-$\sigma$-almost every $r\in K_{y_2,w}$ and all sufficiently large $B$
-there is such a $z$ with
+In each of the remaining $O(\ln B)$ octaves set $H=B+h$. Since
+$H/(2\gamma)=m+O(\ln B)$, at most $O_w(2^H B^{-5})$ of these starts
+have $|j_2(z)-m|>B^{0.55}$ by \eqref{decode_strict_tail} with
+$R=B^{0.05}/2$ and $M=5$. Their intervals have total gauge cost
+$O_w(B^{-4})$ per octave. The combined cost over these octaves is
+summable in the height. The limsup argument now shows that for
+$\sigma$-almost every $r\in K_{y_2,w}$ and all sufficiently large
+$B$ there is a representative $z$ with
 \[
    Y<z\le YB^D,\qquad |D_2(z)-r|\le A/Y,\qquad
    |j_2(z)-m|\le B^{0.55}
@@ -680,22 +738,23 @@ for a fixed $D>D_0\ln2$.
 \noindent\emph{One octave on the first side.}
 Draw $u$ with law $\lambda_{y_1}$ and use
 \cref{decode_representative} with discard probability below $p/4$.
-For all large $B$, with probability at least $p/2$ we retain
-a representative $x_0$ and have a $z$ as above for $r=\alpha u$.
-Indeed the condition on $r$ at each $B$ is a finite union of
-intervals and holds eventually almost everywhere on $K_{y_2,w}$.
-With a fixed $C_1$ we have
+For all large $B$, with probability at least $p/2$ we retain a
+representative $x_0$ and obtain a second representative $z$ as above
+for $r=\alpha u$. Indeed, the admissible values of $r$ at each $B$
+form a finite union of intervals. Almost every point of $K_{y_2,w}$
+belongs to these sets for all sufficiently large heights. For a fixed
+$C_1$ we have
 \[
   Y<x_0\le C_1Y,\qquad |j_1(x_0)-m|\le C_1\sqrt B,\qquad
   |D_2(z)-\alpha D_1(x_0)|\le(A+8\alpha)/Y .
 \]
-Choose an integer $k\ge0$ with $2^k>C_1$ and double $x_0$
-until it first reaches $[2^{B+k},2^{B+k+1})$. This prepends
-at most $k$ halvings above $y_1$, preserving the mark and count.
-Each resulting integer has at most $k+1$ possible originals,
-each of probability $O_{y_1}(1/Y)$. Thus $\gg Y$ integers in
-this octave admit a pair with $C=\max(C_1,A+8\alpha)$. The
-uniform integer $x=\lfloor t\rfloor$ hits them with probability
+Choose an integer $k\ge0$ with $2^k>C_1$ and double $x_0$ until it
+first reaches $[2^{B+k},2^{B+k+1})$. This prepends at most $k$
+halvings above $y_1$, preserving the mark and count. Each resulting
+integer comes from at most $k+1$ initial representatives, each of
+probability $O_{y_1}(1/Y)$. Thus $\gg Y$ integers in this octave
+admit a pair with $C=\max(C_1,A+8\alpha)$. The uniform draw
+$x=\lfloor t\rfloor$ selects one of these integers with probability
 bounded away from zero.
 \end{proof}
 
@@ -718,18 +777,18 @@ $z\in\mathcal A_w$ a match if
 \]
 Here the strict arrival at $w$ has exponent $1/16$.
 Let $E_B$ be the event that $x\in P(y_1)$, $|j_1(x)-m|\le C\sqrt B$
-and $x$ has at least one match. There are integers $B$ tending
-to infinity along which $\Pr(E_B)\to0$. For each fixed choice of $y_1,y_2,\alpha$ the same
-sequence works for all fixed $w,C,D,k$. For rational $\alpha$
-the limit holds along all $B$.
+and $x$ has at least one match. Along some sequence of integers $B$
+tending to infinity, $\Pr(E_B)\to0$. For each fixed $y_1,y_2,\alpha$
+we can use the same sequence for all fixed $w,C,D,k$. For rational
+$\alpha$ the limit holds along all $B$.
 \end{lemma}
 
 \begin{proof}
-We group the possible matches by the difference of odd counts.
-Within each group we run all the paths on common bits until the
-expected number of distinct adjusted states is bounded. We can
-then round the counts and apply \cref{decode_comparison} to a
-finite grid of pairs.
+We group the candidate matches into blocks according to the
+difference in odd counts. Running the paths in a block on common
+bits gives a bound on the expected number of distinct adjusted
+states. We can then round the counts and apply \cref{decode_comparison}
+to a finite grid of pairs.
 
 \smallskip
 \noindent\emph{The possible starts.}
@@ -737,9 +796,10 @@ Write
 \[
               \alpha y_2/y_1=c2^h3^\ell,\qquad c=c_2/c_1 .
 \]
-In the rational case take $h,\ell\in\Z$ and $c_1,c_2$ relatively
-prime positive integers prime to six. In the irrational case take
-$h=\ell=0$, $c_1=1$ and $c_2=\alpha y_2/y_1$. For a match put
+In the rational case choose $h,\ell\in\Z$ and take $c_1,c_2$ to be
+relatively prime positive integers, each coprime to six. In the
+irrational case take $h=\ell=0$, $c_1=1$ and $c_2=\alpha y_2/y_1$.
+For a match set
 \[
        p=j_1(x)-j_2(z)+\ell,\qquad s=t_1(x)-t_2(z)-h .
 \]
@@ -757,37 +817,42 @@ $A$ every match occurs among the starts
  |d|\le B^A .
  \end{gathered}
 \end{equation}
-This holds for every $t\in[x,x+1)$ since changing $x$ to $t$
-costs $O(B^D)$. We use the original uniform law of $t$ throughout,
-imposing the visit conditions only when testing for a match.
+The representation holds for every $t\in[x,x+1)$ since replacing
+$x$ by $t$ changes the scaled value by $O(B^D)$. We use the original
+uniform law of $t$ throughout and impose the visit conditions only
+when testing for a match.
 
 \smallskip
 \noindent\emph{Common bits.}
-Put $n=2\lfloor B/16\rfloor$ and $L_0=\lceil\sqrt B\rceil$.
-Take one block $p_0=bL_0\le p<p_0+L_0$, $b\in\Z$, meeting the
-range in \eqref{decode_candidates}. Set
+Let $n=2\lfloor B/16\rfloor$ and $L_0=\lceil\sqrt B\rceil$.
+Fix a block of the form
+\[
+ p_0=bL_0\le p<p_0+L_0
+\]
+with $b\in\Z$, chosen to meet the range in \eqref{decode_candidates}.
+Set
 \[
  S=\lceil\theta(p_0+L_0)+A\log_2 B\rceil,\qquad
  v+\zeta=c3^{p_0}2^{-S}t,\qquad v\in\Z,\quad 0\le\zeta<1 .
 \]
-Then $0\le S-s\ll\sqrt B$, including when $S<0$. Conditional
-on $\zeta$, $v$ is uniform on $2^{B+O(\sqrt B)}$ consecutive
-integers. Put $i=n-S$. Since $|S|\ll B^{0.55}$, the low $i+n$
-bits of $v$ are within exponentially small total variation of
-independent fair bits. We use the fair law for estimates on
-these bits and pay this error once per block.
+Then $0\le S-s\ll\sqrt B$ even when $S<0$. Conditional on $\zeta$,
+$v$ is uniform on $2^{B+O(\sqrt B)}$ consecutive integers. Let
+$i=n-S$. Since $|S|\ll B^{0.55}$, the law of the low $i+n$ bits
+of $v$ differs from that of independent fair bits by an exponentially
+small error in total variation. We use independent fair bits in the
+estimates and include this error once per block.
 
 Start each path with count $p-p_0$. In \eqref{decode_candidates}
 the coefficient of $v$ inside the floor is the integer
-$2^{S-s}3^{p-p_0}$. Thus $\zeta$ fixes the first $S-s$ parities,
-and by \cref{lemma_parity_bijection}
+$2^{S-s}3^{p-p_0}$. For each candidate, $\zeta$ therefore determines
+the first $S-s$ parities. By \cref{lemma_parity_bijection},
 \[
  T^{S-s}z=3^a v+c',\qquad
  a=p-p_0+J_{S-s}(z)=O(\sqrt B),\qquad a\ge0,\quad c'\in\Z .
 \]
 The offset from $3^a(v+\zeta)$ has size at most $2^{O(\sqrt B)}$.
-Indeed the initial error in the floor with shift is at most
-$1+B^A$, and a step of parity $e$ sends an error $u$ to
+Indeed, the initial error from taking the floor and adding the shift
+is at most $1+B^A$. A step of parity $e$ sends an error $u$ to
 $(3^eu+e)/2$.
 
 Run this family for $i$ further steps. The resulting adjusted
@@ -796,34 +861,37 @@ state is
        (T^{n-s}z,q-p_0),\qquad
        T^{n-s}z=c3^q2^{-n}t+u,\qquad q=p+J_{n-s}(z).
 \end{equation}
-Given $\zeta$ and the low $i$ bits of $v$, the offset $u$ and
-$q$ are fixed. The slope in the unread quotient is $3^{q-p_0}$,
-so those bits also determine which adjusted states agree.
+Given $\zeta$ and the low $i$ bits of $v$, both the offset $u$ and
+the count $q$ are fixed. The slope in the unread quotient is
+$3^{q-p_0}$, so states with the same adjusted count have the same
+slope. We can therefore determine which states agree before reading
+the quotient.
 
 \smallskip
 \noindent\emph{The number of states and their counts.}
-At step $j$ of the common run keep one copy of each adjusted
-state. As in \cref{short_intervals_family} let $N_j$ be their
-number and $\Sigma_j$ the sum of the square roots of the absolute
-offsets. Uniformly in the block and $\zeta$ we have
+At step $j$ of the common run, keep one copy of each adjusted state.
+As in \cref{short_intervals_family}, let $N_j$ count the distinct
+states and let $\Sigma_j$ be the sum of the square roots of their
+absolute offsets. Uniformly in the block and $\zeta$ we have
 \begin{equation}\label{decode_candidate_bounds}
  \E N_i\ll1,\qquad \E\Sigma_i\ll\sqrt B,\qquad
  \E\max_q |q-n/2-\gamma p_0|^2\ll B .
 \end{equation}
-Indeed $N_0$ is polynomially bounded, $\Sigma_0\le2^{O(\sqrt B)}$
-and the initial count range is $O(\sqrt B)$. Thus $i_0,A_0$ in
-\cref{short_intervals_family} are $O(\sqrt B)$, giving the first
-two estimates by \eqref{short_intervals_number} since $i\asymp B$.
+Indeed, $N_0$ is polynomially bounded, $\Sigma_0\le2^{O(\sqrt B)}$
+and the initial count range is $O(\sqrt B)$. Thus the parameters
+$i_0,A_0$ in \cref{short_intervals_family} are $O(\sqrt B)$.
+The first two estimates now follow from \eqref{short_intervals_number}
+since $i\asymp B$.
 
-For the last estimate center each adjusted count at half the
-elapsed common time. At $i_0+1$ all centered counts are
-$O(\sqrt B)$ deterministically. For $l=1,2,4,\ldots$ with
-$i_0+l<i$, continue each representative from $i_0+l$ to
-$\min(i_0+2l,i)$. Let $M_l$ be the largest absolute centered
-increment on this interval. Given the preceding bits each new
-count increment is a fair binomial by the odd slope. By
-\cref{lem_binomial_estimates} and a union bound, after averaging
-we obtain
+For the last estimate, center each adjusted count at half the elapsed
+common time. At $i_0+1$ every centered count is deterministically
+$O(\sqrt B)$. For $l=1,2,4,\ldots$ with $i_0+l<i$, continue each
+representative from $i_0+l$ to $\min(i_0+2l,i)$. Let $M_l$ be the
+largest absolute centered increment over these representatives on
+this interval. Conditional on the preceding bits, each representative
+has a fair binomial count increment because its slope is odd.
+Applying \cref{lem_binomial_estimates} and a union bound, then
+averaging over the preceding bits, gives
 \[
        \Pr(M_l>v')\le
        \min(1,2\E N_{i_0+l}\exp(-2(v')^2/l))\qquad(v'\ge0).
@@ -833,29 +901,34 @@ By integration and \eqref{short_intervals_number},
       \|M_l\|_2\ll\sqrt{l\ln(2+\E N_{i_0+l})}
                \ll\sqrt l+B^{1/4}l^{1/4}.
 \]
-These norms sum to $O(\sqrt B)$. Every path has the increments
-of its representative on each interval, since equal adjusted
-states stay equal. The triangle inequality in $L^2$ and
-$p_0+i/2=n/2+\gamma p_0+O(\sqrt B)$ give the last bound.
+These norms sum to $O(\sqrt B)$. Every path has the increments of
+its representative on each interval, since equal adjusted states
+stay equal. The triangle inequality in $L^2$ gives the last bound
+once we use the identity
+\[
+ p_0+i/2=n/2+\gamma p_0+O(\sqrt B).
+\]
 
 \smallskip
 \noindent\emph{Rounding the counts.}
-By \eqref{decode_candidate_bounds} the probability of any
-$|u|>B^6$ in \eqref{decode_candidate_state} is $O(B^{-5/2})$.
-Take a deterministic interval of counts within $O(B^{0.55})$
-of $n/2$. Starting with its first integer, take a grid in this
-interval of spacing $\lceil\delta\sqrt B\rceil$, $0<\delta\le1$.
-Round each retained $q$ in the interval down to a grid point $Q$.
-Compare \eqref{decode_candidate_state} with $(Z_Q,Q-p_0)$, where
+By \eqref{decode_candidate_bounds} the probability that any offset
+satisfies $|u|>B^6$ in \eqref{decode_candidate_state} is $O(B^{-5/2})$.
+Fix a deterministic interval of counts within $O(B^{0.55})$ of $n/2$.
+Starting at the first integer in this interval, form a grid of spacing
+$\lceil\delta\sqrt B\rceil$, $0<\delta\le1$. Round each retained $q$
+in the interval down to a grid point $Q$. We compare
+\eqref{decode_candidate_state} with $(Z_Q,Q-p_0)$, where
 \[
  Z_Q=\lfloor c3^Q2^{-n}t\rfloor
      =\lfloor3^{Q-p_0}2^{-i}(v+\zeta)\rfloor .
 \]
-Given $\zeta$ and the low $i$ bits, the two slopes in the unread
-quotient are $3^{q-p_0}$ and $3^{Q-p_0}$, with nonnegative
-integral exponents for large $B$. For $g=q-Q\ge0$ the difference
-$I=T^{n-s}z-3^g Z_Q$ is therefore a fixed integer. Cancellation
-of the terms in $t$ gives
+Given $\zeta$ and the low $i$ bits, the slopes in the unread
+quotient are $3^{q-p_0}$ and $3^{Q-p_0}$, with nonnegative integral
+exponents for large $B$. For $g=q-Q\ge0$ the difference
+\[
+ I=T^{n-s}z-3^g Z_Q
+\]
+is therefore a fixed integer. Cancellation of the terms in $t$ gives
 \[
               |I|/(1+3^g)\le B^6+1
 \]
@@ -868,30 +941,32 @@ probability
        \ll\frac{1+g+\sqrt{\ln B}}{\sqrt n}
        \ll\delta+\sqrt{\ln B/B}.
 \]
-Summing over the representatives costs
+Summing over the representatives gives an error probability of
 $O(\delta+\sqrt{\ln B/B})$ per block by
-\eqref{decode_candidate_bounds}. This includes the offset and
-total variation errors.
+\eqref{decode_candidate_bounds}. This bound includes the offset
+and total variation errors.
 
 We have $\log_2 z=B+O(\log_2 B)$ throughout
 \eqref{decode_candidates} and $\log_2 Z_Q=B-\gamma n+O(B^{0.55})$.
-By halving, the paths stay above $2^{B/2}$ for $2n-s$ steps
-from $z$ and $n$ steps from $Z_Q$. Thus they meet before either
-can visit $w$ or $y_2$ whenever the comparison succeeds.
-For every surviving match we obtain
+Even if every step halves the current site, the paths stay above
+$2^{B/2}$ for $2n-s$ steps from $z$ and $n$ steps from $Z_Q$.
+Whenever the comparison succeeds, the paths therefore meet before
+either can visit $w$ or $y_2$. For every surviving match we obtain
 \begin{equation}\label{decode_grid_visit}
  \begin{aligned}
  t_2(Z_Q)&=t_2(z)-(n-s)=t_1(x)-n-h,\\
  Q+j_2(Z_Q)&=q+j_2(z)-J_{n-s}(z)=j_1(x)+\ell .
  \end{aligned}
 \end{equation}
-The arrival from $Z_Q$ at $w$ is still strict. From the meeting
-on it uses the same suffix as $z$. By
-\eqref{first_arrivals_uniform_size} and the count of $x$,
-$t_1(x)=B/\gamma+O(\sqrt B)$. Since $1/\gamma<5$, the entire
-path from $Z_Q$ to $w$ has length at most $5B$ for large $B$.
-The first $n$ steps therefore satisfy all the required inequalities
-since $2^{B/2}>2^{5B/16}w$.
+The arrival from $Z_Q$ at $w$ is still strict. After the meeting,
+the path follows the same suffix as the path from $z$. By
+\eqref{first_arrivals_uniform_size} and the count bound for $x$,
+\[
+ t_1(x)=B/\gamma+O(\sqrt B).
+\]
+Since $1/\gamma<5$, the entire path from $Z_Q$ to $w$ has length at
+most $5B$ for large $B$. The first $n$ steps therefore satisfy the
+strict inequalities since $2^{B/2}>2^{5B/16}w$.
 
 \smallskip
 \noindent\emph{Distant blocks.}
@@ -899,11 +974,11 @@ Take $K$ large and consider $|b|>K$. Restrict the counts to
 \[
        |q-n/2-\gamma p_0|\le(\gamma/4)|b|\sqrt B .
 \]
-By \eqref{decode_candidate_bounds} this loses $O(b^{-2})$ in
-probability. With $\delta=|b|^{-2}$ there are $O(|b|^3)$ grid
-points, all satisfying $|Q-n/2|\ge(\gamma/2)|b|\sqrt B$.
-Since $|b|\ll B^{0.05}$, the restrictions and comparisons
-together cost $O(1/K)+o(1)$ over these blocks.
+By \eqref{decode_candidate_bounds} the restriction removes probability
+$O(b^{-2})$. With $\delta=|b|^{-2}$ there are $O(|b|^3)$ grid points,
+all satisfying $|Q-n/2|\ge(\gamma/2)|b|\sqrt B$. Since
+$|b|\ll B^{0.05}$, the total error from the restrictions and
+comparisons over these blocks is $O(1/K)+o(1)$.
 
 For each fixed grid point use the original uniform $t$. We have
 \[
@@ -915,12 +990,12 @@ $B$. On a surviving match, \eqref{decode_grid_visit} gives
 \[
        j_2(Z_Q)-H/(2\gamma)=-(Q-n/2)/\gamma+O(\sqrt B).
 \]
-Its absolute value is at least $|b|\sqrt B/4$ for large $K$.
-Apply \eqref{decode_strict_tail} with $M=3$ and $R=|b|/4$,
-including the fixed suffix from $w$. This bounds the probability
-for the grid point by $O(\exp(-c_0 b^2)+B^{-3})$ for some
-$c_0>0$. Summing the unconditional estimates over all grid points
-costs at most a constant times
+The absolute count deviation is at least $|b|\sqrt B/4$ for large
+$K$. Apply \eqref{decode_strict_tail} with $M=3$ and $R=|b|/4$,
+including the fixed suffix from $w$. The probability of a surviving
+match at this grid point is at most $O(\exp(-c_0 b^2)+B^{-3})$
+for some $c_0>0$. The sum of these unconditional estimates over
+all grid points is bounded by a constant times
 \[
        \sum_{|b|>K}|b|^3\exp(-c_0 b^2)+B^{0.20}B^{-3}
        \ll 1/K+o(1).
@@ -928,24 +1003,28 @@ costs at most a constant times
 
 \smallskip
 \noindent\emph{Central blocks.}
-For $|b|\le K$ use the interval $|q-n/2|\le R\sqrt B$ with
-$R$ large in terms of $K$. By \eqref{decode_candidate_bounds}
-the loss is $O_K(R^{-2})$. Use a fixed $\delta$ on this interval.
-The rounding error in probability is $O_K(\delta)+o(1)$ and
-the grid has $O(1+R/\delta)$ points.
+For $|b|\le K$ restrict the counts to $|q-n/2|\le R\sqrt B$ with
+$R$ large in terms of $K$. By \eqref{decode_candidate_bounds} the
+excluded probability is $O_K(R^{-2})$. For fixed $\delta$ on this
+interval the rounding error in probability is $O_K(\delta)+o(1)$
+and the grid has $O(1+R/\delta)$ points.
 
-Use the same grid for $r=J_n(x)$, writing
+We use the same grid for $r=J_n(x)$ on the first path and write
 \[
              T^nx=3^r2^{-n}t+u_1 .
 \]
-Conditional on $\{t\}$, the low $2n$ bits of $x$ are fair.
-Thus $r$ is binomial and $\E\sqrt{|u_1|}\ll1$ by
+Conditional on $\{t\}$, the low $2n$ bits of $x$ are fair. Thus
+$r$ is binomial and $\E\sqrt{|u_1|}\ll1$ by
 \eqref{short_intervals_step} for one path starting with offset
 $-\{t\}$. Restrict to $|r-n/2|\le R\sqrt B$ and $|u_1|\le B^6$
-at cost $O(R^{-2})+o(1)$. Round $r$ down to $r'$ on the grid
-and put $X_{r'}=\lfloor3^{r'}2^{-n}t\rfloor$. Given $\{t\}$
-and the low $n$ bits of $x$, the slopes in the unread quotient
-are $3^r,3^{r'}$. The same comparison on the next $n$ bits gives
+at cost $O(R^{-2})+o(1)$. Round $r$ down to $r'$ on the grid and
+define
+\[
+ X_{r'}=\lfloor3^{r'}2^{-n}t\rfloor.
+\]
+Given $\{t\}$ and the low $n$ bits of $x$, the slopes in the
+unread quotient are $3^r,3^{r'}$. The same comparison on the next
+$n$ bits gives
 \[
        t_1(X_{r'})=t_1(x)-n,\qquad r'+j_1(X_{r'})=j_1(x)
 \]
@@ -960,42 +1039,52 @@ By \eqref{decode_grid_visit} any surviving match now requires
        r'+j_1(X_{r'})-Q-j_2(Z_Q)&=-\ell .
  \end{aligned}
 \]
-For each fixed grid pair these are the differences $L,G$ of
-\cref{decode_comparison}. Indeed $2^{-n}=2^{-\gamma n}3^{-n/2}$,
-so the two floors have coefficients $c_1,c_2$, common height
-parameter $B+k-\gamma n-\log_2 c_1$ and exponents $r'-n/2,Q-n/2$.
-Both exponents are integers since $n$ is even. Alignment would
-require $y_1=y_2$, $c_1=c_2$ and $h=\ell=0$, forcing $\alpha=1$
-at equal targets.
+For each fixed grid pair these are the differences $L,G$ in
+\cref{decode_comparison}. Since
+\[
+ 2^{-n}=2^{-\gamma n}3^{-n/2},
+\]
+the two floors have coefficients $c_1,c_2$, common height parameter
+$B+k-\gamma n-\log_2 c_1$ and exponents $r'-n/2,Q-n/2$. Both
+exponents are integers since $n$ is even. Alignment would require
+$y_1=y_2$, $c_1=c_2$ and $h=\ell=0$. This forces $\alpha=1$ at equal
+targets, contrary to the hypotheses.
 
 \smallskip
 \noindent\emph{Choice of heights.}
 Use $H(B)=\lfloor B-\gamma n\rfloor$ as the integer height in
-\cref{decode_comparison}. The height parameter differs from
+\cref{decode_comparison}. The common height parameter differs from
 $H(B)$ by $O(1)$ and the exponents are $O_R(\sqrt{H(B)})$.
-For rational $\alpha$ that lemma applies along all $B$.
-Otherwise choose increasing integer heights $H_a$, $a\ge1$,
-so that at $H_a$ the probability in that lemma is at most $1/a$
-uniformly for its parameter bound $C=a$. Since
-$H(B)=\lfloor B-2\gamma\lfloor B/16\rfloor\rfloor$ tends to
-infinity with increments zero or one, we can take $B_a$ with
-$H(B_a)=H_a$. Along this sequence the estimate applies for
-every fixed parameter bound.
+For rational $\alpha$ the lemma applies along all $B$. Otherwise
+choose increasing integer heights $H_a$, $a\ge1$, so that at $H_a$
+the probability in the lemma is at most $1/a$ uniformly for the
+parameter bound $C=a$. The function
+\[
+ H(B)=\lfloor B-2\gamma\lfloor B/16\rfloor\rfloor
+\]
+tends to infinity with increments zero or one, so we can choose
+$B_a$ with $H(B_a)=H_a$. Along this sequence the estimate applies
+for every fixed parameter bound.
 
-At fixed $K,R,\delta$ the sum over all grid pairs in the central
-blocks is therefore $o(1)$. The upper limit of $\Pr(E_B)$ along
-the chosen heights is at most
-$O(1/K)+O_K(R^{-2}+\delta)$. Let $\delta$ decrease to zero, then
-let $R$ and finally $K$ tend to infinity.
+For fixed $K,R,\delta$ the sum over all grid pairs in the central
+blocks is therefore $o(1)$. Along the chosen heights the upper limit
+of $\Pr(E_B)$ is bounded by
+\[
+ O(1/K)+O_K(R^{-2}+\delta).
+\]
+Let $\delta$ decrease to zero, then let $R$ and finally $K$ tend to
+infinity.
 \end{proof}
 
 \begin{proof}[Proof of \cref{decode_separation}]
 Positive mass on $K_{y_2}$ would give the fixed parameters of
-\cref{decode_closed_reduction}. Under either hypothesis of the
-theorem, \cref{decode_pair_exclusion} gives a sequence of heights
-$B\to\infty$ along which the probability of this event tends
-to zero. This contradicts the lower bound. Since $K'_{y_2}$
-carries $\mu_{y_2}$, mutual singularity follows.
+\cref{decode_closed_reduction}. For these parameters the probability
+of a match with the required count on the first path is bounded
+away from zero. Under either hypothesis of the theorem,
+\cref{decode_pair_exclusion} gives a sequence of heights $B\to\infty$
+along which this probability tends to zero, contradicting the lower
+bound. Since $K'_{y_2}$ carries $\mu_{y_2}$, mutual singularity
+follows.
 \end{proof}
 
 \begin{corollary}[One set testing every scale]\label{decode_carrier}
@@ -1011,9 +1100,10 @@ almost surely.
 
 \begin{proof}
 By \cref{decode_separation}, almost surely $ru$ lies outside
-$K_y$, so it is at positive distance from all finite marks
-of visits to $y$. Eventually the radius $10/Y$ in
-\eqref{decode_test} is too small to allow any match at $r_Bu$.
+$K_y$ and hence at positive distance from all finite marks of visits
+to $y$. As the center converges and the radius $10/Y$ in
+\eqref{decode_test} shrinks to zero, eventually no match is possible
+at $r_Bu$.
 \end{proof}
 
 The exceptional set can depend on $r$. Any two positive points
@@ -1022,56 +1112,59 @@ are related by a dilation.
 \subsection{The inverse path}\label{decode_path}
 
 \begin{proof}[Proof of \cref{theorem_inverse_reading}]
-The first assertion is \cref{decode_separation} at a single
-target. To see how it recovers an entire path, fix a depth $k$
-and write
+The first assertion is \cref{decode_separation} at a single target.
+To recover the path, fix a depth $k$ and write
 \[
               B_k(y)=\{v\in U_3:t_y(v)=k\}.
 \]
-This row is finite. If $y$ is periodic, take $k$ at least the
-length of its cycle. Otherwise any $k\ge1$ will do. No $v$ in
-this row is periodic. Further, every visitor to $v$ first visits
-$y$ exactly $k$ steps after first reaching $v$. Indeed an earlier
-visit to $y$ before reaching $v$ would put $v$ on a cycle through
-$y$. The sets $P(v)$ are consequently disjoint.
+This row is finite. If $y$ is periodic, take $k$ at least as large
+as the length of its cycle. Otherwise any $k\ge1$ suffices. No $v$
+in this row is periodic. Every visitor to $v$ first visits $y$
+exactly $k$ steps after first reaching $v$. Indeed, visiting $y$
+before reaching $v$ would put $v$ on a cycle through $y$. The sets
+$P(v)$ are consequently disjoint.
 
-Visitors to $y$ outside these branches either arrive in fewer
-than $k$ steps or have a multiple of three $k$ steps before
-arrival. The former are finite in number and the latter lie in
-a finite union of doubling chains. Thus the omitted set has
-density zero. Multiplication of corrections at $v$ gives
+Among the visitors to $y$ outside these branches, only finitely
+many arrive in fewer than $k$ steps. The remaining visitors are at
+a multiple of three $k$ steps before arrival and so lie in a finite
+union of doubling chains. Thus the omitted set has density zero.
+Multiplying the corrections at $v$ gives
 \begin{equation}\label{decode_row}
  \mu_y=\sum_{v\in B_k(y)} S_{D_v^{(y)}}\mu_v,\qquad
  d(y)=\sum_{v\in B_k(y)}d(v).
 \end{equation}
-Indeed the first identity follows against every continuous test
-from \cref{first_visit_series}. The second is its mass identity.
+The first identity follows by testing against continuous functions
+in \cref{first_visit_series}. Taking total masses gives the second.
 
-Normalize by $d(y)$. The site in row $k$ determines the path
-from that row to $y$. The resulting probabilities of all finite
-paths are consistent, since they are limits for a uniform start
-in $P(y)\cap[1,X]$ as $X\to\infty$. Thus they give a unique probability
-law on inverse paths. Equivalently, draw the site in the first
-allowed row with probabilities $d(v)/d(y)$ and continue from $v$
-to each $u\in U_3$ with $Tu=v$ with probability $d(u)/d(v)$.
-The row identity at the nonperiodic site $v$ proves that these
-transition probabilities sum to one. The path cannot repeat a
-site, since every finite piece is part of a first visit.
+Normalize by $d(y)$. The site in row $k$ determines the path from
+that row to $y$. The resulting probabilities of finite paths are
+consistent because they are limits of the probabilities for a
+uniform start in $P(y)\cap[1,X]$ as $X\to\infty$. They therefore
+define a unique probability law on inverse paths.
 
-On this space
+Equivalently, choose the site in the first allowed row with
+probabilities $d(v)/d(y)$. From $v$, choose a predecessor
+$u\in U_3$ satisfying $Tu=v$ with probability $d(u)/d(v)$. The row
+identity at the nonperiodic site $v$ shows that these transition
+probabilities sum to one. The path cannot repeat a site, since
+every finite segment is part of a first visit.
+
+On this path space the correction is
 \[
  D=\lim_{k\to\infty}D_{x_k}^{(y)}
     =\prod_{\substack{i\ge1\\x_i\ {\rm odd}}}
       \left(1+\frac1{3x_i}\right)^{-1}.
 \]
-In fact convergence is uniform. For $M\ge y$, after depth
-$\max\{t_y(v):v\le M,\ v\in P(y)\}$ all sites are larger than
-$M$, even on any finite first-visit path. By
-\cref{lemma_reciprocal_bound_distinct_sites} the remaining sum
-of logarithms is $O(M^{-\beta})$. Approximating the product by
-a fixed number of terms now shows that $D$ has law $\lambda_y$.
-The same approximation with a fixed path prefix prescribed gives
-the joint law. In particular
+The convergence is uniform. For $M\ge y$, beyond depth
+\[
+ \max\{t_y(v):v\le M,\ v\in P(y)\}
+\]
+all sites exceed $M$, even on finite first-visit paths. By
+\cref{lemma_reciprocal_bound_distinct_sites} the remaining sum of
+logarithms is $O(M^{-\beta})$. Approximating the product by a fixed
+number of terms shows that $D$ has law $\lambda_y$. Prescribing a
+finite path prefix in the same approximation gives the joint law.
+In particular,
 \[
        \Pr\{x_k=v,\ D\in E\}
                =\frac{(S_{D_v^{(y)}}\mu_v)(E)}{d(y)}
@@ -1079,94 +1172,101 @@ the joint law. In particular
 \]
 for every Borel set $E$.
 
-The product converges uniformly, so it is continuous in the
-inverse path, with agreement to increasing depths as the notion
-of convergence. At every $v\in B_k(y)$ the law on continuations
-has full support since all the branch probabilities are positive.
-Consequently the image in $D$ of the paths through $v$ is
-$D_v^{(y)} K'_v$. Here we use compactness of the path space,
-which also follows by choosing a subsequence successively on
-each finite row. Compare \cref{endpoint_complete}.
+Uniform convergence makes the product continuous in the inverse
+path. Here paths converge when they eventually agree with the
+limit at every fixed depth. At each $v\in B_k(y)$ the law of the
+continuations has full support since all branch probabilities are
+positive. Consequently the image under $D$ of the paths through
+$v$ is $D_v^{(y)} K'_v$. This uses compactness of the path space,
+which also follows by successively selecting subsequences that are
+constant on each finite row. Compare \cref{endpoint_complete}.
 
 By \cref{decode_separation} each summand of \eqref{decode_row}
 gives zero mass to the \emph{closed supports} of the others.
-For almost every $D$ there is therefore only one possible
-$x_k$, even among paths of probability zero. Intersect these
-events for the countably many indicated depths and use $T$
-for the remaining ones. This gives the entire inverse path.
+For almost every $D$ there is therefore only one possible $x_k$,
+even among paths of probability zero. Intersecting these events
+of full measure over the countably many allowed depths and applying
+$T$ at the remaining depths recovers the entire inverse path.
 
-Finally fix $P>0$. By \cref{decode_carrier}, almost surely
-among $2^{lP}D$, $l\in\Z$, only $D$ belongs to $K'_y$.
-These are all possible lifts from $[-\log_2 D]_P$. Thus the
-phase determines the path. The tests for membership in
-these closed sets are Borel. Use any fixed inverse path where
-the tests fail to give one consistent answer.
+Finally, fix $P>0$. By \cref{decode_carrier}, among the values
+$2^{lP}D$, $l\in\Z$, almost surely only $D$ belongs to $K'_y$.
+These are all the possible lifts of $[-\log_2 D]_P$, so the phase
+determines the path. The membership tests for these closed sets are
+Borel. Wherever the tests fail to give a unique consistent answer,
+assign a fixed inverse path.
 \end{proof}
 
-At every phase with a unique inverse path, any prescribed finite
-part of that path is determined in a neighborhood of the phase
-relative to the image. Indeed the paths disagreeing on that part
-form a compact set whose continuous image on the circle omits
-the phase. In fact the exceptional phases form a countable union
-of closed null sets. Take the intersections of the images of any
-two different prefixes at the same depth. They have measure zero
-for the phase law by uniqueness, and empty interior in its support
-since the law has full support there.
+At a phase with a unique inverse path, every prescribed finite part
+of that path is locally constant relative to the phase image. Indeed,
+paths that disagree on that part form a compact set whose continuous
+image on the circle omits the phase.
+
+The exceptional phases form a countable union of closed null sets.
+For each pair of distinct prefixes at the same depth, intersect
+their phase images. The union of these intersections is precisely
+the exceptional set. Each intersection has measure zero by almost
+sure uniqueness and has empty interior relative to the support of
+the phase law, since the law has full support there.
 
 \begin{corollary}[Reading a noisy phase]\label{decode_nearest}
 Fix $y\in U_3$ and $P>0$. Given a phase on the circle of length
-$P$, choose $v\in B_n(y)$ minimizing the circle distance from
+$P$, choose $v\in B_n(y)$ minimizing the circle distance from the
+observed phase to
 \[
                    \phi(D_v^{(y)}),\qquad
                    \phi(u)=[-\log_2 u]_P ,
 \]
-to the given phase. Read the path from $y$ backwards to $v$.
+and read the path from $y$ backwards to $v$.
 \begin{enumerate}
 \item For almost every inverse path and any sequence of observations
 tending to its phase, every fixed prefix is eventually read
 correctly as $n\to\infty$, regardless of ties.
-\item Take a uniform start $x$ in $P(y)\cap[1,X]$. Let the distance
-of the observation to $\phi(D_x^{(y)})$ tend to zero in probability.
-Use any depth $n=n(X)\to\infty$. For every fixed $k$ the probability
-of reading the last $k$ steps correctly tends to one.
+\item Choose $x$ uniformly from $P(y)\cap[1,X]$. Suppose the
+distance from the observation to $\phi(D_x^{(y)})$ tends to zero
+in probability. For any depth $n=n(X)\to\infty$ and every fixed
+$k$, the probability of reading the last $k$ steps correctly tends
+to one.
 \end{enumerate}
 \end{corollary}
 
 \begin{proof}
-Every member of a sufficiently deep row extends by doublings
-to an inverse path with the same correction. Indeed a return to
-$y$ on the extension would make the site periodic. Conversely,
-truncating any inverse path at depth $n$ gives the same phase
-up to $o(1)$ uniformly, by the tail estimate in the proof above.
-Thus the finite phase sets approximate the full compact image
-uniformly. In (1) the selected phases converge to the true one,
-so local constancy of the prefix gives the result.
+Every member of a sufficiently deep row extends by doublings to
+an inverse path with the same correction. A return to $y$ on the
+extension would make the row member periodic. Conversely, truncating
+an inverse path at depth $n$ changes its phase by $o(1)$ uniformly
+over paths, by the preceding tail estimate. Thus the finite phase
+sets approximate the full compact image uniformly. In (1) the
+selected phases converge to the true phase, so local constancy
+gives eventual agreement on each fixed prefix.
 
-In (2) the true phases converge in law to the phase law on
-that image. Their distances to it tend to zero in probability,
-so the selected and true phases differ by $o(1)$ in probability.
-Fix $k$ large enough for \eqref{decode_row}. On the branch through
-$w\in B_k(y)$, let $W_w$ be the union of the compact phase images
-of all other branches. The limiting conditional phase law gives
-$W_w$ mass zero by uniqueness. For each $\epsilon>0$ an error on
-this branch requires either a phase discrepancy above $\epsilon$
-or a true phase in the closed $\epsilon$-neighborhood of $W_w$.
-Use weak convergence on the branch for the latter event and
-then let $\epsilon\downarrow0$. Sum over the finite row, recalling
-that the omitted starts have density zero. This also handles
-smaller $k$.
+In (2) the true phases converge in law to the phase law on the
+compact image. Their distances to the image tend to zero in
+probability, so the selected and true phases differ by $o(1)$ in
+probability. Fix $k$ large enough for \eqref{decode_row}. For the
+branch through $w\in B_k(y)$, let $W_w$ be the union of the compact
+phase images of all other branches. By uniqueness the limiting
+conditional phase law gives $W_w$ mass zero.
+
+For each $\epsilon>0$ an error on this branch requires either a
+phase discrepancy greater than $\epsilon$ or a true phase in the
+closed $\epsilon$-neighborhood of $W_w$. Weak convergence on the
+branch bounds the upper limit of the conditional probability of
+the second event by the mass of that neighborhood. This mass tends
+to zero as $\epsilon\downarrow0$. Summing over the finite row gives
+the result, since the omitted starts have density zero. Agreement
+at this depth also gives agreement at every smaller $k$.
 \end{proof}
 
-For exact observations this gives a way to lift the phase without
-the computed interval in \cref{conditional_line_law}. Take the
-representative of the observed phase closest to $-\log_2 D_v^{(y)}$,
-breaking ties by a fixed rule. By (1) and uniform convergence
-of the product, this logarithm tends to $-\log_2 D$ almost surely.
-The representatives are spaced $P$ apart, so the answer is
-eventually exact. Thus from a normalized clock profile we recover
-the phase law by \eqref{conditional_recovery} and then $\lambda_y$
-by this lift and exponentiation. The argument gives no certified
-stopping depth.
+For exact observations we can lift the phase without the computed
+interval in \cref{conditional_line_law}. Choose the representative
+of the observed phase closest to $-\log_2 D_v^{(y)}$, breaking ties
+by a fixed rule. By (1) and uniform convergence of the product, the
+negative logarithm of the finite correction tends to $-\log_2 D$
+almost surely. The representatives are spaced $P$ apart, so the
+chosen lift is eventually exact. From a normalized clock profile we
+therefore recover the phase law by \eqref{conditional_recovery} and
+then $\lambda_y$ by lifting and exponentiating. The argument gives
+no certified stopping depth.
 
 \begin{corollary}[The common part at two targets]\label{decode_overlap}
 Take $y_1,y_2\in U_3$ and $\alpha>0$. The greatest measure
@@ -1184,19 +1284,739 @@ defects, retaining only $u$ prime to three. As in \eqref{decode_row},
           \mu_{y_i}=\sum_{u\in\mathcal U\cap P(y_i)}
                                   S_{D_i(u)}\mu_u .
 \]
-The $P(u)$ are disjoint. By \cref{decode_separation} any two
-summands $S_r\mu_u$ with distinct pairs $(u,r)$ in the two
-scaled sums give zero mass to one another's closed supports.
-Each support of a full sum is a finite union of the individual
-supports. Thus restricting either sum to the support of the
-other leaves precisely the common part,
-the sum of $S_{D_2(u)}\mu_u$ over $u$ reaching both targets
-with $D_2(u)=\alpha D_1(u)$. This is the weak limit obtained by
-retaining just the indicated starts in the empirical law at $y_2$.
+The sets $P(u)$ are disjoint. By \cref{decode_separation} any two
+summands $S_r\mu_u$ with distinct pairs $(u,r)$ in the two scaled
+sums give zero mass to one another's closed supports. The support of
+each sum is the finite union of the individual supports. Restricting
+either sum to the support of the other therefore leaves precisely
+the common part. It is the sum of $S_{D_2(u)}\mu_u$ over $u$ reaching
+both targets with $D_2(u)=\alpha D_1(u)$. This sum is the weak limit
+obtained by retaining just the indicated starts in the empirical law
+at $y_2$.
 \end{proof}
 
 If $y_1$ is visited first, the only possible ratio is
-$D_{y_1}^{(y_2)}$. A path in the right direction need not give
-positive mass. The step $1\to2$ has correction $3/4$, but every
-start above $2$ visiting both sites reaches $2$ first. Thus
-$\mu_1=\mu_2$ and $S_{3/4}\mu_1$ is singular to $\mu_2$.
+$D_{y_1}^{(y_2)}$. The existence of a path visiting the targets
+in this order need not give positive mass. The step $1\to2$ has
+correction $3/4$, but every start above $2$ visiting both sites
+reaches $2$ first. Thus $\mu_1=\mu_2$ and $S_{3/4}\mu_1$ is mutually
+singular with $\mu_2$.
+
+\subsection{Zeros of the Collatz polynomial}\label{decode_polynomials}
+
+Let $x>1$ be a start that first visits one at time $t_1(x)$.
+Its \emph{Collatz polynomial}, defined by
+Hohertz and Kalantari \cite{hohertz2020}, is
+\[
+          P_x(z)=\sum_{j=0}^n (T^jx)z^j,\qquad n=t_1(x).
+\]
+For example, $P_5(z)=5+8z+4z^2+2z^3+z^4$. In increasing
+order of degree the coefficients give the forward orbit.
+In reverse order they give the path $1,2,4,8,5$ from one.
+
+Hohertz \cite[Theorem~III and \S5]{hohertz2022} characterizes
+equality in the bound $|z|\le2$ and asks how the zeros are
+distributed. For a typical visitor, almost all the zeros lie
+near one circle. To study those that stay away from it, we
+normalize the polynomial at its two ends.
+
+Choose $x$ uniformly among the visitors to one in $[2,X]$. Set
+\[
+ R=\frac2{\sqrt3}=2^\gamma,\qquad
+ A_x(z)=\frac{P_x(z)}x,\qquad
+ B_x(w)=(w/2)^nP_x(2/w).
+\]
+Define $B_x(0)=1$ by continuity. Let $S_j$ count the ones among the first
+$j$ independent fair bits, with $S_0=0$. Independently take an
+inverse path $V_0,V_1,\ldots$ at one as in
+\cref{theorem_inverse_reading}. Put
+\[
+ A(z)=\sum_{j\ge0}3^{S_j}(z/2)^j,\qquad
+ B(w)=\sum_{j\ge0}V_j(w/2)^j .
+\]
+We count zeros with multiplicity. A point mass at $z$ is denoted
+by $\boldsymbol\delta_z$.
+
+\begin{theorem}[Zeros at a typical start]\label{decode_zero_laws}
+Almost surely the radii of convergence of $A,B$ are $R,\sqrt3$
+respectively. As $X\to\infty$, $(A_x,B_x)$ converges in law to
+$(A,B)$ for locally uniform convergence on the two open disks.
+
+The probability measure placing mass $1/n$ at each zero of $P_x$
+converges weakly in probability to uniform measure on $|z|=R$.
+Off this circle, without division by $n$, the counting measures
+converge jointly in law to
+\[
+ \sum_{\substack{A(z)=0\\|z|<R}}\boldsymbol\delta_z
+ \quad\text{on } |z|<R,\qquad
+ \sum_{\substack{B(w)=0\\|w|<\sqrt3}}\boldsymbol\delta_{2/w}
+ \quad\text{on } |z|>R .
+\]
+We test each measure against continuous functions of compact
+support in its region. The limiting measures are independent.
+Almost surely the first has no points in $|z|\le2/3$ and the
+second has none in $|z|\ge2$.
+
+The convergence of $(A_x,B_x)$ to $(A,B)$ holds jointly with
+that of $D_x^{(1)}$ to the correction $D$ of the inverse path.
+For each fixed $P>0$, the phase $[-\log_2 D]_P$ almost surely
+determines the limiting measure on $|z|>R$ and is independent
+of the one on $|z|<R$.
+
+The same conclusions hold if we restrict $x$ to any fixed
+residue class modulo $2^a q$, $q$ odd, with one change to $A$.
+Fix the first $a$ bits in its definition to be the parities prescribed
+by the class, leaving all later bits independent and fair.
+\end{theorem}
+
+\begin{theorem}[Zeros in prescribed disks]\label{decode_zero_disks}
+Fix an integer $k\ge1$. Let $D_1,\ldots,D_m$ be open disks
+that each meet the closed annulus
+\[
+                     2/3\le |z|\le 2 .
+\]
+In every fixed residue class, the visitors $x>1$ for which
+$P_x$ has at least $k$ zeros in each disk form a set of
+positive lower natural density. In each class the accumulation
+set of all the zeros is exactly this annulus.
+\end{theorem}
+
+Every open sector with vertex at one contains zeros arbitrarily
+close to one. So does each side of any parabola through one.
+This answers the local question in
+\cite[\S5, question~4]{hohertz2022}. The positive real axis itself
+contains no zero.
+
+Let $m_x,M_x$ denote the least and greatest moduli of the zeros.
+They converge jointly in law to independent variables $m,M$.
+For $m$, take the minimum of $R$ and the moduli of the limiting
+zeros inside the circle. For $M$, take the maximum of $R$ and
+the moduli of the limiting zeros outside it. By
+\cref{decode_zero_laws,decode_zero_disks},
+\[
+   2/3<m\le R\le M<2\quad\text{almost surely},\qquad
+   \operatorname{ess\,inf}m=2/3,\quad
+   \operatorname{ess\,sup}M=2 .
+\]
+For each fixed $\eta>0$ the
+proportion of visitors with
+$M_x>2-\eta$ stays bounded away from zero as $X\to\infty$.
+For any $\eta=\eta(X)\downarrow0$ it tends to zero.
+
+\subsection{Parity frequencies at the two ends}
+
+We first bound the probability of a large deviation in any long
+suffix. We need a bound uniform in the target for paths satisfying
+the strict inequalities in \eqref{strict_bands_rows}. In reverse
+order the sites $v_0=y,\ldots,v_t=x$ on such a path satisfy
+$v_i>2^{i/16}y$ for $1\le i\le t$. Write $k_i$ for the number of
+odd sites among $v_1,\ldots,v_i$.
+
+\begin{lemma}[Long suffixes of strict arrivals]\label{decode_zero_suffix}
+Fix $0<\epsilon<1/4$. Among the strict arrivals $x\le X$ at $y$,
+the number for which some $L\le l\le t$ satisfies
+\[
+    |k_l-l/2|>\epsilon l
+    \quad\text{or}\quad
+    v_1,\ldots,v_l\text{ contain no two consecutive odd sites}
+\]
+is $O_\epsilon((X/y)\exp(-c_\epsilon L))$ for some
+$c_\epsilon>0$, uniformly in positive integers $L,y$ and real
+$X\ge1$.
+\end{lemma}
+
+\begin{proof}
+Put $L'=\lfloor\epsilon L\rfloor$. For bounded $L$ the claim
+follows from \cref{strict_size_law}, so we may take $L'$ large.
+For $L'\le r\le t$ inspect the first $b=\lfloor r/64\rfloor$
+departure parities from $v_r$ in forward order. Call the block
+bad if its odd count differs from $b/2$ by more than
+$\epsilon b/2$ or if it lacks $11$. We count the starts with
+a bad block at some $r\ge L'$.
+
+Take the last minimizer $q$ of $2^{-i/16}v_i$ over $r\le i\le t$
+and set $u=v_q$, $h=q-r$. Then $x$ arrives strictly at $u$, by
+the choice at a tie. Also $u$ arrives strictly at $y$ by hypothesis.
+By \cref{strict_size_law}, the number of choices of $x$ for a
+given $u$ is $O(X/u)$.
+
+Suppose first that $h\le r/64$. The block starts at position $h$
+among the first $h+b\le q/16$ departure parities of $u$.
+Under fair bits the fraction of words failing the count test is
+$O_\epsilon(\exp(-c_\epsilon q))$ by \cref{lem_binomial_estimates}.
+The fraction lacking $11$ is at most $(3/4)^{\lfloor b/2\rfloor}$
+by disjoint pairs.
+
+If $h>r/64$ then $h>q/65$. Put $b'=\lfloor q/128\rfloor$.
+Minimality gives $T^{b'}u\ge2^{-b'/16}u$. The sites on this
+segment are distinct, so \eqref{first_arrivals_uniform_size}
+applied to its endpoint gives
+\[
+               3^{J_{b'}(u)}\ge D_*2^{15b'/16}.
+\]
+Thus $J_{b'}(u)>0.55b'$ for large $q$. Again only an exponentially
+small fraction of fair words qualify.
+
+To count the possible $u$, fix $q,r$ and $j=k_q$. Set $W=2^q/3^j$.
+The strict bound on the offset following \eqref{strict_bands_rows}
+and \eqref{first_arrivals_uniform_size} give
+\[
+ W\ge2^{q/16},\qquad (y-8)W\le u\le yW,\qquad u\ge D_*yW.
+\]
+Cover the interval of length $8W$ by complete periods of
+the tested bits. Each period has length at most $2^{q/16}\le W$,
+so their total length is $O(W)$. By \cref{lemma_parity_bijection},
+at most $O_\epsilon(W\exp(-c_\epsilon q))$ integers in these
+periods satisfy the exceptional condition in the relevant case.
+Sum $1/u$ over those with $u\ge D_*yW$. This gives
+$O_\epsilon(\exp(-c_\epsilon q)/y)$. Multiply by $O(X)$
+and sum over $r,j\le q$ and $q\ge L'$. Decreasing $c_\epsilon$
+absorbs the polynomial factor.
+
+For each $L\le l\le t$ start at $r=l$ and repeatedly subtract
+$\lfloor r/64\rfloor$ until $r<L'$.
+The tested blocks cover all but at most $\epsilon l$ sites.
+If none is bad, the total count error is at most
+$\epsilon l/2+\epsilon l/2$, and the first block contains $11$.
+\end{proof}
+
+\subsection{The two limiting series}
+
+\begin{proof}[Proof of \cref{decode_zero_laws}]
+\emph{The coefficients at the two ends.}
+Prescribing a reversed first-visit path of length $l\ge3$ from
+one amounts to requiring a visit to its last site $u$.
+Indeed $u$ lies off the cycle and reaches
+one for the first time in $l$ steps. Paths shorter than $l$
+account for finitely many starts. Thus the limiting probabilities
+are $d(u)/d(1)$, by \cref{first_visit_series}. They give the law
+of the inverse path in \cref{theorem_inverse_reading}.
+
+If $d(u)>0$, each fixed residue class modulo $2^h p$, with
+$p$ odd, accounts for a limiting fraction $1/(2^h p)$ of
+the visitors to $u$. The class fixes the first $h$ parities by
+\cref{lemma_parity_bijection}. If their sum is $j$, then $T^h$
+sends the class to a progression of odd step $3^j p$. Only
+finitely many starts visit $u$ before step $h$. The indicator
+of $P(u)$ has at most one defect, at $u$, so
+\cref{odd_residue_classes} gives the limiting proportion $d(u)$
+in this progression. The same conclusion holds for $u=1$.
+
+Consequently, even after prescribing a residue modulo $2^a q$,
+the last steps retain their original law. Refining that class
+modulo $2^h q$ for $h\ge a$ gives the $2^{h-a}$ extensions of
+the initial parity word, all equally frequent and independent
+of the last steps in the limit. For unrestricted starts take
+$a=0$ and $q=1$.
+For each fixed $j$ the affine formula gives
+\[
+           \frac{T^jx}x=3^{J_j(x)}2^{-j}+O_j(1/x).
+\]
+This proves joint convergence of the finite lists of coefficients.
+The uniform product estimate in \cref{decode_path} lets us
+include the correction in this convergence. The assertion on its
+phase follows from \cref{theorem_inverse_reading} and independence.
+
+\emph{The last steps.}
+Write $k_l$ for the odd count in the last $l$ steps of the path
+to one. We claim that for every $\epsilon>0$,
+\begin{equation}\label{decode_zero_long}
+ \lim_{L\to\infty}\limsup_{X\to\infty}
+ \Pr\left\{\max_{L\le l\le n}|k_l/l-1/2|>\epsilon\right\}=0,
+\end{equation}
+with an empty maximum taken as zero. The same holds for the
+event that some such suffix lacks $11$.
+In the partition of \cref{first_visit_minima} discard the cycle
+and the sets $\mathcal A_y$ with $y>Y$. By \cref{strict_size_law},
+the upper limiting probability discarded is
+$O(\sum_{y\in L_1,\,y>Y}1/y)$, which tends to zero. For each of
+the remaining sites the final $t_1(y)$ steps are fixed. Removing
+them from a suffix of length at least $L$ changes the odd fraction
+by $O_Y(1/L)$. A suffix lacking $11$ still lacks it after removal.
+Apply \cref{decode_zero_suffix} with threshold $L/2$ and, for
+small $\epsilon$, tolerance $\epsilon/2$. First send $L$ and
+then $Y$ to infinity.
+
+Both estimates extend to the inverse path by first testing
+lengths $L\le l\le K$ and then letting $K\to\infty$. Almost
+surely $k_l/l\to1/2$ and the path contains two consecutive
+odd sites. By \eqref{first_arrivals_uniform_size}
+\[
+       D_*3^{-k_l}\le 2^{-l}V_l\le3^{-k_l}.
+\]
+The same inequalities hold with $T^{n-l}x$ in place of $V_l$ for
+the finite path. They give the radius $\sqrt3$ for $B$. They
+also give uniformly small tails in probability for $B_x$ on
+each smaller disk. Indeed at radius $r<\sqrt3$ the terms from
+$L$ on are bounded by $(r3^{-1/2+\epsilon})^l$ outside the event
+in \eqref{decode_zero_long}. Choose $\epsilon$ so that this base
+is less than one.
+
+\emph{The first steps.}
+For the forward path \eqref{decode_zero_long} holds with $J_l(x)$
+in place of $k_l$. Put $b=\lfloor(\log_2 X)/2\rfloor$.
+For $l\le b$ sum the exponential binomial tails over complete
+binary periods, allowing $O(2^b)$ extra starts. The visitors
+have positive density even after restriction to a fixed
+residue class. For $l>b$ use
+\[
+                   J_l(x)=k_n-k_{n-l}.
+\]
+Indeed $n\to\infty$ in probability, and the size formula at $l=n$
+and \eqref{decode_zero_long} give $(\ln x)/n\to\ln R$ in probability.
+Thus $n/b$ stays bounded with probability tending to one.
+The maximum of $|k_i-i/2|$ over $0\le i\le n$ is $o_{\Pr}(n)$
+by \eqref{decode_zero_long}, as required.
+Since the sites are distinct, the same size formula through the
+first $l$ steps yields
+\[
+          \frac{T^lx}x\le D_*^{-1}3^{J_l(x)}2^{-l}.
+\]
+The forward tails are therefore small on each disk of radius
+less than $R$. The strong law of large numbers gives the radius
+of $A$. Truncation now proves the asserted joint convergence.
+
+\emph{Zeros in the two open regions.}
+Locally uniform convergence to a nonzero analytic function
+implies convergence of its zero counts against continuous
+functions of compact support. This follows by drawing small
+disjoint circles around the finitely many relevant zeros and
+using the argument principle. Since $A(0)=B(0)=1$, this proves
+both assertions on counting measures, with $z=2/w$ for the
+outer one.
+
+The coefficients $a_j$ of either $F(w)=A(2w/3)$ or $F(w)=B(w)$
+decrease weakly from one to zero. Almost surely they drop
+strictly at two consecutive indices, by a pair of even steps
+for $A$ and a pair of odd steps for $B$. Now
+\[
+         (1-w)F(w)=1-\sum_{j\ge1}(a_{j-1}-a_j)w^j.
+\]
+The drops sum to one. For $|w|\le1$ cancellation requires $w^j=1$
+at every drop, hence $w=1$, where $F$ is positive. For $B_x$
+the same identity with a final drop to zero excludes $|w|<1$.
+In particular every zero of $P_x$ has modulus at most two.
+
+\emph{The normalized measure.}
+For each $\eta>0$ the number of zeros outside the band
+$\bigl||z|-R\bigr|<\eta$ is bounded in probability by the
+convergence of the counting measures and the bound just proved.
+For fixed $h\ge1$, the sum of the $h$th powers of all the zeros
+is $O_h(1)$ by Newton's identities, since $P_x$ is monic and
+$T^{n-j}x\le2^j$ for $j\le n$. After division by $n$ the limit
+is zero. Letting $\eta$ decrease to zero gives the same conclusion
+for every nonconstant angular Fourier coefficient. Trigonometric
+approximation gives the asserted uniform law.
+\end{proof}
+
+For the extreme moduli, first adjoin $R$ to the finite list of
+moduli. This changes either extreme by $o_{\Pr}(1)$ by the
+uniform law. The augmented extremes depend, up to $\eta$, only
+on the zeros outside the band of width $2\eta$. Use a sequence
+$\eta\downarrow0$ on whose boundary circles the limiting measures
+almost surely have no points. Such radii exist by countability
+of the zeros and Fubini's theorem. Convergence of the counting
+measures then proves the joint limit stated above.
+
+We can also evaluate the coefficient criterion of Hughes and
+Nikeghbali \cite[Theorems~1 and~5]{hughes2007}. Put
+\[
+    L(Q)=\ln\sum_{j=0}^n|a_j|-\tfrac12\ln|a_0a_n|,
+    \qquad Q(z)=\sum_{j=0}^n a_jz^j,\quad a_0a_n\ne0.
+\]
+For each fixed $v>0$ we have
+\begin{equation}\label{decode_zero_scale}
+       \frac{L(P_x(v\,\cdot))}{n}
+       \longrightarrow \frac12\bigl|\ln(v/R)\bigr|
+       \quad\text{in probability and in mean}.
+\end{equation}
+Indeed, uniformly for $0\le j\le n$ the suffix estimates give
+\[
+          \ln(T^jx)=(n-j)\ln R+o_{\Pr}(n).
+\]
+The log of the coefficient sum thus differs from
+$n\max(\ln R,\ln v)$ by $o_{\Pr}(n)$. The bound $T^jx\le2^{n-j}$
+gives a uniform bound on the quotient for fixed $v$, so the
+means converge too. Thus the sublinear condition in
+\cite[\S5, question~5]{hohertz2022} fails at scale one under
+our sampling by starting value. It holds precisely at scale $R$.
+
+\subsection{Sampling by degree}\label{decode_zero_degree}
+
+When we sample by starting value, the degree is random.
+Now fix $n$ and choose $x$ uniformly among the starts with
+$t_1(x)=n$. This set is finite and nonempty, since every
+such $x$ satisfies $x\le2^n$ and $t_1(2^n)=n$.
+
+\begin{theorem}[The circle at fixed degree]\label{decode_zero_fixed}
+For a uniform start of degree $n$, the normalized zero measure
+converges weakly in probability to uniform measure on the circle
+of radius
+\[
+                         R_0=\frac2{\sqrt[4]3}.
+\]
+For each weak neighborhood of this measure, the probability of
+falling outside the neighborhood is exponentially small in $n$.
+Formula \eqref{decode_zero_scale} holds with $R_0$ in place of $R$.
+\end{theorem}
+
+\begin{proof}
+There are $(4/3)^{n+o(n)}$ such starts by
+\cref{corollary_f1_rootwise_growth}. For a nonempty subset take
+the uniform law on its words and write $p_i$ for the probability
+of an odd departure at time $i$. The word and target determine
+the start. Thus \cref{ph_target_entropy} gives
+\[
+  \log_2\#\{\text{starts in the subset}\}
+      \le\sum_{i<n}g(p_i)+o(n),
+  \qquad
+  g(p)=
+  \begin{cases}
+   H_2(p)-\theta p,&0\le p\le1/3,\\
+   (1-p)\log_2(3/2),&1/3\le p\le1 .
+  \end{cases}
+\]
+The concave function $g$ has its unique maximum $\log_2(4/3)$
+at $1/4$. Fix $\epsilon>0$. On the subset where $J_j(x)\ge
+j/4+\epsilon n$, we have $j\ge\epsilon n$ and the mean of
+$p_i$ over $i<j$ is at least $1/4+\epsilon$. By concavity the
+sum loses at least $c_\epsilon n$ from its maximum. The same
+argument applies below $j/4-\epsilon n$. Summing over $j$
+shows that
+\[
+           \max_{0\le j\le n}|J_j(x)-j/4|\le\epsilon n
+\]
+except on an exponentially small fraction of the level.
+
+By \eqref{first_arrivals_uniform_size} on each suffix, this gives
+\[
+      \ln(T^jx)=(n-j)\ln R_0+O(\epsilon n+1)
+                         \qquad(0\le j\le n).
+\]
+The calculation for \eqref{decode_zero_scale} gives the
+assertion about $L$. Write $\zeta_1,\ldots,\zeta_n$ for the
+zeros. Since $P_x$ is monic with positive coefficients,
+\[
+  \frac1{2\pi}\int_0^{2\pi}\ln|P_x(ve^{\mathrm i t})|\,dt
+    =\sum_{i=1}^n\ln\max\{v,|\zeta_i|\}\le\ln P_x(v).
+\]
+Using $\prod_i|\zeta_i|=x$ gives
+\begin{equation}\label{decode_zero_radial}
+           \sum_{i=1}^n\bigl|\ln(|\zeta_i|/v)\bigr|
+                        \le 2 L(P_x(v\,\cdot)).
+\end{equation}
+Take $v=R_0$ and use Newton's identities as in
+\cref{decode_zero_laws}. Every sequence on which the maximum
+count error is $o(n)$ gives the asserted weak convergence.
+Thus each fixed neighborhood contains all the measures with
+sufficiently small fixed $\epsilon$ and large $n$. Otherwise a
+diagonal sequence with $\epsilon\to0$ would contradict convergence.
+This proves the exponential estimate.
+\end{proof}
+
+\subsection{Placing zeros away from the limiting circle}
+
+\begin{proof}[Proof of \cref{decode_zero_disks}]
+We first place zeros of either limiting series. Write
+$F(u)=\sum_{j\ge0}c_ju^j$ and use the following parameters.
+\[
+ \begin{array}{c|cc}
+        F & \beta & r_0\\ \hline
+        A &3/2 &R\\
+        B &1   &\sqrt3
+ \end{array}
+\]
+Here $\beta$ is the largest possible ratio of consecutive
+coefficients and $c_j^{1/j}\to1/r_0$ almost surely.
+Fix finitely many open disks in $1/\beta<|u|<r_0$. We show
+that with positive probability $F$ has at least $k$ zeros in
+each disk. We use two properties of its coefficients.
+
+First, any sufficiently long prefix of positive probability can
+be extended by any prescribed number of successive ratios $\beta$,
+still with positive probability. For $A$ begin after all prescribed
+parities and choose odd steps. For $B$
+double the last site repeatedly. These sites remain prime to
+three, and their visitor densities are positive. Here and below
+we can take the prefix for $B$ to extend at least through
+$1,2,4,8$.
+
+Second, for each $1/\beta<q<r_0$ there is a constant $K=K(q)$
+such that after any such prefix through $c_n$ the event
+\begin{equation}\label{decode_zero_tail}
+                    c_{n+i}/c_n\le K q^{-i}\quad(i\ge0)
+\end{equation}
+has positive conditional probability. For $A$ this follows
+from independence and the strong law. For $B$ write $y=V_n$.
+The inverse law is the same in every class, so we may count
+unrestricted starts.
+By \cref{strict_size_law,strict_bands_measure} the strict arrivals
+at $y$ have density at least $c/y$ with an absolute $c>0$.
+Take $0<\epsilon<1/4$ with $q<3^{1/2-\epsilon}$. By
+\cref{decode_zero_suffix}, for a fixed sufficiently large $L$
+independent of $y$, strict arrivals of lower density at least
+$c/(2y)$ have at least $(1/2-\epsilon)i$ odd steps in every
+suffix of length $i\ge L$ through $y$. Each such start visits
+one by the given path from $y$, since $y$ is off the cycle.
+For this prefix and each available $i\ge L$ we have
+\[
+       \frac{2^{-i}V_{n+i}}{y}\le 3^{-(1/2-\epsilon)i}.
+\]
+For $i<L$ the left side is at most one. With $K=q^L$ this
+proves \eqref{decode_zero_tail} through any fixed depth, with
+joint probability at least $c/(2yd(1))$ for the prefix and
+these inequalities. Indeed, starts too short to test a fixed
+depth are finite in number. Now take the decreasing intersection
+over all depths.
+
+Choose one point in each disk so that their moduli are
+distinct, and order the points by increasing modulus. Draw
+the circle centered at the origin through each point. Shrink
+each disk about its chosen point until its closure lies inside
+every subsequent circle. The disk still contains an arc of
+its own circle. Suppose that with positive probability $F$
+has at least $k$ zeros in each preceding disk.
+Fix a realization $F$ with those zeros, the stated coefficient
+limit and prefixes of positive probability. This is possible
+since there are only finitely many choices at each depth.
+
+Preserve the coefficients through a large index $m$ and repeat
+the ratio $\beta$ until the first $n>m$ with $c_ns^n\ge1$, where
+$s$ is the next radius. We use $c_j$ for the new coefficients
+beyond $m$. As $c_ms^m\to0$ and $\beta s>1$, we have
+\[
+                  1\le c_ns^n<\beta s,\qquad n-m\to\infty.
+\]
+Fix $s<q<r_0$ and take any continuation satisfying
+\eqref{decode_zero_tail}. The new series has the form
+\[
+ \begin{split}
+ F_m(u)&=F_{\le m}(u)+c_nu^n H_m(u),\\
+ H_m(u)&=\sum_{i=0}^{n-m-1}(\beta u)^{-i}
+                  +\sum_{i\ge1}\frac{c_{n+i}}{c_n}u^i ,
+ \end{split}
+\]
+where $F_{\le m}$ is the original truncation. On
+$1/\beta<|u|<q$ the geometric bounds give locally uniform
+bounds for $H_m$. In particular $F_m\to F$ on compact subsets
+with $|u|<s$ in this annulus. The earlier disks therefore retain
+at least $k$ zeros each.
+
+For all sufficiently large $m$, every such continuation
+gives at least $k$ zeros in the next disk. Otherwise choose
+a sequence of counterexamples and pass to a subsequence
+with $c_ns^n\to b\ge1$ and $H_m\to H$ locally
+uniformly in the annulus. The Laurent coefficient of degree zero
+of $H$ is one. Thus neither $H$ nor $F$ vanishes identically.
+Choose $k$ distinct points on the new arc avoiding the zeros
+of both functions. Near any one of these points $u_0$ we seek
+a solution of
+\[
+            (u/s)^n=-\frac{F_{\le m}(u)}{c_ns^n H_m(u)}.
+\]
+On a sufficiently small closed disk about $u_0$ the right side
+converges uniformly to a nonvanishing function. For all large
+$m$ we can therefore choose analytic logarithms $g_m$ of the
+right sides with a common bound on this disk. Choose integers
+$h_m$ such that $s\exp(2\pi\mathrm i h_m/n)\to u_0$. Then
+\[
+   \phi_m(u)=s\exp\bigl((g_m(u)+2\pi\mathrm i h_m)/n\bigr)
+                 \longrightarrow u_0
+\]
+uniformly on the disk. On its boundary
+$|\phi_m(u)-u_0|<|u-u_0|$ for all large $m$. By Rouch\'e's
+theorem $u-\phi_m(u)$ has a zero in the disk, and each such
+zero solves the displayed equation. Taking disjoint disks
+about the $k$ points gives the contradiction. Both extensions
+have positive conditional probability, completing the induction.
+
+Inside each original $D_j$ choose a smaller disk lying entirely
+in $2/3<|z|<R$ or in $R<|z|<2$. In the first case use $A$,
+in the second use $B$ after the substitution $w=2/z$. By
+independence both finite lists of conditions hold together
+with positive probability. Having at least $k$ zeros in each
+open disk is an open condition on the counting measures.
+\Cref{decode_zero_laws} and the positive density of visitors
+in each class give the asserted positive lower density. For
+any point of the closed annulus we may add a disk inside each
+punctured neighborhood of the point, one neighborhood at a time.
+This gives accumulation even among the starts satisfying the
+original list of requirements.
+
+Finally, if $P_x$ has a zero of modulus $r<2/3$ then
+\begin{equation}\label{decode_zero_finite}
+                      x<\frac{r}{(1-r)(1-3r/2)} .
+\end{equation}
+Indeed put $w=3z/2$ and $a_j=(2/3)^jT^jx$, with $a_{n+1}=0$.
+Only odd steps increase these coefficients and the increase at
+step $j$ is $(2/3)^j/3$. The drop identity at a zero gives
+\[
+ \begin{aligned}
+ x&\le\sum_{j=0}^n|a_j-a_{j+1}||w|^{j+1}\\
+  &=|w|x-(1-|w|)\sum_{j=1}^n a_j|w|^j
+         +2\sum_{j=0}^{n-1}(a_{j+1}-a_j)_+|w|^{j+1}\\
+  &< |w|x+\frac r{1-r}.
+ \end{aligned}
+\]
+Thus only finitely many starts can contribute on a compact subset
+of $|z|<2/3$. Together with the upper bound two, this proves
+the assertion about accumulation points.
+\end{proof}
+
+\subsection{Prescribing a radial distribution}
+
+Let $\sigma_r$ denote uniform probability on the circle of
+radius $r$. For a probability $\lambda$ on a compact interval
+of positive radii put
+\[
+ \sigma_\lambda=\int\sigma_r\,d\lambda(r),\qquad
+ p(r)=\frac{\ln(2/r)}{\ln3},\qquad f(p)=H_2(p)-\theta p.
+\]
+Recall that $p_*$ is the positive zero of $f$.
+
+\begin{theorem}[Mixtures of circles]\label{decode_zero_mixtures}
+For every probability $\lambda$ on $[2/3^{p_*},2]$ there are
+nonempty sets $E_n$ of starts of degree $n$ such that
+\[
+ \frac1n\log_2\#E_n\longrightarrow\int f(p(r))\,d\lambda(r)
+\]
+and the normalized zero measures converge weakly to
+$\sigma_\lambda$ uniformly over $x\in E_n$.
+Conversely, if $E_n$ are any nonempty sets of degree-$n$
+starts whose normalized zero measures converge weakly to
+$\sigma_\lambda$ uniformly over $x\in E_n$, then
+\[
+  \limsup_{n\to\infty}\frac1n\log_2\#E_n
+                       \le \int g(p(r))\,d\lambda(r),
+\]
+where $g$ is as in the proof of \cref{decode_zero_fixed}.
+In particular the exponent is optimal
+if $\lambda$ is supported on $[2/3^{1/3},2]$.
+\end{theorem}
+
+\begin{proof}
+\emph{Construction.} First take a finite mixture with distinct increasing radii
+$r_1,\ldots,r_m$ in the interior of the interval and positive
+masses $b_i$. Divide the $n$ steps into consecutive blocks of
+lengths $b_i n+O(1)$. Subdivide each block as evenly as possible
+into $\lfloor\sqrt n\rfloor$ pieces. In each piece of length $l$
+in block $i$ require exactly $\lfloor lp(r_i)\rfloor$ odd steps.
+
+Construct the path backwards one piece at a time. For a piece
+of length $l$ use the constant profile $\lfloor lp(r_i)\rfloor/l$
+in \cref{theorem_f_backward_tree}\textup{(3)}. These fractions
+stay in a compact subinterval of $(0,p_*)$. At each target
+prime to six, take the resulting set of starts prime to six.
+Its size lies between
+\[
+         2^{l(f(p(r_i))-\eta_n)}
+         \quad\text{and}\quad
+         2^{l(f(p(r_i))+\eta_n)}
+\]
+for some common $\eta_n\to0$, by uniformity and continuity.
+Every earlier site in a piece strictly exceeds its target.
+Beginning at one thus gives first visits, since the boundary
+sites increase as we read backwards. Distinct choices give
+distinct starts by uniqueness of the forward orbit. Multiplying
+the lower and upper bounds separately over the pieces gives
+the claimed size exponent.
+
+At piece boundaries the cumulative count error from rounding is
+$O(\sqrt n)$. Inside a piece the error increases by at most its
+length, also $O(\sqrt n)$. Define $r(u)$ on $[0,1]$ by taking
+the values $r_i$ on successive intervals of lengths $b_i$.
+By \eqref{first_arrivals_uniform_size}, uniformly for $0\le j\le n$,
+\[
+ \frac1n\ln(T^jx)=h(j/n)+o(1),\qquad
+ h(t)=\int_t^1\ln r(u)\,du .
+\]
+
+For $v>0$ the largest term in $P_x(v)$ now gives
+\begin{equation}\label{decode_zero_profile}
+ \frac1n\ln P_x(v)\longrightarrow
+ \max_{0\le t\le1}\{h(t)+t\ln v\}
+       =\int\ln\max(r,v)\,d\lambda(r).
+\end{equation}
+In fact the sum is at most $n+1$ times that term. The maximum
+takes the larger of $\ln v$ and $\ln r(u)$ at each $u$, since
+$r(u)$ is nondecreasing.
+
+\emph{From the positive axis to the plane.}
+Choose one of the constructed starts at each degree. Since all
+zeros have modulus at most two, the normalized zero measures
+have weakly convergent subsequences. Let $\nu$ be any such
+limit. We compare the potentials
+\[
+   U(z)=\int\ln|z-w|\,d\nu(w),\qquad
+   V(z)=\int\ln\max(r,|z|)\,d\lambda(r).
+\]
+To prove $U(z)\le V(z)$, average
+$\ln |P_x|/n$ on a circle of radius $\delta$
+about $z$. The resulting kernel $\ln\max(\delta,|z-w|)$ is
+continuous in $w$. The average is at most $\ln P_x(|z|+\delta)/n$.
+Pass to the limit and let $\delta$ decrease to zero. At each
+positive $z$ the reverse inequality follows by bounding the
+unaveraged value from above by the same circle average.
+
+Between successive prescribed circles $V$ is harmonic, as it is
+inside the first circle and outside the last. On each such
+region $U-V$ is subharmonic, nonpositive and zero at a positive
+real point. It is identically zero by the maximum principle.
+Thus $U=V$ almost everywhere for area measure. The identity
+$\Delta\ln|z-w|=2\pi\boldsymbol\delta_w$ in distributions gives
+$\nu=\sigma_\lambda$, since $V$ is the potential of that
+measure by the circle average formula. This applies to every
+choice of the starts at successive degrees. Approximate an arbitrary
+$\lambda$ by finite mixtures at interior radii. Both the mixture
+and its exponent converge by continuity. A diagonal choice over
+successive ranges of degrees proves existence in general.
+
+\emph{The upper bound.}
+Suppose the measures tend to $\sigma_\lambda$ as
+in the statement. Formula \eqref{decode_zero_profile}, with
+its rightmost expression, holds for every $v>0$. For the upper
+bound use the average on a small circle about $v$ as above.
+For the lower bound average on the circle of radius $v$ about
+zero and use positivity. Both arguments work for any sequence
+$x\in E_n$.
+
+Set $s=\ln v$ and let
+\[
+  M_n(s)=\max_{0\le i\le n}
+         \left\{\frac{\ln(T^ix)}n+\frac in s\right\}.
+\]
+Since $0\le n^{-1}\ln P_x(v)-M_n(s)\le n^{-1}\ln(n+1)$,
+$M_n$ has the limit in \eqref{decode_zero_profile}. At any
+$v$ with $\lambda(\{v\})=0$, the derivative of this limit
+with respect to $s$ is $t=\lambda((0,v))$. If $j$ attains
+the maximum at $s$, then for every $a>0$
+\[
+   \frac{M_n(s)-M_n(s-a)}a\le\frac jn
+   \le\frac{M_n(s+a)-M_n(s)}a.
+\]
+Letting $n\to\infty$ and then $a\downarrow0$ gives $j/n\to t$.
+Subtract $(j/n)s$ from $M_n(s)$ and apply
+\eqref{first_arrivals_uniform_size} to the suffix starting at
+$T^jx$. Replacing $j$ by $\lfloor nt\rfloor$ changes the odd
+count by at most $|j-\lfloor nt\rfloor|=o(n)$. We obtain
+\[
+       \frac{J_n(x)-J_{\lfloor nt\rfloor}(x)}n
+                         \longrightarrow\int_{r>v}p(r)\,d\lambda(r).
+\]
+Take finitely many such cuts, including one below and one above
+the support of $\lambda$. For each interval $I$ between consecutive
+cuts, the corresponding block has length $n\lambda(I)+O(1)$.
+Uniformly over $x\in E_n$, its odd count is
+\[
+                   n\int_I p(r)\,d\lambda(r)+o(n).
+\]
+Apply \cref{ph_target_entropy} to the uniform law on $E_n$.
+By concavity of $g$ within each block,
+\[
+    \limsup_{n\to\infty}\frac1n\log_2\#E_n
+    \le \sum_{I:\lambda(I)>0}
+       \lambda(I)\,g\left(\frac{\int_I p(r)\,d\lambda(r)}{\lambda(I)}\right).
+\]
+As the mesh tends to zero, continuity of $p$ and $g$ gives the
+claimed upper bound.
+\end{proof}

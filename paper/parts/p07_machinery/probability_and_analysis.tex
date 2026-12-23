@@ -1,23 +1,24 @@
 \section{Probability and analysis}\label{sec:probability_and_analysis}
 
-A sample of four independent fair bits gives each word probability
-$1/16$. Restricting the sample to words with two ones leaves total
-mass $\binom42/16=3/8$. Conditioning on this count gives each such
-word probability $1/6$. More generally every bias strictly between
-zero and one gives the same conditional word law at a fixed count.
-The ratio of the count probabilities at two biases can grow
-exponentially in the length. For example, the probability of
-the all-zero word at bias $1/4$ is $(3/2)^l$ times its probability
-at bias $1/2$ for length $l$.
+Four independent fair bits give each word probability $1/16$. The
+probability of exactly two ones is $\binom42/16=3/8$. Given this count,
+each such word has probability $1/6$. More generally, for any bias
+strictly between zero and one, the conditional law given the number
+of ones is uniform over all words with that count. The ratio of the
+probabilities of a given count under two biases can grow exponentially
+with the word length. For example, at bias $1/4$ the probability of
+the all-zero word is $(3/2)^l$ times its probability at bias $1/2$,
+where $l$ is the word length.
 
 \subsection{Binomial estimates}
 
-Here $J_l$ counts the ones in a random word of length $l$.
-Under $\Pr^{(\alpha)}$ the letters are independent, each with
-probability $\alpha$ of a one. Thus a given word of count $j$ has
-mass $\alpha^j(1-\alpha)^{l-j}$, with a factor of exponent zero
-taken as one. We count the empty word once and set $\binom lj=0$
-outside $0\le j\le l$ for integral $j$. Write
+Let $J_l$ count the ones in a random word of length $l$. Under
+$\Pr^{(\alpha)}$ the letters are independent, and each is one with
+probability $\alpha$. A word with $j$ ones thus has probability
+$\alpha^j(1-\alpha)^{l-j}$, where a factor with exponent zero is
+taken to be one. We count the empty word once and set $\binom lj=0$
+outside the range $0\le j\le l$ for integral $j$. The binary entropy
+function is
 \[
  H_2(p)=-p\log_2p-(1-p)\log_2(1-p),\qquad 0\log_2 0=0 .
 \]
@@ -42,8 +43,9 @@ integers $j$ with $|j-\alpha l|\le l^{3/5}$,
    =\frac{1+o(1)}{\sqrt{2\pi v}}
         \exp\left(-\frac{(j-\alpha l)^2}{2v}\right).
 \]
-For $|j-\alpha l|=O(\sqrt l)$ the relative error is $O(l^{-1/2})$.
-In the fair case the distribution function satisfies
+For $|j-\alpha l|=O(\sqrt l)$, the relative error is $O(l^{-1/2})$.
+In the fair case, the distribution function of the standardized count
+satisfies
 \[
  \sup_{z\in\R}
  \left|\Pr^{(1/2)}\left(\frac{2J_l-l}{\sqrt l}\le z\right)
@@ -60,9 +62,8 @@ and every $y>0$, Hoeffding's bound
 \[
  \Pr(|J_l-\E J_l|\ge y)\le 2\exp(-2y^2/l).
 \]
-Each one-sided probability is at most $\exp(-2y^2/l)$.
-For a sum of $l$ independent fair signs the two-sided bound is
-$2\exp(-y^2/(2l))$.
+Each tail has probability at most $\exp(-2y^2/l)$. For a sum of $l$
+independent fair signs, the two-sided bound is $2\exp(-y^2/(2l))$.
 \item[\textup{(iv)}] Put $p_l(j)=2^{-l}\binom lj$. For $l\ge0$
 and all integers $j$,
 \[
@@ -70,99 +71,120 @@ and all integers $j$,
         \exp\left(-\frac{(2j-l)^2}{8(l+1)}\right).
 \]
 For fixed integers $i,r$ and $|j-l/2|=O(\sqrt l)$,
-$p_{l-i}(j-r)/p_l(j)=1+O(l^{-1/2})$ as $l\to\infty$.
+\[
+ p_{l-i}(j-r)/p_l(j)=1+O(l^{-1/2})
+\]
+as $l\to\infty$.
 \end{enumerate}
 \end{lemma}
 
 \begin{proof}
-We estimate a count first by choosing the bias that makes it most
-likely. Stirling's formula then gives its mass at a general bias.
-For a bound at every count we apply a tail estimate to half the
-letters and a bound for the largest atom to the rest.
+To count words with a given number of ones, we choose the bias that
+maximizes the probability of that count. Stirling's formula then
+estimates the probability at a general bias. For a bound valid at
+every count, we apply a tail estimate to half the letters and bound
+the largest atom of the count in the other half.
 
 \emph{Counting words.}
-At bias $0<p<1$ the ratio of the mass at $i+1$ to that at $i$ is
-$(l-i)p/((i+1)(1-p))$. Thus at bias $p=j/l$ the mass at $j$
-is maximal. It equals $\binom lj2^{-lH_2(p)}$ and lies between
-$1/(l+1)$ and $1$, also for $p=0,1$. For $1/2<\beta<1$ set
-$z=\beta/(1-\beta)$. Weighting each summand in the tail by
-$z^{j-\beta l}\ge1$ and extending the sum bounds it by
-$(z^{-\beta}(1+z))^l=2^{lH_2(\beta)}$. The endpoints and $l=0$
-are immediate. For the lower estimate take $j=\lceil\beta l\rceil$.
-By concavity and symmetry,
-$|H_2(p)-H_2(q)|\le H_2(|p-q|)$ on $[0,1]$ since the change over
-a fixed length decreases as the interval moves right. Thus for $l\ge2$
-the loss in the exponent from rounding is at most
-$lH_2(1/l)=O(\log_2(l+2))$. Lagarias uses the strict tail at
-$\beta=1/\log_2 3$, citing Ash, in his stopping-time bound
-\cite[Theorem~D, (2.17)--(2.19)]{lagarias1985}.
+At bias $0<p<1$, the ratio of the probability of $i+1$ ones to that
+of $i$ ones is $(l-i)p/((i+1)(1-p))$. Thus at bias $p=j/l$ the count
+$j$ has maximal probability. This probability is $\binom lj2^{-lH_2(p)}$
+and lies between $1/(l+1)$ and $1$, including when $p=0,1$.
+
+For $1/2<\beta<1$, let $z=\beta/(1-\beta)$. Weighting each term of
+the tail by $z^{j-\beta l}\ge1$ and extending the sum to all counts
+gives the upper bound
+\[
+ (z^{-\beta}(1+z))^l=2^{lH_2(\beta)}.
+\]
+The endpoint cases and $l=0$ follow directly. For the lower bound,
+retain the term with $j=\lceil\beta l\rceil$. Concavity and symmetry
+give
+\[
+ |H_2(p)-H_2(q)|\le H_2(|p-q|)
+\]
+on $[0,1]$. Indeed, the signed increment over an interval of fixed
+length decreases as the interval moves to the right. Thus for
+$l\ge2$, rounding reduces the exponent by at most
+$lH_2(1/l)=O(\log_2(l+2))$.
+Citing Ash, Lagarias uses the strict tail at $\beta=1/\log_2 3$ in
+his stopping-time bound \cite[Theorem~D, (2.17)--(2.19)]{lagarias1985}.
 
 \emph{Stirling's formula and the central atom.}
 For $b_n=\ln(n!)-(n+\tfrac12)\ln n+n$,
 \[
  b_{n+1}-b_n=1-(n+\tfrac12)\ln(1+1/n)=O(n^{-2}).
 \]
-Summing the tail gives
-$n!=c\sqrt n(n/e)^n(1+O(1/n))$ for some $c>0$.
-For $a_m=4^{-m}\binom{2m}m$, integration by parts gives
+Summing the differences over the tail gives
+\[
+ n!=c\sqrt n(n/e)^n(1+O(1/n))
+\]
+for some $c>0$. For $a_m=4^{-m}\binom{2m}m$, integration by parts gives
 \[
  \int_0^{\pi/2}\sin^{2m}x\,dx=\frac\pi2a_m,\qquad
  \int_0^{\pi/2}\sin^{2m+1}x\,dx=\frac1{(2m+1)a_m}.
 \]
 The second integral lies between the first and $(2m+1)/(2m+2)$
-times the first, by comparison with the power $2m+2$.
-Consequently $2/(\pi(2m+1)a_m^2)\to1$, so
-$a_m\sim1/\sqrt{\pi m}$. The factorial estimate gives
-$a_m\sim\sqrt2/(c\sqrt m)$, whence $c=\sqrt{2\pi}$.
-Also $a_1=1/2$ and
-$a_{m+1}/a_m=(2m+1)/(2m+2)\ge\sqrt{m/(m+1)}$,
-so $a_m\ge1/(2\sqrt m)$ for $m\ge1$.
-The central mass for both $l=2m-1$ and $l=2m$ is $a_m$, proving
-the asserted lower bound.
+times the first, by comparison with the power $2m+2$. Consequently
+$2/(\pi(2m+1)a_m^2)\to1$, so $a_m\sim1/\sqrt{\pi m}$. The factorial
+estimate gives $a_m\sim\sqrt2/(c\sqrt m)$, hence $c=\sqrt{2\pi}$.
+
+For the lower bound, we have $a_1=1/2$ and
+\[
+ a_{m+1}/a_m=(2m+1)/(2m+2)\ge\sqrt{m/(m+1)}.
+\]
+Induction gives $a_m\ge1/(2\sqrt m)$ for $m\ge1$. The central mass
+for both $l=2m-1$ and $l=2m$ is $a_m$, which proves the stated lower
+bound.
 
 \emph{Local probabilities.}
 For $0<p=j/l<1$ and $0<\alpha<1$ put
 \[
  D(p,\alpha)=p\ln(p/\alpha)+(1-p)\ln((1-p)/(1-\alpha)).
 \]
-Stirling's formula gives the mass
+By Stirling's formula, the probability of this count is
 \[
  \frac{\exp(-lD(p,\alpha))}{\sqrt{2\pi l p(1-p)}}
        \left(1+O\left(\frac1j+\frac1{l-j}\right)\right).
 \]
-The minimum of $D$ in $p$ is zero at $p=\alpha$, and its second
-derivative is $1/(p(1-p))$. For $\alpha$ in a compact subinterval
-of $(0,1)$ and $d=j-l\alpha$ with $|d|\le l^{3/5}$, Taylor expansion
-gives
+The minimum of $D$ as a function of $p$ is zero at $p=\alpha$, and
+its second derivative is $1/(p(1-p))$. For $\alpha$ in a compact
+subinterval of $(0,1)$ and $d=j-l\alpha$ with $|d|\le l^{3/5}$,
+Taylor's formula gives
 \[
  lD(p,\alpha)=\frac{d^2}{2v}+O(|d|^3/l^2).
 \]
-Replacing $p$ by $\alpha$ in the prefactor costs a relative
-$O(|d|/l)$. The total relative error is
-$O(l^{-1}+|d|/l+|d|^3/l^2)$, which is $o(1)$ throughout this
-range and $O(l^{-1/2})$ for $|d|=O(\sqrt l)$.
+Replacing $p$ by $\alpha$ in the prefactor introduces a relative error
+of $O(|d|/l)$. The total relative error is
+\[
+ O(l^{-1}+|d|/l+|d|^3/l^2).
+\]
+This is $o(1)$ throughout the stated range and $O(l^{-1/2})$ for
+$|d|=O(\sqrt l)$.
 
-The maximum mass bound must hold also near the endpoints in
-$\alpha$. For $v>2$ both $l\alpha$ and $l(1-\alpha)$ exceed two.
-A mode $j=\lfloor(l+1)\alpha\rfloor$ lies within one of $l\alpha$,
-so $lp(1-p)\ge v/4$ there. Use $D\ge0$ in the mass formula.
-For $v\le2$ use the bound one.
+The bound on the largest atom also holds near the endpoints of the
+range of $\alpha$. For $v>2$, both $l\alpha$ and $l(1-\alpha)$ exceed
+two. A mode $j=\lfloor(l+1)\alpha\rfloor$ lies within one of
+$l\alpha$, so $lp(1-p)\ge v/4$ at this mode. The mass formula with
+$D\ge0$ gives the bound. For $v\le2$, it suffices to bound the
+probability by one.
 
 \emph{Tails.}
-For a centered variable $X$ in an interval of length $h$,
-the second derivative of $\ln\E e^{tX}$ is the variance under weights
-proportional to $e^{tX}$. It is at most $h^2/4$ by comparison with
-the squared distance from the midpoint. Thus $\E e^{tX}\le e^{t^2h^2/8}$.
-Multiply over the centered bits with $h=1$ and apply Markov's
-inequality with $t=\pm4y/l$ for the two tails. The fair sign sum
-is twice the centered fair count.
+For a centered variable $X$ in an interval of length $h$, the second
+derivative of $\ln\E e^{tX}$ is the variance under weights proportional
+to $e^{tX}$. This variance is at most the mean squared distance from
+the midpoint, hence at most $h^2/4$. Integrating twice and using
+centering gives $\E e^{tX}\le e^{t^2h^2/8}$. By independence we can
+multiply these bounds for the centered bits with $h=1$. Markov's
+inequality with $t=\pm4y/l$ then gives the two tails. The sum of the
+fair signs is twice the centered fair count.
 
 \emph{Normal approximation.}
-Summing the local estimate on bounded standardized intervals
-gives the normal limit for $(J_l-\alpha l)/\sqrt v$ by Riemann
-sums. Outside $[-R,R]$ the probability is at most
-$2\exp(-2R^2\alpha(1-\alpha))$, uniformly small for large $R$
-when $\alpha$ stays in a compact subinterval of $(0,1)$.
+On bounded intervals, summing the local estimate for
+$(J_l-\alpha l)/\sqrt v$ gives the normal limit by Riemann sums.
+The probability that this variable lies outside $[-R,R]$ is at most
+$2\exp(-2R^2\alpha(1-\alpha))$. This bound tends to zero as $R$
+grows, uniformly for $\alpha$ in a compact subinterval of $(0,1)$.
 
 For $\alpha=1/2$, symmetry about $p=1/2$ removes the cubic term
 in $D$ and the linear term in the prefactor. The local relative
@@ -171,54 +193,62 @@ error is then
  O(l^{-1}+d^2/l^2+d^4/l^3)=O(l^{-3/5})
  \qquad (|d|\le l^{3/5}).
 \]
-The leading masses are $h\varphi((2j-l)/\sqrt l)$ with mesh
-$h=2/\sqrt l$. On any interval the error between their sum and
-the Gaussian integral is at most
-$h(\int_{\R}|\varphi'|+2\sup\varphi)$, by integrating over mesh
-cells and allowing two end cells. Thus the summed local errors
-are $O(l^{-3/5})$. The binomial and Gaussian tails beyond the
-window are $O(\exp(-c l^{1/5}))$. This proves the asserted
-uniform bound, also with a strict inequality at the endpoint.
+The leading terms are $h\varphi((2j-l)/\sqrt l)$ with mesh
+$h=2/\sqrt l$. On any interval, their sum differs from the Gaussian
+integral by at most
+\[
+ h(\int_{\R}|\varphi'|+2\sup\varphi).
+\]
+Integration over complete mesh cells gives the first term, and the
+second accounts for the two end cells. The sum of the leading terms
+is therefore bounded, so the local errors sum to $O(l^{-3/5})$.
+The binomial and Gaussian tails outside the window are
+$O(\exp(-c l^{1/5}))$. This proves the uniform bound on the
+distribution function even with a strict inequality at the endpoint.
 
 \emph{A bound at every count.}
-For $l\ge2$ split the bits into two parts of lengths differing by
-at most one. If $J_l=j$, some part of length $m$ has count deviating
-from $m/2$ by at least $|2j-l|/4$. For that choice the probability
-of the deviation is at most $2\exp(-(2j-l)^2/(8m))$. Given the bits
-in that part, the other count must take one specified value,
-of mass $O((l+1)^{-1/2})$. Sum over the two choices. The cases
-$l=0,1$ are immediate.
+For $l\ge2$, split the bits into two parts whose lengths differ by at
+most one. If $J_l=j$, at least one part of length $m$ has a count
+that differs from $m/2$ by at least $|2j-l|/4$. For each choice of
+part, the probability of this deviation is at most
+$2\exp(-(2j-l)^2/(8m))$. Given the bits in that part, the other count
+must take a single value, whose probability is $O((l+1)^{-1/2})$.
+Summing over the two choices gives the bound. The cases $l=0,1$
+follow directly.
 
-Finally for $d'=2j-l=O(\sqrt l)$ the logarithm of the ratio of
-the two Gaussian factors in the shift estimate is
+For the shift estimate, let $d'=2j-l=O(\sqrt l)$. The logarithm of
+the ratio of the two Gaussian factors is
 \[
  \frac{(d')^2}{2l}-\frac{(d'+i-2r)^2}{2(l-i)}=O(l^{-1/2}).
 \]
-The prefactor ratio is $1+O(1/l)$. Apply \textup{(ii)} to both
-masses to finish \textup{(iv)}.
+The prefactor ratio is $1+O(1/l)$. Combining these estimates with
+\textup{(ii)} for both masses proves \textup{(iv)}.
 \end{proof}
 
 \subsection{Entropy and other probability tools}
 
 \begin{remark}[Further standard facts]\label{rem_standard_probability}
 The one-track ternary digit argument uses the count estimates above
-and the entropy bounds in \cref{lem_probability_entropy}. Later path
-comparisons use reflection (\cref{lem_reflection_zeros}), compactness
-and coupling (\cref{lem_probability_compactness}), maximal inequalities
-and stopping (\cref{lem_probability_stopping}), and identification
-of a Brownian limit from products of martingales
+and the entropy bounds in \cref{lem_probability_entropy}. To compare
+paths later, we use reflection (\cref{lem_reflection_zeros}),
+compactness and coupling (\cref{lem_probability_compactness}), and
+maximal inequalities and stopping (\cref{lem_probability_stopping}).
+We identify a Brownian limit using products of martingales
 (\cref{lem_probability_brownian,lem_probability_limits}).
 The density point argument for real parameters is in
-\cref{lem_probability_density}. For background on weak convergence
-see Billingsley~\cite[Theorems~2.1, 5.1, 6.7, 7.2 and~8.2]{billingsley1999},
-and on Brownian motion see Revuz and
+\cref{lem_probability_density}. For background on weak convergence,
+see Billingsley~\cite[Theorems~2.1, 5.1, 6.7, 7.2 and~8.2]{billingsley1999}.
+For Brownian motion, see Revuz and
 Yor~\cite[Chapters~I, III and~IV]{revuz1999}.
 \end{remark}
 
-For a countable law $p$ put $\Ent(p)=-\sum_jp_j\log_2p_j$.
-For random variables we write $\Ent(X)=\Ent(\mathcal L(X))$ and
-average the entropy of the conditional law in $\Ent(Y\mid X)$.
-A single bit of bias $p$ has entropy $H_2(p)$.
+For a countable probability law $p$, define
+\[
+ \Ent(p)=-\sum_jp_j\log_2p_j.
+\]
+For a random variable, write $\Ent(X)=\Ent(\mathcal L(X))$.
+We write $\Ent(Y\mid X)$ for the expected entropy of the conditional
+law. A bit of bias $p$ has entropy $H_2(p)$.
 
 \begin{lemma}[Entropy in bits]\label{lem_probability_entropy}
 On countable alphabets
@@ -226,9 +256,12 @@ On countable alphabets
  \Ent(X,Y)=\Ent(X)+\Ent(Y\mid X),\qquad
  \Ent(Y\mid X)\le\Ent(Y).
 \]
-The maximum entropy on $m$ points is $\log_2 m$, attained only by
+On $m$ points the maximum entropy is $\log_2 m$, attained only by
 the uniform law. For a strictly positive comparison law $q$,
-$\Ent(p)\le-\sum_jp_j\log_2 q_j$. In particular for integer-valued $X$,
+\[
+ \Ent(p)\le-\sum_jp_j\log_2 q_j.
+\]
+In particular, for integer-valued $X$,
 \[
  \Ent(X)\le\log_2\sum_{j\in\Z}(1+|j|)^{-2}
                +4\log_2(1+\E\sqrt{|X|}).
@@ -236,44 +269,52 @@ $\Ent(p)\le-\sum_jp_j\log_2 q_j$. In particular for integer-valued $X$,
 \end{lemma}
 
 \begin{proof}
-Factor the joint masses and sum the two nonnegative contributions
-to obtain the chain rule, even for infinite entropy. Concavity of
-$-t\log_2t$ gives the conditioning inequality by averaging each
-conditional mass before applying this function. Strict concavity
-gives the unique maximum on a finite alphabet.
+Factoring the joint masses gives two nonnegative contributions to
+the entropy. Their sums give the chain rule even for infinite
+entropy. By concavity of $-t\log_2t$, averaging each conditional
+mass before applying this function can only increase the result.
+Summing over the alphabet gives the conditioning inequality. Strict
+concavity gives the unique maximum on a finite alphabet.
 
-For the comparison assume $\sum_jp_j(-\log_2q_j)<\infty$.
-On $p_j>0$ the positive part of $\log_2(q_j/p_j)$ is bounded by
-$q_j/(p_j\ln2)$ and the negative part by $-\log_2q_j$. Both are
-integrable under $p$. Thus $\Ent(p)$ is finite, and Jensen's
-inequality gives
+For the comparison inequality it suffices to consider the case
+$\sum_jp_j(-\log_2q_j)<\infty$. Where $p_j>0$, the positive part
+of $\log_2(q_j/p_j)$ is at most $q_j/(p_j\ln2)$ and the negative
+part is at most $-\log_2q_j$. Both bounds are integrable under $p$.
+Thus $\Ent(p)$ is finite, and Jensen's inequality gives
 \[
  \sum_{p_j>0} p_j\log_2(q_j/p_j)
  \le\log_2\sum_{p_j>0}q_j\le0 .
 \]
-For integer $X$ take $q_j$ proportional to $(1+|j|)^{-2}$ and use
-$\E\log_2(1+|X|)\le 2\log_2(1+\E\sqrt{|X|})$ by concavity.
+For integer-valued $X$, choose $q_j$ proportional to $(1+|j|)^{-2}$.
+The result follows from the comparison inequality and the concavity
+bound
+\[
+ \E\log_2(1+|X|)\le 2\log_2(1+\E\sqrt{|X|}).\qedhere
+\]
 \end{proof}
 
-For a string of random finite length, conditioning on a variable
-that determines the length lets us use the ordinary chain rule
-on each such conditional law. Averaging afterwards is legitimate
-even for unbounded lengths since the contributions are nonnegative.
+For a string of random finite length, we condition on a variable
+that determines the length. The ordinary chain rule applies to each
+resulting conditional law. Since the terms are nonnegative, we can
+average even when the length is unbounded.
 
 \subsection{First meetings and last zeros}
 
-We test whether two paths meet by looking for a zero of their
-difference. Under symmetry the probability of avoiding zero on
-a whole interval can sometimes be computed from the signs at the
-two ends. For instance, a fair walk of length two starting at one
-survives for the steps $(+1,+1)$ and $(+1,-1)$. Both paths starting
-with $-1$ hit zero. Their final signs are opposite, so they cancel
-in the mean sign, leaving $2/4$ for the survival probability.
+Two paths meet when their difference vanishes. Symmetry sometimes
+allows us to compute the probability of avoiding zero throughout
+an interval from the signs at its endpoints. For example, a two-step fair
+walk starting at one avoids zero for the step sequences $(+1,+1)$
+and $(+1,-1)$. Both paths starting with $-1$ hit zero. Their final
+signs are opposite, so their contributions to the mean sign cancel.
+The two surviving paths each end with positive sign, giving a survival
+probability of $2/4$.
 
 Let $W$ be standard Brownian motion from zero. Its transition
 density over time $s>0$ from $x$ to $y$ is $\phi_s(y-x)$, where
-$\phi_s(z)=(2\pi s)^{-1/2}\exp(-z^2/(2s))$. Take
-$\Phi(\infty)=1$ and $\operatorname{sgn}(0)=0$.
+\[
+ \phi_s(z)=(2\pi s)^{-1/2}\exp(-z^2/(2s)).
+\]
+We use the conventions $\Phi(\infty)=1$ and $\operatorname{sgn}(0)=0$.
 
 \begin{lemma}[Reflection and zeros]\label{lem_reflection_zeros}
 \begin{enumerate}
@@ -283,9 +324,10 @@ and integers $k\ge1$, $l\ge0$,
  \Pr(\varsigma_j>-k\text{ for }0\le j\le l)
      =\Pr(-k<\varsigma_l\le k).
 \]
-For $l\ge1$ this is $\asymp\min(1,k/\sqrt l)$. If $l\to\infty$
-and $k/\sqrt l\to a\in[0,\infty]$, it tends to $2\Phi(a)-1$.
-Every atom of the maximum or minimum through $l\ge1$ is $O(l^{-1/2})$.
+For $l\ge1$ the survival probability is $\asymp\min(1,k/\sqrt l)$.
+If $l\to\infty$ and $k/\sqrt l\to a\in[0,\infty]$, this probability
+tends to $2\Phi(a)-1$. Every atom of the maximum or minimum through
+time $l\ge1$ has mass $O(l^{-1/2})$.
 \item[\textup{(ii)}] For $x\ne0$ and $s>0$,
 \[
  \Pr(x+W_t\ne0\text{ for }0\le t\le s)=\erf(|x|/\sqrt{2s}).
@@ -310,33 +352,38 @@ This probability is one for $u=0<v$ and zero for $v=0<u$.
 \end{lemma}
 
 \begin{proof}
-We reflect the part of a path on one side of its first zero.
-In discrete time this pairs paths of equal probability. For
-Brownian motion the restart at the first zero needs justification.
+We reflect a path either up to its first zero or after it. In
+discrete time this pairs paths of equal probability. For Brownian
+motion we justify restarting the process at the first zero.
 
 \emph{Walks.}
-For a walk started at $k>0$ the mass of paths ending at $r>0$
+For a walk starting at $k>0$, the probability of ending at $r>0$
 without hitting zero is
-$\Pr(\varsigma_l=r-k)-\Pr(\varsigma_l=r+k)$. Indeed, reflecting
-the path up to the first zero sends hitting paths bijectively to
-paths from $-k$ ending at $r$. Summing over $r>0$ gives the first
-identity. There are exactly $k$ integers of the required parity in
-$(-k,k]$. For $k\le\sqrt l$
-each has mass $\asymp l^{-1/2}$ by \cref{lem_binomial_estimates}
-applied to $\varsigma_l=2J_l-l$ at bias $1/2$. Use monotonicity for
-larger $k$ and the normal limit for the convergence assertion.
-Differencing the survival formula in $k$, starting with zero
-survival at $k=0$, gives the atom bound for the minimum. Symmetry
-gives it for the maximum.
+\[
+ \Pr(\varsigma_l=r-k)-\Pr(\varsigma_l=r+k).
+\]
+Indeed, reflecting the path up to its first zero maps the paths
+that hit zero bijectively onto the paths from $-k$ to $r$.
+Summing over $r>0$ gives the first identity. Exactly $k$ integers in
+$(-k,k]$ have the required parity. For $k\le\sqrt l$, each has mass
+$\asymp l^{-1/2}$ by \cref{lem_binomial_estimates} applied to
+$\varsigma_l=2J_l-l$ at bias $1/2$. Monotonicity extends the estimate
+to larger $k$, and the normal limit gives the stated convergence.
+Taking successive differences of the survival probabilities in $k$,
+starting with probability zero at $k=0$, bounds the atoms of the
+minimum. Symmetry gives the same bound for the maximum.
 
-Let $D_j$ be the partial sums from zero of independent real increments
-symmetric about zero. Even if a step can overshoot a level $x>0$,
+Let $D_j$ denote the partial sums, starting at zero, of independent
+real increments symmetric about zero. Even if a step can overshoot
+a level $x>0$,
 \[
  \Pr\left(\max_{j\le l}D_j>x\right)\le 2\Pr(D_l>x).
 \]
-At the first crossing the remaining sum is conditionally symmetric,
-so it is nonnegative with probability at least $1/2$.
-Applying this bound to both signs and integrating the tail gives
+Conditional on the path up to the first crossing, the remaining
+sum is symmetric. With probability at least $1/2$ this sum is
+nonnegative, in which case the walk ends above the level. Applying
+this bound to both signs of the simple symmetric walk and integrating
+the tail gives
 \[
  \E\max_{j\le l}|\varsigma_j|^4\le 2\E|\varsigma_l|^4
        =2\left(l+6\binom l2\right),
@@ -347,97 +394,111 @@ If the increments lie in $\{-1,0,1\}$, then for $0\le i\le l$,
  \Pr(D_j\ne0\text{ for }i\le j\le l)
    =\E[\operatorname{sgn}(D_i)\operatorname{sgn}(D_l)] .
 \]
-Reflecting all increments after the first zero in the interval
-preserves the law and reverses the sign product, with zero product
-if either endpoint vanishes. In the absence of a zero the signs
-agree because a step cannot jump across zero.
+Reflecting the increments after the first zero in the interval
+preserves the law and reverses the sign product. If either endpoint
+vanishes, the product is zero. On paths with no zero the signs agree,
+since no step can jump across zero.
 
 \emph{Restart and scaling.}
-Brownian scaling follows from the increment laws and continuity,
-since $(c^{-1/2}W_{ct})_{t\ge0}$ has the law of $W$ for $c>0$.
-Let $\tau$ be an almost surely finite stopping time in a filtration
-relative to which $W$ is Brownian. Then $W_{\tau+t}-W_\tau$ is Brownian
-and independent of the past through $\tau$. Round $\tau$ up to a point
-of the grid $2^{-n}\Z$. The increments thereafter have their usual
-law independently of the rounded past, by summing over the grid points.
-The past through $\tau$ is included in the rounded past. Continuity
-and bounded convergence on finite lists of increments give the
-strong Markov property on letting $n\to\infty$.
-In particular the new motion may be scaled by a positive factor
+The increment laws and continuity give Brownian scaling. The process
+$(c^{-1/2}W_{ct})_{t\ge0}$ has the law of $W$ for $c>0$.
+Let $\tau$ be an almost surely finite stopping time for a filtration
+relative to which $W$ is Brownian. Then $W_{\tau+t}-W_\tau$ is
+Brownian and independent of the past through $\tau$. To see this,
+round $\tau$ up to the grid $2^{-n}\Z$. Summing over the grid points
+shows that the subsequent increments have their usual law and are
+independent of the past through the rounded time. In particular,
+they are independent of the past through $\tau$. By continuity and
+bounded convergence, each finite list of increments retains its law
+and independence in the limit $n\to\infty$. This proves the strong
+Markov property.
+
+In particular, we may scale the new motion by a positive factor
 measurable at $\tau$, since its conditional law is invariant under
-each fixed Brownian scaling.
-For a possibly infinite time the same assertion on $\{\tau<\infty\}$
-follows by applying it at $\tau\wedge m$ on $\{\tau\le m\}$.
+each fixed Brownian scaling. For a possibly infinite stopping time,
+the same assertion on $\{\tau<\infty\}$ follows by applying the
+result at $\tau\wedge m$ on $\{\tau\le m\}$.
 
 \emph{Survival.}
-Let $\tau_0$ be the first zero of $x+W$ for $x\ge0$. Reflect the
-increments after $\tau_0\wedge s$. Paths hitting zero by time $s$
-and ending at $y>0$ correspond to paths ending at $-y$.
-By continuity the latter all hit zero. Hence on $y>0$,
+Let $\tau_0$ be the first zero of $x+W$ for $x\ge0$. Reflecting the
+increments after $\tau_0\wedge s$ pairs paths that hit zero by time
+$s$ and end at $y>0$ with paths ending at $-y$. By continuity, every
+path in the second class hits zero. Thus for $y>0$,
 \begin{align*}
  \Pr(x+W_s\in dy,\ \tau_0>s)
     &=\bigl(\phi_s(y-x)-\phi_s(y+x)\bigr)\,dy,\\
  \Pr(|x+W_s|\in dy)
     &=\bigl(\phi_s(y-x)+\phi_s(y+x)\bigr)\,dy .
 \end{align*}
-The first measure has total mass $2\Phi(x/\sqrt s)-1$, including
-mass zero at $x=0$.
-Integration and symmetry in $x$ give the first formula of
-\textup{(ii)}. Differentiation gives the first-hit density
-$|x|\phi_s(x)/s$ for $x\ne0$, and direct differentiation gives
+Integrating the first density gives total mass $2\Phi(x/\sqrt s)-1$,
+which vanishes at $x=0$. Symmetry in $x$ gives the first formula in
+\textup{(ii)}. Differentiating the survival probability gives the
+first-hit density $|x|\phi_s(x)/s$ for $x\ne0$. Direct differentiation
+of the transition density gives
 $\partial_s\phi_s=\tfrac12\partial_{zz}\phi_s$.
-The supremum of $W$ through $s$ has the law of $|W_s|$, by the
-same survival formula. Thus the extrema over any fixed interval
-of positive length have no atoms, by conditioning at its start.
-Both signs occur arbitrarily soon from zero almost surely, also
-after a first hit by the strong Markov property.
-In particular, two independent Brownian motions initially distance
-$r\ge0$ apart fail to meet by time $s$ with probability
-$\erf(r/(2\sqrt s))\ll\min(1,r/\sqrt s)$, since their difference
-has variance rate two.
+
+By the same survival formula, the supremum of $W$ through time $s$
+has the law of $|W_s|$. Conditioning at the start of a fixed interval
+of positive length shows that the extrema of the motion on that
+interval have no atoms.
+Starting from zero, the motion almost surely takes both signs
+arbitrarily soon. By the strong Markov property, it does so after a
+first hit as well.
+
+For two independent Brownian motions initially at distance $r\ge0$,
+the probability of no meeting by time $s$ is
+\[
+ \erf(r/(2\sqrt s))\ll\min(1,r/\sqrt s),
+\]
+since the difference has variance rate two.
 
 \emph{The last zero and a Gaussian comparison.}
-After a first zero in $[a,b]$, reflection cancels the mean product
-of signs on the hitting paths. On the other paths the product is
-one. To evaluate the mean, write
+For paths that hit zero in $[a,b]$, reflection after the first such
+zero makes their contributions to the mean sign product cancel. On
+all other paths the product is one. To evaluate the mean, write
 \[
  (W_a,W_b)\ \overset{\mathrm{law}}{=}
  (\sqrt a\,N_1,\sqrt a\,N_1+\sqrt{b-a}\,N_2).
 \]
-The direction of $(N_1,N_2)$ is uniform by rotational symmetry.
-For two unit vectors at angle $\psi$ the projections have opposite
-signs on two sectors of angle $\psi$ each. Here
-$\psi=\arccos\sqrt{a/b}$, giving the asserted mean
-$1-2\psi/\pi$. Since fixed positive endpoints are almost surely
-nonzero, this is the probability that the last zero before $b$ is
-at most $a$. Differentiation gives the density in \textup{(ii)},
+By rotational symmetry, the direction of $(N_1,N_2)$ is uniform.
+Its projections onto two unit vectors at angle $\psi$ have opposite
+signs in two sectors, each of angle $\psi$. Here
+$\psi=\arccos\sqrt{a/b}$, so the mean sign product is $1-2\psi/\pi$.
+The motion is almost surely nonzero at each fixed positive endpoint.
+Thus the mean is the probability that the last zero before $b$ occurs
+at or before $a$. Differentiation gives the density in \textup{(ii)},
 L\'evy's arcsine law. In \cite[pp.~317--319, (44)]{levy1940} the
-variable is the time since the last zero, which has the same law
-by symmetry.
-For \textup{(iii)} the angle from the vertical axis in each quadrant
-ranges from zero to $\arctan\sqrt{v/u}$ on the specified event.
-Dividing by $\pi/2$ gives the probability. The endpoint cases
-follow since the normals have no atom at zero.
+variable is the time since the last zero. By symmetry of the density,
+it has the same law.
+
+For \textup{(iii)}, in each quadrant the event corresponds to angles
+from zero to $\arctan\sqrt{v/u}$ measured from the vertical axis.
+Dividing the angle by $\pi/2$ gives the probability. The endpoint
+cases follow since the normals have no atom at zero.
 \end{proof}
 
-For example, consider two independent standard Brownian motions
-from zero. Their distance at time $u>0$ has law
-$\sqrt{2u}\,|N_1|$. Given this distance, the largest displacement
-of the difference toward zero in the next $v>0$ time units has
-law $\sqrt{2v}\,|N_2|$ by reflection. Thus
-\cref{lem_reflection_zeros}\textup{(iii)} gives
-the probability of at least one meeting in $[u,u+v]$. For $u=v$
-it is $1/2$.
+Consider two independent standard Brownian motions from zero. At time
+$u>0$ their distance has law $\sqrt{2u}\,|N_1|$. Given this distance,
+reflection shows that the largest displacement of their difference
+toward zero over the next $v>0$ time units has law
+$\sqrt{2v}\,|N_2|$. The motions meet during this interval exactly
+when this maximum is at least their distance at the start of the
+interval.
+Thus \cref{lem_reflection_zeros}\textup{(iii)} gives the probability
+of at least one meeting in $[u,u+v]$.
+For $u=v$ this probability is $1/2$.
 
 \subsection{Stopping and compactness}
 
 \begin{lemma}[Maximal inequalities and optional sampling]
 \label{lem_probability_stopping}
-Let $M$ be a real martingale on a bounded interval ending at $b$,
-in discrete time or with continuous paths. For bounded stopping
+Let $M$ be a real martingale on a bounded interval ending at $b$.
+Assume either discrete time or continuous paths. For bounded stopping
 times $S\le T$ in that interval,
-$\E[M_T\mid\mathcal F_S]=M_S$. If $M_b$ is square integrable,
-then $M^*=\sup_{t\le b}|M_t|$ satisfies
+\[
+ \E[M_T\mid\mathcal F_S]=M_S.
+\]
+If $M_b$ is square integrable, then $M^*=\sup_{t\le b}|M_t|$ satisfies
 \[
  \Pr(M^*\ge u)\le u^{-2}\E |M_b|^2\quad(u>0),\qquad
  \E[(M^*)^2]\le4\E|M_b|^2 .
@@ -446,136 +507,162 @@ then $M^*=\sup_{t\le b}|M_t|$ satisfies
 
 \begin{proof}
 In discrete time, for $A\in\mathcal F_S$, the event
-$A\cap\{S<j\le T\}$ is known at $j-1$. Multiply the $j$th
-martingale difference by its indicator and sum expectations to get
-$\E[\ind_A(M_T-M_S)]=0$. The same predictability shows that stopped
-differences of a square-integrable martingale are orthogonal.
+$A\cap\{S<j\le T\}$ is measurable at time $j-1$. Multiplying the
+$j$th martingale difference by the indicator of this event and
+summing expectations gives
+\[
+ \E[\ind_A(M_T-M_S)]=0.
+\]
+The same predictability implies that the stopped differences of a
+square-integrable martingale are orthogonal.
 
-At the first time $|M|$ reaches or exceeds $u$, conditional Jensen
-gives $u\Pr(M^*\ge u)\le\E[|M_b|\ind_{\{M^*\ge u\}}]$.
-Cauchy--Schwarz proves the first of Doob's bounds. For the second,
-integrate this inequality in $u$ and use
+At the first time $|M|$ reaches or exceeds $u$, the conditional
+form of Jensen's inequality gives
+\[
+ u\Pr(M^*\ge u)\le\E[|M_b|\ind_{\{M^*\ge u\}}].
+\]
+Cauchy--Schwarz gives the first of Doob's bounds. For the second,
+we integrate the displayed inequality in $u$ and apply
+Cauchy--Schwarz to obtain
 \[
  \E[(M^*)^2]\le2\E[|M_b|M^*]\le2\|M_b\|_2\|M^*\|_2 .
 \]
-For partial sums from zero of independent centered variables the
-first bound is Kolmogorov's inequality, with the sum of variances
-in the numerator.
+For partial sums from zero of independent centered variables, the
+terminal second moment is the sum of the variances.
+The first bound then gives Kolmogorov's inequality.
 
-For continuous martingales take increasing dyadic grids including
-both endpoints. The grid maxima increase to $M^*$ by continuity.
-For the probability bound take a threshold $u'<u$ on the grids
-and let $u'\uparrow u$. For optional sampling round both stops up
-on each grid. Any test in $\mathcal F_S$ is available at the
-rounded first stop. The sampled values converge in first mean by
-continuity and uniform integrability. Indeed, by discrete optional
-sampling they are conditional expectations of $M_b$, and truncating
-$M_b$ gives bounded approximations uniformly in first mean.
+For a continuous martingale, take nested dyadic grids that include
+both endpoints. By continuity, the grid maxima increase to $M^*$.
+To obtain the probability bound, we apply the discrete estimate at a
+threshold $u'<u$, pass to the limit over grids and let $u'\uparrow u$.
+
+For optional sampling, round both stopping times up to each grid.
+Every test in $\mathcal F_S$ is measurable at the first rounded
+stopping time. The sampled values converge in first mean by continuity
+and uniform integrability. Indeed, discrete optional sampling expresses
+them as conditional expectations of $M_b$. Truncating $M_b$ therefore
+gives bounded approximations with uniformly small error in first mean.
 
 The martingale identities persist under right-continuous augmentation.
-A bounded test at $s$ in this filtration is available at every
-$s'>s$ up to null sets. Let $s'\downarrow s$ in first mean as above.
+A bounded test at $s$ in the augmented filtration is measurable at every
+$s'>s$ up to null sets. As $s'\downarrow s$, the martingale values
+converge in first mean as above, so the identities pass to the limit.
 \end{proof}
 
 \begin{lemma}[Compactness and coupling]\label{lem_probability_compactness}
 On a complete separable metric space, a tight sequence of probability
-laws has a weakly convergent subsequence (Prokhorov). Any weakly
-convergent sequence can be realized with almost sure convergence to
-a variable of the limiting law (Skorokhod). Here tightness means
-that for each $\epsilon>0$ there is one compact set carrying mass
-at least $1-\epsilon$ for every law. For a finite product, tightness
-of all marginal sequences suffices.
+laws has a weakly convergent subsequence (Prokhorov). Given a weakly
+convergent sequence of laws, one can realize them on a single
+probability space by random variables converging almost surely to
+a variable with the limiting law (Skorokhod). Tightness means that
+for each $\epsilon>0$, a single compact set has mass at least
+$1-\epsilon$ under every law in the sequence. For a finite product,
+tightness of all marginal sequences suffices.
 \end{lemma}
 
 \begin{proof}
-For the product assertion take products of compact sets and add the
-error probabilities. For the first two assertions construct nested
-partitions whose cell masses converge. At level $r\ge1$ cover the
-space by an enumerated sequence of open balls of diameter at most
-$2^{-r}$. Assign each point to the first ball containing it and
-refine the previous partition by this assignment. Every compact
-set meets only finitely many cells at each fixed level. Indeed a
-finite subcover bounds the index of the first ball needed at each
-of the finitely many preceding levels and at this one.
+For a finite product, we take products of compact sets and add the
+error probabilities. To prove the two convergence assertions, we
+construct nested partitions whose cell masses converge. At level
+$r\ge1$, cover the space by an enumerated sequence of open balls of
+diameter at most $2^{-r}$. Assign each point to the first ball
+containing it, refining the previous partition by this assignment.
+A compact set meets only finitely many cells at each fixed level.
+Indeed, at that level and each preceding one, a finite subcover
+bounds the index of the first ball needed for any point of the set.
 
-For tight laws take a diagonal subsequence on which all cell
-masses converge. At any fixed level, the mass outside the finite
-collection of cells meeting a common compact set of mass at least
-$1-\epsilon$ is at most $\epsilon$. Hence the limiting weights
-sum to one and the weights of the children of each cell sum to
-the weight of the parent.
+For a tight sequence, take a diagonal subsequence along which the
+mass of every cell converges. At any fixed level, only finitely many
+cells meet a common compact set of mass at least $1-\epsilon$.
+Every law assigns mass at most $\epsilon$ to the remaining cells.
+Hence the limiting weights sum to one, and the weights of the children
+of each cell sum to the weight of the parent.
 
-For a given weak limit, choose balls whose boundaries have limiting
-law of mass zero. At each center in a countable dense set at most
-countably many radii are excluded, so we can take the radii in
-$(2^{-r-2},2^{-r-1})$. The boundary of each cell is contained in a
-finite union of these spheres. Its mass is therefore zero under the
-limit law, and the cell masses converge. Indeed for a closed set $F$
-the continuous functions $\max(0,1-m\operatorname{dist}(\cdot,F))$
-decrease to its indicator. This gives the upper bound for closed
-sets and, by complements, the lower bound for open sets.
+Given a weak limit, choose balls whose boundaries have zero mass
+under the limiting law. At each center in a countable dense set,
+at most countably many radii are excluded, so we may take the radii
+in $(2^{-r-2},2^{-r-1})$. The boundary of each cell lies in a finite
+union of these spheres and thus has zero mass under the limiting law.
+It follows that the cell masses converge. Indeed, for a closed set $F$
+the continuous functions
+\[
+ \max(0,1-m\operatorname{dist}(\cdot,F))
+\]
+decrease to its indicator. This yields the upper bound for closed
+sets and, by taking complements, the lower bound for open sets.
+Applied to the closure and interior of a cell, the two bounds agree.
 
-For each law and for the limiting weights, partition $[0,1)$
-successively into half-open intervals of the specified lengths in
-the same order among siblings. A common uniform point selects nested
-cells. Choose a representative of each nonempty cell. Along the
-selected sequence these converge by completeness since the diameters
-tend to zero. For weights from a given law, the resulting variable
-has that law. Indeed a draw from it produces the same distribution
-on sequences of representatives and is their limit.
+For each law and for the limiting weights, subdivide $[0,1)$
+successively into half-open intervals of the prescribed lengths,
+using the same order among siblings. The same uniform point selects
+a nested sequence of cells for each system of weights. Choose a
+representative of each nonempty cell. The representatives along a
+selected sequence converge by completeness, since the cell diameters
+tend to zero. When the weights come from a given law, the limit has
+that law. Indeed, a draw from the law induces the same distribution
+on sequences of representatives, which converge to the draw itself.
 
-At each fixed depth the endpoints of each interval converge, since
-each endpoint uses only finitely many preceding sibling weights at
-each level. Outside the countable set of limiting endpoints the
-selected cell at depth $r$ eventually agrees with the limiting
-one. Both resulting points then lie in its closure, at distance at
-most $2^{-r}$. This proves almost sure convergence and hence weak
-convergence.
+At each fixed depth, the endpoints of each interval converge.
+Each endpoint depends on only finitely many preceding sibling weights
+at each level. Except at the countably many limiting endpoints, the
+uniform point eventually selects the same cell at depth $r$ as it
+does for the limiting weights. The corresponding points then lie in
+the closure of this cell, at distance at most $2^{-r}$. Since the
+depth is arbitrary, this proves almost sure convergence and hence
+weak convergence.
 \end{proof}
 
-Two spaces will occur below. The uniform path space
-$C([0,1],\R^d)$ is complete and separable, by uniform limits and
-approximation by polygonal paths with rational data. Uniformly
-bounded families with a common modulus of continuity have compact
-closure by Arzel\`a--Ascoli. Indeed a diagonal subsequence converging
-at all rational points is uniformly Cauchy by finite rational nets.
+The path space $C([0,1],\R^d)$ with the uniform norm is complete
+because uniform limits preserve continuity. It is separable because
+polygonal paths with rational data form a countable dense set.
+Uniformly bounded families with a common modulus of continuity have
+compact closure by Arzel\`a--Ascoli. Indeed, a diagonal subsequence
+converging at every rational point is uniformly Cauchy by the
+common modulus and finite nets of rational points.
 
-The space of nonempty compact subsets of $[0,1]$ is compact for
-Hausdorff distance. Sending each set to its distance function is an
-isometry into the uniform path space by the triangle inequality and
-evaluation on the two sets. These functions are bounded by one and
-$1$-Lipschitz. Any sequence therefore has a uniformly convergent
-subsequence. Its limit is the distance to its zero set. For each
-point, any limit point of corresponding nearest points is a zero
-realizing the limiting distance, and the reverse inequality follows
-from the Lipschitz bound.
+The space of nonempty compact subsets of $[0,1]$ is compact in the
+Hausdorff metric. Mapping each set to its distance function gives an
+isometry into the uniform path space. The triangle inequality gives
+one bound, and evaluating the distance functions on the two sets
+gives the reverse bound. The functions are bounded by one and
+$1$-Lipschitz, so every sequence has a uniformly convergent
+subsequence. The limit is the distance to its zero set. Indeed, fix
+a point and choose a nearest point in each set along the subsequence.
+Every limit point of these nearest points is a zero that realizes the
+limiting distance. The Lipschitz bound gives the reverse inequality.
 
 \subsection{Brownian limits of martingales}
 
 Two fair walks driven by the same signs can each have a Brownian
 limit while their difference stays identically zero. To determine
-a joint limit we also keep track of products of distinct coordinates.
-For example, conditionally independent centered steps give no
-conditional cross term, whereas copying one step into the other
-coordinate adds the full conditional second moment.
+the joint limit, we also track products of distinct coordinates.
+For steps that are centered and independent conditional on the past,
+the conditional cross term vanishes. If one coordinate copies the
+other's step, the cross term equals the full conditional second
+moment of that step.
 
 \begin{lemma}[L\'evy's characterization and stopping]
 \label{lem_probability_brownian}
-Suppose a continuous vector martingale $M$ starts at zero and all
-$M^i_tM^j_t-t\ind_{\{i=j\}}$ are martingales in the same filtration.
-Then $M$ is standard vector Brownian motion relative to that filtration
+Suppose a continuous vector martingale $M$ starts at zero and each
+process
+\[
+ M^i_tM^j_t-t\ind_{\{i=j\}}
+\]
+is a martingale in the same filtration. Then $M$ is standard vector
+Brownian motion relative to that filtration
 \cite[Chapter~IV, Theorem~(3.6)]{revuz1999}.
 
 If $M$ is constant after a bounded stopping time $\tau$ and the
-product identities hold with $t\wedge\tau$ in place of $t$, one can
-continue $M$ from $\tau$ by independent standard Brownian increments
-to obtain standard vector Brownian motion.
+product identities hold with $t\wedge\tau$ in place of $t$, then
+continuing $M$ from $\tau$ with independent standard Brownian
+increments gives standard vector Brownian motion.
 \end{lemma}
 
 \begin{proof}
-We compute the characteristic function of an increment against
-a test of the past. The product identities determine the quadratic
-term in the expansion, and stopping makes the remainder integrable.
+We compute the characteristic function of an increment against a
+bounded variable measurable with respect to the past. The product
+identities determine the quadratic term in the expansion. Stopping
+makes the remainder integrable.
 
 \emph{Increment law.}
 For a fixed real vector $z$, put $Y=z\cdot M$ and $q=|z|^2$.
@@ -585,77 +672,92 @@ variable $F$ measurable at $s$, we claim that
  f(t)=\E[F e^{\mathrm i(Y_t-Y_s)}]
    =\E F-\frac q2\int_s^t f(u)\,du .
 \]
-First stop $Y$ on reaching absolute value $h>0$, at time $\tau_h$.
-Put $A_u=u\wedge\tau_h$ and $X_u=Y_{A_u}$. By
+Stop $Y$ when its absolute value first reaches $h>0$, at time $\tau_h$.
+Write $A_u=u\wedge\tau_h$ and $X_u=Y_{A_u}$. By
 \cref{lem_probability_stopping}, $X$ and $X^2-qA$ are martingales.
-For each interval of a partition of $[s,t]$ and bounded variable
-$G$ measurable at the left endpoint,
+For each interval of a partition of $[s,t]$ and every bounded
+variable $G$ measurable at the left endpoint,
 \[
  \E[G\Delta X]=0,\qquad \E[G(\Delta X)^2]=q\E[G\Delta A].
 \]
 The second equality follows by subtracting $2X_{\rm left}\Delta X$
-from $\Delta(X^2)$. Telescope $e^{\mathrm i(X_u-X_s)}$ over the
-partition and multiply by $F$. Taylor expansion to second order
-uses precisely these two identities with
-$G=F e^{\mathrm i(X_{\rm left}-X_s)}$.
+from $\Delta(X^2)$. We telescope $e^{\mathrm i(X_u-X_s)}$ over the
+partition and multiply by $F$. The two identities evaluate the
+expectations of the linear and quadratic terms in Taylor's formula
+with
+\[
+ G=F e^{\mathrm i(X_{\rm left}-X_s)}.
+\]
 
-The sum of absolute remainders is
-$O(\|F\|_\infty\max|\Delta X|\sum(\Delta X)^2)$.
-The maximum tends to zero in second mean by boundedness and
-continuity. The sum of squares is bounded in second mean because
+The sum of the absolute remainders is
+\[
+ O(\|F\|_\infty\max|\Delta X|\sum(\Delta X)^2).
+\]
+As the mesh tends to zero, the maximum increment in absolute value
+tends to zero in second mean by boundedness and continuity. The sum
+of squares is bounded in second mean because
 \[
  \sum(\Delta X)^2=X_t^2-X_s^2-2\sum X_{\rm left}\Delta X
 \]
-and the last summands are orthogonal with total variance at most
-$h^2q(t-s)$. Thus the remainders vanish in first mean. The sums
-against $\Delta A$ converge pathwise and are bounded by
-$\|F\|_\infty(t-s)$.
-Letting the mesh tend to zero gives
+and the summands in the last sum are orthogonal with total variance
+at most $h^2q(t-s)$. Cauchy--Schwarz therefore shows that the
+remainders vanish in first mean. The sums against $\Delta A$ converge
+pathwise and are bounded by $\|F\|_\infty(t-s)$. Letting the mesh
+tend to zero gives
 \[
  \E[F e^{\mathrm i(X_t-X_s)}]
    =\E F-\frac q2\E\left[F\int_s^t e^{\mathrm i(X_u-X_s)}
                                        \,dA_u\right].
 \]
-Let $h\to\infty$ by bounded convergence. This proves the claim, so
-$f(t)=(\E F)e^{-q(t-s)/2}$. Taking $F$ to be the indicator of any
-past event gives the Gaussian increment law and independence of the
-past by uniqueness of characteristic functions.
+Bounded convergence as $h\to\infty$ gives the claimed integral
+equation. Its solution is
+\[
+ f(t)=(\E F)e^{-q(t-s)/2}.
+\]
+Taking $F$ to be the indicator of any past event, we obtain the
+Gaussian increment law and independence from the past by uniqueness
+of characteristic functions.
 
 \emph{Continuation.}
-In the stopped case take a standard vector Brownian motion $B$
+In the stopped case, let $B$ be a standard vector Brownian motion
 independent of the original filtration. Add $B_{(t-\tau)_+}$ to
-$M_t$, revealing this new path only up to $(t-\tau)_+$ at time $t$.
+$M_t$, revealing the new path only up to $(t-\tau)_+$ at time $t$.
+
 On $\{s<\tau\}$ the enlarged past at $s$ contains no new information.
-Conditional on the entire original filtration the added vector at
+Conditional on the entire original filtration, the added vector at
 $t\ge s$ has mean zero and covariance $(t-\tau)_+\,\mathrm{Id}$.
-In the product identities this leaves
-$t-(t-\tau)_+=t\wedge\tau$ to be subtracted from the original
-squares. On $\{s\ge\tau\}$ the original vector is constant thereafter
-and the future increments of $B$ are independent of the enlarged
-past. This proves both martingale identities for the continued
-vector, so the first assertion applies.
+In the product identities, this covariance leaves
+$t-(t-\tau)_+=t\wedge\tau$ to subtract from each original square.
+On $\{s\ge\tau\}$ the original vector remains constant and the future
+increments of $B$ are independent of the enlarged past. The continued
+vector thus satisfies both martingale identities, so the first
+assertion applies.
 \end{proof}
 
-We will restart this argument when some coordinates have met.
-Suppose on $[0,b]$ that $M$ is a continuous square-integrable vector
-martingale and the $M^i M^j-A_{ij}$ are continuous martingales.
-At a stopping time $S\le b$ put $t_u=(S+u)\wedge b$. In the
-filtration at $t_u$, the processes
+When some coordinates meet, we restart the argument at their meeting
+time. Suppose that on $[0,b]$ the process $M$ is a continuous
+square-integrable vector martingale and the $M^i M^j-A_{ij}$ are
+continuous martingales. For a stopping time $S\le b$, let
+$t_u=(S+u)\wedge b$. In the filtration evaluated at $t_u$, the
+processes
 \[
  (M^i_{t_u}-M^i_S)(M^j_{t_u}-M^j_S)
        -\bigl(A_{ij}(t_u)-A_{ij}(S)\bigr)
 \]
-are martingales. Expand the product and use optional sampling.
-The cross terms with one initial coordinate are integrable by
-Cauchy--Schwarz, and that coordinate is measurable at $S$. For a
-second stop $S\le T\le b$, the duration $T-S$ is a stopping time
-in this filtration since $\{T-S\le u\}=\{T\le t_u\}$. We may
-select distinct coordinates at $S$ and apply
+are martingales. This follows by expanding the product and applying
+optional sampling. Each cross term involving an initial coordinate
+is integrable by Cauchy--Schwarz, and the initial coordinate is
+measurable at $S$. For a second stopping time $S\le T\le b$, the
+duration $T-S$ is a stopping time in this filtration because
+\[
+ \{T-S\le u\}=\{T\le t_u\}.
+\]
+We may select distinct coordinates at $S$ and apply
 \cref{lem_probability_brownian} to their increments up to $T-S$
-if the corresponding submatrix of $A$ increases at identity rate
-until $T$. The initial filtration includes the entire past through
-$S$, so the continued Brownian increments are independent of this
-past.
+provided the corresponding submatrix of $A$ increases at identity
+rate until $T$. The initial filtration includes the entire past
+through $S$, so the continued Brownian increments are independent
+of that past.
 
 \begin{lemma}[Limits of martingale sums]\label{lem_probability_limits}
 Let $X_{n,j}$, $1\le j\le n$, be vector martingale differences in
@@ -667,98 +769,117 @@ linear interpolations on $[0,1]$ of the sums
  A_n(k/n)&=\sum_{j=1}^k
    \E[X_{n,j}X_{n,j}^{\mathsf T}\mid\mathcal F_{n,j-1}].
 \end{align*}
-The paths $M_n$ are tight in the uniform topology. If
-$A_n(t)=t\,\mathrm{Id}+o_{\Pr}(1)$ uniformly in $t$, then
-$M_n$ converges in law to standard vector Brownian motion. In
-particular the final sum converges to a standard normal vector.
+The paths $M_n$ are tight in the uniform topology. Suppose
+\[
+ A_n(t)=t\,\mathrm{Id}+o_{\Pr}(1)
+\]
+uniformly in $t$. Then $M_n$ converges in law to standard vector
+Brownian motion. In particular, the final sum converges in law to
+a standard normal vector.
 
-More generally, suppose that along a subsequence $(M_n,A_n,Y_n)$
-converges jointly in law in the uniform topology to continuous
-paths $(M,A,Y)$, where $Y_n$ is a continuous vector process
-adapted at the grid points. Then $M$ and all
-$M^iM^j-A_{ij}$ are martingales for the right-continuous
-augmentation of the filtration generated by $(M,A,Y)$.
+More generally, suppose that along a subsequence the triple
+$(M_n,A_n,Y_n)$ converges jointly in law in the uniform topology to
+continuous paths $(M,A,Y)$, where $Y_n$ is a continuous vector
+process adapted at the grid points. Then $M$ and all the processes
+$M^iM^j-A_{ij}$ are martingales for the right-continuous augmentation
+of the filtration generated by $(M,A,Y)$.
 \end{lemma}
 
 \begin{proof}
-We obtain tightness from a conditional exponential bound and
-identify the joint limits by testing against observations of the
-past. The observations in the discrete experiment must be taken
-at grid points to exclude information from the next increment.
+A conditional exponential bound gives tightness. We identify the
+joint limits by testing against observations of the past. In discrete
+time we use observations at grid points so that interpolation cannot
+reveal information about the next increment.
 
 \emph{Tightness.}
-Each coordinate of $M_n(t)-M_n(s)$ for $s<t$ is a sum with
-deterministic weights $a_j\in[0,1]$ satisfying $\sum a_j=n(t-s)$.
-At step $j$ the weighted coordinate is conditionally centered and
-lies in an interval of length $2ca_j/\sqrt n$. Iterating the
-exponential moment bound in the proof of \cref{lem_binomial_estimates}
-gives a moment generating function at $u$ bounded by
+Each coordinate of $M_n(t)-M_n(s)$ for $s<t$ is a weighted sum of
+martingale differences. The deterministic weights $a_j\in[0,1]$
+satisfy
+\[
+ \sum a_j=n(t-s).
+\]
+At step $j$ the weighted summand is conditionally centered and lies
+in an interval of length $2ca_j/\sqrt n$. Iterating the exponential
+moment estimate in the proof of \cref{lem_binomial_estimates} bounds
+the moment generating function of the sum at $u$ by
 \[
  \exp\left(\frac{c^2u^2}{2n}\sum_j a_j^2\right)
  \le\exp\left(\frac{c^2u^2(t-s)}2\right).
 \]
 The resulting two-sided tail at $x>0$ is at most
-$2\exp(-x^2/(2c^2(t-s)))$ for $c>0$. Integrating and using the
-fixed dimension gives $\E|M_n(t)-M_n(s)|^4\ll(t-s)^2$.
+$2\exp(-x^2/(2c^2(t-s)))$ for $c>0$. Integrating the tail bound and
+combining the estimates for the fixed number of coordinates, we get
+\[
+ \E|M_n(t)-M_n(s)|^4\ll(t-s)^2.
+\]
 
-On the dyadic grid of mesh $2^{-r}$ the chance that any adjacent
-increment exceeds $K2^{-r/8}$ is $O(K^{-4}2^{-r/2})$ by this
-moment bound and the union bound over $2^r$ intervals. Sum over
-$r\ge0$. Outside an event of probability $O(K^{-4})$ we obtain
-a common modulus $O(K|t-s|^{1/8})$. Indeed start at a mesh in
-$[t-s,2(t-s))$, where the two times rounded down are at most
-one interval apart. Each refinement moves either endpoint by at
-most one finer interval. Sum the geometric series and use continuity.
-Since $M_n(0)=0$, Arzel\`a--Ascoli gives tightness.
+On the dyadic grid of mesh $2^{-r}$, the probability that any
+adjacent increment exceeds $K2^{-r/8}$ is $O(K^{-4}2^{-r/2})$
+by the fourth moment estimate and the union bound over $2^r$
+intervals. Summing over $r\ge0$ bounds the probability of any such
+exception by $O(K^{-4})$. Outside this event the paths have a common
+modulus of continuity $O(K|t-s|^{1/8})$.
+
+To see this, start with a mesh in $[t-s,2(t-s))$. Rounding the two
+times down places them at most one interval apart. At each refinement
+the rounded times move by at most one finer interval. The modulus
+follows by summing the geometric series and using continuity. Since
+$M_n(0)=0$, Arzel\`a--Ascoli gives tightness.
 
 \emph{Identification.}
-At grid times $M_n$ and $M_n^i M_n^j-(A_n)_{ij}$ are martingales
-by expansion and conditional expectation. For a joint limit as
-in the lemma, test their increments between $s$ and $t$ against
+At grid times, $M_n$ and $M_n^i M_n^j-(A_n)_{ij}$ are martingales
+by expansion and conditional expectation. For a joint limit as in
+the lemma, we test their increments between $s$ and $t$ against
 bounded continuous functions of finitely many observations of
 $(M_n,A_n,Y_n)$ through $s$, rounding all times down to the grid.
-Use the almost surely convergent representation of
-\cref{lem_probability_compactness}. The rounding changes $M_n$
-by at most $c/\sqrt n$ and $A_n$ by at most $c^2/n$. For $Y_n$,
-uniform convergence and continuity of the limit suffice.
-The fourth moments above give uniform integrability of the
-products and $A_n$ is bounded. Hence the identities pass to
-the limit. The monotone class theorem extends them to all bounded
-tests of the past. Use \cref{lem_probability_stopping} for the
-right-continuous augmentation.
 
-In the deterministic case $A_n(t)\to t\,\mathrm{Id}$ uniformly
-in probability, every converging subsequence of $M_n$ converges
-jointly with $A_n$ to the corresponding pair. Thus
-\cref{lem_probability_brownian} identifies every subsequential
-limit, proving convergence of the full sequence.
+In the almost surely convergent representation of
+\cref{lem_probability_compactness}, rounding changes $M_n$ by at
+most $c/\sqrt n$ and $A_n$ by at most $c^2/n$. For $Y_n$, the
+rounding error tends to zero by uniform convergence and continuity
+of the limit. The fourth moment estimates give uniform integrability
+of the products, and $A_n$ is bounded. Hence the martingale identities
+pass to the limit. The monotone class theorem extends them to all
+bounded tests of the past. By \cref{lem_probability_stopping}, they
+also hold for the right-continuous augmentation.
+
+Suppose $A_n(t)\to t\,\mathrm{Id}$ uniformly in probability. Each
+weakly convergent subsequence of $M_n$ then converges jointly with
+$A_n$ to its limit paired with the deterministic path.
+By \cref{lem_probability_brownian}, every subsequential limit of
+the martingale sums is standard vector Brownian motion.
+Tightness therefore gives convergence of the full sequence.
 \end{proof}
 
-A useful extra observation is $Y_n(t)=\tau_n\wedge t$ for a grid
-stopping time $\tau_n\le1$. If its limit is $\tau\wedge t$, the
-observations through $t$ reveal $\{\tau<t\}$. Taking times
-decreasing to $t$ shows that $\{\tau\le t\}$ is measurable in the
-right-continuous augmentation. The conclusion for random $A$ gives
-martingale identities. The Brownian description up to a meeting
-still requires the identity rate before that meeting.
+For example, take $Y_n(t)=\tau_n\wedge t$ for a grid stopping time
+$\tau_n\le1$. If the limiting process is $\tau\wedge t$, observations
+through $t$ determine the event $\{\tau<t\}$. Taking times decreasing
+to $t$ shows that $\{\tau\le t\}$ is measurable in the right-continuous
+augmentation. For random $A$, the lemma gives the martingale
+identities. To identify the limiting martingale as Brownian up to
+a meeting, we still need the identity rate before that meeting.
 
 For independent identically distributed centered real variables
-of variance one, \cref{lem_probability_limits} applied to bounded
-summands divided by $\sqrt n$ gives Donsker's invariance principle.
-To remove boundedness, truncate at height $h$, center and normalize
-to variance one. The new summand converges in second mean to the
-old one as $h\to\infty$. The terminal variance of the difference
-of the scaled sums equals the mean square error in one summand.
-By \cref{lem_probability_stopping} the expected squared uniform
-distance between paths is at most four times this error, since the
-maximum occurs at a grid point. Testing against bounded Lipschitz
-functions and taking $n\to\infty$ before $h\to\infty$ gives the
+of variance one, \cref{lem_probability_limits} gives Donsker's
+invariance principle when the summands are bounded and divided by
+$\sqrt n$. To remove the boundedness assumption, truncate at height
+$h$, center and normalize to variance one. The resulting summand
+converges in second mean to the original one as $h\to\infty$.
+The terminal variance of the difference of the scaled sums equals
+the mean square error in one summand.
+
+By \cref{lem_probability_stopping}, the expected squared uniform
+distance between the paths is at most four times this error, since
+the maximum occurs at a grid point. Testing against bounded Lipschitz
+functions and letting $n\to\infty$ before $h\to\infty$ gives the
 same limit. These tests suffice by the closed-set approximation in
 \cref{lem_probability_compactness}, applied to level sets of bounded
-continuous functions. For a fixed interval $[0,b]$ with $b>0$ use
-$m=\lceil nb\rceil$ terms, evaluate the unit-interval path at $nt/m$
-and multiply by $\sqrt{m/n}$. Continuity and Brownian scaling give
-the same conclusion there.
+continuous functions.
+
+For a fixed interval $[0,b]$ with $b>0$, use $m=\lceil nb\rceil$
+terms. Evaluate the unit-interval path at $nt/m$ and multiply by
+$\sqrt{m/n}$. Continuity and Brownian scaling give the same conclusion
+on the new interval.
 
 \subsection{Density points}
 
@@ -768,20 +889,22 @@ a point of density one.
 \end{lemma}
 
 \begin{proof}
-Intersecting with growing bounded intervals reduces the assertion
-to bounded $E$. Fix $\epsilon,\delta>0$
-and an open $O\supset E$ with $|O\setminus E|<\delta$, where
-$|\cdot|$ denotes Lebesgue measure. Take the union of all open
-intervals $J\subset O$ with $|J\setminus E|>\epsilon|J|$.
-It contains every point of $E$ at which the upper density of the
-complement exceeds $\epsilon$. For each compact subset of this
-union take a finite subcover. Repeatedly keep a longest interval
-and discard all that meet it. Each discarded interval lies inside
-the concentric triple of the interval that caused its removal.
+Intersecting with increasing bounded intervals reduces the proof to
+bounded $E$. Fix $\epsilon,\delta>0$ and choose an open set $O\supset E$
+with $|O\setminus E|<\delta$, where $|\cdot|$ denotes Lebesgue measure.
+The union of the open intervals $J\subset O$ with
+$|J\setminus E|>\epsilon|J|$ contains every point of $E$ at which
+the upper density of the complement exceeds $\epsilon$.
+
+Cover any compact subset of this union by finitely many of these
+intervals. Repeatedly retain a longest remaining interval and discard
+all intervals that meet it. Tripling the length of each retained
+interval about its center covers all the intervals discarded with it.
 The retained intervals are disjoint and have total length at most
-$\delta/\epsilon$ since their parts outside $E$ lie in $O\setminus E$.
-Thus the compact set has measure at most $3\delta/\epsilon$.
-By inner regularity the same holds for the union.
-Let $\delta\downarrow0$ and then take a countable
-sequence $\epsilon\downarrow0$.
+$\delta/\epsilon$, since their parts outside $E$ lie in $O\setminus E$.
+Thus the compact set has measure at most $3\delta/\epsilon$. By inner
+regularity, the same bound holds for the union. Letting
+$\delta\downarrow0$ shows that the exceptional points form a null
+set for each fixed threshold. Taking a countable sequence
+$\epsilon\downarrow0$ proves the lemma.
 \end{proof}

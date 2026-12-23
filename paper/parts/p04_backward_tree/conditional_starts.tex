@@ -1,52 +1,51 @@
 \section{Starting points at a given date}\label{sec:conditional_starts}
 
 Exactly two positive integers first reach $1$ in four shortcut steps.
-Reading backwards, we must go through $2,4,8$ in that order,
-since the option $1\to2$ would give an earlier visit. The two
-predecessors of $8$ are $5$ and $16$. Their ratio $16/5$ is
-$3\cdot(16/15)$. The factor $3$ comes from the extra odd departure
-on the path from $5$, and $16/15=1+1/(3\cdot5)$ is its correction
-factor.
+Tracing the path backward, we must visit $2,4,8$ in that order,
+since the step $1\to2$ would imply an earlier visit to one. The
+predecessors of $8$ are $5$ and $16$. Their ratio $16/5$ equals
+$3\cdot(16/15)$. The factor $3$ accounts for the extra odd departure
+on the path from $5$, with correction factor $16/15=1+1/(3\cdot5)$.
 
-At a single central date the ratio $3$ persists in the limiting law
-of $x/X$. Each interval $(3^{-j-1},3^{-j}]$, $j\ge0$, receives its
-length in probability, yet the law at each limiting phase is carried
-by a closed set of length zero. This part of
-\cref{theorem_arrival_profile} follows by changing the cutoff in
-\cref{arrival_profile}. The uniform estimate in the date matters
+When we condition on a single central date, the factor $3$ reappears
+in the limiting law of $x/X$. Each interval $(3^{-j-1},3^{-j}]$,
+$j\ge0$, has probability equal to its length. For each limiting phase,
+the law is supported on a closed set of length zero. We obtain this
+part of \cref{theorem_arrival_profile} by changing the cutoff in
+\cref{arrival_profile}. We need an estimate uniform in the date
 because the conditioning event has probability of order
 $1/\sqrt{\log_2 X}$.
 
-For a single phase we use the gaps in the support to find
-the least period (\cref{conditional_least_period}). For several
-targets the same gaps distinguish disjoint branches
-(\cref{conditional_disjoint}). This gives cancellation of date
-counts and the translation law in \cref{conditional_rigidity,conditional_shift}.
-We then identify finite mixtures in \cref{conditional_identification}.
-The last part of the section gives a numerical bound for the
-product of the odd factors and its consequences.
+For a single phase, the gaps in the support determine the least period
+(\cref{conditional_least_period}). For several targets, the gaps
+distinguish disjoint branches (\cref{conditional_disjoint}). We use
+this distinction to characterize cancellation in the date counts
+and prove the translation law in
+\cref{conditional_rigidity,conditional_shift}. We then identify finite
+mixtures in \cref{conditional_identification}. A numerical bound on
+the product of the odd factors lets us recover the correction measure
+and separate the possible step counts at a given date.
 
 For visitors to $1$, Leen \cite[Corollary~9.1]{leen2026gaussian}
 gives the joint limit of $x/X$ and the standardized shortcut
 time as the product of the uniform and standard normal laws.
-His weighted calculation \cite[Theorem~A.15]{leen2026} gives the
-date profile for a fixed sampling weight on $x/X$ and a Fourier
-product criterion for the disappearance of the modulation. For the
-shortcut and ordinary clocks at $1$, taking initial intervals as
-weights already treats selections occupying a positive proportion
-of a central window, since the errors sum to $o(1)$. Here we
-condition in the other direction, allowing even one date.
+His weighted calculation \cite[Theorem~A.15]{leen2026} gives the date
+profile for a fixed sampling weight on $x/X$ and a Fourier product
+criterion for the modulation to vanish. For the shortcut and ordinary
+clocks at $1$, indicators of initial intervals suffice to treat selections
+that occupy a positive proportion of a central window, since the errors
+sum to $o(1)$. Here we condition on the selected dates and allow the
+selection to consist of a single date.
 
 \subsection{Selecting dates}
 
-Fix a positive integer $y$ prime to three. Draw $x$ uniformly among
-the positive integers through $X$. Up to the first shortcut visit
-to $y$, including a possible visit at time zero, let $e,j$ count
-the even and odd departures. Fix relatively prime nonnegative
-integers $a,b$ and put $C_y=ae+bj$, with $C_y=\infty$ if $x$
-never visits $y$.
-Recall the parameters of \cref{arrival_profile}. With $ar+bs=1$
-in integers, put
+Fix a positive integer $y$ prime to three. Draw $x$ uniformly from the
+positive integers up to $X$. Before the first shortcut visit to $y$,
+let $e,j$ count the even and odd departures, respectively. We allow a
+visit at time zero. For relatively prime nonnegative integers $a,b$, set
+$C_y=ae+bj$, with $C_y=\infty$ if $x$ never visits $y$.
+We use the parameters of \cref{arrival_profile}. Choose an integer
+solution of $ar+bs=1$ and set
 \[
  \begin{aligned}
  P&=b+a(\theta-1), & Q&=2^P,
@@ -71,9 +70,9 @@ on this circle define
 \end{equation}
 and set $F_\eta(0)=0$. Write $F_z$ for $F_{\boldsymbol\delta_z}$.
 
-Fix $M>0$. Choose any nonempty set $E_X$ of integer dates in
-$|N-Av|\le M B_v$. Define the selected phase law using only the
-Gaussian weights,
+Fix $M>0$ and let $E_X$ be any nonempty set of integer dates in the
+window $|N-Av|\le M B_v$. Using only the Gaussian weights, we define
+the phase law of the selection by
 \[
  z_N=[\omega N-v]_P,\qquad
  p_N=\varphi\left(\frac{N-Av}{B_v}\right),\qquad
@@ -90,21 +89,25 @@ As $X\to\infty$, uniformly in the selection and $0\le c\le1$,
 \]
 The conditional law of $z_{C_y}$ is within $o(1)$ in total variation
 of $\Omega\,d\eta_X/Z_{\eta_X}$. Along any subsequence with
-$\eta_X\Rightarrow\eta$ the distribution functions converge
-uniformly to $F_\eta$.
+$\eta_X\Rightarrow\eta$, the conditional distribution functions of
+the normalized starting point converge uniformly to $F_\eta$.
 
-For every Borel probability $\eta$ on $\R/P\Z$ the law with
-distribution function $F_\eta$ is
-atomless and has exact dimension one. It satisfies
-$F_\eta(c/Q)=F_\eta(c)/Q$. For a single date with $z_N\to z$ the
-limit $F_z$ is singular continuous with compact null support. For an
-arithmetic progression of dates of fixed positive step and length
-tending to infinity the limit is uniform on $[0,1]$.
+For every Borel probability $\eta$ on $\R/P\Z$, the law with distribution
+function $F_\eta$ is atomless and has exact dimension one. Its distribution
+function satisfies
+\[
+ F_\eta(c/Q)=F_\eta(c)/Q.
+\]
+For a single date with $z_N\to z$, the limiting law with
+distribution function $F_z$ is singular continuous with compact null
+support. For an arithmetic progression of dates with fixed positive
+step and length tending to infinity, the limiting law is uniform
+on $[0,1]$.
 
-In general the limit $F_\eta$ is uniform if and only if the
-difference modulo $P$ of independent draws from $\eta$ and $\nu$
-has Haar probability law. Along the full sequence of selections
-the conditional law of $x/X$ tends to uniform if and only if
+In general, $F_\eta$ is the uniform distribution function if and only
+if the difference modulo $P$ of independent draws from $\eta$ and $\nu$
+has Haar probability law. Along the full sequence of selections, the
+conditional law of $x/X$ converges to the uniform law if and only if
 \[
  \widehat\eta_X(k)\overline{\widehat\nu(k)}\longrightarrow0
  \qquad (k\in\Z\setminus\{0\}).
@@ -112,99 +115,111 @@ the conditional law of $x/X$ tends to uniform if and only if
 \end{theorem}
 
 \begin{proof}
-Changing the cutoff gives the distribution function. To see the
-measure it defines, we retain the phase of the correction and sum
-over all possible scales of the starting point.
+Comparing two cutoffs gives the conditional distribution function.
+To identify the underlying measure, we retain the phase of the
+correction and sum over the possible scales of the starting point.
 
 \smallskip
 \noindent\emph{Two cutoffs.}
 Let $L_N(Y)$ count the positive integers $x\le Y$ with $C_y=N$.
-Uniformly on the given window and $0<c\le1$,
+Uniformly for dates in the given window and for $0<c\le1$,
 \begin{equation}\label{conditional_cutoff}
  \frac{B_v}{d(y)X}L_N(cX)
    =c\,p_N\Omega(z_N-\log_2 c)+o(1).
 \end{equation}
-Indeed, for $c\ge\delta>0$ apply \cref{arrival_profile} at $cX$.
-The height changes by $\log_2 c$, the scale ratio is
+For $c\ge\delta>0$, we apply \cref{arrival_profile} at $cX$. The
+height changes by $\log_2 c$, the ratio of the two scales is
 $1+O_\delta(1/v)$ and the standardized date changes by
-$O_{\delta,M,a,b}(1/\sqrt v)$. The phase shift remains in the
-formula. For $c<\delta$ the left side is bounded by its value at
-$\delta$ and the main term is $O(\delta)$. Let $\delta$ decrease
-to zero.
+$O_{\delta,M,a,b}(1/\sqrt v)$. We retain the phase shift in the main
+term. For $c<\delta$, the left side is at most its value at $\delta$,
+and the main term is $O(\delta)$. Letting $\delta$ decrease to zero
+gives the uniform estimate.
 
 At $c=1$ the main term is bounded below by
-$\varphi(M)(\ln Q)/(Q-1)>0$, so every date occurs. Sum
-\eqref{conditional_cutoff} over the selection and divide by the same
-sum at $1$. The errors cost $o(|E_X|)$ against a denominator
-of order $|E_X|$. The same estimate for the sum of the absolute
-errors at $1$ proves the total variation assertion. As $\Omega$ is
-continuous on the circle, weak convergence of $\eta_X$ gives uniform
-convergence of its integrals against all translates of $\Omega$. Indeed
-these translates have a finite uniform $\epsilon$-net for each
-$\epsilon>0$. This proves the asserted uniform convergence in $c$.
+$\varphi(M)(\ln Q)/(Q-1)>0$, so every date occurs for sufficiently
+large cutoffs. Summing \eqref{conditional_cutoff} over the selection
+and dividing by the corresponding sum at $1$ gives the conditional
+distribution function. The errors sum to $o(|E_X|)$ and the denominator
+has order $|E_X|$. At $1$ the same bound holds for the sum of the
+absolute errors, which proves the total variation estimate. Since
+$\Omega$ is continuous on the circle, weak convergence of $\eta_X$
+implies convergence of the integrals uniformly over all translates
+of $\Omega$. Indeed, these translates admit a finite uniform
+$\epsilon$-net for every $\epsilon>0$. The conditional distribution
+functions therefore converge uniformly in $c$.
 
 \smallskip
 \noindent\emph{The scales.}
-Let $\xi$ be the law of $[z-r']_P$ for independent $z\sim\eta$,
-$r'\sim\nu$. It is atomless by conditioning on $z$, since $\nu$
-is atomless by \cref{arrival_support}. We have
-$Z_\eta=\int f\,d\xi$. Draw $q\in[0,P)$ with law $f\,d\xi/Z_\eta$
-and, independently, draw an integer $L$ with
+Let $\xi$ be the law of $[z-r']_P$ for independent $z\sim\eta$ and
+$r'\sim\nu$. Conditioning on $z$ shows that this law is atomless,
+since $\nu$ is atomless by \cref{arrival_support}. The normalizing
+constant is $Z_\eta=\int f\,d\xi$. Draw $q\in[0,P)$ with law
+$f\,d\xi/Z_\eta$ and, independently, an integer $L$ with
 \[
  \Pr(L=j)=(1-Q^{-1})Q^{-j}\qquad(j\ge0).
 \]
-We claim that $U=Q^{-L}2^q/Q$ has distribution function $F_\eta$.
-Indeed for each $q$ the point $u_j=2^qQ^{-j-1}$ contributes weight
+The random variable
+\[
+ U=Q^{-L}2^q/Q
+\]
+has distribution function $F_\eta$. For each $q$, the point
+$u_j=2^qQ^{-j-1}$ contributes weight
 \[
  \frac{f(q)}{Z_\eta}(1-Q^{-1})Q^{-j}
      =\frac{(\ln Q)u_j}{Z_\eta}
 \]
-against $d\xi(q)$. Off the single tie $q=[\log_2 c]_P$, the largest
-$u_j\le c$ is $c\,2^{[q-\log_2 c]_P}/Q$. Summing the geometric
-series over these points gives $c f(q-\log_2 c)/Z_\eta$. The tie
-has zero mass. Integration gives \eqref{conditional_distribution}.
-In particular the law is atomless, and $L=\lfloor-\log_Q U\rfloor$
-almost surely. Each interval $(Q^{-j-1},Q^{-j}]$ receives its
-length in probability. Given that interval, $Q^jU$ has the same
-law for every $j$. This proves the scaling identity.
+against $d\xi(q)$. Except at $q=[\log_2 c]_P$, the largest point
+$u_j\le c$ is $c\,2^{[q-\log_2 c]_P}/Q$. Summing the geometric series
+over all points up to the cutoff gives $c f(q-\log_2 c)/Z_\eta$.
+The exceptional phase has measure zero. Integration over the phase
+gives \eqref{conditional_distribution}. In particular, the law is
+atomless and $L=\lfloor-\log_Q U\rfloor$ almost surely. Each interval
+$(Q^{-j-1},Q^{-j}]$ therefore has probability equal to its length.
+Conditional on membership in that interval, $Q^jU$ has the same law
+for every $j$, which proves the scaling identity.
 
 On $0<q<P$ the map $q\mapsto m=2^q/Q$ is bi-Lipschitz onto
 $(1/Q,1)$, and
 \[
  f(q)\frac{dq}{P}=\frac{Q}{Q-1}\,dm.
 \]
-Consequently $U$ is uniform exactly when $\xi=dq/P$. For necessity
-restrict to the top interval and divide by the strictly positive
-weight $f$. This gives a constant multiple of Haar measure, and the
-constant is one by total mass. The same restriction and rescaling
-show that the law of $U$ is absolutely continuous, or singular,
-exactly when $\xi$ has the respective property. With the convention
-$\widehat\xi(k)=\int\exp(-2\pi\mathrm i kq/P)\,d\xi(q)$ we have
-$\widehat\xi(k)=\widehat\eta(k)\overline{\widehat\nu(k)}$.
+Thus $U$ is uniform if and only if $\xi=dq/P$. For necessity, restrict
+the uniform law to the top interval, pull it back to the circle and
+divide by the strictly positive weight $f$. The difference law
+is therefore a multiple of Haar measure, and normalization fixes
+the constant at one. The same restriction and rescaling show that
+the law of $U$ is absolutely continuous, or singular, exactly when
+$\xi$ has the corresponding property. With the Fourier convention
+\[
+ \widehat\xi(k)=\int\exp(-2\pi\mathrm i kq/P)\,d\xi(q),
+\]
+independence gives
+\[
+ \widehat\xi(k)=\widehat\eta(k)\overline{\widehat\nu(k)}.
+\]
 Uniqueness of Fourier coefficients gives the criterion for each
-limit. Since every sequence of phase laws has a weakly convergent
-subsequence, the stated criterion for the full sequence follows.
+subsequential limit. The criterion for the full sequence follows
+because every sequence of phase laws has a weakly convergent subsequence.
 
 \smallskip
 \noindent\emph{Support.}
-For $u\in(0,1)$ the map $u\mapsto[\log_2 u]_P$ is locally a
-homeomorphism onto an arc. On this arc the weight of the local
-inverse is $(\ln Q)u/Z_\eta$ by the calculation above. This holds
-across the cut at $0$ on the circle as well, since $\xi$ has no
-atom there. Hence the support of $U$ is
+For $u\in(0,1)$, the map $u\mapsto[\log_2 u]_P$ is locally a
+homeomorphism onto an arc. By the preceding calculation, the weight
+of the local inverse on this arc is $(\ln Q)u/Z_\eta$. The formula also holds
+across the cut at $0$ on the circle, since $\xi$ has no atom there.
+Hence the support of $U$ is
 \begin{equation}\label{conditional_support_formula}
  \overline{\{u\in(0,1):[\log_2 u]_P\in\operatorname{supp}\xi\}}
                  \quad\text{in }[0,1],
 \end{equation}
-where the closure handles both endpoints by atomlessness.
-For $\eta=\boldsymbol\delta_z$, the phase support here is
-$z-\operatorname{supp}\nu$. Its inverse image is relatively
-closed in $(0,1)$ and null on each geometric interval, by
-\cref{arrival_support}. Adding the endpoints still gives a null
-set.
+where atomlessness allows us to recover the support at both endpoints
+by taking the closure. For $\eta=\boldsymbol\delta_z$, the phase
+support is $z-\operatorname{supp}\nu$. Its inverse image is relatively
+closed in $(0,1)$ and null on each geometric interval by
+\cref{arrival_support}. Adding the endpoints leaves a set of length zero.
 
-There is a related constraint even in the finite sample. Let $K_y$
-be the closure of \emph{all} first-visit values $D_x^{(y)}$.
+A support constraint also holds in each finite sample. Let $K_y$ be the
+closure of \emph{all} first-visit values $D_x^{(y)}$.
 Since $w=e-(\theta-1)j\equiv\omega N\pmod P$ at $C_y=N$ and
 $x/X=2^{w-v}D_x^{(y)}$, we have
 \[
@@ -217,142 +232,154 @@ therefore a compact null set containing every such $x/X$.
 
 \smallskip
 \noindent\emph{Dimension.}
-We verify that mixing the translations preserves exact dimension
-one. Rescale the circle to length one. Fix $0<\alpha<\beta<1$.
+To show that mixtures of translates preserve exact dimension one,
+rescale the circle to length one and fix $0<\alpha<\beta<1$.
 By \cref{arrival_support}, $\nu$ has exact dimension one. Restrict
-it to the points $r'$ where $\nu(B(r',t))\le t^\beta$ for every
-$0<t<1/m$. These restrictions increase to $\nu$ as $m\to\infty$.
-Each restriction assigns mass $O_m(h^\beta)$ to every interval of
-length $h$, by centering a ball of radius $2h$ at any retained
-point in the interval.
-Reflection and averaging over translations by $\eta$ preserve these
-bounds. Thus $\xi$ is the increasing limit of measures $\xi_m$
-with the same bounds.
+this measure to the points $r'$ where $\nu(B(r',t))\le t^\beta$
+for every $0<t<1/m$. By exact dimensionality, these restrictions
+increase to $\nu$ as $m\to\infty$. Each restriction assigns mass
+$O_m(h^\beta)$ to every interval of length $h$, as we see by
+centering a ball of radius $2h$ at any retained point in the interval.
+Reflection and averaging over translations by $\eta$ preserve the
+interval bounds. Thus $\xi$ is the increasing limit of measures
+$\xi_m$ satisfying the same bounds.
 
-At mesh $h=2^{-n}$ at most $h^{-\alpha}$ cells have $\xi$-mass
-greater than $h^\alpha$. Enlarge each of these cells by its two
-neighbors. Their union has $\xi_m$-mass $O_m(h^{\beta-\alpha})$,
-summable in $n$. The limsup is null for every $\xi_m$ and hence
-for $\xi$. For $d>1$ the cells of mass below $h^d$ have total
-$\xi$-mass at most $h^{d-1}$, also summable. Thus for $\xi$-almost
-every $q$, eventually
+At mesh $h=2^{-n}$, at most $h^{-\alpha}$ cells have $\xi$-mass
+greater than $h^\alpha$. Enlarge each such cell by its two neighbors.
+The union of the enlarged cells has $\xi_m$-mass
+$O_m(h^{\beta-\alpha})$, summable in $n$. The limsup of these unions
+is null for every $\xi_m$ and hence for $\xi$. For $d>1$, the cells
+of mass below $h^d$ have total $\xi$-mass at most $h^{d-1}$, also
+summable. Up to endpoints, a ball whose radius equals the mesh length
+contains the cell in which its center lies and meets only that cell
+and its two neighbors. Thus for $\xi$-almost every $q$ and all sufficiently
+fine meshes,
 \[
  h^d\le\xi(B(q,h))\le3h^\alpha.
 \]
-Interpolate between dyadic radii and take $\alpha,d$ to one.
-This proves exact dimension one for $\xi$. The bounded positive
-weights and bi-Lipschitz changes on each open geometric interval
-give it for $U$, since the endpoints have mass zero.
+Interpolating between dyadic radii and letting $\alpha,d$ tend to one
+proves that $\xi$ has exact dimension one. The bounded positive weights
+and bi-Lipschitz changes of variable on each open geometric interval
+preserve this dimension for the law of $U$, since the endpoints have
+mass zero.
 
 \smallskip
 \noindent\emph{Progressions.}
 On $m$ consecutive terms of a progression of fixed step $l\ge1$,
-every nonconstant character of $z_N$ has bounded partial sums,
-uniformly in the starting point. Indeed its ratio at frequency
-$k\ne0$ is $\exp(-2\pi\mathrm i kl\omega/P)\ne1$ by the irrationality
-of $\omega/P$. The weights $p_N$ are unimodal with bounded total
-variation. Summation by parts keeps each weighted sum bounded,
-while the sum of the weights is at least $m\varphi(M)$. Thus
-$\eta_X$ tends to Haar probability when $m\to\infty$. The
+each nonconstant character of $z_N$ has bounded partial sums,
+uniformly in the initial date. At frequency $k\ne0$, the terms
+form a geometric progression with ratio
+$\exp(-2\pi\mathrm i kl\omega/P)\ne1$ by the irrationality of
+$\omega/P$. The weights $p_N$ are unimodal with bounded total
+variation. By summation by parts, each weighted character sum remains
+bounded, whereas the weights sum to at least $m\varphi(M)$. Thus
+$\eta_X$ converges to Haar probability as $m\to\infty$, and the
 criterion gives the uniform limit.
 \end{proof}
 
 \subsection{Examples of selections}
 
-At one central date the result reads
+For a single central date we obtain
 \[
  \Pr(x/X\le c\mid C_y=N)
    =c\,\frac{\Omega(z_N-\log_2 c)}{\Omega(z_N)}+o(1)
    \qquad(0<c\le1).
 \]
-For $m$ fixed consecutive dates with the first phase tending to $z$,
-the Gaussian weights have ratios tending to one. The limit is the
-mixture of $F_{z+i\omega}$ with weights proportional to
-$\Omega(z+i\omega)$, $0\le i<m$. In fact boundedly many dates
-give only singular limits, since every subsequential phase limit
-is supported on at most that many points. For growing blocks the
-uniform limit uses the identity
+For a block of $m$ consecutive dates with fixed length and first phase
+tending to $z$, the ratios of the Gaussian weights tend to one. The
+limit is a mixture of the $F_{z+i\omega}$ with weights proportional to
+$\Omega(z+i\omega)$, $0\le i<m$. More generally, a bounded number of
+dates gives only singular limits, since every subsequential limit of
+the phase laws is supported on at most that many points. For blocks of
+growing length the uniform limit corresponds to the identity
 \[
  \int_0^P F_z(c)\Omega(z)\,\frac{dz}{P}=c .
 \]
 Omitting $\Omega(z)$ gives a strictly larger average for $0<c<1$
-whenever $-\log_2 c$ is not a period of $\Omega$. Indeed the
-continuous function $\ln(\Omega(z-\log_2 c)/\Omega(z))$ then has
-mean zero and is nonconstant. Apply strict convexity of the
-exponential. Convergence to the uniform law is weak. Each finite
-sample has total variation distance one from it.
+whenever $-\log_2 c$ is not a period of $\Omega$. In that case the
+continuous function $\ln(\Omega(z-\log_2 c)/\Omega(z))$ is nonconstant
+and has mean zero, so the mean of its exponential exceeds one by strict
+convexity. Convergence to the uniform law is weak. Every finite sample
+has total variation distance one from the uniform law.
 
-Even a growing number of dates may give a singular limit.
-Prescribe any $m\to\infty$ with $m=o(\sqrt v)$. In the full
-window select the $m$ phases nearest to a fixed $z$ in circle
-distance. Every fixed neighborhood of $z$ eventually contains
-$\gg\sqrt v$ dates by the progression argument for the full window.
-Hence $\eta_X\Rightarrow\boldsymbol\delta_z$. Selecting $m$
-consecutive dates instead gives the uniform limit.
+A growing number of dates can also give a singular limit. For any
+$m\to\infty$ with $m=o(\sqrt v)$, select the $m$ dates in the full
+window whose phases are closest to a fixed $z$ in circle distance.
+By the progression argument for the full window, every fixed
+neighborhood of $z$ eventually contains the phases of $\gg\sqrt v$
+dates. Hence $\eta_X\Rightarrow\boldsymbol\delta_z$. Selecting $m$
+consecutive dates gives the uniform limit.
 
-If $|E_X|\gg\sqrt v$, every subsequential limit $\eta$ is
-bounded above by a constant times Haar probability. Indeed compare
-sums of nonnegative continuous tests to those on the full window
-and use $p_N\ge\varphi(M)$. The difference law $\xi$ has the same
-bound and $F_\eta$ is absolutely continuous. Uniformity may still
-fail. Since $\nu$ is singular, some $\widehat\nu(k)$ with $k\ne0$
-is nonzero. Select all dates whose phases lie on a fixed arc of
-length strictly between $0$ and $P/(2|k|)$. This selects a positive
-proportion. The $k$th character takes values on an arc of angle
-strictly less than $\pi$. After rotation its real part is bounded
-below by a positive constant throughout the selected arc.
-The criterion in \cref{conditional_start_law} excludes a uniform
-limit even on a subsequence.
+If $|E_X|\gg\sqrt v$, every subsequential limit $\eta$ is bounded above
+by a constant times Haar probability. To see this, compare the weighted
+sums of nonnegative continuous functions on the selection and on the
+full window, using $p_N\ge\varphi(M)$ to bound the normalizing sum from
+below. The difference law $\xi$ satisfies the same bound, so $F_\eta$
+is absolutely continuous. Uniformity can still fail. Since $\nu$ is
+singular, some $\widehat\nu(k)$ with $k\ne0$ is nonzero. Select all
+dates whose phases lie on a fixed arc of length strictly between $0$
+and $P/(2|k|)$. These dates occupy a positive proportion of the window.
+The $k$th character maps the selected arc into an arc of angle strictly
+less than $\pi$. After rotation its real part is bounded below by a
+positive constant throughout the selected arc. The criterion in
+\cref{conditional_start_law} therefore excludes a uniform limit on
+any subsequence.
 
 \smallskip
 \noindent\emph{Odd starts and ordinary time.}
-The central-window conclusions apply to uniform odd starts as well.
-Indeed the two-cutoff proof uses just \cref{arrival_profile} for
-that sample, with the common density of odd integers canceling in
-the ratio. For the first visit under $\Col$ to an even $y$, use
-$(a,b)=(1,2)$ at $y/2$ and shift each selected date from $N$ to
-$N+1$ as in \cref{arrival_profile}. The height becomes $v+1$, so
-the phase is unchanged with $\omega=1$ and the Gaussian weights
-change by $o(1)$ uniformly. The possible exception $x=y/2$ costs
-at most one start against $\gg X/\sqrt v$ in the conditioning
-event. The profile in the ratio is that for $y/2$.
+The central-window conclusions also hold for uniformly sampled odd
+starts. Applying \cref{arrival_profile} to this sample at both cutoffs
+gives the same ratio, since the density of odd integers cancels.
+For the first visit under $\Col$ to an even $y$, we use $(a,b)=(1,2)$
+at $y/2$ and shift each selected date from $N$ to $N+1$ as in
+\cref{arrival_profile}. The height becomes $v+1$, so for $\omega=1$
+the phase is unchanged and the Gaussian weights change by $o(1)$
+uniformly. The possible exception $x=y/2$ affects at most one of
+the $\gg X/\sqrt v$ starts in the conditioning event. The ratio
+uses the profile for $y/2$.
 
 \smallskip
 \noindent\emph{Holding the integer date fixed.}
-Return to all positive starts. A specified central date grows with
-$X$. If instead $N$ stays fixed, then for $a>0$ every qualifying
-start satisfies $x\le y2^{N/a}$. Thus $x/X$ tends to zero whenever
-the event is nonempty. The same limit holds for $(a,b)=(0,1)$,
-although the set of starts is unbounded.
+For the sample of all positive starts, a central date grows with $X$.
+If $N$ stays fixed and $a>0$, every qualifying start satisfies
+$x\le y2^{N/a}$. Thus $x/X$ tends to zero whenever the event is
+nonempty. The same limit holds for $(a,b)=(0,1)$, although the set
+of starts is unbounded.
 
-Indeed, fix $j=N$. For $cX\le x\le X$ with $c>0$ fixed we have
-$w=v+O_c(1)$ since $D_*\le D_x^{(y)}\le1$. This allows boundedly
-many lengths and $O_{c,j}(v^j)$ parity words. Each word fixes at
-most one start ending at $y$. To obtain $\gg_j v^{j+1}$ starts
-through $X$, work backwards from $y$. At each of $j$ stages take
-$m$ doublings from the current $u$ followed by the odd predecessor
-$(2^{m+1}u-1)/3$, with $2\le m\le v/(j+1)$. Exactly two classes
-of $m$ modulo six give an integer prime to three, since $2$
-generates the units modulo nine and $2^{m+1}u$ must be $4$ or $7$
-modulo nine. All new sites exceed $u$ and are at most $2^m u$.
-Finish with any number of doublings up to $v/(j+1)$. Each path
-uses sites at most $y2^v=X$ and gives a first visit. Different
-choices give different words and hence distinct starts. This
-also works for $j=0$. The ratio of the two counts tends to zero
-for each $c>0$.
+To prove the last assertion, fix $j=N$. For $cX\le x\le X$ with
+$c>0$ fixed, we have $w=v+O_c(1)$ since $D_*\le D_x^{(y)}\le1$.
+This leaves a bounded number of possible lengths and
+$O_{c,j}(v^j)$ parity words. For each word, at most one start ends
+at $y$.
+
+To construct $\gg_j v^{j+1}$ starts up to $X$, work backward from $y$.
+At each of $j$ stages, take $m$ doublings from the current site $u$
+followed by the odd predecessor
+\[
+ (2^{m+1}u-1)/3,
+\]
+where $2\le m\le v/(j+1)$. Exactly two classes of $m$ modulo six
+give an integer prime to three, since $2$ generates the units modulo
+nine and $2^{m+1}u$ must be $4$ or $7$ modulo nine. All new sites
+exceed $u$ and are at most $2^m u$.
+Finish with any number of doublings up to $v/(j+1)$. All sites on each
+path are at most $y2^v=X$, and the path gives a first visit. Different
+choices give different words and hence distinct starts. The construction also
+works for $j=0$. The fraction of starts in the upper range therefore
+tends to zero for every $c>0$.
 
 \subsection{What the gaps determine}
 
-The first-visit times are integers. We will also need the least
-period of the profile as a function of a \emph{real} variable.
-It can be read off from a single gap in a closed set of length zero.
+First-visit times are integers, but the profile is a function of a
+\emph{real} variable. A single gap in a closed set of length zero
+suffices to determine the least period of the profile.
 
 \begin{proposition}[Ends of gaps and the least period]
 \label{conditional_least_period}
-Let $S_y$ be the inverse image in $\R$ of the support of
-$\nu_{y,P}$ on $\R/P\Z$. For each component $(r-\delta,r)$ of
-$\R\setminus S_y$ there is a start $x\in P(y)$ with $x\ge y$,
-$3\nmid x$ and an integer $k$ such that
+Let $S_y$ be the inverse image in $\R$ of the support of $\nu_{y,P}$
+on $\R/P\Z$. For each component $(r-\delta,r)$ of $\R\setminus S_y$,
+there exist a start $x\in P(y)$ satisfying $x\ge y$ and $3\nmid x$
+and an integer $k$ such that
 \[
      r=-\log_2 D_x^{(y)}+kP,\qquad
      2^r=\frac{2^{t_y(x)}y}{3^{J_{t_y(x)}(x)}x}\,Q^k\in\mathbb Q.
@@ -363,50 +390,54 @@ $\Omega_{y,P}$, even if one step cost is zero.
 
 \begin{proof}
 Write $L(x)=-\log_2 D_x^{(y)}$. By \cref{arrival_support}(a)--(b),
-$S_y$ is nonempty, closed and null. It is the closure of the
-points $L(x)+kP$ with $x,k$ as in the statement. Indeed the
-support on the circle is the continuous image of a compact
-support, and each short arc lifts to an interval around any
-chosen representative.
+$S_y$ is nonempty, closed and null. It is the closure of the points
+$L(x)+kP$ with $x,k$ as in the statement. Indeed, the support on the
+circle is the continuous image of the compact support of the correction
+measure. Each sufficiently short arc lifts to an interval around any
+chosen representative of its center.
 
 Fix $0<\epsilon<\delta$. Among the points $L(x)+kP$ in
-$[r,r+\epsilon)$ choose one of least first-visit time.
-Such points exist by closure and the gap to the left.
-If $x\ge2y$, then $Tx\ge y$ and $3\nmid Tx$. The point
+$[r,r+\epsilon)$, choose one whose start has minimal first-visit
+time. Such points exist by the closure description and the gap to the
+left. If $x\ge2y$, then $Tx\ge y$ and $3\nmid Tx$. The point
 $L(Tx)+kP$ belongs to $S_y$ and is no larger than $L(x)+kP$.
-Its visit time is one less. By minimality it lies below $r$,
-so it is at most $r-\delta$. Hence
+Since its start reaches the target one step earlier, the point must
+lie below $r$ by minimality and thus at or below $r-\delta$ by the
+gap condition. Hence
 \[
   \delta\le L(x)-L(Tx)
           \le \log_2\left(1+\frac1{3x}\right).
 \]
-This bounds $x$ independently of $\epsilon$. The other possibility
-$x<2y$ is already bounded. Only finitely many lifts of these
-finitely many values meet $[r,r+\delta]$. Letting $\epsilon$
-decrease to zero shows that $r$ itself is one of them.
+This bounds $x$ independently of $\epsilon$, as does the alternative
+$x<2y$. The resulting finite set of values has only finitely many
+lifts in $[r,r+\delta]$. Letting $\epsilon$ decrease to zero shows
+that $r$ is one of these lifts.
 
-Any period $h$ of $S_y$ permutes its gaps of a given length.
-Take one gap. Its translates by multiples of $h$ are equal or
-disjoint modulo $P$, so there are only finitely many. Write
-$h/P=m/n$ in lowest terms with $n>0$. The endpoints $r,r+h$
-give $2^h\in\mathbb Q$. Since
+Any period $h$ of $S_y$ permutes the gaps of a given length. The
+translates of one gap by multiples of $h$ are equal or disjoint
+modulo $P$, so there are only finitely many distinct translates.
+Some positive integer multiple of the period therefore returns the
+gap to itself on the circle. Write $h/P=m/n$ in lowest terms with $n>0$.
+Applying the endpoint formula at $r,r+h$ gives $2^h\in\mathbb Q$. Since
 \[
   (2^h)^n=Q^m=2^{(b-a)m}3^{am},
 \]
 the valuations at two and three give $n\mid b-a$ and $n\mid a$.
-Thus $n=1$. By \cref{arrival_support}(c) we have
+Coprimality of the step costs gives $n=1$. By \cref{arrival_support}(c)
+we have
 \begin{equation}\label{conditional_recovery}
          \nu=\frac{(\ln2)\Omega(z)\,dz-d\Omega}{\ln Q}.
 \end{equation}
 Every period of $\Omega$ therefore preserves $\nu$ and $S_y$.
-This proves both assertions.
+The two period groups coincide since both contain the given period.
 \end{proof}
 
-For a fixed $y$ the endpoint determines the odd part of $x$.
-In $y/2^r$, removing the factors of two and three leaves precisely
-this odd integer. Two possible starts would therefore be related
-by doublings. The intervening halvings stay above $y$ until the
-smaller start is reached, so they give the same correction.
+For fixed $y$, the right endpoint determines the odd part of $x$.
+Removing the powers of two and three from $y/2^r$ leaves precisely
+this odd integer. For any two such starts, the ratio of the larger to
+the smaller is therefore a power of two. The halvings from the larger
+start stay above $y$ until they reach the smaller start, so both
+starts give the same correction.
 
 \begin{lemma}[Independence on disjoint branches]\label{conditional_disjoint}
 Let $u$ range over finitely many positive integers prime to three
@@ -422,19 +453,19 @@ function $1$.
 \end{lemma}
 
 \begin{proof}
-By \eqref{conditional_recovery} a constant linear combination
-of the profiles gives the corresponding combination of translated
-probability measures equal to a constant times Lebesgue measure.
-The measures are singular, so both sides vanish. Suppose some
-coefficients are nonzero and take the union of the corresponding
-translated supports. This finite union is closed and null. Take a
-gap in its lift, with right endpoint $r$. Each participating support
-containing $r$ has a gap ending there. We claim that there can be
-only one such support.
+Suppose a finite linear combination of the profiles is constant. By
+\eqref{conditional_recovery}, the corresponding combination of
+translated probability measures is a constant multiple of Lebesgue
+measure. Each translated measure is singular, so both sides vanish.
+If some coefficients are nonzero, the union of the corresponding
+translated supports is a nonempty closed null set. Choose a gap in
+its lift with right endpoint $r$. Every support in this union that
+contains $r$ has a gap ending there. We show that only one triple
+can give such a support.
 
-Indeed, for each such triple put $s=\log_2 u+\omega h+\lambda P$.
+For each such triple, set $s=\log_2 u+\omega h+\lambda P$.
 By \cref{conditional_least_period}, $r+s$ corresponds to a start
-$x\ge u$ in $P(u)$ prime to three. Thus
+$x\ge u$ in $P(u)$ that is prime to three. Thus
 \[
      2^r=\frac{2^{t_u(x)}}{3^{J_{t_u(x)}(x)}x}\,
                 2^{-\omega h} Q^{k-\lambda}
@@ -443,15 +474,16 @@ for an integer $k$. Since $2^\omega$ is a product of integer
 powers of two and three, two representations force
 $Q^{\lambda-\lambda'}\in\mathbb Q$. The valuation argument in
 \cref{conditional_least_period} gives $\lambda=\lambda'$.
-Removing the powers of two and three then gives the same odd
-part for $x,x'$. The larger reaches the smaller by halving and
-belongs to both branches, so $u=u'$. The corrections at $u$
-coincide. Thus $\omega(h-h')\in P\Z$, which forces $h=h'$ by
-irrationality of $\omega/P$.
+Removing the powers of two and three then gives the same odd part
+for $x,x'$. The larger start reaches the smaller by halving and
+therefore belongs to both branches. Disjointness forces $u=u'$.
+The two corrections at $u$ coincide, so $\omega(h-h')\in P\Z$.
+This forces $h=h'$ by the irrationality of $\omega/P$.
 
-A small open arc about $r$ now meets only one participating
-support and has positive measure for that term. This contradicts
-vanishing of the combination.
+A sufficiently small open arc about $r$ meets only this support
+among those with nonzero coefficients. Its measure is positive
+for the corresponding term, contradicting the vanishing of the
+combination.
 \end{proof}
 
 \subsection{Proof of the rigidity theorem}\label{conditional_rigidity}
@@ -464,50 +496,56 @@ their Gaussian centers and widths.
 
 \smallskip
 \noindent\emph{The cut.}
-Let $\mathcal B$ consist of the targets and all defects of all $f_i$.
-Take the set $\mathcal D$ of sites that lie on the forward orbit of some
-member of $\mathcal B$ and can reach at least one target. Allow time zero
-in both conditions. This set is finite. An orbit from $\mathcal B$ that
-misses all targets contributes nothing. Otherwise it has a last
-visit to the targets or visits a target twice, in which case the
-orbit is finite. Include all sites of $\mathcal D$ in the exceptional set.
+Let $\mathcal B$ consist of the targets and the defects of all the
+$f_i$. Let $\mathcal D$ consist of the sites that lie on the forward
+orbit of some member of $\mathcal B$ and can reach at least one target.
+Both conditions allow time zero. The set is finite. An orbit from
+$\mathcal B$ that misses every target contributes nothing. An orbit
+with a last visit contributes only the sites up to that visit. If
+there are infinitely many visits, a target repeats and the orbit is
+finite. We include all sites of $\mathcal D$ in the exceptional set.
 
-Let $\mathcal U=\{u\notin \mathcal D:Tu\in \mathcal D\}$. There are at most $2|\mathcal D|$ such
-sites. No site of $\mathcal D$ reaches a member of $\mathcal U$, since that member
-would itself lie in $\mathcal D$. Hence on $P(u)$ the first entry to $\mathcal D$
-comes from $u$. The sets $P(u)$ are disjoint and cover exactly the
-starts outside $\mathcal D$ that reach a listed target.
-On $P(u)$ each $f_i$ is constant with
-value $f_i(u)$. Discard also the branches with $3\mid u$.
-They contain only the starts $2^j u$ for $j\ge0$.
-Together the exceptions have size $O(1+\ln X)$ through $X$ and
-include only finitely many integers prime to three.
+Define
+\[
+ \mathcal U=\{u\notin \mathcal D:Tu\in \mathcal D\}.
+\]
+There are at most $2|\mathcal D|$ such sites. No site of $\mathcal D$
+can reach a member of $\mathcal U$, since that member would itself
+belong to $\mathcal D$. Thus every start in $P(u)$ first enters
+$\mathcal D$ from $u$. The sets $P(u)$ are disjoint and cover exactly
+the starts outside $\mathcal D$ that reach a listed target.
+On $P(u)$ each $f_i$ is constant with value $f_i(u)$, since no
+defect occurs before entry. We also discard branches with $3\mid u$.
+They contain only starts of the form $2^j u$ for $j\ge0$.
+Altogether there are $O(1+\ln X)$ exceptions up to $X$, only
+finitely many of them prime to three.
 
 On each remaining branch and for each clock $c$ we now have
 \[
  A_{c,N}(x)=\sum_h \alpha_{c,u,h}\ind_{\{C^c_u(x)=N+h\}}
                          \qquad (x\in P(u)).
 \]
-The coefficient is the sum of $f_i(u)$ over the indices with
-$c_i=c$, $u\in P(y_i)$ and $h_i-C^c_{y_i}(u)=h$. Indeed the
-part after $u$ adds the fixed cost $C^c_{y_i}(u)$.
-If all the coefficients vanish, the first alternative follows.
+The coefficient of each indicator is the sum of $f_i(u)$ over the
+indices with $c_i=c$, $u\in P(y_i)$ and $h_i-C^c_{y_i}(u)=h$.
+Indeed, the path from $u$ to the target adds the fixed cost
+$C^c_{y_i}(u)$. If all coefficients vanish, the first alternative
+follows.
 
 \smallskip
 \noindent\emph{Separating the clocks.}
-Keep only clocks having some nonzero coefficient. Suppose there is
-at least one. Write $v_0=\log_2 X$ and now display the dependence
-on the clock as $P_c,\omega_c,A_c$ and
-$\beta_c=P_c/(2\gamma^{3/2})$, so $B_v=\beta_c\sqrt v$.
-By \cref{conditional_disjoint} each periodic function
+Suppose some coefficients are nonzero and retain the clocks for which
+this holds. Write $v_0=\log_2 X$ and indicate the dependence on the
+clock by $P_c,\omega_c,A_c$ and $\beta_c=P_c/(2\gamma^{3/2})$, so
+$B_v=\beta_c\sqrt v$. By \cref{conditional_disjoint}, each periodic
+function
 \[
  H_c(z)=\sum_{u,h}\alpha_{c,u,h}\,d(u)\,
            \Omega_{u,P_c}(z+\log_2 u+\omega_c h)
 \]
-is nonzero, since each $d(u)>0$ by \cref{theorem_b_densities}.
-The sums use only the retained branches, with $3\nmid u$.
-On the scale below the set $\mathcal D$ and the discarded branches
-contribute $O((1+\ln X)\sqrt{v_0}/X)=o(1)$.
+is not identically zero, since $d(u)>0$ for every term by
+\cref{theorem_b_densities}. The sum runs over the retained branches,
+with $3\nmid u$. After normalization, the sites of $\mathcal D$ and
+the discarded branches contribute $O((1+\ln X)\sqrt{v_0}/X)=o(1)$.
 Uniformly for dates comparable to $v_0$, \cref{arrival_profile} gives
 \begin{equation}\label{conditional_separate_clocks}
  \frac{\sqrt{v_0}}X\sum_{1\le x\le X} A_N(x)
@@ -515,33 +553,36 @@ Uniformly for dates comparable to $v_0$, \cref{arrival_profile} gives
     \varphi\left(\frac{N-A_cv_0}{\beta_c\sqrt{v_0}}\right)
     H_c(\omega_c N-v_0)+o(1).
 \end{equation}
-Indeed on branch $u$ the height is $v_0-\log_2 u$ and the
-date is $N+h$. These fixed changes affect the standardized
-argument by $O(v_0^{-1/2})$ uniformly in this range. We kept
-both changes in the phase.
+On branch $u$ the height is $v_0-\log_2 u$ and the date is $N+h$.
+These fixed shifts change the standardized date by $O(v_0^{-1/2})$
+uniformly in this range. The phase retains both shifts.
 
-Choose any remaining clock $c_0=(a_0,b_0)$.
-In particular every clock for which the separate identity fails
-at arbitrarily large starts prime to three is available, since
-there must be a nonzero coefficient on a retained branch. Put $s=a_0+b_0$,
-$A=s/(2\gamma)$ and $t_N=(N-Av_0)/\sqrt{v_0}$.
-In the interval $t_N\in I$ all terms with $A_c\ne A$ tend
-uniformly to zero. The other terms have envelopes
+Choose any retained clock $c_0=(a_0,b_0)$. In particular, we may
+choose any clock for which the separate identity fails at arbitrarily
+large starts prime to three, since each such clock has a nonzero
+coefficient on a retained branch. Set $s=a_0+b_0$, $A=s/(2\gamma)$
+and write
+\[
+ t_N=(N-Av_0)/\sqrt{v_0}.
+\]
+For $t_N\in I$, all terms with $A_c\ne A$ tend uniformly to zero.
+The remaining terms have Gaussian factors
 \[
        E_c(t)=\beta_c^{-1}\varphi(t/\beta_c).
 \]
-These functions are linearly independent on $I$. Indeed the
-$\beta_c$ are distinct by irrationality of $\theta$, and the
-exponentials in $t^2$ with distinct rates are independent by
-the Vandermonde determinant. Choose a real continuously
-differentiable $\psi$ of compact support in $I$ with
+These functions are linearly independent on $I$. Indeed, the
+$\beta_c$ are distinct by irrationality of $\theta$. The Vandermonde
+determinant gives linear independence of the exponentials in $t^2$
+with distinct rates. To isolate one clock, choose a real continuously
+differentiable function $\psi$ with compact support in $I$ such that
 \[
           \int\psi(t)E_c(t)\,dt=\ind_{\{c=c_0\}}
                      \qquad(A_c=A).
 \]
-To do this, multiply a linear combination of the $E_c$ by a
-nonnegative smooth function supported inside $I$ and positive
-on a subinterval. The resulting Gram matrix is positive definite.
+We can take a linear combination of the $E_c$ multiplied by a
+nonnegative smooth function supported inside $I$ and positive on
+a subinterval. The resulting Gram matrix is positive definite,
+so the coefficients can be chosen to satisfy these equations.
 
 For any fixed $j\bmod m$ we claim
 \begin{align}
@@ -553,51 +594,52 @@ For any fixed $j\bmod m$ we claim
        \frac1{P_{c_0}}\int_0^{P_{c_0}} H_{c_0}(z)^2\,dz>0.
        \label{conditional_average_clocks}
 \end{align}
-Insert \eqref{conditional_separate_clocks} and uniformly approximate
-the continuous periodic functions by trigonometric polynomials.
-The sum has $O(\sqrt{v_0})$ terms with prefactor $m/\sqrt{v_0}$,
-so the error of approximation can be made arbitrarily small.
-A product of two characters that is nonconstant on this progression
-has bounded partial sums, uniformly in the initial phases. Summation
-by parts against $\psi(t_N)E_c(t_N)$ gives a vanishing contribution.
-A constant product multiplies a Riemann sum tending to $\int\psi E_c$.
-Thus even exact coincidences of frequencies with other clocks do
-not contribute. For $c_0$ the irrationality of $\omega_{c_0}/P_{c_0}$
-leaves just the mean of $H_{c_0}^2$. This proves the claim.
+Substitute \eqref{conditional_separate_clocks} and approximate the
+continuous periodic functions uniformly by trigonometric polynomials.
+There are $O(\sqrt{v_0})$ terms with prefactor $m/\sqrt{v_0}$, so the
+total approximation error can be made arbitrarily small.
+If a product of two characters is nonconstant on the progression,
+its partial sums are bounded uniformly in the initial phases.
+Summation by parts against $\psi(t_N)E_c(t_N)$ then gives a vanishing
+contribution. A constant product multiplies a Riemann sum tending to
+$\int\psi E_c$. By the choice of the test function, this integral
+vanishes for the other clocks, even when their frequencies coincide
+with those of the chosen clock. For $c_0$, the irrationality of
+$\omega_{c_0}/P_{c_0}$ leaves only the mean of $H_{c_0}^2$.
 
-Let $S_N$ stand for the left side of
-\eqref{conditional_separate_clocks}. It is uniformly bounded
-on this window, say by $K$. If at most $\epsilon\sqrt{v_0}$
-dates of the chosen class there have $|S_N|\ge\delta$, the
-absolute value on the left of \eqref{conditional_average_clocks}
-is at most
+Let $S_N$ denote the left side of \eqref{conditional_separate_clocks}.
+It is uniformly bounded on this window, say by $K$. Suppose at most
+$\epsilon\sqrt{v_0}$ dates in the selected residue class and window
+satisfy $|S_N|\ge\delta$. Then the absolute value of the left side of
+\eqref{conditional_average_clocks} is at most
 \[
  \|\psi\|_\infty\|H_{c_0}\|_\infty
        \bigl(mK\epsilon+\delta|I|\bigr)+o(1).
 \]
-For sufficiently small fixed $\epsilon,\delta>0$ this contradicts
-the positive limit. Thus the second alternative holds.
-The first would give a bound $O(1+\ln X)$ for
-every unscaled sum, so the alternatives are exclusive.
+For sufficiently small fixed $\epsilon,\delta>0$, this bound
+contradicts the positive limit, proving the second alternative.
+The first alternative would bound every unscaled sum by
+$O(1+\ln X)$, so the two alternatives are mutually exclusive.
 \end{proof}
 
-The same dichotomy holds if one tests the sum of the absolute
-errors over all dates. More precisely, put
+The same dichotomy holds for the sum of absolute errors over all dates,
+defined by
 \[
                   E(X)=\sum_{N\in\Z}\left|\sum_{1\le x\le X}A_N(x)\right|.
 \]
 Each start contributes at most $\sum_i\|f_i\|_\infty$ to $E(X)$.
-In the first case $E(X)=O(1+\ln X)$, and in the second
-$E(X)\asymp X$. In particular, cancellation for each individual
-start outside a set of lower density zero, even after adding all
-the clocks together, forces the first alternative.
+In the first case $E(X)=O(1+\ln X)$, and in the second $E(X)\asymp X$.
+Thus cancellation at every start outside a set of lower density zero
+forces the first alternative, even if we test for cancellation only
+after summing over all clocks.
 
 \subsection{Reading the inverse tree from the profiles}\label{conditional_shift}
 
 \begin{proof}[Proof of \cref{theorem_profile_shifts}]
-Put all targets on the common phase scale $z=H-\log_2 X$,
-as in the theorem. We first give the correspondence on which
-all three parts rest. For a finite list of $y\in U_3$, $h\in\Z$ and real coefficients $b_{y,h}$,
+On the common phase scale $z=H-\log_2 X$, all three parts follow
+from a correspondence between profile identities and identities at
+individual starts. For a finite list of targets $y\in U_3$, shifts
+$h\in\Z$ and real coefficients $b_{y,h}$,
 \begin{align}
  \sum_{y,h} b_{y,h} G_y(z+h)&=0\quad\text{for all }z
       \label{conditional_profile_identity}\\
@@ -606,64 +648,70 @@ all three parts rest. For a finite list of $y\in U_3$, $h\in\Z$ and real coeffic
       \label{conditional_row_identity}
 \end{align}
 
-Indeed put $v_0=\log_2 X$. On any fixed central window the
-sum through $X$ of the left side of \eqref{conditional_row_identity},
-divided by $X$, is
+Set $v_0=\log_2 X$. On any fixed central window, summing the left
+side of \eqref{conditional_row_identity} over starts up to $X$ and
+dividing by $X$ gives
 \[
     g_{v_0}(N)\sum_{y,h} b_{y,h}G_y(N+h-v_0)+o(v_0^{-1/2}),
 \]
-by \cref{arrival_profile} and the bounded changes of date and
-height in \eqref{conditional_separate_clocks}. Thus
-\eqref{conditional_profile_identity} rules out the second
-alternative of \cref{theorem_date_rigidity}. Conversely, assume \eqref{conditional_row_identity}. A start
-$2^j m$ with $m$ odd and divisible by three enters $U_3$ at
-$(3m+1)/2$ after $j+1$ steps. Since all targets lie in $U_3$,
-the identity transfers to that start, with a shift of the date,
-as soon as $(3m+1)/2$ is large enough. Only $O(1+\ln X)$
-starts through $X$ remain. For any $z$ let $N$ tend to infinity
-and choose $v_0=\gamma N+O(1)$ with $N-v_0\equiv z\pmod\theta$.
-Then $g_{v_0}(N)\gg v_0^{-1/2}$, giving
+by \cref{arrival_profile} and the bounded changes of date and height in
+\eqref{conditional_separate_clocks}. Thus \eqref{conditional_profile_identity}
+rules out the second alternative of \cref{theorem_date_rigidity}, and
+the first alternative gives the identity at individual starts.
+
+Conversely, assume \eqref{conditional_row_identity}. A start $2^j m$
+with $m$ odd and divisible by three enters $U_3$ at $(3m+1)/2$ after
+$j+1$ steps. Since all targets lie in $U_3$, the identity transfers
+to this start with a shift in the date whenever $(3m+1)/2$ is large
+enough. This leaves only $O(1+\ln X)$ exceptional starts up to $X$.
+For any $z$, let $N$ tend to infinity and choose $v_0=\gamma N+O(1)$
+with $N-v_0\equiv z\pmod\theta$. Since $g_{v_0}(N)\gg v_0^{-1/2}$,
+the estimate for the normalized sum gives
 \eqref{conditional_profile_identity}.
 
-For independence take all shifts zero. Testing
+To prove linear independence, set all shifts to zero. Testing
 \eqref{conditional_row_identity} at $x=2^j u$, $N=j$ for large $j$
-leaves only the coefficient of $G_u$, since the first visit to $u$
-is then at $j$ and no other site occurs at that time.
+isolates the coefficient of $G_u$, since the first visit to $u$ is at
+$j$ and no other site occurs at that time.
 
 \smallskip
 \noindent\emph{Translation off the cycles.}
-For $k\ge0$ put $B_k(y)=\{u\in U_3:t_y(u)=k\}$. Each site
-has at most two parents, so $|B_k(y)|\le2^k$. For a site $y$
-lying on no cycle,
+For $k\ge0$, define the row
+\[
+ B_k(y)=\{u\in U_3:t_y(u)=k\}.
+\]
+Each site has at most two parents, so $|B_k(y)|\le2^k$. For a site
+$y$ on no cycle,
 \begin{equation}\label{conditional_ordinary_row}
                 R^kG_y=\sum_{u\in B_k(y)}G_u .
 \end{equation}
 Indeed, $T$ preserves $U_3$. A start in $U_3$ that first reaches
-$y$ at $N+k$ passes at $N$ through a site $u$ in this row,
-for $N\ge0$. That visit to $u$ must be the first. Conversely a
-first visit to any such $u$ at $N$ extends to a first visit to
-$y$ at $N+k$, since a repetition of $y$ is impossible.
-For $N<0$ only finitely many starts can contribute, even taking
-the union over all these $N$. This proves the row identity by
+$y$ at $N+k$ passes at time $N$ through a site $u$ in this row
+whenever $N\ge0$. An earlier visit to $u$ would give an earlier
+arrival at the target. Conversely, a first visit to such a $u$ at
+$N$ extends to a first visit to $y$ at $N+k$, since a repetition of
+$y$ is impossible. For $N<0$, the arrival time is bounded above by
+the fixed shift. Only finitely many starts can therefore contribute
+over all such $N$. The row formula now follows from
 \eqref{conditional_profile_identity}--\eqref{conditional_row_identity}.
 
-For $y=1$ or $2$ we must take account of the cycle. Every
+For $y=1$ or $2$, we must account for the cycle. Every
 sufficiently large start reaching either site first enters the
 cycle via $4\to2$ and then reaches $1$. Hence $RG_1=G_2$ and
-$RG_2=G_4$. Applying \eqref{conditional_ordinary_row} at $4$
-proves \eqref{conditional_tree_expansion} for all $k\ge2$. At
-$k=0,1$ it is immediate. Every positive start enters $U_3$
-by its first odd step, so coverage of $U_3$ is equivalent to
-the conjecture.
+$RG_2=G_4$. Applying \eqref{conditional_ordinary_row} at $4$ proves
+\eqref{conditional_tree_expansion} for all $k\ge2$. The cases $k=0,1$
+follow directly. Every positive start enters $U_3$ by its first odd
+step, so the conjecture is equivalent to the rows covering $U_3$.
 
 \smallskip
 \noindent\emph{Cutting a cycle into two arcs.}
 Fix a cycle $C$ of length $\ell$. It contains an odd site, so
-$C\subset U_3$. Let $\mathcal E$ be the set of sites $s$ of $C$ with a parent
-$w_s\in U_3$ outside $C$. For $s\in \mathcal E$ this parent is unique.
-The image of each odd site of $C$ belongs to $\mathcal E$, since
-its even parent is then outside $C$. Write $r_C(s,y)$ for the
-forward distance in $\{0,\ldots,\ell-1\}$ from $s$ to $y$ along $C$.
+$C\subset U_3$. Let $\mathcal E$ consist of the sites $s$ on $C$
+that have a parent $w_s\in U_3$ outside $C$. Each $s\in \mathcal E$
+has exactly one such parent. The image of every odd site on $C$
+belongs to $\mathcal E$, since the even parent of that image lies
+outside $C$. Write $r_C(s,y)$ for the forward distance in
+$\{0,\ldots,\ell-1\}$ from $s$ to $y$ along $C$.
 
 For $y\in C$ and $0<k<\ell$ take $z$ on $C$ with $T^k z=y$.
 The forward arc $(z,y]$ has $k$ sites. We claim that
@@ -672,8 +720,8 @@ The forward arc $(z,y]$ has $k$ sites. We claim that
  \quad\Longleftrightarrow\quad
  \mathcal E\text{ meets both }(z,y]\text{ and }(y,z].
 \end{equation}
-In addition, all the failing translates for a fixed $k$ are
-independent modulo $\mathcal V$, even across different cycles.
+For fixed $k$, the translates outside the span are linearly independent
+modulo $\mathcal V$, even across different cycles.
 
 To see the obstruction, suppose there is a finite identity
 \[
@@ -684,103 +732,107 @@ and set missing coefficients to zero. For every $s\in \mathcal E$ test
 \[
          x=2^j w_s,\qquad N=j+1+r_C(s,z),
 \]
-taking $j$ sufficiently large. The orbit first enters $C$ at
-$s$ at time $j+1$. Its first visit to $z$ is at $N$. At $N+k$
-it is at $y$, on its first visit there exactly when
-$r_C(s,z)+k<\ell$, that is, when $s\in(y,z]$. Consequently
+taking $j$ sufficiently large. The orbit enters $C$ for the first
+time at $s$ after $j+1$ steps. Its first visit to $z$ occurs at $N$.
+At time $N+k$ the orbit reaches $y$. This visit is the first exactly
+when $r_C(s,z)+k<\ell$, or equivalently when $s\in(y,z]$. Consequently
 \[
                 a_z=b_y\ind_{\{s\in(y,z]\}} .
 \]
-If $\mathcal E$ meets both arcs, $b_y$ must vanish. This proves the
-independence assertion as well.
+If $\mathcal E$ meets both arcs, the indicator takes both values,
+so $b_y$ must vanish. Applying this argument to each such translate
+also proves independence modulo the span.
 
-For the converse use the first entry at $s$ without prescribing
-the starting point. Of the sites in $B_k(y)$, every $u$ outside
-$C$ contributes exactly $G_u$ by the first-visit argument above.
-For a sufficiently large start in $U_3$, a contribution from
-inside $C$ requires a first visit to $z$ at $N$ and entry
-at some $s\in \mathcal E\cap(y,z]$. Thus if $\mathcal E$ misses one arc, the
-inside contribution is either $G_z$ or zero according as
-$\mathcal E\subseteq(y,z]$ or $\mathcal E\subseteq(z,y]$. This proves
-\eqref{conditional_arc_split}. For $k\ge\ell$ no first visit
-to $y$ can occur $k$ steps after a site on $C$. Hence
-\eqref{conditional_ordinary_row} holds in this case as well.
+For the converse, consider an arbitrary start whose first entry is
+at $s$. Among the sites in $B_k(y)$, each $u$ outside $C$ contributes
+exactly $G_u$ by the first-visit argument above. For a sufficiently
+large start in $U_3$, a contribution from inside $C$ requires a first
+visit to $z$ at $N$ and entry at some $s\in \mathcal E\cap(y,z]$.
+If $\mathcal E$ misses one arc, the contribution from the cycle is
+$G_z$ or zero according as $\mathcal E\subseteq(y,z]$ or
+$\mathcal E\subseteq(z,y]$. This proves \eqref{conditional_arc_split}.
+For $k\ge\ell$, a first visit to $y$ cannot occur $k$ steps after
+a visit to any site on $C$. Thus \eqref{conditional_ordinary_row}
+also holds in this case.
 
 \smallskip
 \noindent\emph{Why four steps suffice.}
-Every extra cycle has $\ell\ge8$ and at least five odd sites.
-Indeed the odd sites are at least $7$ since $1,3,5$ reach one.
-If there are $h$ odd sites, multiplication around the cycle gives
+Every extra cycle has length $\ell\ge8$ and at least five odd sites.
+Its odd sites are at least $7$ since $1,3,5$ reach one. If there are
+$h$ odd sites, multiplying the step ratios around the cycle gives
 \[
           3^h<2^\ell=
           \prod_{\substack{p\in C\\p\ {\rm odd}}}(3+1/p)
           \le (22/7)^h .
 \]
 Since $3^2>2^3$ and $(22/7)^3<2^5$, both $a=2\ell-3h$ and
-$b=5h-3\ell$ are positive integers. Now $\ell=5a+3b$ and
-$h=3a+2b$.
+$b=5h-3\ell$ are positive integers. The bounds follow from
+$\ell=5a+3b$ and $h=3a+2b$.
 
-In particular there are two distinct entries $s,t$ in $\mathcal E$.
-For $0<k<\ell$ some arc of length $k$ contains $s$ and omits
-$t$. Take the $k$ sites starting at $s$. If these contain $t$,
-take the $k$ sites immediately before $t$ instead. Together with
-\eqref{conditional_arc_split} this gives the criterion for
-$R^k\mathcal V\subseteq\mathcal V$.
+In particular, there are two distinct entries $s,t$ in $\mathcal E$.
+For $0<k<\ell$, some arc of length $k$ contains $s$ and omits $t$.
+The $k$ sites starting at $s$ suffice unless they contain $t$.
+In that case the $k$ sites immediately before $t$ have the desired
+property. Together with \eqref{conditional_arc_split}, this proves
+the criterion for $R^k\mathcal V\subseteq\mathcal V$.
 
 A site $s\in C$ has two parents in $U_3$ exactly when
-$s\equiv2,8\pmod9$. Indeed the possible odd parent
-$(2s-1)/3$ must be integral and prime to three. If four
-consecutive sites lay outside $\mathcal E$, each would have been reached
-by a halving. Read backwards, their residues would form four
-successive entries of the cyclic list $1,2,4,8,7,5$ avoiding
-both $2$ and $8$. This is impossible.
+$s\equiv2,8\pmod9$, since the possible odd parent $(2s-1)/3$ must be
+integral and prime to three. If four consecutive sites lay outside
+$\mathcal E$, each would have been reached by a halving. In reverse
+order, their residues would form four successive entries of the
+cyclic list $1,2,4,8,7,5$. No such block avoids both $2$ and $8$.
 
-Thus at $k=4$ both arcs on every extra cycle have at least four
-sites, so both meet $\mathcal E$. The independence modulo $\mathcal V$
-already proved gives the asserted basis. At $k=3$, the three
-sites ending at $y$ can still avoid $\mathcal E$, precisely for
-$y\equiv7\pmod9$. For this residue the only possible parents in
-$U_3$ on the three successive steps back are $2y,4y,8y$.
-In fact $R^3G_y=G_{8y}$ for all such $y$, on a cycle or off it.
+For $k=4$, both arcs on every extra cycle contain at least four sites,
+so both meet $\mathcal E$. Independence modulo $\mathcal V$ now gives
+the asserted basis. For $k=3$, the three sites ending at $y$ avoid
+$\mathcal E$ exactly when $y\equiv7\pmod9$. For this residue the
+only possible parents in $U_3$ on the three successive backward steps
+are $2y,4y,8y$. Thus $R^3G_y=G_{8y}$ for all such $y$, whether or
+not they lie on a cycle.
 
 \smallskip
 \noindent\emph{Escape.}
-If $u$ escapes, $y=T^ku$ is on no cycle and
+If $u$ escapes, $y=T^ku$ lies on no cycle, so
 \eqref{conditional_ordinary_row} gives coefficient one at $G_u$
-in $R^kG_y$. Conversely, suppose $u$ enters a cycle of length
-$\ell$ after $r$ steps. Take $k\ge r+\ell$ and write any member of
-$\mathcal V\cap R^k\mathcal V$ as $\sum_v a_v G_v=\sum_y b_yR^kG_y$.
-Test at $x=2^j u$, $N=j$ for sufficiently large $j$. At time $j+k$
-the site has already occurred, so every first-visit indicator on
-the right vanishes. The left side gives $a_u$. This proves part~(3).
+in $R^kG_y$. Conversely, suppose $u$ enters a cycle of length $\ell$
+after $r$ steps. For $k\ge r+\ell$, write any member of
+$\mathcal V\cap R^k\mathcal V$ in the two forms
+\[
+ \sum_v a_v G_v=\sum_y b_yR^kG_y.
+\]
+Test the corresponding date identity at $x=2^j u$, $N=j$ for
+sufficiently large $j$. The site reached at time $j+k$ has already
+occurred, so every first-visit indicator on the right vanishes.
+The left side gives $a_u$, which must therefore vanish. This proves
+part~(3).
 \end{proof}
 
 The function in part~(3) must be allowed to depend on $k$.
-Indeed if $\sum_v a_vG_v=\sum_y b_yR^kG_y$, testing the
-date identity at $x=2^{j+k}y$, $N=j$ gives $a_{2^k y}=b_y$.
-A fixed nonzero finite sum on the left cannot have this property
-for arbitrarily large $k$. The theorem gives no bound on how far
-to search the rows in \eqref{conditional_tree_expansion}.
+Indeed, if $\sum_v a_vG_v=\sum_y b_yR^kG_y$, the date identity at
+$x=2^{j+k}y$, $N=j$ gives $a_{2^k y}=b_y$. A fixed nonzero finite
+sum on the left cannot satisfy this coefficient identity for
+arbitrarily large $k$. The theorem gives no bound on how far to
+search the rows in \eqref{conditional_tree_expansion}.
 
 \subsection{Can one recover several phases?}
 
-At one date, \cref{single_date_convergence} shows that the
-limiting law recovers the phase. A mixture of two phases might
-in principle imitate a mixture of three others. We prove that
-this cannot happen. Here the target $y$ is fixed throughout.
-We write $F_{P,z}$ for $F_z$ when more than one clock is in use.
-The argument here uses the closed support. To go further,
-we will compare pairs of paths in \cref{sec:decoding_first_visits}.
-This will allow us to treat unknown targets and countable
-mixtures in \cref{sec:clock_mixtures}.
+For a single date, \cref{single_date_convergence} shows that the
+limiting law determines the phase. The same uniqueness holds for
+finite mixtures. For example, a mixture of two distinct phases cannot
+give the same law as a mixture of three others. We fix the target $y$
+throughout and write $F_{P,z}$ for $F_z$ when several clocks are in
+use. The argument uses the closed support. Comparing pairs of paths
+in \cref{sec:decoding_first_visits} will allow us to treat unknown
+targets and countable mixtures in \cref{sec:clock_mixtures}.
 
 \begin{theorem}[Identification of finite mixtures]
 \label{conditional_identification}
-Fix $y\in U_3$. The distribution functions $F_{P,z}$ are linearly independent
-over $\mathbb C$ as $(P,z)$ ranges over all clocks with coprime
-costs and phases modulo their respective periods. For a single
-phase, even the closed support relative to $(0,1)$ determines
-the clock and phase.
+Fix $y\in U_3$. The distribution functions $F_{P,z}$ are linearly
+independent over $\mathbb C$ as $(P,z)$ ranges over pairs consisting
+of a clock with coprime costs and a phase modulo its period. For a
+single phase, the closed support relative to $(0,1)$ alone determines
+the clock and the phase.
 
 At a fixed clock the map $\eta\mapsto F_\eta$ of
 \eqref{conditional_distribution} is injective on finitely supported
@@ -792,66 +844,80 @@ $\eta_X$ converge weakly.
 
 \begin{proof}
 \emph{One phase.}
-In binary logarithmic coordinates the part of the support in
-$(0,1)$ is $(z-S_y)\cap(-\infty,0)$ by
-\eqref{conditional_support_formula}.
-Knowing a periodic set on this half-line determines the whole set.
-Indeed, if two such sets agree there, any period of the second
-acts as a period of the first. To check membership before and
-after a shift, move both points sufficiently far to the left by
-a multiple of a positive period of the first. The two sets now
-have a common period and coincide everywhere.
-By \cref{conditional_least_period} the least period is $P$.
-This gives $a,b$ by irrationality of $\theta$. For this clock
+In binary logarithmic coordinates, the part of the support in $(0,1)$
+is
+\[
+ (z-S_y)\cap(-\infty,0)
+\]
+by \eqref{conditional_support_formula}. A periodic set is determined
+by its restriction to this half-line. Indeed, suppose two periodic
+sets agree there and fix a period of the second set. To compare
+membership in the first set before and after this shift, translate
+both points into the half-line by a multiple of a positive period of
+the first set. The shift therefore preserves the first set as well.
+The two sets have a common period and hence coincide everywhere.
+
+By \cref{conditional_least_period}, the least period is $P$. It
+determines $a,b$ by the irrationality of $\theta$. For this clock,
 $z-S_y=z'-S_y$ forces $z=z'$ modulo $P$.
 
 \smallskip
 \noindent\emph{Which frequencies are present.}
 Fix a clock and set
-$\Gamma=\{k\in\Z:\widehat\nu(k)\ne0\}$. The set $\Gamma$
-meets every residue class of every positive modulus. Indeed
-\cref{conditional_disjoint} with one target and $h=0$ gives
+\[
+ \Gamma=\{k\in\Z:\widehat\nu(k)\ne0\}.
+\]
+The set $\Gamma$ meets every residue class of every positive modulus.
+Indeed, \cref{conditional_disjoint} with one target and $h=0$ gives
 linear independence of the translates of $\Omega$ by $jP/q$,
 $0\le j<q$. The sum of these translates with coefficients
-$\exp(-2\pi\mathrm i rj/q)$ keeps only the frequencies
-$k\equiv r\bmod q$. It is nonzero. By
-\eqref{conditional_recovery} we have
+$\exp(-2\pi\mathrm i rj/q)$ retains only frequencies $k\equiv r\bmod q$.
+By linear independence, this sum is not identically zero. From
+\eqref{conditional_recovery} we obtain
 \begin{equation}\label{conditional_character}
  \frac1P\int_0^P\Omega(z)e^{-2\pi\mathrm i kz/P}\,dz
     =\frac{\ln Q}{\ln Q-2\pi\mathrm i k}\widehat\nu(k).
 \end{equation}
-This proves the assertion by uniqueness of Fourier coefficients.
+By uniqueness of Fourier coefficients, at least one frequency in the
+chosen residue class must therefore belong to the set above.
 
 \smallskip
 \noindent\emph{From rational shifts to arbitrary shifts.}
-Suppose a linear combination $\sum_j b_j\Omega(z+z_j)$ is
-constant, with the phases distinct modulo $P$. Then
+Suppose that the linear combination
+\[
+ \sum_j b_j\Omega(z+z_j)
+\]
+is constant, with the phases distinct modulo $P$. Then the sum
 \[
        H(k)=\sum_j b_j u_j^k,\qquad
        u_j=e^{2\pi\mathrm i z_j/P},
 \]
-vanishes on $\Gamma\setminus\{0\}$. We show that a nonzero
-sum of this kind is nonzero throughout some arithmetic progression.
+vanishes on $\Gamma\setminus\{0\}$. We show that if some coefficient
+is nonzero, the sum has no zeros on a suitable arithmetic progression.
 
-If the coefficients are not all zero the Vandermonde determinant
-gives $k_0$ with $H(k_0)\ne0$. Consider the subring of $\mathbb C$
-generated over $\Z$ by the finitely many
-$b_j,u_j,u_j^{-1},H(k_0)^{-1}$. It has a homomorphism preserving
-the identity to a nonzero finite ring. To see this, choose a
-maximal algebraically independent sublist $t$ of the generators.
-The field they all generate is finite dimensional over $\mathbb Q(t)$.
-Represent multiplication on this field by matrices in a fixed
-basis. All entries of the generator matrices lie in
-$\Z[t,1/g]$ for a single nonzero polynomial $g$ with integer
-coefficients. Give $t$ integer values at which $g$ is nonzero
-and reduce modulo a prime avoiding that value. This gives the
-required map to a matrix ring.
+Suppose some coefficient is nonzero. The Vandermonde determinant gives
+$k_0$ with $H(k_0)\ne0$. Consider the subring of $\mathbb C$ generated
+over $\Z$ by the finitely many elements
+\[
+ b_j,u_j,u_j^{-1},H(k_0)^{-1}.
+\]
+This ring admits a unital homomorphism to a nonzero finite ring.
+To construct one, choose a maximal algebraically independent sublist
+$t$ of the generators. The field generated by the full list is
+finite dimensional over $\mathbb Q(t)$. In a fixed basis,
+represent multiplication on this field by matrices. The entries of
+all generator matrices lie in $\Z[t,1/g]$ for a single nonzero
+polynomial $g$ with integer coefficients. Assign integer values to $t$
+at which $g$ is nonzero and reduce modulo a prime that does not divide
+the resulting value. This gives the required map to a finite matrix
+ring.
 
-The images of the $u_j$ are units, so some common positive
-power $q$ of them is the identity. For $k\equiv k_0\bmod q$,
-the image of $H(k)$ is the unit given by $H(k_0)$. This class
-contains a residue class modulo $2q$ avoiding zero. Hence it
-meets $\Gamma\setminus\{0\}$, a contradiction.
+The images of the $u_j$ are units in a finite ring, so raising
+them to a common positive power $q$ gives the identity. For
+$k\equiv k_0\bmod q$, the image of $H(k)$ equals the image of
+$H(k_0)$, which is a unit. This progression contains a residue class
+modulo $2q$ that excludes zero. That class meets
+$\Gamma\setminus\{0\}$, contradicting the vanishing of the sum there.
 
 \smallskip
 \noindent\emph{Different clocks.}
@@ -860,43 +926,47 @@ For $t\ge0$ we have
              2^t F_{P,z}(2^{-t})
                  =\frac{\Omega_{y,P}(t+z)}{\Omega_{y,P}(z)} .
 \]
-Distinct clocks have irrational period ratio. Indeed a rational
-ratio of $b+a(\theta-1)$ and $b'+a'(\theta-1)$ forces proportional
-integer pairs, hence identical pairs by coprimality. In a putative
-relation multiply the transformed functions by
-$e^{-2\pi\mathrm i kt/P}$ for $k\ne0$ and average over $[0,R]$
-as $R\to\infty$. Every other clock contributes zero, as is seen
-by summing complete periods against this exponential in a geometric
-progression. Thus for each clock all the nonzero Fourier coefficients
-of its combination vanish. The combination is constant, so by the
-preceding argument all coefficients in the relation vanish.
+The ratio of the periods of distinct clocks is irrational. Indeed,
+a rational ratio of $b+a(\theta-1)$ and $b'+a'(\theta-1)$ forces
+the integer pairs to be proportional and hence identical by
+coprimality. Given a linear relation, fix one clock, multiply the
+transformed functions by $e^{-2\pi\mathrm i kt/P}$ for $k\ne0$ and
+average over $[0,R]$ as $R\to\infty$. For every other clock, the
+integrals over successive complete periods form a geometric progression
+with bounded partial sums, so the average tends to zero. Thus for
+each clock the corresponding combination has zero Fourier coefficient
+at every nonzero frequency. The combination is constant, so the
+preceding argument forces all coefficients in the relation to vanish.
 
 \smallskip
 \noindent\emph{Recovering the weights.}
-If $\eta=\sum_j p_j\boldsymbol\delta_{z_j}$, then $F_\eta$
-combines the $F_{P,z_j}$ with weights $p_j\Omega(z_j)/Z_\eta$.
-Linear independence determines these phases and weights. Divide
-by $\Omega(z_j)$ and normalize to obtain the $p_j$. For at most
-$m$ dates every weak limit of $\eta_X$ has at most $m$ atoms,
-by compactness of the product of the weight simplex and $m$
-circles. Each such limit gives the corresponding conditional law
-by \cref{conditional_start_law}. Injectivity proves the converse.
+If $\eta=\sum_j p_j\boldsymbol\delta_{z_j}$, then $F_\eta$ is a mixture
+of the $F_{P,z_j}$ with weights $p_j\Omega(z_j)/Z_\eta$. Linear
+independence determines the phases and these weights. Dividing each
+weight by $\Omega(z_j)$ and normalizing recovers the $p_j$.
+
+For selections of at most $m$ dates, every weak limit of $\eta_X$
+is supported on at most $m$ points by compactness of the product of
+the weight simplex and $m$ circles. By \cref{conditional_start_law},
+each such limit gives the corresponding conditional law. Conversely,
+if the conditional laws converge, injectivity forces all subsequential
+phase limits to coincide. Compactness then gives convergence of the
+phase laws.
 \end{proof}
 
-Thus convergence of the selected start laws detects convergence
-of the weighted phases, with coalescing phases counted together.
-For instance, if a fixed number of consecutive dates starts with
-phase $z$, the limiting weights before conditioning are equal.
-Two such sets of phases agree only if their first phases agree,
-since the rotation by $\omega$ has infinite order. Hence for such
-blocks convergence is equivalent to convergence of the first phase.
+In this criterion, phases that coalesce in the limit count together.
+For a fixed number of consecutive dates whose first phase tends to
+$z$, the limiting weights before conditioning are equal. Two such sets of
+phases agree only if their first phases agree, since the rotation
+by $\omega$ has infinite order. Thus for these blocks the conditional
+laws converge if and only if the first phase converges.
 
 \subsection{A computed bound on the correction}
 
-We next place the support of the correction inside one period,
-even for the shortest period $P=\theta-1$. This gives an interval
-on which the profile is a single exponential. It will also separate
-the possible step counts at any one date.
+In logarithmic coordinates, the support of the correction fits
+inside one period, even for the shortest period $P=\theta-1$.
+The bound below gives an interval on which the profile is a single
+exponential and separates the possible step counts at a given date.
 
 \begin{lemma}[Large sites]\label{conditional_high}
 Let $\mathcal S$ be a set of integers above $A=2^{32}$. Suppose
@@ -908,27 +978,27 @@ $\mathcal S'\subseteq\mathcal S$ omits at most one member. Then
 \end{lemma}
 
 \begin{proof}
-We seek a function $V$ to compare the cost $1/x$ of an odd step
-with the difference $V(Tx)-V(x)$. For instance, with $V(x)=7/x$,
-a drop to $7x/8$ or below would pay for $1/x$ in full. An odd
-step increases the value. We therefore let $V$ depend on the
-next few parities, to allow for a later drop. We will bound the
-part left over by averaging over words. The program
-\texttt{half\_arc.py} checks the numerical bounds here and
-in the next lemma using integer arithmetic.
+We choose a potential $V$ to compare the cost $1/x$ of an odd step
+with the increment $V(Tx)-V(x)$. For example, with $V(x)=7/x$, a drop to
+$7x/8$ or below would give an increment of at least $1/x$. An odd
+step increases the site value, so we let $V$ depend on subsequent
+parities to account for a later drop. We bound the remainder by
+averaging over parity words. The program \texttt{half\_arc.py}
+checks the numerical bounds in this lemma and the next using integer
+arithmetic.
 
 \smallskip
 \noindent\emph{A potential from a word.}
-Let $L=500$, $a=2A/(3A+1)$ and use the grid
+Set $L=500$, $a=2A/(3A+1)$ and define the grid
 \begin{equation}\label{conditional_grid}
  z_i=7\cdot 2^{\lfloor i/256\rfloor}
       \left(1+\frac{i\bmod256}{256}\right),
  \qquad 0\le i\le20\cdot256 .
 \end{equation}
 
-For $z\ge7$ let $[z]$ be the largest grid value at most $z$,
-so all values above the grid round to its top. For each positive
-integer $x$ set $Z_0(x)=7$ and
+For $z\ge7$, let $[z]$ be the largest grid value at most $z$, so
+values above the grid round down to its maximum. For each positive
+integer $x$, set $Z_0(x)=7$ and
 \[
  Z_{l+1}(x)=
  \begin{cases}
@@ -936,9 +1006,10 @@ integer $x$ set $Z_0(x)=7$ and
  [\,\max(7,a Z_l(Tx)-1)\,],&x\text{ odd}.
  \end{cases}
 \]
-This reads the first $l+1$ parities backwards. Since both updates
-are nondecreasing and $Z_1\ge Z_0$, induction gives $Z_{l+1}\ge Z_l$.
-Put
+The recursion reads the first $l+1$ parities backward. Since both
+updates are nondecreasing and $Z_1\ge Z_0$, induction gives
+$Z_{l+1}\ge Z_l$. Define the potential and the coefficients of the
+remainder by
 \[
  V(x)=\ind_{3\nmid x}\frac{Z_L(x)}x,\qquad
  q_l(x)=(8-aZ_l(Tx))_+,\quad r_+=\max(r,0).
@@ -948,55 +1019,60 @@ For $x>A$ we claim
  \frac{\ind_{x\ \mathrm{odd}}}{x}
  \le V(Tx)-V(x)+\ind_{(x,6)=1}\frac{q_L(x)}x .
 \end{equation}
-At even sites $3\nmid x$ is equivalent to $3\nmid Tx$ and
-$Z_L(x)\le2Z_L(Tx)$. At odd sites $Tx$ is prime to three and
-$x/(Tx)\ge a$. For $3\nmid x$ this gives
+At even sites, $3\nmid x$ is equivalent to $3\nmid Tx$ and
+$Z_L(x)\le2Z_L(Tx)$, so the potential cannot decrease. At odd
+sites, $Tx$ is prime to three and $x/(Tx)\ge a$. If $3\nmid x$,
+these bounds give
 \[
  1+xV(x)\le\max(8,aZ_L(Tx))
         =aZ_L(Tx)+q_L(x)\le xV(Tx)+q_L(x).
 \]
-For $3\mid x$ we have $V(x)=0$ and $xV(Tx)\ge7a>1$.
-This is why the remainder need only be summed over units.
+For odd sites with $3\mid x$, we have $V(x)=0$ and $xV(Tx)\ge7a>1$.
+Thus the remainder contributes only at units modulo six.
 
-By the elementary parity count of \cref{lem_sparse_counting},
-proved in \cref{sec:sparse_values}, the sum of $1/x$ on
-$\mathcal S$ converges. Since $Z_L\le7\cdot2^{20}$, we may
-sum \eqref{conditional_charge} on $\mathcal S'$ and use injectivity.
-The sum of the differences is at most
-$\sum_{x\in\mathcal S\setminus\mathcal S'} V(x)$. Counting also
-the possible omitted site on the left gives
+By the parity count of \cref{lem_sparse_counting}, proved in
+\cref{sec:sparse_values}, the sum of $1/x$ over $\mathcal S$
+converges. Since $Z_L\le7\cdot2^{20}$, we may sum
+\eqref{conditional_charge} over $\mathcal S'$. By injectivity, the
+sum of the potential differences is at most
+\[
+ \sum_{x\in\mathcal S\setminus\mathcal S'} V(x).
+\]
+Including the possible omitted site on the left as well gives
 \[
  \sum_{\substack{x\in\mathcal S\\x\ \mathrm{odd}}}\frac1{3x}
  \le\frac{7\cdot2^{20}+1}{3A}+
     \sum_{\substack{x\in\mathcal S\\(x,6)=1}}\frac{q_L(x)}{3x}.
 \]
-In the last sum the sites above $2^L$ cost at most
-$8\cdot200/(3\cdot2^{25})$ by \eqref{sparse_values_tail},
-since $q_L\le8$ and $\eta>1/20$. Below this cutoff include
-every unit above $A$.
+In the last sum, the sites above $2^L$ contribute at most
+$8\cdot200/(3\cdot2^{25})$ by \eqref{sparse_values_tail}, since
+$q_L\le8$ and $\eta>1/20$. Up to this cutoff, we bound the sum by
+including every unit modulo six above $A$.
 
 \smallskip
 \noindent\emph{Averaging over words.}
-Let $b_l$ be the mean of $q_l$ on odd classes modulo $2^{l+1}$.
-By \cref{lemma_parity_bijection} the $l$ letters after the initial
-odd one run once through all words. Thus we can compute the mean
-without listing the words. Start with one count at $7$ and send
-each count to both rounded updates. After $l$ updates multiply
-the count at each $z_i$ by $(8-az_i)_+$, sum and divide by $2^l$.
+Let $b_l$ be the mean of $q_l$ over the odd residue classes modulo
+$2^{l+1}$. By \cref{lemma_parity_bijection}, the $l$ letters after
+the initial odd step run once through all words. We can therefore
+compute the mean without listing the words. We start with one count at
+$7$. At each step we send the count at each grid point to both of its
+rounded successors, summing the incoming counts at each point.
+After $l$ steps we multiply the count at each $z_i$ by $(8-az_i)_+$,
+sum and divide by $2^l$.
 
-To pass from a mean to a reciprocal sum we use $q_l\le q_{l-1}$.
-We start with $q_0=b_0$ and
-subtract the savings $q_{l-1}-q_l$ for $1\le l\le L$.
-It is important to bound the savings from below. Write
-$D=2^{l+1}$. In each odd class modulo $D$, the interval $(A,Y]$,
-$Y\ge A$, contains at least
+To pass from the mean to a reciprocal sum, we use $q_l\le q_{l-1}$.
+Starting from $q_0=b_0$, we subtract the decrements $q_{l-1}-q_l$
+for $1\le l\le L$. An upper bound on the sum therefore requires
+lower bounds on the decrements. Let $D=2^{l+1}$. In each odd class
+modulo $D$, the interval $(A,Y]$ with $Y\ge A$ contains at least
 \[
  \frac{2}{3D}(Y-A-2D)_+
 \]
-integers prime to three. Indeed it contains at least
-$\lfloor(Y-A)/D\rfloor$ consecutive terms of the progression,
-and every three have two such terms. The savings are constant
-on the class. Summing over the $D/2$ odd classes gives
+integers prime to three. Indeed, the interval contains at least
+$\lfloor(Y-A)/D\rfloor$ consecutive terms of the progression, and
+exactly two of every three consecutive terms are prime to three.
+The decrement is constant on each class. Summing over the $D/2$
+odd classes gives
 \[
  \sum_{\substack{A<x\le Y\\ (x,6)=1}}
         (q_{l-1}(x)-q_l(x))
@@ -1004,28 +1080,28 @@ on the class. Summing over the $D/2$ odd classes gives
 \]
 The corresponding sum of $q_0$ is at most $b_0(Y-A+6)/3$.
 
-To sum with weight $1/x$, evaluate each bound at $2^L$ and
-divide by $2^L$, then add its integral against $dY/Y^2$ from
-$A$ to $2^L$. This sends $(Y-d)_+$ to
-$(\ln(2^L/d))_+$ for $d\ge A$. Set
+To introduce the weight $1/x$, we use partial summation. We evaluate
+each bound at $2^L$, divide by $2^L$ and add its integral against
+$dY/Y^2$ from $A$ to $2^L$. This operation sends $(Y-d)_+$ to
+$(\ln(2^L/d))_+$ for $d\ge A$. Define
 \[
  s_l=\min\bigl(\ln(2^L/A),\ln(1+2^{l+2}/A)\bigr).
 \]
-Subtracting the savings and summing by parts in $l$, using
-$s_L=\ln(2^L/A)$ and $s_0\le4/A$, gives
+We subtract the decrements and sum by parts in $l$. Using
+$s_L=\ln(2^L/A)$ and $s_0\le4/A$, we obtain
 \begin{equation}\label{conditional_integral}
  \sum_{\substack{A<x\le2^L\\(x,6)=1}}\frac{q_L(x)}{3x}
  \le \frac{10b_0}{9A}+
        \frac19\sum_{l=0}^{L-1}b_l(s_{l+1}-s_l).
 \end{equation}
 
-For $u_l=2^l/(A/4+2^l)$ and $t_l=u_l/(2+u_l)$ use
+For $u_l=2^l/(A/4+2^l)$ and $t_l=u_l/(2+u_l)$, we have
 \[
  s_{l+1}-s_l\le\ln(1+u_l)
  \le w_l:=2\left(t_l+\frac{t_l^3}{3(1-t_l^2)}\right)
 \]
 by a geometric bound on the series for $\ln((1+t_l)/(1-t_l))$.
-The table gives
+Using the means computed from the grid counts gives
 \[
  \sum_{l=0}^{L-1}\left\lceil10^{12} b_lw_l/9\right\rceil
       =164027188104 .
@@ -1041,69 +1117,75 @@ Combining the estimates and using $b_0\le8$ gives
 
 \begin{lemma}[Product over distinct odd departures]
 \label{conditional_product_bound}
-On a finite shortcut path of positive integers with distinct odd
-departures greater than one,
+On a finite shortcut path of positive integers whose odd departure
+sites are distinct and greater than one,
 \[
  \prod_{u}\left(1+\frac1{3u}\right)<P_0,\qquad P_0=\frac{40}{27},
 \]
 where $u$ runs over the odd departure sites, excluding the endpoint.
-If all these sites exceed $2^{32}$, then $\sum_u1/(3u)<0.165$.
-Every positive integer through $2^{32}$ reaches one. For every
-first visit to any positive integer $y$ we have
-$1/P_0<D_x^{(y)}\le1$.
+If all these sites exceed $2^{32}$, then
+\[
+ \sum_u1/(3u)<0.165.
+\]
+Every positive integer up to $2^{32}$ reaches one. For every first
+visit to a positive integer $y$,
+\[
+ 1/P_0<D_x^{(y)}\le1.
+\]
 \end{lemma}
 
 \begin{proof}
-Put $A=2^{32}$ and $B=2^{22}$. Split the list just before the first
-odd departure below $A$, then just before the first below $B$.
-A missing cut is at the end. We treat the three pieces in reverse
-order.
+Set $A=2^{32}$ and $B=2^{22}$. Split the list of odd departures
+just before the first one below $A$ and just before the first one
+below $B$. If there is no departure below a given threshold, the
+corresponding cut is at the end of the list. We treat the three
+pieces in reverse order.
 
 \smallskip
 \noindent\emph{Starting below $B$.}
-Set $R_1=2^{32}$. For each odd $1<u<B$ in increasing order,
-iterate the odd return $S$ to the first odd $v<u$. Let $h$ be the
+Set $R_1=2^{32}$. For each odd $1<u<B$ in increasing order, iterate
+the odd return $S$ until the first odd $v<u$. Let $h$ denote the
 total shortcut time and $j$ the number of odd returns. The check
-stops if $h$ exceeds $4096$. The largest $h$ obtained is $228$.
-There is no upper cutoff on intermediate values. Compute
+stops if $h$ exceeds $4096$, and the largest $h$ observed is $228$.
+There is no upper cutoff on intermediate values. We compute
 \[
  R_u=\left\lceil\frac{R_v v2^h}{u3^j}\right\rceil .
 \]
 The largest $R_u$ is $5{,}382{,}204{,}534$, first attained
 at $u=993$. Thus $500\max_u R_u<627R_1$.
-By induction every such $u$ reaches one. The product from $u$ to
+By induction, every such $u$ reaches one. The product from $u$ to
 $v$ is $v2^h/(u3^j)$ by \cref{def_state_offset_correction}, so
 $R_u/R_1$ bounds the product from $u$ to one. The suffix cannot
-depart from one and every factor exceeds one. Its product is
-therefore less than $627/500$, even if it stops between odd sites.
+depart from one, and every factor exceeds one. Thus even if the
+suffix ends between odd sites, its product is less than $627/500$.
 
 \smallskip
 \noindent\emph{Starting between $B$ and $A$.}
-For each integer $B\le x<A$ we check that $T^h x\le7x/8$ for
-some $1\le h\le1020$. Even inputs pass at once. For each odd
-$b\in[B,B+2^{20})$ test the first twenty steps. By
-\cref{lemma_parity_bijection}, for $0\le h\le20$,
+For each integer $B\le x<A$, we check that $T^h x\le7x/8$ for some
+$1\le h\le1020$. Even inputs satisfy the bound at the first step.
+For each odd representative $b\in[B,B+2^{20})$, we test the first
+twenty steps. By \cref{lemma_parity_bijection}, for $0\le h\le20$,
 \[
  T^h(b+2^{20}q)=T^hb+2^{20-h}3^{J_h(b)}q .
 \]
-A successful test at $b$ covers its whole class, since the
-multiplier $2^{-h}3^{J_h(b)}$ is at most $7/8$ by the nonnegative
-offset. For each remaining $x=b+2^{20}q<A$, $q\ge0$, start at
-the displayed value for $h=20$ and test $h=30,40,\ldots,1020$.
-A table of $T^{10}r$ and $3^{J_{10}(r)}$ for $0\le r<1024$
-advances each test by ten steps, using the same identity.
-There are $124{,}744{,}620$ individual tests and the latest
-successful date needed is $470$. Thus by descent every $x<A$
-reaches one, as does $A$ itself.
+A successful test at $b$ covers the entire class, since the nonnegative
+offset implies that the multiplier $2^{-h}3^{J_h(b)}$ is at most $7/8$.
+For each remaining $x=b+2^{20}q<A$ with $q\ge0$, we start from the
+displayed value at $h=20$ and test $h=30,40,\ldots,1020$. Using
+the same identity, a table of $T^{10}r$ and $3^{J_{10}(r)}$ for
+$0\le r<1024$ advances each test by ten steps. There are
+$124{,}744{,}620$ individual tests, and the latest success needed
+occurs at $470$. It follows by descent that every $x<A$ reaches
+one, as does $A$ itself.
 
-Split this middle piece into blocks. From the first odd site $x$
-of a block go to the first drop to $7x/8$ or below. Start the next
-block at the odd part of the new value. Stop when the piece ends,
-even inside a block. Each block has at most $1020$ odd departures.
-In the last block they are at least $B$. In the block $r\ge1$ places
-earlier the start is at least $(8/7)^rB$, so each departure before
-the drop exceeds $(8/7)^{r-1}B$. The sum of $1/(3u)$ on the middle
-piece is at most
+We divide the middle piece into blocks. A block beginning at an odd
+site $x$ runs until the first drop to $7x/8$ or below. The next block
+begins at the odd part of the new value. We truncate the last block
+if the middle piece ends before the drop. Each block contains at most
+$1020$ odd departures. In the last block all odd departure sites are
+at least $B$. In the block $r\ge1$ places before the last, the initial
+site is at least $(8/7)^rB$, so every departure before the drop exceeds
+$(8/7)^{r-1}B$. The sum of $1/(3u)$ over the middle piece is at most
 \[
  \frac{1020}{3B}\left(1+\sum_{r\ge1}(7/8)^{r-1}\right)
  =\frac{9\cdot1020}{3B}.
@@ -1111,33 +1193,34 @@ piece is at most
 
 \smallskip
 \noindent\emph{The part above $A$.}
-Consider the shortcut path from the first through the last odd site
-of this part, if nonempty. Each site exceeds $A$, since every
-even site here is followed by an odd site above $A$. The sites
-are distinct. A repeated even site would repeat the next odd
-site. With the last site omitted from the departures,
-\cref{conditional_high} therefore bounds the sum of $1/(3u)$
-over all the odd sites, including the last, by $0.165$.
+If this piece is nonempty, consider the shortcut path from its first
+odd site through its last odd site. Every site exceeds $A$, since each
+even site is followed within this path by an odd site above $A$.
+The sites are distinct, since a repeated even site would repeat the
+next odd site. Omitting the last site from the domain of the shortcut
+map gives the hypotheses of \cref{conditional_high}. Thus the sum of
+$1/(3u)$ over all odd sites, including the last, is less than $0.165$.
 
-Since $\ln(1+v)\le v$ for $v\ge0$, the log product before
-the suffix is less than
+Since $\ln(1+v)\le v$ for $v\ge0$, the logarithm of the product
+before the suffix is less than
 \[
  0.165+\frac{9\cdot1020}{3B}<0.166<
  \ln\frac{40/27}{627/500}.
 \]
-The last step uses $\ln r>2(r-1)/(r+1)$ for $r>1$. Multiplication
-by the suffix bound gives the product estimate.
+The last inequality uses $\ln r>2(r-1)/(r+1)$ for $r>1$.
+Exponentiating and multiplying by the bound for the suffix gives
+the product estimate.
 
-A path to a first visit has distinct sites, since any repetition
-before arrival would force an earlier visit. If it departs from
-one it must be the single step $1\to2$. Indeed the only predecessor
-of $1$ is $2$, and the pair is closed. The product in that case
-is $4/3$. Taking reciprocals gives the assertion for $D_x^{(y)}$.
+A path to a first visit has distinct sites, since a repetition before
+arrival would force an earlier visit. If the path departs from one,
+it consists of the single step $1\to2$. Indeed, the only predecessor
+of $1$ is $2$, and the pair is closed. In this case the product is
+$4/3$. Taking reciprocals gives the assertion for $D_x^{(y)}$.
 \end{proof}
 
-It is essential to stop at the first visit. At time four the
+The bound can fail for later visits. At time four the
 return from $1$ to $1$ has reciprocal product $9/16<1/P_0$.
-Further laps make the product arbitrarily large.
+Further traversals of the cycle make the product arbitrarily large.
 
 \subsection{Recovery of the correction measure}
 
@@ -1150,58 +1233,68 @@ $[0,\ell_0]$ determines $\mu_y/d(y)$. On $\ell_0\le z\le P$,
    =\frac{(\ln Q)2^z}{Q-1}\frac{\int u\,d\mu_y(u)}{d(y)}
    =\frac{(\ln Q)2^z c_y^\flat}{(Q-1)\kappa y\,d(y)} .
 \end{equation}
-If both weights are positive, one can use $P/2$ in place of
-$\ell_0$ in both conclusions, and the first Fourier coefficient
-of $\Omega$ is nonzero. If $y$ misses one, the same half-period
-conclusions hold for every clock.
+If both step costs are positive, we may substitute $P/2$ for
+$\ell_0$ in the recovery statement and the exponential formula.
+The first Fourier coefficient of $\Omega$ is then nonzero.
+If $y$ never reaches one, the same half-period conclusions hold
+for every clock.
 \end{corollary}
 
 \begin{proof}
-By \cref{conditional_product_bound} the support of $\mu_y$ lies
-in $[1/P_0,1]$. Since
-$Q=2^b(3/2)^a\ge3/2>P_0$, the interval $[0,\ell_0]$ in the
-logarithmic coordinate fits inside one period. Write
-$\pi_y=\mu_y/d(y)$ and $m_1=\int u\,d\pi_y(u)$. For $0\le z\le P$,
+By \cref{conditional_product_bound}, the support of $\mu_y$ lies in
+$[1/P_0,1]$. Since
+\[
+ Q=2^b(3/2)^a\ge3/2>P_0,
+\]
+the interval $[0,\ell_0]$ in logarithmic coordinates fits inside one
+period. Write $\pi_y=\mu_y/d(y)$ and denote its first moment by
+$m_1=\int u\,d\pi_y(u)$. For $0\le z\le P$,
 \begin{equation}\label{conditional_unwrap}
  \frac{2^{-z}\Omega(z)}{\ln Q}
      =\frac{m_1}{Q-1}+\int_{u<2^{-z}}u\,d\pi_y(u).
 \end{equation}
-Indeed $z+\log_2 u$ crosses zero at $u=2^{-z}$. Below this
-threshold reduction modulo $P$ multiplies $2^zu$ by $Q$.
-Atomlessness handles the endpoints.
+Indeed, $z+\log_2 u$ crosses zero at $u=2^{-z}$. Below this threshold,
+reduction modulo $P$ multiplies $2^zu$ by $Q$. The endpoints have
+measure zero by atomlessness.
 
-At $z=\ell_0$ the integral vanishes, so we recover $m_1$.
-Subtract this value of the left side from its values for
-$0\le z\le\ell_0$ to recover the distribution function of the
-measure $u\,d\pi_y(u)$. Dividing by $u$ gives $\pi_y$.
-For $z\ge\ell_0$ we obtain \eqref{conditional_exponential},
-using $\kappa\int u\,d\mu_y(u)=c_y^\flat/y$ from the comparison
-of \cref{first_arrivals_uniform_row,first_arrivals_at_one} at
-time $2n$ and odd count $n$.
+At $z=\ell_0$ the integral vanishes, so the left side determines $m_1$.
+Subtracting the value of the left side at this endpoint from its
+values for $0\le z\le\ell_0$ gives the distribution function of the
+measure $u\,d\pi_y(u)$. Dividing by $u$ recovers $\pi_y$.
+For $z\ge\ell_0$ within this period, we obtain
+\eqref{conditional_exponential} from the identity
+\[
+ \kappa\int u\,d\mu_y(u)=c_y^\flat/y,
+\]
+which follows by comparing
+\cref{first_arrivals_uniform_row,first_arrivals_at_one} at time $2n$
+and odd count $n$.
 
-For positive weights, $\ell_0<\theta/2\le P/2$ since
-$P_0^2<3$. If $y$ misses one, every site on a path ending
-at $y$ misses one since $\{1,2\}$ is closed. All these sites
-exceed $2^{32}$, so the log coordinates lie in
-$[0,0.165/\ln2]$ by \cref{conditional_product_bound}.
-This upper endpoint is less than $1/4<P/2$, since
-$\ln2>2/3$ and $(3/2)^2>2$. In either case the support lies
-in $[0,h]$ for some $h<P/2$ in log coordinates. Thus the same
-argument works at $P/2$. Rotating the first character to put
-the midpoint of the arc at angle zero gives
+For positive step costs, $\ell_0<\theta/2\le P/2$ since $P_0^2<3$.
+If $y$ never reaches one, every site on a path ending at $y$ also
+misses one, since $\{1,2\}$ is closed. All these sites exceed $2^{32}$,
+so the logarithmic coordinates lie in $[0,0.165/\ln2]$ by
+\cref{conditional_product_bound}. The upper endpoint is less than
+$1/4<P/2$, since $\ln2>2/3$ and $(3/2)^2>2$. Thus in either case
+the logarithmic support lies in $[0,h]$ for some $h<P/2$. The recovery
+argument therefore applies at $P/2$. Rotating the first character so
+that the midpoint of the arc has angle zero gives
 \[
  |\widehat\nu(1)|\ge\cos(\pi h/P)>0.
 \]
-Apply \eqref{conditional_character}.
+By \eqref{conditional_character}, the first Fourier coefficient of
+the profile is therefore nonzero.
 \end{proof}
 
-In particular $\Omega(P)/\Omega(\ell_0)=Q/P_0\ge81/80$.
+In particular,
+\[
+ \Omega(P)/\Omega(\ell_0)=Q/P_0\ge81/80.
+\]
 The ratio of the maximum to the minimum is at least this large.
-Both extrema lie on the phase support, since the profile increases
-strictly in every gap by \cref{arrival_support}.
-For any fixed $P>0$, even one too short to separate the possible
-corrections, \cref{decode_path} gives a recovery argument via
-pairs of paths.
+Both extrema occur on the phase support, since the profile increases
+strictly in every gap by \cref{arrival_support}. For any fixed $P>0$,
+even a period too short to separate the possible corrections,
+\cref{decode_path} gives a recovery argument using pairs of paths.
 
 \smallskip
 \noindent\emph{Separation of the counts.}
@@ -1214,76 +1307,86 @@ At cost $N$ write $w=\omega N-Pk$ with $k=rj-se$ as in
  \qquad
  (e,j)=(rN-bk,sN+ak).
 \end{equation}
-The floor works because $\ell_0<P$. This reads the two counts
-given a first visit at the stated date. It does not test whether
-the visit occurs. For instance the even count $e$ alone gives
-$j=\lfloor\log_{3/2}(2^ey/x)\rfloor$ when $x,y$ are known.
+The floor formula is valid because $\ell_0<P$. It determines both
+counts given a first visit at the specified date. The formula does
+not decide whether that visit occurs. For example, the even count
+$e$ alone gives
+\[
+ j=\lfloor\log_{3/2}(2^ey/x)\rfloor
+\]
+when $x,y$ are known.
 
-At the same target and date, different pairs of counts force
-the larger start to exceed the smaller by a factor greater than
-$Q/P_0\ge81/80$. When $a,b\ge1$ this ratio exceeds both $\sqrt Q$
-and $2$. In particular at one shortcut date all starts in $[X,2X]$
-that first visit the target have the same odd count.
+At a fixed target and date, distinct pairs of counts force the ratio
+of the larger start to the smaller to exceed $Q/P_0\ge81/80$.
+When $a,b\ge1$, this ratio exceeds both $\sqrt Q$ and $2$. Thus
+all starts in $[X,2X]$ that first reach the same target at the same
+shortcut date have the same odd count.
 
-There is still separation in any block of $a+b$ consecutive dates.
+Separation also holds in any block of $a+b$ consecutive dates.
 For two visits in the block, the differences $\Delta e,\Delta j$
-cannot both be positive or both negative. Thus distinct pairs give
+cannot both be positive or both negative, since the dates would
+then differ by at least the length of the block. Thus distinct
+pairs give
 \[
  |\Delta w|=|\Delta e|+(\theta-1)|\Delta j|\ge\theta-1 .
 \]
-The ratio of the starts, larger to smaller, therefore exceeds
-$(3/2)/P_0=81/80$. For example two adjacent starts above $80$
+The ratio of the larger start to the smaller therefore exceeds
+$(3/2)/P_0=81/80$. For example, two adjacent starts above $80$
 cannot first visit a common target at consecutive shortcut dates.
 
-The same separation leaves an interval of forbidden sizes in
-the limiting law. For $1/Q\le c\le1/P_0$, we have
-$-\log_2 c\in[\ell_0,P]$. By \eqref{conditional_exponential},
+At phase zero, this separation gives a gap in the limiting law.
+For $1/Q\le c\le1/P_0$, we have $-\log_2 c\in[\ell_0,P]$. By
+\eqref{conditional_exponential},
 \begin{equation}\label{conditional_start_gap}
  F_0(c)=c\,\frac{\Omega(-\log_2 c)}{\Omega(P)}=\frac1Q .
 \end{equation}
-For shortcut time $H$ take $r=1$, $s=0$, so $k=j$ and $Q=3$.
-The limit assigns mass $1/3$ to $[0,1/3]$ and no mass to
-$(1/3,27/40]$.
+For shortcut time $H$, take $r=1$, $s=0$, so $k=j$ and $Q=3$.
+The limiting law at phase zero assigns mass $1/3$ to $[0,1/3]$
+and no mass to $(1/3,27/40]$.
 
 \begin{example}[Visitors through five]\label{conditional_five}
-For shortcut dates of first visits to $1$, consider the subfamily
-that passes through $5$. The two predecessors of $8$ give the
-disjoint union
+Among starts that reach $1$ under the shortcut map, consider those
+that pass through $5$ before their first visit. The two predecessors
+of $8$ give the disjoint union
 \[
  P(1)=\{1,2,4,8,16\}\ \sqcup\ P(5)\ \sqcup\ P(32),
 \]
-since $16$ has only the predecessor $32$. After the visit to $5$
-there remain four steps with one odd departure. From $32$ there
-are five halvings. Hence on these two branches the terminal values
-at $1$ are $(15/16)D_x^{(5)}$ and $D_x^{(32)}$, respectively, and
+since $16$ has only the predecessor $32$. After the visit to $5$,
+four steps remain, with one odd departure. From $32$ the path
+consists of five halvings. The terminal values at $1$ on the two
+branches are therefore $(15/16)D_x^{(5)}$ and $D_x^{(32)}$,
+respectively. Hence
 \[
  \mu_1=(u\mapsto15u/16)_*\mu_5+\mu_{32}.
 \]
-At phase $z=H-\log_2 X$ the normalized profile on the branch
-through $5$ is $\Omega_5(z+\log_2(15/16))$. Indeed the phase at
-$5$ is $H-4-\log_2(X/5)$, which differs from the stated argument
-by $-\theta$, and the bounded shifts do not affect the leading
-Gaussian on central windows. The normalized profile through $32$ is $\Omega_{32}(z)$,
-since $\log_2 32=5$. Their weighted average with weights
-$d(5)/d(1)$ and $d(32)/d(1)$ is $\Omega_1(z)$, either by the
-measure identity above or by adding the counts. Both weights are
-positive. The two branch profiles are linearly independent by
-\cref{conditional_disjoint}, with shifts $h=-4$ and $h=-5$.
-In particular neither equals the full profile. Both branches
-have the same Gaussian limit by \cref{arrival_time_law}. The
-difference between their exact-date profiles is independent
-of the numerical estimate.
+At phase $z=H-\log_2 X$, the normalized profile on the branch through
+$5$ is
+\[
+ \Omega_5(z+\log_2(15/16)).
+\]
+Indeed, the phase at $5$ is $H-4-\log_2(X/5)$, which differs from
+the displayed argument by $-\theta$. The bounded shifts leave the
+leading Gaussian unchanged on central windows. The normalized profile
+through $32$ is $\Omega_{32}(z)$, since $\log_2 32=5$.
+Averaging the two profiles with weights $d(5)/d(1)$ and $d(32)/d(1)$
+gives $\Omega_1(z)$, either by the measure identity above or by adding
+the counts. Both weights are positive. The two branch profiles are
+linearly independent by \cref{conditional_disjoint}, with shifts $h=-4$
+and $h=-5$. In particular, neither equals the full profile. Both
+branches have the same Gaussian limit by \cref{arrival_time_law}.
+The distinction between their exact-date profiles does not depend on
+the numerical bound.
 \end{example}
 
 \begin{proof}[Proof of \cref{theorem_arrival_profile}]
-For shortcut time take $a=b=r=1$, $s=0$. Then $P=\theta$,
-$Q=3$, $\omega=1$, $A=1/\gamma$ and $B_v=b_v$.
+For shortcut time, take $a=b=r=1$, $s=0$. Then $P=\theta$, $Q=3$,
+$\omega=1$, $A=1/\gamma$ and $B_v=b_v$.
 \Cref{first_arrivals_uniform_local,arrival_profile} give the weak
-limit of the terminal values, the estimate at every date and the
-sum of the absolute errors. The null support and exact dimension
-of $\mu_y$ and the analytic properties of $\Omega_y$ follow from
-\cref{arrival_support}. Apply \cref{conditional_start_law} first
-with one date and then with step one and growing length. The least
-period follows from
-\cref{conditional_least_period}.
+limit of the terminal measures, the estimate at each date and the
+bound on the sum of the absolute errors. The null support and exact
+dimension of $\mu_y$ and the analytic properties of $\Omega_y$ follow
+from \cref{arrival_support}. The two conditional limits follow from
+\cref{conditional_start_law} applied first to one date and then to
+a progression of step one and growing length. The least period
+follows from \cref{conditional_least_period}.
 \end{proof}

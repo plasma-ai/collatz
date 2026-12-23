@@ -1,15 +1,19 @@
 \section{Joint laws at polynomial samples}\label{sec:polynomial_samples}
 
-Let $n$ be uniform on the integers in $[1,X]$. What is the chance
-that \emph{both} $n^2$ and $n^2+n$ pass through $5$? Write $p=d(5)$,
-so $0<p<1$ by \cref{mark_five_mean}. The limiting probability is
+Let $n$ be uniform on the integers in $[1,X]$. We ask for the probability
+that the orbits of \emph{both} $n^2$ and $n^2+n$ pass through $5$.
+Write $p=d(5)$, so $0<p<1$ by \cref{mark_five_mean}. The limiting
+probability is
 \[
                 \tfrac12 p+\tfrac12 p^2 .
 \]
-In the limiting law the indicators use a single Bernoulli draw of
-mean $p$ with probability $1/2$ and independent draws otherwise.
-Thus the chance of equal answers tends to
-$\tfrac12+\tfrac12(p^2+(1-p)^2)$, strictly more than $1/2$.
+In the limit, the two indicators share a Bernoulli draw of mean $p$
+with probability $1/2$ and use independent draws otherwise. The
+probability that they agree therefore tends to
+\[
+   \tfrac12+\tfrac12(p^2+(1-p)^2),
+\]
+which exceeds $1/2$.
 
 The two stages of the experiment in
 \cref{theorem_d_mark_at_related_starts}\textup{(3)} explain the
@@ -17,39 +21,50 @@ coefficient $1/2$. The linear term distinguishes $n^2+n$ from
 every multiple of $n^2$. In the first stage the two particles
 start at zero and move as independent standard Brownian motions
 for one unit of time. Their difference then has law $\sqrt2\,N_1$
-with $N_1$ standard normal. In the second stage the linear term
-drops out and the quadratic parts agree. The particles keep their
-positions. For one more unit of time they move independently until
-contact and together thereafter. If we let the difference continue
-freely, its maximum displacement toward zero in this second unit has
-law $\sqrt2\,|N_2|$ by reflection, with $N_2$ an independent standard
-normal. Thus the probability of joining in this stage is
-$\Pr\{|N_1|\le |N_2|\}=1/2$. Joining gives the common draw.
+with $N_1$ standard normal. In the second stage the linear term drops
+out and the quadratic parts agree. Starting from their current positions,
+the particles move for one more unit of time, independently until they
+meet and together thereafter. If we let the difference continue freely,
+its maximum displacement toward zero during this second unit has law
+$\sqrt2\,|N_2|$ by the reflection principle, where $N_2$ is an
+independent standard normal. The probability of meeting in this stage
+is therefore
+\[
+   \Pr\{|N_1|\le |N_2|\}=1/2.
+\]
+The particles share a draw precisely when they meet in this stage.
 
-We prove the law for polynomials in several variables growing at
-possibly different rates. The same construction will give the rank
-of the matrix of limiting frequencies of two color words read on
-successive squares.
+We prove the joint law for polynomials in several variables whose
+ranges may grow at different rates. The same construction gives the
+rank of the limiting joint frequency matrix of two color words read
+on successive squares.
 
 \subsection{The limiting partition}
 
 Fix $\ell,k\ge1$, positive real weights $w_1,\ldots,w_\ell$ and
 nonconstant polynomials $Q_1,\ldots,Q_k\in\Z[y_1,\ldots,y_\ell]$.
-Give $\mathbf y^\alpha$ weight $w\cdot\alpha=\sum_j w_j\alpha_j$.
+The weight of the monomial $\mathbf y^\alpha$ is
+\[
+   w\cdot\alpha=\sum_j w_j\alpha_j.
+\]
 Write $D_i$ for the largest weight in $Q_i$, $L_i$ for the sum of its
 terms of weight $D_i$, and $Q_i^{[a]}$ for the sum of its terms of
-weight at least $a$. Put
+weight at least $a$. List zero and the distinct positive weights of
+terms in these polynomials in increasing order as
 \[
-  0=b_0<b_1<\cdots<b_m
+  0=b_0<b_1<\cdots<b_m .
 \]
-for zero and the distinct positive weights of all terms occurring in
-the list. Write $g_*=\min_{1\le j\le m}(b_j-b_{j-1})$ and
-$w_*=\min_j w_j$.
+The smallest gap is
+\[
+   g_*=\min_{1\le j\le m}(b_j-b_{j-1}),
+\]
+and the smallest variable weight is $w_*=\min_j w_j$.
 
 \begin{definition}[The staged coalescing partition]
 \label{def_staged_partition}
 Start particles $1,\ldots,k$ at zero. In the stage from $b_{j-1}$
-to $b_j$ use only the indices with $D_i\ge b_j$. Group them by
+to $b_j$, the active indices are those with $D_i\ge b_j$. Group
+them by
 \begin{equation}\label{polynomial_samples_groups}
  i\sim_j i'
  \quad\Longleftrightarrow\quad
@@ -58,13 +73,13 @@ to $b_j$ use only the indices with $D_i\ge b_j$. Group them by
 \end{equation}
 In each group run standard coalescing Brownian motions on the line
 for time $b_j-b_{j-1}$, starting from the current positions.
-Particles in the group move independently until they meet and then
-move as one. This includes contact at either endpoint of the stage.
-Use fresh independent motions for different groups and stages.
-Particles in different groups can occupy the same position without
-joining. At $b_j$ remove the particles with $D_i=b_j$. Each class
-joined within a group at removal gives one block $\mathcal B$ of
-the partition $\mathfrak P$.
+Particles in the same group move independently until they meet and
+then move as one, even if they meet at an endpoint of the stage.
+Different groups and stages use fresh independent motions. Particles
+in different groups can occupy the same position without joining.
+At $b_j$ remove the particles with $D_i=b_j$. Each coalescence class
+within a group at the time of removal forms one block $\mathcal B$
+of the partition $\mathfrak P$.
 \end{definition}
 
 Members of a group have the same top weight. Further truncation
@@ -72,11 +87,13 @@ preserves their proportionality until removal, so a joined class
 stays together. For the coalescing system of Arratia
 \cite{arratia1979} we use the finite construction of Fontes, Isopi,
 Newman and Ravishankar \cite[\S3, Proposition~3.1]{fontes2004}.
-Give the particles a priority order and follow the path of highest
-priority at each contact. By the strong Markov property the law is
-independent of this order. Giving a sublist priority shows that its
-law is unchanged by deleting the other particles. Inserting extra
-stage boundaries with unchanged groups also preserves the law.
+Order the particles by priority. At each contact the particles follow
+the path of highest priority. By the strong Markov property the law
+is independent of the order. If the particles in a sublist have
+priority over all the others, deleting the others leaves the paths
+in the sublist unchanged. Hence the law on a sublist is consistent
+under deletion. Inserting extra stage boundaries with unchanged
+groups also preserves the law.
 
 Let $\Omega\subset\R^\ell$ be bounded and Jordan measurable with positive
 volume, and suppose that every $L_i$ is positive almost everywhere on
@@ -86,12 +103,11 @@ $\Omega$. Choose $\mathbf n$ uniformly on the points of $\Z^\ell$ with
 \]
 The region, weights and polynomials stay fixed as $X\to\infty$.
 The observation $O_X$ may record all coordinate residues modulo
-one positive integer $q_X=X^{o(1)}$. It may also record the
-intervals containing the coordinates and any fixed finite list of
-real linear forms, each in coordinates of one common weight.
-Allow $X^{o(1)}$ cuts for each partition. The cuts may vary with
-$X$. By rescaling the cuts one may use the normalized coordinates
-instead.
+one positive integer $q_X=X^{o(1)}$. It may also record which intervals
+contain the coordinates and the values of a fixed finite list of real
+linear forms. The coordinates in each form must have the same weight.
+Each partition may have $X^{o(1)}$ cuts, which may vary with $X$.
+Rescaling the cuts allows us to use normalized coordinates instead.
 
 For a finite set $F$ of positive integers recall the completed label
 $\Lambda_F^{\mathcal C}$ of \cref{tracks_label}. It records the first
@@ -103,11 +119,13 @@ $\partial$ of limiting mass zero.
 \begin{proposition}[The polynomial law for completed labels]
 \label{prop_label_polynomial_law}
 Fix $F$ and write
-$\mathbf L_X=(\Lambda_F^{\mathcal C}(Q_i(\mathbf n)))_{i=1}^k$.
+\[
+   \mathbf L_X=(\Lambda_F^{\mathcal C}(Q_i(\mathbf n)))_{i=1}^k.
+\]
 Given $\mathfrak P$, assign independent labels of law
-$\varpi_F^{\mathcal C}$ to its blocks. Use the same label at every
-index in a block. Let $\mathcal L_F^*$ be the resulting law of the
-label vector, averaged over $\mathfrak P$. Then
+$\varpi_F^{\mathcal C}$ to its blocks, giving every index in a block
+the label of that block. Let $\mathcal L_F^*$ be the law of the
+resulting label vector, averaged over $\mathfrak P$. Then
 \[
  \dTV\bigl(\mathcal L(\mathbf L_X,O_X),
            \mathcal L_F^*\otimes\mathcal L(O_X)\bigr)\longrightarrow0 .
@@ -124,8 +142,12 @@ $s_{\mathcal B}=(s_i)_{i\in\mathcal B}$ and put
   \mu_{\mathcal B}(s_{\mathcal B})=d\bigl(\{y\ge1:
             f_i(y)=s_i\text{ for all }i\in\mathcal B\}\bigr).
 \]
-These masses sum to one on the countable set of tuples of values.
-Set $G_X=(f_i(Q_i(\mathbf n)))_{i=1}^k$ and
+For each block these masses sum to one over the countable set of
+value tuples. Define
+\[
+   G_X=(f_i(Q_i(\mathbf n)))_{i=1}^k
+\]
+and
 \[
  \mu^*(s)=\E\prod_{\mathcal B\in\mathfrak P}\mu_{\mathcal B}(s_{\mathcal B}).
 \]
@@ -134,10 +156,10 @@ Under the same hypotheses,
  \dTV\bigl(\mathcal L(G_X,O_X),\mu^*\otimes\mathcal L(O_X)\bigr)
  \longrightarrow0 .
 \end{equation}
-In particular, for one variable of weight one and polynomials with
-positive leading coefficients, let $n$ be uniform on the integers of
-$[X,2X)$ or $[1,X]$, optionally in any fixed residue class of positive
-modulus. Then
+In particular, suppose there is one variable of weight one and all the
+polynomials have positive leading coefficients. Let $n$ be uniform on
+the integers in $[X,2X)$ or $[1,X]$, with or without restriction to a
+fixed residue class of positive modulus. Then
 \[
  \sum_s\left|\Pr\{f_i(Q_i(n))=s_i\ (1\le i\le k)\}-\mu^*(s)\right|
  \longrightarrow0 .
@@ -150,18 +172,22 @@ on $[1,X]$ without a residue restriction.
 Take $F$ to contain the defects of all the marks. By
 \cref{tracks_labels_and_marks,tracks_label_densities} each $f_i$ is
 a function of $\Lambda_F^{\mathcal C}$, with value zero at $\partial$.
-For any subtuple the image of $\varpi_F^{\mathcal C}$ is its natural
-law. Applying these functions coordinatewise in
+For any subtuple of marks, the image of $\varpi_F^{\mathcal C}$ under
+the corresponding functions is the natural law of that subtuple.
+Applying these functions coordinatewise in
 \cref{prop_label_polynomial_law} gives \eqref{polynomial_samples_law}
 by contraction of total variation.
 
 In one variable use $\Omega=[1,2)$ or $(0,1]$ and weight one. Each
 fixed class modulo $q$ has mass tending to $1/q$, so we can condition
 on it. The finitely many nonpositive polynomial values have no effect.
-Inserting any missing integer stage boundaries merely subdivides
-intervals with unchanged groups. If
-$Q_i^{[1]}=2^a3^c Q_{i'}^{[1]}$, the particles join at time zero,
-regardless of the constant terms. If the relation in
+Inserting any missing integer stage boundaries preserves the law
+because the groups do not change at those boundaries. If
+\[
+   Q_i^{[1]}=2^a3^c Q_{i'}^{[1]},
+\]
+the particles join at time zero, regardless of the constant terms.
+If the relation in
 \eqref{polynomial_samples_groups} fails for every integer threshold
 from $1$ to $\min(D_i,D_{i'})$, the two indices lie in separate
 blocks. In particular $f(2n)=f(3n)$ outside a set of density zero,
@@ -169,22 +195,22 @@ whereas $f(n)$ and $f(5n)$ are asymptotically independent. This
 proves \cref{theorem_d_mark_at_related_starts}\textup{(3)}.
 \end{proof}
 
-The distance in \eqref{polynomial_samples_law} is the mean of the
-conditional distances over the observed classes. The error on
-a single class of vanishing mass can stay large. For instance a
-single cut can isolate $n=1$ in $[1,X]$. For $Q(n)=n$ the indicator
+The distance in \eqref{polynomial_samples_law} is the average of the
+conditional distances weighted by the probabilities of the observed
+classes. The error on a class of vanishing mass can stay large. For
+instance, one cut can isolate $n=1$ in $[1,X]$. For $Q(n)=n$ the indicator
 of passage through $5$ is then zero since $1$ cycles through $2$.
 The conditional distance on this class is $p$ for every $X$.
 
 \begin{remark}[Pairs]\label{rem_pair_formula}
 Let $p_0$ be the probability that $i,i'$ share a block.
 It is zero unless $D_i=D_{i'}=D$ and $L_i=rL_{i'}$ for some
-$r\in2^\Z3^\Z$. In this latter case let $a$ be the largest positive
-weight in $Q_i-rQ_{i'}$, taking $a=0$ if the difference is constant,
-including zero. No other ratio can work, since the top forms already
-fix $r$. The particles move independently up to time $a$. They
-belong to one group for the remaining $D-a$ units of time.
-As for the squares, reflection and
+$r\in2^\Z3^\Z$. In this case let $a$ be the largest positive weight
+in $Q_i-rQ_{i'}$. Set $a=0$ if the difference is constant, including
+zero. The leading forms determine $r$ uniquely. The particles move
+independently up to time $a$ and belong to the same group for the
+remaining $D-a$ units of time. As in the example of the squares,
+reflection and
 \cref{lem_reflection_zeros}\textup{(iii)} give
 \[
  p_0=\Pr\{\sqrt a\,|N_1|\le\sqrt{D-a}\,|N_2|\}
@@ -192,15 +218,18 @@ As for the squares, reflection and
      =\frac2\pi\arcsin\sqrt{1-a/D}.
 \]
 This includes $p_0=1$ at $a=0$. For $(2n,3n)$ the ratio is $2/3$.
-For $(n,5n)$ the ratio $1/5$ is excluded. For $(n^2,n^2+n)$ we
-have $D=2$ and $a=1$. The three block probabilities are $1$, $0$ and
-$1/2$. For a common mark with masses $\mu(v)$ the limiting
-probability of equal values is $p_0+(1-p_0)\sum_v\mu(v)^2$.
+For $(n,5n)$ the ratio $1/5$ is excluded. For $(n^2,n^2+n)$ we have
+$D=2$ and $a=1$. The probabilities of sharing a block are therefore
+$1$, $0$ and $1/2$, respectively. For a common mark with masses
+$\mu(v)$ the limiting probability of equal values is
+\[
+   p_0+(1-p_0)\sum_v\mu(v)^2.
+\]
 \end{remark}
 
-For one variable, agreement in density of the same mark when $a=0$
-also follows from the neighbor tests in Said Duran's preprint
-\cite[Corollary~C]{saidduran2026gao}, by the argument in
+In one variable, the two evaluations of the same mark agree in density
+when $a=0$. This also follows from the neighbor tests in Said Duran's
+preprint \cite[Corollary~C]{saidduran2026gao}, by the argument in
 \cref{sec:related_work}. See also Leen's uniform bound on integer
 offsets \cite[Theorem~1.5]{leen2026quantitative}. Agreement alone
 leaves the marginal law at a nonlinear polynomial undetermined.
@@ -214,36 +243,38 @@ $[3,4]\times[1,11/10]\times[1,2]$. Put
 The two terms of $L$ both have weight $7$, and $L>0$ on the box
 since $y^6<2<x^2$. The first pair enters a common group at time
 $\sqrt2$, when $z$ drops out. Dropping $xy$ at time $4$ preserves
-the ratio $6=2\cdot3$. Thus the probability of sharing a block at
-time $7$ is $(2/\pi)\arccos\sqrt{\sqrt2/7}$. Replacing $6$ by $5$
-would give zero, since $5\notin2^\Z3^\Z$. The third polynomial
-has top weight $14$ and receives an independent draw even though
-its leading form is a function of the first.
+the ratio $6=2\cdot3$. The probability that the pair shares a block
+at time $7$ is therefore
+\[
+   (2/\pi)\arccos\sqrt{\sqrt2/7}.
+\]
+Replacing $6$ by $5$ would give zero, since $5\notin2^\Z3^\Z$. The
+third polynomial has top weight $14$ and receives an independent draw
+even though its leading form is a function of the first leading form.
 \end{example}
 
 \subsection{Sparse observations of polynomial values}
 
-After $t$ shortcut steps the multiplier of the start is
-$3^{J_t}2^{-t}$. With $N=\log_2 X$ put $s=\gamma t/N$. Replacing
+After $t$ shortcut steps the starting value has coefficient
+$3^{J_t}2^{-t}$. Write $N=\log_2 X$ and $s=\gamma t/N$. Replacing
 $J_t$ by $t/2$ gives the multiplier $2^{-\gamma t}=X^{-s}$.
-Thus a term of weight $r$ contributes $O(X^{r-s})$ on a bounded
-normalized box. For fixed $s\in(b_{a-1},b_a)$ every term of
-weight below $b_a$ has $r\le b_{a-1}<s$. Its contribution still
-tends to zero if the count changes by $O(\sqrt N)$. The
-floor may nevertheless change. \Cref{lem_switch_within_layer}
+On a bounded normalized box, a term of weight $r$ then contributes
+$O(X^{r-s})$. For fixed $s\in(b_{a-1},b_a)$ every term of weight
+below $b_a$ has $r\le b_{a-1}<s$. Its contribution tends to zero
+even if the count is perturbed by $O(\sqrt N)$. Dropping the term
+can still change the floor. \Cref{lem_switch_within_layer}
 controls the resulting error in the completed label.
 
-We will track the excess over $t/2$ using one word per monomial in
-each time interval. Polynomials sharing a monomial use the same
-word. We can compare only short selections of these words with
-independent fair words (\cref{prop_sparse_polynomial_words}).
-The projection estimate for count maps extends the comparison to
-the needed tests of longer histories
-(\cref{prop_transfer_composed_maps}). The limit of the counts
-then gives the Brownian motions. At this point all labels still
-depend on one common real argument. The final independent
-displacements in the proof of \cref{prop_label_polynomial_law}
-will separate the draws for different blocks.
+In each time interval we track the excess over $t/2$ with one word
+per monomial. Polynomials sharing a monomial use the same word.
+We can compare only short selections of these words with independent
+fair words (\cref{prop_sparse_polynomial_words}). The projection
+estimate for count maps extends this comparison to the tests we need
+on longer histories (\cref{prop_transfer_composed_maps}). The scaled
+counts converge to Brownian motions, but all the labels still depend
+on a common real argument. In the proof of
+\cref{prop_label_polynomial_law} we average over the independent final
+displacements to separate the draws for different blocks.
 
 \emph{Reduction to a box.}
 On the interior of $\Omega$ where all $L_i$ are positive,
@@ -251,17 +282,18 @@ the weighted Euler identity
 \[
    \sum_j w_j u_j\,\partial_j L_i(\mathbf u)=D_i L_i(\mathbf u)
 \]
-gives a nonzero partial derivative for each $i$. Up to arbitrarily small
-volume this open set is covered by finitely many disjoint half-open boxes
-on whose closures every $L_i$ and the absolute value of one of its
-partials are bounded below by positive constants. One may take a
-sufficiently fine grid on a compact subset of the open set. The
-complement in $\Omega$ has arbitrarily small limiting lattice
-proportion by Jordan measurability. On any such box all $Q_i(\mathbf n)$
-are positive for large $X$. For a uniform real point $\mathbf u$ in the
-box, each $L_i(\mathbf u)$ separately has bounded density on a compact
-subinterval of $(0,\infty)$, by slicing in the chosen coordinate.
-We work on one box until the end of the proof.
+gives a nonzero partial derivative for each $i$. We can cover all but
+an arbitrarily small volume of this open set by finitely many disjoint
+half-open boxes. On the closure of each box, every $L_i$ and the
+absolute value of one of its partial derivatives are bounded below by
+positive constants. To obtain such boxes, take a sufficiently fine
+grid on a compact subset of the open set. By Jordan measurability,
+the uncovered part of $\Omega$ has arbitrarily small limiting lattice
+proportion. On each box all $Q_i(\mathbf n)$ are positive for large
+$X$. For a uniform real point $\mathbf u$ in the box, slicing along
+the coordinate chosen for each form shows that $L_i(\mathbf u)$ has
+bounded density on a compact subinterval of $(0,\infty)$. We work
+on one box until the end of the proof.
 
 Put $r_0=\lceil N^{2/3}\rceil$. A cell $[t,t+l)$ has even integer
 endpoints. For $t>0$ set
@@ -269,12 +301,12 @@ endpoints. For $t>0$ set
    c_t=3^{t/2-r_0}2^{-t},\qquad
    W_{t,l}(Q)=\lfloor c_t Q(\mathbf n)\rfloor\bmod 2^l .
 \]
-Use the least nonnegative representative of a word. For each monomial
-take the union of its requested cells on a common subdivision and join
-touching cells into runs. The numbers of cells and monomials are fixed.
-Lengths and positive gaps on each monomial are proportional to $N$,
-with fixed positive proportions up to bounded rounding errors. A fair
-word of length $l$ is uniform modulo $2^l$.
+We represent a word by its least nonnegative residue. For each
+monomial, take the union of the requested cells on a common
+subdivision and join touching cells into runs. The numbers of cells
+and monomials are fixed. For each monomial the lengths and positive
+gaps are fixed positive multiples of $N$ up to bounded rounding
+errors. A fair word of length $l$ is uniform modulo $2^l$.
 
 \begin{proposition}[Sparse words of polynomial values]
 \label{prop_sparse_polynomial_words}
@@ -290,19 +322,23 @@ $r_i=w\cdot\alpha_i$ suppose
   \xi N-O(1)\le\gamma t_i
        \le(r_i-b-3\omega/4)N+O(1).
 \end{equation}
-There is $c>0$ depending only on the fixed weights, $D_0,b,\xi,\omega$
-such that the following holds for $\sum_i l_i\le cN$. Replacing the
-cell words by independent fair words independent of the bin and
-residues changes the joint law by $o(1)$ in total variation.
+There is a constant $c>0$, depending only on the fixed weights and
+$D_0,b,\xi,\omega$, such that whenever
+\[
+   \sum_i l_i\le cN,
+\]
+we may replace the cell words by mutually independent fair words,
+also independent of the bin and residues, at a cost of $o(1)$ in
+total variation for the joint law.
 
-More precisely, for each run keep its word and observe
-$\{c_{t_i}\mathbf n^{\alpha_i}\}$ through a partition of $[0,1)$
-into $2^{o(N)}$ intervals. The partition can depend on the run's
-own word. Compare with independent fair run words and independent
-uniform fractions, all independent of the bin and residues. Apply
-the same partition rules to the comparison variables. The joint
-laws of words, partition indices, bin and residues differ by $o(1)$
-in total variation.
+More precisely, retain each run word and record the interval containing
+$\{c_{t_i}\mathbf n^{\alpha_i}\}$ in a partition of $[0,1)$ into
+$2^{o(N)}$ intervals. The partition may depend on the run's own word.
+In the comparison law the run words are fair and the fractions are
+uniform, all mutually independent and independent of the bin and
+residues. Apply the same partition rules to these variables. The two
+joint laws of words, partition indices, bin and residues differ by
+$o(1)$ in total variation.
 
 For one fixed nonconstant integer polynomial $Q$ of ordinary total
 degree at most $D_0$ and top weight $D$, join touching cells on $Q$
@@ -315,11 +351,12 @@ replaced by $(D-\omega)N+O(1)$.
 \begin{proof}
 We prove the comparison for the runs by estimating exponential
 sums and smoothing on the circle. The run comparison implies the
-cell comparison by \eqref{erased_digits_permutation}. At a cell
-starting $a$ steps into the run the multiplier is $3^{a/2}2^{-a}$,
-so at most one extra cut of the fraction per word is needed there.
-Given the fraction and the first $a$ low bits, the next cell word
-is an affine permutation of the next bits with odd slope $3^{a/2}$.
+cell comparison by \eqref{erased_digits_permutation}. For a cell
+starting $a$ steps into a run the multiplier is $3^{a/2}2^{-a}$,
+so each run word requires at most one extra cut of the fraction
+at that cell. Given the fraction and the first $a$ low bits of the
+run word, the cell word is an affine permutation of the next bits
+with odd slope $3^{a/2}$.
 
 \emph{Separation of frequencies.}
 Choose
@@ -327,9 +364,12 @@ Choose
   0<\zeta\le\min(w_*-b,\omega,\xi)/200,\qquad
   0<c<\zeta/2^{D_0+10}.
 \]
-For the fixed subdivision take $0<\beta<c$ with $\beta N$ below
-half every positive gap and $\sum_i(l_i+\beta N)\le2cN$. The
-circle coordinate
+For the fixed subdivision choose $0<\beta<c$ so that $\beta N$ is
+less than half the length of every positive gap and
+\[
+   \sum_i(l_i+\beta N)\le2cN.
+\]
+The circle coordinate
 \[
         2^{-l_i}c_{t_i}\mathbf n^{\alpha_i}\pmod 1
 \]
@@ -345,34 +385,38 @@ For large $X$ we have
 \begin{equation}\label{polynomial_samples_frequency}
   X^{-w\cdot\alpha+b+10\zeta}<|A_\alpha|<X^{-50\zeta}.
 \end{equation}
-Indeed each term is at most $X^{-\xi+\beta+o(1)}$ in absolute value.
-For the lower bound, restrict to the nonzero terms of this one
-monomial. Their valuations at two lie in
-$[-t_i-l_i,-t_i+\beta N]$. The positive gaps between runs make
-these ranges separate by distances tending to infinity. Thus
-\cref{eng_separation}\textup{(b)} excludes any recurring fixed
-relation. Take $\mathcal S=\{\infty,2,3\}$. Clearing by
-$2^{\max_i(t_i+l_i)}$ gives an integer vector of size $2^{O(N)}$,
-since $t_i/2\ge r_0$ eventually. The denominator has
-$\mathcal S$-norm one. Applying
+The upper bound follows since each term has absolute value at most
+$X^{-\xi+\beta+o(1)}$. For the lower bound, restrict the indices to
+the nonzero terms of this monomial. Their valuations at two lie in
+$[-t_i-l_i,-t_i+\beta N]$. The positive gaps between runs separate
+these intervals by distances tending to infinity. Thus
+\cref{eng_separation}\textup{(b)} rules out any fixed relation that
+recurs infinitely often. Take $\mathcal S=\{\infty,2,3\}$. Clearing
+the common denominator $2^{\max_i(t_i+l_i)}$ gives an integer vector
+of size $2^{O(N)}$, since $t_i/2\ge r_0$ eventually. The denominator
+has $\mathcal S$-norm one. Applying
 \cref{eng_separation}\textup{(d)} to the sum at infinity gives
 \[
    |A_\alpha|\ge 2^{-o(N)}\max_i |z_i|
                          \prod_i |z_i|_{\mathcal S}^{-1},
 \]
-with the same restriction of indices. This is uniform in the
-frequencies. Any violating sequence would have a subsequence with
-fixed support and strictly increasing $\lfloor N\rfloor$, as
-required in the separation theorem. We have
-$\prod_i |z_i|_{\mathcal S}\le\prod_i|h_i|\le X^{2c}$. By
-\eqref{polynomial_samples_margin} the largest term has size at
-least $X^{-w\cdot\alpha+b+3\omega/4-c-o(1)}$. Since
-$3\omega/4-3c>10\zeta$, this proves
-\eqref{polynomial_samples_frequency}. The use of the Subspace
-Theorem here makes the threshold in $X$ ineffective. For a single
-polynomial take one sum over its runs. The estimates have the same
-slack with $D$ in place of $w\cdot\alpha$ and persist after multiplying
-by any fixed nonzero coefficient of its leading form.
+where the indices still range over the nonzero terms of this monomial.
+The bound is uniform in the frequencies. Any sequence violating it
+would have a subsequence with fixed support and strictly increasing
+$\lfloor N\rfloor$, as required in the separation theorem. We have
+\[
+   \prod_i |z_i|_{\mathcal S}\le\prod_i|h_i|\le X^{2c}.
+\]
+By \eqref{polynomial_samples_margin} the largest term has size at least
+\[
+   X^{-w\cdot\alpha+b+3\omega/4-c-o(1)}.
+\]
+Since $3\omega/4-3c>10\zeta$, combining these bounds gives
+\eqref{polynomial_samples_frequency}. The Subspace Theorem makes
+the threshold in $X$ ineffective. For a single polynomial we sum over
+all its runs. With $D$ in place of $w\cdot\alpha$, the estimates
+retain the same margin even after multiplication by any fixed nonzero
+coefficient of the leading form.
 
 \emph{Mixed differences.}
 Write $\mathrm e(v)=\exp(2\pi\mathrm i v)$, $q=q_X$, and let $B$ be
@@ -390,9 +434,9 @@ coefficient $A_\alpha$. Let $r=\sum_j\alpha_j$ and
 $\alpha!=\prod_j\alpha_j!$. The box has $M_j\asymp X^{w_j}$ points
 along side $j$ and $M=\prod_j M_j$ in all. Write $\mathbf e_j$ for
 the $j$th coordinate vector and $\|v\|$ for distance to the nearest
-integer. If $\alpha=\mathbf e_j$, every other term is independent
-of $n_j$ by maximality. Summing geometrically on bins and progressions
-in that coordinate costs
+integer. If $\alpha=\mathbf e_j$, maximality of the weight makes
+every other term independent of $n_j$. Summing geometrically within
+bins and progressions in that coordinate bounds the mean in modulus by
 \[
    O\left(\frac{X^b q}{M_j\|qA_\alpha\|}\right)
       =O\left(\frac{X^{b-w_j}}{|A_\alpha|}\right)
@@ -409,8 +453,11 @@ $\mathbf n+qv\mathbf e_i$ with
 \[
    1\le v\le U=\lfloor X^{w_i-b-3\zeta}/q\rfloor .
 \]
-Reindexing preserves the residues. Keeping $B$ fixed costs
-$O(X^b(qU+1)/M_i)=O(X^{-3\zeta})$ by the bin and box boundaries.
+Reindexing preserves the residues. Keeping $B$ fixed introduces
+an error only at bin and box boundaries, of size
+\[
+   O(X^b(qU+1)/M_i)=O(X^{-3\zeta}).
+\]
 The squared modulus of the resulting mean is at most
 \[
   U^{-2}\sum_{v,v'=1}^U
@@ -419,30 +466,34 @@ The squared modulus of the resulting mean is at most
 \]
 by Cauchy--Schwarz. Take $r-2$ further differences in the coordinates
 of $\alpha-\mathbf e_j-\mathbf e_i$ with their multiplicities.
-At each squaring on a subbox $\mathcal I$ use the difference
-$\Delta_z H(\mathbf n)=H(\mathbf n+z\mathbf e_a)-H(\mathbf n)$
-in the chosen coordinate $a$. Put
-$\mathcal I_z=\mathcal I\cap(\mathcal I-z\mathbf e_a)$. We have
+For each squaring on a subbox $\mathcal I$ we use the difference
+\[
+   \Delta_z H(\mathbf n)=H(\mathbf n+z\mathbf e_a)-H(\mathbf n)
+\]
+in the chosen coordinate $a$. With
+$\mathcal I_z=\mathcal I\cap(\mathcal I-z\mathbf e_a)$, we have
 \[
  \left|M^{-1}\sum_{\mathcal I}\mathrm e(H(\mathbf n))\right|^2
  \le \frac1{M_a}\sum_{|z|<M_a}
  \left|M^{-1}\sum_{\mathcal I_z}\mathrm e(\Delta_z H(\mathbf n))\right| .
 \]
 This follows by Cauchy--Schwarz in the other coordinates and expansion
-in coordinate $a$. Keep the original divisors. Jensen's inequality
-between squarings costs only fixed factors since the mass of each
-shift average is below two.
+in coordinate $a$, with the original divisors throughout. Between
+squarings, Jensen's inequality introduces only fixed factors because
+each shift average has mass less than two.
 
 Any term still involving $n_j$ has survived differences with
 multiplicities $\alpha-\mathbf e_j$ and retained a factor $n_j$.
 Its original monomial must therefore be divisible by
 $\mathbf n^\alpha$. Strict divisibility would increase the weight.
-Consequently the last phase is linear in $n_j$ with coefficient
-$A_\alpha\alpha!\,q(v-v')\prod z$, even if terms of higher ordinary
-degree survive in the other variables. For example, for the tied
-terms $x^2y-y^7$ in \cref{polynomial_samples_ties} we may reserve
-$y$ and difference twice in $x$. The $y^7$ term disappears at the
-first difference.
+Consequently the final phase is linear in $n_j$ with coefficient
+\[
+   A_\alpha\alpha!\,q(v-v')\prod z,
+\]
+even if terms of higher ordinary degree survive in the other variables.
+For the tied terms $x^2y-y^7$ in \cref{polynomial_samples_ties}, for
+example, we may reserve $y$ and difference twice in $x$. The $y^7$
+term disappears at the first difference.
 
 \emph{Summing the last coefficient.}
 Put
@@ -450,14 +501,14 @@ Put
    L=U\prod_a M_a^{\alpha_a-\ind_{a=i}-\ind_{a=j}},
    \qquad A'=A_\alpha\alpha!\,q .
 \]
-Zero shifts cost $O(U^{-1}+\sum_a M_a^{-1})$. Each first difference
-$v-v'$ has multiplicity at most $U$. Each nonzero product of shifts
-has $X^{o(1)}$ signed factorizations, since for any $\epsilon>0$
-the contribution $\binom{h+r-2}{r-2}$ of a prime power $p^h$ is at
-most $p^{\epsilon h}$ for large primes and at most a fixed multiple
-of this for each remaining prime. Thus geometric summation bounds
-the modulus of the shifted mean raised to power $2^{r-1}$ by a
-constant times
+Zero shifts contribute $O(U^{-1}+\sum_a M_a^{-1})$. Each first
+difference $v-v'$ has multiplicity at most $U$. A nonzero product
+of shifts has $X^{o(1)}$ signed factorizations. Indeed, for any
+$\epsilon>0$ the contribution $\binom{h+r-2}{r-2}$ of a prime power
+$p^h$ is at most $p^{\epsilon h}$ for large primes and at most a
+fixed multiple of this bound for each remaining prime. Geometric
+summation therefore bounds the modulus of the shifted mean raised to
+the power $2^{r-1}$ by a constant times
 \[
   U^{-1}+\sum_a M_a^{-1}
        +\frac{X^{o(1)}}L\sum_{u=1}^L
@@ -465,19 +516,21 @@ constant times
 \]
 with summand one at distance zero.
 
-Let $Q_0=\lfloor L X^{w_j-3\zeta}\rfloor$. Pigeonholing multiples
-of $A'$ gives a reduced $a'/Q'$ with $1\le Q'\le Q_0$ and
-$|Q'A'-a'|\le2/Q_0$. We have
+Let $Q_0=\lfloor L X^{w_j-3\zeta}\rfloor$. The pigeonhole principle
+applied to multiples of $A'$ gives a reduced fraction $a'/Q'$ with
+$1\le Q'\le Q_0$ and $|Q'A'-a'|\le2/Q_0$. We have
 \[
    L\asymp X^{w\cdot\alpha-w_j-b-3\zeta}/q .
 \]
 Thus $Q_0|A'|\gg X^{4\zeta}$ and $|A'|<X^{-40\zeta}/2$
 by \eqref{polynomial_samples_frequency}. Hence $a'\ne0$ and
-$Q'\ge X^{40\zeta}$. On successive blocks of $\lfloor Q'/4\rfloor$
-indices the arguments are separated modulo one by at least $1/(2Q')$.
-Indeed distinct rational multiples are separated by $1/Q'$ and their
-differences change by at most $1/(2Q_0)$. Each block contributes
-$O(1+Q'\ln(2Q')/M_j)$ by summing in order of distance to zero. Hence
+$Q'\ge X^{40\zeta}$. Within each successive block of
+$\lfloor Q'/4\rfloor$ indices the arguments are separated modulo
+one by at least $1/(2Q')$. Indeed, distinct multiples of the reduced
+fraction in a block are separated by at least $1/Q'$, and replacing
+the fraction by the true slope changes their differences by at most
+$1/(2Q_0)$. Summing in order of distance to zero gives a contribution
+of $O(1+Q'\ln(2Q')/M_j)$ per block. Hence
 \[
  \begin{aligned}
  \frac1L\sum_{u=1}^L \min\bigl(1,(M_j\|A'u\|)^{-1}\bigr)
@@ -489,11 +542,11 @@ since $L\ge U$ and $Q'/(LM_j)\ll X^{-3\zeta}$. Taking the root and
 including the translation error proves \eqref{polynomial_samples_phase}.
 
 \emph{From phases to words.}
-For each nonzero frequency choose the phase of $B$ separately on
-each bin and residue class to make its contribution nonnegative.
-Then \eqref{polynomial_samples_phase} bounds the \emph{sum} of
-the absolute Fourier discrepancies over all these classes. There
-is no factor for their number.
+For each nonzero frequency, choose the phase of $B$ separately on
+each bin and residue class so that the contribution of each class
+is nonnegative. Then \eqref{polynomial_samples_phase} bounds the
+\emph{sum} of the absolute Fourier discrepancies without a factor
+for the number of classes.
 
 Smooth the circle coordinates independently by adding variables with
 Fej\'er densities
@@ -501,20 +554,22 @@ Fej\'er densities
    m_i^{-1}\left|\sum_{v=0}^{m_i-1}\mathrm e(vu)\right|^2,
        \qquad m_i=\lfloor2^{l_i+\beta N}\rfloor .
 \]
-There are at most $X^{2c+o(1)}$ Fourier terms with coefficients of
-modulus at most one. The constant term gives the true bin and residue
-law times uniform circles. All other terms together cost $o(1)$ in
-first norm since $2c<\zeta/2^{D_0}$.
+There are at most $X^{2c+o(1)}$ Fourier terms, each with coefficient
+of modulus at most one. The constant term gives the product of the
+true bin and residue law with independent uniform circle measures.
+The remaining terms together have first norm $o(1)$ since
+$2c<\zeta/2^{D_0}$.
 
-The kernel is bounded by $1/(4m_i\|u\|^2)$. A shift larger in circle
-distance than $2^{-l_i-\beta N/2}$ thus has probability
-$O(2^{-\beta N/2})$. The neighborhoods of this width around the
+The kernel is bounded by $1/(4m_i\|u\|^2)$. Thus the probability
+that a shift exceeds $2^{-l_i-\beta N/2}$ in circle distance is
+$O(2^{-\beta N/2})$. Neighborhoods of this radius around the
 $2^{l_i+o(N)}$ possible word and fraction boundaries have vanishing
-uniform measure, hence vanishing smoothed mass. Outside these events
-removing the shifts preserves the observations, including when the
-original law has atoms at cuts. A uniform circle coordinate gives a
-uniform word and an independent uniform fraction before the cuts.
-This proves the comparison.
+uniform measure and hence vanishing mass under the smoothed law.
+Unless a shift is too large or the smoothed point lies in one of
+these neighborhoods, removing the shift preserves the observations.
+This argument also covers original laws with atoms at the cuts.
+Before partitioning, each uniform circle coordinate gives a uniform
+word and an independent uniform fraction. This proves the comparison.
 \end{proof}
 
 \subsection{Count maps and delayed comparisons}
@@ -526,25 +581,27 @@ $2^sM_F$ for its own segment length $s$, by
 \cref{tracks_labels_and_marks,tracks_avoiding_finite_sets}.
 We measure heights by base-two logarithms.
 
-Here is the form of \cref{pair_low_digits,eng_pair_lemma} used below.
-Give $y$ and $3^d y+I$, with integers $d\ge0$ and $I$, initial counts
-$0,d$. When $y$ has $r$ fair low bits, the probability of failing
-to agree in site and adjusted count by step $r$ is
+In \cref{pair_low_digits,eng_pair_lemma}, take the two starts to be
+$y$ and $3^d y+I$, where $d\ge0$ and $I$ are integers, and give them
+initial counts $0,d$, respectively. If $y$ has $r$ fair low bits, the
+probability that the paths fail to agree in both site and adjusted
+count by step $r$ is
 \begin{equation}\label{polynomial_samples_meeting}
   \ll\frac{1+d+\sqrt{\ln(2+|I|/(1+3^d))}}{\sqrt r}.
 \end{equation}
-This includes any integral affine $y$ of odd slope on a fair word.
-When the adjusted counts agree, the two slopes on the unread
-quotient agree. Thus the test is the same for every common lift.
+The bound applies when $y$ is obtained by applying an integral affine
+map of odd slope to a fair word. Once the adjusted counts agree, the
+two slopes on the unread quotient agree. The test therefore gives
+the same result for every common lift.
 
 For even $t$ and integral $j$ the anchor corresponding to excess
 count $j$ is
 \[
   A_Q(t,j)=\lfloor3^{t/2+j}2^{-t}Q(\mathbf n)\rfloor .
 \]
-In particular $A_Q(0,0)=Q(\mathbf n)$. At positive times use
-\cref{def_input_count_map} with source $Q(\mathbf n)$. Displaying
-the length-$l$ word $u$ as an argument, the count map is
+In particular $A_Q(0,0)=Q(\mathbf n)$. At positive times we use
+\cref{def_input_count_map} with source $Q(\mathbf n)$. With the
+length-$l$ word $u$ as an explicit argument, the count map is
 \[
    M_{t,l}(u,j)=j+J_l(3^{r_0+j}u)-l/2
            \qquad (|j|\le r_0),
@@ -568,10 +625,10 @@ For an even starting time $t$ suppose
 where $\xi,\omega>0$ are fixed and $c_0\le\omega/4$ is within
 the single-polynomial allowance of \cref{prop_sparse_polynomial_words}.
 The length $l$ and delay $r$ are even and proportional to $N$.
-From a deterministic integer $j=O(\sqrt N)$ round the output on
-$[t,t+l)$ to a deterministic grid of integers. On the covered range
-suppose the rounded value $j'$ is $O(\sqrt N)$ and the error at most
-$z$. Then
+With deterministic integer input $j=O(\sqrt N)$, round the output
+on $[t,t+l)$ to a deterministic grid of integers. Whenever the grid
+covers the output, suppose that the rounded value $j'$ is $O(\sqrt N)$
+and that the rounding error is at most $z$. Then
 \begin{equation}\label{polynomial_samples_delay}
  \Pr\bigl\{\text{covered},\
    \Lambda_F^{\mathcal C}(A_Q(t,j))\ne
@@ -582,8 +639,9 @@ Holding $j'=j$ throughout gives the same bound with $z=\sqrt l$
 and no range restriction. These conclusions hold also for the
 composed output on any fixed subdivision.
 
-For a composition $\psi$ on independent fair cell words of total
-length $l$ proportional to $N$ and any fixed subdivision,
+Let $\psi$ be the composition on any fixed subdivision, with
+independent fair cell words of total length $l$ proportional to $N$.
+Then
 \begin{equation}\label{polynomial_samples_contraction}
  \Pr\{\psi(j_1)\ne\psi(j_2)\}
       \ll (1+|j_1-j_2|)/\sqrt l+o(1)
@@ -594,39 +652,41 @@ inputs at fixed subdivision.
 \end{lemma}
 
 \begin{proof}
-Use the last clause of \cref{prop_sparse_polynomial_words} on
-$[t,t+l+r)$. It gives the run word and all the fraction cuts in
-\cref{lem_count_map_comparison}, without retaining any bin or
-residues. In particular the low $l+r$ bits of $A_Q(t,j)$ are
-asymptotically fair in total variation by that lemma.
+The last clause of \cref{prop_sparse_polynomial_words}, applied to
+$[t,t+l+r)$, gives the comparison for the run word and all the
+fraction cuts needed in \cref{lem_count_map_comparison}, without
+retaining the bin or residues. It follows from that lemma that the
+low $l+r$ bits of $A_Q(t,j)$ are asymptotically fair in total variation.
 
-By \cref{lem_count_map_comparison} the probability of coverage
-and failure of the equality
+By \cref{lem_count_map_comparison} the probability that the grid
+covers the output but the equality
 \[
        T^{l+r}A_Q(t,j)=T^r A_Q(t+l,j')
 \]
-is bounded by the right side of \eqref{polynomial_samples_delay}.
-We may assume $z=O(\sqrt N)$, since for $z\ge\sqrt N$ the claim
-is trivial. The hold case uses $z=\sqrt l$. The two log heights on the
-sample are bounded below by
+fails is bounded by the right side of \eqref{polynomial_samples_delay}.
+We may assume $z=O(\sqrt N)$ since for $z\ge\sqrt N$ the bound follows
+from the fact that a probability is at most one. Holding the count
+fixed gives $z=\sqrt l$. The two anchors have respective log heights
+at least
 \[
     \omega N-O(\sqrt N),\qquad
     (\omega-\gamma c_0)N-O(\sqrt N).
 \]
-Both exceed the respective segment lengths by margins tending to
-infinity since $c_0\le\omega/4$. Thus the meeting gives equality
-of labels. By \cref{lem_count_map_composition} the composed output
-agrees with the single output off an event of probability $o(1)$,
-so we may substitute it before deciding coverage and rounding.
+Since the two heights exceed the respective segment lengths by margins
+tending to infinity when $c_0\le\omega/4$, both segments avoid the
+finite set. If the endpoints coincide, the labels therefore agree. By
+\cref{lem_count_map_composition} the composed map and the single map
+give the same output except on an event of probability $o(1)$. We
+can thus use the composed output before testing coverage and rounding.
 For independent fair cells \eqref{polynomial_samples_contraction}
 is \eqref{erased_digits_group} applied to the whole interval.
 \end{proof}
 
 At time zero the low bits of a polynomial value need not be fair.
-For instance $n^2$ misses two of the four classes modulo four.
-We will bound failure on the sample by the fair-bit failure
-probability times a constant, after discarding an arbitrarily
-small mass.
+For instance, $n^2$ misses two of the four classes modulo four.
+After discarding a set of arbitrarily small mass, we can bound the
+failure probability on the sample by a constant times the failure
+probability for fair bits.
 
 \begin{lemma}[The first interval]\label{lem_first_interval}
 Take $\mathbf n$ uniform on the lattice points with
@@ -647,13 +707,17 @@ For even $t$ with $\gamma t=\xi N+O(1)$ and $0<\xi<3\gamma w_*/8$,
 \end{lemma}
 
 \begin{proof}
-For the residue test replace the coordinates by independent Haar
-integers in $\Z_2$, at cost $O(\sum_j 2^r/X^{w_j})$. This is $o(1)$
-uniformly in the stated range. Choose a nonzero
-partial $\partial_j Q$. Its zero set has Haar measure zero. Indeed a
-nonzero polynomial in one variable has finitely many roots, and in
-higher dimension one applies induction to a nonzero coefficient
-polynomial and then the one-variable bound on the remaining fibers.
+For the residue test we replace the coordinates by independent draws
+from Haar measure on $\Z_2$. The error is
+\[
+   O(\sum_j 2^r/X^{w_j}),
+\]
+which is $o(1)$ uniformly in the stated range. Choose a nonzero
+partial derivative $\partial_j Q$. Its zero set has Haar measure
+zero. Indeed, a nonzero polynomial in one variable has finitely many
+roots. In higher dimensions, induction applied to a nonzero coefficient
+polynomial leaves a nonzero polynomial in one variable on almost
+every fiber, so the one-variable bound applies.
 Choose $h_0$ large enough to discard the event
 $\nu_2(\partial_j Q)\ge h_0$ at cost below $\alpha$. Fix the other
 coordinates and a class $n_j=a+2^{h_0}z$ on which the derivative
@@ -661,10 +725,10 @@ has valuation $h<h_0$. In this coordinate
 \[
        \frac{Q(a+2^{h_0}z)-Q(a)}{2^{h_0+h}}
 \]
-has odd linear coefficient and even higher coefficients in $\Z_2$.
-It preserves valuations of differences and permutes every binary
-residue ring. The conditional domination factor is at most
-$2^{h_0+h}\le2^{2h_0}$, as required.
+has odd linear coefficient and even coefficients of all higher degrees
+in $\Z_2$. It preserves valuations of differences and permutes every
+binary residue ring. Thus the conditional law is dominated by the
+uniform law times a factor of at most $2^{h_0+h}\le2^{2h_0}$.
 
 Put $r=\lfloor w_*N/8\rfloor$, so $t+r\le w_*N/2$ for large $N$.
 First take an integer $x$ with $t+r$ fair low bits. For the hold
@@ -673,9 +737,9 @@ Then \cref{lem_count_map_comparison} gives
 \[
  T^{t+r}x=T^r x',\qquad J_{t+r}(x)=t/2+J_r(x')
 \]
-except with probability $O((1+\sqrt t)/\sqrt r)$. Simultaneous
-success depends only on these bits. Hence for $x=Q(\mathbf n)$
-the failure probability is at most
+except with probability $O((1+\sqrt t)/\sqrt r)$. Whether both
+equalities hold depends only on these low bits. For $x=Q(\mathbf n)$
+the residue estimate therefore bounds the failure probability by
 \[
       O_\alpha\bigl((1+\sqrt t)/\sqrt r\bigr)+\alpha+o(1).
 \]
@@ -693,9 +757,10 @@ For an active index in the stage $(b_{a-1},b_a)$ write
     Q_i^{[b_a]}=2^{v_i}Q_i^\flat,\qquad
     Q_i^\flat=\sum_\alpha a_{i\alpha}\mathbf y^\alpha ,
 \]
-with $v_i\ge0$ maximal for integral $Q_i^\flat$. Let $\gamma t/N$
-be in this stage at a fixed positive distance from
-its left endpoint and from $D_i$. For deterministic $j=O(\sqrt N)$,
+where $v_i\ge0$ is as large as possible subject to $Q_i^\flat$ having
+integer coefficients. Suppose $\gamma t/N$ lies in this stage at a
+fixed positive distance from both the left endpoint and $D_i$.
+For deterministic $j=O(\sqrt N)$,
 \[
  \Pr\{\Lambda_F^{\mathcal C}(A_{Q_i}(t,j))\ne
        \Lambda_F^{\mathcal C}(A_{Q_i^\flat}(t,j))\}=o(1).
@@ -703,70 +768,75 @@ its left endpoint and from $D_i$. For deterministic $j=O(\sqrt N)$,
 \end{lemma}
 
 \begin{proof}
-Every omitted term has weight at most $b_{a-1}$. After multiplication
-by $3^{t/2+j}2^{-t}$ their sum is $O(2^{-c'N})$ for some $c'>0$.
-Writing $x=A_{Q_i^\flat}(t,j)$, we obtain
+The omitted terms all have weight at most $b_{a-1}$. After
+multiplication by $3^{t/2+j}2^{-t}$ their sum is $O(2^{-c'N})$
+for some $c'>0$. Writing $x=A_{Q_i^\flat}(t,j)$, we obtain
 \[
        A_{Q_i}(t,j)=2^{v_i}x+I,\qquad -1\le I\le 2^{v_i}
 \]
 for large $N$. Both anchors have log height at least $c''N$ for some
-$c''>0$. The low bits of $x$ through a sufficiently small positive
-multiple of $N$ are asymptotically fair by the single-run argument
-of \cref{lem_one_interval_delay}. Choose that length below $c''N/2$.
-Multiplication by $2^{v_i}$ gives domination by $2^{v_i}$ times
-the uniform law up to $o(1)$. The error $I$ may depend on $x$,
-so apply \eqref{polynomial_samples_meeting} at $d=0$ to every shift
-in the displayed range and sum the probabilities. Off an event of
-probability $o(1)$ the labels agree with that of $2^{v_i}x$. The
-$v_i$ exact halvings from there to $x$ also stay above $F$.
+$c''>0$. For the low bits of $x$ we take a block whose length is a
+sufficiently small positive multiple of $N$. These bits are
+asymptotically fair by the single-run argument of
+\cref{lem_one_interval_delay}. Choose this length below
+$c''N/2$. After multiplication by $2^{v_i}$ the law of these bits
+is dominated by $2^{v_i}$ times the uniform law up to $o(1)$. Since
+the error $I$ may depend on $x$, we apply
+\eqref{polynomial_samples_meeting} at $d=0$ to every shift in the
+displayed range and sum the probabilities. Except on an event of
+probability $o(1)$, all the shifted integers have the same label
+as $2^{v_i}x$. The $v_i$ exact halvings from there to $x$ also
+stay above $F$.
 \end{proof}
 
 \subsection{Transferring several composed maps}
 
-Use scaled time $s=\gamma t/N$. Round fixed scaled endpoints to even
-step numbers, with the same rounding at coincident endpoints.
-The comparison experiment uses, in each cell of length $l$, independent
-fair words $W_\alpha$ of length $l$, one for each monomial used there.
-All rows in the cell use this same list. The word for the reduced
-polynomial $Q_i^\flat$ of the stage is
+In scaled time $s=\gamma t/N$, round the fixed endpoints to even
+step numbers, using the same rounding at coincident endpoints.
+In each cell of length $l$, the comparison experiment assigns an
+independent fair word $W_\alpha$ of length $l$ to each monomial
+used there. All rows in the cell share this list. The word for the
+reduced polynomial $Q_i^\flat$ of the stage is
 \begin{equation}\label{polynomial_samples_linear}
     u_i=\sum_\alpha a_{i\alpha}W_\alpha\bmod 2^l .
 \end{equation}
-Use independent lists in different cells. Each row separately has
-fair words since it has an odd coefficient. Keep the joint law of
-bin and residues independent of these lists.
+The lists are independent across cells. Each row has an odd
+coefficient, so its words are marginally fair. The bin and residues
+retain their joint law and are independent of the lists.
 
 \begin{proposition}[Transfer of composed count maps]
 \label{prop_transfer_composed_maps}
-Consider a fixed finite list of intervals with fixed scaled endpoints,
-each on a single reduced polynomial within one stage. Intervals may
-overlap. Each whole interval must satisfy the single-polynomial
-conditions of \cref{prop_sparse_polynomial_words}, including the length
-bound. Every time used on each monomial must satisfy
-\eqref{polynomial_samples_margin} with common $b,\xi,\omega$.
-On each interval test the composed output from a deterministic input
-$O(\sqrt N)$ by a function bounded in modulus by one. Multiply the tests
-and any bin and residue weight bounded in modulus by one.
+Consider a fixed finite list of intervals with fixed scaled endpoints.
+Each interval lies in one stage and uses a single reduced polynomial.
+The intervals may overlap. Each whole interval must satisfy the
+single-polynomial conditions of \cref{prop_sparse_polynomial_words},
+including the length bound. Every time used on each monomial must
+satisfy \eqref{polynomial_samples_margin} with common $b,\xi,\omega$.
+On each interval apply a test function to the composed output from
+a deterministic input of size $O(\sqrt N)$. Form the product of
+these test values and a weight depending on the bin and residues.
+All tests and the weight have modulus at most one.
 
-For each tolerance there is a fixed common refinement into cells such
-that the absolute difference of the expected products on the sample
-and in the comparison experiment has upper limit below the tolerance.
-The refinement can serve any fixed finite list of such comparisons.
-The bounds are uniform in the tests and weights, which may vary with $X$.
+Compare the expected products on the sample and in the comparison
+experiment. For any positive tolerance, there is a fixed common
+refinement into cells such that the upper limit of the absolute
+difference is below the tolerance. One refinement suffices for any
+fixed finite list of such comparisons. The bounds are uniform in the
+tests and weights, which may vary with $X$.
 \end{proposition}
 
 \begin{proof}
-Overlapping intervals can even give identical tests, so their
-second moments need not factor. We project each test separately,
-then compare the products term by term, preserving every shared
-word that occurs in a term.
+Overlapping intervals can give identical tests, so their second
+moments need not factor. We therefore project each test separately
+and compare the products term by term, retaining all words shared
+within a term.
 
 \emph{Projection.}
-Order the tests. Divide the interval of test $i$ into $m_i$ equal
-parts in scaled time, then refine by the union of all cuts and round
-the endpoints. Each of the $m_i$ parts is a group of consecutive
-refined cells. All positive lengths are proportional to $N$ at
-fixed subdivision.
+Fix an ordering of the tests and divide the interval of test $i$
+into $m_i$ equal parts in scaled time. Refine the intervals by the
+union of all cuts and round the endpoints. Each of the $m_i$ parts
+is now a group of consecutive cells. At a fixed subdivision all
+positive lengths are proportional to $N$.
 
 For test $G_i$ take the product law of fair cell words of its row.
 By \cref{lem_count_map_projection} we can keep only terms involving
@@ -776,41 +846,43 @@ sum $H_i$ satisfies
      \|G_i-H_i\|_2\ll m_i^{-1/8}+o(1),\qquad
      \|H_i\|_\infty\le3^{m_i}.
 \]
-The leading constant is independent of further fixed cuts. Each
-term, on expanding the differences from averages, keeps the words
-in a subset of the selected groups and averages over the rest.
-The comparison experiment has the required marginal law by
-\eqref{polynomial_samples_linear}. At fixed cuts the first bound
-also holds on the sample, by \cref{prop_sparse_polynomial_words}
-on the whole interval of this one polynomial. Here we need only
-the unweighted second moment, since the bin and residue weight
-has modulus at most one.
+The leading constant is independent of further fixed cuts. Expanding
+the differences from averages gives terms that retain the words in a
+subset of the selected groups and average over the rest. The comparison
+experiment has the required marginal law by
+\eqref{polynomial_samples_linear}. For fixed cuts the bound on the
+root mean square error also holds on the sample, by
+\cref{prop_sparse_polynomial_words} applied to the entire interval of
+this polynomial. The unweighted second moment suffices because the
+bin and residue weight has modulus at most one.
 
 Replace the tests by these sums one at a time. In either experiment
 replacement $i$ costs at most
 \[
    3^{\sum_{j<i}m_j}\bigl(O(m_i^{-1/8})+o(1)\bigr)
 \]
-by Cauchy--Schwarz and the preceding suprema. Choose the $m_i$
-successively so that the sum in each experiment costs less than one
-third of the tolerance in upper limit. We can also make the total
-length used in any expanded term fit the sparse allowance. Indeed
-test $i$ uses $O(Nm_i^{-1/4})$ steps per monomial before rounding,
-since its terms select at most $m_i^{3/4}$ groups. Both requirements
-give lower bounds on $m_i$ once the preceding choices are fixed.
-Reserve half the length allowance for bounded rounding errors.
-Further fixed refinements preserve these bounds, so the union of
-the cuts works for finitely many comparisons.
+by Cauchy--Schwarz and the supremum bounds for the preceding sums.
+Choose the $m_i$ successively so that in each experiment the upper
+limit of the total replacement error is less than one third of the
+tolerance. We can also keep the length used in each expanded term
+within the sparse length bound. Indeed, test $i$ uses
+$O(Nm_i^{-1/4})$ steps per monomial before rounding, since each term
+selects at most $m_i^{3/4}$ groups. Once the preceding choices are
+fixed, both conditions give lower bounds on $m_i$. We reserve half
+the permitted length for bounded rounding errors. Further fixed
+refinements preserve these bounds, so the union of the cuts works
+for finitely many comparisons.
 
 \emph{Overlapping selections.}
-For each test in an expanded term fill its averaged groups with
-independent fair row words, independently across tests. For the
-remaining groups use the selected monomial words, sharing each
-column on overlaps. Their union transfers with the bin and residues
-by \cref{prop_sparse_polynomial_words}.
+In each expanded term, fill the averaged groups of each test with
+independent fair row words, independently across tests. In the
+remaining groups, use the selected monomial words, sharing each
+column wherever the selections overlap. By
+\cref{prop_sparse_polynomial_words} the comparison applies to the
+union of the selected words together with the bin and residues.
 
-On the sample one must also account for a shift. For a selected
-cell of row $i$ the floor of the sum gives
+On the sample, taking the floor of a sum introduces a shift. In a
+selected cell of row $i$ we have
 \[
  \begin{aligned}
  W_{t,l}(Q_i^\flat)
@@ -821,32 +893,36 @@ cell of row $i$ the floor of the sum gives
        \qquad |I|\le 1+\sum_\alpha |a_{i\alpha}|.
  \end{aligned}
 \]
-The shifts can depend on unobserved fractions.
-Compute each composition first with the averaged groups filled
-as above and all shifts set to zero. At every selected cell test
-every shift in the displayed range at the unshifted input exponent.
-If a composition ever changes, its input at the first changed cell
-still agrees with this input, so one test detects the change. This
-union of events uses only the selected words and the independent
-words filling the averages.
+The shifts may depend on unobserved fractions. First compute each
+composition with the averaged groups filled as above and all shifts
+set to zero. At each selected cell, test every shift in the displayed
+range at the input exponent from this computation. If the shifts
+change the composition, the two computations still have the same
+input at the first cell where their outputs differ. One of the tests must
+therefore detect the change. The union of these events depends only
+on the selected words and the independent words filling the averages.
 
 In the comparison experiment, condition on the preceding words of
-this row alone. They fix its input $j$, which lies in
-$[-r_0/2,r_0/2]$ off a vanishing tail by the martingale bound in
-\cref{lem_count_map_projection}. Its current word is fair by the
-odd entry. Each candidate shift $I$ changes the site by
-$3^{r_0+j}I$ modulo $2^l$. By \eqref{polynomial_samples_meeting}
-the count changes with probability $O(\sqrt{(1+r_0)/l})=o(1)$.
-Sum over the fixed cells and shifts, then transfer the union bound
-to the sample by the sparse comparison.
-After removing the shifts each expanded expectation differs by $o(1)$
-between the two experiments, including the bin and residue weight.
-There are finitely many terms at fixed cuts. Adding the two projection
-errors proves the result.
+this row alone. These words determine the input $j$, which lies in
+$[-r_0/2,r_0/2]$ except on an event of vanishing probability by the
+martingale bound in \cref{lem_count_map_projection}. The current
+word is fair because the row has an odd entry. Each candidate shift
+$I$ changes the site by $3^{r_0+j}I$ modulo $2^l$. By
+\eqref{polynomial_samples_meeting} the probability that the count
+changes is
+\[
+   O(\sqrt{(1+r_0)/l})=o(1).
+\]
+Summing over the fixed cells and shifts gives a union bound that
+transfers to the sample by the sparse comparison. With the shifts
+removed, the expectations of each expanded term in the two experiments
+differ by $o(1)$, even with the bin and residue weight. For fixed cuts
+there are finitely many terms. Summing their errors and adding the
+two projection errors proves the result.
 \end{proof}
 
 \emph{The limit of a cell.}
-On the comparison words put
+For the comparison words we normalize the centered counts by
 \[
           m_N=\frac{\sqrt N}{2\sqrt\gamma}.
 \]
@@ -864,41 +940,42 @@ rescale the time interval to $[0,s]$.
 For fixed integral rows with an odd entry and a positive last
 nonzero entry, \cref{tracks_coalescing_rows} gives standard coalescing
 motions from $z_i$ for duration $s$. Distinct groups are independent.
-The rows of a group are proportional with ratios in $3^\Z$.
-A signed polynomial need not have a positive last entry. To apply
-the result, change the basis of the columns in the comparison
-experiment only.
+The rows in each group are proportional with ratios in $3^\Z$.
+For a polynomial with signed coefficients the last nonzero entry may
+be negative. To apply the result we change the column basis in the
+comparison experiment only.
 
-Fix an interior point $\mathbf u$ of our box. For a sufficiently
+Fix an interior point $\mathbf u$ of the box. For a sufficiently
 large fixed $a>0$ the column with entries
-$a^{w\cdot\alpha}\mathbf u^\alpha$ pairs positively with every
-active row, since its top form is positive there. Approximate by a
-rational column, clear denominators and divide by the common divisor.
-Complete this primitive column to the last column of a unimodular
-integer matrix $U$ by the Euclidean algorithm. In the comparison
-experiment multiply the row matrix on the right by $U$ and the
-column of words on the left by $U^{-1}$ modulo $2^l$. The latter
-is still uniform on the full product. Every new row has a positive
-last entry and remains nonzero modulo two. The inputs and all row
-ratios are unchanged.
+$a^{w\cdot\alpha}\mathbf u^\alpha$ has positive inner product with
+every active row, since each leading form is positive at the chosen
+point. Approximate this column by a rational column closely enough
+to preserve positivity, then clear denominators and divide by the
+greatest common divisor. By the Euclidean algorithm, the resulting
+primitive column can be taken as the last column of a unimodular
+integer matrix $U$. In the comparison experiment multiply the row
+matrix on the right by $U$ and the column of words on the left by
+$U^{-1}$ modulo $2^l$. Since this transformation is invertible, the
+word vector remains uniform on the full product.
+Each transformed row has a positive last entry and remains nonzero
+modulo two. The inputs and all row ratios are unchanged.
 
-If two truncations have ratio $2^a3^c$, taking the least
-$2$-adic valuation of their nonzero coefficients gives
-$v_i-v_{i'}=a$. Thus the reduced rows have ratio $3^c$.
-Conversely such a ratio of rows gives
-\eqref{polynomial_samples_groups}. In particular, coincident
-scaled starts coalesce immediately within a group and have
-independent motions across groups. By
+If two truncations have ratio $2^a3^c$, comparing the least
+$2$-adic valuations of their respective nonzero coefficients gives
+$v_i-v_{i'}=a$. The reduced rows therefore have ratio $3^c$.
+Conversely, this ratio of rows implies \eqref{polynomial_samples_groups}.
+Thus particles with coincident scaled starts coalesce immediately
+within a group and move independently across groups. By
 \cref{tracks_coalescing_rows_supplements} the transitions depend
-continuously on the starting positions and compose over finitely
-many cells on fresh words. Further cuts with the same moving
-particles and no rounding therefore preserve the limiting transition.
+continuously on the starting positions and compose over finitely many
+cells with fresh words. Further cuts preserve the limiting transition
+provided the moving particles stay the same and there is no rounding.
 
 \subsection{From the sample to the final labels}
 
-Fix sets $\mathcal A_i\subseteq\mathbb L_F$. From now on $f_i$ is
+Fix sets $\mathcal A_i\subseteq\mathbb L_F$ and let $f_i$ denote
 the mark $\ind_{\{\Lambda_F^{\mathcal C}\in\mathcal A_i\}}$.
-Factor
+Factor each leading form as
 \[
     L_i=2^{a_i}3^{\beta_i}L_i^*
 \]
@@ -916,17 +993,23 @@ the terminal integer by
    y_i(j,\mathbf u)=\lfloor2^{h_{D_i}}3^j L_i^*(\mathbf u)\rfloor .
 \]
 Let $Z^{(i)}(s)$ denote the uninterrupted motions of
-\cref{def_staged_partition}. Independently of these motions take
-one uniform real point $\mathbf u$ in the box for all particles.
-Write $\mathbf n^\sharp(\mathbf u)=(\lfloor X^{w_j}u_j\rfloor)_j$.
-For a test $B$ of the observations put
-$B_X(\mathbf n)=B(O_X(\mathbf n))$ and set this to zero outside
-the lattice box.
+\cref{def_staged_partition}. Independently of these motions, choose
+a uniform real point $\mathbf u$ in the box, common to all particles.
+Its lattice approximation is
+\[
+   \mathbf n^\sharp(\mathbf u)=(\lfloor X^{w_j}u_j\rfloor)_j.
+\]
+For a test $B$ of the observations, define
+$B_X(\mathbf n)=B(O_X(\mathbf n))$ on the lattice box and extend
+the function by zero outside the box.
 
 \begin{lemma}[Comparison with the Brownian experiment]
 \label{lem_sample_to_brownian}
-On the fixed box, for the label sets above put
-$\widehat j_i=\lfloor m_N Z^{(i)}(D_i-\delta)\rfloor$ and
+On the fixed box, for the label sets above, define
+\[
+   \widehat j_i=\lfloor m_N Z^{(i)}(D_i-\delta)\rfloor
+\]
+and
 \[
  \mathcal M_{X,\delta}(B)=
   \E\left[B_X(\mathbf n^\sharp(\mathbf u))
@@ -942,13 +1025,12 @@ Then
 \end{lemma}
 
 \begin{proof}
-The terminal floors vary with $X$, so weak convergence alone
-gives no control of these tests. We keep the arguments on a spatial
-grid fine enough to determine the floors with high probability.
-A separate grid for the counts gives finitely many histories
-whose probabilities can be transferred. We will need different
-estimates to remove the count grid in the last stage of a particle
-and in all its earlier stages.
+Since the terminal floors vary with $X$, weak convergence alone does
+not control the label tests. A sufficiently fine spatial grid
+determines the floors with high probability. A separate grid for the
+counts reduces the comparison to the probabilities of finitely many
+histories. Removing the count grid in a particle's last stage requires
+a different estimate from the one used in the earlier stages.
 
 \emph{1. Observation intervals.}
 Choose positive parameters with
@@ -956,10 +1038,10 @@ Choose positive parameters with
  \xi,\upsilon<\min(g_*,w_*)/8,\qquad
  \delta<\upsilon/3,\qquad 0<\gamma\epsilon<\upsilon-\delta .
 \]
-Their order of choice is given in step~5. In stage $(b_{a-1},b_a)$
-start observing at $\sigma_a=b_{a-1}+\upsilon$ for $a>1$ and at
-$\sigma_1=\xi$. Between observations hold the preceding exponent
-fixed, initially at zero. In scaled time the intervals are
+Step~5 specifies the order in which we choose the parameters. In
+stage $(b_{a-1},b_a)$ observation begins at $\sigma_a=b_{a-1}+\upsilon$
+for $a>1$ and at $\sigma_1=\xi$. Between observations the exponent
+retains its previous value, initially zero. The scaled intervals are
 \[
 \begin{array}{c|c|c}
  &\text{observe}&\text{hold}\\ \hline
@@ -976,32 +1058,41 @@ Use bins of mesh $X^{-b}$ in normalized coordinates with
 \[
        b=\delta+\gamma\epsilon/4,\qquad \omega=\gamma\epsilon .
 \]
-Here $b<w_*$. A monomial of weight $r$ can occur only in stages
-ending by $r$. A continuing particle last uses it by $r-\upsilon$
-and a terminating particle by $r-\delta-\gamma\epsilon$. Since
-$b+3\omega/4=\delta+\gamma\epsilon<\upsilon$, every used time
-satisfies \eqref{polynomial_samples_margin}. Across omitted
-intervals we need only the single-polynomial estimate.
+Here $b<w_*$. A monomial of weight $r$ occurs only in stages ending
+by time $r$. The last time a continuing particle can use it is at
+most $r-\upsilon$, and for a terminating particle the bound is
+$r-\delta-\gamma\epsilon$. Since
+\[
+   b+3\omega/4=\delta+\gamma\epsilon<\upsilon,
+\]
+every observation time satisfies \eqref{polynomial_samples_margin}.
+Across omitted intervals we need only the single-polynomial estimate.
 
-The law of $\mathbf n^\sharp(\mathbf u)$ differs in total variation
-by $O(\sum_j X^{-w_j})$ from the uniform lattice law. Indeed each
-interior lattice cell has the same volume and only the
-outer cells can be incomplete. The bin of $\mathbf u$ differs
-from that of $\mathbf u(\mathbf n^\sharp(\mathbf u))$ with
-probability $O(\sum_j X^{b-w_j})$ by counting grid boundaries.
+The total variation distance between the law of
+$\mathbf n^\sharp(\mathbf u)$ and the uniform lattice law is
+\[
+   O(\sum_j X^{-w_j}).
+\]
+Indeed, all interior lattice cells have the same volume and only
+boundary cells can be incomplete. Counting grid boundaries shows
+that the bins of $\mathbf u$ and $\mathbf u(\mathbf n^\sharp(\mathbf u))$
+differ with probability
+\[
+   O(\sum_j X^{b-w_j}).
+\]
 
-After normalizing the coordinates, each cut on a nonconstant
-linear form is still a hyperplane with fixed normal, since the
-variables in the form have one weight. By slicing along a nonzero
-coefficient, the bins it meets have total volume $O(X^{-b})$.
-This includes coordinate cuts. The union over $X^{o(1)}$ cuts has
-vanishing volume, hence also vanishing lattice mass by the two
-estimates above. Constant forms give deterministic tests. Thus
-we may use a bin and residue weight in place of $B_X$ at cost
-$o(1)$ in first mean, uniformly for $|B|\le1$. After transfer we
-can realize this weight
-by $B_X(\mathbf n^\sharp(\mathbf u))$ and use the bin of this same
-real point for all the terminal tests. This retains the dependence
+After normalization, each cut on a nonconstant linear form is still
+a hyperplane with fixed normal because the coordinates in the form
+have the same weight. Slicing along a coordinate with nonzero
+coefficient shows that the bins meeting the hyperplane have total
+volume $O(X^{-b})$. This includes coordinate cuts. The union of
+these bins over all $X^{o(1)}$ cuts has vanishing volume and hence
+vanishing lattice mass by the two estimates above. Constant forms
+give deterministic tests. We can therefore replace $B_X$ by a weight
+depending only on the bin and residues at a cost of $o(1)$ in first
+mean, uniformly for $|B|\le1$. After transfer we can represent the
+weight by $B_X(\mathbf n^\sharp(\mathbf u))$ and use the bin of the
+same real point for all terminal tests. This preserves the dependence
 of the weight on position.
 
 \emph{3. Terminal floors.}
@@ -1011,27 +1102,36 @@ $A_{Q_i}(\tau_D,j)$ is
   2^{h_D}3^j L_i(\mathbf u(\mathbf n))
                   +O(X^{\delta-g_*+o(1)}) .
 \]
-The leading term oscillates by $O(X^{\delta-b+o(1)})$ on a bin.
-Both errors vanish. Put $M=2^{h_D}3^j=X^{\delta+o(1)}$.
-For a uniform real point $\mathbf u$ the variable $M L_i(\mathbf u)$
-has density $O(1/M)$ on an interval of length $O(M)$. Hence it is
-within $\eta$ of an integer with probability $O(\eta)$ for
-$0<\eta<1$. Taking $\eta=o(1)$ larger than the sum of the error
-bounds and one more bin oscillation covers every bin where the floor
-could change. Thus for any fixed finite list of terminal exponents
-the leading floors are constant on bins and unaffected by lower
-terms off a set of bins of vanishing mass. This works for both
-the real point and the lattice sample.
+Within a bin the leading term varies by $O(X^{\delta-b+o(1)})$.
+Both errors vanish. Write
+\[
+   M=2^{h_D}3^j=X^{\delta+o(1)}.
+\]
+For a uniform real point $\mathbf u$, the variable $M L_i(\mathbf u)$
+has density $O(1/M)$ on an interval of length $O(M)$. The probability
+that it lies within $\eta$ of an integer is therefore $O(\eta)$ for
+$0<\eta<1$. Choose $\eta=o(1)$ larger than the sum of the two error
+bounds plus one more bound on the variation within a bin. Then every
+point of a bin where the floor could change satisfies this proximity
+condition. Thus for any fixed finite list of terminal exponents, the
+leading floors are constant within bins and unaffected by lower terms
+except on a set of bins of vanishing mass. This holds for both the
+real point and the lattice sample.
 
-On the real point we may replace the leading floor by
-$y_i(j,\mathbf u)$ when testing the label. First compare
-$\lfloor2^{a_i}v\rfloor$ with $2^{a_i}\lfloor v\rfloor$ for
-$v=2^{h_D}3^{j+\beta_i}L_i^*(\mathbf u)$. The bounded density
-of $L_i^*(\mathbf u)$ gives each value of $\lfloor v\rfloor$ mass
-$O(1/M)$ over a range of length $O(M)$. For $r=\lfloor\delta N/2\rfloor$
-each residue modulo $2^r$ therefore has mass
-$O((1+M2^{-r})/M)=O(2^{-r})$. This domination persists after
-multiplication by $2^{a_i}$ with a fixed change of constant.
+At the real point we may use $y_i(j,\mathbf u)$ in place of the
+leading floor when testing the label. First compare
+$\lfloor2^{a_i}v\rfloor$ with $2^{a_i}\lfloor v\rfloor$, where
+\[
+   v=2^{h_D}3^{j+\beta_i}L_i^*(\mathbf u).
+\]
+By the bounded density of $L_i^*(\mathbf u)$, each value of
+$\lfloor v\rfloor$ has mass $O(1/M)$ over a range of length $O(M)$.
+For $r=\lfloor\delta N/2\rfloor$ each residue modulo $2^r$ therefore
+has mass
+\[
+   O((1+M2^{-r})/M)=O(2^{-r}).
+\]
+Multiplication by $2^{a_i}$ changes only the constant in this bound.
 Apply \eqref{polynomial_samples_meeting} to all shifts from $0$ to
 $2^{a_i}-1$. Both log heights are at least $\delta N-O(\sqrt N)$,
 so the comparisons and the subsequent exact halvings avoid $F$.
@@ -1045,7 +1145,8 @@ $F_v(u)=f(\lfloor 2^v u\rfloor)$, this gives
 \]
 for integral $e$ and $\min(v,v+\theta e)\ge H\ge2$.
 Rescaling to a fixed bounded positive interval shifts both heights
-by a constant. Applying this bound at $L_i^*(\mathbf u)$ gives
+by a constant. Using the bounded density of $L_i^*(\mathbf u)$ in
+this estimate gives
 \begin{equation}\label{polynomial_samples_modulus}
  \E_{\mathbf u}\bigl|f_i(y_i(j+e,\mathbf u))-f_i(y_i(j,\mathbf u))\bigr|
    \ll\min\left(1,\frac{1+|e|}{\sqrt{\delta N}}\right)
@@ -1055,25 +1156,25 @@ $\delta N/2$ for large $N$, so the constant is independent of
 that compact set. In particular taking $e=\beta_i$ costs $o(1)$.
 
 \emph{4. Finite count grids.}
-Split each observed part of a particle's stage into finitely many
-intervals, each short enough to fit, together with a delay, in
-\cref{lem_one_interval_delay}. Use $Q_i^\flat$ within the stage,
-switching at the ends by \cref{lem_switch_within_layer}, and use
-the full $Q_i$ across gaps. At the end of each interval divide the
-output by $m_N$ and round to the nearest point of $a\Z$, breaking
-ties upward. Keep $ag$ for integers $|g|\le L$, with $a>0$ and
-$L$ fixed separately for each grid. Charge an exit from
-$[-a(L+1/2),a(L+1/2))$ as failure. From a retained point $ag$ use
-the integer exponent $\lfloor m_N ag\rfloor$. Particles in one
-group need not share interval endpoints or grids. Refine by all
-the endpoints, rounding each particle only at its own cuts.
+Divide the observed part of each particle's stage into finitely many
+intervals so that each interval and its delay satisfy
+\cref{lem_one_interval_delay}. We use $Q_i^\flat$ during observation,
+switching at the ends by \cref{lem_switch_within_layer}, and the full
+$Q_i$ across gaps. At the end of each interval, divide the output
+by $m_N$ and round to the nearest point of $a\Z$, breaking ties
+upward. The grid retains the points $ag$ for integers $|g|\le L$,
+with $a>0$ and $L$ fixed separately for each grid. An exit from
+$[-a(L+1/2),a(L+1/2))$ counts as failure. A retained point $ag$
+gives the integer exponent $\lfloor m_N ag\rfloor$. Particles in
+one group need not share interval endpoints or grids. We refine by
+all the endpoints but round each particle only at its own cuts.
 
-Use the grid choice in the proof of \cref{lem_rounded_terminal_mark}.
-For each deterministic preceding grid point the composed map agrees
-with the single map off an event of probability $o(1)$. The latter
-has a centered binomial increment up to $o(1)$ in total variation
-by the single-polynomial comparison. The probability of coverage
-and a label error is
+We choose the grids as in the proof of \cref{lem_rounded_terminal_mark}.
+For each deterministic point on the preceding grid, the composed map
+agrees with the single map except on an event of probability $o(1)$.
+By the single-polynomial comparison, the increment of the single map
+has the centered binomial law up to $o(1)$ in total variation. The
+probability that the grid covers the output and the label changes is
 \[
        O\bigl((1+a m_N)/\sqrt r\bigr)+o(1)
 \]
@@ -1084,19 +1185,20 @@ upper limit of this sum is at most
 \[
  C(2L_{\mathrm{prev}}+1)\frac{a}{2\sqrt{\gamma c_r}}
 \]
-with an absolute $C$. Choose $a$ to put this bound below the error
-allotted to this interval, then choose $L$ large enough for the
-binomial tails.
-This requires successive choices of meshes. A failure at the
-input selected by previous observations is contained in the union.
-Conditioning on those observations could destroy the bound. Sum
-the switch estimates over all fixed grid values as well. Since
-each comparison asserts equality of completed labels, the delays
-can overlap.
+with an absolute $C$. Choose $a$ small enough to bring this bound
+below the error allotted to the interval, then choose $L$ large
+enough to control the binomial tails. Since the bound depends on the
+preceding grid, we choose the meshes successively. A failure at the
+input selected by previous observations lies in the union of the
+failure events over all possible preceding points. Conditioning on
+those observations could invalidate the bound. We also sum the
+switch estimates over all fixed grid values. The delays may overlap
+because each comparison asserts equality of completed labels.
 
-Here are the bounds ensuring avoidance of $F$. In each row the
-entries in a pair refer to the two paths in order. Write $c'>0$
-for a fixed lower height margin in a switch.
+In each comparison both paths avoid $F$ because their initial log
+heights exceed the corresponding step bounds by margins tending to
+infinity. The entries in each pair refer to the two paths in order.
+In a switch, $c'>0$ denotes a fixed lower height margin.
 \[
 \begin{array}{c|c|c}
  \text{comparison}&\text{lower log heights}&\text{upper step bounds}\\ \hline
@@ -1114,9 +1216,9 @@ The row shift in \eqref{polynomial_samples_modulus} already includes
 the exceptional starts for a mark.
 
 \emph{5. Order of choices.}
-Fix a tolerance $\alpha>0$. Make the choices in the following
-order before taking $X\to\infty$. In each row require the sum of
-the indicated errors to have upper limit below $\alpha$.
+Fix a tolerance $\alpha>0$. We choose the parameters in the order
+shown before taking $X\to\infty$. In each row the upper limit of
+the sum of the indicated errors must be below $\alpha$.
 \[
 \begin{array}{l|l|l}
  \text{choice}&\text{bounds}&\text{errors}\\ \hline
@@ -1134,167 +1236,183 @@ the indicated errors to have upper limit below $\alpha$.
  \text{common refinement}&&\text{transfer of histories}
 \end{array}
 \]
-Use \cref{lem_first_interval} for the entrance. For continuing
-particles and their following gaps the single-polynomial margin
-$g_*/2$ works since the top weight is at least $b_a+g_*$. Choose
-a positive delay and maximum interval length in units of $N$ whose
-sum is strictly within the allowance. Split continuing parts into
-a fixed number of nearly equal intervals so the bound holds even
-at $\upsilon=0$. Their lengths divided by $N$ stay bounded below
-for small $\upsilon$. Thus we can choose the grids successively
-as in step~4 independently of small $\upsilon,\delta$, including
-both binomial and normal tails. Then take $\upsilon$ small enough
-for the gaps to fit and sum the hold costs over the preceding grids.
-For one preceding choice the bound is
-$O((1+\sqrt{2\upsilon N/\gamma})/\sqrt r)+o(1)$.
+The entrance estimate is \cref{lem_first_interval}. For continuing
+particles and the gaps that follow, the single-polynomial margin
+$g_*/2$ suffices because the top weight is at least $b_a+g_*$. Choose
+a positive delay and a maximum interval length in units of $N$ so
+that their sum is strictly below the permitted bound. Divide each
+continuing part into a fixed number of nearly equal intervals so that
+the bound holds even at $\upsilon=0$. The interval lengths divided
+by $N$ then stay bounded away from zero for small $\upsilon$. We can
+therefore choose the grids successively as in step~4, independently
+of small $\upsilon,\delta$, with bounds on both binomial and normal
+tails. Next take $\upsilon$ small enough for the gaps to satisfy the
+length bound and sum the errors from holding over the preceding grids.
+For each preceding choice the error is
+\[
+   O((1+\sqrt{2\upsilon N/\gamma})/\sqrt r)+o(1).
+\]
 
-For each sufficiently small fixed $\delta$ make the terminating
-choices in the same way, uniformly for small $\epsilon$. Here
-$c_r\le c_0\le\delta/4$ in step~4. Choose $\epsilon$ last among the
-time parameters so the last gaps fit and their total hold cost has
-upper limit below $\alpha$.
+For each sufficiently small fixed $\delta$, choose the lengths,
+delays and grids for terminating particles in the same way, uniformly
+for small $\epsilon$. Now $c_r\le c_0\le\delta/4$ in step~4. Choose
+$\epsilon$ last among the time parameters so that the final gaps
+satisfy the length bound and the upper limit of the total error
+from these holds is below $\alpha$.
 
-Fix the bins and sparse allowance. Each of the finitely many grid
-histories without exit uses deterministic inputs. Multiply
-the indicators of its transition ranges by $B_X$ and by the product
-of its terminal label tests at the final anchors. The latter factors
-together with $B_X$ give a bin and residue weight up to $o(1)$ in
-first mean. Choose the refinement of \cref{prop_transfer_composed_maps}
-so that the summed errors over these histories have upper limit
-below $\alpha$.
+Fix the bins and the sparse length bound. Each of the finitely many
+grid histories without exit determines its inputs. For each history,
+multiply the indicators of its transition ranges by $B_X$ and by
+the terminal label tests at its final anchors. The product of these
+tests with $B_X$ is a bin and residue weight up to $o(1)$ in first
+mean. Choose the refinement in \cref{prop_transfer_composed_maps}
+so that the upper limit of the sum of the errors over these histories
+is below $\alpha$.
 
 \emph{6. Convergence for fixed grids.}
-Up to $O(\alpha)+o(1)$ we now have the expectation on independent
-word lists with the prescribed grids and gaps and the common
-independent real point. Pass to Brownian transitions on the refined
-cells using \cref{tracks_coalescing_rows,tracks_coalescing_rows_supplements}.
+Up to an error of $O(\alpha)+o(1)$, the sample expectation equals
+the expectation over independent word lists and a common real point
+independent of those lists, with the prescribed grids and gaps.
+On the refined cells we pass to Brownian transitions by
+\cref{tracks_coalescing_rows,tracks_coalescing_rows_supplements}.
 A held particle stays fixed. Moving particles use the groups in
-\eqref{polynomial_samples_groups}. Carry the finite grid history
-along with the positions. Each integer part in a new starting
-position costs at most $1/m_N$ in scaled units.
+\eqref{polynomial_samples_groups}. We keep track of the finite grid
+history along with the positions. Taking the integer part in a new
+starting position changes it by at most $1/m_N$ in scaled units.
 
-Count each exit as failure but continue the motions after exit.
-At each decision this particle has moved for a positive time since
-its preceding rounding or start. Given the positions at that
-earlier time its marginal at the decision is normal, by consistency
-on sublists. Thus no midpoint or exit threshold carries mass, even
-if two particles coincide at the decision.
+We count each exit as a failure and continue the motions after
+exit. At each rounding decision the particle in question has moved
+for a positive time since its last rounding or its start. Given the
+positions at that earlier time, the particle's position at the decision
+has a normal marginal law by consistency on sublists. Thus no midpoint
+or exit threshold carries mass, even if two particles coincide at
+the decision.
 
 In the discrete system the factor $3^c$ between two rows adds $c$
 to the count difference when comparing slopes. Thus at a tie of
 adjusted counts their outputs differ by $|c|$ in absolute value.
-On a shared grid they can straddle a threshold only within $|c|$
-integer steps of it. Given the inputs to the last cell, each output
-in the comparison experiment is a shifted binomial of length
-proportional to $N$ unless the input is outside the count range.
-That exception has vanishing probability. On the remaining inputs
-the binomial atom bound in \cref{lem_binomial_estimates} gives
-probability $O(N^{-1/2})$ for proximity to any of the finitely
-many thresholds at fixed grids.
+On a shared grid the outputs can straddle a threshold only if they
+are within $|c|$ integer steps of it. Given the inputs to the last
+cell, each output in the comparison experiment has a shifted binomial
+law of length proportional to $N$ unless its input lies outside the
+count range. The probability of such an input tends to zero. For all
+other inputs the binomial atom bound in \cref{lem_binomial_estimates}
+gives probability $O(N^{-1/2})$ of lying this close to any of the
+finitely many thresholds on the fixed grids.
 
-Continuity of the limiting transitions in their starts now gives
-convergence of all the finite history probabilities by successive
-application of the cell limit.
-Only these probabilities use weak convergence. The integral of the
-terminal tests and the observation weight at each fixed history
-is bounded by one and may still vary with $X$.
+Since the limiting transitions depend continuously on the starting
+positions, successive applications of the cell limit give convergence
+of the probabilities of all finite histories. We use weak convergence
+only for these probabilities. For each fixed history the integral of
+the terminal tests against the observation weight is bounded by one
+and may still vary with $X$.
 
 \emph{7. Removing the grids and gaps.}
 Different grids can separate particles that have met. We compare
 each particle with its own unrounded copy.
-Couple the rounded and unrounded lists by putting corresponding
-particles in a common coalescing system within their group whenever
-both move. Start fresh systems at changes of groups or moving
-particles. Each list has the required law by consistency. The mean
-absolute distance between corresponding particles stays constant
-while both move, by order and the martingale property. Holding one
-fixed for time $a$ increases the mean by at most $\sqrt a$.
-Rounding adds at most the mesh. Extend each grid to the full
-lattice for these estimates, with the exit probabilities already
-charged.
+Whenever corresponding particles both move, we couple them in a
+common coalescing system within their group. We start fresh systems
+whenever the groups or the set of moving particles change. Each list
+has the required law by consistency. While both particles move,
+preservation of order and the martingale property keep their mean
+absolute distance constant. Holding one particle fixed for time $a$
+increases the mean by at most $\sqrt a$. Rounding adds at most the
+mesh. For these estimates we extend each grid to the full lattice,
+since we have already accounted for the exit probabilities.
 
 First remove only the terminating grids and the last gaps. No
 continuing particle is in a terminating group, so the continuing
 particles in both lists can be kept identical. At $D_i-\delta$ the
-two positions of particle $i$ have mean distance at most
-$\alpha\sqrt\delta+\sqrt{\gamma\epsilon}$. Their integer exponents
-therefore differ by at most
-$1+m_N(\alpha\sqrt\delta+\sqrt{\gamma\epsilon})$ in first mean.
-Condition on the positions and use \eqref{polynomial_samples_modulus}
-on the common real point. The total cost is
+two copies of particle $i$ have mean distance at most
+$\alpha\sqrt\delta+\sqrt{\gamma\epsilon}$. The expected absolute
+difference of their integer exponents is therefore at most
+\[
+   1+m_N(\alpha\sqrt\delta+\sqrt{\gamma\epsilon}).
+\]
+Conditioning on the positions and applying
+\eqref{polynomial_samples_modulus} at the common real point gives
+a total error of
 \[
   O\bigl(\alpha+\sqrt{\gamma\epsilon/\delta}\bigr)+o(1)
        =O(\alpha)+o(1).
 \]
-Here one can first restrict the positions to a compact interval at
-fixed parameters and then enlarge it.
+For fixed parameters we may first restrict the positions to a compact
+interval and then enlarge the interval.
 
-Now remove the initial and continuing gaps and grids. By the start of
-the middle third of each particle's final stage, its two copies have
-mean distance $O(\sqrt\xi+\sqrt\upsilon+\alpha)$. Both move without
-interruption or rounding through that third, of length at least
-$g_*/3$. By reflection the probability they have failed to meet by
-its end is $O((\sqrt\xi+\sqrt\upsilon+\alpha)/\sqrt{g_*})$. Once
-they meet they remain together through $D_i-\delta$. This bounds the
-earlier errors uniformly in small $\delta$. The resulting expectation
-is $\mathcal M_{X,\delta}(B)$. Letting $\alpha$ decrease proves the
-lemma.
+Now remove the initial and continuing gaps and grids. At the start
+of the middle third of each particle's final stage, its two copies
+have mean distance $O(\sqrt\xi+\sqrt\upsilon+\alpha)$. Throughout
+this third, which has length at least $g_*/3$, both copies move
+without interruption or rounding. By reflection, the probability
+that they have failed to meet by the end of this interval is
+\[
+   O((\sqrt\xi+\sqrt\upsilon+\alpha)/\sqrt{g_*}).
+\]
+Once the copies meet they remain together through $D_i-\delta$.
+The bound on the earlier errors is therefore uniform for small
+$\delta$. The resulting expectation is $\mathcal M_{X,\delta}(B)$.
+Letting $\alpha$ decrease to zero proves the lemma.
 \end{proof}
 
 \begin{proof}[Proof of \cref{prop_label_polynomial_law}]
-All the terminal integers of \cref{lem_sample_to_brownian} use
-the same real point $\mathbf u$. To separate the labels of distinct
-blocks we will average over their independent final displacements.
-Work first on the fixed box. Choose $0<h<g_*/4$ and $0<\delta<h/2$.
-Take $X\to\infty$ first, then $\delta\downarrow0$ and finally
-$h\downarrow0$. Thus the independent displacements will have
-variance bounded away from zero while we average.
+All terminal integers in \cref{lem_sample_to_brownian} depend on the
+same real point $\mathbf u$. To separate the labels of distinct
+blocks we average over their independent final displacements. On
+the fixed box choose $0<h<g_*/4$ and $0<\delta<h/2$. We take
+$X\to\infty$ first, then $\delta\downarrow0$ and finally
+$h\downarrow0$. This order keeps the variance of the independent
+displacements bounded away from zero during the averaging step.
 
 \emph{Last mergers.}
-For each top weight $D$ stop its system at $D-h$. Different top
-weights always use independent systems. In each final group take
-one representative per class present at the stop. Let these
-representatives move independently, keeping all members of each
-class together. Couple with the original motions until two such
-representatives in one group meet.
+For each top weight $D$ stop the corresponding system at $D-h$.
+Systems for different top weights are independent. In each final
+group choose one representative of each class present at the stop.
+Let the representatives move independently, keeping all members
+of each class together. Couple these motions to the original ones
+until two representatives in the same group meet.
 
-Ignoring all further mergers through $D$ costs $O(h/g_*)$ in
-probability before conditioning. By consistency under deletion
-consider just two members of a final group. From the first stage
-in which they share a group they remain in one group for a total
-time $A\ge g_*$. Given their distance $x\ge0$ at entry, the
-probability of remaining apart for time $a\in(0,A]$ is
-$2\Phi(u)-1$ with $u=x/\sqrt{2a}$, by reflection. Its derivative
-in $a$ has absolute value
-$u\exp(-u^2/2)/(a\sqrt{2\pi})=O(1/g_*)$ uniformly in $x$ for
-$a\ge g_*/2$. Since $A-h\ge g_*/2$, integrate the bound over
-$[A-h,A]$, average over $x$ and sum over the finite list of pairs.
-The same bound covers replacing the partition at the stops by
-$\mathfrak P$.
+The probability of a further merger through $D$ is $O(h/g_*)$ before
+conditioning. By consistency under deletion it suffices to consider
+two members of a final group. Once they first belong to the same group
+they remain in a common group for a total time $A\ge g_*$. Given their
+distance $x\ge0$ at entry, reflection gives the probability of remaining
+apart for time $a\in(0,A]$ as $2\Phi(u)-1$ with $u=x/\sqrt{2a}$.
+The derivative of this probability with respect to $a$ has absolute
+value
+\[
+   u\exp(-u^2/2)/(a\sqrt{2\pi})=O(1/g_*)
+\]
+uniformly in $x$ for $a\ge g_*/2$. Since $A-h\ge g_*/2$, we can
+integrate this bound over $[A-h,A]$, average over $x$ and sum over
+the finite list of pairs. The same bound applies when replacing
+the partition at the stops by $\mathfrak P$.
 
 \emph{One normal average per block.}
-Condition on the stopped systems. For each stopped block $\mathcal B$
-the top weight $D$, the form $L^*$ and the stopped position $x$
-are common. Its members test the same integer at $D-\delta$.
-Combine their requests into the single mark
+Condition on the stopped systems. All members of a stopped block
+$\mathcal B$ share the top weight $D$, the form $L^*$ and the stopped
+position $x$. They test the same integer at $D-\delta$, so we can
+combine their requests into the single mark
 \[
  f_{\mathcal B}
      =\ind_{\{\Lambda_F^{\mathcal C}\in\mathcal A_{\mathcal B}\}},
  \qquad
  \mathcal A_{\mathcal B}=\bigcap_{i\in\mathcal B}\mathcal A_i .
 \]
-By \cref{tracks_labels_and_marks,tracks_label_densities} its mean
-is $d(f_{\mathcal B})=\varpi_F^{\mathcal C}(\mathcal A_{\mathcal B})$.
-The exponent of three at $D-\delta$ is $\lfloor z\sqrt N\rfloor$
-where $z$ is normal of mean $x/(2\sqrt\gamma)$ and variance
-$(h-\delta)/(4\gamma)$. At fixed $h$, replacing the variance by
-$h/(4\gamma)$ costs $o_{\delta\downarrow0}(1)$ by continuity of
-the normal densities in $L^1$, uniformly in the mean.
+By \cref{tracks_labels_and_marks,tracks_label_densities} the mean of
+this mark is
+\[
+   d(f_{\mathcal B})=\varpi_F^{\mathcal C}(\mathcal A_{\mathcal B}).
+\]
+At $D-\delta$ the exponent of three is $\lfloor z\sqrt N\rfloor$,
+where $z$ is normal with mean $x/(2\sqrt\gamma)$ and variance
+$(h-\delta)/(4\gamma)$. For fixed $h$, replacing this variance by
+$h/(4\gamma)$ costs $o_{\delta\downarrow0}(1)$ by continuity of the
+normal densities in $L^1$, uniformly in the mean.
 
-At fixed $\mathbf u$ integration over these normals factors by
-independence. Since $h_D/N\to\delta$ for each fixed $\delta$,
-\cref{tracks_normal_averages} gives, for a mark $f$ and a fixed
-normal density $g$ of positive variance,
+For fixed $\mathbf u$ the integral over the independent normal
+variables factors over the blocks. Since $h_D/N\to\delta$ for each
+fixed $\delta$, \cref{tracks_normal_averages} gives, for a mark $f$
+and a fixed normal density $g$ of positive variance,
 \[
  \lim_{\delta\downarrow0}\limsup_{X\to\infty}
  \left\|\int_{\R} g(z)\,
@@ -1305,11 +1423,11 @@ on every fixed bounded positive interval. Take $f=f_{\mathcal B}$
 and $v=L^*(\mathbf u)$. The bounded density of this form transfers
 the estimate to the box. The estimate is uniform on compact sets
 of means, and the stopped positions have Gaussian marginal tails.
-There are only finitely many possible blocks. By telescoping the
-product, its integrated error against any weight of modulus at most
-one is bounded by the sum of the individual $L^2$ errors on the
-probability space of $\mathbf u$. This uses only the separate
-densities of the forms, even in \cref{polynomial_samples_ties}.
+There are only finitely many possible blocks. Telescoping the product
+bounds its integrated error against any weight of modulus at most
+one by the sum of the individual $L^2$ errors on the probability
+space of $\mathbf u$. Only the marginal densities of the forms enter
+this bound, even in \cref{polynomial_samples_ties}.
 
 \emph{Total variation.}
 Average over the stopped systems and let $h\downarrow0$ after the
@@ -1331,46 +1449,48 @@ over a fixed inner approximation of $\Omega$ and let the uncovered
 volume decrease to zero. This also shows that nonpositive arguments
 have vanishing probability.
 
-For any atom of the label vector choose singleton sets $\mathcal A_i$.
-Taking the supremum over $B$ sums the absolute errors over all
-observed classes for that atom. By \cref{tracks_label_densities} a
-finite subset of $\mathbb L_F$ carries mass arbitrarily close to one.
-Apply the formula to each marginal and use the union bound to control
-the discarded mass in both laws. Summing on the remaining finite set
-proves the proposition in total variation.
+To test an atom of the label vector, choose singleton sets
+$\mathcal A_i$. The supremum over $B$ then equals the sum of the
+absolute errors for that atom over all observed classes. By
+\cref{tracks_label_densities} a finite subset of $\mathbb L_F$
+carries mass arbitrarily close to one. Applying the formula to each
+marginal and taking a union bound controls the discarded mass in
+both laws. Summing the errors over the remaining finitely many atoms
+proves convergence in total variation.
 \end{proof}
 
 \subsection{The rank of two words}
 
-Color the values of a fixed finite vector of marks with finitely
-many colors. Write $p_1,\ldots,p_r$ for the positive masses under
-the natural law. Colors of zero mass can be discarded in the limit.
-Let $Q\in\Z[y]$ have degree $D\ge2$ and positive leading coefficient.
-Read the colors at $Q(n+h)$ with integer offsets $h$, using either
-one-variable sampling interval of \cref{thm_polynomial_samples},
-with or without a fixed progression. Fix the list of offsets before
-letting $X\to\infty$.
+Assign one of finitely many colors to each value of a fixed finite
+vector of marks. Let $p_1,\ldots,p_r$ be the positive probabilities
+of the colors under the natural law. Colors of zero mass can be
+discarded in the limit. Let $Q\in\Z[y]$ have degree $D\ge2$ and
+positive leading coefficient. Read the colors at $Q(n+h)$ for
+integer offsets $h$, sampling on either one-variable interval of
+\cref{thm_polynomial_samples}, with or without restriction to a
+fixed progression. Fix the list of offsets before letting $X\to\infty$.
 
 \begin{corollary}[Translates of the argument]\label{cor_translates}
 For distinct offsets, the limiting color law depends only on $D$,
-the number of offsets and the probabilities $p_i$. Start standard
-coalescing Brownian motions from independent centered normal points
-of variance $D-1$. After one unit of time, assign the surviving
-classes independent colors with probabilities $p_i$. This gives the
-limiting law. Any two indices share a draw with probability
+the number of offsets and the probabilities $p_i$. To sample this
+law, start standard coalescing Brownian motions at independent
+centered normal points of variance $D-1$. After one unit of time,
+assign the surviving classes independent colors with probabilities
+$p_i$. Any two indices share a draw with probability
 \[
                  \frac2\pi\arcsin\frac1{\sqrt D}.
 \]
 \end{corollary}
 
 \begin{proof}
-The color function, encoded by consecutive integers, is itself a
-mark. If $Q$ has leading coefficient $a$, two translates at distinct
-offsets $h,h'$ have the same leading term and their difference has
-coefficient $aD(h-h')\ne0$ at degree $D-1$. The only possible
-proportionality factor is one. All groups are therefore singletons
-until time $D-1$, when they form one group for the last unit of
-time. Apply \cref{thm_polynomial_samples} and then
+Encoding the colors by consecutive integers gives a mark. If $Q$
+has leading coefficient $a$, two translates at distinct offsets
+$h,h'$ have the same leading term and their difference has coefficient
+$aD(h-h')\ne0$ at degree $D-1$. Equality of the leading terms forces
+the proportionality factor to be one. The groups are therefore
+singletons until time $D-1$, when they form one group for the last
+unit of time. The limiting law follows from
+\cref{thm_polynomial_samples}, and the pair probability follows from
 \cref{rem_pair_formula} with discrepancy at weight $D-1$.
 \end{proof}
 
@@ -1385,8 +1505,8 @@ offset always repeats its color exactly.
 Take two ordered lists of $k\ge1$ offsets with all $2k$ offsets
 distinct. Let $B_k(u,v)$ be the limiting joint frequency of the two
 color words $u,v$. The real rank of $B_k$, its nonnegative rank and
-the least number of states of a variable making the two words
-conditionally independent are all
+the minimum number of states of a random variable that makes the
+two words conditionally independent all equal
 \[
              \binom{k+r-1}{r-1}.
 \]
@@ -1396,38 +1516,41 @@ squares gives rank $k+1$.
 
 \begin{proof}
 We realize the laws in \cref{cor_translates} by independent draws
-given a common random probability vector. The matrix will then be
-a Gram matrix indexed, up to repetition, by the color counts in a
-word. To show that it has full rank on these indices we vary the
-colors of finitely many classes of the coalescing system.
+conditional on a common random probability vector. Keeping one row
+and one column for each color count vector gives a Gram matrix.
+To prove that this matrix has full rank, we vary the colors of
+finitely many classes of the coalescing system.
 
 \emph{The endpoint map.}
-Start coalescing motions at every rational point of the line, adjoining
-them successively with priority to earlier paths. Consistency under
-deletion gives all the finite laws. Order is preserved. At time one,
-two starts at distance $b$ have distinct images with probability
-$\erf(b/2)\le b/\sqrt\pi$ by reflection. On a finite mesh of an
-interval of length $L$ with rational endpoints, count one plus the
-surviving adjacent gaps. The expected number of images is at most
-$1+L/\sqrt\pi$. Refining to include every rational in the interval
-gives a finite image almost surely by monotone convergence.
+Start coalescing motions successively at all rational points of
+the line, giving priority to earlier paths. Consistency under
+deletion gives the required finite laws. The motions preserve
+order. At time one, two starts at distance $b$ have distinct images
+with probability $\erf(b/2)\le b/\sqrt\pi$ by reflection. On a
+finite rational mesh of an interval of length $L$ with rational
+endpoints, the number of distinct images is one plus the number
+of adjacent pairs with distinct images. Its expectation is therefore
+at most $1+L/\sqrt\pi$. Refining the mesh to include every rational
+in the interval gives a finite image almost surely by monotone
+convergence.
 
-Take right limits of the ordered endpoint map. To verify the law at
-a fixed finite list of real starts, adjoin them to the countable
-system, using consistency under deletion. For each such start
-choose two bracketing rationals at distances at most $2^{-j}$ on
-either side. The probabilities that their endpoints differ are
-summable in $j$. Eventually they agree almost surely, and order
-forces the endpoint of the added start to agree with them. Thus
-the version given by right limits has the required finite laws.
-In particular all rational starts are almost surely interior to
-their classes simultaneously.
+Extend the ordered endpoint map by right limits. To verify the law
+at a fixed finite list of real starts, adjoin these starts to the
+countable system, using consistency under deletion. For each start
+choose one rational on each side at distance at most $2^{-j}$.
+The probabilities that the two endpoints differ are summable in $j$.
+Almost surely the endpoints agree for all sufficiently large indices.
+By order, the endpoint of the added start must then coincide with
+both. Thus the extension by right limits has the required finite
+laws. In particular, almost surely all rational starts lie in the
+interiors of their respective classes simultaneously.
 
-The images at integer starts tend to the corresponding infinities
-by Gaussian tails and order. Local finiteness of the image and
-right continuity now give a partition of the line into infinitely
-many intervals of positive length on which the endpoint is constant.
-Only finitely many meet any compact interval.
+By Gaussian tails and order, the images of integer starts tend to
+positive infinity to the right and negative infinity to the left.
+Since the image is locally finite and the map is right continuous,
+the level sets partition the line into infinitely many intervals of
+positive length. Only finitely many of these intervals meet any
+compact interval.
 
 \emph{The random color probabilities.}
 Independently color these intervals with probabilities $p_i$, retaining
@@ -1437,52 +1560,58 @@ color function $Z$ let
     M_i=\int_{\R}\ind_{\{Z(x)=i\}}\,
              \frac{\exp(-x^2/(2(D-1)))}{\sqrt{2\pi(D-1)}}\,dx .
 \]
-Independent normal starting points, independent of the colored map,
-give exactly the last-stage law by conditioning on their positions.
-Conditional on the map they give independent colors with probabilities
-$M_i$. The conditional word probabilities depend only on $M$, so
-this remains true given $M$.
+Choose the normal starting points independently of one another and
+of the colored map. Conditioning on their positions gives exactly
+the law of the last stage. Conditional on the map, the colors are
+independent with probabilities $M_i$. Since the conditional word
+probabilities depend only on $M$, the colors remain independent
+with these probabilities given $M$.
 
 \emph{The Gram matrix.}
-For the count vector $a(u)$ of a word put
-$M^{a(u)}=\prod_i M_i^{a_i(u)}$. The two words are independent
-given $M$, so
+For a word with count vector $a(u)$ write
+\[
+   M^{a(u)}=\prod_i M_i^{a_i(u)}.
+\]
+The two words are independent given $M$, so
 \[
               B_k(u,v)=\E M^{a(u)+a(v)} .
 \]
-Keeping one representative per count vector on both sides gives
-the Gram matrix of all homogeneous monomials of degree $k$ in
-$r$ variables. For $r=1$ the assertion is immediate. Otherwise,
-suppose a homogeneous polynomial of degree $k$ vanishes at $M$
-almost surely. Given the uncolored intervals, select disjoint sets
-of $k$ intervals of positive length for each $i<r$, for instance
-in order of their first rational in a fixed enumeration. Condition
-also on all colors outside the selected sets. In set $i$ color the
-first $j$ intervals $i$ and the rest $r$, for $0\le j\le k$.
-All combinations have positive conditional probability. Since each
-interval has positive Gaussian mass, the first $r-1$ coordinates
-range over a Cartesian grid with $k+1$ distinct values per coordinate.
+Keeping one representative per count vector among both rows and
+columns gives the Gram matrix of all homogeneous monomials of degree
+$k$ in $r$ variables. For $r=1$ the assertion is immediate. Otherwise,
+suppose a homogeneous polynomial of degree $k$ vanishes at $M$ almost
+surely. Given the uncolored intervals, select a set of $k$ intervals
+of positive length for each $i<r$. Choose these sets disjointly,
+for instance by ordering the intervals according to the first
+rational they contain in a fixed enumeration. Condition also on
+the colors outside the selected sets. In set $i$ give the first $j$
+intervals color $i$ and the rest color $r$, varying $0\le j\le k$
+separately in each set. All combinations have positive conditional
+probability. Since each interval has positive Gaussian mass, the
+first $r-1$ coordinates range over a Cartesian grid with $k+1$
+distinct values per coordinate.
 
-For almost every conditioning the polynomial therefore vanishes on
-this grid after substitution of $1-\sum_{i<r}M_i$ for $M_r$.
-The degree in each remaining variable is at most $k$, so repeated
-univariate interpolation gives the zero polynomial. Homogeneity
-then gives vanishing on the whole positive orthant before substitution.
-The Gram matrix is positive definite. Its size is the number
-$\binom{k+r-1}{r-1}$ of count vectors, and repeated rows and columns
-do not change the rank.
+For almost every realization of the intervals and the outside colors,
+the polynomial therefore vanishes on this grid after substitution
+of $1-\sum_{i<r}M_i$ for $M_r$. The degree in each remaining variable
+is at most $k$, so repeated univariate interpolation gives the zero
+polynomial. By homogeneity, the original polynomial then vanishes
+throughout the positive orthant. The Gram matrix is therefore
+positive definite. Its size is the number $\binom{k+r-1}{r-1}$ of
+count vectors, and repeated rows and columns do not change the rank.
 
 \emph{States giving conditional independence.}
-Each such state contributes its probability times the outer product
-of the two conditional word laws. Conversely any decomposition of a
-probability matrix into nonnegative rank-one terms gives states of
-this kind by normalizing each factor. Thus the minimum number of
-states is the nonnegative rank, which is at least the real rank.
+Each state contributes its probability times the outer product of
+the two conditional word laws. Conversely, in a decomposition of a
+probability matrix into nonnegative rank-one terms, normalize each
+factor to obtain a conditional law and take the total mass of the
+term as the state probability. Thus the minimum number of states
+is the nonnegative rank, which is at least the real rank.
 
-To attain that lower bound use the count vector of the first word.
-For fixed counts all orders of that word give identical rows of
-$B_k$. Conditional on those counts the order is therefore uniform
-and independent of the second word. There are just
-$\binom{k+r-1}{r-1}$ possible counts. In the example $0<d(5)<1$
-by \cref{mark_five_mean}, so $r=2$ and the rank is $k+1$.
+The count vector of the first word attains this lower bound. For
+fixed counts, all orderings of the first word give identical rows
+of $B_k$. Conditional on the counts, the order is therefore uniform
+and independent of the second word. There are $\binom{k+r-1}{r-1}$
+possible count vectors. For the indicator on successive squares,
+$0<d(5)<1$ by \cref{mark_five_mean}, so $r=2$ and the rank is $k+1$.
 \end{proof}

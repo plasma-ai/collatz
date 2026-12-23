@@ -25,7 +25,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-20T04:42:23Z
-updated: 2026-12-20T04:42:23Z
+updated: 2026-12-22T21:09:09Z
 ---
 
 # theory/models_computation/tao_power_rate/L14135_coalescence_with_a_moving_count_offset
@@ -35,6 +35,10 @@ updated: 2026-12-20T04:42:23Z
 [[theory/models_computation/tao_power_rate/L14135_coalescence_with_a_moving_count_offset/_proof|_proof]]: Read the comparison from the low bits. Reflect the walk at
 its moves for the lower bound. A short initial run reduces
 the normalized intercept before applying the uniform limit.
+
+[[theory/models_computation/tao_power_rate/L14135_coalescence_with_a_moving_count_offset/meeting_dates|meeting_dates]]: For starts such as n and 5n, bound the chance of guessing
+the first simultaneous meeting date given the meeting site
+and all differences of odd counts.
 
 ***
 
@@ -113,3 +117,6 @@ bits and the uniformity of the estimate after the restart.
 ## Roadmap
 
 The bounds and limit for failure by the deadline are proved.
+The [first meeting date bound](meeting_dates.md) applies the upper
+bound to starts such as $n,5n$ when the meeting site and differences
+of odd counts are known.

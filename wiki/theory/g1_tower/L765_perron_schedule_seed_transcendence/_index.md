@@ -1,12 +1,13 @@
 ---
 name: theory/g1_tower/L765_perron_schedule_seed_transcendence
 desc: |
-  Open finite-cone value-independence claim with direct DIV*/TENDING
-  and functional arguments. The supplied proof's general analytic
-  source inference fails; the required exact-unit value consequence
-  remains an explicit unresolved arithmetic obligation.
+  On a finite cone of Perron schedules the two series values and 1
+  are linearly independent over the algebraic numbers by the finite-place
+  Subspace Theorem. The words satisfy DIV*/TENDING and have
+  transcendental 2-adic seeds.
 tags: []
-sources: []
+sources:
+- Evertse and Ferretti, A further improvement of the Quantitative Subspace Theorem, Annals of Mathematics 177 (2013), 513–590, equation (1.1).
 id: L765
 statement: |
   Let W_0,...,W_4 and N_0,...,N_4 be positive integers, and extend
@@ -40,25 +41,26 @@ statement: |
   The six finite positivity tests hold for
   W=(30,35,41,48,56), N=(40,47,55,64,75), and for every simultaneous
   positive integer multiple of these two initial vectors.
-status: open
+status: proved
+tier: 0
 depends_on: []
 created: 2026-10-20T01:15:00Z
-updated: 2026-12-04T02:12:50Z
+updated: 2026-12-22T21:29:39Z
 ---
 
 # theory/g1_tower/L765_perron_schedule_seed_transcendence
 
 [[theory/g1_tower/_index|..]]
 
-[[theory/g1_tower/L765_perron_schedule_seed_transcendence/_proof|_proof]]: Proof of the finite-cone Perron theorem: exact word and joint carrier,
-functional independence, TENDING membership, finite intersections with
-proper torus cosets, and value independence from the arbitrary-place
-S-unit theorem with explicit projective-height control.
+[[theory/g1_tower/L765_perron_schedule_seed_transcendence/_proof|_proof]]: The run sums give the seed identity. The finite-place Subspace
+Theorem confines a tail and a fixed number of terms to finitely
+many proper subspaces under a putative value relation. Growing
+valuation gaps exclude each subspace.
 
 [[theory/g1_tower/L765_perron_schedule_seed_transcendence/_refutation|_refutation]]: Failure of L765's supplied general analytic source inference.
 A common-scale family satisfies the printed near-unit hypotheses
-while escaping the coset and finite-ratio conclusions. The exact-unit
-L765 statement remains unresolved.
+while escaping the coset and finite-ratio conclusions. The direct
+Subspace Theorem proof of L765 avoids that inference.
 
 [[theory/g1_tower/L765_perron_schedule_seed_transcendence/evidence/_index|evidence/]]: Exact finite controls for L765: cone inequalities, recurrence matrix,
 support and valuation conventions, TENDING clearance formulas, and
@@ -68,68 +70,38 @@ with sign, normalization, and matrix mutations.
 ***
 
 **Area frame.** [[theory/g1_tower/_index|The g1_tower chapter studies
-the TENDING tower horn; this proposed claim concerns natural seeds for
-one explicit family of words in that horn]].
+which infinite words can have nonnegative integer seeds]]. The words
+in this finite cone satisfy DIV*/TENDING and have transcendental seeds.
 
 ## Significance
 
-The proposed conclusion includes TIF* for a specified infinite family of
-Perron schedules and the stronger independence of two individual series
-values with 1. The supplied argument does not establish that whole
-conclusion: its general analytic source inference fails, as the
-[_refutation.md](_refutation.md) explains. The direct membership and
-functional arguments remain distinct from the unresolved value step.
-Seed transcendence alone follows at author standing from
-[[theory/g1_tower/L821_primitive_matrix_seed_transcendence/_index|L821's
-separate primitive-matrix argument]], which does not prove the stronger
-individual-value independence here. The literal word starts with the displayed first run; no
-unstated prefix or rescaling of its seed is used.
+The two series values at alpha are linearly independent together
+with 1 over the algebraic numbers. Their signed difference gives the
+seed by the stated identity. This proves TIF* throughout the cone.
+The first run starts at time zero, and the factor 3^{W_0}/2^{N_0}
+in the identity accounts for that choice.
 
+[[theory/g1_tower/L821_primitive_matrix_seed_transcendence/_index|L821
+proves seed transcendence at tier 1 for a wider primitive-matrix
+class]]. It does not give the independence of the individual values.
 The [[research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/_index|Perron
-route explains the ten-variable carrier and the scope of this family]].
-This is not a theorem about every Perron schedule or the full L527 horn.
-There is no asserted realization by a nonnegative integer: transcendence
-excludes that realization.
+route compares the two results]].
 
-**Proof and source.**
+## What it does not give
 
-The [_proof.md](_proof.md) retains the submitted argument: recurrence
-estimates, the exact signed-stream identity, functional independence and
-infinite DIV*/H1 precede a defective value-independence inference.
-Its proposed external arithmetic input is
-[[../library/corvaja_zannier_2005_ens/_index|Corvaja–Zannier's
-Theorem 1 on S-unit points and analytic values at an arbitrary place]]
-(2005, printed page 78). The source is used at a place above 2, with
-algebraic coefficients and all four height hypotheses checked explicitly.
-The library card is claims checked; the
-[[research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/source_audit|source
-audit records the additional proof reading and the imported arithmetic
-lemmas]]. This is an application of that published theorem, not a new
-general nonarchimedean Mahler lifting theorem.
-
-The library card's consumer description covers the separate AF import;
-its catalog entry for this direct application remains to be completed.
-The precise source use and qualifications for this claim are the ones
-stated here and in the source audit.
-
-The exact common-scale family in [_refutation.md](_refutation.md)
-contradicts the printed general formulations of Lemma 3, Theorem 1 and
-the first conclusion of Proposition 3. It is not an exact-unit family
-for one fixed finite set of places, so it does not refute the
-specialization needed here or L765's statement. It does defeat the
-submitted appeal to the general theorem. Further composition must retain
-the needed exact-unit consequence as an unproved premise.
-
-No project claim is a proof premise. L601 supplies the name TIF* and
-L577(E) supplies the comparison with the TENDING clearance formulation;
-the seed and word-level clearance arguments are proved directly here.
-Their wider equivalence and realized-orbit theorems are not needed.
+The six positivity tests are sufficient conditions. This result
+does not cover every Perron schedule or the full L527 horn.
+It does not assert algebraic independence of the two values or
+supply a general lifting theorem over C_2.
 
 ## How to verify
 
-Read the proof, especially the distinction between projective height and
-the sum of coordinate heights in the source application. From the repository
-root run:
+Read the [proof](_proof.md). Check the boundary term in (3), the
+normalization in (6) and the clearance test (11). In Section 7,
+fix the coefficient field before choosing the block count J.
+Check the product of local forms with projective height, then apply
+the valuation gaps to the coefficients of a single fixed exceptional
+relation. From the repository root run
 
 ```sh
 uv run --no-sync python wiki/theory/g1_tower/L765_perron_schedule_seed_transcendence/evidence/main.py
@@ -141,33 +113,39 @@ It does not certify transcendence, infinite membership, or the source theorem.
 
 ## Current standing
 
-Open, with no tier. The [independent whole-conclusion review](evidence/verify/report.md),
-examined on 2026-10-20, gives the submitted proof the verdict **proof
-defective; statement unresolved**. A separate [independent contract
-grade](evidence/verify/grade.md) passes the review as an adverse examination;
-it supplies no whole-statement acceptance. The reviewer and grader were
-distinct, each using gpt-6-astra in a fresh context, separate from authorship.
-The initial statement and proof snapshots, exact source counterexamples,
-keeper closure and [materiality ruling](evidence/verify/isolation.md) are
-retained in the [verification account](evidence/verify/_index.md).
-The general near-S-unit source inference is refuted, while the needed
-fixed-S exact-unit specialization and the L765 statement are not refuted.
-The surviving elementary, analytic and positional findings keep their
-exact reviewed scopes; the separate arithmetic implication remains
-conditional on its two explicitly imported, unexamined original
-arithmetic proofs. Finite controls do not establish value independence.
-No tier or Lean warrant is asserted.
+Proved, tier 0, by the author argument in [_proof.md](_proof.md).
+No independent acceptance of this proof or Lean warrant is asserted.
+
+**Dependency roles.** Value independence and hence transcendence use the
+[[../library/evertse_ferretti_2013_quantitative_subspace/equation_1_1|finite-place
+Subspace Theorem as stated by Evertse and Ferretti (2013), equation (1.1)]].
+It gives a finite union of proper subspaces over the coefficient field
+in dimension 2J+1. Only at the chosen place above 2 does one form
+differ from a coordinate. The library checked the statement on
+pages 513–514 against the print. Its proof is an external input.
+No project claim is a premise. L601 supplies the name TIF* and L577(E)
+the comparison with the TENDING clearance formulation.
+
+**Scope of the adverse review.** The
+[independent review](evidence/verify/report.md) of 2026-10-20 found
+the [submitted proof](evidence/assets/verification_2026_10_20/reviewed/assets/proof.md)
+defective and left the statement unresolved. The
+[separate grade](evidence/verify/grade.md) passed that adverse examination.
+The [verification account](evidence/verify/_index.md) preserves the
+reviewed text, findings and isolation ruling. The [counterexample](_refutation.md)
+defeats the general near-unit theorem invoked in the submitted Section 7.
+It leaves the fixed-S exact-unit case untouched. The
+[[research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/source_audit|source
+audit traces that coset argument and its unresolved premise]].
+
+The statement is unchanged. Sections 1 and 6 spell out the spectral
+and character arguments. Section 7 replaces the reviewed value argument
+with a direct proof using (1.1). It needs neither the coset premise
+nor the two arithmetic inputs in the review's conditional alternative.
+The review does not cover this replacement.
 
 ## Roadmap
 
-- [ ] Supply a complete exact-unit value argument with its arithmetic
-  inputs justified independently of the refuted general formulation.
-- [ ] Independently examine that repaired whole formulation and retain its
-  accepted verification record.
-
-A conditional alternative uses the place-two Subspace-Theorem small-sum
-input and projective finiteness for nondegenerate exact-unit zero sums.
-Those two arithmetic inputs must be established at the precise scope
-consumed; the failure of the general near-unit theorem proves neither
-their failure nor their applicability. Extending the family or proving
-only seed transcendence does not settle individual-value independence.
+- [x] Prove joint value independence without the failed near-unit inference.
+- [ ] Independently examine the full proof including the fixed system
+  of forms and the exclusion of its exceptional subspaces.

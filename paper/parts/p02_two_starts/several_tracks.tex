@@ -6,9 +6,9 @@ their next sites are $u,3u,5u$. If $x=2u+1$, these sites are
 \[
                   3u+2,\qquad 9u+5,\qquad 15u+8.
 \]
-Thus $x$ and $5x$ always agree for two parities, while $x$ and
-$3x$ disagree on the second parity half the time. For large $l$,
-consider the paths
+Thus $x$ and $5x$ always agree in their first two parities, while $x$ and
+$3x$ disagree on the second parity half the time. As $l$ grows, consider
+the paths
 \[
             \frac{2J_v(y)-v}{\sqrt l}\quad\text{at time }v/l,
          \qquad y=x,3x,5x,\quad 0\le v\le l .
@@ -19,12 +19,13 @@ $(B,B,B')$ for independent standard Brownian motions $B,B'$.
 The comparison for integral linear forms on common words
 (\cref{tracks_coalescing_rows}) gives this joint limit and underlies
 the polynomial law in \cref{theorem_d_mark_at_related_starts}.
-For marks we also need to restart labels on a new interval
-(\cref{tracks_restart_labels}). For two samples with common leading
-digits, \cref{tracks_two_sample_coupling} expresses the loss of
-variance in terms of a meeting test on independent counts.
-Finally \cref{tracks_normal_averages} shows how a random shift
-in the count can average a mark at a common real argument.
+We use the same comparison to study the first coalescence in a fixed
+family (\cref{tracks_first_pair}). For marks we also need to restart labels
+on a new interval (\cref{tracks_restart_labels}). For two samples
+with common leading digits, \cref{tracks_two_sample_coupling} expresses
+the loss of variance in terms of whether two independent counts meet.
+Finally, \cref{tracks_normal_averages} shows how a random shift in the
+count can average a mark at a common real argument.
 
 \subsection{Rows and labels}
 
@@ -34,12 +35,14 @@ For a mark $f$ and real $b$ put
   F_b(u)=f(\lfloor 2^bu\rfloor),\qquad u\ge0.
 \]
 We call this function the \emph{row} at height $b$. Unless otherwise
-specified, we use Lebesgue measure on $[0,1)$. For an integer $j\ge0$
-let $\mathcal P_j$ average on each cell
-$[i2^{-j},(i+1)2^{-j})$ and put
-$\mathcal V_b(j)=\Var(\mathcal P_j F_b)$. For integral $b\ge j$ this
-is the variance of the means on the $2^j$ consecutive blocks of
-$2^{b-j}$ integers beginning at zero.
+specified, we use Lebesgue measure on $[0,1)$. For an integer $j\ge0$,
+let $\mathcal P_j$ replace a function on each cell $[i2^{-j},(i+1)2^{-j})$
+by its mean on that cell. Define
+\[
+  \mathcal V_b(j)=\Var(\mathcal P_j F_b).
+\]
+For integral $b\ge j$ this is the variance of the means on the $2^j$
+consecutive blocks of $2^{b-j}$ integers beginning at zero.
 \end{definition}
 
 For example, let $f$ indicate a visit to $5$. On $[0,4)$ its
@@ -67,15 +70,15 @@ first site in $F$ from \cref{def_label_and_heads}, define the
  \end{cases}
 \]
 Thus $\Lambda_\varnothing^{\mathcal C}(x)=C(x)$. For integer arguments
-$x\le0$ use a separate symbol $\partial$ for the label, and give each
-mark value zero there as in \cref{def_marks_and_predecessor_sets}.
+$x\le0$, the label is a separate symbol $\partial$ and each mark has
+value zero as in \cref{def_marks_and_predecessor_sets}.
 The parity formulas for $T$ preserve the nonpositive integers.
 \end{definition}
 
 For $F=\{5\}$ the starts $5$ and $16$ have labels $5$ and $C(1)$.
-They both go to $8$, then to $4,2,1$ and around the cycle.
-The visit at time zero distinguishes the labels. This is why
-the next comparison needs avoidance \emph{before} the meeting.
+Both paths go first to $8$, then through $4,2,1$ and around the cycle.
+The visit at time zero distinguishes the labels, so the next comparison
+requires both paths to avoid the exceptional set \emph{before} they meet.
 
 \begin{lemma}[Labels and marks]\label{tracks_labels_and_marks}
 Fix $F$ as above.
@@ -93,13 +96,13 @@ completed labels is a mark.
 \end{lemma}
 
 \begin{proof}
-Omitting a first site outside $F$ preserves the first hit of $F$ if
-there is one, and preserves the component in all cases. Iteration
-gives the second assertion. For the third, a function invariant off
-$F$ takes the value $f(z)$ at every start with first hit $z\in F$.
-Two starts with the same component label have orbits that meet and
-both avoid $F$ forever, so they also have the same value. This defines
-$\bar f$ on the attained labels. Give it value zero on the others.
+Omitting an initial site outside $F$ preserves the first hit of $F$ if
+there is one, and preserves the component in all cases. Iterating up to
+the meeting gives the second assertion. For the third, a function
+invariant off $F$ takes the value $f(z)$ at every start with first hit
+$z\in F$. Two starts with the same component label also have the same
+value, since their orbits meet and both avoid $F$ forever. This defines
+$\bar f$ on the attained labels. Set it equal to zero on the others.
 The converse follows from the first assertion.
 \end{proof}
 
@@ -122,19 +125,22 @@ $\mathcal J\subset\Z$,
 \end{lemma}
 
 \begin{proof}
-Use $Tx\ge x/2$ for $x>0$ and \cref{tracks_labels_and_marks}.
-For the count, on each parity word of length $i$ the affine formula
-of \cref{def_state_offset_correction} is injective. Each target has
-at most one preimage per word, and $y\mapsto\alpha y+\alpha'$ is
-injective. Sum $|F|2^i$ over $0\le i<s$.
+Iterating $Tx\ge x/2$ for $x>0$ gives the first assertion. The second
+then follows from \cref{tracks_labels_and_marks}. For the third, fix
+a parity word of length $i$. The affine formula of
+\cref{def_state_offset_correction} is injective on the set of starts
+with this word. Each target has at most one preimage per word, and
+$y\mapsto\alpha y+\alpha'$ is injective. Summing the bound $|F|2^i$
+over $0\le i<s$ gives the result.
 \end{proof}
 
 In particular, a start at least $c2^H$ with $c>0$ fixed avoids $F$
-through $s$ steps once $H-s$ is sufficiently large. For an injective
-integer affine image of a uniform integer in an interval of length
-$2^w$, a visit before $s\le w/2+1$ has probability
-$O(|F|2^{-w/2})$. Restricting the integer to one class modulo three
-changes only the implied constant for large $w$.
+through $s$ steps once $H-s$ is sufficiently large. Choose an integer
+uniformly from an interval of length $2^w$ and apply an injective affine
+map with integer coefficients. The probability that the resulting start
+visits the exceptional set before time $s\le w/2+1$ is $O(|F|2^{-w/2})$.
+Restricting the sampled integer to one residue class modulo three changes
+only the implied constant for large $w$.
 
 \begin{lemma}[Densities of label sets]\label{tracks_label_densities}
 For $x$ uniform on the integers of $[1,X]$ the law of
@@ -145,11 +151,11 @@ probability $\varpi_F^{\mathcal C}$ on $\mathbb L_F$, with masses
  \varpi_F^{\mathcal C}(C)&=d_C-\sum_{z\in F\cap C}\varpi_F(z)
                      &&(C\ \text{a component}).
 \end{align*}
-In particular the natural densities of the inverse images of all
-subsets of $\mathbb L_F$ exist, uniformly over those subsets.
-For any fixed finite vector $\mathbf f=(f_1,\ldots,f_k)$ of marks take
-$F$ to contain all their exceptional sites. Then $\mathbf f(x)$ has
-limiting law $\mu$ in total variation, given by the image of
+In particular, the inverse images of subsets of $\mathbb L_F$ have
+natural densities, and the convergence is uniform over all subsets.
+For a fixed finite vector $\mathbf f=(f_1,\ldots,f_k)$ of marks, take
+$F$ to contain all their exceptional sites. The law of $\mathbf f(x)$
+then converges in total variation to $\mu$, the image of
 $\varpi_F^{\mathcal C}$ under $(\bar f_1,\ldots,\bar f_k)$.
 \end{lemma}
 
@@ -165,13 +171,14 @@ belongs to the component of the starting point. Hence
 The two first-hit probabilities converge uniformly by
 \cref{landing_law}\textup{(c)}, as in
 \cref{theorem_a_typical_orbit}\textup{(2)}.
-For $\Pr(x\in B)$ use \cref{landing_law}\textup{(e)} since $B$
-is invariant. Taking singletons gives the stated nonnegative masses.
-They sum to one because $\sum_C d_C=1$ and each site mass is
-subtracted once. The identity for general $\mathcal A$ gives total
-variation convergence. By \cref{tracks_labels_and_marks} the vector
-of marks is an image of the label, and taking images can only
-decrease total variation distance.
+The term $\Pr(x\in B)$ also converges uniformly by
+\cref{landing_law}\textup{(e)} since $B$ is invariant. Taking
+singletons gives the stated nonnegative masses. They sum to one
+because $\sum_C d_C=1$ and each site mass is subtracted once.
+The identity for general $\mathcal A$ gives convergence in total
+variation. By \cref{tracks_labels_and_marks} the vector of marks is
+a function of the label, and applying this function cannot increase
+total variation distance.
 \end{proof}
 
 In particular $\sum_v\mu(v)=1$ even for infinitely many distinct
@@ -183,8 +190,8 @@ since a possible extra term at zero costs $O_{a,b}(1/X)$.
 
 Some attained labels can have zero mass. For $F=\{1,2\}$,
 only $1$ itself has first hit $1$, since the only positive predecessor
-of $1$ is $2$. A mark of positive limiting variance is the indicator
-of visiting $5$, by \cref{mark_five_mean}.
+of $1$ is $2$. The indicator of a visit to $5$ has positive limiting
+variance by \cref{mark_five_mean}.
 
 \subsection{Restarting completed labels}
 
@@ -198,11 +205,11 @@ at a tie, and $\bar A=3-A$. The two sites satisfy
                   \qquad(d\in\Z_{\ge0},\ I\in\Z).
 \]
 The parity $e$ of $y$ gives the other parity $(e+I)\bmod 2$.
-These determine $s_e$ and the new interval $\mathcal J_e$ in
-\eqref{several_tracks_step}. The restart compares the sites
-after a delay. For completed labels the error due to this delay
-is bounded by a constant times the probability of an early visit
-to $F$.
+Together the two parities determine $s_e$ and the new interval
+$\mathcal J_e$ in \eqref{several_tracks_step}. The restart compares
+the sites after a delay. For completed labels, the resulting error is
+at most a constant times the probability of a visit to $F$ during the
+delay.
 
 \begin{corollary}[Restarting labels]\label{tracks_restart_labels}
 Fix $F$. Write $L_s(\mathcal J)$ for the mean of a test of the
@@ -226,38 +233,42 @@ uniform real points.
 \end{corollary}
 
 \begin{proof}
-Take $n=\lfloor w/4\rfloor$. For $s_e=(A',d',I')$ the two affine
-expressions in the proof of \cref{tracks_restart} give
-$d'\le d+1$ and $|I'|\ll3^{d+1}(1+|I|)$. Thus both children have
-size $d'+\log_2(2+|I'|)=O(w^{0.65})\le n^{7/10}$ for large $w$.
+Let $n=\lfloor w/4\rfloor$. For $s_e=(A',d',I')$, the two affine
+expressions in the proof of \cref{tracks_restart} give $d'\le d+1$
+and $|I'|\ll3^{d+1}(1+|I|)$. Thus both successors satisfy
+\[
+  d'+\log_2(2+|I'|)=O(w^{0.65})\le n^{7/10}
+\]
+for large $w$.
 Read the labels after $n+1$ steps on the original interval and
 $n$ steps on each new interval. On both sides each starting site
 is an injective affine function of the sampled integer, and each
 interval has length at least $2^{w-1}$. By
-\cref{tracks_avoiding_finite_sets,tracks_labels_and_marks} the cost
-of delaying the observations is $O(|F|2^{n+2-w})$, also under a
-residue restriction. Apply \cref{tracks_restart} for the step,
-since $2n\le w-1$, and \cref{tracks_erasing_residue} at delay $n$
-on the original interval for the prescription alone. The single
-track follows by duplicating $y$. The costs of early visits and
-of the translation in \eqref{several_tracks_restart_cost} are
-smaller than every inverse power of $w$.
+\cref{tracks_avoiding_finite_sets,tracks_labels_and_marks}, delaying the
+observations introduces an error of $O(|F|2^{n+2-w})$ even with a residue
+restriction. The one-step comparison follows from \cref{tracks_restart}
+since $2n\le w-1$. To bound the effect of prescribing a residue, apply
+\cref{tracks_erasing_residue} at delay $n$ on the original interval.
+Duplicating $y$ gives the single-track formula. The errors from early
+visits and from the translation in \eqref{several_tracks_restart_cost}
+are smaller than every inverse power of $w$.
 \end{proof}
 
 When iterating \eqref{several_tracks_label_step}, we condition on
-the history \emph{generated} by the fair choices. At a given history
-the new mean uses a fresh uniform point of its interval. Replacing
-this mean by the average of its two successors costs the stated
-error times the probability of the history. Thus the errors add in
-expectation, and at a first failure of the hypotheses we may stop
-and pay twice its probability. This compares expectations of label
-tests. It makes no assertion about the law of the original point
-given its actual parity history.
+the history \emph{generated} by the fair choices. Given this history,
+we compute the new mean using a fresh uniform point in the current
+interval. In the overall expectation, replacing the mean by the average
+of its two successors contributes at most the stated error times the
+probability of the history. Thus the errors add in expectation. If a
+hypothesis fails, we may stop at the first failure with an error at
+most twice the probability of stopping. The comparison concerns
+expectations of label tests. It makes no assertion about the law of
+the original point given its actual parity history.
 
 \begin{lemma}[Two tracks on one interval]\label{tracks_interval_absorption}
-Let $f$ be a mark and $y$ uniform on $\mathcal J$. Take
+Let $f$ be a mark and $y$ uniform on the integers in $\mathcal J$. Set
 $x_i=3^{a_i}y+c_i$ for integers $a_i\ge0,c_i$, $i=1,2$.
-Use $a_i$ as the initial counts and write $(A,d,I)$ for the initial
+With $a_i$ as the initial counts, write $(A,d,I)$ for the initial
 pair state. For integral $1\le r\le w/2$,
 \[
  \E|f(x_1)-f(x_2)|\ll_f
@@ -270,15 +281,16 @@ The same bound holds for floors of uniform real points.
 The lower input $x_{\bar A}$ has odd slope in $y$. Its low $r$
 bits are therefore uniform up to $O(2^{r-w})$ in total variation.
 The upper input is $3^d x_{\bar A}+I$ with
-$I=c_A-3^d c_{\bar A}$. By \cref{pair_low_digits} these bits
-decide coalescence by $r$. Charge the low-bit error first and apply
-\cref{eng_pair_lemma} with integral intercept to bound the failure
-probability by the first term. Take $F$ to be the exceptional
-set of $f$. By \cref{tracks_avoiding_finite_sets}, the probability
-of a visit to $F$ before $r$ on either path is $O(|F|2^{r-w})$.
-On the remaining event coalescence gives equal marks, by
-\cref{tracks_labels_and_marks}. Boundedness proves the estimate.
-Only injectivity was needed to count visits, so the translations
+$I=c_A-3^d c_{\bar A}$. By \cref{pair_low_digits} the low bits determine
+whether the tracks coalesce by time $r$. Allowing for the error in
+replacing the low bits by uniform bits, we apply \cref{eng_pair_lemma}
+with integral intercept to bound the remaining failure probability by
+the first term. Let $F$ be the exceptional set of $f$. By
+\cref{tracks_avoiding_finite_sets}, the probability of a visit to $F$
+before $r$ on either path is $O(|F|2^{r-w})$. In the absence of such
+visits, coalescence by this time gives equal marks by
+\cref{tracks_labels_and_marks}. Boundedness of the mark gives the
+estimate. The count of visits uses only injectivity, so the translations
 $c_i$ may have either sign and arbitrary size.
 \end{proof}
 
@@ -303,14 +315,14 @@ the same bound.
 
 \begin{proof}
 For the first assertion put $a=\min(w,w+\theta e)$. Write
-$2^a u=y+v$ with $y$ integral and $0\le v<1$. For uniform $u$
-the joint law of $(y,v)$ differs by $O(2^{-H})$ in total variation
-from that of an independent uniform integer in $[0,2^a)$ and
-uniform fraction. Only the last incomplete unit interval matters.
-The larger floor is $3^{|e|}y+\lfloor3^{|e|}v\rfloor$. In the
-product law, fix $v$ and apply \cref{tracks_interval_absorption}
-with $r=\lfloor H/2\rfloor$. The normalized intercept is at most
-one. Boundedness gives the other bound.
+$2^a u=y+v$ with $y$ integral and $0\le v<1$. For uniform $u$, the joint
+law of $(y,v)$ differs by $O(2^{-H})$ in total variation from the law
+of a uniform integer in $[0,2^a)$ and an independent uniform fractional
+part. Only the last unit interval can be incomplete.
+The larger floor is $3^{|e|}y+\lfloor3^{|e|}v\rfloor$. Under the product
+law we can fix $v$ and apply \cref{tracks_interval_absorption} with
+$r=\lfloor H/2\rfloor$. The normalized intercept is at most one.
+Boundedness of the mark gives the uniform bound in the minimum.
 
 For the second assertion choose a uniform $j$-cell and, conditionally,
 two independent uniform points in it. The squared norm is half the
@@ -318,19 +330,23 @@ mean squared difference of the corresponding marks. The scaled cell
 has length $2^l$. Each ordered pair of floors has mass at most
 $2\cdot 2^{-j-2l}$, since each unit interval meets at most two
 scaled cells in positive length. The signed difference $k$ of the
-floors satisfies $|k|\le2^l+1$. For each $k$ drop the cell constraint
-and sum $|f(y+k)-f(y)|^a$ for $a=1,2$ over $0\le y<2^{j+l}$.
-By boundedness and \cref{tracks_interval_absorption} with $d=0$,
-$I=\pm k$ and $r=\lfloor j/4\rfloor$, this sum is
-$O_f(2^{j+l}\sqrt{(1+l)/j})$. Multiply by the mass bound and sum
-over $O(2^l)$ differences.
+floors satisfies $|k|\le2^l+1$. For each $k$ we obtain an upper bound
+by dropping the cell constraint and summing $|f(y+k)-f(y)|^a$ for
+$a=1,2$ over $0\le y<2^{j+l}$. By boundedness and
+\cref{tracks_interval_absorption} with $d=0$, $I=\pm k$ and
+$r=\lfloor j/4\rfloor$, this sum is
+\[
+  O_f(2^{j+l}\sqrt{(1+l)/j}).
+\]
+Multiplying by the mass bound and summing over $O(2^l)$ differences
+gives both estimates.
 \end{proof}
 
 \subsection{The clock on common bits}
 
-A common input moves the difference of the two adjusted counts only
-on steps where the parities disagree. The sign of a move can affect
-the time of the next one. For instance, start at $3x+1,x$ with
+With a common input, the difference of the two adjusted counts changes
+only when the parities disagree. The sign of a move can affect the time
+of the next one. For instance, start at $3x+1,x$ with
 counts $1,0$. If $x=2u+1$, the first move decreases the gap and
 both sites become $3u+2$ with equal counts. If $x=2u$, the move
 increases the gap to two and leaves the sites $9u+2,u$. Their
@@ -338,12 +354,12 @@ parities agree, say at $e$. The next intercept is
 \[
              \tfrac12(2\cdot 3^e+e-9e)=3^e-4e=\pm1,
 \]
-so the third step is another move. The number of moves in three
-steps is thus one or two according to the first sign.
+so the third step is another move. The first three steps contain one
+move if the first sign is negative and two if it is positive.
 
-We keep two walks, one for the sum and one for the difference.
-The walks are independent. The times at which we read them can
-depend on the signs already used.
+We use two independent walks, one for the sum and one for the
+difference. The times at which we read them can depend on the signs
+already used.
 
 \begin{lemma}[The clock on common bits]\label{tracks_clock}
 In the fair pair of \cref{def_pair_chain} assume an integer initial
@@ -370,26 +386,26 @@ of $b$.
 \end{lemma}
 
 \begin{proof}
-At an even intercept, use the next sign of $\zeta$ for parities
-$11$ or $00$ according as the sign is positive or negative. At an
-odd intercept use the next sign of $\varsigma$ for $10$ or $01$ in
-track order. The choice precedes the sign, so \cref{eng_pair_chain}
-gives the fair pair and summation gives \eqref{several_tracks_walks}.
-The estimate on $N_l$ is \cref{two_paths_common_bits_clock}, since
-each disagreement moves the signed gap. For the oscillations the
-sign bound of \cref{lem_binomial_estimates} gives
-$O(\exp(-c''b^{0.96-0.95}))$ for each pair of endpoints. Sum over
-both walks and $O_c(b^2)$ pairs.
+At an even intercept, the next sign of $\zeta$ gives parities $11$ or
+$00$ according as the sign is positive or negative. At an odd intercept,
+the next sign of $\varsigma$ gives $10$ or $01$ in track order. We
+choose the walk before reading its sign, so \cref{eng_pair_chain} gives
+the fair pair and summation gives \eqref{several_tracks_walks}. The
+estimate on $N_l$ follows from \cref{two_paths_common_bits_clock} since
+each disagreement moves the signed gap. For the oscillation estimate,
+the sign bound in \cref{lem_binomial_estimates} gives a failure
+probability of $O(\exp(-c''b^{0.96-0.95}))$ for each pair of endpoints.
+A union bound over both walks and $O_c(b^2)$ pairs suffices.
 \end{proof}
 
 \subsection{Rows on common words}
 
 To estimate products of centered parities, we count disagreements
 on blocks where the slopes of the two sites have a large ratio.
-Use a word $y$ of $l$ fair bits for the first $l$ parities,
-appending independent fair bits for any continuation. After reading
-$v$ low bits write $y=y_0+2^v q$, $0\le y_0<2^v$. Given the bits
-read, the unread quotient $q$ is uniform modulo $2^{l-v}$.
+A word $y$ of $l$ fair bits determines the first $l$ parities. For any
+continuation we append independent fair bits. After reading the low
+$v$ bits, write $y=y_0+2^v q$, $0\le y_0<2^v$. Conditional on those
+bits, the unread quotient $q$ is uniform modulo $2^{l-v}$.
 
 \begin{lemma}[Disagreement at a large slope ratio]
 \label{tracks_large_slope_ratio}
@@ -412,9 +428,9 @@ $N^{-0.05}$ of $1/2$.
 \end{lemma}
 
 \begin{proof}
-The next block uses common bits on both tracks. To compare with
-independent words we will average over an intercept determined by
-the preceding bits. We bound the joint mass of each possible
+The two tracks use the same bits in the next block. To compare their
+parity words with independent words, we average over an intercept
+determined by the preceding bits. We first bound the joint mass of the
 intercept and the two counts at the start of the block.
 
 \emph{The slopes and the intercept.}
@@ -436,36 +452,37 @@ At each deterministic block start $v$ impose
  \log_2 L<v,\qquad U_v(x_i)\le N^{10}\quad(i=1,2),\qquad
  |I_*|/L\le 3N^{20}.
 \]
-In case~(2) also impose $J_v(x_i)>|D_v|$ for both tracks. The
+In case~(2) we also require $J_v(x_i)>|D_v|$ for both tracks. The
 probability that any of these bounds fails at any block start is
-$O(N^{-8})$. Indeed each $J_v(x_i)$ has the fair binomial law.
-Deviations from $v/2$ of more than $N^{0.54}$ cost
-$O(\exp(-c' N^{0.08}))$ per count by \cref{lem_binomial_estimates}.
-Otherwise $|D_v|\le5N^{0.54}$ while $v\ge N^{0.7}$. The offset
-recurrence in \cref{def_state_offset_correction} gives conditional
-mean increment $1/4$ at a fair step. Thus $\E U_v(x_i)=v/4$ and
-Markov's inequality costs $O(N^{-9})$ per offset at each of
-$O(N)$ dates.
+$O(N^{-8})$. Each $J_v(x_i)$ has the fair binomial law. The
+probability of a deviation from $v/2$ greater than $N^{0.54}$
+is $O(\exp(-c' N^{0.08}))$ per count by \cref{lem_binomial_estimates}.
+Outside these tails, $|D_v|\le5N^{0.54}$ while $v\ge N^{0.7}$, which
+gives the required slope and count bounds. The offset recurrence in
+\cref{def_state_offset_correction} gives a conditional mean increment
+of $1/4$ at a fair step. Thus $\E U_v(x_i)=v/4$, and Markov's inequality
+bounds the probability of exceeding the offset threshold by $O(N^{-9})$
+per offset at each of $O(N)$ times.
 
 In case~(1) the terms in the original input cancel exactly, leaving
 $I_*=M U_v(x_a)-L U_v(x_b)$. In case~(2) $M=1$, $L=3^{|D_v|}$
 and $|I_*|/(1+L)=\Gamma(s_v)^2$. The initial bound
 $\Gamma(s_0)\le1$ and \cref{eng_pair_chain}\textup{(v)} give
-$\sup_v\E\Gamma(s_v)=O(1)$. Excluding $\Gamma(s_v)>N^{10}$ at
-any of these dates costs $O(N^{-9})$.
+$\sup_v\E\Gamma(s_v)=O(1)$. The probability that $\Gamma(s_v)>N^{10}$
+at any block start is therefore $O(N^{-9})$.
 
 \emph{Joint masses at a block start.}
 Fix $v$, the two counts, the order and $\lfloor I_*/L\rfloor$.
 There are only polynomially many such tuples, since each count
 has at most $v+1$ values and the quotient is $O(N^{20})$.
-Let $E$ denote the event specifying this tuple and the restrictions
-just at $v$. On $E$,
+Let $E$ be the event that the tuple takes these values and the
+restrictions hold at time $v$, with no conditions at other times. On $E$,
 \[
                2^v I_*\equiv M\,2^v U_v(x_a)\pmod L .
 \]
-For case~(2) the translation on track $a$, if present, has multiplier
-$3^{J_v(x_a)}$ after clearing $2^v$, divisible by $L$. This is the
-reason for the extra lower bounds on the counts.
+In case~(2), the translation on track $a$, if present, has multiplier
+$3^{J_v(x_a)}$ after we clear the denominator $2^v$. The extra lower
+bounds on the counts ensure that this multiplier is divisible by $L$.
 
 Since $(M,L)=1$, a residue of $I_*$ modulo $L$ fixes the residue
 of the numerator $2^v U_v(x_a)$. In $[0,2^v N^{10}]$ this allows
@@ -475,28 +492,30 @@ word has unconditional probability $2^{-v}$ on that track. Thus
 \[
            \Pr(E,\ I_*\equiv z\bmod L)\le N^{10}/L+2^{-v}.
 \]
-This bound includes the mass of $E$. Dividing by $\Pr(E)$ could
-lose the estimate on a rare tuple.
+The bound includes the mass of $E$. For a rare tuple, dividing by
+$\Pr(E)$ could make the estimate too large to use.
 
 \emph{The next block.}
-Given the past, $x'_b\bmod2^k$ is uniform by its odd slope in $q$.
-The relation $M x'_a=L x'_b+I_*$ fixes the other residue since
-$M$ is odd. Thus the chance of a bad block given the past is a
-function $p(I_*)$ for the fixed tuple, where bad means that the
-stated bound on the disagreement proportion fails. With the quotient
-fixed, $I_*$ ranges over a set $\mathcal I$ of $L$ consecutive
-integers. Using $L<2^v$ and the mass bound gives
+Given the past, $x'_b\bmod2^k$ is uniform because the slope in $q$
+is odd. The relation $M x'_a=L x'_b+I_*$ fixes the other residue since
+$M$ is odd. Call a block bad if its proportion of disagreements fails
+the stated bound. For the fixed tuple, the conditional probability of
+a bad block depends on the past only through the intercept. Denote it
+by $p(I_*)$. With the quotient fixed, $I_*$ ranges over a set
+$\mathcal I$ of $L$ consecutive integers. Since $L<2^v$, the joint
+mass bound gives
 \[
  \Pr(E,\ \text{bad block})
     \le (N^{10}+1)\,\frac1L\sum_{I\in\mathcal I}p(I).
 \]
 In this average we may draw $I$ uniformly and independently of the
-fair residue of $x'_b$. The law of $I\bmod 2^k$ differs from uniform
-by $O(2^k/L)$ in total variation. Hence the two sites modulo $2^k$,
-and by \cref{lemma_parity_bijection} the two ensuing parity words,
-are within this error of the independent uniform law. Under that
-law the number of disagreements is fair binomial. By
-\cref{lem_binomial_estimates} the average is at most
+uniform residue of $x'_b$. The law of $I\bmod 2^k$ differs from uniform
+by $O(2^k/L)$ in total variation. Thus the joint law of the two sites
+modulo $2^k$ is within this error of the uniform product law. By
+\cref{lemma_parity_bijection} the same holds for the two ensuing parity
+words. Under the product law, the number of disagreements has the fair
+binomial law. By \cref{lem_binomial_estimates} the average probability
+of a bad block is at most
 \[
                    2\exp(-2kN^{-0.1})+O(2^k/L).
 \]
@@ -505,10 +524,10 @@ of $N$, even after multiplying by $N^{10}+1$ and summing over
 tuples and block starts.
 \end{proof}
 
-We now allow several input words. Each row of coefficients
-specifies one linear form in those words. For two proportional
-rows the sign convention below makes the ratio positive. The odd
-entry rules out a factor of two in the ratio in lowest terms.
+With several input words, each row of coefficients specifies a linear
+form in the words. For proportional rows the sign convention below
+makes the ratio positive. Since each row has an odd entry, both the
+numerator and denominator of the reduced ratio are odd.
 
 \begin{proposition}[Coalescing rows]\label{tracks_coalescing_rows}
 Let $a_i=(a_{ir})_{1\le r\le m}$, $1\le i\le k$, be fixed integral
@@ -525,22 +544,23 @@ At times $\gamma v/N$, $0\le v\le l$, set
         \mathcal X_i^{(N)}(\gamma v/N)
         =2\sqrt{\gamma/N}\,\bigl(j_i+J_v(y_i)-v/2\bigr).
 \]
-Interpolate linearly and rescale the time interval linearly to $[0,s]$.
-Then the paths converge jointly in law in the uniform topology to
-standard Brownian motions from $z_i$, coalescing within groups and
-independent between groups. Indices $i,j$ are in one group precisely
-when $a_i=3^h a_j$ for some $h\in\Z$. Within each group distinct
-positions move independently until contact and then follow the same
-motion, including contact at time zero.
+After linear interpolation and linear rescaling of time to $[0,s]$,
+the paths converge jointly in law in the uniform topology to standard
+Brownian motions starting at $z_i$. The motions coalesce within groups
+and are independent across groups. Indices $i,j$ belong to the same
+group precisely when $a_i=3^h a_j$ for some $h\in\Z$. Within a group,
+particles at distinct positions move independently until contact.
+Particles that meet follow the same path from then on, even if they
+meet at time zero.
 \end{proposition}
 
 \begin{proof}
-We determine the joint limit from the sums of conditional products
-of the increments. In the limit the sums for pairs in different
-groups vanish. Within a group they grow at rate one after the
-first close approach. We will identify the limiting approach time
-with first contact, even when two initial positions have the same
-limit.
+The joint limit is determined by sums of conditional expectations of
+products of scaled increments. For pairs in different groups these
+sums vanish in the limit. Within a group the limiting sums grow at
+rate one after the first close approach. We identify the limiting
+approach time with first contact, even when two starting positions
+have the same limit.
 
 \emph{One filtration for all rows.}
 Let $\mathcal F_v$ record the low $v$ bits of \emph{every} $u_r$.
@@ -555,9 +575,10 @@ bit of this column. Write
                                       \mid\mathcal F_q\bigr).
 \]
 The centered counts are martingales and $A_{ii}(v)=v/4$.
-Replacing each conditional product in $A_{ij}$ by the actual product
-makes a martingale error with bounded increments and second moment
-$O(l)$ at the end. Thus by \cref{lem_probability_stopping}
+If we replace each conditional expectation in $A_{ij}$ by the observed
+product, the difference between the two sums is a martingale with bounded
+increments and terminal second moment $O(l)$. Thus by
+\cref{lem_probability_stopping}
 \[
  \max_{v\le l}\left|A_{ij}(v)-
                \sum_{q<v}\epsilon_i(q)\epsilon_j(q)\right|=o_{\Pr}(N).
@@ -567,18 +588,17 @@ $O(l)$ at the end. Thus by \cref{lem_probability_stopping}
 Choose a two-column minor of the two rows with determinant $H\ne0$.
 Given the words in all other columns, any prescribed pair of residues
 $y_i,y_j$ has probability at most $2^{2\nu_2(H)}2^{-2l}$.
-Indeed remove the odd row multipliers and apply the adjugate to the
-difference of two solutions. Each of the two coordinates is then
-annihilated by $H$ modulo $2^l$, giving at most $2^{\nu_2(H)}$
-possibilities per coordinate for this difference.
+After removing the odd row multipliers, apply the adjugate of the minor
+to the equations for the difference of two solutions. Multiplication
+by $H$ then annihilates each coordinate of their difference modulo $2^l$,
+leaving at most $2^{\nu_2(H)}$ possibilities per coordinate.
 
 For two independent uniform words, the parity bijection makes
 the products $\epsilon_i(q)\epsilon_j(q)$ independent and centered.
-The same maximal inequality makes their largest absolute partial sum
+By the same maximal inequality, the largest absolute partial sum is
 $o_{\Pr}(N)$. The bounded density ratio transfers this estimate for
-the \emph{actual} products to the two rows. The martingale error
-just bounded then gives $\max_v|A_{ij}(v)|=o_{\Pr}(N)$ in the
-full filtration.
+the \emph{actual} products to the two rows. The martingale estimate
+then gives $\max_v|A_{ij}(v)|=o_{\Pr}(N)$ in the full filtration.
 
 \emph{A common word for proportional rows.}
 For each proportionality class choose the primitive integral row
@@ -588,12 +608,14 @@ prime to six. Here positivity follows from the sign condition, and
 the multiple is odd since $a_i$ has an odd entry. The groups in the
 statement are exactly the subclasses with a common $c_i$.
 
-Given $\mathcal F_v$, the remaining bits of
-$y=\sum_r a^*_r u_r\bmod 2^l$ are uniform. Indeed the unread part
-of any one column with odd coefficient suffices, even with the
-other columns fixed. This holds at stopping times through $l$ by
-summing over the possible times. Choose one integral representative
-of $y$ and use
+Given $\mathcal F_v$, the unread bits are uniform for the common word
+\[
+  y=\sum_r a^*_r u_r\bmod 2^l.
+\]
+Even with the other columns fixed, the unread bits of any one column
+with an odd coefficient give this uniform law. The conclusion holds
+at stopping times through $l$ by summing over their possible values.
+Choose one integral representative of $y$ and use
 \[
                     y_i=c_i3^{r_0+j_i+b_i}y
 \]
@@ -607,30 +629,30 @@ For a pair put
 \[
      D_v=j_i+b_i+J_v(y_i)-j_j-b_j-J_v(y_j).
 \]
-Both sites have odd slope in the unread quotient. Hence agreement
-or disagreement of the next parities is decided by $\mathcal F_v$,
-and $D_v$ holds on agreement and moves by a fresh fair sign on
-disagreement. The product $\epsilon_i(v)\epsilon_j(v)$ is
-$1/4$ or $-1/4$, respectively. In particular it is predictable.
+Both sites have odd slope in the unread quotient. Hence $\mathcal F_v$
+determines whether the next parities agree. The gap $D_v$ stays fixed
+on agreement and changes by a fresh fair sign on disagreement. The
+product $\epsilon_i(v)\epsilon_j(v)$ is $1/4$ or $-1/4$, respectively,
+so it is predictable.
 Use $L\ge M$ for the reduced slopes of
 \cref{tracks_large_slope_ratio}.
 
 \emph{Proportional rows in different groups.}
 Suppose $c_i\ne c_j$. Then $L>M$ at every level of $D_v$ because
-an integer power of three cannot equal $c_i/c_j$. We bound the
-time spent with small $L$ by counting entries into each level
-and the wait there. At an integer level $h$ the expected number of
-moves out through time $l$ is
+an integer power of three cannot equal $c_i/c_j$. To bound the time
+spent with small $L$, we estimate both the number of visits to each
+level and their duration. For an integer level $h$, the expected
+number of departures through time $l$ is
 \[
        \E|D_l-h|-|D_0-h|\le\E|D_l-D_0|\le\sqrt l .
 \]
 Indeed the conditional mean increment of $|D_v-h|$ is one precisely
 at a move from $h$, and zero otherwise. The last inequality follows
-by orthogonality of the martingale increments. There is at most one
-more entry into $h$ than there are moves out.
+by orthogonality of the martingale increments. The number of entries
+into $h$ is at most one plus the number of departures.
 
-Count time zero as an entry if $D_0=h$. At an entry, holding for
-the next $u$ steps requires equality of the two parity words and
+We count time zero as an entry if $D_0=h$. After an entry, remaining
+at that level for $u$ steps requires equality of the two parity words and
 hence equality of the sites modulo $2^u$. The site difference is
 affine in the unread quotient with slope an odd multiple of
 $\pm(L-M)$. Given the full history through entry, the probability
@@ -638,28 +660,31 @@ of this congruence is at most
 \[
                    \min(1,2^{\nu_2(L-M)-u}).
 \]
-Sum over $u\ge0$ up to the remaining word length. The expected
-wait through the next move, truncated at the end, is
-$O(1+\log_2 L)$. The reduced slopes depend only on $h$ and the fixed
-factors $c_i,c_j$. There are $O(N^{0.2})$ levels with
-$\log_2L\le2N^{0.2}$, since $\log_2L=\theta|D_v|+O(1)$.
-Summing the conditional wait bounds at the successive entries
-shows that the expected total time at these levels is
-$O(N^{0.2}N^{0.2}\sqrt N)=O(N^{0.9})$. By Markov's inequality
-this time is $o_{\Pr}(N)$.
+Summing over $u\ge0$ up to the remaining word length bounds the
+conditional expected wait through the next move, truncated at the
+end of the word, by $O(1+\log_2 L)$. The reduced slopes depend only
+on $h$ and the fixed factors $c_i,c_j$. There are $O(N^{0.2})$ levels
+with $\log_2L\le2N^{0.2}$, since $\log_2L=\theta|D_v|+O(1)$.
+Summing the conditional estimates over visits and then over these
+levels gives an expected total time of
+\[
+  O(N^{0.2}N^{0.2}\sqrt N)=O(N^{0.9}).
+\]
+By Markov's inequality this time is $o_{\Pr}(N)$.
 
-This covers all steps of blocks starting with $\log_2L\le N^{0.2}$
-since the gap changes by at most one per step and a block has
-$k'=\lceil N^{0.15}\rceil$ steps. On each other complete block $B$
-with $m_B$ disagreements, \cref{tracks_large_slope_ratio} gives
+The time just estimated includes every step of each block starting
+with $\log_2L\le N^{0.2}$, since the gap changes by at most one per
+step and a block has $k'=\lceil N^{0.15}\rceil$ steps. For every
+other complete block $B$ with $m_B$ disagreements,
+\cref{tracks_large_slope_ratio} gives
 \[
  \left|\sum_{v\in B}\epsilon_i(v)\epsilon_j(v)\right|
    =\tfrac14|k'-2m_B|\le\tfrac12 k'N^{-0.05}
 \]
-simultaneously except on a set of vanishing probability.
-These bounds sum to $O(N^{0.95})$. In any partial sum the initial
-segment and at most one incomplete block cost $O(N^{0.7}+k')$.
-Thus again $\max_v|A_{ij}(v)|=o_{\Pr}(N)$.
+simultaneously with probability tending to one. Summing these bounds
+gives $O(N^{0.95})$. In any partial sum the initial segment and at
+most one incomplete block contribute $O(N^{0.7}+k')$. Hence
+$\max_v|A_{ij}(v)|=o_{\Pr}(N)$.
 
 \emph{Approach within one group.}
 If $c_i=c_j$ the slopes can become equal. Set
@@ -669,10 +694,13 @@ If $c_i=c_j$ the slopes can become equal. Set
 Before this time the larger reduced slope is $3^{|D_v|}$, so
 $\log_2 L>N^{0.2}$ at every preceding block start. The block
 estimate gives $A_{ij}(v)=o_{\Pr}(N)$ uniformly through $v_{ij}$.
-At an approach before $l$ let $(a,b)$ be $(i,j)$ in order of
-decreasing adjusted count, taking $a=i$ at a tie. The intercept
-$I=T^{v_{ij}}y_a-3^d T^{v_{ij}}y_b$ is integral, and the terms
-in the original input cancel. Thus
+If the approach occurs before $l$, let $(a,b)$ be $(i,j)$ in order of
+decreasing adjusted count, taking $a=i$ at a tie. The intercept is
+the integer
+\[
+  I=T^{v_{ij}}y_a-3^d T^{v_{ij}}y_b.
+\]
+The terms in the original input cancel, so
 \[
  I=U_{v_{ij}}(y_a)-3^d U_{v_{ij}}(y_b),
        \qquad d=|D_{v_{ij}}|.
@@ -694,10 +722,13 @@ Since $d\le N^{0.3}$, \cref{eng_pair_lemma} gives
        \Pr(E\mid\mathcal F_{v_{ij}})
          \ll (1+N^{0.3}+\sqrt{\ln N})N^{-0.4}=o(1).
 \]
-After coalescence $j_i+b_i+J_v(y_i)=j_j+b_j+J_v(y_j)$ at all
-remaining dates and every parity product is $1/4$ after centering.
-The delay costs at most $O(N^{0.8})$ in the sum, also when the
-word ends during this delay. Therefore
+After coalescence we have
+\[
+  j_i+b_i+J_v(y_i)=j_j+b_j+J_v(y_j)
+\]
+at every remaining step, and each product of centered parities is $1/4$.
+The delay contributes at most $O(N^{0.8})$ to the sum even if the word
+ends during the delay. Therefore
 \begin{equation}\label{several_tracks_brackets}
     \max_{v\le l}\left|A_{ij}(v)-\tfrac14(v-v_{ij})_+\right|
                 =o_{\Pr}(N).
@@ -722,12 +753,14 @@ are adapted at the grid points. By \cref{lem_probability_compactness}
 we may pass to a joint subsequential limit of positions and times,
 denoted by $\mathcal X_i$ and $t_{ij}$.
 
-The sums of conditional products acquire the factor $4\gamma/N$.
-On the diagonal they become $\gamma v/N=sv/l+o(1)$ uniformly.
-Between groups they vanish in probability uniformly. Within a group
-\eqref{several_tracks_brackets} gives the elapsed time after
-$t_{ij}^{(N)}$ up to a uniform $o_{\Pr}(1)$ error. Thus these sums,
-linearly interpolated, converge jointly with the paths and times.
+Scaling the increments multiplies the sums of conditional products by
+$4\gamma/N$. The diagonal entries become $\gamma v/N=sv/l+o(1)$
+uniformly in time. Entries for pairs in different groups converge
+uniformly to zero in probability. Within a group,
+\eqref{several_tracks_brackets} gives the elapsed time since
+$t_{ij}^{(N)}$ up to a uniform $o_{\Pr}(1)$ error. After linear
+interpolation the sums therefore converge jointly with the paths and
+times.
 The martingale assertion of \cref{lem_probability_limits} now gives
 continuous martingales $\mathcal X_i$ and
 \[
@@ -751,26 +784,27 @@ scaled distance is at most
 \[
           2\sqrt{\gamma/N}\,(N^{0.3}+|b_i-b_j|).
 \]
-Evaluation of a continuous path at a variable time is continuous
-in the joint topology. Multiplying this distance by
-$s-t_{ij}^{(N)}$ also covers a time capped at $s$. Thus
-$(s-\tau)|R(\tau)|=0$ almost surely. Moreover $R$ and
-$R(t)^2-2(t\wedge\tau)$ are martingales by the product identities.
+Evaluation of a continuous path is jointly continuous in the path and
+the time. Multiplying the distance by $s-t_{ij}^{(N)}$ makes the
+product zero when the approach time is capped at $s$. Passing to the
+limit gives $(s-\tau)|R(\tau)|=0$ almost surely. By the product
+identities, $R$ and $R(t)^2-2(t\wedge\tau)$ are martingales.
 By optional sampling (\cref{lem_probability_stopping}),
 \[
  \E\bigl[(R(t)-R(t\wedge\tau))^2\bigr]
        =\E\bigl[R(t)^2-R(t\wedge\tau)^2\bigr]=0 .
 \]
-Continuity therefore gives equality of the paths from any internal
-approach onward.
+By continuity, if the approach occurs before the endpoint, the two
+paths agree from then on.
 
-Pass to a further subsequence with fixed initial order of the adjusted
-counts. The discrete gap cannot cross zero before approach, since it
-moves by at most one. The fixed corrections $b_i,b_j$ disappear on
-scaling, so $R$ keeps that weak order up to $\tau$. Indeed the minimum
-of the signed distance up to a variable time is continuous in the
-paths and the time. Now stop $R$ at $\tau$ and continue it there by
-independent Brownian increments of variance rate two. By
+Pass to a further subsequence on which the adjusted counts have a fixed
+initial order. The discrete gap cannot cross zero before the approach,
+since it changes by at most one. The fixed corrections $b_i,b_j$ vanish
+under scaling, so the sign of $R$ up to $\tau$ is consistent with this
+order, allowing equality. Indeed, the minimum signed distance up to a
+variable time is continuous in the paths and the time. Stop $R$ at
+$\tau$ and continue it with independent Brownian increments of variance
+rate two. By
 \cref{lem_probability_brownian} applied to the centered difference
 divided by $\sqrt2$, this continuation is Brownian from $z_i-z_j$
 with variance rate two. It takes both signs immediately after its
@@ -780,13 +814,13 @@ description capped at $s$. In particular, if $z_i=z_j$ within a
 group, $\tau=0$ even if the discrete initial gap tends to infinity.
 
 \emph{The joint law.}
-Keep one representative of each class already together within
-each group. Up to the next contact within a group the matrix
-subtracted from their products increases at identity rate.
+Within each group, choose one representative at each occupied position.
+Until the next contact within a group, the matrix subtracted from the
+representatives' products has derivative equal to the identity matrix.
 By \cref{lem_probability_brownian} the representatives move as
-independent Brownian motions up to that contact. Keep one index
-from each merged class and repeat with the increments from that
-stopping time. As in the stopping argument following
+independent Brownian motions up to that contact. Retain one index
+from each merged class and repeat the argument with the increments
+from that stopping time. As in the stopping argument following
 \cref{lem_probability_brownian}, the initial filtration at each
 restart includes the entire past, so the new Brownian increments
 are independent of it. Contacts between groups require no change.
@@ -804,28 +838,557 @@ different group.
 
 \begin{remark}[Supplements to the coalescing limit]
 \label{tracks_coalescing_rows_supplements}
-For fixed groups one can run two lists of starting positions in one
-system by adjoining all their particles. Each sublist has the
-prescribed law by the same martingale argument. Within a group the
-distance between two particles is a nonnegative martingale by
-preservation of order. From distance $\delta$ its probability of
-ever exceeding $\epsilon>0$ is at most $\delta/\epsilon$, by
-stopping. This proves continuity in the starting positions.
-The probability of failing to meet by $t>0$ is
-$O(\min(1,\delta/\sqrt t))$ by reflection at variance rate two.
+For fixed groups, we can couple two lists of starting positions by
+running all their particles in one system. Each sublist has the
+prescribed law by the same martingale argument. Within a group,
+preservation of order makes the distance between two particles a
+nonnegative martingale. If the initial distance is $\delta$, optional
+stopping bounds the probability that the distance ever exceeds
+$\epsilon>0$ by $\delta/\epsilon$. This proves continuity in the
+starting positions. By reflection at variance rate two, the probability
+of failing to meet by $t>0$ is $O(\min(1,\delta/\sqrt t))$.
 
 The convergence in \cref{tracks_coalescing_rows} holds along every
 deterministic convergent sequence of scaled starting positions.
-Thus it composes over a fixed finite number of stages if the new
-words at each stage have the indicated product law independently
-of the preceding stages. Couple the converging positions to converge
-almost surely by \cref{lem_probability_compactness}, apply the
-deterministic assertion along these inputs and use bounded
-convergence for bounded continuous tests. To compare lists using
-the same words at a stage, apply \cref{tracks_coalescing_rows} to
-their union. Marginal fairness of each word alone would not justify
-the composition.
+We can therefore iterate the limit over a fixed finite number of stages
+if the new words at each stage have the indicated product law and are
+independent of the preceding stages. By \cref{lem_probability_compactness}
+we can couple the starting positions so that they converge almost surely.
+The deterministic assertion then applies along almost every realization,
+and bounded convergence gives the result for bounded continuous tests.
+To compare lists using the same words at a stage, apply
+\cref{tracks_coalescing_rows} to their union. Marginal fairness of each
+word alone would not justify the iteration.
 \end{remark}
+
+\subsection{The first coalescence in a family}
+
+For $x,x+1,x+2$, at least two odd counts agree after one step. The
+corresponding sites are distinct. We study the time until some pair
+agrees in \emph{both} respects. For a fixed pair,
+\cref{theorem_c_pair_law} gives a tail of order $n^{-1/2}$. For the
+first coalescence among the three, we obtain a tail asymptotic of
+order $n^{-3/2}$. This holds for arbitrary fixed positive integer
+spacings. More generally, we obtain a limit law for the counts on the
+event that no pair has yet coalesced.
+
+Let $U$ have independent fair binary digits, that is, Haar law on
+$\Z_2$. Fix $k\ge3$ and integers $a_i,b_i$ for $1\le i\le k$.
+Use the sites and adjusted counts
+\[
+ x_i=3^{a_i}U+b_i,\qquad X_i(t)=T^t x_i,\qquad
+ P_i(t)=a_i+J_t(x_i),\qquad Y_i(t)=2P_i(t)-t .
+\]
+A pair \emph{coalesces} when its sites and its adjusted counts agree
+at the same time. Write $\sigma$ for the first time $t\ge0$ at which
+any pair coalesces. Both equalities then persist for that pair.
+A tie means equality of the counts, whether or not the sites agree.
+Put
+\[
+ W=\{z\in\R^k:z_1<\cdots<z_k\},\qquad
+ p=\binom{k}{2},\qquad
+ \Delta(z)=\prod_{i<j}(z_j-z_i).
+\]
+Let $z^\uparrow$ denote increasing rearrangement, allowing ties,
+and let $\varphi$ denote the standard normal density.
+
+\begin{theorem}[The first pair to coalesce]\label{tracks_first_pair}
+There is a finite limit
+\[
+  L=\lim_{t\to\infty}\E|\Delta(Y(t))|.
+\]
+For every bounded continuous $F$ on $\overline W$,
+\begin{equation}\label{tracks_survival_law}
+\begin{split}
+ &\lim_{n\to\infty} n^{p/2}
+    \E\left[\ind_{\{\sigma>n\}}F(Y(n)^\uparrow/\sqrt n)\right]\\
+ &\hspace{25mm}=
+ \frac{L}{\prod_{j=0}^{k-1}j!}\int_W
+             F(z)\Delta(z)\prod_{i=1}^k\varphi(z_i)\,dz .
+\end{split}
+\end{equation}
+If $L=0$, then $\Pr(\sigma>n)=O_A(n^{-A})$ for every fixed $A>0$.
+For each $k$ there are fixed integer translates $U+b_i$ with
+$L>0$. For \emph{every} three distinct integer translates,
+\[
+             \Pr(\sigma>n)\sim \frac{L}{4\sqrt\pi}\,n^{-3/2},
+             \qquad L>0.
+\]
+In this case $\E\sigma^s$ is finite for $0<s<3/2$ and infinite
+for $s\ge3/2$.
+\end{theorem}
+
+The preprint \cite[C1410]{leanassurancelab2026merger}
+gives the upper bound $O_\epsilon(n^{-p/2+\epsilon})$ and examples
+with tail $n^{-p/2+o(1)}$ for each $k$, including three
+consecutive starts. It leaves open whether the moment of order $3/2$
+is finite. The condition $L>0$ can fail for some families. Among
+nine consecutive starts there is always a pair $8z+4,8z+5$. Both
+reach $3z+2$ in three steps with one odd step, so $\sigma\le3$.
+
+We first show that the expected absolute value of the product of the
+count differences changes little over a late interval $[t,2t]$. When
+the counts are far apart, cancellation follows from the parity estimate
+in \cref{tracks_large_slope_ratio}. Near a tie we use the pair chain.
+We then study the part of a long path that remains after a small fixed
+fraction of its length. In the limit, Brownian motion stopped on the
+boundary of $W$ describes passage through this interval without a tie.
+Its transition density contains the same product of differences.
+
+\smallskip
+\noindent\emph{Pair estimates.}
+
+We can subtract $\min_i a_i$ from every $a_i$ by absorbing the common
+factor into $U$, since three is a unit in $\Z_2$. This shifts every
+coordinate of $Y$ by the same constant, leaving the product and the
+coalescence time $\sigma$ unchanged. We prove the law for nonnegative
+$a_i$ and then restore the shift. The two gap estimates below and the
+bounds in \cref{tracks_product_stability} hold at scale $t$ uniformly for
+\begin{equation}\label{tracks_initial_range}
+             0\le a_i\le C\sqrt t,\qquad |b_i|\le 2^{C\sqrt t}
+\end{equation}
+with $k,C$ and the auxiliary parameters fixed. Once we choose the
+family at an initial scale $t_0$, we keep it fixed as time increases.
+The limit law concerns this fixed family. Uniformity in the estimates
+lets us prove strict positivity by prescribing a long initial word.
+
+Let $\mathcal F_v$ record the low $v$ bits of $U$. Each coordinate
+$Y_i$, considered separately, has independent fair sign increments.
+Its next increment has conditional mean zero given $\mathcal F_v$,
+since all the initial slopes are odd. For a pair with $a_i\le a_j$,
+use $x_i$ as the fair input and write
+\[
+  x_j=3^d x_i+I
+\]
+with $d=a_j-a_i$, $I=b_j-3^db_i$. This change of input preserves the
+low-bit filtration, so \cref{eng_pair_chain} applies at stopping times
+of the whole family. In particular, the pair state is known at each
+time, the intercept remains integral and a restart in
+\cref{eng_pair_lemma} uses $\beta=0$. Write $\Gamma_{ij}(v)$ for
+$\Gamma$ of this state. If $M_{ij}(v)$ indicates that the two parities
+differ at time $v$, the product of the two coordinates' next increments
+is $1-2M_{ij}(v)$, already known at time $v$.
+
+\emph{Large gaps.}
+Fix $c>0$ and an exponent $P>0$. Up to time $ct$, both estimates
+hold for all pairs except on an event of probability $O_{c,P}(t^{-P})$.
+\begin{enumerate}
+\item At all times from $v_0=\lceil t^{0.7}\rceil$ on,
+      $\Gamma_{ij}\le t^{P+4}$.
+\item Take consecutive blocks of $\ell=\lceil t^{0.15}\rceil$
+      steps from $v_0$. On each full block $B$ starting with count
+      gap $g=|P_i-P_j|$ such that $g\log_2 3>t^{0.2}$,
+      \[
+            \left|\sum_{v\in B}(1-2M_{ij}(v))\right|
+                         \le 2\ell t^{-0.05}.
+      \]
+\end{enumerate}
+For the first assertion, $\Gamma_{ij}(0)\le 2^{O(\sqrt t)}$.
+By \cref{eng_pair_chain}\textup{(v)} the expected value along the chain
+is bounded from $v_0$ on, since
+$\kappa_0^{v_0}2^{O(\sqrt t)}=o(1)$. Markov's inequality and a union
+bound over times give the first estimate. For the second, we adapt the
+proof of \cref{tracks_large_slope_ratio}\textup{(2)} with $N=t$.
+We use $t^{P+4}$ in place of $N^{10}$ for both the offsets $U_v$ and
+$\Gamma$, and $3t^{2P+8}$ in place of $3N^{20}$ for the quotient bound.
+The offsets have mean $v/4$, which gives the required exceptional
+probability. The number of tuples remains polynomial. The initial
+intercept may now exceed $1+3^d$. The earlier proof used its size only
+to bound $\Gamma$, and the first estimate supplies that bound. In the
+congruence for $2^v I_*$ the translation term still vanishes modulo
+$3^g$, since the two word counts exceed $g$ outside the same binomial
+tails. Thus the unconditional joint mass estimate introduces only a
+polynomial factor multiplying
+\[
+  2\exp(-2\ell t^{-0.1})+O(2^{\ell-t^{0.2}}).
+\]
+
+\emph{Small gaps.}
+Given a prefix, sort the counts and stop at the first tie, immediately
+if two counts already agree. Consider an interval of at most $ct$ steps.
+For each pair, let $H$ count the steps in this interval that begin
+strictly before the tie with a gap of at most $2t^{0.2}$ for this pair.
+The conditional moments satisfy, uniformly over prefixes,
+\begin{equation}\label{tracks_near_wall}
+                \E H\ll_c t^{0.7},\qquad
+                \E H^2\ll_c t^{1.7}.
+\end{equation}
+Indeed the difference in count units, positive before the stop,
+has increments zero or fair signs by \cref{eng_pair_chain}\textup{(iv)}.
+For each level $j\ge1$, the expected number of moves out of $j$
+is the expected increase of the distance to $j$. Only a move from
+$j$ gives a nonzero conditional mean increase, and that increase
+is one. The expected increase is at most $\sqrt{ct}$ by the second
+moment of the displacement. If we count consecutive holds as one
+visit, the number of visits is at most one plus the number of
+departures. At each entry,
+the conditional expected duration of the visit, even with truncation,
+is at most $4+\nu_2(j)$ by \cref{eng_pair_chain}\textup{(vi)}.
+Summing over the indicated levels and using $\sum_{j\le h}\nu_2(j)\le h$
+gives the first bound. The second follows from $H^2\le ctH$.
+
+\subsection{The product of the count differences}
+
+Write $S_t=\{\sigma>t\}$, $R_t=\max_i|Y_i(t)|$ and
+\[
+ A_t=\E|\Delta(Y(t))|,\qquad
+ B_t=\E\big[\ind_{S_t}(t^{p/2}+t^{-h/2}R_t^{p+h})\big]
+ \quad(t\ge1),
+\]
+where $h$ is a fixed positive integer. The extra power of the radius
+in $B_t$ makes the contribution from large starting values shrink
+when we double the time.
+
+\begin{lemma}[Stability across scales]\label{tracks_product_stability}
+Fix $D>0$ and $2^{-h/2}<q<1$. Under \eqref{tracks_initial_range},
+for all sufficiently large $t$ and all $t\le u\le2t$,
+\begin{align}
+ |A_u-A_t|&\ll t^{-0.05}B_t+t^{-D},
+                                      \label{tracks_product_change}\\
+ B_{2t}&\le q B_t+C_1 A_t+O(t^{-D}). \label{tracks_radius_change}
+\end{align}
+For fixed initial data $A_t$ converges and $B_t$ is bounded.
+Uniformly from any sufficiently large $t_0$ satisfying
+\eqref{tracks_initial_range},
+\begin{equation}\label{tracks_product_limit}
+ |L-A_{t_0}|\ll t_0^{-0.05}(A_{t_0}+B_{t_0})+t_0^{-D}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Take $c=2$ and $P>D+2p+2h+10$ in the large-gap estimates. On the
+exceptional event we use the deterministic bound $R_v=O(t)$ for
+$v\le2t$. Before conditioning on survival, we bound the contribution
+of this event to either inequality by $O(t^{-D})$.
+
+\emph{Until the first tie.}
+Fix a prefix at time $t$ in $S_t$ with $R_t=d$. Let $b=d+\sqrt t$
+and $Z=1+\max_{t\le v\le2t}R_v$. Write $\E_t$ for conditional
+expectation given the prefix. For each fixed $j>0$, we have
+$\E_t Z^j\ll_j b^j$. Indeed, the probability that any coordinate
+moves more than $x>0$ from its value at the start of the interval is
+at most $4k\exp(-x^2/(2t))$ by reflection and
+\cref{lem_binomial_estimates}. Integrating this tail bound gives the
+moment estimate.
+
+Sort the counts at $t$ and keep the labels in that order. Stop at
+the first tie on $[t,u]$ or at $u$ if there is none. The order cannot
+reverse before a tie since count differences change by at most one.
+The signed polynomial in this order vanishes at a tie. At a step $v$
+before the stop, its conditional mean increment is
+\[
+ \sum_{i<j}
+     (\partial_i\partial_j\Delta)(Y(v))(1-2M_{ij}(v))
+               +O_k\big((1+R_v)^{p-3}\big).
+\]
+In the Taylor expansion the linear terms have mean zero. The diagonal
+second derivatives sum to zero since the Laplacian is alternating of
+degree less than $p$ and every alternating polynomial is divisible by
+$\Delta$. The remainder has the stated bound because the increments
+are bounded and $p\ge3$.
+
+Given the prefix, the expected change up to the stop equals the
+conditional expectation of the sum of these drifts. We use this identity
+before separating the typical and exceptional cases.
+Fix a pair. On each full block before the stop that begins with a
+large gap for this pair, replace the mixed derivative by its value at
+the block start. Outside the exceptional event the resulting sum for
+the pair has absolute value $O(t^{0.95}Z^{p-2})$. The variation of the
+derivative contributes an error of $O(t\ell Z^{p-3})$. Fragments at
+either end, including a block cut short by the stop, contribute
+$O(\ell Z^{p-2})$.
+On every remaining full block the gap stays below $2t^{0.2}$ for
+large $t$. By \eqref{tracks_near_wall} and Cauchy--Schwarz,
+\[
+              \E_t(H Z^{p-2})\ll t^{0.85} b^{p-2}.
+\]
+Including the Taylor remainder, the expected contribution is therefore
+$O(t^{-0.05}b^p)$ apart from the exceptional event estimated separately.
+Here we use $b\ge\sqrt t$. The same estimate holds on $[0,t]$ starting
+at $R_0=d$, with an additional contribution of $O(t^{0.7}b^{p-2})$ from
+the first $v_0$ steps.
+
+\emph{From a tie to coalescence.}
+At the first tie, choose a tied pair by index. If at least $\sqrt t$
+steps remain until $u$ and $\Gamma_{ij}\le t^{P+4}$ at the tie,
+\cref{eng_pair_lemma} gives a conditional probability of
+$O(t^{-1/4}\sqrt{\ln t})$ that the pair fails to coalesce by $u$.
+The condition on $\Gamma_{ij}$ uses only the history up to the tie.
+Coalescence forces the terminal product to vanish. Cauchy--Schwarz
+with $\E_t Z^{2p}$ bounds the remaining contribution by
+$O(b^p t^{-1/8}(\ln t)^{1/4})$. Failure of the condition is covered by
+the unconditional estimate for the exceptional event.
+
+If fewer than $\sqrt t$ steps remain, the difference of the selected
+$Y$ coordinates starts at zero at the tie. By orthogonality of its
+increments, its conditional second moment at $u$ is at most $4\sqrt t$.
+Bounding each of the other $p-1$ factors by $2Z$ and applying
+Cauchy--Schwarz again gives a contribution of $O(t^{1/4} b^{p-1})$.
+Both bounds are $O(t^{-0.05} b^p)$. Since
+$b^p\ll t^{p/2}+t^{-h/2}d^{p+h}$ and prefixes with a coalesced pair
+contribute zero, averaging over prefixes proves
+\eqref{tracks_product_change}.
+
+\emph{The radius.}
+For $d>K\sqrt t$ with $K\ge1$, omit the terminal survival test.
+The conditional contribution to $B_{2t}$ is then at most
+\[
+       \big(2^{-h/2}+O_{k,h}(1/K)\big)t^{-h/2}d^{p+h}.
+\]
+To see this, bound the terminal radius by $d$ plus the maximum absolute
+displacement and expand the power of this sum. The displacement has
+moments of order $j$ bounded by $O_j(t^{j/2})$. Fix $K$ large enough
+for the coefficient to be at most $q$. For $d\le K\sqrt t$, suppose
+some count gap is at most $\epsilon\sqrt t$. With the same condition
+on $\Gamma$ at $t$, \cref{eng_pair_lemma} bounds the probability of
+survival by $O(\epsilon+\sqrt{\ln t/t})$. By Cauchy--Schwarz, the
+conditional contribution is
+\[
+  O_K((\epsilon+\sqrt{\ln t/t})^{1/2}t^{p/2}).
+\]
+Choose $\epsilon$ small and then $t$ large to make this at most
+$q t^{p/2}$. In the remaining case $|\Delta(Y(t))|\ge(2\epsilon\sqrt t)^p$,
+so the conditional contribution, which is $O_K(t^{p/2})$, is bounded
+by a constant multiple of this absolute product. This proves
+\eqref{tracks_radius_change}.
+
+\emph{Summing the changes.}
+Take maxima over the finite list $t_0,2t_0,\ldots,2^j t_0$.
+The second recurrence and $q<1$ give
+\[
+  \max B\ll B_{t_0}+\max A+t_0^{-D}.
+\]
+Summing the first recurrence gives
+\[
+  \max A\le A_{t_0}+O(t_0^{-0.05}\max B+t_0^{-D}).
+\]
+Substituting the second bound into the first, we can take $t_0$ large
+enough to absorb the term in $\max B$. The resulting bounds are
+independent of $j$. The first recurrence now gives convergence of the
+expected absolute product along the infinite sequence of doublings and at all
+intermediate times, with \eqref{tracks_product_limit}. Also
+$B_u\ll B_t$ on $[t,2t]$ by $S_u\subseteq S_t$ and the conditional
+moment bound.
+\end{proof}
+
+\begin{proof}[Proof of \cref{tracks_first_pair}]
+Suppose first that $L=0$. Given $A>0$, choose $h>2A$, $D>A$ and
+$q<2^{-A}$ in \cref{tracks_product_stability}. By
+\eqref{tracks_product_limit} we can absorb the term in $A_t$ for
+large $t$, giving $A_t\ll t^{-0.05}B_t+t^{-D}$. Substitution in
+\eqref{tracks_radius_change} gives
+\[
+  B_{2t}\le q' B_t+O(t^{-D})
+\]
+for a fixed $q'<2^{-A}$. Iteration and the bound at intermediate times
+give $B_t=O(t^{-A})$. Since this quantity bounds the scaled survival
+probability, both the tail bound and \eqref{tracks_survival_law} follow.
+
+\emph{The last interval.}
+Use $h=1$ from now on. For $z\in\overline W$ and $0<\rho\le1$
+put
+\[
+ K_\rho(z)=\int_W F(\sqrt\rho\,w)
+                  \det[\varphi(w_j-z_i)]_{i,j=1}^k\,dw .
+\]
+This kernel gives the expectation of $F$ at the scaled endpoint of
+independent Brownian motions run from $z$ for one unit of time, with
+paths that meet contributing zero. Expanding the determinant gives a
+signed sum over final orders, with $F$ applied to the sorted endpoint.
+At first contact, choose a tied pair by index and exchange its two
+continuations. The Brownian restart property preserves the law, and
+the exchange reverses the sign. Terminal ties have probability zero.
+Only paths that preserve the initial order without contact contribute
+to the sum. An initial tie therefore makes the kernel vanish. Gaussian
+domination on bounded sets of starting points gives continuity in both
+arguments.
+
+Fix $0<\alpha<1/2$, $t=\lfloor\alpha n\rfloor$, $m=n-t$. We claim
+\begin{equation}\label{tracks_last_interval}
+\begin{split}
+ &n^{p/2}\E[\ind_{S_n} F(Y(n)^\uparrow/\sqrt n)]\\
+ &\qquad=n^{p/2}\E\big[\ind_{S_t}
+               K_{m/n}(Y(t)^\uparrow/\sqrt m)\big]+o_\alpha(1).
+\end{split}
+\end{equation}
+Consider any subsequence along which $t^{p/2}\Pr(S_t)$ converges.
+Such subsequences exist by boundedness of $B_t$. If the limit is zero,
+both sides tend to zero. Otherwise, condition on $S_t$. The starting
+vectors $Y(t)^\uparrow/\sqrt m$ are then tight, since their conditional
+moments of order $p+1$ are bounded by
+\[
+             (t/m)^{(p+1)/2}\,\frac{B_t}{t^{p/2}\Pr(S_t)}
+\]
+in the maximum norm. Pass to a further subsequence on which they
+converge in law.
+
+Follow the labels in their order at $t$. At the first tie, including
+one at $t$, replace all subsequent increments by independent fair
+signs. Divide space by $\sqrt m$ and time by $m$, interpolating
+linearly. The sums of conditional covariance matrices of the
+increments converge in probability, uniformly on $[0,1]$, to the
+identity matrix multiplied by the elapsed time. The diagonal entries
+are exact. After the first tie, the off-diagonal entries of each
+conditional covariance matrix vanish. Before the tie,
+the unscaled cross terms are $1-2M_{ij}$. Apply the large-gap estimates
+up to $ct$ with $c=2/\alpha$ and $P>p/2$. Over any initial segment the
+large-gap blocks contribute $O_\alpha(t^{0.95}+\ell)$ to the sum of
+these terms, including the end fragments. Conditioning increases the
+exceptional probability by at most a factor of $O_\alpha(t^{p/2})$,
+so it remains negligible. The number of remaining steps is
+$o_{\Pr}(t)$ by \eqref{tracks_near_wall}, which holds conditionally
+given any prefix.
+
+By \cref{lem_probability_limits,lem_probability_brownian} the rescaled
+paths converge to the limiting starting vector plus independent Brownian
+motions. To see that the Brownian increments are independent of this
+vector, include it as a constant adapted process in the joint limit
+and apply the Brownian characterization in that filtration. The event
+of no tie through time one is a continuity event. Each Brownian
+difference crosses zero immediately upon contact, even when it starts
+at zero, and almost surely there is no tie at time one. In the discrete
+experiment the first contact occurs at a grid point. The same continuity
+shows that the probability of a first tie in the last $\sqrt m$ steps
+tends to zero. For a sufficiently long interval this probability is bounded
+by the difference between the probabilities of no tie through times
+$1-\epsilon$ and $1$. After taking limits, let $\epsilon\downarrow0$.
+In the original process, the conditional probability of an earlier tie
+without coalescence by the end is $o(1)$ by the restart bound in
+\cref{eng_pair_lemma}, with the same test on $\Gamma$ at the tie.
+Thus the endpoint expectation with survival and the expectation of the
+kernel have the same conditional limit. This proves
+\eqref{tracks_last_interval} on every such subsequence.
+
+\emph{The starting product.}
+Factor the Gaussian determinant as
+\[
+       e^{-\sum_i z_i^2/2}\prod_j\varphi(w_j)\,
+                                     \det[\exp(z_iw_j)] .
+\]
+In the expansion of the last determinant in powers of $z_i$, terms
+with repeated exponents vanish. The smallest distinct exponents are
+$0,\ldots,k-1$, with sum $p$. Summing over their permutations gives
+$\Delta(z)\Delta(w)/\prod_{j=0}^{k-1}j!$. Hence
+\[
+ \begin{split}
+ K_\rho(z)&=C_\rho\Delta(z)+O_{k,F}(\|z\|^{p+1}),\\
+ C_\rho&=\frac{1}{\prod_{j=0}^{k-1}j!}
+      \int_W F(\sqrt\rho\,w)\Delta(w)\prod_i\varphi(w_i)\,dw .
+ \end{split}
+\]
+The error bound holds for all $z$. The integral of the absolute
+value of each derivative of order $p+1$ of the Gaussian determinant
+is uniformly bounded. Indeed, expansion by permutations reduces the
+estimate to integrals of products of absolute values of derivatives
+of translated one-dimensional densities. Taylor's formula with integral
+remainder then gives the bound.
+
+Since $\Delta(Y(t)^\uparrow)=|\Delta(Y(t))|$ vanishes off $S_t$,
+the main term on the right of \eqref{tracks_last_interval} is
+$(n/m)^{p/2} C_{m/n} A_t$. The Taylor remainder contributes
+\[
+                    O_{k,F}\big((n/m)^{p/2}\sqrt{t/m}\,B_t\big).
+\]
+First let $n$ tend to infinity at fixed $\alpha$, then let $\alpha$
+decrease to zero. This gives \eqref{tracks_survival_law} since $B_t$
+is bounded and $C_{1-\alpha}\to C_1$. The same moment bound gives
+tightness of the scaled finite measures in that formula. Translating
+by a fixed common shift divided by $\sqrt n$ therefore leaves the
+limit unchanged.
+
+\emph{A sufficient separation.}
+For a sufficiently large integer $r$, suppose the initial data satisfy
+\eqref{tracks_initial_range} with $t_0=r^2$ and all count gaps at least
+$r/(\ln r)^3$. On $[0,t_0]$ the stopped calculation in
+\cref{tracks_product_stability} gives
+\[
+        A_{t_0}\ge A_0-O(r^{p-0.1}),\qquad
+        A_{t_0}+B_{t_0}\ll r^p .
+\]
+The stopped polynomial vanishes at a tie, so the absolute terminal
+product dominates it. The moment bound gives the second estimate.
+Now \eqref{tracks_product_limit} gives $L>0$, since the lower bound
+$A_0\ge(2r/(\ln r)^3)^p$ dominates the error terms as the scale grows.
+
+It suffices to realize these conditions after fixing a finite prefix.
+Every such prefix has positive probability, and the absolute product
+is nonnegative. The common centering at the end of the prefix cancels
+in the differences. For general $k$, choose representatives $b_i$ in
+$[0,2^{(k-1)r})$ with $J_{(k-1)r}(b_i)=(i-1)r$. This is possible by
+\cref{lemma_parity_bijection}. Start at $U+b_i$ and set the low
+$(k-1)r$ bits of $U$ to zero. The slopes in the remaining input are
+$3^{(i-1)r}$. The intercepts are at most $2^{2(k-1)r}$ since
+$T(x)\le2x$ for $x\ge0$. The distinct counts rule out any earlier
+coalescence.
+
+\emph{Three arbitrary translates.}
+Fix $b_1<b_2<b_3$. We choose a prefix in two stages. First impose
+$U\equiv-b_2\bmod 2^r$. In terms of the fresh input $V=(U+b_2)/2^r$
+and the differences $a=b_i-b_2$, the sites at time $r$ are
+\[
+                 3^{J_r(a)}V+T^r(a).
+\]
+The three intercepts are negative, zero and positive, respectively,
+since $T$ preserves these three classes of integers. Their distinct
+values rule out coalescence up to this time. For either nonzero $a$,
+\[
+                 1\le |T^r(a)|\le |a|\,2^{2J_r(a)-r}.
+\]
+Consequently, each outer count exceeds the middle one by at least
+$r/2-O(1)$. It remains to separate the two outer counts.
+
+Run another $m=\lfloor r^2/(\ln r)^2\rfloor$ steps on fair bits.
+The maximal sign estimate shows that, except with probability
+$O(e^{-c'(\ln r)^2})$, the increase in each count since time $r$
+stays within $r/16$ of half the elapsed time. Thus the middle count
+stays at least $r/4$ from each outer count, and every
+gap stays below $2r$. In the second half of these $m$ steps all
+three pairs have $\Gamma\le m^6$ except with probability $O(m^{-5})$
+by \cref{eng_pair_chain}\textup{(v)}, since the initial intercepts
+are $2^{O(r)}$ and $m/r\to\infty$.
+
+By the lower bound in \cref{eng_pair_lemma}, the probability that the
+outer pair survives these $m$ steps without coalescing is
+$\gg m^{-1/2}$. Let $l=\lceil r/(\ln r)^3\rceil$. Divide the last
+$\lfloor m/2\rfloor$ steps into full blocks of $\lceil C_2 l^2\rceil$
+steps and a remainder. If the outer count gap is below $l$ and
+$\Gamma\le m^6$ at the start of a block, the conditional probability
+that the pair survives the block is at most $1/2$ for sufficiently
+large fixed $C_2$, by the upper bound in \cref{eng_pair_lemma}. Here
+$\sqrt{\ln m}=o(l)$. Both conditions use only the past. The probability
+that they hold at every block start and that the pair survives every
+block is therefore at most $2^{-c''(\ln r)^4}$. This bound and the two
+exceptional probabilities are $o(m^{-1/2})$.
+
+There is therefore a prefix ending at a block start with all gaps
+between $l$ and $2r$ and all three pairs satisfying $\Gamma\le m^6$.
+Fix only this prefix, leaving the subsequent bits fair. The site with
+the smallest count has odd slope in the remaining input, so it has
+Haar law and can serve as the new input. Subtract the smallest count
+from all three counts. Each other site is now $3^d$ times the new
+input plus an integer $I$ with $|I|\le(1+3^d)m^{12}$, where $d\le2r$
+is the new count, by \cref{def_pair_chain,eng_pair_chain}. These data
+satisfy the separation criterion above, so $L>0$.
+
+Finally take $k=3$ and $F=1$. Use orthonormal coordinates
+\[
+ \frac{z_2-z_1}{\sqrt2}=r\sin\theta,\qquad
+ \frac{2z_3-z_1-z_2}{\sqrt6}=r\cos\theta
+\]
+in the plane perpendicular to the common direction. Integrating out
+the common coordinate reduces the integral over $W$ to the sector
+with $0<\theta<\pi/3$
+and $\Delta=r^3\sin(3\theta)/\sqrt2$. Hence
+\[
+ \int_W\Delta(z)\prod_i\varphi(z_i)\,dz
+ =\frac{1}{2\pi\sqrt2}\int_0^\infty r^4 e^{-r^2/2}\,dr
+                      \int_0^{\pi/3}\sin(3\theta)\,d\theta
+ =\frac{1}{2\sqrt\pi}.
+\]
+Dividing by $0!1!2!$ gives the stated coefficient. The assertion
+about moments follows by summing the tail against
+$(n+1)^s-n^s$.
+\end{proof}
 
 \subsection{Two sample points of one mark}
 
@@ -838,16 +1401,16 @@ in $[0,1)$ and a second such sample $u'$ in the same $j$-cell,
    =\tfrac12\E\bigl[(F_b(u)-F_b(u'))^2\bigr].
 \]
 The last equality follows by expanding the square within each cell.
-After separate restarts the two points can be replaced by a single
-point observed at two heights. The same comparison then applies
-when the samples have a common argument from the outset. In the
-resulting formula an encounter of two independent counts removes
-their contribution to the loss.
+After separate restarts we can replace the two points by a single
+point observed at two heights. The same comparison applies when the
+samples share an argument from the outset. In the resulting formula
+a pair contributes zero to the loss if the two independent counts
+meet during the specified interval.
 
 \begin{lemma}[Late meetings of two counts]\label{tracks_short_hit}
-Let $\beta_i(v)$ count the ones in the first $v$ bits of sequence
-$i$, for two independent sequences of independent fair bits. For
-integers $m,l\ge1$ and $z\in\Z$,
+Let $\beta_i(v)$ count the ones in the first $v$ bits of sequence $i$.
+The two sequences are independent, each with independent fair bits.
+For integers $m,l\ge1$ and $z\in\Z$,
 \[
  \Pr\{\beta_1(v)-\beta_2(v)=z\text{ for some }m\le v\le m+l\}
                       \ll\sqrt{l/m}.
@@ -855,14 +1418,16 @@ integers $m,l\ge1$ and $z\in\Z$,
 \end{lemma}
 
 \begin{proof}
-The difference at $m$, plus $m$, is binomial with parameters
-$2m,1/2$, so the largest atom is $O(m^{-1/2})$ by
-\cref{lem_binomial_estimates}. The maximum absolute displacement
-in the following $l$ steps is independent of this starting value
-and has mean $O(\sqrt l)$ by the martingale maximal inequality in
-\cref{lem_probability_stopping}. If this displacement is $R$, a hit
-requires the starting value to be in $[z-R,z+R]$. The probability
-is at most $O(m^{-1/2})\,\E(2R+1)$, as claimed.
+Adding $m$ to the difference at time $m$ gives a binomial variable
+with parameters $2m,1/2$. Thus the largest atom of the difference is
+$O(m^{-1/2})$ by \cref{lem_binomial_estimates}. The maximum absolute
+displacement over the next $l$ steps is independent of the difference
+at the start of the interval. The expected maximum is $O(\sqrt l)$ by
+the martingale maximal inequality in \cref{lem_probability_stopping}.
+If this displacement is $R$, a hit requires the starting difference to
+lie in $[z-R,z+R]$.
+Averaging the atom bound over the displacement gives a probability
+of $O(m^{-1/2})\,\E(2R+1)$.
 \end{proof}
 
 \begin{lemma}[Two sample points and two independent counts]
@@ -896,11 +1461,11 @@ $c_1>0$.
 \end{lemma}
 
 \begin{proof}
-First we reduce both samples to a pair on one interval. Once their
-adjusted counts come close, the pair bound makes the contribution
-to $\Delta$ small. Until then we can use \cref{tracks_clock} to
-compare the pair with independent counts, keeping both the terminal
-values and the event of avoiding equality.
+We first reduce the two samples to a pair on one interval. Once the
+adjusted counts come close, the pair bound makes the contribution to
+$\Delta$ small. Until then, \cref{tracks_clock} lets us compare the
+pair with independent counts while controlling both the terminal
+values and the event that the counts avoid equality.
 
 \emph{The two samples before time $t$.}
 Write $h_i(v)$ for the odd counts generated by the restarts through
@@ -914,29 +1479,29 @@ In case~(1) put $L=b^{0.65}$. The choice of $t$ gives
  t\asymp_\eta b,\qquad
  n-t=(j+L-r)/\gamma+O(1)\asymp j ,
 \]
-since $r/j=O_K(b^{-0.01})$. Fix the chosen $j$-cell and start
-with two independent uniform points in it. Through time $t$ apply
-the single-track estimate of \cref{tracks_restart_labels} to
-each sample separately. In the expansion of the square this
-requires the marks $f,f^2$ and a product of two marks. For the
-product replace one mean at a time, using independence given the
-cell. In the resulting averages, given the cell and the generated
-history, the two arguments at time $v$ are floors of $2^{w_i(v)}$
-times independent uniform points in this cell. The two generated
-counts through $t$ are independent fair counts, independent also
-of the choice of cell.
+since $r/j=O_K(b^{-0.01})$. Given the chosen $j$-cell, start with two
+independent uniform points in it. Through time $t$ we apply the
+single-track estimate of \cref{tracks_restart_labels} to each sample
+separately. Expanding the square requires the marks $f,f^2$ and a
+product of two marks. For the product, independence given the cell
+lets us replace one mean at a time. In the resulting averages, given
+the cell and the generated history, we obtain the two arguments at
+time $v$ by multiplying independent uniform points in the cell by the
+respective factors $2^{w_i(v)}$ and taking floors. The two generated
+counts through $t$ are independent fair counts, and their joint law
+is independent of the cell.
 
-In either case, even after the paired steps below begin, each
-marginal count has fair increments given the generated past.
-We can therefore stop a comparison at the first failure of
+In both cases each marginal count has fair increments given the
+generated past, even after we begin to advance the tracks together.
+We can therefore stop the comparison at the first failure of
 \begin{equation}\label{several_tracks_count_range}
              |h_i(v)-v/2|\le b^{0.54}
                 \qquad(0\le v\le n,\ i=1,2)
 \end{equation}
-at cost $O_P(b^{-P})$ for every $P>0$. Indeed we can continue
-the fair experiment freely to estimate this cost, using
-\cref{lem_binomial_estimates} and a union bound. In case~(1)
-through time $t$ the scaled cells have log lengths
+with an error of $O_P(b^{-P})$ for every $P>0$. To bound the
+probability of failure we can continue the fair experiment without
+stopping and apply \cref{lem_binomial_estimates} and a union bound.
+In case~(1), through time $t$ the scaled cells have log lengths
 \[
              w_i(v)-j=b-j-\gamma v+O(b^{0.54})\ge L/2
 \]
@@ -947,14 +1512,13 @@ for every $P$.
 
 \emph{One real argument.}
 At time $t$ in case~(1), replace the second point by the first.
-Fix the counts through $t$ satisfying the preceding bounds.
-The cell is still uniform. Averaging over it, the two points
-give a mean absolute change in the second mark of
-$O_f(\sqrt{L/j})$ by \cref{tracks_row_shifts}\textup{(2)}
-with $l=w_2(t)-j$. The cost in $\Delta$ has the same order by
-boundedness. Here the averaging over the cell is essential.
-We are left with one uniform point of $[0,1)$, which is also
-what we have at $t=0$ in case~(2).
+Conditional on counts through $t$ satisfying the preceding bounds,
+the choice of cell remains uniform. Averaging over this choice,
+we obtain a mean absolute change in the second mark of
+$O_f(\sqrt{L/j})$ by \cref{tracks_row_shifts}\textup{(2)} with
+$l=w_2(t)-j$. Boundedness of the mark gives the same order of error
+in $\Delta$. The estimate requires averaging over the choice of cell.
+We now have one uniform point in $[0,1)$, just as at $t=0$ in case~(2).
 
 Order the two tracks by $q_i(t)$, using $A=1$ at a tie, and put
 $d=|q_1(t)-q_2(t)|$. Conditional on the counts, the arguments in
@@ -962,31 +1526,32 @@ order $\bar A,A$ have the form
 \[
                   y,\quad 3^d y+I,\qquad 0\le I<3^d .
 \]
-Up to total variation error $O(2^{-w_{\bar A}(t)})$, $y$ is a
-uniform integer in $[0,2^{w_{\bar A}(t)})$ and $I$ is independently
-uniform in its range. Indeed multiplying the fractional part at
-the smaller height by $3^d$ and rounding down gives $I$. As in
-\cref{tracks_row_shifts}, only the last incomplete unit interval
-can change the product law.
+Up to an error of $O(2^{-w_{\bar A}(t)})$ in total variation, $y$ is
+uniform on the integers in $[0,2^{w_{\bar A}(t)})$ and $I$ is uniform
+on the integers in its range, independently of the first draw.
+Indeed, multiplying the fractional part at the smaller height by
+$3^d$ and rounding down gives $I$. As in \cref{tracks_row_shifts},
+only the last incomplete unit interval can affect the product law.
 
 \emph{Paired steps.}
-Draw $I$ at the join according to this product law. Thereafter
-generate the fair pair with $D_v=q_1(v)-q_2(v)$ and state
-$s_v=(A,|D_v|,I)$, updating the order and intercept at every step.
+When the paired steps begin, draw $I$ according to this product law.
+Generate the fair pair with $D_v=q_1(v)-q_2(v)$ and state
+$s_v=(A,|D_v|,I)$, updating the order and intercept at each step.
 Let $\tau_*$ be the first $v\in[t,n]$ with $|D_v|\le b^{0.3}$,
 taking $\tau_*=\infty$ if there is none. Iterate
-\cref{tracks_restart_labels} up to $\min(\tau_*,n)$. The test is
-half the squared difference of the marks, divided by a fixed
+\cref{tracks_restart_labels} up to $\min(\tau_*,n)$. As the test we
+use half the squared difference of the marks, divided by a fixed
 bound if needed. At each step the smaller adjusted count increases
-by $h(e)$ of \eqref{several_tracks_step}. Thus at every generated
-history the mean uses a fresh uniform lower integer on
-$[0,2^{w_{\bar A}(v)})$ in the current order.
+by $h(e)$ as in \eqref{several_tracks_step}. Thus, given the generated
+history, we compute the mean by drawing a fresh integer uniformly from
+$[0,2^{w_{\bar A}(v)})$ for the lower track in the current order.
 
-On \eqref{several_tracks_count_range} the lower height is at least
-$r/2$ and $|D_v|\le3b^{0.54}$ for large $b$. At the join
-$\Gamma(s_t)\le1$. By \cref{eng_pair_chain}\textup{(v)}, Markov's
-inequality and a union bound, $\Gamma(s_v)\le b^{10}$ throughout
-except with probability $O(b^{-9})$. These bounds give
+Under \eqref{several_tracks_count_range}, the lower height is at least
+$r/2$ and $|D_v|\le3b^{0.54}$ for large $b$. The initial paired state
+satisfies $\Gamma(s_t)\le1$. By \cref{eng_pair_chain}\textup{(v)},
+Markov's inequality and a union bound, $\Gamma(s_v)\le b^{10}$
+throughout the paired steps except with probability $O(b^{-9})$.
+These bounds give
 \[
   |D_v|+\log_2(2+|I|)=O(b^{0.54})\le (r/2)^{0.65}
 \]
@@ -994,19 +1559,23 @@ for large $b$, since $0.98\cdot0.65>0.54$. On the retained steps
 the restart errors again sum to $O_P(b^{-P})$ for every $P$.
 
 \emph{The observation at the stop.}
-If $\tau_*\le n$, use \cref{tracks_interval_absorption} on the
-current interval with $\lfloor r/4\rfloor$ bits. At this history
-the normalized intercept is at most $b^{20}$ and the gap is at
-most $b^{0.3}$. The conditional mean of the half squared difference
-is therefore $O_f(b^{0.3}/\sqrt r)$ by boundedness.
+If $\tau_*\le n$, apply \cref{tracks_interval_absorption} on the
+current interval with $\lfloor r/4\rfloor$ bits. At the stopping time
+the normalized intercept is at most $b^{20}$ and the gap is at most
+$b^{0.3}$. By boundedness of the mark, the conditional expectation of
+half the squared difference is therefore $O_f(b^{0.3}/\sqrt r)$.
 
 On $\{\tau_*>n\}$ put $d=|D_n|$ and draw a fresh uniform integer
 $I'$ in $[0,3^d)$. For fixed $I,I'$ the two upper sites
 $3^dy+I$ and $3^dy+I'$ have equal slopes, and
-$\log_2(2+|I-I'|)=O(b^{0.54})$. By the same lemma replacing $I$
-by $I'$ costs $O_f(b^{0.27}/\sqrt r)$. The fractional part
-construction now works in reverse. Since
-$w_i(n)=r+\theta(q_i(n)-n/2)$, we have reduced $\Delta$ to
+$\log_2(2+|I-I'|)=O(b^{0.54})$. By the same lemma, replacing $I$ by
+$I'$ introduces an error of $O_f(b^{0.27}/\sqrt r)$. Reversing the
+fractional part construction now recovers the two marks at a common
+real argument. Since
+\[
+  w_i(n)=r+\theta(q_i(n)-n/2),
+\]
+we have reduced $\Delta$ to
 \begin{equation}\label{several_tracks_survival}
        \E\bigl[g_b(q_1(n)-n/2,q_2(n)-n/2)
                                \ind_{\{\tau_*>n\}}\bigr]
@@ -1016,13 +1585,13 @@ The expectation uses the generated pair law, without conditioning
 on survival.
 
 \emph{Deterministic walk times.}
-Use the two walks $\zeta,\varsigma$ of \cref{tracks_clock} from
-the beginning. Up to $t$ choose which walk to advance at each
-step by independent fair coins, independently of the walks. This
-makes the four parity pairs equally likely. At the join use fresh
-randomness for the intercept. Thereafter let the current intercept
-choose the walk. If $N_v$ counts all uses of $\varsigma$ through
-$v$, then
+Use the walks $\zeta,\varsigma$ of \cref{tracks_clock} from the start.
+Up to time $t$, toss a fair coin at each step to choose which walk to
+advance. The tosses are independent of one another and of the walks,
+so the four parity pairs are equally likely. When the paired steps
+begin, use fresh randomness for the intercept. Thereafter the current
+intercept determines which walk advances. If $N_v$ counts all uses
+of $\varsigma$ through time $v$, then
 \[
       h_1(v)+h_2(v)-v=\zeta_{v-N_v},\qquad
       D_v=m+\varsigma_{N_v}.
@@ -1030,35 +1599,35 @@ $v$, then
 Through $t$ we have $N_v=v/2+O(b^{0.95})$ by binomial tails,
 except with probability smaller than every inverse power of $b$.
 Given the history at $t$, the unused signs are fresh. Apply
-\cref{tracks_clock} from the join on histories satisfying
-\eqref{several_tracks_count_range} through $t$. This gives the
-same bound on $N_v-v/2$ through $\min(\tau_*,n)$ with additional
-failure probability $O(b^{-8})$. The oscillation bound there holds
-for all short intervals of indices at once, so we may replace both
-walk indices by $\lfloor v/2\rfloor$ with position errors
-$O(b^{0.48})$. This use of the bound allows dependence between the
-indices and the signs.
+\cref{tracks_clock} from the start of the paired steps on histories
+satisfying \eqref{several_tracks_count_range} through $t$. This gives
+the same bound on $N_v-v/2$ through $\min(\tau_*,n)$ with additional
+failure probability $O(b^{-8})$. The oscillation bound holds
+simultaneously for all short intervals of indices. We can therefore
+replace both walk indices by $\lfloor v/2\rfloor$ with position
+errors of $O(b^{0.48})$, even though the indices may depend on the
+signs.
 
 To compare the stopping events, put
 \[
                M_\pm=\min_{t/2\le i\le n/2}
                           \bigl(\pm(m+\varsigma_i)\bigr).
 \]
-Each minimum has largest atom $O_\eta(b^{-1/2})$. In case~(1)
-it is a position at $t/2\asymp_\eta b$ plus an independent minimum
-of later increments, so use the atom bound in
-\cref{lem_binomial_estimates}. In case~(2) $t=0$, and reflection
-gives the bound by \cref{lem_reflection_zeros}\textup{(i)}.
-For a sufficiently large fixed $C$ exclude
-$|M_+|\le Cb^{0.48}$ or $|M_-|\le Cb^{0.48}$. The cost is
-$O_\eta(b^{-0.02})$.
+The largest atom of each minimum is $O_\eta(b^{-1/2})$. In case~(1)
+the minimum is the sum of the position at $t/2\asymp_\eta b$ and an
+independent minimum of later increments. The atom bound in
+\cref{lem_binomial_estimates} therefore applies. In case~(2) we have
+$t=0$, and reflection gives the bound by
+\cref{lem_reflection_zeros}\textup{(i)}. For a sufficiently large
+fixed $C$, exclude the event that $|M_+|\le Cb^{0.48}$ or
+$|M_-|\le Cb^{0.48}$. Its probability is $O_\eta(b^{-0.02})$.
 
 If one minimum exceeds $Cb^{0.48}$, a stop would contradict the
-position comparison at that stop since $b^{0.3}=o(b^{0.48})$.
-If both are below $-Cb^{0.48}$, survival would give both signs
-of $D_v$ on $[t,n]$, by the comparison at the even times $v=2i$.
-This is impossible since the gap changes by at most one. Thus
-survival agrees, outside the stated exceptions, with avoidance
+position comparison at the stopping time since $b^{0.3}=o(b^{0.48})$.
+If both minima are below $-Cb^{0.48}$, survival would force $D_v$ to
+take both signs on $[t,n]$ by the comparison at even times $v=2i$.
+The gap changes by at most one, so it would have to pass through zero.
+Thus, outside the stated exceptions, survival is equivalent to avoidance
 of zero by $m+\varsigma_i$ throughout $[t/2,n/2]$.
 
 On survival replace $h_i(n)-n/2$ by the two values
@@ -1078,27 +1647,26 @@ Thus \cref{tracks_row_shifts}\textup{(1)} bounds the cost in
 \eqref{several_tracks_survival} by $O_f(b^{0.48}/\sqrt r)$.
 
 \emph{Independent counts.}
-Use the same two walks with independent fair choices of walk
-at \emph{every} step. This gives the independent counts $\beta_i$
-in the statement. Their clock satisfies the same bound through
-$n$ by binomial tails alone. Their adjusted difference also cannot
-skip zero. Thus the same comparison of minima, now with stopping
-threshold zero, identifies $E_{t,n}$ with the same avoidance event
-outside the stated errors. The terminal comparison gives the same
-two walk values at $n/2$. This compares the two expectations with
-their indicators included. Since $\sqrt{L/j}\le b^{-0.17}$ in
-case~(1) and $b^{0.48}/\sqrt r=O_K(b^{-0.01})$ in both cases, all
-errors fit \eqref{several_tracks_coupling}.
+Use the same two walks, now choosing the walk by an independent fair
+coin at \emph{every} step. This gives the independent counts $\beta_i$
+in the statement. Binomial tails alone give the clock bound through
+$n$. The adjusted difference again cannot skip zero. The comparison
+of minima with stopping threshold zero therefore identifies $E_{t,n}$
+with the same avoidance event outside the stated exceptions. The
+terminal comparison gives the same two walk values at $n/2$. Thus
+the comparison of expectations accounts for the indicators as well
+as the terminal values. Since $\sqrt{L/j}\le b^{-0.17}$ in case~(1)
+and $b^{0.48}/\sqrt r=O_K(b^{-0.01})$ in both cases, the total error
+satisfies \eqref{several_tracks_coupling}.
 \end{proof}
 
 \subsection{Short prefixes and normal averages}
 
-The coupling compares different amounts of information about the
-leading digits. If we double the number of known digits while it
-is still small relative to the height, only a short interval of
-possible meeting times matters. To use this observation even below
-the range $j\ge b^{0.99}$ we first lower the height by single-track
-restarts.
+The coupling lets us compare the variance retained by two prefixes
+of different lengths. When the number of known digits is small compared
+with the height, doubling that number changes the meeting test over
+only a short interval. To extend the argument below the range
+$j\ge b^{0.99}$, we first lower the height by single-track restarts.
 
 \begin{lemma}[Short prefixes carry no variance]\label{tracks_short_prefixes}
 For a mark $f$, real $b$ and integral $1\le j\le b/4$,
@@ -1115,26 +1683,27 @@ and $\mathcal V_b(j)\to0$ whenever $b\to\infty$ and $j=o(b)$.
 \end{lemma}
 
 \begin{proof}
-First take $j\ge b^{0.99}$. Apply
+Suppose first that $j\ge b^{0.99}$. Apply
 \cref{tracks_two_sample_coupling}\textup{(1)} at $j$ and $2j$ with
 $\eta=1/2$ and the same even $n$ chosen so that $r\sim b^{0.98}$.
-At both ranks $t\asymp b$ and $n-t=O(j)$. By \cref{tracks_short_hit}
-the cost of removing the avoidance indicator in each expectation
-is $O_f(\sqrt{j/b})$. The remaining expectations agree. Subtract
-the two formulas and use $b^{-0.005}\le j^{-0.005}$ to get
+At both ranks, $t\asymp b$ and $n-t=O(j)$. By \cref{tracks_short_hit},
+removing the avoidance indicator from each expectation introduces an
+error of $O_f(\sqrt{j/b})$. The remaining expectations agree because
+they use the same terminal counts and heights. Subtracting the two
+formulas and using $b^{-0.005}\le j^{-0.005}$ gives
 \eqref{several_tracks_doubling}.
 
-Otherwise $b>q=j^{1/0.99}$. We can take $j$ sufficiently large,
-since bounded $j$ is covered by boundedness of $f$. On each
-$2j$-cell use the single-track formula in
+Otherwise $b>q=j^{1/0.99}$. We may assume that $j$ is sufficiently
+large, since the estimate for bounded $j$ follows from boundedness of
+$f$. On each $2j$-cell, iterate the single-track formula in
 \eqref{several_tracks_label_step} until the height first falls to
-$w\le q$. The height starts at $b$ and takes independent fair
-steps $-1,\theta-1$ of mean $-\gamma$.
-The stop is almost surely finite, $q-1<w\le q$, and its law is
-the same for every cell. At a height $a>q$ the log length of the
-scaled cell is $a-2j$. By \cref{walk_averaging}\textup{(a)} the
-expected number of visits to each unit interval is bounded
-absolutely. With error exponent three the total expected error is
+$w\le q$. The height starts at $b$ and takes independent fair steps
+$-1,\theta-1$ of mean $-\gamma$. The stopping time is almost surely
+finite. The terminal height satisfies $q-1<w\le q$ and has the same
+law for every cell. At height $a>q$ the scaled cell has log length
+$a-2j$. By \cref{walk_averaging}\textup{(a)}, the expected number of
+visits to each unit interval is bounded by an absolute constant.
+With error exponent three, the total expected error is
 \[
      O_f\biggl(\sum_{k\ge0}(q-2j+k)^{-3}\biggr)=O_f(j^{-2}),
 \]
@@ -1144,10 +1713,10 @@ on all cells,
 \[
              \mathcal P_{2j}F_b=\E\mathcal P_{2j}F_w+O_f(j^{-2}).
 \]
-Since the law of $w$ is common to the cells, we can apply
-$\mathrm{id}-\mathcal P_j$ to both sides and pass it through the
-expectation. Orthogonality of the nested projections and Jensen's
-inequality give
+Since the law of $w$ is the same for all cells, we can apply
+$\mathrm{id}-\mathcal P_j$ to both sides and pass the operator through
+the expectation. The Pythagorean identity for nested orthogonal
+projections and Jensen's inequality give
 \[
   \mathcal V_b(2j)-\mathcal V_b(j)
     \le \E\bigl[\mathcal V_w(2j)-\mathcal V_w(j)\bigr]+O_f(j^{-2}).
@@ -1155,22 +1724,25 @@ inequality give
 Now $w^{0.99}\le j\le w/4$ for large $j$. The first case and
 $\sqrt{j/w}\ll j^{-1/198}$ prove \eqref{several_tracks_doubling}.
 
-Sum \eqref{several_tracks_doubling} over doublings from a fixed
-large $j_0$ up to the first rank at least $\lfloor ub\rfloor$.
-By monotonicity the increase is $O_f(\sqrt u+j_0^{-0.005})$.
-For fixed $j_0$ the finitely many cell means tend to $d(f)$ by
-subtracting partial sums in \cref{landing_law}\textup{(d)}.
-Let $b\to\infty$ and then $j_0\to\infty$. Another application of
+Sum \eqref{several_tracks_doubling} over successive doublings from a
+fixed large $j_0$ up to the first rank at least $\lfloor ub\rfloor$.
+By monotonicity, the increase in variance up to the target rank is
+$O_f(\sqrt u+j_0^{-0.005})$. For fixed $j_0$, the finitely many cell
+means tend to $d(f)$ by subtraction of partial sums in
+\cref{landing_law}\textup{(d)}. Letting $b\to\infty$ and then
+$j_0\to\infty$ gives the stated upper limit. A second application of
 monotonicity, followed by $u\downarrow0$, gives the last claim.
 \end{proof}
 
-We can approximate a rounded normal displacement by an integer
-shift plus a centered binomial count. Generating the count by
-restarts identifies the resulting average with a row of cell
-means. For residual height $\delta N$ and displacement variance
-$v_0N$, the fraction of digits retained tends to
-$\delta/(\delta+4\gamma v_0)$. Thus the short-prefix bound suffices
-when $\delta$ tends to zero.
+We approximate a rounded normal displacement by an integer shift plus
+a centered binomial count. Generating the count by restarts identifies
+the resulting average with a row of cell means up to a vanishing error.
+For residual height $\delta N$ and displacement variance $v_0N$, the
+fraction of digits retained tends to
+\[
+  \delta/(\delta+4\gamma v_0).
+\]
+The short-prefix bound therefore applies as $\delta$ tends to zero.
 
 \begin{proposition}[Normal averages of rows]\label{tracks_normal_averages}
 Let $f$ be a mark and let $\psi$ be a normal density of fixed
@@ -1187,43 +1759,43 @@ arguments and uniformly for means in a fixed compact set.
 \end{proposition}
 
 \begin{proof}
-Fix $\delta>0$ and first fix the mean $\mu_0$. Take an even
-integer $l=4v_0N+O(1)$ and put
+First fix $\delta>0$ and the mean $\mu_0$. Choose an even integer
+$l=4v_0N+O(1)$ and set
 \begin{align*}
   h&=\lfloor\mu_0\sqrt N\rfloor,\qquad
   w'=w+\theta h+\gamma l,\\
   j&=\lfloor w+\theta h-N^{0.65}\rfloor .
 \end{align*}
-On every $j$-cell of $F_{w'}$ restart a single
-track for $l$ steps by \cref{tracks_restart_labels}. In terms of
-a fair count $\beta_1$, at step $i$ the log length is
+On each $j$-cell of $F_{w'}$, restart a single track for $l$ steps
+using \cref{tracks_restart_labels}. In terms of a fair count $\beta_1$,
+the log length of the scaled cell at step $i$ is
 \[
        w'-j-\gamma i+\theta(\beta_1(i)-i/2).
 \]
-Outside a set of probability smaller than every inverse power of
-$N$ this stays above $N^{0.65}/2$ and ends below $2N^{0.65}$, by
-\cref{lem_binomial_estimates}. Summing the restart costs yields
+Except on an event of probability smaller than every inverse power of
+$N$, the log length stays above $N^{0.65}/2$ and ends below $2N^{0.65}$
+by \cref{lem_binomial_estimates}. Summing the restart errors yields
 \[
  \mathcal P_j F_{w'}
       =\E\mathcal P_j F_{w+\theta(h+\beta_1(l)-l/2)}+o(1)
 \]
-uniformly on the cells. For the terminal height the excess above
-$j$ lies between $N^{0.65}/2$ and $2N^{0.65}$ on the retained
-histories. Since $j\sim\delta N$, \cref{tracks_row_shifts}\textup{(2)}
-bounds the squared $L^2$ error of removing $\mathcal P_j$ on
-each such history by $O_f(\sqrt{N^{0.65}/j})$. Boundedness on the
-excluded histories and Jensen's inequality give $o(1)$ error in
-$L^2$ after averaging.
+uniformly over the cells. On the retained histories, the terminal
+height exceeds $j$ by an amount between $N^{0.65}/2$ and $2N^{0.65}$.
+Since $j\sim\delta N$, \cref{tracks_row_shifts}\textup{(2)} bounds
+the squared $L^2$ error of removing $\mathcal P_j$ on each such
+history by $O_f(\sqrt{N^{0.65}/j})$. Using boundedness of the mark on
+the excluded histories and Jensen's inequality, we obtain an error
+of $o(1)$ in $L^2$ after averaging.
 
 The law of $h+\beta_1(l)-l/2$ differs in total variation by $o(1)$
-from that of $\lfloor z\sqrt N\rfloor$ under $\psi(z)\,dz$. Indeed
-the binomial variance is $l/4=v_0N+O(1)$ and the center differs
-from $\mu_0\sqrt N$ by at most one. By \cref{lem_binomial_estimates}
-on every fixed bounded standardized range each mass differs from
-the corresponding integral of the normal density by $o(N^{-1/2})$,
-and the two tails can be made arbitrarily small. Thus the integral
-in the assertion differs from $\mathcal P_j F_{w'}$ by $o(1)$ in
-$L^2$ at fixed $\delta$.
+from that of $\lfloor z\sqrt N\rfloor$ under $\psi(z)\,dz$. Indeed,
+the binomial variance is $l/4=v_0N+O(1)$ and the shifted mean differs
+from $\mu_0\sqrt N$ by at most one. By \cref{lem_binomial_estimates},
+on any fixed bounded interval of standardized values each mass differs
+from the corresponding integral of the normal density by $o(N^{-1/2})$.
+Taking the interval sufficiently large makes both tails arbitrarily
+small. Thus the integral in the proposition differs from
+$\mathcal P_j F_{w'}$ by $o(1)$ in $L^2$ at fixed $\delta$.
 
 The mean of $F_{w'}$ tends to $d(f)$ by
 \cref{landing_law}\textup{(d)}, with a possible endpoint error
@@ -1233,19 +1805,20 @@ $O_f(2^{-w'})$. We have
   \qquad \frac{j}{w'}\longrightarrow
                 u_\delta=\frac{\delta}{\delta+4\gamma v_0}.
 \]
-For $2u_\delta<1/4$ the rank is at most $\lfloor 2u_\delta w'\rfloor$
-eventually. Monotonicity and \cref{tracks_short_prefixes} bound the
-upper limit of the squared norm by $O_f(\sqrt{u_\delta})$. Now let
-$\delta\downarrow0$. Rescaling the argument by a fixed positive
-factor adds only a constant to $w$, giving the result on any
-bounded interval of positive arguments. Translation of a normal
-density is continuous in $L^1$, so a finite mesh of means and
-boundedness of $f$ give the stated uniformity.
+If $2u_\delta<1/4$, the rank is eventually at most
+$\lfloor 2u_\delta w'\rfloor$. Monotonicity and
+\cref{tracks_short_prefixes} bound the upper limit of the squared norm
+by $O_f(\sqrt{u_\delta})$. This tends to zero as $\delta\downarrow0$.
+Rescaling the argument by a fixed positive factor adds only a constant
+to $w$, which gives the result on every bounded interval of positive
+arguments. Translation of a normal density is continuous in $L^1$,
+so a finite mesh of means and boundedness of $f$ give uniformity on
+compact sets of means.
 \end{proof}
 
 For example, let $f$ again indicate a visit to $5$ and put $p=d(f)$.
-Take a uniform $U$ in $[0,1)$ and two independent normal variables
-$Z_1,Z_2$ of density $\psi$, independent of $U$. Put
+Let $U$ be uniform on $[0,1)$ and let $Z_1,Z_2$ be independent normal
+variables with density $\psi$, independent of $U$. Set
 \[
                  Y_i=F_{w+\theta\lfloor Z_i\sqrt N\rfloor}(U).
 \]
@@ -1256,9 +1829,9 @@ Integrating this square and using the $L^2$ estimate gives
        \lim_{\delta\downarrow0}\limsup_{N\to\infty}
             \bigl|\Pr(Y_1=Y_2=1)-p^2\bigr|=0 .
 \]
-If we use one displacement twice, the conditional probability is
-the integral itself, since $f^2=f$. The same estimate then gives
+If both tracks use the same displacement, the conditional probability
+is the integral itself, since $f^2=f$. The same estimate then gives
 $p$ in place of $p^2$, and $0<p<1$ by \cref{mark_five_mean}.
-Both experiments use the same real argument on the two tracks.
-Independence of the displacements in the first experiment allows
-us to multiply the conditional means.
+The two tracks share a real argument in both experiments. In the first
+experiment, independence of the displacements allows us to multiply
+the conditional means.

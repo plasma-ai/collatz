@@ -1,25 +1,88 @@
 \section{Relative counts before the first descent}
 \label{sec:stopping_times_sharp}
 
-The first descent below $x$ occurs at
-$\tdown(x)=\inf\{j\ge1:T^jx<x\}$, with $\inf\varnothing=\infty$.
-Compare two paths of three shortcut steps,
+The first time the orbit falls below its starting value $x$ is
+\[
+ \tdown(x)=\inf\{j\ge1:T^jx<x\},
+\]
+where $\inf\varnothing=\infty$. Two examples with three shortcut
+steps are
 \[
  3\longmapsto5\longmapsto8\longmapsto4,\qquad
  6\longmapsto3\longmapsto5\longmapsto8.
 \]
-The words $110$ and $011$ both have two ones, and both endpoints
-exceed the start. Only the first path stays above its start
-throughout. One more halving gives $\tdown(3)=4$, whereas
-$\tdown(6)=1$. Both paths reach $1$ by further halvings.
+The words $110$ and $011$ each have two ones, and each path ends
+above its starting value. Only the first path stays above its start
+throughout. It first descends after one more halving, so $\tdown(3)=4$,
+whereas the second path descends at once, with $\tdown(6)=1$. Both
+paths reach $1$ by further halvings.
 
 \Cref{theorem_e_long_parity_words}\textup{(1)} counts starts whose
 initial excursion lasts beyond step $n$. The condition $\tdown(x)>n$
-allows returns to $x$. For instance, $1\mapsto2\mapsto1$ has
+allows returns to $x$. For instance, the orbit $1\mapsto2\mapsto1$ has
 $\tdown(1)=\infty$ but fails the strict test $T^jx>x$ at $j=2$.
-Both counts will have the same relative estimate. A bound on starts
-that never descend gives no such bound on all starts that miss $1$.
-If $x$ misses $1$, so does $2x$, although $2x$ descends at once.
+The two tests give the same relative estimate. A bound on the number
+of starts that never descend gives no such bound on the number that
+never reach $1$. If $x$ misses $1$, so does $2x$, although $2x$ descends
+at once.
+
+\subsection{The two clocks at a first descent}
+
+The time of the first descent under $T$ determines how many steps
+to add to obtain the corresponding time under $\Col$. The same
+calculation applies to a threshold given by a fraction of the
+starting value.
+
+\begin{proposition}[First crossing on the ordinary clock]
+\label{stop_ordinary_clock}
+Let $x\ge1$ be an integer and let $0<c\le1$. Let $L$ be the first
+positive time with $T^Lx<cx$ and $G$ the corresponding time for
+$\Col$. Both definitions may use $\le$ instead. The two times are
+either both infinite or both finite. In the finite case,
+\[
+ J_L(x)=\lfloor\lambda L+\log_3 c\rfloor,\qquad
+ G=\lfloor(1+\lambda)L+\log_3 c\rfloor.
+\]
+\end{proposition}
+
+\begin{proof}
+The ordinary clock inserts the value $3u+1$ at each odd departure
+$u$. Since this value exceeds $u$, it cannot be the first to cross
+the threshold. Thus the two crossing times are infinite together,
+and in the finite case $G=L+J_L(x)$.
+
+A finite first crossing ends with a halving, so
+$cx/2\le T^Lx\le cx$. The departure sites are distinct, since a
+repetition would give an earlier crossing. If a departure site is
+one, the orbit thereafter stays in $\{1,2\}$. This can happen only
+for $c=x=1$ with the weak inequality, in which case $L=2$ and $G=3$.
+Indeed, if $x>1$ and the orbit reaches one before crossing the
+threshold, no later crossing is possible. In all other cases,
+\cref{conditional_product_bound} gives
+\[
+ 1\le c\,2^L3^{-J_L(x)}
+   =\frac{cx}{T^Lx}
+     \prod_{\substack{0\le i<L\\ e_i(x)=1}}
+           \left(1+\frac{1}{3T^ix}\right)
+   <\frac{80}{27}<3 .
+\]
+Taking logarithms to base three gives the first floor formula.
+The second follows from the relation between the two clocks.
+\end{proof}
+
+For strict descent at $c=1$, the two clocks give the same record
+holders among starts $x\ge2$, as suggested by Eliahou, Fromentin
+and Simonetto \cite[\S1, before (2)]{eliahou2021glide}. Indeed,
+$G$ is strictly increasing in $L$, including at infinity.
+For either comparison at $c=1$ and any integer $m\ge0$,
+\[
+          G>m\quad\Longleftrightarrow\quad
+          L>\left\lfloor\frac{m+1}{1+\lambda}\right\rfloor,
+\]
+since $\lambda$ is irrational. This equivalence transfers both
+survival estimates in \cref{theorem_e_long_parity_words}\textup{(1)--(2)}
+to the ordinary clock whenever the corresponding shortcut deadline
+lies in the stated range.
 
 \subsection{Ballot probabilities and the parity test}
 
@@ -32,7 +95,10 @@ For $\tfrac12\le\alpha\le\lambda$ and integers $n\ge0$ let
 \]
 A positive integer $x$ passes the \emph{parity test} at slope $\alpha$
 through time $n$ if $w_n(x)\in\mathcal W_n(\alpha)$. In the notation
-of \cref{lem_ballot_words}, $q_n(\alpha)=2^{-n}\#\mathcal W_n(\alpha)$.
+of \cref{lem_ballot_words},
+\[
+ q_n(\alpha)=2^{-n}\#\mathcal W_n(\alpha).
+\]
 At slope $\lambda$ this is the probability $q_n$ of
 \cref{def_stopping_time_and_entropy}. Since $2^j$ cannot equal a
 power of three for $j\ge1$, the test at this slope requires precisely
@@ -40,11 +106,11 @@ $3^{J_j(x)}>2^j$ for all $1\le j\le n$.
 \end{definition}
 
 Since $3<2^2$ and $3^2>2^3$, we have $1/2<\lambda<2/3$.
-The required counts through time four are therefore $1,2,2,3$.
-The first two letters must be $11$. Either third letter is allowed,
-and the last two cannot both be zero. Reading the parities of the
-four departures in each row gives $1101$, $1110$ and $1111$,
-respectively.
+The minimum numbers of ones in the first four prefixes are therefore
+$1,2,2,3$. The first two letters must be $11$. Either third letter
+is allowed, but the last two cannot both be zero. The parities of
+the four departures in each row give the words $1101$, $1110$ and
+$1111$, respectively.
 \[
  \begin{array}{c|rrr}
  x & Tx & T^2x & T^3x\\ \hline
@@ -53,10 +119,10 @@ respectively.
  15&23&35&53
  \end{array}
 \]
-These give the three classes modulo $16$ by
+These words correspond to three residue classes modulo $16$ by
 \cref{lemma_parity_bijection}. Since $3^3<2^5<3^4$, the fifth
-letter must be one in the first two words and is free in the
-third. Thus
+letter must be one for the first two words and can be either bit
+for the third. Thus
 \[
  (q_1,q_2,q_3,q_4,q_5)=(1/2,1/4,1/4,3/16,1/8).
 \]
@@ -64,19 +130,19 @@ third. Thus
 The continuation law in
 \cref{theorem_e_long_parity_words}\textup{(3)(a)} conditions on
 the ballot inequalities and the least allowed count at time $m$.
-Here we must include every possible $J_m$ on the ballot event.
-For instance, $J_m=m$ has probability at most $\lambda^m$
-under every bias in $[1/2,\lambda]$, too small for
-\cref{thm_cont_e3_clause1}. We use the absolute error in
-\cref{thm_cont_profile} before changing back to the uniform law.
+Here we must sum over every possible $J_m$ on the ballot event.
+For instance, the probability of $J_m=m$ is at most $\lambda^m$
+for every bias in $[1/2,\lambda]$. This is too small to apply
+\cref{thm_cont_e3_clause1}. We therefore use the absolute error in
+\cref{thm_cont_profile} before returning to the uniform law.
 
 \begin{proposition}[The parity test past the input length]
 \label{prop_stop_parity_test}
-Let $b_0=b(1,3)$ from \cref{thm_cont_profile}, with
+Let $b_0=b(1,3)$ be the exponent in \cref{thm_cont_profile}, with
 $0<b_0\le1/4$ as in its proof. Put $b=\min\{1/10,b_0/4\}$.
-The following estimates hold for every $A>0$, uniformly in
-$\tfrac12\le\alpha\le\lambda$, integers $n$ and the other indicated
-parameters.
+For every $A>0$, the following estimates hold uniformly in
+$\tfrac12\le\alpha\le\lambda$, in the integer $n$ and in the other
+parameters over the indicated ranges.
 \begin{enumerate}
 \item Fix $c\ge0$. Let $x$ be uniform on $\mathcal P(x_0,K,m)$ as in
   \cref{def_cont_progressions}, with $m,x_0\ge1$ and $0\le K\le cm$.
@@ -97,14 +163,16 @@ parameters.
 \end{proposition}
 
 \begin{proof}
-For $n>m$ we sum the errors at each count using a product law
-on the possible suffixes. The inequality at time $n$ makes the
-weight of each error small enough for a relative estimate.
+For $n>m$ we sum the errors over prefix counts, using a product
+law for the possible suffixes. The ballot inequality at time $n$
+limits the contribution of each error to the sum and gives a
+relative estimate.
 
 \emph{Progressions.}
-For (1), \cref{lemma_parity_bijection} gives each word of length
-$n\le m$ exactly $2^{m-n}$ times. Now put $n=m+\ell$, where
-$0<\ell\le b_0m$. For $\lceil\alpha m\rceil\le k\le m$ let
+For (1), \cref{lemma_parity_bijection} shows that each word of
+length $n\le m$ occurs for exactly $2^{m-n}$ starts in the
+progression. Now let $n=m+\ell$, where $0<\ell\le b_0m$.
+For $\lceil\alpha m\rceil\le k\le m$, let
 \[
  \mathcal A_k=\{w_m(x)\in\mathcal W_m(\alpha),\ J_m(x)=k\}.
 \]
@@ -123,27 +191,31 @@ $\mathcal A_k$ gives
    =2^{-\ell}\bigl(\Pr^{(\alpha)}(\mathcal A_k)
                          +O_{c,A}(m^{-A-4})\bigr).
 \end{equation}
-There is no division by $\Pr^{(\alpha)}(\mathcal A_k)$.
+The joint estimate requires no division by $\Pr^{(\alpha)}(\mathcal A_k)$.
 
-Keep the pairs $(k,w)$ satisfying
+Retain the pairs $(k,w)$ satisfying
 \[
  k+J_i(w)\ge\lceil\alpha(m+i)\rceil\qquad(1\le i\le\ell).
 \]
 The events on the left of \eqref{stopping_times_sharp_joint} for these
 pairs partition the event in (1). Every prefix in $\mathcal A_k$ has
-biased mass $\alpha^k(1-\alpha)^{m-k}$. To return to uniform starts,
-multiply \eqref{stopping_times_sharp_joint} by
-$2^{-m}/(\alpha^k(1-\alpha)^{m-k})$. The main terms become
-$2^{-\ell}\Pr(\mathcal A_k)$. They sum to $q_n(\alpha)$, since these
-are exactly the probabilities of the corresponding events for $n$
-independent fair bits.
+biased mass $\alpha^k(1-\alpha)^{m-k}$. To recover uniform starts,
+we multiply \eqref{stopping_times_sharp_joint} by
+\[
+ 2^{-m}/(\alpha^k(1-\alpha)^{m-k}).
+\]
+The resulting main terms $2^{-\ell}\Pr(\mathcal A_k)$ sum to
+$q_n(\alpha)$ because they are the probabilities of the corresponding
+events for $n$ independent fair bits.
 
 \emph{Summing the errors.}
-For the sum over $w$ introduce the product weights
-$p_\alpha(w)=\alpha^{J_\ell(w)}(1-\alpha)^{\ell-J_\ell(w)}$.
-They serve only to bound the sum. Write $r_\alpha=(1-\alpha)/\alpha$.
-Applying \eqref{ballot_continuations_ratio} at lengths $m$ and
-$\ell$ gives
+To bound the sum over $w$, we use the product weights
+\[
+ p_\alpha(w)=\alpha^{J_\ell(w)}(1-\alpha)^{\ell-J_\ell(w)}.
+\]
+These weights enter only the error estimate. Write
+$r_\alpha=(1-\alpha)/\alpha$. Applying
+\eqref{ballot_continuations_ratio} at lengths $m$ and $\ell$ gives
 \[
  2^{-\ell}\frac{2^{-m}}{\alpha^k(1-\alpha)^{m-k}}
     =2^{-n(1-H_2(\alpha))}r_\alpha^{k+J_\ell(w)-\alpha n}p_\alpha(w).
@@ -157,27 +229,32 @@ counts, we obtain a total absolute error of
 \]
 By \cref{lem_ballot_words}, rotation on the slice with
 $\lceil\alpha n\rceil$ ones gives
-$q_n(\alpha)\gg n^{-3/2}2^{-n(1-H_2(\alpha))}$.
-Since $n\le(1+b_0)m$, this proves (1).
+\[
+ q_n(\alpha)\gg n^{-3/2}2^{-n(1-H_2(\alpha))}.
+\]
+Since $n\le(1+b_0)m$, dividing the absolute error by this lower
+bound gives the relative error in (1).
 
 \emph{Intervals of arbitrary length.}
-For (2), take $L=\lfloor\log_2 X\rfloor$ and
-$m=\lfloor(1-b)L\rfloor$. The choice of $b$ leaves room for
-both roundings, since
-$(1+b_0)(1-b)-(1+b)=b_0(1-b)-2b\ge 2b_0/5$.
-Thus for all large $L$,
+For (2), let $L=\lfloor\log_2 X\rfloor$ and
+$m=\lfloor(1-b)L\rfloor$. The choice of $b$ compensates for both
+roundings, since
+\[
+ (1+b_0)(1-b)-(1+b)=b_0(1-b)-2b\ge 2b_0/5.
+\]
+Thus for all sufficiently large $L$,
 \[
  n\le(1+b)(L+1)\le(1+b_0)m.
 \]
 There are $\lfloor z+X\rfloor-\lfloor z\rfloor=X+O(1)$ integers
 in $(z,z+X]$. Partition them into consecutive blocks of $2^m$
-and a final remainder. Apply (1) with $c=K=0$ on each full block.
-Their total length is $X+O(2^m)$. Extend the remainder to the
-right to make a full block. By (1) only $O(2^m q_n(\alpha))$
-starts in this block pass the test, so the relative error from
-the remainder is $O(2^m/X)=O(2^{-bL})$. All these estimates are
-uniform in the first start of each block. Since $m\asymp\log_2 X$,
-this proves (2).
+integers and a final remainder. Apply (1) with $c=K=0$ to each
+full block. The full blocks have total length $X+O(2^m)$. Extend
+the remainder to the right to form a full block. By (1), the number of
+starts in the extended block that pass the test is
+$O(2^m q_n(\alpha))$, so the remainder contributes a relative error of
+$O(2^m/X)=O(2^{-bL})$. The estimates are uniform in the initial
+point of each block. Since $m\asymp\log_2 X$, this proves (2).
 \end{proof}
 
 \subsection{From the parity test to the stopping time}
@@ -189,9 +266,9 @@ bounded this density by $2^{-\eta n}$ and gave a comparison on each
 residue class. Suppose the coefficient $3^{J_i(x)}2^{-i}$ first falls
 below one at $i=j$. For sufficiently large $j$, only the least positive
 representative of the class of $x$ modulo $2^j$ can have stopping time
-different from $j$. On $[1,X]$ with $2^j>X$, every start is a
-least representative. We need to bound the size of a possible
-exception.
+different from $j$. On $[1,X]$ with $2^j>X$, every start is the
+least positive representative of its class. We therefore need
+a bound on the size of an exceptional start.
 
 \begin{lemma}[Size test and parity test]\label{lem_stop_size_parity}
 Let $x,n$ be positive integers. If $w_n(x)\in\mathcal W_n(\lambda)$,
@@ -205,10 +282,13 @@ large integers $L$, if $x\ge2^{L/2}$ and $n\le2L$, then
 
 \begin{proof}
 By \cref{def_stop_ballot_probability} and the nonnegative offset in
-\cref{def_state_offset_correction}, passing the test gives
-$T^jx\ge 3^{J_j(x)}2^{-j}x>x$ at every required time.
+\cref{def_state_offset_correction}, if a start passes the test then,
+at every required time,
+\[
+ T^jx\ge 3^{J_j(x)}2^{-j}x>x.
+\]
 
-For the converse suppose $T^jx\ge x$ through time $n$. Then for
+For the converse, suppose $T^jx\ge x$ through time $n$. For
 $1\le j\le n$ we have
 \[
  \frac{T^jx}{x}
@@ -218,8 +298,8 @@ $1\le j\le n$ we have
    =\frac{3^{J_j(x)}}{2^j}\bigl(1+O(L2^{-L/2})\bigr),
 \]
 since $T^ix\ge x\ge2^{L/2}$ for every factor and there are at
-most $2L$ factors. Thus the product lies between one and
-$\exp(2L/(3\cdot 2^{L/2}))$. If the test fails at $j$, put
+most $2L$ factors. In fact, the product lies between one and
+$\exp(2L/(3\cdot 2^{L/2}))$. If the test fails at $j$, let
 $k=J_j(x)$. Then $3^k2^{-j}<1\le T^jx/x$, so
 \begin{equation}\label{stopping_times_sharp_gap}
  2^{-j}\le 1-3^k2^{-j}\ll L2^{-L/2}.
@@ -237,28 +317,32 @@ contrary to \eqref{stopping_times_sharp_gap}.
 \end{proof}
 
 The size comparison alone also has an effective proof.
-Lagarias~\cite[p.~11, proof of Theorem~E]{lagarias1985} records
-$|2^j-3^k|\ge2^{j-1}j^{-a}$ for an effective absolute $a>0$ and
-$j,k$ sufficiently large. In \eqref{stopping_times_sharp_gap}
-both exponents must grow, since $j\to\infty$ and $3^k/2^j\to1$.
-Thus the gap is at least $(2L)^{-a}/2$, again a contradiction.
-This replacement leaves the use of the Subspace Theorem in
-\cref{lem_cont_separation} unchanged.
+Lagarias~\cite[p.~11, proof of Theorem~E]{lagarias1985} records the
+bound
+\[
+ |2^j-3^k|\ge2^{j-1}j^{-a}
+\]
+for an effective absolute $a>0$ and all sufficiently large $j,k$.
+In \eqref{stopping_times_sharp_gap} both exponents must grow, since
+$j\to\infty$ and $3^k/2^j\to1$. Thus the gap is at least
+$(2L)^{-a}/2$, again a contradiction. This argument still leaves
+the application of the Subspace Theorem in \cref{lem_cont_separation}
+unchanged.
 
 \begin{corollary}[Stopping times on translated blocks and intervals]
 \label{stop_translated_blocks}
-Let $b_0,b$ be as in \cref{prop_stop_parity_test}. Take either of
-the following sets $\mathcal S$ of positive integers, with the
-indicated range of integer deadlines.
+Let $b_0,b$ be as in \cref{prop_stop_parity_test}. Consider the
+following two choices of a set $\mathcal S$ of positive integers
+and an integer deadline.
 \begin{enumerate}
-\item For fixed $c\ge0$ take $Y=2^m$ and
+\item For fixed $c\ge0$, let $Y=2^m$ and
   $\mathcal S=\mathcal P(x_0,K,m)$ with integers $m,x_0\ge1$ and
   $0\le K\le cm$ as in \cref{def_cont_progressions}.
-  Take $0\le n\le(1+b_0)m$.
-\item For real $z\ge0$ and $Y\ge1$ take
+  The deadline satisfies $0\le n\le(1+b_0)m$.
+\item For real $z\ge0$ and $Y\ge1$, let
   $\mathcal S=(z,z+Y]\cap\Z$ and $0\le n\le(1+b)\log_2 Y$.
 \end{enumerate}
-As $Y\to\infty$, uniformly in the indicated ranges, for every $A>0$
+As $Y\to\infty$, uniformly in the indicated ranges, we have for every $A>0$
 \[
  \#\{x\in\mathcal S:\tdown(x)>n\}
    =Yq_n\bigl(1+O_{c,A}((\log_2 Y)^{-A})\bigr).
@@ -282,10 +366,11 @@ By \cref{lem_stop_size_parity}, at every positive start
  \ \Longrightarrow\ T^jx>x\ (1\le j\le n)
  \ \Longrightarrow\ \tdown(x)>n .
 \]
-For $x\ge2^{L/2}$ the last condition implies the first. This gives
-the claimed exact agreement, in particular throughout every short
-interval with $Y\le z$. Without any restriction on the translation,
-each size count differs from the parity count by at most $\sqrt Y$.
+For $x\ge2^{L/2}$ the last condition implies the first. This proves
+the pointwise agreement, in particular throughout every short
+interval with $Y\le z$. For an arbitrary translation, only the
+smaller starts can contribute to the discrepancy, so each size
+count differs from the parity count by at most $\sqrt Y$.
 
 In the ranges of \textup{(1)} and \textup{(2)} we have
 $n\le(1+b_0)\log_2 Y\le2L$ for large $Y$. To compare the error
@@ -295,11 +380,15 @@ with the predicted count, use \cref{lem_ballot_words} to obtain
        \gg Y^{1-(1+b_0)\eta}(\log_2 Y)^{-3/2}.
 \]
 Here $\eta=1-H_2(\lambda)$ and
-$H_2(\lambda)\ge H_2(2/3)=\theta-2/3>5/6$.
+\[
+ H_2(\lambda)\ge H_2(2/3)=\theta-2/3>5/6.
+\]
 Since $b_0\le1/4$, we have $(1+b_0)\eta<1/2$. Thus
-$\sqrt Y/(Yq_n)\ll_A(\log_2 Y)^{-A}$ for every $A>0$.
-Apply the corresponding part of \cref{prop_stop_parity_test} at
-$\alpha=\lambda$ to finish.
+\[
+ \sqrt Y/(Yq_n)\ll_A(\log_2 Y)^{-A}
+\]
+for every $A>0$. The corresponding part of \cref{prop_stop_parity_test}
+at $\alpha=\lambda$ now gives the asserted count.
 \end{proof}
 
 \begin{proof}[Proof of \cref{theorem_e_long_parity_words}\textup{(1)}]
@@ -317,14 +406,14 @@ in the parity count on $[1,X]$ is $O(2^n/X)$. With the size comparison
 this already suffices for $n\le(1-\epsilon)\log_2 X$ with fixed
 $0<\epsilon<1$.
 
-For a growing additive extension past the input length on dyadic
-intervals see u/lyapunov\_weaver and u/fourier\_wren
-\cite[Corollary~2, (3)--(4)]{rstation_collatz_91_v1}. Their condition
-$\tdown(x)\ge N$ tests the first $N-1$ steps. At
+On dyadic intervals, u/lyapunov\_weaver and u/fourier\_wren
+\cite[Corollary~2, (3)--(4)]{rstation_collatz_91_v1} extend the
+range beyond the input length by a growing additive term. Their
+condition $\tdown(x)\ge N$ tests the first $N-1$ steps. At
 $n=\lfloor(1+b)\log_2 X\rfloor$,
 \cref{theorem_e_long_parity_words}\textup{(1)} and
-\cref{lem_ballot_words} give
-$X^{1-(1+b)\eta+o(1)}$ starts under either size condition.
+\cref{lem_ballot_words} give $X^{1-(1+b)\eta+o(1)}$ starts under
+either size condition.
 The proof gives no numerical value of $b$. The use of the Subspace
 Theorem in \cref{thm_cont_profile} leaves the threshold for $X$ in
 the relative error estimate ineffective. The longer range in
@@ -332,3 +421,1004 @@ the relative error estimate ineffective. The longer range in
 of the count. Whether every $x>1$ eventually descends below $x$
 remains open.
 \end{remark}
+
+\subsection{The leading coefficient in the count}
+
+The order of magnitude of $q_n$ does not determine its leading
+coefficient. After removal of the exponential and polynomial factors,
+the coefficient still depends on the distance from the barrier to the
+next integer at the final time and at every earlier time. Put
+\[
+  p=\lambda=\log_3 2,\quad q=1-p,\quad \xi=q/p,\quad
+  \kappa=(2\pi pq)^{-1/2},\qquad
+  v_n=\{(n+1)p\},\quad a_n=2^{\eta n}q_n .
+\]
+Here $\{x\}=x-\lfloor x\rfloor$. In particular, $a_0=1$.
+After tilting, the point bound in \cref{stop_positive_transition}
+gives $a_m\ll(1+m)^{-3/2}$. Hence the series in the following
+theorem converges uniformly, with error $O(M^{-1/2})$ after
+$M$ terms.
+
+\begin{theorem}[The count as a function of phase]\label{stop_phase_count}
+For $0\le v<1$ put
+\[
+  C(v)=\frac{\kappa}{1-\xi}
+             \sum_{m\ge0}a_m\,\xi^{1-\{v-v_m\}} .
+\]
+Then
+\begin{equation}\label{stop_phase_asymptotic}
+              n^{3/2}2^{\eta n}q_n=C(v_n)+O(n^{-1/2}).
+\end{equation}
+The function $C$ is bounded above and away from zero. It is
+right-continuous and has left limits. Its only jumps are the drops
+\[
+ C(v_m-)-C(v_m)=\kappa a_m
+\]
+at the dense set of phases $v_m$.
+The empirical distribution of the left side of
+\eqref{stop_phase_asymptotic} over $1\le n\le N$ converges weakly
+as $N\to\infty$. Its limit has density
+\begin{equation}\label{stop_phase_density}
+  \frac{1}{t\ln(1/\xi)}
+          \sum_{m\ge0}\ind_{\{C(v_m)<t<C(v_m-)\}},\qquad t>0,
+\end{equation}
+with support equal to the interval $[\inf C,\sup C]$.
+\end{theorem}
+
+For example, the term $m=0$ gives a drop of size $\kappa$ at $p$.
+It accounts for the appearance or loss of the lowest endpoint.
+The other drops come from paths that touch the barrier when read
+backwards. Such contacts occur in every open interval of phases.
+
+\subsection{A walk close to the barrier}
+
+The letters $w_i$ are independent with law $\Bern(p)$ under $Q$.
+Write $X_i=J_i-pi$ and define the survival event by
+\[
+ A_n=\{X_i>0,\ 1\le i\le n\}.
+\]
+Since $Q(w)\xi^{X_n}=2^{-n}2^{\eta n}$ for each word of length $n$,
+\begin{equation}\label{stop_phase_tilt}
+                  a_n=\E_Q[\ind_{A_n}\xi^{X_n}].
+\end{equation}
+We need a local limit estimate that retains the endpoint atoms.
+The error bound must hold even at the exceptional phases.
+
+For the two walks $X$ and $-X$, let $u_n^+$ and $u_n^-$ be the
+endpoint measures from zero, restricted to paths strictly positive
+at times $1,\ldots,n$. Include $u_0^\pm=\delta_0$. Set
+\[
+ U^\pm=\sum_{n\ge0}u_n^\pm
+\]
+and write $u_n^\pm(b)$ for the mass at a point. Let $K_n(a,b)$
+denote the probability that the first walk, starting at $a\ge0$,
+stays strictly positive from the first step through time $n$ and
+ends at $b$. Set
+\[
+ V(a)=
+ \begin{cases} U^-([0,a)),&a>0,\\ 1,&a=0,\end{cases}
+ \qquad
+ H(b)=U^+([0,b))\quad (b>0).
+\]
+
+\begin{lemma}[Local estimate at the barrier]\label{stop_positive_transition}
+For $n\ge1$, $a\ge0$, $b>0$ and $b-a\in\Z-pn$,
+\[
+ n^{3/2}K_n(a,b)=\kappa V(a)H(b)
+      +O\big((1+a)^4(1+b)^4 n^{-1/2}\big).
+\]
+For either walk, under either strict or weak survival, the
+corresponding point probability at $a,b\ge0$ is
+\[
+ O((1+a)(1+b)(1+n)^{-3/2}).
+\]
+\end{lemma}
+
+\begin{proof}
+The probability of surviving $n$ steps from $a$ is
+$O((1+a)/\sqrt n)$. For $a<\sqrt n$, stop at $n$ or at the first
+positive time outside $[0,\sqrt n)$, whichever comes first.
+Let $\sigma$ be this time and $Y$ the stopped height plus one. Then
+\[
+ \E Y=1+a,\qquad
+ (1+a)^2+pq\E\sigma=\E Y^2\le(\sqrt n+2)(1+a).
+\]
+These identities follow by summing the conditional increments of
+the first and second moments. The first moment bounds the probability
+of an upper exit. For survival without an earlier exit, use
+$\Pr(\sigma=n)\le\E\sigma/n$. The case $a\ge\sqrt n$ is immediate.
+The first and last thirds of the path must survive from $a$ and,
+in reverse, from $b$. These tests are independent. Given the two
+outer pieces, the free binomial walk in the middle must make a
+specified displacement, which has probability $O(n^{-1/2})$.
+Multiplying the three bounds proves the point estimate, including
+the weak case. In particular
+\begin{equation}\label{stop_phase_small_heights}
+             u_t^\pm([0,b])\ll (1+b)^2(1+t)^{-3/2}.
+\end{equation}
+
+\emph{Starting at zero.} For either choice of sign, let $P_s$
+denote the free displacement law of the corresponding walk.
+On its shifted integer lattice, including unreachable sites,
+\[
+         |\sqrt s\,P_s(x)-\kappa|\ll (1+x^2)/s\qquad(s\ge1).
+\]
+For $|x|>\sqrt s$ the estimate follows from the maximum binomial
+probability. Otherwise we apply Stirling's formula at the fraction
+$p\pm x/s$. Taylor's theorem bounds the relative entropy from $p$
+by $O(x^2/s^2)$, and the prefactor changes by $O(|x|/s)$.
+Increasing the implied constant covers bounded $s$.
+
+For the first walk, the unique minimum of a free path gives the
+formal identity
+\[
+ (1-zP_1)^{-1}
+   =\left(\sum_{t\ge0}z^t\check u_t^-\right)
+      \left(\sum_{t\ge0}z^tu_t^+\right).
+\]
+Products denote convolutions, $1$ denotes unit mass at zero and the
+check denotes reflection of a measure. The part of the path up to
+the minimum, read backwards from that minimum, follows the opposite
+walk. Irrationality of $p$ precludes ties. In the formal logarithm,
+the two factors on the right contribute on disjoint strict half-lines.
+We restrict to the positive half-line, differentiate in $z$ and
+multiply by the positive factor. For either sign, writing $u$ for
+the endpoint measures of the positive paths, we obtain
+\[
+          n u_n(b)=\sum_{t<n}\sum_{0\le v<b}u_t(v)P_{n-t}(b-v).
+\]
+After multiplication by $\sqrt n$, the error for $t\le n/2$ in
+replacing $\sqrt n\,P_{n-t}(b-v)$ by $\kappa$ is $O((1+b^2+t)/n)$
+per unit mass. For $t>n/2$ we use the maximum binomial probability.
+By \eqref{stop_phase_small_heights}, the resulting errors are at
+most a constant times
+\[
+ (1+b)^2\left(\sum_{t\le n/2}\frac{1+b^2+t}{n(1+t)^{3/2}}
+         +\frac1n\sum_{1\le s\le n/2}s^{-1/2}\right).
+\]
+Extending the main sum to infinity costs $O((1+b)^2n^{-1/2})$.
+This proves the formula for a walk starting at zero, with the upper
+endpoint excluded in $U([0,b))$.
+
+\emph{Starting at positive height.} If the minimum occurs at time
+$i$, the distances $v,w$ down to the minimum and up from it satisfy
+$v<a$, $w<b$ and $w-v=b-a$. The corresponding mass is
+$u_i^-(v)u_{n-i}^+(w)$. Put $h=\lfloor n/2\rfloor$ and $l=n-h-1$.
+For $i\le h$, apply the estimate from zero to the long piece ending
+at $b-a+v$. A nonpositive endpoint contributes zero. In the main
+term we replace $(n/(n-i))^{3/2}$ by one and truncate the upward
+renewal measure after time $l$. The total error after scaling is
+\[
+ \ll (1+a)^2(1+b)^4
+ \left(n^{-1/2}+\sum_{i\le h}\frac{i}{n(1+i)^{3/2}}\right),
+\]
+by \eqref{stop_phase_small_heights}. For $n-i\le l$ reverse the
+roles and truncate the downward renewal measure after time $h$.
+
+It remains to sum over pairs of renewal atoms $v<a$, $w<b$ at
+times $i\le h$ and $j\le l$. The first sum includes the pairs with
+$w<b-a+v$ and the second those with $v<a-b+w$. Equality would imply
+$p(n-i-j)\in\Z$ with $n-i-j>0$, contrary to irrationality.
+The two sums therefore partition the product of the truncated
+measures. Extending both measures to all times proves the lemma.
+\end{proof}
+
+\begin{proof}[Proof of \cref{stop_phase_count}]
+For $0\le v<1$ write
+\[
+       Z(v)=\sum_{y>0,\ y\in\Z+p-v}\xi^y H(y).
+\]
+At $v=v_n$ we sum over the positive sites of $\Z-pn$, assigning
+zero mass to unreachable sites. Apply \cref{stop_positive_transition}
+from zero and use \eqref{stop_phase_tilt}. The geometric fourth
+moment is bounded uniformly in the lattice shift, so
+\[
+ n^{3/2}a_n=\kappa Z(v_n)+O(n^{-1/2}).
+\]
+The point bound also gives $a_n\ll(1+n)^{-3/2}$.
+
+At an atom $z\in\Z-pm$ of $u_m^+$ the positive differences $y-z$
+start at $1-\{v-v_m\}$ and increase in steps of one. Summing first
+over these differences and then over $z$ gives $\kappa Z(v)=C(v)$.
+The series is uniformly convergent and its first term is bounded
+below. Each summand is continuous from the right with just one
+downward jump, and $a_m>0$ by the all-ones word.
+
+The phases $v_n$ are equidistributed by irrationality of $p$.
+Since $C$ is Riemann integrable, the empirical limit is the law
+of $C$ at a uniform phase. To find the density, truncate the series
+after finitely many terms. The truncated function has matching
+values at $0$ and $1-$ and derivative $\ln(1/\xi)$ times itself
+between jumps. On each such piece, compose a primitive of a
+continuous function $f$ with the truncated function and integrate
+the derivative of the composition. In the limit this gives
+\[
+  \ln(1/\xi)\int_0^1 f(C(v))C(v)\,dv
+         =\sum_{m\ge0}\int_{C(v_m)}^{C(v_m-)} f(t)\,dt .
+\]
+The passage to the limit is justified by the summable bounds
+$\kappa a_m$ on the lengths of the jump intervals. Dividing by
+$t\ln(1/\xi)$ on $[\inf C,\sup C]$ gives \eqref{stop_phase_density}.
+For each finite truncation, every level between the infimum and
+supremum lies in at least one downward jump interval, apart from
+possible endpoints.
+By uniform convergence, the right side for $f\ge0$ therefore
+dominates the integral of $f$ from $\inf C$ to $\sup C$. This
+proves the support assertion.
+\end{proof}
+
+\subsection{The parity at the end of a long excursion}
+
+On a whole period, a single Fourier coefficient of the parity sign
+is small by \cref{late_parities_character}. We study the same
+coefficient on the small fraction of starts that pass the parity
+test. Its leading term depends on the same phase. Fix integers
+$c,r$, with $c$ prime to six, and put
+\[
+     k_n=\lfloor(n+1)p\rfloor-2+r,\qquad h_n=c3^{k_n}.
+\]
+For $k_n\ge0$ let $g_n$ be the mean of
+\begin{equation}\label{stop_phase_mark}
+         (-1)^{T^n x}\,\mathrm e(-h_nx/2^{n+1})
+\end{equation}
+over $1\le x\le 2^{n+1}$ passing the parity test at slope $p$.
+We choose this frequency because $k_n$ stays within a bounded
+distance of the least permitted number of ones at the final step.
+The coefficient depends on the fixed parameters $c,r$. A factor
+of three in $c$ can be absorbed into $r$, and even $c$ gives
+cancellation between the two lifts.
+
+\begin{theorem}[Frequencies on surviving words]\label{stop_phase_fourier}
+For each such $c,r$ there is a complex function $G$ of bounded
+variation on $[0,1)$, continuous from the right, such that
+\[
+                         g_n=G(v_n)+O_{c,r}(n^{-1/2}).
+\]
+Its only possible discontinuities are the $v_m$ for $m\ge0$.
+The modulus $|G|$ jumps on a dense subset of $(0,1)$. On every
+nonempty open subinterval $I$ of $(0,1)$ and for each $s>0$,
+\begin{equation}\label{stop_phase_jump_power}
+ \sum_{m:\,v_m\in I}\big|\,|G(v_m-)|-|G(v_m)|\,\big|^s
+          <\infty\qquad\Longleftrightarrow\qquad s>2/3 .
+\end{equation}
+The empirical distribution of $|g_n|$ converges weakly to the law
+of $|G|$ at a uniform phase. This law gives positive mass to
+$(0,\infty)$ and is absolutely continuous there. For general $c,r$
+it remains open whether the law can have an atom at zero.
+\end{theorem}
+
+The estimate remains valid as the \emph{moving} phase approaches
+a jump. Along phases approaching an interior point from one side,
+the coefficients converge to the corresponding one-sided
+value. The estimate gives no rate of convergence to that fixed
+value. The factorization away from exceptional phases is due to
+u/fourier\_wren \cite{rstation101}. We prove the uniform estimate
+and determine the effect of crossing an exceptional phase.
+
+To express \eqref{stop_phase_mark} in terms of the letters, write
+$w_i=e_i(x)$ and
+\[
+ J_i=\sum_{h<i}w_h.
+\]
+In a character whose denominator is a power of two, negative
+powers of three denote modular inverses. The affine iterate
+formula gives
+\[
+ x\equiv2^n3^{-J_n}T^nx-\sum_{i<n}2^iw_i3^{-1-J_i}
+                              \pmod {2^{n+1}} .
+\]
+Since $h_n$ is odd, the first term cancels the sign. Thus the
+summand is a function of the first $n$ letters alone,
+\begin{equation}\label{stop_phase_word}
+ F_n(w)=\prod_{\substack{i<n\\ w_i=1}}
+       \mathrm e\big(c3^{k_n-1-J_i}/2^{n+1-i}\big),
+ \qquad
+ g_n=\frac{\E_Q[\ind_{A_n}\xi^{X_n}F_n]}{a_n},
+\end{equation}
+by the parity bijection and \eqref{stop_phase_tilt}.
+If $k_n-1-J_i\ge0$, the argument in turns is $u(v_n)3^{-X_i}$,
+where
+\[
+                         u(v)=c3^{r-3-v}.
+\]
+This real expression applies at the beginning of the word. Near
+the end, we must retain the modular convention.
+
+\subsection{Reading the word from both ends}
+
+In both prefix laws, $Q$ also denotes the probability of a given
+word under independent $\Bern(p)$ letters.
+
+\emph{From the beginning.}
+Assign each length-$i$ prefix satisfying $A_i$ mass $Q(w)V(X_i)$.
+These masses form a consistent family of probabilities. To see this,
+condition on $A_n$ and the least positive endpoint $\lceil pn\rceil-pn$.
+The ratio of the transition probability from the end of the prefix
+to the transition probability from the origin tends to $V(X_i)$
+by \cref{stop_positive_transition}, since $H$ at that endpoint is
+at least one. For $u\in\R$ put
+\[
+       P_i(u)=\prod_{\substack{0\le h<i\\ w_h=1}}
+                         \mathrm e(u3^{-X_h}).
+\]
+Write $S_i(u)$ for its mean under this prefix law.
+
+\emph{From the end.}
+Fix $v\in[0,1)$. For each integer $D$ and reversed prefix
+$\epsilon_1,\ldots,\epsilon_l$, put
+\[
+ d_v=r-2+p-v,\qquad y=D+d_v,\qquad
+ N_j=\sum_{h=1}^j\epsilon_h,\qquad z_j=y+pj-N_j\quad(0\le j\le l).
+\]
+Retain prefixes with all $z_j>0$, including $z_0=y$, and assign each mass
+\[
+                      Q(\epsilon)\xi^y H(z_l).
+\]
+These masses are consistent and have total mass $Z(v)$.
+For fixed $D$ with $y>0$, consider the endpoint $y+v-v_n$ along
+a sequence $v_n\to v$ from the right. Conditional on survival and
+that endpoint, the probability of a reversed prefix tends to
+$Q(\epsilon)H(z_l)/H(y)$ for each retained prefix and to zero
+otherwise. The numerator uses $u_{n-l}^+(z_l+v-v_n)$ and the
+denominator uses $u_n^+(y+v-v_n)$. Since the heights approach
+their limits from below, the local estimate gives the stated
+ratio. Summing at depth zero gives $Z(v)$.
+
+For the limit from the left at an interior $v$, use $z_j\ge0$
+throughout and $H_-(z)=U^+([0,z])$, including $H_-(0)=1$.
+The same argument gives total mass $Z(v-)$. Write
+\[
+ R_l(D)=\prod_{\substack{1\le h\le l\\\epsilon_h=1}}
+              \mathrm e\big(c3^{N_h-1-D}/2^{h+1}\big).
+\]
+Let $N_l^{\rm rev}(v)$ be the sum of $R_l(D)$ against the strict
+masses, without normalization. The product depends only on $D$
+and the prefix. At $v=v_n$, with $D=J_n-k_n$ and
+$\epsilon_h=w_{n-h}$, we have $y=X_n$ and $z_h=X_{n-h}$.
+Thus $R_l(D)$ is the product of the factors from the last $l$
+positions in \eqref{stop_phase_word}.
+
+\begin{lemma}[Factorization at the moving phase]\label{stop_phase_factors}
+The limits $S(u)=\lim_i S_i(u)$ and
+$N(v)=\lim_l N_l^{\rm rev}(v)$ exist uniformly on compact real
+$u$-intervals and on $0\le v<1$, respectively. We have
+\[
+          g_n=S(u(v_n))\,\frac{N(v_n)}{Z(v_n)}
+                  +O_{c,r}(n^{-1/2}).
+\]
+For $0\le a<b<1$,
+\begin{equation}\label{stop_phase_domination}
+ |\xi^bN(b)-\xi^aN(a)|
+       \le \xi^a Z(a)-\xi^b Z(b)
+       =\sum_{a<v_m\le b}\xi^{v_m}a_m .
+\end{equation}
+In particular, $N$ is right-continuous, and the weak masses
+give its left limit.
+\end{lemma}
+
+\begin{proof}
+Even after conditioning on survival, the mean error from omitting
+a factor far from both ends is small. To obtain the stated bound,
+we sum the changes due to individual letters at each end before
+applying the local estimate.
+
+\emph{Removing the middle.}
+Fix $0<\delta\le1/3$, let $t=\lfloor\delta n\rfloor$ and retain
+the product $P_t(u(v_n))R_t(J_n-k_n)$. The first $t$ exponents
+are nonnegative for large $n$. For each $t\le i<n-t$, the error
+from omitting the corresponding factor is at most
+\begin{equation}\label{stop_phase_middle_cost}
+              2\pi |u(v_n)|3^{-X_i}+2\ind_{\{J_i\ge k_n\}}.
+\end{equation}
+The contribution of the first term to the expectation with weight
+$\ind_{A_n}\xi^{X_n}$ is
+\[
+  \ll_{c,r}\sum_{a,b>0}u_i^+(a)K_{n-i}(a,b)3^{-a}\xi^b
+        \ll_{c,r}(1+i)^{-3/2}(1+n-i)^{-3/2}
+\]
+by \cref{stop_positive_transition}. On the event in the second
+term, $X_n\ge d_{v_n}+J_n-J_i$. Dropping the survival condition
+bounds the contribution of this term by
+\[
+ O_r((q+p\xi)^{n-i})=O_r((2q)^{n-i}).
+\]
+Thus the total weighted error is $O_{c,r,\delta}(n^{-2})$.
+
+\emph{Changes at the ends.}
+Write $\Delta P_i=P_i-P_{i-1}$ and $\Delta R_l=R_l-R_{l-1}$,
+with $\Delta P_0=\Delta R_0=1$. For every fixed integer $d\ge0$,
+summing over the respective admissible prefixes gives
+\begin{align}
+ \sum_w Q(w)(1+X_i)^d|\Delta P_i|
+      &\ll (1+i)^{-3/2},\label{stop_phase_forward_increment}\\
+ \sum_{D,\epsilon} Q(\epsilon)\xi^y(1+z_l)^d|\Delta R_l|
+      &\ll (1+l)^{-3/2}.\label{stop_phase_reverse_increment}
+\end{align}
+The implied constants may depend on $d,c,r$ and an upper bound
+for $|u|$. For a one in the forward word,
+$|\Delta P_i|\le 2\pi |u|3^{q-X_i}$. Summing against the point
+bound gives the first estimate. For a one in the reversed word
+with $N_l-1-D\ge0$, the argument is $u(v)3^{-z_l}$. We apply
+the same point bound to the opposite walk from $y$ to $z_l$,
+then sum the geometric moments in $y,z_l$ on their shifted lattices.
+
+For a negative exponent, write $D=N_l+h$, $h\ge0$. Then
+$z_l=pl+h+d_v$. We bound $|\Delta R_l|$ by two and sum over $h$
+with the displayed weights. The result is $O_{r,d}((1+l)^d\xi^{N_l})$
+per word before averaging under $Q$, hence $O_{r,d}((1+l)^d(2q)^l)$
+in total. The estimates are immediate at depth zero. They also
+hold under the weak end conditions.
+
+By \eqref{stop_phase_small_heights},
+\[
+ V(a),H(a),H_-(a)\ll(1+a)^2
+\]
+on their respective domains. Consistency and the two increment
+bounds now give uniform convergence with tails $O((1+t)^{-1/2})$.
+At each fixed depth the left limits follow by summing over $D$
+with the geometric weight. After multiplication by $\xi^v$, each
+strict reverse mass is nonincreasing in $v$. The corresponding
+complex factor is independent of the phase. The triangle inequality
+therefore gives the bound in \eqref{stop_phase_domination} at every
+depth. Passing to the limit preserves the bound, and the series in
+\cref{stop_phase_count} gives the equality.
+
+\emph{Joining the ends.}
+Expand the product as
+\[
+ P_t R_t=\sum_{i,l\le t}\Delta P_i\Delta R_l.
+\]
+For fixed prefixes and $D$ at phase $v_n$, the remaining walk
+has length $L=n-i-l\ge n/3$ and runs from $X_i$ to $z_l$.
+The lattice condition holds because
+\[
+ z_l-X_i=D+k_n-N_l-J_i-pL.
+\]
+The corresponding summand in $n^{3/2}\E_Q[\ind_{A_n}\xi^{X_n}P_tR_t]$ is
+\[
+ Q(w)Q(\epsilon)\xi^y\Delta P_i\Delta R_l
+                         \,n^{3/2}K_L(X_i,z_l).
+\]
+By the local estimate and the increment bounds with $d=4$,
+replacing the last factor by
+$(n/L)^{3/2}\kappa V(X_i)H(z_l)$ costs $O_{c,r}(n^{-1/2})$
+over all summands. Replacing $(n/L)^{3/2}$ by one costs
+\[
+ \ll_{c,r}\frac1n\sum_{i,l\le t}
+             \frac{i+l}{(1+i)^{3/2}(1+l)^{3/2}}\ll_{c,r} n^{-1/2}.
+\]
+By consistency, the main term is $\kappa S_t(u(v_n))N_t^{\rm rev}(v_n)$.
+We take $\delta=1/3$, include the error from the middle and divide by
+\[
+ n^{3/2}a_n=\kappa Z(v_n)+O(n^{-1/2}),
+\]
+using the positive lower bound in \cref{stop_phase_count}.
+\end{proof}
+
+\subsection{Contacts with the barrier}
+
+Dividing by the count can cancel a jump in the numerator.
+We compute the two jumps at the same contact with the barrier.
+The path before contact contributes a finite Fourier coefficient.
+The path after contact contributes a second characteristic function.
+
+\begin{proof}[Proof of \cref{stop_phase_fourier}]
+Set $E(v)=N(v)/Z(v)$ and $G(v)=S(u(v))E(v)$.
+The approximation follows from \cref{stop_phase_factors}.
+Since $Z$ is bounded below and $|N|\le Z$, we have
+\begin{equation}\label{stop_phase_pure_jumps}
+           |E(b)-E(a)|\ll\sum_{a<v_m\le b}\xi^{v_m}a_m
+                        \qquad(0\le a<b<1).
+\end{equation}
+In particular the variation of $E$ is concentrated on the
+countable set of contact phases.
+
+\emph{Two characteristic functions.}
+Start the reversed walk at zero with increments $p-\epsilon_l$.
+A prefix satisfying $Z_l'=pl-N_l>0$ at every positive time through
+$l$ has mass $Q(\epsilon)H_-(Z_l')$. This is the weak reverse law
+with $y=0$, obtained at $v=p$, $D=2-r$. Irrationality excludes a
+tie after time zero. Under this law and the forward prefix law,
+respectively, put
+\[
+ B(u)=\E\,\mathrm e\left(u\sum_{l\ge1}\epsilon_l3^{-Z_l'}\right),
+ \qquad
+ S(u)=\E\,\mathrm e\left(u\sum_{i\ge0}w_i3^{-X_i}\right).
+\]
+An exponential moment bound justifies both representations and
+gives analyticity in a strip about the real axis.
+
+For either walk, reversing the increments identifies a positive
+path from zero with a path ending at a new strict maximum. Thus
+$U^\pm$ gives the expected number of strict record heights in
+each set, counting the initial zero. The next record occurs
+almost surely in finite time by the survival bound for the opposite
+walk in the proof of \cref{stop_positive_transition}. Restarting
+the walk at each record gives independent, identically distributed
+increases. Each increase is at most one, and the first step alone
+gives a lower bound of $pq$ for its mean.
+
+It follows that an interval of length $d$ has mass $O(1+d)$,
+uniformly in its location. Start at the first record in or beyond
+the interval. The expected number of further increases needed to
+exceed distance $d$ is at most $(d+1)/(pq)$. This follows by summing
+the expectations up to the crossing, first with a bounded cutoff.
+
+For the walk from a reachable height $a$, sum the probability of
+surviving and ending in $[j,j+1)$ over all times, for an integer
+$j\ge0$. Splitting the path at its minimum as in the local estimate
+restricts the downward distance to $[a-j-1,a]\cap[0,\infty)$.
+For each such distance the upward distance lies in an interval of
+length one. The two record measures therefore bound the sum by
+$O(1+j)$. Under either prefix law, the ratio of prefix masses
+multiplies the weight of a path from $a$ to $b$ by $h(b)/h(a)$,
+where $h=V$ or $H_-$. We have $h(a)\ge1$ and $h(b)\ll1+b$.
+Writing $Y_i$ for either height process, we obtain
+\[
+             \sup_a\E_a\sum_{i\ge0}3^{-Y_i}
+                      \ll \sum_{j\ge0}(1+j)^2 3^{-j}<\infty.
+\]
+If $M$ bounds the expectation, the $d$th moment is at most
+$d!M^d$. To see this, order the $d$ times, allowing ties, and
+condition on the first. Iterating the same bound on the remaining
+ordered sum gives the moment estimate. This proves the existence
+of an exponential moment and justifies the displayed representations
+and analyticity.
+
+We have $|S(u)|<1$ for every real $u\ne0$. Choose a prefix of
+ones ending at a height $a>p$ so large that $0<|u|3^{-a}<1$.
+The next two letters can be $10$ or $01$, both with positive
+probability. They lead to the same height and hence the same
+conditional future law. Their contributions to the forward sum
+differ by $3^{-a}$ since $3^p=2$. The corresponding complex phases
+therefore cannot be almost surely constant.
+
+Both $S$ and $B$ equal one at zero, so analyticity implies that each
+has only finitely many zeros in the compact frequency range $u([0,1])$.
+In particular, $G$ has bounded variation and is right-continuous by
+\eqref{stop_phase_pure_jumps}.
+
+\emph{The jump identity.}
+Fix $m$ with $k_m\ge0$ and put $u_m=u(v_m)$. We claim
+\begin{equation}\label{stop_phase_contact}
+          N(v_m-)-N(v_m)=a_m g_m B(u_m).
+\end{equation}
+For a reversed prefix longer than $m$, contact with zero can occur
+only at time $m$. Indeed, $z_l=D+k_m-pm+pl-N_l$, so a zero forces
+$l=m$. An atom $z_l=j-pt$ of $U^+$ forces $l+t=m$. Thus the
+renewal weight at the end of the prefix cannot change at the
+cutoff, and the lost paths are precisely those with $z_m=0$.
+
+On these paths $D=N_m-k_m$. Reading the first $m$ reversed letters
+in forward order as $w_i=\epsilon_{m-i}$ gives $z_{m-i}=X_i$ and
+$y=X_m$. Every survivor occurs exactly once. Its contribution up to
+contact is $Q(w)\xi^{X_m}F_m(w)$ by \eqref{stop_phase_word}.
+After contact the walk follows the reversed law from zero. If its
+$l$th step is a one, the exponent is $k_m+N_l'-1\ge0$, where $N_l'$
+counts the ones since contact. The argument in turns is
+\[
+                  \frac{c3^{k_m+N_l'-1}}{2^{m+l+1}}
+                         =u_m3^{-(pl-N_l')}.
+\]
+Passing to the limit proves \eqref{stop_phase_contact}.
+
+The finite coefficient $g_m$ is nonzero. Pair the two lifts of
+each surviving class modulo $2^m$ in \eqref{stop_phase_mark}.
+Up to a nonzero scalar, the sum is a polynomial of degree less
+than $2^m$ evaluated at a primitive $2^{m+1}$st root of unity.
+Choosing representatives $0\le x<2^m$ gives distinct exponents
+$x$ and coefficients $\pm1$ on the surviving classes. The all-ones
+word ensures that at least one coefficient is nonzero. The minimal
+polynomial $X^{2^m}+1$ is irreducible by Eisenstein's criterion at
+two after translation by one. The polynomial of smaller degree
+therefore cannot vanish at this root. It follows that $N$ jumps at all
+sufficiently late $v_m$, since $B$ has only finitely many zeros.
+
+\emph{Normalization.}
+Combining $Z(v_m-)-Z(v_m)=a_m$ with \eqref{stop_phase_contact} gives
+\[
+ G(v_m-)-G(v_m)
+     =\frac{a_m S(u_m)}{Z(v_m-)}
+                      \big(g_m B(u_m)-E(v_m)\big).
+\]
+By \cref{stop_phase_count,stop_phase_factors} this gives
+\begin{align}
+ &m^{3/2}\big(|G(v_m)|^2-|G(v_m-)|^2\big)\nonumber\\
+ &\hspace{12mm}
+ =2\kappa |G(v_m)|^2
+      \big(1-\Re(S(u_m)B(u_m))\big)+O_{c,r}(m^{-1/2}).
+ \label{stop_phase_size_jump}
+\end{align}
+By compactness and the strict bound on $S$, the factor in parentheses
+is bounded below by a positive constant. In any open interval,
+choose a sufficiently late $v_m$ away from the zeros of $S$. At
+least one of the two one-sided values of $N$ is nonzero. Thus
+$|G|$ is bounded away from zero on a smaller open interval.
+The rotation visits that interval with positive density. At every
+sufficiently late such visit the jump of $|G|$ is
+$\gg_{c,r,I}m^{-3/2}$ by \eqref{stop_phase_size_jump}. All jumps
+are $O_{c,r}((1+m)^{-3/2})$ by \eqref{stop_phase_pure_jumps}.
+Together these bounds prove the density of the jumps and
+\eqref{stop_phase_jump_power}.
+
+\emph{Distribution.}
+By equidistribution and the approximation for the coefficients,
+the limiting law is the image of Lebesgue measure under $f(v)=|G(v)|$.
+The preceding argument shows that this law gives positive mass
+to positive values. The derivative of $|E|$ is zero almost everywhere
+by \eqref{stop_phase_pure_jumps}, since the measure on the right is
+purely atomic. The real analytic function $|S(u(v))|^2$ is nonconstant
+by $S(0)=1$ and the strict bound on the real axis. Its derivative
+has only finitely many zeros on $[0,1]$. Consequently $f'$ exists
+and is nonzero almost everywhere on $\{f>0\}$.
+
+To see that a null set of positive values has null preimage, group
+the points of nonzero derivative according to an integer $d\ge1$
+such that
+\[
+ |f(y)-f(x)|\ge |y-x|/d
+\]
+whenever $|y-x|<1/d$. On pieces of diameter less than $1/d$ the
+inverse is Lipschitz. Taking a countable union over the pieces
+and all such integers proves the assertion.
+\end{proof}
+
+\subsection{Testing actual descents on part of a period}
+
+The sign and the character in \eqref{stop_phase_mark} are defined
+on any interval. Counting the extra survivors alone cannot justify
+replacing the Fourier average over a short part of a period by the
+average over the whole period. We need the
+position estimate in \cref{thm_cont_profile} with both ends of the
+word specified.
+
+\begin{corollary}[Averages up to the first descent]\label{stop_phase_intervals}
+Fix $D_0\ge0$. Let $Y\ge2$, $x_0\ge1$ and $K\ge0$ be integers
+with $K\le D_0\log_2Y$. Take the $Y$ starts
+\[
+                      x=x_0+3^K j,\qquad 0\le j<Y .
+\]
+Retain the starts satisfying $\tdown(x)>n$, or those satisfying
+$T^ix>x$ for $1\le i\le n$. Let $M$ be their number and $\bar g$
+the mean of \eqref{stop_phase_mark} over these starts.
+For $b_0$ as in \cref{prop_stop_parity_test}, as $n\to\infty$
+with $n\le(1+b_0)\log_2 Y$, we have
+\[
+   n^{3/2}2^{\eta n}\frac{M}{Y}=C(v_n)+O_{D_0}(n^{-1/2}),
+   \qquad
+   \bar g=G(v_n)+O_{c,r,D_0}(n^{-1/2}).
+\]
+Both estimates are uniform in the stated ranges.
+\end{corollary}
+
+\begin{proof}
+We first use the parity test. The summand and the test are periodic
+in $j$ with period $2^n$ by \eqref{stop_phase_word} and the oddness
+of the step. On whole periods the estimates follow from
+\cref{stop_phase_count,stop_phase_fourier}. For $Y\ge2^{2n}$ the
+trivial bound on the last incomplete period suffices, since
+\[
+ 2^n/(Yq_n)\ll n^{3/2}2^{-(1-\eta)n}.
+\]
+In the remaining range we have $K\le2D_0n$.
+
+Set $\delta=b_0/(4(1+b_0))$, $\zeta=1-2\delta$ and
+$t=\lfloor\delta n\rfloor$. With $\kappa=1/3$ and spacing
+three, the proofs of \cref{lem_cont_exchange,lem_cont_saving}
+allow the same $\psi$ and $R$ for the two lower bounds $1$ and
+$\zeta$ on the fraction of free positions. Thus in
+\cref{thm_cont_profile} we may take
+\[
+            b_*=\frac{\beta}{4}=\frac{\kappa\zeta}{400R}
+              =\zeta b_0>\frac{b_0}{1+b_0}.
+\]
+
+On a full period, give the first $n$ letters the law $Q$. For a
+slice $j/2^n\in I$ with $|I|\ge2^{-b_*n}$, write
+\[
+ \E_I f=\E_Q[\ind_{\{j/2^n\in I\}} f]/|I|.
+\]
+Take $I$ half-open with endpoints on the grid. For every count
+event $\mathcal A$ and every function $|f|\le1$ determined by
+$J_n$ and the first and last $t$ letters, we have
+\begin{equation}\label{stop_phase_slice}
+       \E_I[\ind_{\mathcal A}f]
+          =\E_Q[\ind_{\mathcal A}f]+O_{D_0,A}(n^{-A})
+                       \qquad(A>0).
+\end{equation}
+Fix both ends and pair consecutive positions in the middle.
+We apply \cref{thm_cont_profile} with $m=n$, $\ell=0$ and bias $p$.
+Each profile determines $J_n$. We multiply by the value of $f$
+and sum the absolute errors over profiles. Averaging over the
+fixed ends with their original probabilities then gives
+\eqref{stop_phase_slice} without a factor for the number of end words.
+
+Apply the estimate to $\mathcal A=A_n$ with $f=\min(1,\xi^{X_n})$
+and again with this $f$ multiplied by $P_t(u(v_n))R_t(J_n-k_n)$.
+The proof of \cref{stop_phase_factors} bounds the weighted error
+from the middle by $O_{c,r,\delta}(n^{-2})$ on a full period.
+The same bound holds on the slice. Indeed, for each $i$ in
+\eqref{stop_phase_middle_cost}, split $A_n$ according to $J_i$.
+The right side is constant on each resulting count event, with a
+bound uniform over all the events. Apply \eqref{stop_phase_slice}
+with $A=5$ to these $O(n^2)$ events. Returning from $Q$ to fair
+letters multiplies each tilted expectation by $2^{-\eta n}$, and the
+factor $1/|I|$ gives the exact average over the slice. Thus on a
+sufficiently long slice the scaled unsigned and signed sums both have
+errors $O_{c,r,D_0}(n^{-1/2})$. Since $\inf C>0$, we may divide the
+signed sum by the unsigned sum.
+
+If $Y<2^n$, the whole sample is such a slice because
+$Y\ge2^{n/(1+b_0)}$. After at least one full period, we can extend
+a shorter remainder to $\lceil2^{(1-b_*)n}\rceil$ terms. The
+parity count on the extension bounds both sums on the remainder,
+at a cost of $O(2^{-b_*n})$ relative to $Yq_n$.
+
+Finally, \cref{lem_stop_size_parity} with $L=\lfloor\log_2 Y\rfloor$
+allows at most $\sqrt Y$ additional starts under either size test.
+Their relative contribution is $O(n^{3/2}2^{\eta n}/\sqrt Y)$,
+which is exponentially small since $(1+b_0)\eta<1/2$. The count
+estimate is independent of $c,r$ because it uses only the first
+application of \eqref{stop_phase_slice}.
+\end{proof}
+
+
+\subsection{Nonvanishing at multiplier five}
+
+For $c=\pm5$, the offsets $-1$ and $0$ are left open in
+\cite[abstract]{rstation115}. We use the grouping of paths from
+\cite[Lemma~1 and \S\S3--5]{rstation115}. Bounding the cost of
+an entire continuation, even from a low height, preserves the
+cancellation between paths that reach the same state at a fixed
+time.
+
+\begin{theorem}[The multiplier five]\label{stop_phase_five}
+In \cref{stop_phase_fourier}, let $c=\pm5$. At every $v\in[0,1)$
+and also at every left limit in $(0,1]$,
+\[
+ |G|>\begin{cases}
+  4\cdot10^{-5},& r=-1,\\
+  10^{-4},& r=0.
+ \end{cases}
+\]
+For these pairs the limiting law of $|g_n|$ is absolutely
+continuous and supported away from zero. For all sufficiently
+large $m$,
+\[
+             |G(v_m)|-|G(v_m-)|\asymp m^{-3/2}.
+\]
+The same lower bounds as for $|G|$ hold for $\liminf |g_n|$
+and, in the range of \cref{stop_phase_intervals}, for
+$\liminf |\bar g|$ as $n\to\infty$.
+\end{theorem}
+
+\begin{proof}
+By conjugation it suffices to take $c=5$. We first consider
+$v\in(0,1)\setminus(\Z+p\Z)$, so neither walk can hit zero after
+time zero. We use the two prefix laws of \cref{stop_phase_factors}.
+Write $\beta=u(v)=5\cdot3^{r-3-v}$. For each walk started at zero,
+let $\mu$ be the mean drop to the first strict minimum below zero.
+Write $h$ for $\mu V$ in the forward direction and $\mu H$ in
+reverse, using the corresponding $\mu$ in each case. With $a=p$
+in the forward direction and $a=q$ in reverse, we have
+\[
+                  z\le h(z)\le z+a .
+\]
+The successive drops between descending records are independent
+copies of a variable in $(0,a]$ with positive mean. For $z>0$,
+stop when their sum first reaches $z$. The expected number of
+terms is the renewal function for cumulative drops strictly below
+$z$, counting the initial zero. The stopping time is integrable
+by comparison with the waiting time for sufficiently many drops
+of a fixed positive size. Wald's identity gives the bound. At the
+forward start, $h(0)=\mu$. Consistency of the laws gives harmonicity
+at all states under consideration, with killing at nonpositive
+heights.
+
+\emph{A bound for all future times.}
+Let $z$ be the height and $X$ the next increment. A zero bit has
+phase one. A one has phase $\mathrm e(\beta3^{-z})$ in the forward
+direction and $\mathrm e(\beta3^{-(z-q)})$ in reverse. The reverse
+rule applies once all remaining exponents are nonnegative.
+Let $B_j(z)$ be the expectation under $Q$ of the product of the
+next $j$ phases weighted by $h$ at the final height. Killed paths
+contribute zero. We claim
+\begin{equation}\label{stop_phase_continuation}
+                         |B_j(z)-h(z)|\le10.
+\end{equation}
+Harmonicity gives the bound $2h(z)$. For $z\ge7/2$ we prove by
+induction the stronger bound $F(z)=10-10(z+3)3^{-z}$. On
+$[2.8,3.5]$ we have $F(z)\ge2(z+0.64)$ by convexity of
+$2(z+0.64)+10(z+3)3^{-z}$ and the two endpoint inequalities.
+From $z\ge7/2$ both successors exceed $2.8$. The cost of the
+one-bit rotation is at most $1.17(z+1)3^{-z}$. Indeed,
+$2\pi\beta<1.17$, with $p h(z+q)\le p(z+1)$ in the forward
+direction and $p3^q h(z-q)\le(3p/2)z\le z$ in reverse.
+Put $m=\E_Q3^{-X}$ and $d=\E_Q X3^{-X}$. For the forward and
+reverse walks, the pairs $(m,d)$ are $(2q+2p/3,-4pq/3)$ and
+$(1/2+p,-pq)$, respectively. Thus
+\[
+ F(z)-\E_Q F(z+X)
+       =10((m-1)(z+3)+d)3^{-z}\ge1.17(z+1)3^{-z}
+\]
+using $0.6309<p<0.6310$. Conditioning on the first step completes
+the induction with initial value $B_0=h$.
+
+\emph{The forward sum.}
+Set $T_*=1024$. Starting with unit mass at zero, group the
+complex masses $A_n$ by count at time $l$. The update sends
+$qA_n$ to $n$ and $pA_n\mathrm e(\beta2^l/3^n)$ to $n+1$,
+discarding nonpositive successor heights. With $z_n=n-pT_*$,
+the scaled numerator $\mu S(\beta)$ has modulus at least
+\[
+      R_S=\left|\sum_n z_n A_n\right|-11\sum_n|A_n|
+\]
+at the final row. All paths in each group have the same future
+law. We apply \eqref{stop_phase_continuation} and
+$|h(z_n)-z_n|\le p$ to every continuation and pass to the limit.
+
+To interpolate in $\beta$, let $L$ be the first strict ascending
+record height of the forward walk and set $t=\E_Q3^{-L}$. Since
+the first bit gives $L=q$ with probability at least $p$, we have
+$1-t\ge p/3$. Summing over the number of records gives
+\[
+ \int 3^{-x}U^+(dx)=\frac1{1-t},\qquad
+ \int x3^{-x}U^+(dx)=\frac{\E_Q[L3^{-L}]}{(1-t)^2}
+                         \le\frac1{(1-t)\ln3}.
+\]
+The inequality uses $x\ln3\le3^x-1$. By harmonicity, a one at
+height $x$ has scaled weight $p h(x+q)\le p(x+1)$. Its phase has
+derivative of modulus $2\pi3^{-x}$ with respect to $\beta$.
+We sum first over positions of a one in a finite prefix and then
+over heights, using
+\[
+ U^+=\sum_{l\ge0}u_l^+.
+\]
+Passing to the limit gives a Lipschitz constant for $\mu S$ of
+at most
+\[
+           2\pi p\int (x+1)3^{-x}U^+(dx)\le6\pi(1+1/\ln3).
+\]
+The $500$ midpoints $(2j+1)/5400$, $0\le j<500$, cover $[0,5/27]$
+within $1/5400$. The interpolation error is below $0.0067$.
+
+\emph{The reverse sum.}
+Put $y_D=D+r-2+p-v$ and let $D_0$ be the first integer with
+$y_D>0$. Dividing out the common factor $\xi^{y_{D_0}}$ gives
+initial weights $\xi^{D-D_0}$. With the reverse $h$, the resulting
+denominator is bounded by
+\[
+ \sum_{j\ge0}(0.59)^j(j+1+q)<7.
+\]
+Since $D_0\le4$, omitting $D\ge55$ from the numerator costs at
+most
+\[
+ \sum_{D\ge55}D(0.59)^{D-4}<10^{-9}
+\]
+at every depth.
+
+After $l$ letters, the state $m=D-N_l$ has height
+\[
+ z_l(m)=m+r-2+p(l+1)-v.
+\]
+Thus paths from different $D$ can be combined. The update into
+this state at step $l$ is
+\[
+ A'_m=qA_m+pA_{m+1}\mathrm e(5\cdot3^{-m-1}/2^{l+1})
+\]
+with the modular convention. We discard nonpositive heights.
+Once $m$ is negative, it remains negative. A one entering such a
+state has angle $\beta3^{-z_l(m)}$ in turns, as required by the
+reverse rule in \eqref{stop_phase_continuation}.
+
+The least retained index after $l$ steps is
+\[
+   2-r-\lfloor p(l+1)\rfloor+\ind_{\{v\ge\{p(l+1)\}\}}.
+\]
+The index stays fixed or decreases by one at each step.
+Split $(0,1)$ at $\{pl\}$ for $1\le l\le T_*+1$. Within each
+open cell the retained states and amplitudes are fixed. For a cell
+with left endpoint $u$, set $b_m=m+r-2+p(T_*+1)-u$. Then
+$|h(z_{T_*}(m))-b_m|\le1$. For $m\ge0$, harmonicity bounds the
+modulus of the future sum by $h(z_{T_*}(m))$ even with modular
+phases. Hence the scaled reverse numerator has modulus at least
+$R_E-10^{-9}$, where at time $T_*$
+\[
+ R_E=\left|\sum_m b_m A_m\right|
+      -11\sum_{m<0}|A_m|-2(T_*+55)\sum_{m\ge0}|A_m|.
+\]
+
+\emph{Finite arithmetic and conclusion.}
+The program \texttt{checks/survivors.py} compiles
+\texttt{survivors.cpp}. The table gives the computed minima in
+millionths before the allowance for rounding.
+\[
+ \begin{array}{c|r|r}
+   \text{score}&\text{cells}&\text{minimum}\\ \hline
+   R_S&500&30524\\
+   R_E\ (r=-1)&1026&7604\\
+   R_E\ (r=0)&1026&20054
+ \end{array}
+\]
+Use $1/U$ as the unit, where $U=2^{56}$. In these units the
+integer parts of $p$ and $2\pi$ are $45463280049301993$ and
+$452751216129820177$. To reproduce them, use $40$ terms for each series in
+$\operatorname{atanh}(1/3)/\operatorname{atanh}(1/2)$ and
+$32\arctan(1/5)-8\arctan(1/239)$, with remainders at $1/k$
+below $2/k^{81}$. The partition errors are at most $(T_*+1)/U$.
+All computed gaps, including those at the endpoints, exceed twice
+this error. Thus the integer parts, order and strict tests are
+exact.
+
+Tabulate $f_l=3^{\lfloor pl\rfloor}/2^l$ using the ratios $1/2$
+and $3/2$. Truncation gives an error of at most $3l/U$ since
+every ratio of two $f_l$ is below three. For $l>0$ the first
+forward turn is $\beta/(3f_l)$. Divide by three for each successive
+count.
+
+In reverse, let $l$ be one plus the step number. If
+$m=2-\lfloor pl\rfloor$ is negative, start there with $5 f_l/27$
+and divide by three up to $m=-1$. For nonnegative $m$, lift
+$5/3^{m+1}$ modulo $2^l$ one bit at a time. If the last residue
+is $a$, the next bit is the parity of
+\[
+ (5-3^{m+1}a)/2^l.
+\]
+Adding this bit to the previous turn and halving keeps the error
+below $2/U$. In all cases the turn error is below $20000/U$.
+Indeed, both $f_l$ and its approximation exceed $0.33$, where
+$1/(3f)$ has derivative of modulus below four. The remaining
+division errors sum to less than $4/U$.
+
+Reduce the computed turn to a signed half turn and apply the
+same integer shift to the exact turn. Both angles have modulus
+below $3.142$ in radians. After conversion their difference is
+at most $(7\cdot20000+2)/U$.
+
+The Taylor remainder through degree $32$ is below $1/U$.
+Each term has at most one nonzero coordinate. Dividing by $U$
+and then by the term index $k$ amounts to a single truncation
+toward zero with denominator $Uk$. Each truncation propagates
+by a factor of at most $\exp(3.142)<24$. Summing these errors
+bounds the complex phase error by $200000/U$.
+
+The exact transfer contracts the sum norm, which is initially
+below $1/(1-0.59)<2.5$. Rounding the geometric starting weights
+costs less than $600/U$ in this norm. Indeed, the error in $\xi$
+is below $3/U$, so each new error is at most $0.59$ times the
+previous one plus $4/U$, and there are at most $53$ weights.
+
+While the computed norm is below three, the coefficient and phase
+errors cost $3(200000+2)/U$ per step. Under the same bound on the
+norm, rounding the rotations and mixtures costs at most $5/U$ for
+each of at most $1080$ states.
+Each signed right shift rounds down, with complex error below
+$\sqrt2/U$ per pair of coordinates. The accumulated error is
+below $10^{-8}$, which closes the induction.
+
+Heights of modulus below $1100$ have errors at most $2050/U$.
+Using integer square roots, round the central modulus down and
+the penalty moduli up. A computed score divided by $10^6$ exceeds
+the exact score by at most
+\[
+        (1100+2158)10^{-8}+(3\cdot2050+2)/U<10^{-4}.
+\]
+The Taylor partial sums are below $24U$ in integer units. The
+largest lift denominator is $3^{55}$. Before rescaling, the weighted
+component sums are below $3300U^2$ and fit in signed $128$ bits.
+After rescaling, the weighted sum has modulus below $10U$.
+Indeed, harmonicity and the initial mass bounds give the exact
+bound $(7+2.5)U$, allowing one unit of height per amplitude.
+The root trials are below $2^{62}$ before squaring.
+
+From each row deduct $10^{-4}$ and the corresponding interpolation
+or truncation error. The forward bound is $0.023724$ before
+division by $\mu\le p<0.631$. The reverse bounds are $0.007503999$
+and $0.019953999$ before division by at most seven. After division,
+the products strictly exceed the asserted constants. Right continuity
+and the existence of left limits extend these bounds to every phase,
+including contacts. The positive jumps follow from
+\eqref{stop_phase_size_jump} and the uniform lower bound on
+$1-\Re(S(u_m)B(u_m))$. The limiting law and the two lower limits
+follow from \cref{stop_phase_fourier,stop_phase_intervals}.
+\end{proof}

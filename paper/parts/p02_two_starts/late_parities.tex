@@ -1,27 +1,26 @@
 \section{Late parities at related starts}\label{sec:late_parities}
 
-How often do two paths have the same parity at a prescribed time
-$k$? They can agree for every input even when only half the pairs
-have coalesced with the prescribed offset by time $k$.
+Two paths can have the same parity at a prescribed time $k$ for every
+input even if only half the pairs have coalesced with the prescribed
+offset by time $k$.
 
-Take $Y$ uniform in $\Z_2$ and compare it with $3Y+1$, as in
-the example of $5$ and $16$ preceding \cref{theorem_c_pair_law}.
-Their initial parities are opposite.
-For odd $Y=5+2U$ we have
+Let $Y$ be uniform in $\Z_2$ and compare it with $3Y+1$, as in the
+example of $5$ and $16$ preceding \cref{theorem_c_pair_law}.
+The two starts have opposite parities. For odd $Y=5+2U$,
 \[
  T(5+2U)=8+3U=T(16+6U).
 \]
 The paths coalesce with offset one. For even $Y=2U$ the two sites
-at time one are $U$ and $9U+2$. These again have the same parity,
-but the odd counts are now $0$ and $1$, so the adjusted counts
-$0$ and $1+1$ differ.
+at time one are $U$ and $9U+2$. Their parities again agree, but the
+odd counts are $0$ and $1$, so the adjusted counts $0$ and $1+1$
+differ.
 
-We first maximize the absolute correlation of the two parity signs
-at time $k$ over all translations of an affine partner of $Y$.
-The bound will apply even when the intercept is determined by
-bits already read, as in \cref{lem_separated_scales}. We then
-use it to test a single orbit and to find the joint law of signs
-at finitely many polynomial inputs.
+We estimate the maximum absolute correlation of the parity signs at
+time $k$ as the intercept of an affine function of $Y$ varies. The
+bound applies even when the bits already read determine the intercept,
+as in \cref{lem_separated_scales}. We use it to test whether a single
+orbit reaches one and to find the joint law of the signs at finitely
+many polynomial inputs.
 
 \subsection{An affine partner}
 
@@ -29,14 +28,19 @@ at finitely many polynomial inputs.
 \label{late_parities_signs}
 Let $Y$ have Haar law on $\Z_2$, so it is uniform modulo every
 power of two. Write $\mathcal F_s$ for the information in its $s$
-lowest bits. For $k\ge0$ put $F_k(x)=(-1)^{e_k(x)}$, where $e_k(x)$
-is the parity of $T^kx$. For $a,b\in\Z_2$ define
+lowest bits. For $k\ge0$ define
+\[
+ F_k(x)=(-1)^{e_k(x)},
+\]
+where $e_k(x)$ is the parity of $T^kx$. For $a,b\in\Z_2$ define
 \[
  \Cor_k(a,b)=\E[F_k(Y)F_k(aY+b)],\qquad
  \Cor_k(a)=\max_{b\bmod 2^{k+1}}|\Cor_k(a,b)|.
 \]
 For $k\ge2$ and $d\in\Z$ put
-$\|d\|_k=\min_{r\in\Z}|d-2^{k-1}r|$.
+\[
+ \|d\|_k=\min_{r\in\Z}|d-2^{k-1}r|.
+\]
 \end{definition}
 
 The classical parity correspondence of Terras
@@ -46,12 +50,12 @@ The classical parity correspondence of Terras
 \[
  F_k(x+2^{k+1})=F_k(x),\qquad F_k(x+2^k)=-F_k(x)
 \]
-by \cref{lemma_parity_bijection}. Thus one full period suffices
-to compute the signed correlation. It equals one minus twice the
-fraction of disagreements. As with any event determined by finitely
-many low bits, this fraction is also the natural density among
-positive integers. We use $\nu_2$ on $\Z_2$ to count initial zero
-bits, with $\nu_2(0)=\infty$.
+by \cref{lemma_parity_bijection}. Over one full period the signed
+correlation equals one minus twice the fraction of disagreements.
+Since disagreement depends only on finitely many low bits, this
+fraction is also the natural density of disagreements among positive
+integers. We use $\nu_2$ on $\Z_2$ to count initial zero bits, with
+$\nu_2(0)=\infty$.
 
 \begin{lemma}[Powers of three modulo powers of two]%
 \label{late_parities_powers_of_three}
@@ -68,10 +72,11 @@ $\pm3^d$ with $d$ taken modulo $2^{k-1}$.
 \end{lemma}
 
 \begin{proof}
-For odd $i$, $3^i\equiv3\bmod 8$. Squaring adds two to the valuation
-of the difference from one, and every subsequent squaring adds one.
-Thus three has order $2^{k-1}$ and its powers miss $-1$ modulo eight.
-The two signs account for all $2^k$ odd residues.
+For odd $i$, $3^i\equiv3\bmod 8$. The first squaring adds two to
+the valuation of the difference from one, and each subsequent squaring
+adds one. Thus three has order $2^{k-1}$ and no power of three is
+$-1$ modulo eight. The two choices of sign account for all $2^k$ odd
+residues.
 \end{proof}
 
 The two signs in the representation of an odd multiplier give
@@ -104,10 +109,9 @@ disagreement probability tends to $1/2$ uniformly in $b$.
 
 \subsection{The count difference on common bits}
 
-For either choice of sign in $\pm3^d$, a signed count difference
-records how the ratio of the two slopes changes as we reveal the
-low bits. For the positive sign the first time this difference
-vanishes will control the correlation.
+For either sign in $\pm3^d$, a signed count difference records the
+change in the slope ratio as we reveal the low bits. For the positive
+sign the correlation depends on when this difference first vanishes.
 
 \begin{lemma}[The gap walk]\label{late_parities_gap_walk}
 Fix $\varepsilon\in\{1,-1\}$, $d\in\Z$, $b\in\Z_2$. Put
@@ -120,22 +124,22 @@ Given $\mathcal F_s$, each of $T^sY,T^sY'$ has Haar law and
 \begin{equation}\label{late_parities_ratio}
  T^sY'=\varepsilon3^{D_s}T^sY+B_s
 \end{equation}
-with $D_s\in\Z$ and $B_s\in\Z_2$ known. If $b$ is an ordinary integer
-and $d,D_s\ge0$, then $B_s$ is an ordinary integer.
-On each path separately the parities are independent fair bits.
-The walk $D_s$ is a martingale. The decision $M_s$ to move is
-$\mathcal F_s$-measurable, and on a move the increment is a fair
-sign given $\mathcal F_s$. For $n\ge0$,
+where $D_s\in\Z$ and $B_s\in\Z_2$ are determined by the revealed
+bits. If $b$ is an ordinary integer and $d,D_s\ge0$, then $B_s$ is
+an ordinary integer. On each path separately the parities are
+independent fair bits. The walk $D_s$ is a martingale. Its move
+indicator $M_s$ is $\mathcal F_s$-measurable, and on a move the
+increment is a fair sign given $\mathcal F_s$. For $n\ge0$,
 \begin{equation}\label{late_parities_conditional}
  \E[1-2M_{s+n}\mid\mathcal F_s]
  =\E[F_{s+n}(Y)F_{s+n}(Y')\mid\mathcal F_s]
  =\Cor_n(\varepsilon3^{D_s},B_s).
 \end{equation}
-When $\varepsilon3^{D_s}\ne1$, the conditional mean wait through the
-next move is at most $\nu_2(\varepsilon3^{D_s}-1)+2$. This is at most
-$4+\nu_2(D_s)$ for the positive sign and at most four for the negative
-sign. The conditional assertions hold also at almost surely finite
-stopping times.
+When $\varepsilon3^{D_s}\ne1$, the conditional mean time to the next
+move, including the move itself, is at most
+$\nu_2(\varepsilon3^{D_s}-1)+2$. The bound is at most $4+\nu_2(D_s)$
+for the positive sign and at most four for the negative sign. The
+conditional assertions also hold at almost surely finite stopping times.
 \end{lemma}
 
 \begin{proof}
@@ -148,35 +152,38 @@ $U$ has Haar law. By \cref{lemma_parity_bijection},
                   +\varepsilon3^{d+J_s(Y')}U .
  \end{aligned}
 \]
-The counts and the two constant terms are fixed by $r$. Both
-slopes are odd, so either site alone is uniform. Eliminating
-the common $U$ gives \eqref{late_parities_ratio}, including the
-integrality assertion by setting $U=0$. Each next parity is the
-low bit of $U$ or its complement, with the choice already known.
+The counts and the two constant terms are fixed by $r$. Both slopes
+are odd, so each site is uniform. Eliminating $U$ gives
+\eqref{late_parities_ratio}. Setting $U=0$ proves the integrality
+assertion. Each next parity is the low bit of $U$ or its complement,
+with the choice fixed by the revealed bits.
 Thus the parities differ exactly when $B_s$ is odd, and on this
 event their difference is a fair sign. Taking $T^sY$ as uniform
 input in \eqref{late_parities_ratio} gives
 \eqref{late_parities_conditional}.
 
-The next $u$ steps all hold precisely when the two sites have the same
-residue modulo $2^u$, or
+The walk stays at its current level for the next $u$ steps exactly
+when the sites agree modulo $2^u$, or equivalently when
 \[
  (\varepsilon3^{D_s}-1)T^sY+B_s\equiv0\pmod{2^u}.
 \]
-For $q=\nu_2(\varepsilon3^{D_s}-1)<\infty$ this has conditional
-probability at most $\min(1,2^{q-u})$. Summing over $u\ge0$ gives
-$q+2$, including the moving step. Use
-\cref{late_parities_powers_of_three} for the positive sign, clearing
-odd denominators for negative exponents. For the negative sign use
-$3^{D_s}\equiv1$ or $3\bmod8$. At a stopping time split according to
-its value.
+For $q=\nu_2(\varepsilon3^{D_s}-1)<\infty$ the conditional
+probability of this congruence is at most $\min(1,2^{q-u})$.
+Summing the bounds over $u\ge0$ gives $q+2$, including the moving
+step. For the positive sign, \cref{late_parities_powers_of_three}
+applies after clearing odd denominators for negative exponents.
+For the negative sign the bound follows from $3^{D_s}\equiv1$ or
+$3\bmod8$. At a stopping time we condition on its value.
 \end{proof}
 
 For $Y'=aY+b$ with any odd $a\in\Z_2$, the same proof gives the
-slope ratio $R_s=a3^{J_s(Y')-J_s(Y)}$. In this case the walk is
-$J_s(Y')-J_s(Y)$. Its move rule, the conditional correlation
-formula with multiplier $R_s$ and the mean wait bound
-$2+\nu_2(R_s-1)$ for $R_s\ne1$ still hold.
+slope ratio
+\[
+ R_s=a3^{J_s(Y')-J_s(Y)}.
+\]
+The walk $J_s(Y')-J_s(Y)$ obeys the same move rule. The conditional
+correlation formula holds with multiplier $R_s$, and the mean wait
+is at most $2+\nu_2(R_s-1)$ for $R_s\ne1$.
 More generally, if two sites are $A_iU+B_i$, $i=1,2$, with
 $A_i,B_i$ fixed by the history, $A_i$ odd and $U$ conditionally
 uniform, the second is an affine function of the first with
@@ -193,24 +200,26 @@ Uniformly in integers $n\ge0$ and $j\in\Z$,
 \end{lemma}
 
 \begin{proof}
-For $n\ge1$, disagreement requires failure of coalescence by $n$.
-Apply \cref{pair_low_digits,eng_pair_lemma} at $d=0$, $I=3^j$,
-where $\beta=\max(0,-j)$ and $\ln(2+3^j)\ll1+|j|$. For $n=0$ use
-the bound one.
+For $n\ge1$, the paths can disagree only if they have failed to coalesce
+by time $n$. Apply \cref{pair_low_digits,eng_pair_lemma} with $d=0$,
+$I=3^j$, so that $\beta=\max(0,-j)$ and $\ln(2+3^j)\ll1+|j|$.
+For $n=0$ the probability is at most one.
 \end{proof}
 
-To use the correlation formula we will need to avoid a small set
-of exceptional exponents. The following estimate bounds the mass
-that a walk with holds can put on any one of them. We allow the
-waiting times to depend on the past.
+To apply the correlation formula we need to bound the probability
+that the walk visits a small set of exceptional exponents at a given
+time. The next lemma bounds the mass at each exponent even when
+waiting times depend on the past.
 
 \begin{lemma}[Walks with holds]\label{late_parities_holds_concentration}
 Let the integer walk $(D_s)_{s\ge0}$ be adapted to a filtration
 $(\mathcal F_s)_{s\ge0}$. Assume that $\{D_{s+1}\ne D_s\}$ is
 $\mathcal F_s$-measurable and that on this event $D_{s+1}-D_s$ is a
-fair sign given $\mathcal F_s$. Put
-$h_s=\inf\{j\ge1:D_{s+j}\ne D_s\}$. Suppose that for some
-$\psi:\Z\to[1,\infty)$ and $A_0,L_0\ge1$,
+fair sign given $\mathcal F_s$. Define the time to the next move by
+\[
+ h_s=\inf\{j\ge1:D_{s+j}\ne D_s\}.
+\]
+Suppose that for some $\psi:\Z\to[1,\infty)$ and $A_0,L_0\ge1$,
 \[
  \E[h_s\mid\mathcal F_s]\le\psi(D_s),\qquad
  \sum_{i\in\mathcal J}\psi(i)\le A_0|\mathcal J|+L_0
@@ -226,15 +235,15 @@ $n\ge1$, $z\in\R$ and $r\ge1$,
 \end{lemma}
 
 \begin{proof}
-First we bound the expected time spent near the starting level.
-This forces both tails of the displacement to have positive mass
-on the scale $\sqrt n$. We then apply the same bound on shorter
-intervals of time.
+An upper bound on the expected time spent near the starting level
+forces both tails of the displacement to have positive mass on the
+scale $\sqrt n$. We apply the resulting probability bound on shorter
+time intervals.
 
 Condition on the history at $\nu$ and restart the time index at
-zero. The hypotheses hold at stopping times by splitting over their
-values. The increments are conditionally centered and bounded by one,
-so $\E(D_s-D_0)=0$ and $\E(D_s-D_0)^2\le s$.
+zero. The hypotheses extend to stopping times by conditioning on
+their values. The increments have conditional mean zero and absolute
+value at most one, so $\E(D_s-D_0)=0$ and $\E(D_s-D_0)^2\le s$.
 
 Let $N_i$ count the steps begun at $i$ before $n$, and $M_i'$ the
 moves from $i$ among them. Then
@@ -242,11 +251,12 @@ moves from $i$ among them. Then
  \E N_i\le\psi(i)(1+\E M_i'),\qquad
  \E M_i'=\E|D_n-i|-|D_0-i|\le\E|D_n-D_0|.
 \]
-There are at most $1+M_i'$ entries at $i$, including time zero if
-appropriate. Each entry at $s<n$ is known at time $s$ and contributes
-at most $h_s$ steps. Conditioning at entry gives the first bound.
-The identity follows from the conditional gain of $|D_s-i|$, equal
-to one on a move from $i$ and zero otherwise.
+There are at most $1+M_i'$ entries at $i$, counting time zero if the
+walk starts there. An entry at $s<n$ is known at time $s$ and
+contributes at most $h_s$ steps. Conditioning at each entry gives
+the first bound. For the identity, sum the conditional expected
+increments of $|D_s-i|$, which are one on moves from $i$ and zero
+otherwise.
 
 Take $\mathcal J=\{i\in\Z:|i-D_0|\le2\sqrt n\}$. At each $s<n$ the
 second moment bounds the probability of being outside $\mathcal J$
@@ -265,20 +275,22 @@ $X=\pm(D_n-D_0)$, centering and Cauchy--Schwarz give
 An interval of radius $b\sqrt n$ misses at least one of these tails.
 Its probability is therefore at most $q=1-b^2$.
 
-Induct on $n$ for all $r,z$. Put $R=r+L_0$,
+We induct on $n$ simultaneously for all $r,z$. Put $R=r+L_0$,
 $B=\max(1,c_0,b^{-2})$ and $t=\lceil BR^2\rceil$. If $t>n/2$, then
 $n<2(B+1)R^2$ and the assertion holds for large enough $c'$.
-Otherwise condition at $n-t$. The chance of finishing within $r$ of
-$z$ is at most $q$, since $r\le b\sqrt t$ and $t\ge c_0L_0^2$.
-Use this bound for $|D_{n-t}-z|\le H\sqrt t$ with $H\ge2$. In the
-range
+Otherwise condition at $n-t$. The probability of finishing within
+$r$ of $z$ is at most $q$ since $r\le b\sqrt t$ and $t\ge c_0L_0^2$.
+We use this estimate when $|D_{n-t}-z|\le H\sqrt t$ for a fixed
+$H\ge2$. In the range
 \[
  2^jH\sqrt t<|D_{n-t}-z|\le 2^{j+1}H\sqrt t,\qquad j\ge0,
 \]
-the required displacement exceeds $2^jH\sqrt t/2$, so the conditional
-second moment gives probability at most $4/(4^jH^2)$.
+the required displacement exceeds $2^jH\sqrt t/2$. The conditional
+second moment therefore bounds the probability of reaching the target
+interval by $4/(4^jH^2)$.
 
-Apply induction at $n-t$ to the enclosing intervals. For $u\ge1$,
+We apply the induction hypothesis at $n-t$ to the enclosing intervals.
+For $u\ge1$,
 \[
  \frac{u\sqrt t+L_0}{\sqrt{n-t}}
  \le K u\frac{R}{\sqrt n},\qquad K=\sqrt2(\sqrt{B+1}+1).
@@ -295,16 +307,16 @@ Choose $H$ large and then $\alpha>0$ small to make this less than one.
 
 \subsection{The Fourier mass of a parity sign}
 
-A translation by $(4/3)^p$ leaves the first $2p$ bits unchanged.
-At time $2p$ it has become a translation by a power of three,
-with exponent centered at zero. Thus \cref{late_parities_translation}
-can detect frequencies carrying most of the squared Fourier mass
-of $F_\ell$. A large correlation requires the multiplier to send
-one such frequency to another.
+Translating the start by $(4/3)^p$ preserves the first $2p$ bits.
+At time $2p$ the two sites differ by a power of three whose exponent
+has mean zero. We use \cref{late_parities_translation} to locate a
+set of frequencies carrying most of the squared Fourier mass of
+$F_\ell$. A large correlation requires the multiplier to send one
+such frequency to another.
 
-Use the normalized Fourier transform on residues modulo $M$, with
-$\mathrm e(v)=\exp(2\pi\mathrm i v)$. In $\mathrm e(\xi x/M)$ we
-reduce $x\in\Z_2$ modulo the power of two $M$ before dividing.
+We use the normalized Fourier transform on residues modulo $M$ and
+write $\mathrm e(v)=\exp(2\pi\mathrm i v)$. In $\mathrm e(\xi x/M)$
+we reduce $x\in\Z_2$ modulo the power of two $M$ before dividing.
 
 \begin{lemma}[Few exceptional exponents]
 \label{late_parities_sparse_spectrum}
@@ -318,11 +330,13 @@ for both signs whenever $a\bmod 2^{\ell-1}\notin\mathcal B_\ell$.
 \end{lemma}
 
 \begin{proof}
-On residues modulo $M=2^{\ell+1}$ put
-$\widehat F_\ell(\xi)=\E[F_\ell(Y)\mathrm e(-\xi Y/M)]$ and draw
-$\xi$ with probabilities $|\widehat F_\ell(\xi)|^2$. Parseval gives
-total mass one. Only odd frequencies occur because translation by
-$M/2$ reverses the sign.
+On residues modulo $M=2^{\ell+1}$ define
+\[
+ \widehat F_\ell(\xi)=\E[F_\ell(Y)\mathrm e(-\xi Y/M)].
+\]
+Draw $\xi$ with probabilities $|\widehat F_\ell(\xi)|^2$. Parseval
+gives total mass one. Only odd frequencies occur because translation
+by $M/2$ reverses the sign.
 
 Put $m=\lfloor\ell/2\rfloor+1$. For $0\le p\le m$ take
 \[
@@ -330,17 +344,19 @@ Put $m=\lfloor\ell/2\rfloor+1$. For $0\le p\le m$ take
  \mathrm e(q_p)=\mathrm e(\xi a_p/M),\qquad
  -1/2\le q_p<1/2 .
 \]
-Then $q_m=0$ since $2m\ge\ell+1$. For $p<m$ fix the first $2p$
-bits of $Y$. They give $B=J_{2p}(Y)$ and leave $W=T^{2p}Y$ uniform.
+Then $q_m=0$ since $2m\ge\ell+1$. For $p<m$ condition on the first
+$2p$ bits of $Y$. These determine $B=J_{2p}(Y)$ and leave
+$W=T^{2p}Y$ uniform.
 By \cref{lemma_parity_bijection},
 \[
  T^{2p}(Y+a_p)=W+3^{B-p}.
 \]
 Before conditioning, $B$ has the binomial law with parameters
-$2p,1/2$, so $\E|B-p|\le\sqrt{p/2}$. Use
-$|\mathrm e(q_p)-1|\ge4|q_p|$ and apply Parseval to the difference
-of the translates. Then \cref{late_parities_translation} at the
-fixed exponent $B-p$, followed by averaging, gives
+$2p,1/2$, so $\E|B-p|\le\sqrt{p/2}$. The first inequality below
+uses $|\mathrm e(q_p)-1|\ge4|q_p|$, and the equality follows from
+Parseval applied to the difference of the translates. Applying
+\cref{late_parities_translation} with $B-p$ fixed and then averaging
+gives
 \begin{equation}\label{late_parities_phase}
  \begin{aligned}
  16\E_\xi q_p^2
@@ -352,14 +368,20 @@ fixed exponent $B-p$, followed by averaging, gives
 \end{equation}
 The numerators are $O(\ell^{1/4})$ and the sum of the reciprocal
 square roots is $O(\sqrt\ell)$. Hence
-$\sum_{p=0}^m\E_\xi q_p^2\ll\ell^{3/4}$.
+\[
+ \sum_{p=0}^m\E_\xi q_p^2\ll\ell^{3/4}.
+\]
 
 Since $4a_p=3a_{p+1}$, the numbers $c_p=4q_p-3q_{p+1}$ for
-$0\le p<m$ are integers of magnitude at most three. The expected
-number of nonzero $c_p$ is at most
-$\sum_{p<m}\E_\xi c_p^2\ll\ell^{3/4}$. Let $\Omega_\ell$ consist of
-the odd frequencies with at most $\ell^{7/8}$ nonzero $c_p$. The
-omitted mass $\delta_\ell$ is $O(\ell^{-1/8})$ by Markov's inequality.
+$0\le p<m$ are integers of magnitude at most three. Each nonzero
+integer contributes at least one to the sum of squares, so the
+expected number of nonzero $c_p$ is at most
+\[
+ \sum_{p<m}\E_\xi c_p^2\ll\ell^{3/4}.
+\]
+Let $\Omega_\ell$ consist of the odd frequencies with at most
+$\ell^{7/8}$ nonzero $c_p$. The omitted mass $\delta_\ell$ is
+$O(\ell^{-1/8})$ by Markov's inequality.
 The list of $c_p$ determines $q_0$ by backward substitution from
 $q_m=0$, hence determines $\xi$ since $a_0=1$. Consequently
 \[
@@ -367,55 +389,62 @@ $q_m=0$, hence determines $\xi$ since $a_0=1$. Consequently
  \le 2^{O(\ell^{7/8}\log_2\ell)} .
 \]
 
-Take as $\mathcal B_\ell$ all exponent classes for which
+Let $\mathcal B_\ell$ consist of the exponent classes for which
 $\pm3^a\xi\equiv\zeta\bmod M$ for some $\xi,\zeta\in\Omega_\ell$.
-By \cref{late_parities_powers_of_three}, $\zeta/\xi$ determines both
-sign and exponent class. Thus $\#\mathcal B_\ell\le(\#\Omega_\ell)^2$.
+By \cref{late_parities_powers_of_three}, $\zeta/\xi$ determines
+both the sign and the exponent class. Thus
+$\#\mathcal B_\ell\le(\#\Omega_\ell)^2$.
 Fourier inversion for $u=\pm3^a$ gives
 \[
  \Cor_\ell(u,b)=\sum_{\xi\bmod M}
  \widehat F_\ell(\xi)\overline{\widehat F_\ell(u\xi)}
  \,\mathrm e(\xi b/M).
 \]
-Outside the exceptional classes each term has $\xi$ or $u\xi$ outside
-$\Omega_\ell$. Multiplication by $u$ permutes the frequencies, so
-Cauchy--Schwarz bounds the sum of absolute values by $2\sqrt{\delta_\ell}$
-uniformly in $b$.
+Outside the exceptional classes, at least one of $\xi$ and $u\xi$
+lies outside $\Omega_\ell$ in each summand. Multiplication by $u$
+permutes the frequencies. Applying Cauchy--Schwarz separately to
+the two sets of terms bounds the sum of absolute values by
+$2\sqrt{\delta_\ell}$ uniformly in $b$.
 \end{proof}
 
 \subsection{The first tie and the correlation}
 
 \begin{proof}[Proof of \cref{late_parities_affine_law}]
-For the positive sign, the main contribution comes from paths
-whose adjusted counts have tied. Before the tie, the bound on
-point masses and the Fourier estimate make the signed contribution
-negligible. They also give the speed of the walk up to the tie.
-Reflection then gives the probability of a tie, and the pair bound
-gives agreement soon afterwards for the choice $b=0$. We treat
-levels with exceptionally long waits separately.
+For the positive sign the main contribution comes from paths whose
+adjusted counts have tied. Before the first tie, the point mass and
+Fourier bounds make the signed contribution negligible. The same
+bounds determine how often the walk moves before the tie. Reflection
+then gives the probability of a tie, and for $b=0$ the pair bound
+gives agreement soon afterward. We treat levels with exceptionally
+long waits separately.
 
-For even $a$, translating $Y$ by $2^k$ reverses just the first sign.
+For even $a$, translating $Y$ by $2^k$ reverses only the first sign.
 For odd $a$ a change of variable gives
-$\Cor_k(a,b)=\Cor_k(a^{-1},-a^{-1}b)$. Inversion preserves the
-maximum over $b$ and the value at $b=0$. Since we need only the
-multiplier modulo $2^{k+1}$, \cref{late_parities_powers_of_three}
-lets us take $a=\varepsilon3^d$ in $\Z_2$ with
-$0\le d\le2^{k-2}$, using inversion if necessary.
+\[
+ \Cor_k(a,b)=\Cor_k(a^{-1},-a^{-1}b).
+\]
+Inversion preserves the maximum over $b$ and the value at $b=0$.
+Only the multiplier modulo $2^{k+1}$ matters, so by
+\cref{late_parities_powers_of_three} we may take $a=\varepsilon3^d$
+in $\Z_2$ with $0\le d\le2^{k-2}$, inverting if necessary.
 
-Use the notation of \cref{late_parities_gap_walk}. For the positive
-sign let $\tau=\inf\{s\ge0:D_s=0\}$. At this time the slopes in
-the unread quotient agree. The sites may still differ by $B_\tau$.
-For the negative sign the slopes can never agree and we put
-$\tau=\infty$.
+In the notation of \cref{late_parities_gap_walk}, for the positive
+sign let
+\[
+ \tau=\inf\{s\ge0:D_s=0\}.
+\]
+At this time the slopes in the unread quotient agree. The sites
+may still differ by $B_\tau$. For the negative sign the slopes
+can never agree, so we put $\tau=\infty$.
 
 \emph{Before the first tie.}
 For the positive sign assume for now that
 \begin{equation}\label{late_parities_range}
  \nu_2(i)\le k^{1/4}\qquad(i\in\Z_{>0},\ |i-d|\le k).
 \end{equation}
-This bounds the mean waits at all levels reachable before the tie
-through time $k$. For the negative sign the mean waits are bounded
-by four without any restriction. Put
+This bounds the mean waits at all levels the walk can reach by
+time $k$ before its first tie. For the negative sign the mean waits
+are at most four without any restriction. Set
 $\ell=\lfloor(\log_2 k)/2\rfloor$. We claim that
 \begin{equation}\label{late_parities_before}
  \E\bigl[\ind_{\{\tau>t\}}\Cor_\ell(\varepsilon3^{D_t})\bigr]
@@ -423,12 +452,13 @@ $\ell=\lfloor(\log_2 k)/2\rfloor$. We claim that
 \end{equation}
 uniformly in $t,d,b$ in these ranges.
 
-Continue the walk from $\tau\wedge k$ by independent fair unit steps,
-revealing the new signs one at a time. This can only shorten a wait
-begun earlier. In \cref{late_parities_holds_concentration} take
-$\psi(i)=4$ except that for the positive sign we take $4+\nu_2(i)$ on
-the range in \eqref{late_parities_range}. The wait bounds follow
-from \cref{late_parities_gap_walk}. In any interval $\mathcal J$ the
+From $\tau\wedge k$ onward, continue the walk by independent fair
+unit steps, revealing the new signs one at a time. This can only
+shorten a wait already in progress. In
+\cref{late_parities_holds_concentration} take $\psi(i)=4$ except
+that for the positive sign we use $4+\nu_2(i)$ on the range in
+\eqref{late_parities_range}. The wait bounds follow from
+\cref{late_parities_gap_walk}. In any interval $\mathcal J$ the
 extra sum is at most
 \[
  \sum_{1\le j\le k^{1/4}}(|\mathcal J|/2^j+1)
@@ -436,15 +466,19 @@ extra sum is at most
 \]
 by counting multiples of $2^j$. Thus $A_0=5$ and $L_0=k^{1/4}$
 suffice. Applying the lemma with radius one gives
-$\Pr(\tau>t,D_t=i)\ll k^{-\alpha/8}$ for every $i$.
+\[
+ \Pr(\tau>t,D_t=i)\ll k^{-\alpha/8}
+\]
+for every $i$.
 
-For fixed $B>1$ there are only $k^{o(1)}$ integers in
-$|i-d|\le B\sqrt k$ belonging to the exceptional classes of
-\cref{late_parities_sparse_spectrum}, since
-$2^{\ell-1}\asymp\sqrt k$. Their total probability before the tie is
-$o(1)$. Outside this interval the probability is at most $B^{-2}$
-by $\E(D_t-d)^2\le t$. Applying the sparse estimate to the remaining
-levels and then letting $B$ grow proves \eqref{late_parities_before}.
+For fixed $B>1$, only $k^{o(1)}$ integers in $|i-d|\le B\sqrt k$
+belong to the exceptional classes of \cref{late_parities_sparse_spectrum},
+since $2^{\ell-1}\asymp\sqrt k$. At the given time the probability of being
+at one of these levels and still awaiting the first tie is $o(1)$.
+The probability of lying outside the interval is at most $B^{-2}$
+by $\E(D_t-d)^2\le t$.
+Applying the Fourier estimate to the remaining levels and then
+letting $B$ grow proves \eqref{late_parities_before}.
 Now \eqref{late_parities_conditional} at $s=k-\ell$, $n=\ell$ gives
 \begin{equation}\label{late_parities_survival}
  \E\bigl[\ind_{\{\tau>k-\ell\}}F_k(Y)F_k(Y')\bigr]=o(1).
@@ -452,46 +486,51 @@ Now \eqref{late_parities_conditional} at $s=k-\ell$, $n=\ell$ gives
 This proves the negative case.
 
 \emph{The time to a tie.}
-Take the positive sign under \eqref{late_parities_range}. For the
-number $Q_u=\sum_{s<u}M_s$ of moves and any integers $m\le k$ with
-$m\sim k$ we have
+Assume the positive sign and \eqref{late_parities_range}. Write
+\[
+ Q_u=\sum_{s<u}M_s
+\]
+for the number of moves. For integers $m\le k$ with $m\sim k$ we have
 \begin{equation}\label{late_parities_clock}
  \E|Q_{m\wedge\tau}-(m\wedge\tau)/2|=o(k).
 \end{equation}
-Indeed the expression inside absolute values differs by at most
+The expression inside the absolute values differs by at most
 $2\ell$ from
 \[
  \sum_{0\le t<m-\ell}\ind_{\{\tau>t\}}(M_{t+\ell}-1/2).
 \]
-Only the initial $\ell$ terms and at most $\ell$ terms from the tie
-onward can differ. By \eqref{late_parities_conditional} the conditional
-mean of each summand given $\mathcal F_t$ has absolute value at most
-$\ind_{\{\tau>t\}}\Cor_\ell(3^{D_t})/2$. The sum of these bounds has
-expectation $o(k)$ by \eqref{late_parities_before}, using the trivial
-bound for $t<k^{3/4}$. Subtract the conditional means. Each new term
-is bounded by one and measurable at time $t+\ell$, so two terms at
-distance at least $\ell$ are orthogonal. Their sum has second moment
-$O(k\ell)$, proving \eqref{late_parities_clock}.
+The two sums can differ only in the initial $\ell$ terms and at most
+$\ell$ terms from the tie onward. By \eqref{late_parities_conditional}
+the conditional mean of each summand given $\mathcal F_t$ has absolute
+value at most $\ind_{\{\tau>t\}}\Cor_\ell(3^{D_t})/2$. The sum of these
+bounds has expectation $o(k)$ by \eqref{late_parities_before}, using
+the trivial bound for $t<k^{3/4}$. Subtract the conditional means.
+Each centered term is bounded by one and measurable at time $t+\ell$,
+so terms at distance at least $\ell$ are orthogonal. The sum of the
+centered terms has second moment $O(k\ell)$, proving
+\eqref{late_parities_clock}.
 
-To generate the path, decide whether to move before reading each
-new bit. On a move use the next of a sequence of independent fair
-signs to choose the increment. It fixes the bit since the two
-parities are opposite. On a hold use a separate sequence of
-independent fair bits. Let $H$ be the first time the simple symmetric
-walk of the move signs, started at zero, reaches $-d$. Include step
-zero and continue the signs freely. On $\tau\le m$ we have
-$H=Q_\tau$, and on $\tau>m$ we have $H>Q_m$. Hence for any fixed
+We decide whether to move before reading each new bit. On a move,
+the next sign in a sequence of independent fair signs gives the
+increment. The sign fixes the bit since the two parities are opposite.
+On a hold we use a separate sequence of independent fair bits. Let
+$H$ be the first time the simple symmetric walk of the move signs,
+started at zero, reaches $-d$. We include time zero and continue
+the sequence of signs beyond the observed moves. On $\tau\le m$ we
+have $H=Q_\tau$, and on $\tau>m$ we have $H>Q_m$. Hence for fixed
 $0<\eta<1/2$, \eqref{late_parities_clock} and Markov's inequality give
 \[
  \Pr(H\le(1/2-\eta)k)-o(1)\le\Pr(\tau\le m)
  \le\Pr(H\le(1/2+\eta)k)+o(1).
 \]
-This comparison permits dependence between the signs and their number.
+This comparison allows the move count to depend on the signs.
 Along any sequence with $d/\sqrt k\to c\in[0,\infty]$,
-\cref{lem_reflection_zeros}\textup{(i)} gives $\Pr(H\le u k)\to
-\erfc(c/\sqrt{2u})$ for fixed $u>0$, with $\erfc(\infty)=0$.
-The formula holds also for $d=0$ since then $H=0$. Letting $\eta$
-decrease to zero yields
+\cref{lem_reflection_zeros}\textup{(i)} gives
+\[
+ \Pr(H\le u k)\to \erfc(c/\sqrt{2u})
+\]
+for fixed $u>0$, with $\erfc(\infty)=0$. The formula also holds
+for $d=0$ since then $H=0$. Letting $\eta$ decrease to zero yields
 \begin{equation}\label{late_parities_tie}
  \Pr(\tau\le m)\longrightarrow\erfc(c)
 \end{equation}
@@ -499,28 +538,38 @@ for every sequence of intercepts $b$.
 
 \emph{Agreement after a tie.}
 By \eqref{late_parities_survival} and \eqref{late_parities_tie}
-at $m=k-\ell$ we have $|\Cor_k(3^d,b)|\le\erfc(c)+o(1)$.
-For attainment set $b=0$ and take $m=k-\lfloor\sqrt k\rfloor$.
-By \eqref{late_parities_tie} the probability of $m<\tau\le k-\ell$
-tends to zero. For $X=Y,Y'$, the recursion in
-\cref{def_state_offset_correction} and the fair next parity give
+at $m=k-\ell$,
+\[
+ |\Cor_k(3^d,b)|\le\erfc(c)+o(1).
+\]
+To attain this bound asymptotically, set $b=0$ and take
+$m=k-\lfloor\sqrt k\rfloor$. By \eqref{late_parities_tie} the
+probability of $m<\tau\le k-\ell$ tends to zero. For $X=Y,Y'$,
+the recursion in \cref{def_state_offset_correction} and the fair
+next parity give
 \[
  \E[U_{s+1}(X)\mid\mathcal F_s]=U_s(X)+1/4.
 \]
-At a tie the coefficients of $Y$ in the two sites agree. Since
-$b=0$, only the offsets remain in the difference
-$B_\tau=U_\tau(Y')-U_\tau(Y)$. This is an ordinary integer by
-\cref{late_parities_gap_walk}. The offsets are nonnegative.
-Stopping at $\nu=\tau\wedge m$ by \cref{lem_probability_stopping} gives
+At a tie the coefficients of $Y$ in the two sites agree. Since $b=0$,
+the site difference is
+\[
+ B_\tau=U_\tau(Y')-U_\tau(Y).
+\]
+This difference is an ordinary integer by \cref{late_parities_gap_walk}.
+The offsets are nonnegative. Stopping at $\nu=\tau\wedge m$ by
+\cref{lem_probability_stopping} gives
 \[
  \E[U_\nu(Y')+U_\nu(Y)]=\E\nu/2\le k/2,\qquad
  \Pr(\tau\le m,\ |B_\tau|>k^2)\le 1/(2k).
 \]
 On $\{\tau\le m,\ |B_\tau|\le k^2\}$ condition at $\tau$. The sites
 are a uniform input and its translate by $B_\tau$. By
-\cref{pair_low_digits,eng_pair_lemma} at count offset zero and
+\cref{pair_low_digits,eng_pair_lemma} with count offset zero and
 intercept $B_\tau$, the conditional probability of disagreement at
-time $k$ is $O(\sqrt{\ln(2+k^2)/(k-m)})=o(1)$.
+time $k$ is
+\[
+ O(\sqrt{\ln(2+k^2)/(k-m)})=o(1).
+\]
 Together with \eqref{late_parities_survival} this proves
 $\Cor_k(3^d,0)\to\erfc(c)$. Every sequence has a subsequence along
 which $d/\sqrt k$ converges in $[0,\infty]$, proving uniformity under
@@ -544,21 +593,24 @@ Thus the product of the final signs is
 \begin{equation}\label{late_parities_flip}
  F_n(W)F_n(3^jW+B)(-1)^{e_0(W)}.
 \end{equation}
-If $|j|\le n^{3/4}$, translate the uniform $W$ by one. The last sign
-reverses. By \cref{late_parities_translation} the probability of a
-change in either other sign is $O(\sqrt{(1+|j|)/n})=o(1)$, as both
-arguments are uniform and their shifts are $1$ and $3^j$. Averaging
-with the translate gives mean $o(1)$ in \eqref{late_parities_flip}.
+If $|j|\le n^{3/4}$, translate the uniform $W$ by one. The last
+factor changes sign. By \cref{late_parities_translation} the
+probability that either of the other signs changes is
+$O(\sqrt{(1+|j|)/n})=o(1)$, since both arguments are uniform and
+their shifts are $1$ and $3^j$. Averaging the product with its
+translate gives mean $o(1)$ in \eqref{late_parities_flip}.
 
-Otherwise condition on the low bit of $W$. The last sign is fixed
-and after one step from $W,3^jW+B$ the new exponent is
-$i=j+e_0(3^jW+B)-e_0(W)$. Thus $|i-j|\le1$. By
-\eqref{late_parities_conditional} and inversion the absolute conditional
-mean is bounded by $\Cor_{n-1}(3^{|i|})$. Now
-$|i|/\sqrt{n-1}\to\infty$ and $|i|\le2k+1<2^{n-3}$ for large $k$.
-Every positive integer within $n-1$ of $|i|$ has valuation at most
-$\log_2(3k+1)<(n-1)^{1/4}$. Thus \eqref{late_parities_range}
-holds at length $n-1$ and the bound already proved gives $o(1)$
+Otherwise condition on the low bit of $W$. This fixes the last
+sign, and after one step from $W,3^jW+B$ the new exponent is
+\[
+ i=j+e_0(3^jW+B)-e_0(W).
+\]
+Thus $|i-j|\le1$. By \eqref{late_parities_conditional} and inversion
+the absolute conditional mean is at most $\Cor_{n-1}(3^{|i|})$.
+Now $|i|/\sqrt{n-1}\to\infty$ and $|i|\le2k+1<2^{n-3}$ for large
+$k$. Every positive integer within $n-1$ of $|i|$ has valuation at
+most $\log_2(3k+1)<(n-1)^{1/4}$. Thus \eqref{late_parities_range}
+holds at length $n-1$, and the case already proved gives $o(1)$
 uniformly.
 \end{proof}
 
@@ -566,18 +618,18 @@ uniformly.
 
 Fix $x$ and compare the starts $2^hu+x$ and $2^hu+1$ as $u$
 varies. Their first $h$ parities agree with those of $x$ and $1$,
-respectively. After $h$ steps the odd counts give the exponents
-of three multiplying the common $u$.
+respectively. After $h$ steps the coefficients of $u$ are powers
+of three with the respective odd counts as exponents.
 
-For example, $5\mapsto8\mapsto4\mapsto2\mapsto1$ has one odd
-departure. For even $h\ge4$ the paths from $5$ and $1$ both end
-at $1$, with odd counts $h/2-1$ and $h/2$. Hence the two paths
-lifted from these starts reach
+For example, the path $5\mapsto8\mapsto4\mapsto2\mapsto1$ has one
+odd departure. For even $h\ge4$ the paths from $5$ and $1$ both end
+at $1$, with odd counts $h/2-1$ and $h/2$. Hence the two lifted
+paths reach
 \[
  Y=1+3^{h/2-1}u,\qquad 1+3^{h/2}u=3Y-2
 \]
-by \cref{lemma_parity_bijection}. The late comparison uses the
-intercept $-2$.
+by \cref{lemma_parity_bijection}. The affine relation between the
+sites has intercept $-2$.
 
 \begin{proposition}[A parity test for one orbit]
 \label{lifts_parity_criterion}
@@ -600,16 +652,17 @@ $x$ is equivalent to the Collatz conjecture and remains open.
 \end{proposition}
 
 \begin{proof}
-Choose $u$ uniformly from the list and put $k=j+1$. By
-\cref{lemma_parity_bijection} the sites at time $h$ are
+Choose $u$ uniformly from the integers in the definition of the
+count and put $k=j+1$. By \cref{lemma_parity_bijection} the sites at
+time $h$ are
 \[
  T^hx+3^{J_h(x)}u,\qquad 1+3^{h/2}u
 \]
-since $h$ is even. The $4h=2^{k+1}$ choices of $u$ supply the $k$
-further steps and the bit for the final parity. Write the two sites
-in order of increasing exponent as $C+3^au$ and $C'+3^{a+d}u$,
-breaking ties either way. Thus $d=|J_h(x)-h/2|$. The first site $Y$
-is uniform modulo $2^{k+1}$, since $3^a$ is odd. The second is
+since $h$ is even. The $4h=2^{k+1}$ choices of $u$ supply the bits
+for $k$ further steps and one more bit for the final parity. Order
+the sites by increasing exponent as $C+3^au$ and $C'+3^{a+d}u$,
+breaking ties arbitrarily. Then $d=|J_h(x)-h/2|$. The first site
+$Y$ is uniform modulo $2^{k+1}$ since $3^a$ is odd. The second is
 $3^dY+I$ with $I=C'-3^dC$. Consequently
 \[
  \frac{N_j(x)}{4h}=\frac{1-\Cor_k(3^d,I)}2.
@@ -623,39 +676,40 @@ For a miss, \cref{lemma_odd_frequency} gives
 $d\ge0.114h-\log_2 x$, so $d/\sqrt k\to\infty$ for fixed $x$.
 Also $d\le h/2$ and $2^{k-1}=h$, so $\|d\|_k=d$.
 Hence \cref{late_parities_affine_law} gives $\Cor_k(3^d)=o(1)$.
-The limits lie strictly on opposite sides of $1/4$, proving the
-criterion.
+The limiting fractions of disagreements for visitors and misses lie
+strictly on opposite sides of $1/4$, which proves the criterion.
 \end{proof}
 
 \begin{remark}[Scope of the test]\label{lifts_parity_criterion_scope}
 The criterion concerns arbitrarily large $j$ for each fixed $x$.
-It supplies no general finite stopping rule. The case of a miss
-would be empty if the conjecture held.
+It gives no general finite stopping rule. If the conjecture holds,
+there are no misses.
 \end{remark}
 
 \subsection{Polynomial inputs with varying coefficients}
 
-What can we infer about $Q$ if $Y$ and $Q(Y)+b$ have a large
-parity correlation? We fix a degree bound and allow every
-coefficient of $Q$ to vary with $k$. Revealing enough bits turns
-the two sites into affine functions of the remaining bits, with
-slope ratio determined in part by $Q'$. We will count how often
-$Q'$ can take the required values.
+We ask what restrictions a large parity correlation places on a
+polynomial $Q$ when the two starts are $Y$ and $Q(Y)+b$. We fix a
+degree bound and allow every coefficient of $Q$ to vary with $k$.
+Once we reveal enough bits, both sites are affine in the remaining
+bits to the precision needed for the final parity. The slope ratio
+depends in part on $Q'$, so we count how often $Q'$ can take the
+required values.
 
 \begin{lemma}[Few roots modulo powers of two]\label{late_parities_few_roots}
-Let $m\ge1$ be an integer and $Q\in\Z_2[t]$ a polynomial of
-degree less than $m$ with a coefficient of
-valuation at most $u$. For positive integers $h,\ell$ with
-$\ell>u+(m-1)(h-1)$, the solutions of $Q(x)\equiv0\bmod 2^\ell$
-lie in at most $m-1$ classes modulo $2^h$.
+Let $m\ge1$ be an integer and $Q\in\Z_2[t]$ a polynomial of degree
+less than $m$. Suppose some coefficient has valuation at most $u$.
+For positive integers $h,\ell$ with $\ell>u+(m-1)(h-1)$, the
+solutions of $Q(x)\equiv0\bmod 2^\ell$ lie in at most $m-1$ classes
+modulo $2^h$.
 \end{lemma}
 
 \begin{proof}
-Otherwise interpolate $Q$ at $m$ solutions in distinct classes.
-Each denominator in the Lagrange formula has valuation at most
-$(m-1)(h-1)$, while every numerator is divisible coefficientwise
-by $2^\ell$. Every coefficient of $Q$ would have valuation exceeding
-$u$.
+If the assertion fails, interpolate $Q$ at $m$ solutions in distinct
+classes. Each denominator in the Lagrange formula has
+valuation at most $(m-1)(h-1)$, while every numerator is divisible
+coefficientwise by $2^\ell$. Every coefficient of $Q$ would then have
+valuation exceeding $u$.
 \end{proof}
 
 For $Q\in\Z_2[t]$ and an integer $s\ge0$ put
@@ -663,9 +717,9 @@ For $Q\in\Z_2[t]$ and an integer $s\ge0$ put
  A_{k,s}(Q)=\max_{b\bmod 2^{k+1}}
  \E\bigl|\E[F_k(Y)F_k(Q(Y)+b)\mid\mathcal F_s]\bigr| .
 \]
-The same translate $b$ is used for all prefixes. We take the
-absolute value separately on each prefix. For $s=0$ this is just
-the largest absolute correlation over translates.
+We use one translate $b$ for all prefixes and take the absolute
+value separately on each prefix. For $s=0$ this gives the largest
+absolute correlation over translates.
 
 \begin{proposition}[An inverse theorem for polynomials]%
 \label{late_parities_polynomial_inverse}
@@ -686,15 +740,15 @@ $A_{k,s}(Q)\ge\delta$ implies the coefficientwise congruence
 
 \begin{proof}
 Suppose $A_{k,s}(Q)\ge\delta$ and fix a maximizing $b$. We first
-show that $Q'$ must agree with small powers of three on many
-residue classes. We then choose the number of revealed bits to
-make this impossible if $k-\tau_Q$ is large.
+show that $Q'$ must agree with powers of three of small exponent on
+many residue classes. We then choose how many bits to reveal so that
+too few such classes exist if $k-\tau_Q$ is large.
 
 \emph{The derivative condition.}
-Take $s\le n\le k$ with $\tau_Q+2n\ge k+1$ and put $\ell=k+1-n$.
-Write $Y=r+2^nU$ with $0\le r<2^n$. Every term of degree at least
-two in $U$ carries a factor $2^{\tau_Q+2n}$ when $\tau_Q<\infty$.
-For an affine polynomial there are no such terms. Thus
+Choose $s\le n\le k$ with $\tau_Q+2n\ge k+1$ and put $\ell=k+1-n$.
+Write $Y=r+2^nU$ with $0\le r<2^n$. In the expansion, each term of
+degree at least two in $U$ has a factor $2^{\tau_Q+2n}$ when
+$\tau_Q<\infty$. An affine polynomial has no such terms. Thus
 \[
  Q(Y)\equiv Q(r)+2^nQ'(r)U\pmod{2^{k+1}} .
 \]
@@ -709,15 +763,16 @@ in the first with slope
 \[
  a=Q'(r)3^{J_n(Q(r)+b)-J_n(r)} .
 \]
-This also covers an even derivative. At the remaining date $k-n$
-the absolute conditional correlation is at most $\Cor_{k-n}(a)$.
-Since $\mathcal F_s\subseteq\mathcal F_n$, the triangle inequality
-gives $\E_r\Cor_{k-n}(a)\ge\delta$. Thus $\Cor_{k-n}(a)\ge\delta/2$
-on at least a fraction $\delta/2$ of the residues $r$.
+The formula also covers an even derivative. After the remaining
+$k-n$ steps the absolute conditional correlation is at most
+$\Cor_{k-n}(a)$. Since $\mathcal F_s\subseteq\mathcal F_n$, the
+triangle inequality for conditional expectations gives
+$\E_r\Cor_{k-n}(a)\ge\delta$. Thus $\Cor_{k-n}(a)\ge\delta/2$ for
+at least a fraction $\delta/2$ of the residues $r$.
 Choose an integer $B_\delta$ such that $\erfc(B_\delta)<\delta/4$.
 For large $\ell$, \cref{late_parities_affine_law} forces
-$a\equiv3^d\bmod 2^\ell$ with $|d|\le B_\delta\sqrt{k-n}$ there.
-Since the two counts differ by at most $n$, we obtain
+$a\equiv3^d\bmod 2^\ell$ with $|d|\le B_\delta\sqrt{k-n}$ on
+these residues. Since the two counts differ by at most $n$, we obtain
 \begin{equation}\label{late_parities_derivative}
  Q'(r)\equiv3^j\pmod{2^\ell},\qquad |j|\le n+B_\delta\sqrt k
 \end{equation}
@@ -730,35 +785,44 @@ Suppose $k-\tau_Q\to\infty$ along such a sequence. Take
  p=\ell-\tau_Q=\left\lfloor\frac{k+1-\tau_Q}{2}\right\rfloor .
 \]
 Then $n\ge s$ eventually. Since $Q'(r)\equiv c_1\bmod 2^{\tau_Q}$,
-there are only $O_\delta(1+k2^{-\tau_Q})=O_\delta(1+k-\tau_Q)$
-possible $j$ in \eqref{late_parities_derivative}. Indeed for
-$\tau_Q\ge3$ they lie in a single class modulo $2^{\tau_Q-2}$ by
-\cref{late_parities_powers_of_three}. For $\tau_Q<3$ count the whole
-interval. The second estimate follows from
+the number of possible exponents is
+\[
+ O_\delta(1+k2^{-\tau_Q})=O_\delta(1+k-\tau_Q).
+\]
+Indeed, the possible values of $j$ in \eqref{late_parities_derivative}
+lie, for $\tau_Q\ge3$, in a single class modulo $2^{\tau_Q-2}$ by
+\cref{late_parities_powers_of_three}. For $\tau_Q<3$ we count
+the whole interval. The second estimate follows from
 $k2^{-\tau_Q}\le k-\tau_Q+\tau_Q2^{-\tau_Q}$.
 
-Fix $j$ and let $u=\lfloor\log_2 m\rfloor$. For an $i\ge2$ attaining
-$\tau_Q$, the coefficient of $t^{i-1}$ in $Q'-3^j$ has valuation
-$\tau_Q+\nu_2(i)\le\tau_Q+u$. For large $p$ take
-$h=\lceil(p-u)/(m-1)\rceil$. Then
-$(m-1)(h-1)<p-u$, so \cref{late_parities_few_roots} gives at most
-$m-1$ classes modulo $2^h$ for this $j$. Since $h\le p\le n$, all
-the choices together cover a fraction
-$O_{m,\delta}((1+k-\tau_Q)2^{-h})=o(1)$, a contradiction.
+Fix $j$ and let $u=\lfloor\log_2 m\rfloor$. Choose an index $i\ge2$
+attaining $\tau_Q$. The coefficient of $t^{i-1}$ in $Q'-3^j$ has
+valuation $\tau_Q+\nu_2(i)\le\tau_Q+u$. For large $p$ take
+$h=\lceil(p-u)/(m-1)\rceil$. Then $(m-1)(h-1)<p-u$, so
+\cref{late_parities_few_roots} gives at most $m-1$ classes modulo
+$2^h$ for this $j$. Since $h\le p\le n$, all the choices together
+cover a fraction
+\[
+ O_{m,\delta}((1+k-\tau_Q)2^{-h})=o(1),
+\]
+contradicting the positive lower bound on the fraction of residues.
 
-This proves the uniform decay. Equivalently,
-$A_{k,s}(Q)\ge\delta$ forces $\tau_Q\ge k-c_*$ for some integer
-$c_*=c_*(m,s,\delta)\ge s$. We can now repeat the derivative
-argument at the fixed cut $n=c_*+1$. For large $k$ the precision
-$\ell=k-c_*$ tends to infinity and $Q'(r)\equiv c_1\bmod2^\ell$.
-Taking any of the residues in \eqref{late_parities_derivative} gives
-the coefficientwise congruence with $d=j$ and $c'=c_*+1+B_\delta$.
+The uniform decay just proved means that $A_{k,s}(Q)\ge\delta$
+forces $\tau_Q\ge k-c_*$ for some integer $c_*=c_*(m,s,\delta)\ge s$.
+We repeat the derivative argument at the fixed cut $n=c_*+1$.
+As $k$ grows, the precision $\ell=k-c_*$ tends to infinity and
+$Q'(r)\equiv c_1\bmod2^\ell$. Any residue in
+\eqref{late_parities_derivative} now gives the coefficientwise
+congruence with $d=j$ and $c'=c_*+1+B_\delta$.
 \end{proof}
 
 The correlation can equal one for bounded $k-\tau_Q$. For $k\ge1$
-take $Q(t)=t+2^{k-1}t^2(t-1)^2$. Here $\tau_Q=k-1$, yet $Q(t)$
-agrees with $t$ modulo $2^{k+1}$ at every input since $t(t-1)$
-is even.
+take
+\[
+ Q(t)=t+2^{k-1}t^2(t-1)^2.
+\]
+Here $\tau_Q=k-1$, yet $Q(t)$ agrees with $t$ modulo $2^{k+1}$
+at every input since $t(t-1)$ is even.
 
 \begin{corollary}[A fixed integral polynomial]
 \label{late_parities_integral}
@@ -776,24 +840,24 @@ congruence for the linear coefficient gives
  3^{\max(-d,0)}c_1\equiv3^{\max(d,0)}\pmod{2^{k-c'}},
  \qquad |d|\le c'\sqrt k .
 \]
-The difference has magnitude at most $(1+|c_1|)3^{c'\sqrt k}$,
-less than $2^{k-c'}$ for large $k$. Thus it vanishes. Since $c_1$
-is integral, $d\ge0$ and $c_1=3^d$. For this slope and the fixed
-intercept $c+b$, \cref{pair_low_digits,eng_pair_lemma} give agreement
-with probability tending to one. The signed correlation therefore
-tends to one and so does its absolute maximum. In all other cases
-the maximum tends to zero, bounding the signed value in magnitude.
+The integer difference has magnitude at most $(1+|c_1|)3^{c'\sqrt k}$,
+less than $2^{k-c'}$ for large $k$. Divisibility by the modulus
+therefore forces equality. Since $c_1$ is integral, $d\ge0$ and
+$c_1=3^d$. For this slope and the fixed intercept $c+b$,
+\cref{pair_low_digits,eng_pair_lemma} give agreement with probability
+tending to one. The signed correlation therefore tends to one, as
+does the maximum absolute correlation. In all other cases this maximum
+tends to zero and bounds the magnitude of the signed correlation.
 \end{proof}
 
 \subsection{The joint law at fixed polynomials}
 
-Now we keep the polynomials fixed and allow different observation
-dates, at fixed distances from one another. For instance
-$F_k(2Y)=F_{k-1}(Y)$ for $k\ge1$ since $T(2Y)=Y$. Thus
-$F_k(2Y)$ and $F_k(Y)$ are independent by the parity bijection.
-Moving the observation at $2Y$ one step later gives equality
-$F_{k+1}(2Y)=F_k(Y)$. This explains the power of two in the
-following equivalence relation.
+We now fix the polynomials and allow the observation times to differ
+by fixed amounts. For instance, $F_k(2Y)=F_{k-1}(Y)$ for $k\ge1$
+since $T(2Y)=Y$. Thus $F_k(2Y)$ and $F_k(Y)$ are independent by
+the parity bijection. Observing the path from $2Y$ one step later
+gives $F_{k+1}(2Y)=F_k(Y)$. This accounts for the power of two in
+the following equivalence relation.
 
 \begin{theorem}[Joint signs at polynomial inputs]
 \label{late_parities_joint_law}
@@ -806,13 +870,15 @@ with $K-n\to\infty$. Group the indices by
  Q_i-2^{a_i-a_j}3^bQ_j\text{ is a constant in }\Z[1/6]
  \quad\text{for some }b\in\Z .
 \]
-For integral polynomials only the derivative equality
-$Q_i'=2^{a_i-a_j}3^b Q_j'$ needs checking. Give each class an
-independent fair sign and repeat it at every index in the class.
-Write $\mu$ for this law and put
-$\mathbf F_k=(F_{k+a_i}(Q_i(Y)))_{i=1}^m$. As $k\to\infty$ the
-conditional law of $\mathbf F_k$ given the $n$ low bits of $Y$
-converges to $\mu$ in mean total variation,
+For integral polynomials it suffices to check the derivative equality
+$Q_i'=2^{a_i-a_j}3^b Q_j'$. Assign independent fair signs to the
+classes and repeat each sign at every index in its class. Write
+$\mu$ for this law and put
+\[
+ \mathbf F_k=(F_{k+a_i}(Q_i(Y)))_{i=1}^m.
+\]
+As $k\to\infty$ the conditional law of $\mathbf F_k$ given the $n$
+low bits of $Y$ converges to $\mu$ in mean total variation,
 \[
  \frac12\sum_{\epsilon\in\{-1,1\}^m}
  \E\bigl|\Pr(\mathbf F_k=\epsilon\mid\mathcal F_n)-\mu(\epsilon)\bigr|
@@ -820,26 +886,27 @@ converges to $\mu$ in mean total variation,
 \]
 \end{theorem}
 
-At one date the signs at $Y,2Y,5Y,7Y,10Y$ become independent.
-No ratio of distinct slopes is a power of three. The sign at
-$3Y+2$ agrees with that at $Y$ with probability tending to one.
-The signs at $Y,Y+1/5,\ldots,Y+4/5$ become independent even
-though the derivatives agree. Equality of the derivatives forces
-$b=0$ in the test, and each nonzero difference has denominator five.
+At a common observation time the signs at $Y,2Y,5Y,7Y,10Y$ are
+asymptotically independent because no ratio of distinct slopes is a
+power of three. The sign at $3Y+2$ agrees with that at $Y$ with
+probability tending to one. The signs at $Y,Y+1/5,\ldots,Y+4/5$
+are asymptotically independent even though the derivatives agree.
+Equality of the derivatives forces $b=0$ in the test, and each
+nonzero difference has denominator five.
 
-Averaging over the observed bits matters. For $Q(t)=t^2$ and
-$n=\lceil(k+1)/2\rceil$, the all-zero prefix gives
-$Q(Y)\equiv0\bmod 2^{k+1}$, hence $F_k(Q(Y))=1$ with certainty.
-This prefix has probability $2^{-n}$.
+The convergence need not hold uniformly over the observed prefixes.
+For $Q(t)=t^2$ and $n=\lceil(k+1)/2\rceil$, the all-zero prefix
+gives $Q(Y)\equiv0\bmod 2^{k+1}$, hence $F_k(Q(Y))=1$ with
+certainty. This prefix has probability $2^{-n}$.
 
 \subsection{Count differences at rational inputs}
 
 For a fixed nonnegative initial gap and an intercept in $\Z_2$,
 Leen's preprint \cite[Theorem~7.3]{leen2026rates} identifies
 $\Z[1/3]$ as the set of intercepts permitting coalescence.
-For the joint law we need a different estimate. When the slope
-or intercept falls outside this class we must control the chance
-that the count difference lies in a prescribed short interval.
+For the joint law we need to bound the probability that the count
+difference lies in a prescribed short interval when the slope is
+not a power of three or the intercept lies outside this set.
 
 \begin{lemma}[Two rationally related inputs]
 \label{late_parities_rational_inputs}
@@ -852,43 +919,45 @@ $D_t=J_t(Y')-J_t(Y)$. Unless $q\in3^{\Z}$ and $c\in\Z[1/3]$,
 \end{lemma}
 
 \begin{proof}
-The ratio $q3^{D_s}$ of the slopes after $s$ bits determines which
-estimate we can use. If the ratio can never equal one, the affine
-law gives the speed of the walk. If it can, we will bound the
-waiting time at a tie using the denominator of $c$. In both cases
-the walk holds or moves by a fair sign as in
-\cref{late_parities_gap_walk}.
+The slope ratio $q3^{D_s}$ after $s$ bits determines which estimate
+applies. If the ratio can never equal one, the affine law determines
+how often the walk moves. If it can equal one, we use the denominator of
+$c$ to bound the waiting time at a tie. In both cases the walk holds
+or moves by a fair sign as in \cref{late_parities_gap_walk}.
 
 \emph{A slope outside the powers of three.}
-Suppose $q\notin3^{\Z}$. Take $u=\lfloor N^{4/5}\rfloor$.
+Suppose $q\notin3^{\Z}$ and take $u=\lfloor N^{4/5}\rfloor$.
 The conditional mean of $F_{s+u}(Y)F_{s+u}(Y')$ given $\mathcal F_s$
-is a correlation at date $u$ with multiplier $q3^{D_s}$. Its first
-absolute moment is $o(1)$ uniformly for $0\le s<N-u$. Indeed
+is a correlation at time $u$ with multiplier $q3^{D_s}$. Its first
+absolute moment is $o(1)$ uniformly for $0\le s<N-u$. Indeed,
 $\Pr(|D_s|>N^{3/5})\le N^{-1/5}$ since $\E D_s^2\le s$.
 On the complementary event a congruence
-$q3^{D_s}\equiv3^d\bmod 2^{u+1}$ with $|d|\le u/4$ would give
-equality. Clearing the fixed denominator and negative powers gives
-an integer difference of magnitude $O_q(3^{u/4+N^{3/5}})<2^{u+1}$.
-Equality would force $q\in3^{\Z}$. Thus in the positive case of
-\cref{late_parities_affine_law} the least exponent in absolute
-value exceeds $u/4$. In either case the correlation is $o(1)$,
+\[
+ q3^{D_s}\equiv3^d\bmod 2^{u+1}
+\]
+with $|d|\le u/4$ would imply equality. After clearing the fixed
+denominator and negative powers, the integer difference has
+magnitude $O_q(3^{u/4+N^{3/5}})<2^{u+1}$. Equality would force
+$q\in3^{\Z}$. Thus in the positive case of
+\cref{late_parities_affine_law} the least absolute value of an
+exponent exceeds $u/4$. In either case the correlation is $o(1)$
 uniformly in the intercept.
 
-The sum of these products minus their conditional means has second
-moment $O(Nu)$ by orthogonality at distances greater than $u$.
-The first $u$ steps contribute at most $u$ in absolute value.
-Since each product is one minus twice the move indicator, the number
-of moves divided by $N$ tends to $1/2$ in probability. As in
-the proof of \eqref{late_parities_tie}, use successive signs of
-a simple symmetric walk for the moves, continued freely.
-Its position at the actual move count differs from its position at
-$\lfloor N/2\rfloor$ by $o_{\Pr}(\sqrt N)$. For any fixed $\delta>0$
-the probability of a displacement exceeding $\delta\sqrt N$ within
-$\lfloor\epsilon N\rfloor$ steps on either side of the midpoint is
-$O(\epsilon/\delta^2)$ by \cref{lem_probability_stopping}, reversing
-the order of the earlier signs. Take $N\to\infty$, then
-$\epsilon\downarrow0$. This comparison allows dependence between
-the move count and the walk.
+The sum of the conditionally centered products has second moment
+$O(Nu)$ by orthogonality at distances greater than $u$. The first
+$u$ steps contribute at most $u$ in absolute value. Since each
+original product is one minus twice the move indicator,
+the number of moves divided by $N$ tends to $1/2$ in probability.
+As in the proof of \eqref{late_parities_tie}, we use successive
+signs of a simple symmetric walk for the moves and continue the
+walk beyond the observed moves. Its position at the actual move
+count differs from its position at $\lfloor N/2\rfloor$ by
+$o_{\Pr}(\sqrt N)$. For fixed $\delta>0$ the probability of a
+displacement exceeding $\delta\sqrt N$ within $\lfloor\epsilon N\rfloor$
+steps on either side of the midpoint is $O(\epsilon/\delta^2)$ by
+\cref{lem_probability_stopping}, reversing the order of the earlier
+signs. We let $N\to\infty$ and then $\epsilon\downarrow0$. This
+comparison allows the move count to depend on the walk.
 
 Thus $D_N/\sqrt N$ has a centered normal limit of variance $1/2$.
 The distribution functions converge uniformly by continuity of the
@@ -902,47 +971,46 @@ difference is
  I_s=2^{-s}3^{J_s(Y')}c+U_s(Y')-U_s(Y)
 \]
 by \cref{def_state_offset_correction}. Since $I_s\in\Z_2$ and
-both $2^sU_s$ are ordinary integers, the reduced denominator of
-$I_s$ divides that of $c$. Every prime other than three in the
-denominator of $c$ survives in $I_s$. In particular $I_s\ne0$.
-With probability $1-o(1)$ the bounds
+both values of $2^sU_s$ are ordinary integers, the reduced denominator
+of $I_s$ divides that of $c$. Every prime other than three in the
+denominator of $c$ remains in the denominator of $I_s$. In particular
+$I_s\ne0$. With probability $1-o(1)$ the bounds
 \[
  U_s(Y),U_s(Y')\le N^4,\qquad J_s(Y')\le0.55s+c_0\log_2 N
 \]
-hold simultaneously for all $s\le N$. For the offsets use their
-means $s/4$ and Markov's inequality. For the count use
-\cref{lem_binomial_estimates} with $c_0$ sufficiently large, summing
-over $s$. Since $3^{0.55}<2$, the numerator of $I_s$ in lowest
-terms is then polynomially bounded in $N$ at every tie. The two
-sites have exactly $\nu_2(I_s)$ common low bits, so by the parity
-bijection the wait through the next move is
-$1+\nu_2(I_s)=O_c(\log_2 N)$.
+hold simultaneously for all $s\le N$. For the offsets we use their
+means $s/4$ and Markov's inequality. For the count we apply
+\cref{lem_binomial_estimates} with $c_0$ sufficiently large and sum
+over $s$. Since $3^{0.55}<2$, the numerator of $I_s$ in lowest terms
+is then polynomially bounded in $N$ at every tie. The two sites
+have exactly $\nu_2(I_s)$ common low bits, so the parity bijection
+gives a waiting time, including the move, of $1+\nu_2(I_s)=O_c(\log_2 N)$.
 
-At the first violation of the offset or count bounds, or from time
-$N$, continue the adjusted gap $b+D_s$ by independent unit steps.
-This only shortens an unfinished wait. At nonzero levels $i$ use the
-wait bound $4+\nu_2(i)$ of \cref{late_parities_gap_walk}. Over any
-interval $\mathcal J$ in $|i|\le N+|b|$ their sum, including the
-logarithmic bound at the tie, is $O_{q,c}(|\mathcal J|+\log_2 N)$
-by counting multiples of each power of two. Take unit waits outside
-this range. Apply \cref{late_parities_holds_concentration} with
-$L_0=O_{q,c}(\log_2 N)$ and restore the discarded probability.
+At the first violation of the offset or count bounds, or at time
+$N$ if earlier, continue the adjusted gap $b+D_s$ by independent
+unit steps. This can only shorten an unfinished wait. At nonzero
+levels $i$ use the wait bound $4+\nu_2(i)$ of
+\cref{late_parities_gap_walk}. Over any interval $\mathcal J$ in
+$|i|\le N+|b|$, the sum of these bounds, including the logarithmic
+bound at a tie, is $O_{q,c}(|\mathcal J|+\log_2 N)$ by counting
+multiples of each power of two. Outside this range the waits are
+one. We apply \cref{late_parities_holds_concentration} with
+$L_0=O_{q,c}(\log_2 N)$ and add the probability of a violation.
 \end{proof}
 
 \subsection{Proof of the joint law}
 
 \begin{proof}[Proof of \cref{late_parities_joint_law}]
-To prove independence between classes in the limit we estimate
-products of signs. We group the observations that reduce to
-different dates on the same path. After revealing enough bits,
-the remaining paths are affine functions of a common input.
-We show that their slope ratios avoid small powers of three
-modulo a suitable power of two. This lets us prove a joint
-normal limit and then bound the mass at any one vector of counts.
-Finally we expand the products in Fourier series on the last few
-bits. With high probability the slopes give distinct sums of
-frequencies, so averaging gives zero for each nonconstant term
-we retain.
+To prove independence between classes in the limit, we estimate
+products of signs. We group observations that reduce to different
+times on the same path. After we reveal enough bits, the sites
+are affine functions of a common input. We show that their slope
+ratios avoid small powers of three modulo a suitable power of two.
+This separation gives a joint normal limit and then a bound on the
+probability of each vector of counts. We expand the products in
+Fourier series on the last few bits. With high probability the
+slopes give distinct frequency sums, so each retained nonconstant
+term has mean zero.
 
 \emph{From classes to moments.}
 The relation $\sim$ is an equivalence because $\Z[1/6]$ is
@@ -950,26 +1018,28 @@ preserved by all scalings $2^v3^b$ and their inverses. For integral
 polynomials a derivative equality leaves a constant of the required
 form, as one sees by evaluating at zero.
 
-We will substitute polynomial values for Haar inputs in estimates
-of small probabilities. For each fixed nonconstant $Q$ the law of
-$Q(Y)$ is absolutely continuous with respect to Haar measure. Indeed,
-on a ball $x+2^h\Z_2$ with $h>w=\nu_2(Q'(x))$, the map
+We will transfer small probability bounds from Haar inputs to
+polynomial values. For each fixed nonconstant $Q$, the law of
+$Q(Y)$ is absolutely continuous with respect to Haar measure.
+Indeed, on a ball $x+2^h\Z_2$ with $h>w=\nu_2(Q'(x))$, the map
 \[
  z\longmapsto\frac{Q(x+2^hz)-Q(x)}{2^{h+w}}
 \]
 is an odd multiple of $z$ plus twice a polynomial over $\Z_2$.
-It preserves valuations of differences and so permutes every binary
-quotient. The conditional image is therefore uniform on a ball.
-Countably many such domain balls cover all but the finitely many
-zeros of $Q'$. In particular any sequence of events of Haar measure
-$o(1)$ has probability $o(1)$ under the law of $Q(Y)$.
+It preserves valuations of differences and hence permutes every
+binary quotient. Conditional on the input lying in the given ball,
+the image is therefore uniform on a ball. Countably many such
+domain balls cover all but the finitely many zeros of $Q'$. Thus
+any sequence of events of Haar measure $o(1)$ has probability
+$o(1)$ under the law of $Q(Y)$.
 
-Group the polynomials first without regard to their dates. Put
-two in the same group if one is $2^v3^b$ times the other plus a
-constant in $\Z[1/6]$ for some $v,b\in\Z$. The scaling is unique
-because the polynomials are nonconstant. Within a group, fix any
-member and choose a representative $Q$ with the least exponent
-of two relative to that member. Then each member has the form
+First group the polynomials without regard to observation times.
+Two belong to the same group if one is $2^v3^b$ times the other
+plus a constant in $\Z[1/6]$ for some $v,b\in\Z$. The scaling is
+unique because the polynomials are nonconstant. In each group fix
+a reference member and choose as representative a polynomial $Q$
+with the least exponent of two relative to that member. Then each
+member has the form
 \[
  Q_i=2^{v_i}3^{b_i}Q+c_i,\qquad v_i\ge0,\qquad
  c_i\in\Z[1/6]\cap\Z_{(2)}=\Z[1/3].
@@ -978,26 +1048,29 @@ By \cref{lemma_parity_bijection} its first $v_i$ steps give
 \[
  T^{v_i} Q_i(Y)=3^{b_i+J_{v_i}(c_i)}Q(Y)+T^{v_i} c_i .
 \]
-At the remaining date $k+a_i-v_i$ this site's sign differs from
-that of $Q(Y)$ with probability $o(1)$. For Haar input in place
-of $Q(Y)$ this follows from \cref{pair_low_digits,eng_pair_lemma}
-at a fixed integer exponent and a fixed intercept
-$T^{v_i}c_i\in\Z[1/3]$. Absolute continuity transfers the bound
-to $Q(Y)$.
-For the whole finite list, the mean conditional probability of
-any replacement error equals its unconditional probability, $o(1)$.
+After $k+a_i-v_i$ further steps, the sign from this site differs
+from the sign observed after the same number of steps from $Q(Y)$
+with probability $o(1)$. For Haar input in place of $Q(Y)$ this
+follows from \cref{pair_low_digits,eng_pair_lemma} with a fixed
+integer exponent and a fixed intercept $T^{v_i}c_i\in\Z[1/3]$.
+Absolute continuity transfers the bound to $Q(Y)$. For the finite
+list, the mean conditional probability of any replacement error
+equals its unconditional probability, $o(1)$.
 
 Within the group, $i\sim j$ holds exactly when $v_i-v_j=a_i-a_j$,
-that is, when the remaining dates agree. To compare the laws on
-the sign cube it suffices to compare their product moments, since
-the indicator of a vector $\epsilon$ at $\mathbf z\in\{-1,1\}^m$ is
-$2^{-m}\prod_i(1+\epsilon_i z_i)$. In each moment cancel repeated
-signs in pairs. An empty product gives one under both laws.
-Otherwise the moment under $\mu$ vanishes.
+that is, when the remaining observation times agree. To compare
+the laws on the sign cube it suffices to compare product moments,
+since the indicator of the vector $\epsilon$ at $\mathbf z\in\{-1,1\}^m$
+is
+\[
+ 2^{-m}\prod_i(1+\epsilon_i z_i).
+\]
+In each moment we cancel repeated signs in pairs. An empty product
+gives one under both laws. Otherwise the moment under $\mu$ vanishes.
 
 Relabel the remaining representatives $Q_1,\ldots,Q_s$. Let $D_i$
-be the set of distances back from $K$ to the remaining dates for
-representative $i$. We must prove
+be the set of distances from $K$ back to the remaining observation
+times for representative $i$. We must prove
 \begin{equation}\label{late_parities_joint_moment}
  \E\left|\E\left[
  \prod_{i=1}^s\prod_{d\in D_i}F_{K-d}(Q_i(Y))
@@ -1007,19 +1080,18 @@ for fixed nonempty sets $D_i$ of nonnegative integers, where
 $Q_i-2^v3^bQ_j\notin\Z[1/6]$ for $i\ne j$ and all integers $v,b$.
 
 \emph{Affine paths after revealing half the bits.}
-The left side of \eqref{late_parities_joint_moment} can only
-increase when we condition on more bits, by the triangle inequality
-for conditional expectations. We may thus increase $n$ to ensure
-$h=K-n\le K^{1/8}$, still with $h\to\infty$. We will need to know
-how the slopes evolved before time $n$.
+By the triangle inequality for conditional expectations, the left
+side of \eqref{late_parities_joint_moment} can only increase when we
+condition on more bits. We may thus increase $n$ until
+$h=K-n\le K^{1/8}$, still with $h\to\infty$. To control the slopes
+at time $n$, we track their evolution from an earlier time.
 
-First take $n_0=\lceil(K+1)/2\rceil$ and write
-$Y=x+2^{n_0}W$, $0\le x<2^{n_0}$. Fix a large integer $H$ and
-discard the prefixes $x$ for which any $w_i=\nu_2(Q_i'(x))>H$.
-For $n_0>H$ the same test with $Y$ in place of $x$ gives exactly
-the same event. Its probability tends to zero as $H\to\infty$,
-since each $Q_i'$ has only finitely many zeros. We hold $H$ fixed
-until the end of the proof.
+Let $n_0=\lceil(K+1)/2\rceil$ and write $Y=x+2^{n_0}W$,
+$0\le x<2^{n_0}$. Fix a large integer $H$ and discard prefixes
+$x$ for which any $w_i=\nu_2(Q_i'(x))>H$. For $n_0>H$ the test
+with $Y$ in place of $x$ gives the same event. Its probability
+tends to zero as $H\to\infty$ since each $Q_i'$ has only finitely
+many zeros. We keep $H$ fixed until the end of the proof.
 
 On a retained prefix put $u_i=2^{-w_i}Q_i'(x)$, an odd unit.
 Since $2n_0\ge K+1$, we have
@@ -1032,9 +1104,9 @@ Hence the first $n_0+w_i$ parities are fixed. By
  Z_i(n_0)=T^{n_0+w_i}Q_i(x)+u_i3^{J_{n_0+w_i}(Q_i(x))}W
 \]
 agrees with $T^{n_0+w_i}Q_i(Y)$ modulo $2^{K+1-n_0-w_i}$.
-This gives all the parities through date $K$. We run the affine
-paths on the bits of $W$ for as long as needed, comparing with the
-polynomial paths only through that date.
+This precision determines all the parities through time $K$.
+We run the affine paths on the bits of $W$ as long as needed and
+compare them with the polynomial paths only through that time.
 
 For a cut $m\ge n_0$, write $Y=x_m+2^m V_m$, $0\le x_m<2^m$.
 Conditional on $\mathcal F_m$, the sites have the form
@@ -1042,10 +1114,10 @@ Conditional on $\mathcal F_m$, the sites have the form
  Z_i(m)=T^{m-n_0}Z_i(n_0)=A_i(m)V_m+B_i(m)
 \]
 with both coefficients known and $V_m$ uniform. Indeed, writing
-$V_m=e+2V_{m+1}$ for the next bit $e$, the new intercept is
-$T(A_i(m)e+B_i(m))$. The new slope is $A_i(m)$ multiplied
-by three on an odd departure and unchanged otherwise. Thus
-for $n_0\le m\le n$, where $m+w_i\le K$ for large $K$,
+$V_m=e+2V_{m+1}$ for the next bit $e$ gives the new intercept
+$T(A_i(m)e+B_i(m))$. An odd departure multiplies $A_i(m)$ by
+three, and an even departure leaves it unchanged. Thus for
+$n_0\le m\le n$, where $m+w_i\le K$ for large $K$,
 \[
  A_i(m)=u_i3^{J_{m+w_i}(Q_i(Y))}.
 \]
@@ -1058,7 +1130,7 @@ retained prefixes of probability $o(1)$,
 \begin{equation}\label{late_parities_separation}
  R_n\not\equiv3^d\pmod{2^p}\qquad(|d|\le4h).
 \end{equation}
-We need this at precision $p$, even when $h$ grows so slowly
+We need separation at precision $p$ even when $h$ grows so slowly
 that $p$ is much smaller than $\log_2 K$. For each $r$ let $B(r,m)$
 be the event that the prefix is retained and
 \[
@@ -1067,101 +1139,117 @@ be the event that the prefix is retained and
 \]
 
 \emph{Large precisions.}
-First let $r\ge A\log_2 K$ and $m\sim K$, $m\le n$. Set
-$m'=\max(1,\max_i\deg Q_i')$ and choose $A>4m'+4$. To show
-$\Pr(B(r,m))=o(1)$ it suffices to use precision
-$r_0=\lceil A\log_2 K\rceil$ and radius $8K^{1/4}$.
+First suppose $r\ge A\log_2 K$ and $m\sim K$, $m\le n$. Set
+$m'=\max(1,\max_i\deg Q_i')$ and choose $A>4m'+4$. To show that
+$\Pr(B(r,m))=o(1)$ it suffices to bound the probability of the
+congruence at precision $r_0=\lceil A\log_2 K\rceil$ with exponent
+of magnitude at most $8K^{1/4}$.
 
 For nonproportional derivatives the event requires
 \[
  2^{w_j}Q_i'(x)-2^{w_i}3^b Q_j'(x)\equiv0\pmod{2^{r_0}}
  \qquad(|b|\le4K)
 \]
-for some integer $b$. Indeed, subtracting the difference of the
-two odd counts from $d$ changes the exponent by at most $m+H$.
+for some integer $b$. Subtracting the difference of the two odd
+counts from $d$ changes the exponent by at most $m+H$.
 Some coefficient on the left has valuation bounded independently
-of $b$. To see this, write $\alpha_l,\beta_l$ for the coefficients of
-$Q_i',Q_j'$ and take $l,l'$ with
-$\alpha_l\beta_{l'}-\alpha_{l'}\beta_l\ne0$. The coefficients
-$c_l=2^{w_j}\alpha_l-2^{w_i}3^b\beta_l$ satisfy
+of $b$. To see this, write $\alpha_l,\beta_l$ for the coefficients
+of $Q_i',Q_j'$ and choose $l,l'$ such that
+\[
+ \alpha_l\beta_{l'}-\alpha_{l'}\beta_l\ne0.
+\]
+The coefficients $c_l=2^{w_j}\alpha_l-2^{w_i}3^b\beta_l$ satisfy
 \[
  \beta_{l'}c_l-\beta_l c_{l'}
  =2^{w_j}(\alpha_l\beta_{l'}-\alpha_{l'}\beta_l).
 \]
-Both $\beta$ coefficients are in $\Z_2$, so at least one of
+Both $\beta$ coefficients lie in $\Z_2$, so at least one of
 $c_l,c_{l'}$ has valuation at most
-$H+\nu_2(\alpha_l\beta_{l'}-\alpha_{l'}\beta_l)$. Denote this bound
-by $u$. Apply \cref{late_parities_few_roots} with degree less than
-$m'+1$ and class exponent $\lceil(r_0-u)/m'\rceil$. The probability
-for fixed $w_i,w_j,b$ is $O_H(2^{-r_0/m'})$, since $x$ is uniform
-modulo $2^{n_0}$ and $r_0\le n_0$. Here we bound the unconditional
-probability of the congruence for each possible choice of the three
-parameters. Summing over $O_H(K)$ choices gives $o(1)$.
+$H+\nu_2(\alpha_l\beta_{l'}-\alpha_{l'}\beta_l)$. Denote this
+bound by $u$. Apply \cref{late_parities_few_roots} with degree
+less than $m'+1$ and class exponent $\lceil(r_0-u)/m'\rceil$.
+For fixed $w_i,w_j,b$, the unconditional probability of the
+congruence is $O_H(2^{-r_0/m'})$ since $x$ is uniform modulo
+$2^{n_0}$ and $r_0\le n_0$. Summing over the $O_H(K)$ possible
+choices of these parameters gives $o(1)$.
 
-For proportional derivatives orient the pair so that
-$Q_i=2^v q Q_j+c$ with $v\ge0$, $q$ an odd rational unit in $\Z_2$
-and $c\in\Z_{(2)}$. Inverting the ratio does not change the event.
+For proportional derivatives, order the pair so that
+\[
+ Q_i=2^v q Q_j+c
+\]
+with $v\ge0$, $q$ an odd rational unit in $\Z_2$ and
+$c\in\Z_{(2)}$. Inverting the ratio leaves the event unchanged.
 Then $w_i=w_j+v$ and
 \[
  T^v Q_i(Y)=q3^{J_v(c)}Q_j(Y)+T^vc .
 \]
-By the grouping, either $q3^{J_v(c)}\notin3^{\Z}$ or the
-denominator of $c$ has a prime other than three, which survives
-in $T^vc$. Thus \cref{late_parities_rational_inputs} applies
-to the displayed affine relation with Haar input in place of $Q_j(Y)$.
+The representatives belong to different groups, so either
+$q3^{J_v(c)}\notin3^{\Z}$ or the denominator of $c$ has a prime
+other than three that remains in the denominator of $T^vc$.
+Thus \cref{late_parities_rational_inputs} applies to the displayed
+affine relation with Haar input in place of $Q_j(Y)$.
 
-For $N=m+w_j$ put $D_N=J_N(T^v Q_i(Y))-J_N(Q_j(Y))$. Since
-$u_i/u_j=q$, we have
+For $N=m+w_j$ put
+\[
+ D_N=J_N(T^v Q_i(Y))-J_N(Q_j(Y)).
+\]
+Since $u_i/u_j=q$, we have
 \[
  R_m=q3^{J_v(c)+D_N}.
 \]
 Three has order $2^{r_0-2}>10K$ modulo $2^{r_0}$. Hence any two
 possible values of $D_N-d$ under the congruence differ by a multiple
-of the order. As $|D_N|\le N$ and $|d|\le8K^{1/4}$, they must be
-equal. This confines $D_N$ to at most one interval of radius
-$8K^{1/4}\le10N^{1/4}$ for large $K$. For each fixed choice of
-$w_j\le H$ the Haar estimate transfers by absolute continuity of
-the law of $Q_j(Y)$. We take the union over these finitely many
-choices, without conditioning that law on a derivative valuation.
+of the order. Since $|D_N|\le N$ and $|d|\le8K^{1/4}$, those values
+must coincide. This confines $D_N$ to at most one interval of radius
+$8K^{1/4}\le10N^{1/4}$ for large $K$. For each fixed $w_j\le H$,
+absolute continuity transfers the Haar estimate to the law of
+$Q_j(Y)$. We take the union over these finitely many choices without
+conditioning that law on a derivative valuation.
 
 \emph{Smaller precisions.}
-For $p\ge A\log_2 K$ we already have $\Pr(B(p,n))=o(1)$. To
-reach a smaller $p$, we work backwards in time, increasing the
-precision at each step. For $p\le r<A\log_2 K$ put
-$r'=\lceil2^{\sqrt r}\rceil$ and $N=(r')^4$. Condition on
-$\mathcal F_{m-N}$ at a retained prefix outside $B(r',m-N)$.
-Here $N=K^{o(1)}$, and both $K^{1/4}$ and $2^{\sqrt{r'}}$ exceed
-$N$ eventually. Over the next $N$ steps the ratio changes by
-powers of three with exponent the difference of the two new odd
-counts. At every reachable difference $a$, $|a|\le N$, we have
+For $p\ge A\log_2 K$ we already have $\Pr(B(p,n))=o(1)$. For
+smaller $p$ we work backward in time, increasing the precision at
+each step. For $p\le r<A\log_2 K$ put $r'=\lceil2^{\sqrt r}\rceil$
+and $N=(r')^4$. Condition on $\mathcal F_{m-N}$ at a retained
+prefix outside $B(r',m-N)$. Here $N=K^{o(1)}$, and eventually both
+$K^{1/4}$ and $2^{\sqrt{r'}}$ exceed $N$. During the next $N$
+steps the ratio changes by a power of three whose exponent is the
+difference of the two new odd counts. At every reachable difference
+$a$, $|a|\le N$, we have
 \[
  \nu_2(3^a R_{m-N}-1)<r'.
 \]
-By the wait calculation of \cref{late_parities_gap_walk}, the
-conditional expected wait is at most this valuation plus two.
+By the waiting time calculation in \cref{late_parities_gap_walk},
+the conditional mean wait is at most this valuation plus two.
 The levels with valuation at least $j\ge3$ lie in at most one
 class modulo $2^{j-2}$ by \cref{late_parities_powers_of_three}.
-An interval $\mathcal J$ thus contains at most
+An interval $\mathcal J$ therefore contains at most
 $|\mathcal J|/2^{j-2}+1$ such levels. Summing over $3\le j<r'$
-gives $\sum_{a\in\mathcal J}\psi(a)\ll|\mathcal J|+r'$ for
-$\psi(a)=2+\nu_2(3^aR_{m-N}-1)$ on $[-N,N]$ and $\psi(a)=1$
-elsewhere. Continue with independent unit moves after $N$ steps.
+gives
+\[
+ \sum_{a\in\mathcal J}\psi(a)\ll|\mathcal J|+r'
+\]
+for $\psi(a)=2+\nu_2(3^aR_{m-N}-1)$ on $[-N,N]$ and $\psi(a)=1$
+elsewhere. Continue the walk by independent unit moves after $N$
+steps.
 
 If $B(r,m)$ occurs, the final difference $a$ satisfies
-$3^{a-d}R_{m-N}\equiv1\bmod 2^r$ with $|d|\le8r'$.
-Since $2^{r-2}/N\to\infty$, at most one value of $a-d$ is possible.
-Thus $a$ belongs to an interval of radius $8r'$ fixed by the
-conditioning. By \cref{late_parities_holds_concentration} with
-$L_0=O(r')$ the conditional probability is $O((r')^{-\alpha})$,
-since $\sqrt N=(r')^2$. Averaging gives
+\[
+ 3^{a-d}R_{m-N}\equiv1\bmod 2^r
+\]
+with $|d|\le8r'$. Since $2^{r-2}/N\to\infty$, at most one value
+of $a-d$ is possible. Thus $a$ lies in an interval of radius $8r'$
+fixed by the conditioning. By \cref{late_parities_holds_concentration}
+with $L_0=O(r')$, the conditional probability of landing in this
+interval is $O((r')^{-\alpha})$ since $\sqrt N=(r')^2$. Averaging gives
 \[
  \Pr(B(r,m))\le\Pr(B(r',m-N))+O((r')^{-\alpha}).
 \]
-Starting at $(p,n)$, iterate until the precision reaches at least
-$A\log_2 K$. The errors sum to $o(1)$ since $p\to\infty$ and
-$r'\ge2r$ eventually. The total time subtracted is $K^{o(1)}$,
+Starting at $(p,n)$, we iterate until the precision reaches
+$A\log_2 K$ or higher. The errors sum to $o(1)$ since $p\to\infty$
+and $r'\ge2r$ eventually. The total time subtracted is $K^{o(1)}$,
 so the final cut still satisfies $m\sim K$ and all cuts exceed
-$n_0$. The large precision estimate now gives $\Pr(B(p,n))=o(1)$.
+$n_0$. The estimate for large precisions now gives $\Pr(B(p,n))=o(1)$.
 Since $\min(2^{\sqrt p},K^{1/4})\ge h$, this proves
 \eqref{late_parities_separation} for all the finitely many pairs
 outside a set of probability $o(1)$.
@@ -1176,10 +1264,10 @@ sites $Z_i=Z_i(n)$ set
 \]
 After $t$ further bits the slopes are $u_i3^{j_i(t)}$.
 Given $\mathcal F_{n+t}$, each coordinate of the next step is a
-fair sign. They all use the same new bit, and the product of any
-two of these signs is already known. Nevertheless the coordinates
-of a long displacement have independent normal limits. More
-precisely, for $N\ge p^2$ and $t+N\le h$,
+fair sign. All coordinates use the same new bit, so the product of
+any two signs is already known. Over a long block the coordinates
+of the displacement have independent normal limits. More precisely,
+for $N\ge p^2$ and $t+N\le h$,
 \begin{equation}\label{late_parities_joint_normal}
  \frac{\mathbf S_{t+N}-\mathbf S_t}{\sqrt N}
  \ \Longrightarrow\ \mathcal N(0,I_s)
@@ -1187,33 +1275,33 @@ precisely, for $N\ge p^2$ and $t+N\le h$,
 conditionally on $\mathcal F_{n+t}$, uniformly in the block and
 the history as $K\to\infty$.
 
-Steps at different dates are orthogonal by conditional centering.
-For $i\ne j$ the expected product of their steps at date $t+v$
-given $\mathcal F_{n+t}$ is a correlation at date $v$, by
-\eqref{late_parities_conditional} and the odd-slope version of
-\cref{late_parities_gap_walk}. The multiplier is
+Conditional centering makes steps at different times orthogonal.
+For $i\ne j$, the expected product of the two coordinates of the
+step at time $t+v$ given $\mathcal F_{n+t}$ is a correlation at
+time $v$ by \eqref{late_parities_conditional} and the odd-slope
+version of \cref{late_parities_gap_walk}. The multiplier is
 \[
  (u_i/u_j)3^{j_i(t)-j_j(t)}
      =R_n 3^{J_t(Z_i)-J_t(Z_j)} .
 \]
-For $p\le v\le h-t$ this cannot be $3^d$ modulo $2^{v+1}$
-with $|d|\le h$. Otherwise reducing modulo $2^p$ and subtracting
-the new count difference would contradict
-\eqref{late_parities_separation} with exponent of magnitude at most
-$2h$. In the positive case of \cref{late_parities_affine_law}
+For $p\le v\le h-t$ this multiplier cannot equal $3^d$ modulo
+$2^{v+1}$ with $|d|\le h$. Otherwise, reducing modulo $2^p$ and
+subtracting the new count difference would contradict
+\eqref{late_parities_separation} with an exponent of magnitude at
+most $2h$. In the positive case of \cref{late_parities_affine_law}
 the least absolute exponent divided by $\sqrt v$ therefore exceeds
 $\sqrt h$. The expected product is $o(1)$ uniformly in the history,
-including the intercept. The first $p$ dates cost at most $p$ in
-each covariance entry. Consequently the conditional covariance
-matrix on any block of length $m$ with $m/p\to\infty$ is
-$mI_s+o(m)$.
+including the intercept. The first $p$ times contribute at most $p$
+to each covariance entry. Consequently the conditional covariance
+matrix on any block of length $m$ with $m/p\to\infty$ is $mI_s+o(m)$.
 
 Split the block of length $N$ into $\lfloor\sqrt p\rfloor$ nearly
-equal pieces. On one piece of length $m$ let $\mathbf V$ be the
-displacement and $\E_*$ expectation conditional on its starting
-history. By the marginal simple walk tails in
-\cref{lem_binomial_estimates}, $\E_*|\mathbf V|^3\ll_s m^{3/2}$.
-For fixed $\xi\in\R^s$ Taylor expansion gives
+equal pieces. On a piece of length $m$ let $\mathbf V$ denote the
+displacement and $\E_*$ expectation conditional on the history at
+its start. Applying the simple walk tail bounds of
+\cref{lem_binomial_estimates} to each coordinate gives
+$\E_*|\mathbf V|^3\ll_s m^{3/2}$. For fixed $\xi\in\R^s$ a Taylor
+expansion gives
 \[
  \begin{aligned}
  \E_*\exp(\mathrm i\xi\cdot\mathbf V/\sqrt N)
@@ -1222,37 +1310,39 @@ For fixed $\xi\in\R^s$ Taylor expansion gives
  \end{aligned}
 \]
 The error is uniform since $m/p\to\infty$ and $m/N\to0$.
-Iterating conditional expectations from the last piece backwards
-gives total error $o(1)$, proving \eqref{late_parities_joint_normal}
-by convergence of characteristic functions.
+Iterating conditional expectations backward from the last piece
+gives a total error of $o(1)$, so convergence of characteristic
+functions proves \eqref{late_parities_joint_normal}.
 
 \emph{A bound on small balls.}
-We need to count individual possible vectors, at a finer scale
-than the normal limit alone controls. For $0<\eta<1$ put
-$\alpha=s-\eta$. For all the above histories, $N\ge1$ with
-$t+N\le h$, $z\in\R^s$ and $u\ge p$, we claim
+To bound the probability of each vector we need a finer estimate
+than the normal limit provides. For $0<\eta<1$ put $\alpha=s-\eta$.
+For all the above histories, $N\ge1$ with $t+N\le h$, $z\in\R^s$
+and $u\ge p$, we claim
 \begin{equation}\label{late_parities_joint_ball}
  \Pr(|\mathbf S_{t+N}-z|\le u\mid\mathcal F_{n+t})
  \le c_{s,\eta}(u/\sqrt N)^\alpha
 \end{equation}
-for sufficiently large $K$. Induct on $N$ simultaneously for all
+for sufficiently large $K$. We induct on $N$ simultaneously for all
 centers and radii. Fix a large integer $B$ depending on $s,\eta$,
-take $L=\ln B$ and put $m=\lceil B^2u^2\rceil$. If $m>N/2$,
-then $N<2(B^2+1)u^2$, so a large enough $c_{s,\eta}$ suffices.
-Otherwise condition on $\mathcal F_{n+t+N-m}$. Since
-$m\ge p^2$, \eqref{late_parities_joint_normal} bounds the chance
-of finishing in the ball by $c_s B^{-s}$ for large $K$, as the
-scaled radius is at most $1/B$. This bound is uniform in the
-center by tightness and the bounded normal density, passing to
-a convergent subsequence for bounded scaled centers.
+take $L=\ln B$ and put $m=\lceil B^2u^2\rceil$. If $m>N/2$, then
+$N<2(B^2+1)u^2$, so a large enough $c_{s,\eta}$ suffices.
+Otherwise condition on $\mathcal F_{n+t+N-m}$. Since $m\ge p^2$,
+\eqref{late_parities_joint_normal} bounds the probability of
+finishing in the ball by $c_s B^{-s}$ for large $K$, as the scaled
+radius is at most $1/B$. To see that this bound is uniform in the
+center, use tightness when the scaled centers tend to infinity.
+For bounded scaled centers, pass to a convergent subsequence and
+use the bounded normal density.
 
-Use this estimate when $|\mathbf S_{t+N-m}-z|\le L\sqrt m$. At
-distance in $[2^jL\sqrt m,2^{j+1}L\sqrt m)$, $j\ge0$, at least one
-coordinate must move by $2^jL\sqrt m/(2\sqrt s)$ or more, so the
-marginal tails give a bound $2s\exp(-c'_s4^jL^2)$. Apply induction
-at $N-m$ to the enclosing balls of radii $L\sqrt m$ and
-$2^{j+1}L\sqrt m$. Since $\sqrt{m/(N-m)}\le2Bu/\sqrt N$, the
-ratio to the proposed bound is at most
+We use this estimate when $|\mathbf S_{t+N-m}-z|\le L\sqrt m$.
+If the distance lies in $[2^jL\sqrt m,2^{j+1}L\sqrt m)$, $j\ge0$,
+at least one coordinate must move by $2^jL\sqrt m/(2\sqrt s)$ or
+more, so the marginal tails give a bound of $2s\exp(-c'_s4^jL^2)$.
+Apply the induction hypothesis at $N-m$ to the enclosing balls of
+radii $L\sqrt m$ and $2^{j+1}L\sqrt m$. Since
+$\sqrt{m/(N-m)}\le2Bu/\sqrt N$, the ratio of the resulting estimate
+to the proposed bound is at most
 \[
  (2BL)^\alpha\left(c_sB^{-s}
     +2s\sum_{j\ge0}2^{(j+1)\alpha}\exp(-c'_s4^jL^2)\right).
@@ -1263,19 +1353,22 @@ decay faster than every negative power of $B$. In particular
 $u=p$ gives a bound on every point mass.
 
 \emph{Frequency differences on one path.}
-It remains to count the frequency differences that could cause
-a collision. For now let $\ell\to\infty$ and take $M=2^{\ell+1}$
+We next count the frequency differences that could give equal
+frequency sums. For now let $\ell\to\infty$ and take $M=2^{\ell+1}$
 and $R=\lfloor\ell^{1/8}\rfloor$. Fix a bound $D_0$. For each
 nonempty $D\subseteq\{0,\ldots,D_0\}$ put
 \[
  G(x)=\prod_{d\in D}F_{\ell-d}(x).
 \]
-For large $\ell$ this has mean zero since translation by
-$2^{\ell-\min D}$ reverses just the sign at the latest date.
+For large $\ell$ the product has mean zero since translation by
+$2^{\ell-\min D}$ reverses only the sign at the latest time.
 There is a common frequency set $\Omega\subseteq\Z/M\Z$ containing
-zero with $\sum_{\xi\notin\Omega}|\widehat G(\xi)|^2=o(1)$ as
-$\ell\to\infty$ for all these products. Moreover, for $1\le r\le\ell+1$
-the sets
+zero such that
+\[
+ \sum_{\xi\notin\Omega}|\widehat G(\xi)|^2=o(1)
+\]
+as $\ell\to\infty$ for all these products. Moreover, for
+$1\le r\le\ell+1$ the sets
 \[
  \mathcal D_r=\{u\bmod2^r:(M/2^r)u\in\Omega-\Omega\bmod M\}
 \]
@@ -1285,12 +1378,12 @@ satisfy
  \#\mathcal D_r\le2^{O(r^{7/8}\log_2 r)}\quad(r>R).
 \end{equation}
 
-To prove this, draw $\xi$ with probabilities $|\widehat G(\xi)|^2$.
+Draw $\xi$ with probabilities $|\widehat G(\xi)|^2$.
 Use the phases $q_j$ at $(4/3)^j$ and integers $c_j=4q_j-3q_{j+1}$
 from \cref{late_parities_sparse_spectrum}. A change in $G$ requires
-a change in a factor. The translate leaves each factor with
-$2j>\ell-d$ unchanged. Thus the argument of \eqref{late_parities_phase}
-gives
+a change in at least one factor. Translation leaves each factor
+with $2j>\ell-d$ unchanged. Thus the argument of
+\eqref{late_parities_phase} gives
 \[
  \E_\xi q_j^2\ll
  \sum_{\substack{d\in D\\2j\le\ell-d}}
@@ -1299,33 +1392,34 @@ gives
 Let $N(r)$ count the nonzero $c_j$ with $0\le2j<r$. Summing the
 bounds for $q_j^2$ and $q_{j+1}^2$ gives
 $\E_\xi N(r)\ll r^{5/4}/\sqrt\ell$ for $r\le\ell/2$ and
-$\ll\ell^{3/4}$ otherwise, hence $\ll r^{3/4}$ throughout. Here the
-constants may depend on the fixed bound on the elements of $D$.
+$\ll\ell^{3/4}$ otherwise, so the expectation is $\ll r^{3/4}$
+throughout. The constants may depend on the fixed bound on the
+elements of $D$.
 
-Take all frequencies with $N(R)=0$ and $N(r)\le2r^{7/8}$ for
-$R\le r\le\ell+1$. The first condition costs $O(R^{5/4}/\sqrt\ell)$
-in mass. For the others it suffices by monotonicity to have
-$N(r)\le r^{7/8}$ at $R,2R,4R,\ldots$ up to $\ell+1$, including
-$\ell+1$. This costs $O(R^{-1/8})$ by Markov's inequality and
-summation. The resulting $\Omega$ contains zero.
+Retain the frequencies with $N(R)=0$ and $N(r)\le2r^{7/8}$ for
+$R\le r\le\ell+1$. The first condition excludes mass
+$O(R^{5/4}/\sqrt\ell)$. For the other conditions, monotonicity
+shows that it suffices to have $N(r)\le r^{7/8}$ at
+$R,2R,4R,\ldots$ up to $\ell+1$ and at the endpoint $\ell+1$.
+By Markov's inequality the excluded masses at these scales sum to
+$O(R^{-1/8})$. The resulting $\Omega$ contains zero.
 
 Two frequencies in $\Omega$ differing by a multiple of $M/2^r$
-have equal phases at $j=\lceil r/2\rceil$, since $2^r$ divides
-$4^j$ in $\Z_2$.
-Working backwards, the preceding digit differences determine the
-difference of the two $q_0$ and hence the frequency difference.
-For $r\le R$ all these digits vanish. Otherwise each list has at most
-$2r^{7/8}$ nonzero digits of magnitude at most three. Counting their
-positions and values proves \eqref{late_parities_differences}.
+have equal phases at $j=\lceil r/2\rceil$ since $2^r$ divides
+$4^j$ in $\Z_2$. By backward substitution, the earlier digit
+differences determine the difference between the two values of
+$q_0$ and hence the frequency difference. For $r\le R$ all these
+digits vanish. Otherwise each list has at most $2r^{7/8}$ nonzero
+digits of magnitude at most three. Counting their positions and
+values proves \eqref{late_parities_differences}.
 
 \emph{Separation of frequency sums.}
 Return to the fixed prefix at $n$ and choose
 $\ell=\lfloor\log_2 h\rfloor$. Stop after $t_*=h-\ell$ further
-steps. At this point path $i$ has advanced through $n+w_i+t_*$
-steps of its original polynomial trajectory. The remaining date
-for offset $d$ is $\ell-w_i-d$, nonnegative for large $K$ since
-$w_i\le H$. Hence the product in \eqref{late_parities_joint_moment}
-takes the form
+steps. Path $i$ has now taken $n+w_i+t_*$ steps along its original
+polynomial trajectory. For offset $d$ there are $\ell-w_i-d$ steps
+left, a nonnegative number for large $K$ since $w_i\le H$. Hence
+the product in \eqref{late_parities_joint_moment} takes the form
 \[
  \prod_i G_i(A_i V+B_i),\qquad
  G_i(x)=\prod_{d\in D_i}F_{\ell-w_i-d}(x).
@@ -1341,9 +1435,9 @@ given the prefix at $n$, the map
  (\xi_i)_{i=1}^s\longmapsto\sum_i A_i\xi_i\bmod M
  \qquad\text{on }\Omega^s
 \]
-is injective. Indeed, if two different tuples have the same image,
-divide their coordinate differences by their largest common power
-of two $M/2^r$, where $1\le r\le\ell+1$. This gives
+is injective. If two distinct tuples have the same image, divide
+all their coordinate differences by the largest power of two common
+to them, $M/2^r$, where $1\le r\le\ell+1$. This gives
 \begin{equation}\label{late_parities_joint_collision}
  \sum_i u_i v_i 3^{j_i(t_*)}\equiv0\pmod{2^r},
  \qquad v_i\in\mathcal D_r,\quad\text{some $v_i$ odd}.
@@ -1351,22 +1445,21 @@ of two $M/2^r$, where $1\le r\le\ell+1$. This gives
 By \eqref{late_parities_differences}, $r>R$.
 
 Fix $r$ and $(v_i)$. Condition on $\mathcal F_{n+t_*-N}$ with
-$N=\lfloor2^{r/2}\rfloor$. Here $p^2\le N\le t_*$ for large $K$,
+$N=\lfloor2^{r/2}\rfloor$. Here $p^2\le N\le t_*$ for large $K$
 since $\log_2 p=o(R)$ and $2^{\ell+1}\le2h$. Except on a set of
-conditional probability $O_s(\exp(-cr^2))$, each $j_i(t_*)$
-lies within $r\sqrt N$ of $j_i(t_*-N)+N/2$ by the simple walk
-tail. Choose $i$ with $v_i$ odd. For each choice of the other
-counts in their ranges, the congruence
-\eqref{late_parities_joint_collision} determines $3^{j_i(t_*)}$
-modulo $2^r$ since $u_i v_i$ is odd. Three has order $2^{r-2}$
-and $2r\sqrt N<2^{r-2}$ for large $r$, so at most one value of
-$j_i(t_*)$ in range is possible.
+conditional probability $O_s(\exp(-cr^2))$, each $j_i(t_*)$ lies
+within $r\sqrt N$ of $j_i(t_*-N)+N/2$ by the tail bound for the
+simple walk. Choose $i$ with $v_i$ odd. For each choice of the
+other counts in their ranges, \eqref{late_parities_joint_collision}
+determines $3^{j_i(t_*)}$ modulo $2^r$ since $u_i v_i$ is odd.
+Three has order $2^{r-2}$ and $2r\sqrt N<2^{r-2}$ for large $r$,
+so the range contains at most one possible value of $j_i(t_*)$.
 
-There are $O_s((1+r\sqrt N)^{s-1})$ candidate vectors. Each gives
-one point of $\mathbf S_{t_*}$. We sum their joint probabilities
-without conditioning on any one of the final counts.
-By \eqref{late_parities_joint_ball} with $u=p$ and $\eta=1/2$,
-the probability of the congruence is at most
+There are $O_s((1+r\sqrt N)^{s-1})$ candidate vectors. Each
+determines one value of $\mathbf S_{t_*}$. We sum the joint
+probabilities of these vectors without conditioning on any of the
+final counts. By \eqref{late_parities_joint_ball} with $u=p$ and
+$\eta=1/2$, the probability of the congruence is at most
 \[
  O_s(e^{-cr^2})+
  O_s\bigl((1+r\sqrt N)^{s-1}(p/\sqrt N)^{s-1/2}\bigr)
@@ -1392,13 +1485,1175 @@ For nonempty $I$ the product has mean zero. Only the zero tuple
 can sum to zero, and each $G_i$ has zero constant coefficient.
 
 Replace the factors one at a time. By Cauchy--Schwarz the error
-in conditional mean at replacement $i$ is at most
-$\|G_i-\widetilde G_i\|_2=o(1)$, since $A_i$ is odd, the earlier
-projected factors have joint norm at most one and the later signs
-have modulus one. On discarded histories the original product
-has modulus one. Conditioning back to $\mathcal F_n$ and taking
-$K\to\infty$ leaves at most the probability of an excluded
-derivative valuation. Letting $H\to\infty$ proves
-\eqref{late_parities_joint_moment}. The moment comparison now
-gives the asserted convergence in mean total variation.
+in the conditional mean at replacement $i$ is at most
+$\|G_i-\widetilde G_i\|_2=o(1)$. Indeed, $A_i$ is odd, the product
+of the earlier projected factors has norm at most one and the later
+signs have modulus one. On discarded histories the original product
+has modulus one. After conditioning back to $\mathcal F_n$ and
+taking $K\to\infty$, the error is at most the probability of an
+excluded derivative valuation. Letting $H\to\infty$ proves
+\eqref{late_parities_joint_moment}. The moment comparison gives the
+asserted convergence in mean total variation.
+\end{proof}
+
+\subsection{How large can one Fourier coefficient be?}
+\label{late_parities_one_frequency}
+
+\Cref{late_parities_sparse_spectrum} concentrates most of the Fourier
+mass of $F_k$ on a small set. We now bound the mass at \emph{each}
+frequency, including those in that set. The bound also applies when
+we replace the sign of the low bit of $T^k x$ by any nonconstant
+character of its low $r$ bits. The constant is independent of $r$.
+
+For $k,r\ge1$, $a$ odd and $h\in\Z$, write
+\[
+ A_{k,r}(a,h)=\E_{x\bmod 2^{k+r}}
+ \mathrm e\left(\frac{aT^k x}{2^r}-\frac{hx}{2^{k+r}}\right).
+\]
+The first term uses only $x\bmod 2^{k+r}$ by
+\cref{lemma_parity_bijection}. In particular
+$A_{k,1}(1,h)=\widehat F_k(h)$.
+
+\begin{proposition}[One dyadic character]\label{late_parities_character}
+For all such $k,r,a,h$,
+\[
+ A_{k,r}(a,h)=0\quad\text{if $h$ is even},\qquad
+ |A_{k,r}(a,h)|\ll k^{-1/2}.
+\]
+For each $h$ we also have
+\[
+ \sum_{a\bmod 2^r,\ a\ {\rm odd}}|A_{k,r}(a,h)|\le1.
+\]
+\end{proposition}
+
+The maximum correlation at multiplier $1$ is one.
+If $b$ is uniform modulo $2^{k+1}$, then for \emph{every} multiplier
+$a$ the second moment satisfies
+\begin{equation}\label{late_parities_random_intercept}
+ \E_b|\Cor_k(a,b)|^2
+   =\sum_{h\bmod 2^{k+1}}|\widehat F_k(h)|^2|\widehat F_k(ah)|^2
+   \ll k^{-1}.
+\end{equation}
+The equality follows by expanding the second sign in the definition
+of $\Cor_k(a,b)$ and applying Parseval in $b$. The proposition
+bounds the second factor in the sum, and by Parseval the first
+factors sum to one. For $a=1$ the second moment equals the fourth
+power of the $U^2$ norm of the sign on the cyclic group with
+uniform measure, by \eqref{cube_last_step}.
+
+The two bounds in the proposition let us compare a single character
+with a sum of characters. For a function $f$ on $\Z/2^R\Z$ we use
+the Fourier coefficients
+\[
+ \widehat f(a)=\E_x f(x)\mathrm e(-ax/2^R)
+\]
+and counting measure for their $\ell^p$ norms. We compute the
+coefficients of $f\circ T^k$ on $\Z/2^{R+k}\Z$.
+
+\begin{corollary}[Sharp bounds for Fourier sums]
+\label{late_parities_norms}
+For $k\ge1$ and $1\le p\le\infty$, put
+\[
+ B_{k,p}(R)=\sup_{\substack{f\ne0\\ \widehat f(0)=0}}
+       \frac{\|\widehat{f\circ T^k}\|_\infty}
+            {\|\widehat f\|_p}
+ \qquad (f\colon\Z/2^R\Z\to\C).
+\]
+Write $1/p+1/q=1$ and $b_k(s)=2^{-k}\binom ks$ for $0\le s\le k$.
+Then
+\[
+ \lim_{R\to\infty}B_{k,p}(R)=\sup_{R\ge1}B_{k,p}(R)
+   \asymp k^{-1/(2p)}
+\]
+with absolute constants. If we require $\widehat f$ to vanish at
+all even frequencies, the limit as $R\to\infty$ is exactly
+$\|b_k\|_q$.
+\end{corollary}
+
+Both the corollary and the proposition use a decomposition by odd
+count. Let $w_0,\ldots,w_{k-1}$ be the parities of the departures
+and $s=\sum_iw_i$. Then
+\[
+ 2^k T^k x=3^s x+\sum_{i=0}^{k-1}2^i w_i 3^{\sum_{t>i}w_t}.
+\]
+For uniform $x\bmod 2^{k+r}$ the word and $y=T^k x\bmod 2^r$
+are independent and uniform by \cref{lemma_parity_bijection}.
+Solving for $x$ and averaging the factor
+$\mathrm e((a-h3^{-s})y/2^r)$ over $y$ restricts the count to
+\[
+ I=\{0\le s\le k:h\equiv a3^s\bmod 2^r\}.
+\]
+Inverse powers of three inside dyadic characters denote modular
+inverses. Reading the word backward gives independent fair bits
+$z_j=w_{k-j}$, $1\le j\le k$, with partial counts
+\[
+ S_j=\sum_{t=1}^j z_t.
+\]
+In this notation the coefficient is
+\begin{equation}\label{late_parities_character_sum}
+ A_{k,r}(a,h)=\sum_{s\in I}
+ \E\left[\ind_{\{S_k=s\}}\prod_{j=1}^k
+ \mathrm e\left(\frac{h3^{S_{j-1}-s}z_j}{2^{j+r}}\right)\right].
+\end{equation}
+This is the count decomposition of \cite[\S2]{rstation95} for
+$r=1$. Even $h$ gives an empty sum. For odd $h$ each count selects
+exactly one odd $a\bmod 2^r$. Bounding the corresponding term by
+$b_k(s)$ proves the bound on the sum over odd residues.
+
+\begin{proof}[Proof of \cref{late_parities_norms}]
+Assume \cref{late_parities_character}, whose remaining bound we
+prove below. Write each nonconstant input frequency in lowest
+terms as $a/2^r$ with $a$ odd. Its output frequencies all have
+reduced denominator $2^{k+r}$ since the coefficients vanish for
+even $h$. Thus each nonzero output coefficient uses only one
+level $r$, and its row of coefficients is
+$(A_{k,r}(a,h))_{a\ {\rm odd}}$ for some odd $h$. The $\ell^q$
+norm of this row is at most its $\ell^1$ norm to the power $1/q$
+times its maximum to the power $1/p$. The proposition and Hölder's
+inequality give the upper bound, including both endpoints. Lifting
+functions to the larger group shows that $B_{k,p}(R)$ is
+nondecreasing in $R$.
+
+Restrict now to $r=R$. For fixed $k$ and large $R$, three has
+order greater than $k$ modulo $2^R$ by
+\cref{late_parities_powers_of_three}. Distinct counts $s$ in
+\eqref{late_parities_character_sum} therefore contribute to distinct
+columns of each row. The row norm is at most $\|b_k\|_q$.
+To approach this bound, take $h=3^k$. The corresponding columns
+are $a_s=3^{k-s}$, $0\le s\le k$. On $S_k=s$ the total phase in
+turns lies between zero and $3^k/2^R$ since all the powers
+$3^{k-s+S_{j-1}}$ are ordinary integers at most $3^k$. Thus the
+entries tend to $b_k(s)$. By finite-dimensional duality the maximum
+over inputs of norm one equals the largest row norm. This proves
+the exact limit.
+By Chebyshev's inequality, $b_k$ has mass at least $3/4$ on
+$|s-k/2|\le\sqrt k$. Its maximum is $O(k^{-1/2})$ by Stirling's
+formula. Hence $\|b_k\|_q\asymp k^{-1/(2p)}$ uniformly in $p$.
+\end{proof}
+
+At $p=2$ the denominator is $\|f\|_2$ for uniform measure.
+For fixed centered $f\in L^2(\Z_2)$ the largest absolute output
+coefficient is $o_f(k^{-1/4})$. Composition by $T^k$ preserves the
+norm by the word and endpoint bijection. The $p=2$ bound extends
+by density, and any fixed finite Fourier sum satisfies the $p=1$
+bound $O_f(k^{-1/2})$. We approximate $f$ by such centered sums
+and apply the $p=2$ bound to the difference. The sharpness argument
+in the corollary allows the input to vary with $k$.
+
+\subsection{Pairing bits of the reversed word}
+
+It remains to prove the pointwise bound in
+\cref{late_parities_character} for odd $h$. Each count in
+\eqref{late_parities_character_sum} contributes $O(k^{-1/2})$,
+but there can be on the order of $\sqrt k$ counts of this size.
+We pair consecutive bits. For a mixed pair, consisting of a zero
+and a one, we average over the two orders. We need to count how
+often these orders give separated phases, simultaneously for all
+likely counts.
+
+The counts in $I$ are spaced at least $2^{r-2}$ apart by
+\cref{late_parities_powers_of_three}. If $2^{r-2}>k$ there is at
+most one, so the bound follows. We may assume $r\le2+\log_2 k$.
+Restrict to
+\[
+ I_0=\{s\in I:|s-k/2|\le k^{3/5}\}.
+\]
+The discarded sum is $O(\exp(-2k^{1/5}))$ by the binomial tail
+bound. Set $N=\lfloor k/4\rfloor$. For fixed $s\in I_0$ reveal
+the pair sums
+\[
+ X_i=z_{2i+1}+z_{2i+2}
+\]
+for $0\le i<N$ and the last $k-2N$ bits. When $X_i=1$, swapping
+the two bits changes the phase by $h3^{S_{2i}-s}/2^{r+2+2i}$
+turns and leaves all other pairs unchanged. Consider the walk
+\[
+ (m_i,\ell_i)=(-s+S_{2i},r+2+2i),\qquad
+ (m_{i+1},\ell_{i+1})=(m_i+X_i,\ell_i+2),
+\]
+with independent $X_i$ of law $\operatorname{Bin}(2,1/2)$.
+
+Following the triangle argument of Tao \cite[\S7]{tao2022},
+color a lattice point $(m,\ell)$ with $\ell\ge1$ black if
+\[
+ \|h3^m/2^\ell\|_{\R/\Z}
+    =2^{-\ell}\min_{\substack{v\in\Z\\v\equiv h3^m\bmod 2^\ell}}
+      |v|\le\epsilon,\qquad \epsilon=1/16,
+\]
+and white otherwise. At a white point, averaging over the two orders
+of a mixed pair gives a factor of modulus at most
+$\rho=\cos(\pi\epsilon)<1$. Let $W_j$ count white points and
+$Y_j$ count mixed pairs at white points at times $0,\ldots,j-1$.
+Write $\E_{m,\ell}$ for expectation with the walk starting at
+$(m,\ell)$.
+
+Fix a deterministic time $0\le i_0\le N$ common to all counts.
+We ignore cancellation before $i_0$. The modulus of the term
+indexed by $s$ in \eqref{late_parities_character_sum} is then at most
+\[
+ \E[\ind_{\{S_k=s\}}\rho^{Y_N-Y_{i_0}}]
+ \ll k^{-1/2}\E[\rho^{Y_N-Y_{i_0}}].
+\]
+Given the pair sums, the remaining $k-2N$ independent bits complete
+the count with probability $O(k^{-1/2})$. We may therefore use the
+unconditional law of the pair sums for \emph{every} $s$.
+
+Put $\beta=(1+\rho^2)/2$. For any starting point,
+$\rho^{2Y_j}\beta^{-W_j}$ is a mean-one martingale. The color is
+known before the pair sum is drawn, and the pair is mixed with
+probability $1/2$. Thus
+\[
+ \E_{m,\ell}\rho^{Y_j}\le(\E_{m,\ell}\beta^{W_j})^{1/2}
+\]
+by Cauchy--Schwarz. We apply this inequality conditionally on the
+first $i_0$ pair sums. It suffices to find one $i_0$ such that
+\begin{equation}\label{late_parities_common_time}
+ \E\sum_{s\in I_0}
+ \left(\E_{-s+S_{2i_0},\,r+2+2i_0}
+           \beta^{W_{N-i_0}}\right)^{1/2}\ll1.
+\end{equation}
+The outer expectation uses the same prefix for every summand.
+
+\subsection{Crossing a triangle}
+
+At a black point let $v$ be the centered representative of
+$h3^m\bmod 2^\ell$. It is odd. Write the ordinary rational number
+$3^{-m}v=3^{-b}u$ with $b\in\Z$ and $u$ an odd integer prime to
+three. The black points giving this rational number are exactly
+the lattice points satisfying
+\begin{equation}\label{late_parities_black_triangle}
+ m\ge b,\qquad D+\theta(m-b)\le\ell\le U,\qquad
+ D=\log_2(|u|/\epsilon),\quad U=\nu_2(h-3^{-b}u).
+\end{equation}
+Here $\theta=\log_2 3$ and $U$ can be infinite. The inequalities
+say that $3^{m-b}u$ is integral, has magnitude at most
+$\epsilon2^\ell$ and represents $h3^m$. These triangles are
+disjoint on the lattice. Consecutive black points of the walk
+lie in one triangle. Indeed their representatives satisfy
+$v'\equiv3^{X_i}v\bmod 2^\ell$, and equality follows from
+\[
+ |v'|+3^{X_i}|v|\le(4+9)\epsilon2^\ell<2^\ell.
+\]
+
+At a black starting point $(m,\ell)$ with finite $U$, let
+$H=\lfloor(U-\ell)/2\rfloor+1$. At least one point through time
+$H$ is white since the height then exceeds $U$. For a long crossing
+we can make the expected weight arbitrarily small by allowing a
+fixed number of additional steps.
+
+\begin{lemma}[After a long crossing]\label{late_parities_crossing}
+For each $\delta>0$ there are positive integers $P,H_0$ such that
+for all such points, uniformly in $h$,
+\[
+ H\ge H_0\quad\Longrightarrow\quad
+       \E_{m,\ell}\beta^{W_{H+P}}\le\delta.
+\]
+\end{lemma}
+
+\begin{proof}
+Fix integers $0\le p<t$. Suppose the walk visits only black
+points from time $H+p$ through time $H+t$. These points belong to
+a single new triangle with top at least $\ell+2(H+t)$. Write $y$
+for the horizontal coordinate at time $H+p$. Its unconditional law
+is $m+\operatorname{Bin}(2H+2p,1/2)$, so except on a set of
+probability $o(1)$ as $H\to\infty$,
+\[
+            m+0.95H\le y\le m+1.05H.
+\]
+This interval lies a distance $\gg H$ from both ends of the row
+of the original triangle at height $U$. That row starts at or
+before $m$ and extends at least to $m+(2H-2)/\theta$.
+
+The bottom $D'$ of the new triangle must exceed $U$. Otherwise
+its row at $U$ contains an integer between $y-2(p+1)/\theta-1$
+and $y$. Indeed, take the smaller of $y$ and the floor of the
+row's right endpoint. This integer would belong to both rows.
+It follows that the new left endpoint $b'$ lies in
+$[y-2(p+1)/\theta,y]$. At height $\ell+2(H+t)$ all candidate new
+triangles have width at least $2(t-p)/\theta$. Since their lattice
+points are disjoint, their integer left endpoints are separated
+by at least this much.
+
+Thus each block of $t-p$ consecutive integers contains at most
+$O(p+1)$ possible values of $y$ from the displayed interval.
+For $t-p\le p+1$ the block length gives this bound. Otherwise
+each block meets the ranges from only a bounded number of left
+endpoints. For a unimodal mass function with maximum $M_0$, the
+block maxima sum to at most $1/(t-p)+2M_0$. Indeed, each maximum
+is at most its block average plus the variation on the block.
+Here $M_0\ll H^{-1/2}$, so the probability that the walk stays
+black throughout the specified interval is at most
+\[
+                 C(p+1)/(t-p)+o(1)
+\]
+with absolute $C$ and error uniform in the starting point.
+
+Choose $B$ with $\beta^B<\delta/2$. Take $B$ disjoint intervals
+$[H+p,H+t]$ in succession. For each interval choose $t-p$ large
+enough to make the main term smaller than $\delta/(4B)$. This
+fixes all the offsets. Choose $P$ larger than all of them, then
+$H_0$ so large that with probability at least $1-\delta/2$ each
+interval contains a white point. The choice of the number of intervals
+then bounds the weight on this event by half the target bound.
+The complement contributes at most its probability.
+\end{proof}
+
+\subsection{Approaching the two sides}
+
+Fix one triangle as in \eqref{late_parities_black_triangle} and
+an integer $M\le U$. At heights $\ell\ge D$ put
+\[
+ d(m,\ell)=\max\{\theta(b-m),D+\theta(m-b)-\ell,0\}.
+\]
+Up to height $M$ this is $\theta$ times the horizontal distance
+to the real row segment. Suppose $d=d(m,\ell)>0$ and
+$\ell+\lceil d\rceil\le M$. Any other triangle containing the
+point must have top strictly below $\ell+\lceil d\rceil$.
+Otherwise its row at that height would meet the fixed triangle
+at $b$ if $m<b$ and at $m$ if $m\ge b$. In particular, if the point
+is black, the triangle containing it satisfies $H\le d/2+1$.
+
+\begin{lemma}[Cancellation before entry]\label{late_parities_sides}
+If $D\le\ell\le M/100$, $d=d(m,\ell)\le M/100$ and
+$L=\lfloor M/2\rfloor$, then for some absolute $c>0$,
+\[
+          \E_{m,\ell}\beta^{W_L}\ll(1+d)^{-4}+\exp(-cM).
+\]
+\end{lemma}
+
+\begin{proof}
+Put $V(d)=(1+d)^{-4}$. Choose $P,H_0$ from
+\cref{late_parities_crossing} for $\delta=10^{-6}$. While
+\[
+               d>d_0,\qquad \ell<M/4,\qquad d<M/4,
+\]
+take a block of length $J=1$ at a white point and $J=H+P$ at a
+black point. Write $d_J$ for the distance after this block.
+We claim that for a sufficiently large absolute constant $d_0$,
+\begin{equation}\label{late_parities_block}
+                \E_{m,\ell}[\beta^{W_J}V(d_J)]\le V(d).
+\end{equation}
+
+Choose $\eta>0$ so small that $\beta(1-4\eta)^{-4}<1$.
+Every block includes a white point, even if the first white point
+occurs at time $H$. Since $d_J\ge d-4J$, this proves
+\eqref{late_parities_block} when $J\le\eta d$.
+Otherwise the block starts at a black point with $H\ge H_0$ once
+$d_0$ is large. We have $J\le d/2+1+P$. The starting point fixes
+the block length, so the horizontal increment $Z$ has law
+$\operatorname{Bin}(2J,1/2)$. On the left we have $d_J\ge d-\theta Z$
+and on the right $d_J\ge d-2J+\theta Z$. The two lower bounds have
+means
+\[
+ d-\theta J,\qquad d-(2-\theta)J,
+\]
+both at least $0.19d$ for large $d$, as $1-\theta/2>0.20$.
+Thus $d_J\ge d/10$ except with probability $O(\exp(-cd))$ by
+the binomial tail bound. By \cref{late_parities_crossing}
+the left side of \eqref{late_parities_block} is at most
+\[
+ 10^4\delta V(d)+O(\exp(-cd)),
+\]
+which proves the claim.
+
+Stop at the first block endpoint, including time zero, at which a
+continuation condition fails. This happens by $L$ for large $M$
+since each block begins before time $M/8$ and has length at most
+$M/8+1+P$. By \eqref{late_parities_block}, the product of the
+weight and $V$ has expectation at stopping no greater than its
+initial value. Stops with final distance at most $d_0$
+therefore contribute at most $(1+d_0)^4V(d)$ to the expected weight.
+
+All other stops have probability $O(\exp(-cM))$, possibly with
+a smaller $c$. Both affine terms in the maximum defining the
+distance start at most $M/100$ and after $j$ steps have mean at
+most $M/100-(2-\theta)j$. Reaching $M/4$ by time $L$ requires an
+upward deviation of order $M$. Remaining positive at height at
+least $M/4$ requires a deviation of the same order since then
+$j\ge0.12M$. We apply the binomial tail bound at each deterministic
+time and sum. The weight can only decrease after stopping.
+Enlarging the constant for bounded $M$ completes the proof.
+\end{proof}
+
+\subsection{A common height for the odd counts}
+
+\begin{proof}[Completion of the proof of \cref{late_parities_character}]
+Assume $k$ is sufficiently large. For each triangle let
+$M=\min(U,\lfloor k/4\rfloor)$. Suppose first that some triangle
+satisfies
+\begin{equation}\label{late_parities_large_triangle}
+ M\ge k^{2/3},\qquad D\le M/1000,\qquad |b+k/2|\le M/1000.
+\end{equation}
+To prove \eqref{late_parities_common_time}, choose the first
+$i_0\ge0$ for which $\ell=r+2+2i_0\ge D$. Then
+\[
+ \ell\le\max(r+2,D+2),\qquad 2i_0\le D+2,\qquad
+ 0\le\ell-D\le r+2.
+\]
+For every $s\in I_0$ and every prefix the new position
+$m=-s+S_{2i_0}$ satisfies
+\[
+          |m-b|\le k^{3/5}+M/1000+2i_0 .
+\]
+Since $r=O(\log k)$, both $\ell$ and $d(m,\ell)$ are at most
+$M/100$, and at least $M/2$ steps remain.
+By \cref{late_parities_sides} each summand is
+\[
+ O((1+d(m,\ell))^{-2}+\exp(-cM/2)).
+\]
+At this common height
+\[
+ d(m,\ell)\ge\theta|m-b|-(r+2).
+\]
+For a fixed prefix the possible values of $m$ are spaced at least
+$2^{r-2}$ apart. Only $O(1)$ lie within $2(r+2)/\theta$ of $b$.
+Farther away, the sum is bounded by a constant times the sum of
+inverse squares over all positive integers. The exponential errors
+sum to $o(1)$. This proves \eqref{late_parities_common_time} in
+the first case.
+
+If no triangle satisfies \eqref{late_parities_large_triangle}, take
+$i_0=0$. Put $K=20000$ and consider the consecutive walk times with
+\[
+              R\le\ell_i<KR,\qquad k^{2/3}\le R,\qquad KR\le k/4.
+\]
+At heights in $[R,2R)$ every black point reachable from a count in
+$I_0$ has $U\le10000R$. Indeed $D\le\ell_i$ and
+$0\le m_i-b\le\ell_i/\theta$, so
+\[
+ |b+k/2|\le k^{3/5}+\ell_i+\ell_i/\theta\le5R.
+\]
+A higher top would give \eqref{late_parities_large_triangle}.
+
+Condition on the walk up to the start of this interval. The
+conditional expected weight over the interval is at most $K^{-18}$
+for large $k$. To see this, choose $B$ with $\beta^B<K^{-18}/2$
+and take $P,H_0$ from \cref{late_parities_crossing} with
+$\delta=K^{-18}/2$. Stop at the first black point in $[R,2R)$
+with $H\ge H_0$, if one exists. Its block of $H+P$ steps ends
+by height $U+2+2P<KR$, so the lemma bounds the contribution from
+such paths by $\delta$. If no such point occurs, every black run
+in $[R,2R)$ has length at most $H_0$, forcing at least $B$ white
+points for large $R$.
+
+Take $R=k^{2/3}K^j$ for consecutive $j\ge0$ with $KR\le k/4$.
+All these intervals fit in the $N$ steps since $r=O(\log k)$.
+There are at least $\tfrac13\log_K k-O(1)$ disjoint intervals,
+so iteration gives
+\[
+ \E_{-s,r+2}\beta^{W_N}\ll k^{-6}
+\]
+for every $s\in I_0$. This proves \eqref{late_parities_common_time}
+in the second case as well. For bounded $k$ the result follows
+from $|A_{k,r}(a,h)|\le1$.
+\end{proof}
+
+\subsection{The range of the binomial profile}
+
+Write $A_n(h)=\widehat F_n(h)$, so the sign of the $hx$ term in
+the character is negative. For $n=0$ this gives $A_0(h)=1$ for
+odd $h$. By reduction modulo the relevant power of two we may
+use any $2$-adic unit as the argument. Extend the binomial masses
+$b_n$ by zero outside $[0,n]$. We study frequencies $c3^k$ with
+$c$ an integer prime to six. Put
+\[
+ q=q(c)=1+\lceil\log_2|c|\rceil,\qquad
+ G_c=\lim_{n\to\infty}
+ \frac{A_n(c3^{\lfloor n/2\rfloor})}{b_n(\lfloor n/2\rfloor)}.
+\]
+The fixed-$c$ profile is due to u/fourier\_wren and
+u/lyapunov\_weaver \cite[Theorem~1.1]{rstation95}. We give a
+limit argument with uniform error bounds. For a growing multiplier
+the main term uses a \emph{shorter} binomial law. Under the original
+normalization, the change of length can amplify even a small $G_c$.
+
+\begin{theorem}[A shifted binomial law]\label{late_shifted_profile}
+The limits exist and $G_c\ll 1/q$. Write $N=n-q$, $x=k-N/2$.
+For fixed $B,\eta>0$, uniformly as $N\to\infty$ with
+$0\le k\le N/\theta+N^{1-\eta}$,
+\begin{equation}\label{late_shifted_estimate}
+ A_n(c3^k)=b_N(k)G_c+
+ O_{B,\eta}\left(\frac1q
+ \left(b_N(k)\frac{1+|x|}{N}+N^{-B}\right)\right).
+\end{equation}
+In particular, uniformly for $|x|\le K\sqrt{N\ln N}$ with $K$ fixed,
+\[
+ \frac{A_n(c3^k)}{b_N(k)}
+       =G_c+O_K\left(\frac{1+|x|}{qN}\right).
+\]
+\end{theorem}
+
+\begin{theorem}[The original normalization]\label{late_profile_range}
+Let $s=\sqrt{n\ln n}$, $K>0$ fixed and $Q=Q_n\ge1$ integral.
+Consider the assertion
+\begin{equation}\label{late_unshifted}
+ \max_{\substack{|k-n/2|\le Ks\\ (c,6)=1,\ q(c)\le Q}}
+       \left|\frac{A_n(c3^k)}{b_n(k)}-G_c\right|\longrightarrow0 .
+\end{equation}
+Put $w=\sqrt{n/\ln n}$. For $K>1/2$ define
+\[
+ d=\sqrt{4K^2-1},\quad \alpha=2K-d,\qquad
+ Q_*=\alpha s+\frac{w\ln\ln n}{2d}.
+\]
+Then \eqref{late_unshifted} holds if and only if
+\[
+ (Q_*-Q)/w\to+\infty.
+\]
+For $0<K\le1/2$ it holds if
+\[
+ (n-Q-2\theta Ks)/w\to+\infty.
+\]
+It fails at $Q=n-\lfloor\log_2 n\rfloor$.
+\end{theorem}
+
+For $K>1/2$ and $Q=\lfloor A\sqrt{n\ln n}\rfloor$ with $A>0$
+fixed, the exact range is $A\le 2K-\sqrt{4K^2-1}$. At the endpoint
+the extra factor $(\ln n)^{-1/2}$ in the error ensures
+convergence. For $K\le1/2$ the theorem leaves a gap near $Q=n$.
+All errors after normalization are additive, even if $G_c=0$.
+Outside the indicated central window the absolute remainder in
+\eqref{late_shifted_estimate} need not be smaller than $b_N(k)$.
+
+\subsection{A short expansion followed by an independent count}
+
+Let the fair bits $z_i$ have partial sums $S_i$ starting at zero.
+Choose a nonnegative $v\in\{q-2,q-1,q\}$ and put
+\[
+ \Phi_{m,t}=\prod_{i=1}^t
+ \mathrm e\left(\frac{c3^{m+S_{i-1}}z_i}{2^{v+1+i}}\right),
+ \qquad P_m=A_v(c3^m).
+\]
+For $L=n-v$, split \eqref{late_parities_character_sum} after the
+first $v$ reversed bits. The count of the last $L$ bits determines
+the power of three multiplying $c$ in the prefix. Thus
+\begin{equation}\label{late_profile_split}
+ A_n(c3^k)=\sum_{m\in\Z}P_m
+             \E[\ind_{\{S_L=k-m\}}\Phi_{m,L}].
+\end{equation}
+Indeed, if the prefix has $b$ ones and the suffix has $k-m$,
+then at a prefix bit preceded by $b'$ ones the exponent is $m-b+b'$.
+In the suffix it is $m+S_{i-1}$.
+
+\begin{lemma}[Cancellation with a terminal count]\label{late_terminal}
+For $w\ge0$ and any $p>0$,
+\[
+ \sum_{j:\,-w\le m+j\le L/\theta+w}
+      \left|\E[\ind_{\{S_L=j\}}\Phi_{m,L}]\right|
+       \ll_p\left(\frac{1+w}{1+|m|}\right)^p .
+\]
+\end{lemma}
+
+\begin{proof}
+Use the walk with frequency $c$ starting at $(m,v+3)$.
+The phase difference for a mixed pair is $c3^{m+S_{2i}}/2^{v+3+2i}$.
+Let $T_0=\lfloor L/2\rfloor$ and let $E$ denote the displayed
+count restriction. Averaging the two orders of each mixed pair
+bounds the sum by
+\[
+ \E[\ind_E\rho^{Y_{T_0}}]\le(\E[\ind_E\beta^{W_{T_0}}])^{1/2}
+\]
+as in the argument preceding \eqref{late_parities_common_time}.
+The pair sums and any unpaired last bit determine $E$.
+
+Use the triangle $b=0$, $D=4+\log_2|c|$, $U=\infty$
+in \eqref{late_parities_black_triangle}. Since $|D-(v+3)|\le2$,
+skipping the first two pairs brings the walk to height at least $D$ and distance
+$\theta|m|+O(1)$. For $L<4$ the assertion is immediate.
+For $d>d_0(p)$ the block estimate \eqref{late_parities_block} holds
+with $V(d)=(1+d)^{-4p}$ and no upper cutoff on height. Indeed, every
+other triangle at positive distance has $H\le d/2+1$ since the
+reference triangle has infinite top. In \cref{late_parities_crossing}
+take $\delta<10^{-4p}/2$. For short blocks choose $\lambda>0$ with
+$\beta(1-4\lambda)^{-4p}<1$ and split at $J=\lambda d$. For longer
+blocks the bound becomes
+\[
+ 10^{4p}\delta V(d)+O(\exp(-c_0d))\le V(d)
+\]
+for some $c_0>0$ and sufficiently large $d_0$.
+
+Stop at the first block endpoint $\tau$ at which $d_\tau\le d_0$
+or the next block would extend beyond $T_0$. The length of each
+block is known at its start. Iteration gives
+\[
+        \E[\beta^{W_\tau}V(d_\tau)]\ll_p(1+|m|)^{-4p}.
+\]
+In the second case let $r=L-2\tau$ and $Z=S_L-S_{2\tau}$.
+Since $J\le d_\tau/2+1+P$, where $P$ is the additional length in
+the crossing lemma, $d_\tau\ge r-2-2P$. On $E$ the two sides of
+the reference triangle give
+\[
+       d_\tau\le\theta w+2+\max(\theta Z,r-\theta Z).
+\]
+For $|Z-r/2|\le r/20$ the maximum is at most $0.88r$, giving
+$d_\tau\ll_p1+w$. Otherwise we use $d_\tau\ll1+w+r$ and sum the
+binomial tails $O(\exp(-c_0r))$ over \emph{deterministic} suffix
+lengths $r$. It follows that
+\[
+ \E[\ind_E/V(d_\tau)]\ll_p(1+w)^{4p}.
+\]
+The result follows by Cauchy--Schwarz from the two weighted
+estimates and the inequality $W_{T_0}\ge W_\tau$.
+\end{proof}
+
+Take $L_m=400(1+|m|)$, and set
+\[
+ D_{m,L_m}=\Phi_{m,L_m},\qquad
+ D_{m,t}=\Phi_{m,t}-\Phi_{m,t-1}\quad(t>L_m),\qquad
+ d_{m,t,j}=\E[\ind_{\{S_t=j\}}D_{m,t}].
+\]
+For every $B\ge0$ we have
+\begin{equation}\label{late_profile_summable}
+ \sum_m\sum_{t\ge L_m}\sum_{j=0}^t
+       (1+t)^B |d_{m,t,j}|\ll_B1 .
+\end{equation}
+At $L_m$ apply \cref{late_terminal} with $w=0$, $p>B+2$.
+The omitted counts are a linear distance from the mean and
+contribute exponentially little. For $t>L_m$ the exponent at the
+last bit is negative with exponentially small probability. For
+nonnegative exponents use $|\mathrm e(u)-1|\le\sqrt{4\pi|u|}$
+and $|c|/2^v\le2$. Thus
+\[
+ \sum_j|d_{m,t,j}|\le\E|D_{m,t}|
+ \ll \exp(-c_0t)+3^{m/2}
+       \left(\frac{1+\sqrt3}{2\sqrt2}\right)^{t-1}.
+\]
+The bound decays exponentially even for $m=t/400$. There are only
+$O(t)$ possible offsets $m$ at each $t$.
+
+\begin{lemma}[First estimate]\label{late_first_profile}
+The limits exist and $G_c\ll1/\sqrt q$. For fixed $B,\eta>0$,
+uniformly as $N\to\infty$ with $0\le k\le N/\theta+N^{1-\eta}$,
+\[
+ A_n(c3^k)=b_N(k)G_c+
+ O_{B,\eta}\left(\frac1{\sqrt q}
+ \left(b_N(k)\frac{1+|x|}{N}+N^{-B}\right)\right).
+\]
+\end{lemma}
+
+\begin{proof}
+Set $v=q$, $L=N$. By \cref{late_parities_character},
+$P_m\ll1/\sqrt q$. The terms with $L_m>N$ in
+\eqref{late_profile_split} contribute $O_{B,\eta}(N^{-B}/\sqrt q)$.
+Indeed, $N/400-1<|m|\le N$ for nonzero terms when $N$ is large,
+and \cref{late_terminal} applies with $w=(k-N/\theta)_+$.
+Choose $p>(B+2)/\min(1,\eta)$ and sum over the possible counts.
+For the remaining terms we telescope the product differences and
+complete the count with independent bits to obtain
+\begin{equation}\label{late_profile_completion}
+ \sum_m P_m\sum_{L_m\le t\le N}\sum_{j=0}^t
+                 d_{m,t,j}\, b_{N-t}(k-m-j) .
+\end{equation}
+By \eqref{late_profile_summable} the terms with $t>N^{1/4}$ contribute
+$O_B(N^{-B}/\sqrt q)$ both here and in the absolutely convergent series
+\[
+              C_c=\sum_m P_m\sum_{t\ge L_m}\sum_j d_{m,t,j}.
+\]
+
+For $t\le N^{1/4}$ put $u=m+j$, so $|u|,|t-u|\le2t$.
+For $|x|\le N^{3/4}$ the factorial ratio gives
+\[
+ \ln\frac{b_{N-t}(k-u)}{b_N(k)}
+   = u\ln(2k/N)+(t-u)\ln(2(N-k)/N)+O(t^2/N).
+\]
+The ratio is
+\[
+ 2^t(k)_u(N-k)_{t-u}/(N)_t
+\]
+with $(z)_d=z!/(z-d)!$ also for negative $d$. Its logarithm is
+bounded, so the ratio differs from one by $O((t|x|+t^2)/N)$.
+For $|x|>N^{3/4}$ both masses are exponentially small in $\sqrt N$.
+Summing with \eqref{late_profile_summable} gives the estimate in
+the lemma with constant $C_c$. For fixed $c$ and
+$k=\lfloor n/2\rfloor$ we have $b_N(k)/b_n(k)\to1$, so $C_c=G_c$.
+The same argument at fixed $c$ identifies the constant for every
+allowed prefix length $v$, using $n-v$ in place of $N$. In particular
+\begin{equation}\label{late_profile_series}
+ G_c=\sum_m A_v(c3^m) F_{c,v}(m),\qquad
+ F_{c,v}(m)=\lim_{t\to\infty}\E\Phi_{m,t}
+             =\sum_{t\ge L_m}\sum_j d_{m,t,j}.\qedhere
+\end{equation}
+\end{proof}
+
+\subsection{Cancellation at the top of a triangle}
+
+A single bit improves the bound from $1/\sqrt q$ to $1/q$.
+At the top of a black triangle the frequency and its small
+representative differ by an odd multiple of a power of two.
+This difference contributes a minus sign at the last bit of a
+suitable prefix. Averaging over that bit gives a difference of
+adjacent binomial masses.
+
+Write $P_n^*(h)$ for the sum of the absolute values of the count
+terms in \eqref{late_parities_character_sum} for $r=a=1$.
+The proof of \cref{late_parities_character} gives
+$P_n^*(h)\ll(1+n)^{-1/2}$ since we took absolute values before
+summing over the counts. This holds for any $2$-adic unit $h$.
+Set $Z=n^{3/5}$ and $C_0=20000$.
+
+\begin{lemma}[One canceling bit]\label{late_cancelling_bit}
+For a $2$-adic unit $h$ and large $n$, either $|A_n(h)|\ll n^{-3}$,
+or there exist integers $a,u$ with $(u,6)=1$ and a height
+$n^{2/3}\le\ell\le n^{3/4}$ such that
+\[
+ |a-n/2|\le Z+2\ell,\qquad \log_2|u|\le\ell,\qquad
+ W=\nu_2(h-3^a u)\ge C_0\ell .
+\]
+In this second case, if $W\le n$, then
+\[
+             |A_n(h)|\ll\frac1{W\sqrt{1+n-W}} .
+\]
+\end{lemma}
+
+\begin{proof}
+Restrict the total count $s$ to $|s-n/2|\le Z$, with exponentially
+small error in $n^{1/5}$. Consider the points $(-s+S_{2i},3+2i)$.
+If a black point in the given height range has top $U\ge C_0\ell$,
+take $a=-b$ and $u$ from \eqref{late_parities_black_triangle}.
+The horizontal coordinate is within $\ell$ of $-s$ and within
+$\ell/\theta$ of $b$, which gives the stated bounds.
+
+If there is no such point, take disjoint ranges $[R,4C_0 R)$ in
+$[n^{2/3},n^{3/4}]$, increasing $R$ by a factor $4C_0$ each time.
+There are $\gg\ln n$ ranges. In $[R,2R)$ every triangle encountered
+has top below $2C_0R$. As in the proof of
+\cref{late_parities_character}, the conditional expected weight on
+the full range can be made smaller than any fixed $\delta>0$ for
+all large $n$. A long crossing starting in the first part and the
+extra $P$ steps fit inside the range. If no long crossing starts
+there, the bounded lengths of the black runs force enough white
+points. Iteration and pair averaging with $\delta$ sufficiently
+small save four powers of $n$ per count. This gives the first
+alternative.
+
+Now suppose the representation has $W\le n$ and write
+$h=3^a u+2^W v$ with $v$ a $2$-adic unit. Split the full sum
+after $W$ bits, leaving $M=n-W$. For suffix count $t$ the prefix
+factor is $A_W(h3^{-t})$ as in \eqref{late_profile_split}.
+Restrict to $|t-M/2|\le Z$, again with exponentially small error.
+For $j=a-t$ we have
+\[
+ |j-W/2|\le4W/C_0,\qquad |u3^j|\le2^{0.9W}.
+\]
+Split off the last bit of the prefix. The correction $2^W v3^{-t}$
+has no effect before this bit and contributes half a turn when the
+bit is one. Hence
+\begin{equation}\label{late_bit_difference}
+ 2A_W(h3^{-t})= A_{W-1}(u3^j)
+   -\mathrm e(u3^{j-1}/2^{W+1})A_{W-1}(u3^{j-1}).
+\end{equation}
+The phase factor differs from one by $O(2^{-W/10})$. Put
+$L=W-1-q(u)$. Since $q(u)\le W/C_0+2$, both indices lie in
+$[0,L/\theta]$. Apply \cref{late_first_profile} to both terms.
+Stirling's formula and the ratio of consecutive masses give
+\[
+ \sup_j b_L(j)(1+|j-L/2|)\ll1,\qquad
+ \sup_j |b_L(j)-b_L(j-1)|\ll L^{-1}.
+\]
+The prefix factor is therefore $O(1/W)$.
+
+For the suffix use fresh bits $z_i$, with partial sums $S_i$.
+On $S_M=t$ its phase is
+\[
+ \prod_{i=1}^M\mathrm e\left(\frac{v3^{S_{i-1}-t}z_i}{2^{i+1}}\right)
+ \prod_{i=1}^M\mathrm e\left(\frac{u3^{j+S_{i-1}}z_i}{2^{W+i+1}}\right).
+\]
+The second product uses only ordinary integer powers. Replacing
+it by one gives a total error of $O(M2^{-W/10})$ after summing
+over the disjoint typical count events and using
+$\E 3^{S_{i-1}}=2^{i-1}$ without conditioning. The first product
+gives the count terms of $A_M(v)$. Their absolute values sum to
+$P_M^*(v)\ll(1+M)^{-1/2}$, which proves the bound.
+\end{proof}
+
+\begin{proof}[Completion of the proof of \cref{late_shifted_profile}]
+With $v=q$ in the expansion we have $P_m=A_q(c3^m)$.
+Apply \cref{late_cancelling_bit} at $n=q$, $h=c3^m$, $|m|\le q^{3/5}$.
+In the second case $a-m=q/2+o(q)$, so $|u3^{a-m}|<2^{0.9q}$ for
+large $q$. Since $2^{q-2}<|c|\le2^{q-1}$, the integer
+$c-u3^{a-m}$ is nonzero and smaller in modulus than $2^q$.
+Thus $W<q$. For $W\le q/2$ the bound is at most a constant
+times $q^{-2/3}q^{-1/2}$, and otherwise $1/W\le2/q$. Hence
+$P_m\ll1/q$ in this range.
+
+Using the single-character bound outside this range gives, for
+all $m$, the estimate $|P_m|\ll(1+|m|)/q$. The extra factor
+requires one additional moment in \eqref{late_profile_summable}
+and is at most $1+N$ in the tail with $L_m>N$. Our choice of $p$
+allows this loss. Repeating the proof of the first estimate gives
+\eqref{late_shifted_estimate} and $G_c\ll1/q$. In the central
+window Stirling's formula gives $b_N(k)\gg_K N^{-1/2-2K^2}$, so
+taking $B$ large enough proves the normalized estimate.
+\end{proof}
+
+\subsection{A certified nonzero coefficient}
+
+To show that both bounds are sharp we need a specific nonzero
+$G_c$. We use the division into three ranges due to
+Whitesides \cite[Theorem~1a]{whitesides2026}. The same error
+bound separates both coordinates from zero.
+
+\begin{proposition}[The first multiplier]\label{late_explicit_profile}
+With the sign in \eqref{late_parities_character_sum},
+\[
+        \Re G_1<-0.002,\qquad \Im G_1<-0.265 .
+\]
+In particular $|G_1|>1/4$.
+\end{proposition}
+
+\begin{proof}
+For $\ell\ge1$, $m\in\Z$ let
+\[
+ F(\ell,m)=\E\prod_{i\ge1}
+    \mathrm e\left(\frac{z_i3^{m+S_{i-1}}}{2^{\ell+i}}\right).
+\]
+The product converges almost surely by the strong law.
+By \eqref{late_profile_series} at $v=0$ we have
+\[
+ G_1=\sum_m F(1,m).
+\]
+For a block of length $s$ put
+\[
+ B=\sum_{i=1}^s z_i3^{S_{i-1}}2^{s-i},\qquad
+ D_h(x)=\E[\ind_{\{S_s=h\}}\mathrm e(xB)],\qquad
+ Q_s(x)=\sum_{h=0}^s|D_h(x)|.
+\]
+Then $Q_s\le1$ and
+\begin{equation}\label{late_certified_blocks}
+ F(\ell,m)=\sum_{h=0}^s
+ D_h(3^m/2^{\ell+s})F(\ell+s,m+h).
+\end{equation}
+Negative powers in the phase again denote modular inverses.
+
+\emph{A bound far from the central region.}
+With $\theta=\log_2 3$, $L=8000$ and
+$p=\max(0,-\theta m,\theta m-\ell)$ we claim
+\begin{equation}\label{late_certified_envelope}
+       |F(\ell,m)|\le f(p)=\min(1,(L/p)^2),\qquad f(0)=1.
+\end{equation}
+For $p>L$ we read individual bits and group a final fixed number
+by count, so every group has a common end state. It suffices to
+show that the sum of absolute weights multiplied by $f(p')$ at
+those states is at most $f(p)$. We can then iterate until $p\le L$.
+The absolute weights are bounded by the corresponding probabilities,
+and almost surely $p$ eventually stays zero.
+
+If $\|3^m/2^{\ell+2}\|_{\R/\Z}>1/6$, group two bits. The phase
+difference between the two mixed words gives total absolute weight
+at most $(1+\cos(\pi/6))/2<0.934$. Otherwise let $r$ be the centered
+residue of $3^m$ modulo $2^{\ell+2}$, so $|r|\le (2/3)2^\ell$.
+Put $H=\nu_2(3^m-r)-\ell+1$. The difference is nonzero and
+$3\le H\le p+2$ since $2^{\ell+H-1}$ is at most $|3^m-r|$ for
+$m\ge0$ and at most $|1-3^{-m}r|$ for $m<0$. When $H<150$, read
+single bits until the two-bit test succeeds, then take the pair.
+The test succeeds within $H-2$ bits. Indeed, consecutive failures
+give $r'=3^z r$ since the difference is a multiple of $2^{\ell+2}$
+of modulus at most $5\cdot 2^{\ell+2}/6$. Failure through $H-2$
+bits would then contradict the defining valuation. Both short
+blocks satisfy the required bound since $p$ falls by at most
+$\theta$ per bit and $0.934(1-150\theta/L)^{-2}<1$.
+
+For $H\ge150$ read $H$ individual bits, then group $17$ by count.
+Write $3^m=r+2^{\ell+H-1}a$ with $a$ a $2$-adic unit. Put $u=S_H$.
+The argument of $Q_{17}$ differs from $a3^u/2^{18}$ by
+$r3^u/2^{\ell+H+17}$ modulo one. Since $\E B=s2^{s-2}$, the
+estimate $|\mathrm e(x)-1|\le\sqrt{4\pi|x|}$ and Jensen's
+inequality bound the mean error by
+\[
+ \sqrt{4\pi(2/3)(17/4)}\,\rho_0^H<6(0.967)^H,\qquad
+ \rho_0=\E\sqrt{3^{z_1}/2}=(1+\sqrt3)/(2\sqrt2)<0.966.
+\]
+For odd $a$ the integer calculation below bounds the mean of
+$Q_{17}(a3^{S_H}/2^{18})$ by $0.080,0.040,0.020$ at
+$H=150,2000,5000$, respectively. Conditioning on one more bit shows
+that the maximum over $a$ is nonincreasing. In the resulting bounds
+below, $M$ denotes the total absolute weight. The exceptions apply
+only to the bounds on $p'$.
+\[
+\begin{array}{c|c|c|c}
+ H&M&p'&\text{exception}\\ \hline
+ {[150,2000)}&<0.12&>0.60p&\text{none}\\
+ {[2000,5000)}&<0.041&>0.40p&|u-H/2|>0.1H\\
+ {[5000,\infty)}&<0.021&>0.164p&|u-H/2|>0.025H
+\end{array}
+\]
+The loss in $p$ is at most $\theta(u+17)$ for $m<0$ and
+$H+17-\theta u$ otherwise. Combining these inequalities with $H\le p+2$
+and $p>8000$ gives the lower bounds in the table. On the exceptional
+events $f(p')/f(p)\le25$ if
+$H\le p/2$, by the deterministic loss bound $\theta(H+17)$, and
+the ratio is at most $(2H/L)^2$ otherwise. The larger bound times
+the respective Hoeffding estimates $2\exp(-H/50)$ and
+$2\exp(-H/800)$ contributes less than $0.10$ in each range.
+For example, $50\exp(-5000/800)<0.097$ and $H^2\exp(-H/800)$
+decreases there. The three comparisons follow from
+\[
+ 0.12/0.60^2<1,\qquad 0.041/0.40^2+0.10<1,\qquad
+ 0.021/0.164^2+0.10<1 .
+\]
+
+\emph{The two infinite tails.}
+Put $U=2^{22}$. For $|m|\ge U$, use $s=24$ in
+\eqref{late_certified_blocks} at $\ell=1$. Then $p'\ge1.58|m|$
+and $|F(1,m)|\le (L/1.58)^2 q_m/m^2$ with $q_m=Q_{24}(3^m/2^{25})$.
+In one period of length $2U$ the numerators run through all odd
+residues up to sign. Indeed, $\nu_2(3^{2^j}-1)=j+2$ for $j\ge1$
+by squaring, and no power of three is $-1$ modulo eight.
+Also $Q_s$ is even.
+
+At fixed count $h$ the values of $B$ are distinct modulo $2^s$.
+Indeed, $-3^{-h}B$ recovers the starting residue of the reversed
+word by \cref{lemma_parity_bijection}. By orthogonality over odd
+numerators at denominator $2^{s+1}$, only the diagonal terms in
+$|D_h|^2$ survive averaging. The triangle inequality in the
+normalized $L^2$ norm over the period gives
+\[
+ \left(\frac1{2U}\sum_{m\bmod 2U}q_m^2\right)^{1/2}
+ \le 2^{-24}\sum_{h=0}^{24}\sqrt{\binom{24}h}
+ \le 14281/2^{24}<0.0009=:A.
+\]
+For $V=2^jU$, $j\ge0$, consider $[-2V,-V)\cup[V,2V)$. Together
+the two intervals cover whole periods even at $V=U$. On this
+union $\sum q_m^2\le2VA^2$ and integration gives
+\[
+ \sum m^{-4}\le2V^{-3}(7/24+1/V).
+\]
+We apply Cauchy--Schwarz and sum over $j$. Counting the missing
+term at $-U$ separately gives
+\[
+ \sum_{|m|\ge U}|F(1,m)|\le\frac{L^2}{1.58^2 U}
+ \left(4A\sqrt{7/24+1/U}+1/U\right)<0.012.
+\]
+
+\emph{The finite ranges.}
+For $40<|m|<U$ we iterate \eqref{late_certified_blocks} twenty
+times with $s=6$, taking absolute values and using one as the
+terminal bound. We round $x$ down modulo one to the grid of mesh
+$2^{-15}$. To allow for this displacement we add
+$7\cdot2^{-15}\E[B\ind_{\{S_6=h\}}]$ to the bound on each
+$|D_h|$, using $2\pi<7$. We cap the result at the probability of
+count $h$. The sum of the bounds is below $0.004$.
+
+For $|m|\le40$ we truncate the product after $N=1024$ bits.
+If $S_N\ge40$ the remaining powers are ordinary integers.
+With a fresh sequence of bits independent of the prefix, define
+\[
+ R=\sum_{i\ge1}z_i3^{S_{i-1}}2^{-i}.
+\]
+Conditional on the prefix, the remaining angle in turns has the
+law of $3^{m+S_N}R/2^{N+1}$. Subadditivity gives
+$\E\sqrt R\le1/(2\sqrt2(1-\rho_0))$. For the complementary event
+we use $\Pr(S_N<40)\le2^{40}(3/4)^N$. Thus the total error is at
+most
+\[
+ \sum_{m=-40}^{40}\left(27\cdot3^{m/2}\rho_0^N
+                       +2^{41}(3/4)^N\right)<0.0004,
+\]
+using $\sqrt{2\pi}/(2\sqrt2(1-\rho_0))<27$.
+
+\emph{Integer calculation.}
+At scales $P=2^{48}$ for coordinates and $D=2^{31}$ for upper
+bounds, \texttt{checks/parity.py} compiles \texttt{parity.cpp}
+and verifies the integers in the table.
+\[
+\begin{array}{l|r}
+ \text{central sum, multiplied by }P&(-5411608201549,-79577820905653)\\
+ \text{three maxima, multiplied by }D&163559499,\ 56324727,\ 40429087\\
+ \text{middle sum, multiplied by }D&8390020
+\end{array}
+\]
+We reduce a turn to a quadrant and use $1768559438007110$ for
+$2\pi P$. Sixteen terms of each arctangent in Machin's formula
+certify an error below one. The angle error is at most $2/P$,
+with another $7/P$ for rounding down to the $P$ grid. We form
+the Taylor terms through degree $24$ recursively. Each multiplication
+by the imaginary angle followed by division by the index introduces
+a truncation error below $2/P$. The factorial denominators bound
+the propagated error by $48\exp(1.571)/P$. The remainder is at
+most $1.571^{25}/25!<1/P$, so each phase is within $400/P$.
+
+For the central sum we tabulate $3^m$ modulo $2^{1152}$, starting
+with division by three from the low limb upward. We apply
+\eqref{late_certified_blocks} one bit at a time from the terminal
+value one, taking the first $48$ fractional bits of each phase
+argument. The supremum error grows by at most $1000/P$ per layer
+since the exact operator contracts this norm and the computed values
+stay below two in modulus by induction. The arithmetic error is at
+most $81\cdot1024\cdot1000/P<10^{-6}$.
+
+For $Q_{17}$ we use one period of $a=3^r\bmod 2^{18}$.
+Start with unit mass at count zero. At bit $j$ each mass at $h$
+contributes half its value to $h$ and half its value times
+$\mathrm e(a3^h/2^{j+1})$ to $h+1$. The exact operation contracts
+the sum norm. The computed sum norm stays below two, with error at
+most $1000/P$ per layer, since for each of at most $17$ inputs
+the product and two halvings introduce error at most $6/P$ in
+addition to the phase error. Thus the error is below $17000/P<1/D$.
+For the six-bit grid we sum all $64$ words directly, with error at
+most $402/P$ per coefficient. In both tables we round each modulus
+up to a positive multiple of $1/D$ by binary search on its square,
+then add $1/D$ for arithmetic error. For the binomial averages we take
+the mean of cyclic neighbors and round upward.
+For the middle range we take $3^m$ modulo $2^{128}$, enough for
+$121$ places, and round each dot product up at scale $D$.
+Each clipped row sums to at most $D$ in integer units, so the
+raw dot products are at most $D^2$. Modular operations are
+unsigned. The ordinary products and squared norms fit in signed
+$128$ bits since even the raw six-bit sums are below $128P$ per
+coordinate.
+
+The computed coordinates divided by $P$ are below $-0.019$
+and $-0.282$. The combined error in modulus is below
+$0.001+0.004+0.012=0.017$, proving the proposition.
+\end{proof}
+\subsection{Multipliers achieving the bound}
+
+\begin{proposition}[Two powers]\label{late_two_powers}
+For any fixed real $\lambda$ take
+$j=\lfloor(a-2)/2+\lambda\sqrt a\rfloor$ and $c=2^a+3^j$.
+As $a\to\infty$ through integers,
+\[
+      aG_c\longrightarrow
+           -2\lambda\sqrt{2/\pi}\exp(-2\lambda^2)G_1^2 .
+\]
+In particular $|G_c|\gg1/q$ is attained for every sufficiently
+large $q$.
+\end{proposition}
+
+\begin{proof}
+For large $a$ we have $(c,6)=1$, $q=a+2$. In
+\eqref{late_profile_series} take $v=a$. For fixed $m$ we have
+$F_{c,a}(m)\to F_{1,0}(m)$. On each finite prefix the term from
+$3^j$ eventually uses ordinary powers and contributes $o(1)$
+turns. The tail bound after \eqref{late_profile_summable} is
+uniform. Also $F_{c,a}(m)\ll_B(1+|m|)^{-B}$ for every $B$.
+Thus even after multiplication by $a$ the terms with $|m|>a^{1/4}$
+contribute only $o(1)$.
+
+For the remaining terms the last-bit calculation
+\eqref{late_bit_difference} gives, for some $\gamma>0$,
+\[
+ 2A_a(c3^m)= A_{a-1}(3^{j+m})-A_{a-1}(3^{j+m-1})
+                +O(\exp(-\gamma a)).
+\]
+By \eqref{late_shifted_estimate} and the binomial difference bound
+the right side is $O(1/a)$. For fixed $m$ we need the leading
+term of the difference. Apply \eqref{late_profile_completion} with
+multiplier one and $N=a-2$, truncating at $t\le N^{1/4}$ with
+error $O(N^{-3})$. For offset $r$ and count $b$ in that sum put
+$L=N-t$, $u=j+m-r-b$. Uniformly for $|r|,b\le t$,
+\[
+ a\big(b_L(u)-b_L(u-1)\big)
+   =a\,\frac{L+1-2u}{L+1-u}\, b_L(u)
+    \longrightarrow -4\lambda\sqrt{2/\pi}\exp(-2\lambda^2)
+\]
+by Stirling's formula. The coefficients of these differences have
+bounded absolute sum and sum to $G_1+o(1)$ by
+\eqref{late_profile_series}. Dominated convergence in the outer
+sum supplies the second factor
+\[
+ \sum_m F_{1,0}(m)=G_1.
+\]
+For $\lambda=1/2$ the limit is nonzero by the independent estimate
+$|G_1|>1/4$ in \cref{late_explicit_profile}.
+\end{proof}
+
+\begin{proof}[Proof of \cref{late_profile_range}]
+Put $y=k-n/2$. Throughout $|y|\le Ks$ we have
+$b_n(k)\gg_K n^{-1/2-2K^2}$. First take $q\le n/10$ and write
+\[
+ R=b_{n-q}(k)/b_n(k).
+\]
+Dividing \eqref{late_shifted_estimate} by $b_n(k)$ with $B$
+sufficiently large gives
+\begin{equation}\label{late_ratio_error}
+ \frac{A_n(c3^k)}{b_n(k)}-G_c
+   =(R-1)G_c+O_K\left(\frac{R(1+|y+q/2|)}{nq}+n^{-2}\right).
+\end{equation}
+For $q=O_K(s)$ we have
+\[
+ R=\prod_{i=0}^{q-1}\left(1-\frac{2y+i}{n-i}\right),\qquad
+ \ln R=-\frac{2qy}n-\frac{q(q-1)}{2n}
+                 +O_K(qs^2/n^2).
+\]
+The product formula holds up to $q=n/10$. The expansion gives
+$R=1+o(1)$ for $q\le n^{1/3}$. For $n^{1/3}<q\le\epsilon s$
+with $2K\epsilon<1/3$, it gives $R/q=o(1)$ uniformly. Beyond
+$(4K+2)s$ the product decreases and is already $o(1)$.
+
+For $K\le1/2$ the binomial maximum gives the sufficient bound
+\[
+ R/q\ll_K n^{2K^2}/s=o(1)
+\]
+throughout $q\ge\epsilon s$, $q\le n/10$. Here and below the
+constants may depend on the chosen $\epsilon$. For $K>1/2$ and
+$q\sim\alpha s$ the ratio is largest at the left endpoint
+$k=\lceil n/2-Ks\rceil$, where
+\[
+ \ln(R/q)=\big(2Kq/s-(q/s)^2/2-1/2\big)\ln n
+               -\tfrac12\ln\ln n-\ln(q/s)+o(1).
+\]
+For $q\le Q$ and $(Q_*-Q)/w\to+\infty$, the logarithm tends to
+$-\infty$ uniformly for $q\ge\epsilon s$. Indeed, the same formula
+holds throughout this range, and the concave quadratic lies below
+its tangent $d(q/s-\alpha)$ at $\alpha$. Equation
+\eqref{late_ratio_error} and $G_c\ll1/q$ prove sufficiency in
+this case.
+
+Conversely, on any subsequence with $Q\ge Q_*+zw$ for fixed
+real $z$, choose $q=\lfloor Q_*+zw\rfloor$ and take the same
+left endpoint. Then $R/q\to\exp(dz)/\alpha$. Apply
+\cref{late_two_powers} with $a=q-2$, $\lambda=1/2$. The left
+side of \eqref{late_ratio_error} tends to
+\[
+       -\sqrt{2/(\pi\exp(1))}\,G_1^2\,\exp(dz)/\alpha\ne0 .
+\]
+This proves necessity.
+
+\emph{Larger multipliers in a smaller window.}
+Suppose $0<K\le1/2$, let $H=n-Q-2\theta Ks$ satisfy $H/w\to\infty$
+and take $n/10\le q\le Q$. Since $G_c\ll1/n$ and $b_n(k)\gg_K n^{-1}$,
+the desired convergence follows in the first case of
+\cref{late_cancelling_bit} with $h=c3^k$. If $W<n-\ln n$, the
+lemma likewise gives $o(1/n)$ for the coefficient by splitting
+at $W=n/2$.
+
+If $W\ge n-\ln n$, the nonzero integer
+\[
+              c3^{(k-a)_+}-u3^{(a-k)_+}
+\]
+has modulus at least $2^W$. Indeed its valuation is $W$,
+and the second term has size $2^{o(n)}$ whereas $|c|>2^{q-2}$.
+It follows that $2^{q-1}3^{(k-a)_+}\ge2^{W-1}$, so
+\[
+        a\le n/2-Ks-(H-\ln n)/\theta .
+\]
+Put $p=n-\lceil\ln n\rceil-1$. Since $p+1\le W$, for each suffix
+count $t$ the prefix of length $p$ contributes exactly
+$A_p(u3^{a-t})$. The suffix masses sum to one. Put $r=q(u)$,
+$L=p-r$ and $z=a-t-L/2$. Here $r=o(n)$, $z=o(n)$ and
+$z\le-Ks-H/(2\theta)+r/2$. By \eqref{late_shifted_estimate}
+and the binomial bound from Stirling's formula,
+\[
+  \frac{|A_p(u3^{a-t})|}{b_n(k)}
+       \ll_K \frac{n^{2K^2}}r\exp(-2z^2/n)+n^{-2}.
+\]
+If the first term stays bounded away from zero along a sequence,
+then $r=O(\sqrt n)$. Substitution gives $\ln r=O(\sqrt{\ln n})$,
+so $r=n^{o(1)}=o(H)$. Now $|z|\ge Ks+H/(3\theta)$, which forces
+the first term to zero since $Hs/n=H/w\to\infty$. This contradiction
+proves the asserted uniformity.
+
+\emph{Reduction of frequencies.}
+Let $n=3^j-1$, $b=j+1$ and $c=(2^{n+1}+1)/3^b$.
+Successive cubing from $2$ gives $\nu_3(2^{n+1}+1)=b$, so $(c,6)=1$.
+Write $h=\lfloor\log_2 n\rfloor$. Infinitely often $3^j/2^h>4/3$
+since a smaller ratio gives a ratio at least $3/2$ at the next
+step, and equality is impossible. Then
+\[
+ 4\cdot2^h+1\le3^b<6\cdot2^h,
+\]
+giving $2^{n-h-2}<c\le2^{n-h-1}$ and $q(c)=n-h$.
+At $k=n/2+b$ the resulting frequency agrees with $3^{n/2}$ modulo
+$2^{n+1}$. Since $b=O(\ln n)$, $b_n(k)/b_n(n/2)\to1$. The
+normalized coefficient tends to $G_1\ne0$ while $G_c\to0$.
 \end{proof}

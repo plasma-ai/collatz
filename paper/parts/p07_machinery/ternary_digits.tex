@@ -1,42 +1,52 @@
 \section{Ternary digits of the offset}\label{sec:ternary_digits}
 
-For $x$ uniform on a long interval, prescribing its class modulo
-a small odd integer has little effect on the law of the state
-$Z_t(x)=(T^t x,J_t(x))$ after a delay. The precise range in
-\cref{eng_residue_lemma} allows the modulus to grow. To remove one
-factor of three from the modulus, we find one ternary digit that
-is nearly uniform jointly with the whole state.
+Let $x$ be uniform on a long interval. After sufficiently many steps,
+conditioning on its class modulo a small odd integer has little effect
+on the law of the state
+\[
+ Z_t(x)=(T^t x,J_t(x)).
+\]
+The modulus may grow in the range given by \cref{eng_residue_lemma}.
+To remove a factor of three from the modulus, we show that one ternary
+digit can be replaced, with small error, by a uniform digit independent
+of the entire state.
 
-Consider $x=160z+6$, $z\in\N$. These are exactly the positive
-starts congruent to $1$ modulo $5$ with the first five parities
-$01100$. Indeed $6$ follows the path
+Consider $x=160z+6$, $z\in\N$. These are precisely the positive
+integers congruent to $1$ modulo $5$ whose first five parities are
+$01100$. The orbit of $6$ begins
 \[
  6,\ 3,\ 5,\ 8,\ 4,\ 2 ,
 \]
 and the word fixes $x$ modulo $32$ by \cref{lemma_parity_bijection}.
-There are two odd steps, so adding $160=5\cdot32$ adds $5\cdot3^2$
-to the endpoint. Thus $T^5x=45z+2$. Within the progression $15u+2$
-the image imposes $u\equiv0\pmod3$. The progression $15u+2$ in
-turn selects every third index in $5u+2$. At each enlargement we
-compare the laws after further steps, adding two to the count of
-odd steps since time five. In the general argument we handle the
-factor prime to six by averaging over words of growing length.
+Since two steps are odd, adding $160=5\cdot32$ to the start adds
+$5\cdot3^2$ to the endpoint. Thus $T^5x=45z+2$. In the progression
+$15u+2$, these endpoints are exactly the terms with
+$u\equiv0\pmod3$. In turn, $15u+2$ consists of every third term
+of $5u+2$. At each enlargement of the progression we compare the
+state laws after the same number of further steps. To recover the
+full odd count, we add two to the number of odd steps after time
+five. For the factor prime to six, the general argument averages
+over words of increasing length.
 
 \subsection{Reading a word from the end}
 
 For a binary word $w$ of length $n$ with ones at
-$0\le i_1<\cdots<i_j<n$ write $U(w)=2^{-n}N(w)$ for its offset,
-so $U(w_n(x))=U_n(x)$. Put $s_r=n-i_{j+1-r}$ for $1\le r\le j$.
-By \cref{def_state_offset_correction},
+$0\le i_1<\cdots<i_j<n$, write $U(w)=2^{-n}N(w)$ for its offset,
+so $U(w_n(x))=U_n(x)$. Numbering the ones from the right, we
+write $s_r=n-i_{j+1-r}$ for their distances from the end,
+$1\le r\le j$. By \cref{def_state_offset_correction},
 \begin{equation}\label{ternary_digits_word}
  0\le U(w)=\sum_{l=1}^j3^{j-l}2^{i_l-n}
      =\sum_{r=1}^j3^{r-1}2^{-s_r}
      \le (3/2)^j-1 .
 \end{equation}
 The upper bound follows from $s_r\ge r$. For $01100$ the distances
-from the end are $3,4$, giving $U=2^{-3}+3\cdot2^{-4}=5/16$.
-The successive gaps are $3,1$, leaving one initial zero unaccounted
-for. This zero affects the word probability.
+from the end are $3,4$, so
+\[
+ U=2^{-3}+3\cdot2^{-4}=5/16.
+\]
+The successive gaps $3,1$ omit the initial zero, which contributes
+to the probability of the word.
 
 \begin{definition}[Gaps, ternary digits and the squared character]
 \label{def_ternary_squared_character}
@@ -45,12 +55,16 @@ For positive integer gaps $g_1,g_2,\ldots$ set
  s_j=\sum_{i=1}^j g_i,\qquad
  Y_j=\sum_{i=1}^j3^{i-1}2^{-s_i},\qquad s_0=Y_0=0.
 \]
-Here and in \cref{short_intervals_digits} we use $v$ for the success
-probability in the gap law. For $0<v<1$ the gaps are independent with
-$\Pr(g_i=l)=v(1-v)^{l-1}$ for $l\ge1$. They are the waiting times
-for successive ones in independent Bernoulli$(v)$ trials, including
-the successful trials. Unless specified otherwise we use the
-\emph{fair} law $v=1/2$, with masses $2^{-l}$.
+Here and in \cref{short_intervals_digits}, $v$ denotes the success
+probability in the gap law. For $0<v<1$ the gaps are independent,
+with
+\[
+ \Pr(g_i=l)=v(1-v)^{l-1}
+\]
+for $l\ge1$. In a sequence of independent Bernoulli$(v)$ trials,
+each gap counts the trials up to and including the next success.
+Unless otherwise specified, we use the \emph{fair} law $v=1/2$,
+with masses $2^{-l}$.
 
 For $u\in\Z[1/2]$ and $h\ge1$, let $\dig_h(u)$ be the coefficient of
 $3^{h-1}$ in the ternary expansion of $[u]_{3^h}$. Under the fair
@@ -58,7 +72,7 @@ law define the weight of a class relative to the uniform law by
 \[
  \Pi_j(y)=3^j\Pr\{[Y_j]_{3^j}=[y]_{3^j}\}.
 \]
-This sums over all durations $s_j$.
+The probability includes all possible durations $s_j$.
 
 For a probability vector $p=(p_0,p_1,p_2)$ on $\Z/3\Z$ and
 $\omega=\mathrm e(1/3)$ put
@@ -66,11 +80,13 @@ $\omega=\mathrm e(1/3)$ put
  \Upsilon(p)=|p_0+p_1\omega+p_2\omega^2|^2
       =\frac32\sum_{a=0}^2(p_a-1/3)^2\in[0,1].
 \]
-For integers $h,j,Q\ge1$ with $\gcd(Q,6)=1$ write
+For integers $h,j,Q\ge1$ with $\gcd(Q,6)=1$, define the data on
+which we condition by
 \[
  \Xi_h(j;Q)=(s_j,[Y_j]_Q,[Y_j]_{3^{h-1}}).
 \]
-Under the fair law put
+Under the fair law, the mean squared character of the conditional
+digit law is
 \[
  \Upsilon_h(j;Q)=
    \E\Upsilon\bigl(\mathcal L(\dig_h(Y_j)\mid\Xi_h(j;Q))\bigr),
@@ -79,69 +95,83 @@ Under the fair law put
 \end{definition}
 
 \begin{lemma}[From gaps to words]\label{lem_gap_word}
-Fix integers $0\le j\le n$. The lists of $j$ gaps with $s_j\le n$
-correspond bijectively to words of length $n$ with $j$ ones. Put the
-ones at the positions $n-s_i$ for $1\le i\le j$. The offset is $Y_j$.
-The data $j,s_j,M_j$ with $M_j=2^{s_j}Y_j$ recover the gaps.
+Fix integers $0\le j\le n$. Lists of $j$ gaps with $s_j\le n$
+correspond bijectively to words of length $n$ with $j$ ones.
+The word corresponding to a list has ones at positions $n-s_i$
+for $1\le i\le j$ and offset $Y_j$. Conversely, the data $j,s_j,M_j$,
+where $M_j=2^{s_j}Y_j$, determine the gaps.
 
 For $0<v<1$, the law of a word of $n$ independent Bernoulli$(v)$
-letters \emph{restricted} to count $j$ is the gap law of parameter
-$v$ multiplied by
+letters, \emph{restricted} to words with $j$ ones, is the gap law
+with parameter $v$ weighted by
 \begin{equation}\label{ternary_digits_weight}
  W_{n,j}(v)=(1-v)^{n-s_j}\ind_{\{s_j\le n\}},\qquad
  W_{n,j}(1/2)=2^{s_j-n}\ind_{\{s_j\le n\}}.
 \end{equation}
-A replacement of digits of $Y_j$ by independent uniform digits,
-retaining $s_j$, transfers to this restricted law at no increase
-in first norm. For the uniform law \emph{given} count $j$, divide
-the error bound by
+Suppose we replace digits of $Y_j$ by independent uniform digits
+while retaining $s_j$. The error in first norm for the restricted
+word law is at most the error for the gap law. For the uniform law
+\emph{given} count $j$, divide the error bound by
 \[
  b_{n,j}(v)=\binom nj v^j(1-v)^{n-j}.
 \]
 \end{lemma}
 
 \begin{proof}
-Reading the ones backwards recovers the $s_i$ and then the gaps.
-The offset formula is \eqref{ternary_digits_word}. At length $s_j$
-the numerator is $M_j$, so \cref{lem_word_numerator} recovers this
-word at the specified count. For $j\ge1$ its first letter is one,
-so $M_j$ is odd, and \eqref{ternary_digits_word} gives $M_j<3^{s_j}$.
-The duration matters even at $j=1$, when $M_1=1$ for every gap.
+Reading the ones from right to left recovers the $s_i$ and hence
+the gaps. The offset follows from \eqref{ternary_digits_word}.
+The suffix of length $s_j$ has numerator $M_j$, so
+\cref{lem_word_numerator} recovers this suffix at the given count.
+For $j\ge1$ the suffix begins with a one, so $M_j$ is odd, and
+\eqref{ternary_digits_word} gives $M_j<3^{s_j}$. The duration is
+needed even at $j=1$, since $M_1=1$ for every gap.
 
-The mass of a list with $s_j\le n$ is $v^j(1-v)^{s_j-j}$. The
-$n-s_j$ initial zeros supply the missing factor in
-\eqref{ternary_digits_weight}, giving $v^j(1-v)^{n-j}$ for each
-word. This includes the empty list when $j=0$. Multiplying both
-measures in the comparison by the same function $W_{n,j}(v)\le1$
-of the retained data contracts first norm. The replacement digits
-remain uniform and independent of those data after normalization.
-Forgetting any data also contracts first norm. Both weighted
-measures have mass $b_{n,j}(v)$, proving the conditional bound.
+A gap list with $s_j\le n$ has mass $v^j(1-v)^{s_j-j}$. The
+$n-s_j$ initial zeros supply the factor in \eqref{ternary_digits_weight},
+so each word has mass $v^j(1-v)^{n-j}$. This also covers the empty
+list when $j=0$. Multiplying both measures by the same weight
+$W_{n,j}(v)\le1$ cannot increase their distance in first norm.
+Since the weight depends only on the retained data, the replacement
+digits remain uniform and independent of those data after normalization.
+Forgetting data also contracts the first norm. Both weighted measures
+have mass $b_{n,j}(v)$, so normalization gives the conditional bound.
 \end{proof}
 
-For the fair word $01100$ the gap mass $2^{-4}$ becomes $2^{-5}$.
-Given count two, the word has mass $2^{-5}/b_{5,2}(1/2)=1/10$.
-More generally $b_{n,j}(1/2)$ can be exponentially small. If
-$j/n\to1/2$, choosing $v=j/n$ instead gives
-$b_{n,j}(v)\asymp n^{-1/2}$ by Stirling's formula. Another use
-of the weight is to sum over lengths at fixed gaps. Then
-$\sum_{n\ge j}W_{n,j}(v)=\sum_{r\ge0}(1-v)^r=1/v$, which is
-two for fair words even at count zero.
+For the fair word $01100$, the initial zero reduces the gap mass
+from $2^{-4}$ to $2^{-5}$. Given count two, the word has probability
+$2^{-5}/b_{5,2}(1/2)=1/10$. In general, $b_{n,j}(1/2)$ can be
+exponentially small. If $j/n\to1/2$, choosing $v=j/n$ instead gives
+$b_{n,j}(v)\asymp n^{-1/2}$ by Stirling's formula.
+
+For a fixed list of gaps, the weights summed over all word lengths
+satisfy
+\[
+ \sum_{n\ge j}W_{n,j}(v)=\sum_{r\ge0}(1-v)^r=1/v.
+\]
+For fair words this sum is two even at count zero.
 
 \subsection{The digit estimates}
 
-The lowest digits can be far from uniform. In the fair model
-$\dig_1(Y_j)=2$ exactly when $g_1$ is odd, of probability
-$\sum_{r\ge0}2^{-1-2r}=2/3$ for $j\ge1$. For $j\ge2$,
+The lowest digits can be far from uniform. Under the fair law, the
+event $\dig_1(Y_j)=2$ occurs exactly when $g_1$ is odd and has
+probability
+\[
+ \sum_{r\ge0}2^{-1-2r}=2/3
+\]
+for $j\ge1$. For $j\ge2$,
 \[
  Y_j\equiv 2^{-g_1}(1+3\cdot2^{-g_2})\pmod9.
 \]
-Given that the first digit is two, the classes $1,3,5$ of $g_1$
-modulo six have probabilities in the ratio
-$2^{-1}:2^{-3}:2^{-5}=16:4:1$ by geometric summation. Since
-$2^6\equiv1\pmod9$, the factor $2^{-g_1}$ is then $5,8,2$
-modulo nine, respectively. The other factor is independently $7$
-or $4$ with probabilities $2/3$ and $1/3$. Multiplication gives
+Given that the first digit is two, the probabilities of the classes
+$1,3,5$ of $g_1$ modulo six are in the ratio
+\[
+ 2^{-1}:2^{-3}:2^{-5}=16:4:1
+\]
+by geometric summation. Since $2^6\equiv1\pmod9$, the corresponding
+values of $2^{-g_1}$ modulo nine are $5,8,2$, respectively. The
+second factor is independent of the first and takes the values
+$7$ and $4$ with probabilities $2/3$ and $1/3$.
+Multiplication gives
 \[
 \begin{array}{c|ccc}
  g_1\bmod6 &1&3&5\\ \hline
@@ -150,13 +180,17 @@ or $4$ with probabilities $2/3$ and $1/3$. Multiplication gives
 \end{array}
 \]
 so the lifts $8,2,5$ of the first digit have respective conditional
-probabilities $(32+1,16+8,4+2)/63=(11,8,2)/21$.
+probabilities
+\[
+ (32+1,16+8,4+2)/63=(11,8,2)/21.
+\]
 
-The estimates below concern high digits. In part~(a) we fix the
-number of gaps and keep the duration. In part~(b) we fix the duration
-and keep two odd counts. Each error is an average over the data kept.
-For example, on the event $s_j=j$, of fair probability $2^{-j}$, all
-gaps are one and every digit is determined.
+For high digits, the error bounds are averages over the retained
+data. Part~(a) fixes the number of gaps and retains the duration.
+Part~(b) fixes the duration and retains two counts of odd steps.
+The error can be large at individual values of the retained data.
+For example, on the event $s_j=j$, which has probability $2^{-j}$
+under the fair law, all gaps are one and every digit is determined.
 
 \begin{theorem}[The digit lemma, T1]\label{eng_digit_lemma}
 \begin{enumerate}
@@ -172,44 +206,44 @@ Let $j,h,Q\ge1$ be integers with
  \gcd(Q,6)=1,\qquad h\le(1+\epsilon_B)j,\qquad
  \log_2 Q\le\epsilon_B h .
 \]
-Put $\Xi=(s_j,[Y_j]_Q,[Y_j]_{3^{h-1}})$. Then
+With $\Xi=(s_j,[Y_j]_Q,[Y_j]_{3^{h-1}})$, the joint law satisfies
 \[
  \bigl\|\mathcal L(\dig_h(Y_j),\Xi)
        -\mathcal U_3\otimes\mathcal L(\Xi)\bigr\|_1
     \ll_B h^{-B}.
 \]
-In particular, when $a\ge0$ is an integer and
-$a+\log_2 Q\le\epsilon_Bj$, digit $j+a$ can be replaced by a
-uniform digit at cost $O_B(j^{-B})$ in first norm, jointly with
-$s_j$, $[Y_j]_Q$ and all lower digits.
+In particular, let $a\ge0$ be an integer with
+$a+\log_2 Q\le\epsilon_Bj$. We may replace digit $j+a$ by an
+independent uniform digit at cost $O_B(j^{-B})$ in first norm while
+retaining $s_j$, $[Y_j]_Q$ and all lower digits.
 
-More generally, if $h_0$ is an integer with
-$1\le h_0<h\le(1+\epsilon_B)j$ and
-$\log_2 Q\le\epsilon_Bh_0$, the digits in positions
-$h_0+1,\ldots,h$ can be replaced by independent uniform digits,
-independent of $(s_j,[Y_j]_Q,[Y_j]_{3^{h_0}})$, at cost
+More generally, let $h_0$ be an integer with
+$1\le h_0<h\le(1+\epsilon_B)j$ and $\log_2 Q\le\epsilon_Bh_0$.
+We may replace the digits in positions $h_0+1,\ldots,h$ by
+independent uniform digits, independent of
+$(s_j,[Y_j]_Q,[Y_j]_{3^{h_0}})$, at cost
 \[
  O_B\bigl(\min(h-h_0,h_0)\,h_0^{-B}\bigr)
 \]
 in the first norm of the joint law.
 
 \item[(b)] \emph{Two tracks on common bits.}
-Let $n\ge1$ be an integer and take $u$ uniform on
+Let $n\ge1$ be an integer and $u$ uniform on
 $\{0,1,\ldots,2^n-1\}$. Fix integers $d_0,b\ge0$ and $I_0\in\Z$.
-Start at $x_1=3^{d_0}u+I_0$ and $x_2=u$. Put
+The two paths start at $x_1=3^{d_0}u+I_0$ and $x_2=u$. Put
 \[
  p_1=d_0+J_n(x_1),\qquad p_2=J_n(x_2),\qquad
  T^nx_i=3^{p_i}2^{-n}u+U^{(i)}_n .
 \]
-Here the offset is relative to $u$. Thus
+Both offsets are relative to $u$. Thus
 $U^{(1)}_n=3^{J_n(x_1)}2^{-n}I_0+U_n(x_1)$ and
-$U^{(2)}_n=U_n(x_2)$. Let $A$ be the index with the larger
-$p_i$, taking $A=1$ at a tie. With $d=|p_1-p_2|$ put
+$U^{(2)}_n=U_n(x_2)$. Let $A$ index the larger $p_i$, with $A=1$
+in case of a tie. For $d=|p_1-p_2|$ define
 \[
  I=T^nx_A-3^dT^nx_{3-A}
    =U^{(A)}_n-3^dU^{(3-A)}_n\in\Z .
 \]
-Retain the data and test the digit given by
+The retained data and the digit under consideration are, respectively,
 \begin{align*}
  \Xi&=\bigl(J_n(x_1),J_n(x_2),A,d,I,
                      [U^{(A)}_n]_{3^{p_A+b}}\bigr),\\
@@ -229,11 +263,12 @@ In both parts the implied constants depend only on $B$.
 
 Part~(a) supplies the extra digits in \cref{ll_extra_digits} and
 the index digit in \cref{lem_index_digit}. We prove part~(a) and
-the residue lemma here using one path. In part~(b) the two words
-depend on the same bits. We prove it in \cref{sec:two_paths_common_bits}
-using the pair chain of \cref{eng_pair_chain}. The only direct use
-of part~(b) is in \cref{tracks_erasing_residue} for the restart
-in \cref{tracks_restart}.
+the residue lemma here for a single path. The two words in
+part~(b) depend on the same bits, so the proof in
+\cref{sec:two_paths_common_bits} uses the pair chain of
+\cref{eng_pair_chain}. The only direct application of part~(b)
+is in \cref{tracks_erasing_residue} for the restart in
+\cref{tracks_restart}.
 
 Tao \cite[arXiv:1909.03562v7, Proposition~1.14]{tao2022} treats the
 marginal law through digit $j$. Allikvere
@@ -249,34 +284,41 @@ adapt the squared character and entropy argument of Leen
 
 \subsection{Conditioning on the lower digits}
 
-The quantity $\Upsilon(p)$ is half the chi-square divergence from
-the uniform digit law. It vanishes precisely at that law. For the
-product bound in the presence of carries see Leen
-\cite[(6) and Lemma~3.1]{leen2026tilted}. We write $\Ent$ for
-Shannon entropy in bits.
+The quantity $\Upsilon(p)$ is half the chi-square divergence of
+the digit law from the uniform law. It vanishes precisely when the
+digit is uniform. For the product bound in the presence of carries,
+see Leen \cite[(6) and Lemma~3.1]{leen2026tilted}. We write $\Ent$
+for Shannon entropy in bits.
 
 \begin{lemma}[Four facts on the squared character]
 \label{lem_ternary_character_facts}
 Let $\zeta,\zeta'$ take values in $\Z/3\Z$ and let $\Xi,\Xi'$ be
 discrete random data. Write $p=\mathcal L(\zeta\mid\Xi)$.
 \begin{enumerate}
-\item[(i)] We have
+\item[(i)] The error in replacing the digit by an independent
+uniform digit satisfies
 \begin{equation*}
  \bigl\|\mathcal L(\zeta,\Xi)
        -\mathcal U_3\otimes\mathcal L(\Xi)\bigr\|_1
    \le \sqrt{2\E\Upsilon(p)}.
 \end{equation*}
 \item[(ii)] If $\Xi'$ determines $\Xi$, then
-$\E\Upsilon(p)\le\E\Upsilon(\mathcal L(\zeta\mid\Xi'))$.
+\[
+ \E\Upsilon(p)\le\E\Upsilon(\mathcal L(\zeta\mid\Xi')).
+\]
 \item[(iii)] If $\Xi$ determines $u\in\{1,2\}$ and $b\in\Z/3\Z$, then
-$\Upsilon(\mathcal L(u\zeta+b\mid\Xi))=\Upsilon(p)$.
+\[
+ \Upsilon(\mathcal L(u\zeta+b\mid\Xi))=\Upsilon(p).
+\]
 If $\zeta,\zeta'$ are conditionally independent given $\Xi$, then
 \begin{equation*}
  \Upsilon(\mathcal L(\zeta+\zeta'\mid\Xi))
    =\Upsilon(p)\,\Upsilon(\mathcal L(\zeta'\mid\Xi)).
 \end{equation*}
 \item[(iv)] Every digit law $p$ satisfies
-$\theta-\Ent(p)\ge\Upsilon(p)/(3\ln 2)$.
+\[
+ \theta-\Ent(p)\ge\Upsilon(p)/(3\ln 2).
+\]
 \end{enumerate}
 \end{lemma}
 
@@ -287,21 +329,27 @@ gives
  \|p-\mathcal U_3\|_1^2
  \le 3\sum_{a=0}^2(p_a-1/3)^2=2\Upsilon(p).
 \end{equation*}
-Average and use Cauchy--Schwarz again. For (ii) apply conditional
-Jensen to the convex function $\Upsilon$. In (iii) a translation
-multiplies the character by a phase, doubling conjugates it, and
-conditional independence gives the product. For (iv) expand
-$x\log_2 x$ at $1/3$. The second derivative is at least $1/\ln 2$
-on $(0,1]$, and the bound extends to zero by continuity. The linear
-terms sum to zero, leaving at least
-$\sum_a(p_a-1/3)^2/(2\ln 2)$.
+We obtain (i) by averaging and applying Cauchy--Schwarz once more.
+Part~(ii) follows from the conditional form of Jensen's inequality
+for the convex function $\Upsilon$. In (iii), translation multiplies the
+character by a phase and doubling conjugates it. Conditional
+independence gives the product formula.
+
+For (iv), expand $x\log_2 x$ at $1/3$. Its second derivative is at
+least $1/\ln 2$ on $(0,1]$, and the resulting lower bound extends
+to zero by continuity. The linear terms sum to zero, so the entropy
+deficit is at least
+\[
+ \sum_a(p_a-1/3)^2/(2\ln 2).\qedhere
+\]
 \end{proof}
 
 \subsection{Splitting the gaps and counting the information}
 
-To prove \cref{eng_digit_lemma}(a) we derive an estimate that also
-allows a small bias. In \cref{short_intervals_digits} the choice of
-this bias will let us condition on an atypical count of ones.
+We prove \cref{eng_digit_lemma}(a) using an estimate that allows a
+small bias in the Bernoulli trials. In \cref{short_intervals_digits}
+we choose the bias so that we can condition on an atypical count
+of ones.
 
 In this subsection and the next, write $d$ for the bias of the
 trials. For integers $h,j,Q\ge1$ take
@@ -309,14 +357,14 @@ trials. For integers $h,j,Q\ge1$ take
  0.49\le v\le0.51,\qquad d=v-1/2,\qquad
  \gcd(Q,6)=1,\qquad L=\log_2 Q .
 \]
-Write
+The mean squared character of the conditional digit law is
 \[
  I_h(j)=
  \E\Upsilon\bigl(\mathcal L(\dig_h(Y_j)\mid\Xi_h(j;Q))\bigr)
 \]
-under the gap law of parameter $v$. Thus $I_h(j)=\Upsilon_h(j;Q)$
-at $v=1/2$. The parameter and the modulus stay fixed when we split
-a list into shorter lists.
+under the gap law with parameter $v$. Thus $I_h(j)=\Upsilon_h(j;Q)$
+at $v=1/2$. When we split a list of gaps, the two shorter lists
+have the same parameter and modulus as the original list.
 
 \begin{lemma}[Split and entropy budget, T1]\label{eng_digit_split_budget}
 \begin{enumerate}
@@ -335,26 +383,28 @@ In particular, for the fair law
  \qquad\text{if }\theta h+\log_2 Q\le(2-\epsilon)j .
 \]
 For $0<\delta<\gamma=1-\theta/2$, $h\ge2$ and
-$j=\lfloor(1-\gamma+\delta)h\rfloor$ this gives
-$\sum_{k=1}^h\Upsilon_k(j)\ll_\delta\ln h$.
+$j=\lfloor(1-\gamma+\delta)h\rfloor$, it follows that
+\[
+ \sum_{k=1}^h\Upsilon_k(j)\ll_\delta\ln h.
+\]
 \end{enumerate}
 \end{lemma}
 
 \begin{proof}
-We bound a single squared character by revealing enough information
-to separate the two summands in the offset. To bound a sum of squared
-characters, we count the bits needed to recover the gaps from the
-digits. Every departure from a uniform digit law incurs a loss of
-entropy by \cref{lem_ternary_character_facts}(iv).
+For (i) we condition on enough data to separate the two contributions
+to the offset. For (ii) we bound the number of additional bits needed
+to recover the gaps from the digits. This bounds the sum of squared
+characters because each departure from uniformity costs entropy by
+\cref{lem_ternary_character_facts}(iv).
 
 \emph{The carry in the split.}
-Split after $r$ gaps. Use primes for the quantities formed from
-the remaining gaps, so that
+Splitting the list after $r$ gaps and using primes for quantities
+formed from the remaining gaps, we obtain
 \[
  s_j=s_r+s'_{j-r},\qquad
  Y_j=Y_r+3^r2^{-s_r}Y'_{j-r}.
 \]
-Reveal the two independent triples
+We condition on the two independent triples
 \[
  (s_r,[Y_r]_Q,[Y_r]_{3^{h-1}}),\qquad
  (s'_{j-r},[Y'_{j-r}]_Q,[Y'_{j-r}]_{3^{h-r-1}}).
@@ -366,12 +416,13 @@ the triples. Substituting the residues and the next digits gives
  \dig_h(u+3^r2^{-s_r}u')
        +\dig_h(Y_r)+2^{-s_r}\dig_{h-r}(Y'_{j-r})\pmod3.
 \]
-The first term is the known carry. The other digits are conditionally
-independent and the multiplier is a known unit. By
-\cref{lem_ternary_character_facts}(ii),(iii), the original mean is
-bounded by the mean of the product of the two squared characters.
-The unit has disappeared from this product, so each factor depends
-only on its own triple. Independence now gives (i).
+The triples determine the carry in the first term and the unit
+multiplying the last digit. Given the triples, the two remaining
+digits are independent. By \cref{lem_ternary_character_facts}(ii),(iii),
+the original mean squared character is at most the expectation of
+the product of the two conditional squared characters. Multiplication
+by the unit leaves the squared character unchanged, so each factor
+depends only on its own triple. Independence of the triples gives (i).
 
 \emph{Recovery of the gaps.}
 Put $s=s_j$ and take
@@ -381,10 +432,10 @@ Put $s=s_j$ and take
  \qquad M_j=2^sY_j .
 \]
 This choice ensures both $N\ge h$ and $Q3^N\ge2^s$. Given $s$,
-multiply $[Y_j]_Q$ and $[Y_j]_{3^N}$ by $2^s$. The Chinese
-remainder theorem gives the remainder of $M_j$ modulo $Q3^N$.
-With $C$ this recovers $M_j$, hence all the gaps by
-\cref{lem_gap_word}.
+we multiply $[Y_j]_Q$ and $[Y_j]_{3^N}$ by $2^s$. The Chinese
+remainder theorem then gives the remainder of $M_j$ modulo $Q3^N$.
+Together with the quotient $C$, the remainder determines $M_j$
+and hence all the gaps by \cref{lem_gap_word}.
 
 The entropy of $(s,C)$ grows at most logarithmically in $j$.
 Indeed $0\le C\le Y_j$, and subadditivity of the square root and
@@ -394,33 +445,44 @@ independence give
  \sum_{i=1}^j3^{(i-1)/2}
  \left(\frac{v}{\sqrt2-1+v}\right)^i\ll1 .
 \end{equation}
-The fraction equals $\E 2^{-g_1/2}$ by summing the geometric series.
-The ratio of the displayed series is increasing in $v$ and is still
-less than one at $0.51$, since $0.51\sqrt3<\sqrt2-0.49$.
-For a nonnegative integer variable $X$ with masses $p_l$, Jensen's
-inequality applied to $\log_2((1+X)^{-2}/p_X)$ gives
+The fraction equals $\E 2^{-g_1/2}$ by geometric summation.
+The common ratio in the displayed sum increases with $v$ and is
+less than one even at $0.51$, since $0.51\sqrt3<\sqrt2-0.49$.
+For a nonnegative integer-valued random variable $X$ with masses
+$p_l$, Jensen's inequality for the logarithm, applied to the
+expectation of $\log_2((1+X)^{-2}/p_X)$, gives
 \[
  \Ent(X)\le\log_2\sum_{l\ge0}(1+l)^{-2}
                    +2\E\log_2(1+X).
 \]
-Use $\E s=j/v$ for the first coordinate. For the second, use
-$1+C\le(1+\sqrt C)^2$ and \eqref{ternary_digits_half_moment}.
+For the first coordinate we have $\E s=j/v$. For the second,
+the inequality $1+C\le(1+\sqrt C)^2$ allows us to apply
+\eqref{ternary_digits_half_moment}.
 Jensen's inequality for the logarithm now gives
-$\Ent(s,C)\le\Ent(s)+\Ent(C)\ll\ln(2j)$.
+\[
+ \Ent(s,C)\le\Ent(s)+\Ent(C)\ll\ln(2j).
+\]
 
 \emph{Entropy of the digits.}
-Write $H_2(v)=-v\log_2v-(1-v)\log_2(1-v)$. The mass of the list
-of gaps is $v^j(1-v)^{s-j}$, so its entropy is $H_2(v)j/v$.
-Recovery and the entropy chain rule give
+Write the binary entropy as
+\[
+ H_2(v)=-v\log_2v-(1-v)\log_2(1-v).
+\]
+The gap list has mass $v^j(1-v)^{s-j}$, so its entropy is
+$H_2(v)j/v$. Since the data determine the gaps, the entropy chain
+rule gives
 \[
  H_2(v)j/v\le
  \Ent(s,C)+L+\Ent([Y_j]_{3^N}\mid s,[Y_j]_Q).
 \]
-The residue modulo $Q$ costs at most $L$ bits. Dropping $C$ from
-the last conditioning can only increase the right side.
-Given $s$, the digit length $N$ is fixed. Expanding the last entropy
-from low digits to high digits uses the laws
-$p_k=\mathcal L(\dig_k(Y_j)\mid\Xi_k(j;Q))$.
+The residue modulo $Q$ costs at most $L$ bits. Omitting $C$ from
+the conditioning in the last term can only increase the right side.
+Given $s$, the number of digits $N$ is fixed. To expand the last
+entropy from the lowest digit to the highest, we use the conditional
+laws
+\[
+ p_k=\mathcal L(\dig_k(Y_j)\mid\Xi_k(j;Q)).
+\]
 Since $N\ge h$, \cref{lem_ternary_character_facts}(iv) gives
 \begin{align*}
  \frac{1}{3\ln2}\sum_{k=1}^h I_k(j)
@@ -435,29 +497,32 @@ Rounding and the requirement $N\ge h$ cost at most
  \le\theta+(\theta h+L-s)_+
  \le\theta+\frac{(s-j/v)^2}{\epsilon j}.
 \]
-For the second inequality, a positive excess requires
-$j/v-s\ge\epsilon j$ by the hypothesis in (ii). Since
-$\Var(s)=j(1-v)/v^2$, the expected cost is $O_\epsilon(1)$.
-This proves the sum bound, including its fair specialization.
+For the second inequality, the hypothesis in (ii) implies that
+the positive part can be nonzero only if $j/v-s\ge\epsilon j$.
+Since $\Var(s)=j(1-v)/v^2$, the expected cost is $O_\epsilon(1)$.
+This proves the sum bound, including the case of fair gaps.
 
-Finally, for $j=\lfloor(\theta/2+\delta)h\rfloor$ and $h\ge2/\delta$
-we have $2j-\theta h\ge2\delta h-2\ge\delta h\ge\delta j$.
-Apply the fair bound with $Q=1$ and $\epsilon=\delta$. When
-$2\le h<2/\delta$ use the bound $h$.
+For $j=\lfloor(\theta/2+\delta)h\rfloor$ and $h\ge2/\delta$,
+\[
+ 2j-\theta h\ge2\delta h-2\ge\delta h\ge\delta j.
+\]
+The fair bound therefore applies with $Q=1$ and $\epsilon=\delta$.
+For $2\le h<2/\delta$ the sum is at most $h$.
 \end{proof}
 
 \subsection{From an average to a single digit}
 
-To estimate digit $h$ of $Y_j$ we keep the excess $h-j$ fixed
-when it is positive. The split makes the resulting sequence
-nonincreasing, so an average just below the desired position
-bounds the value at that position.
+To estimate digit $h$ of $Y_j$, we hold the excess $h-j$ fixed
+when it is positive. By the splitting inequality, the mean squared
+character is nonincreasing as the digit position increases at fixed
+excess. Its average over preceding positions therefore bounds its
+value at the desired position.
 
 \begin{lemma}[Iteration at a fixed excess]\label{lem_digit_iteration}
-With $I_h(j),v,d,L$ as above, let $a\ge0$ be an integer and
+With $I_h(j),v,d,L$ as above, fix an integer $a\ge0$ and set
 $F_l=I_l(l-a)$ for integers $l>a$. Then $F_l$ is nonincreasing.
-There is an absolute $C_0$ such that for every integer $w>a$
-with $L\le w/2$,
+There is an absolute constant $C_0$ such that for every integer
+$w>a$ with $L\le w/2$,
 \begin{equation}\label{ternary_digits_iteration}
  F_{12w}\le\frac{F_w}{w}\sum_{11w<l\le12w}I_l(10w)
  \le C_0\left(\frac{\ln(2w)}w+d^2\right)F_w .
@@ -476,67 +541,76 @@ $\sqrt{2I_h(j)}$.
 \end{lemma}
 
 \begin{proof}
-Splitting $F_{l+1}$ at $r=1$ gives
-$F_{l+1}\le I_{l+1}(1)F_l\le F_l$. For $11w<l\le12w$ we have
-$l-a>10w$, so we may split at $10w$. This gives
+Splitting the gap list in $F_{l+1}$ at $r=1$ gives
+\[
+ F_{l+1}\le I_{l+1}(1)F_l\le F_l.
+\]
+For $11w<l\le12w$ we have $l-a>10w$, so a second split at $10w$
+and monotonicity give
 \[
  F_{12w}\le F_l\le I_l(10w)F_{l-10w}\le I_l(10w)F_w .
 \]
-Average over these $w$ integers. To apply
-\cref{eng_digit_split_budget}(ii) at $h=12w$, $j=10w$, note that
-$3^{17}<2^{27}$ implies
+Averaging over these $w$ integers gives the first inequality of the
+iteration bound.
+To apply \cref{eng_digit_split_budget}(ii) with $h=12w$, $j=10w$,
+we use the fact that $3^{17}<2^{27}$ implies
 \[
  12\theta+\tfrac12<19.6
       <10\left(\frac1{0.51}-\frac1{2000}\right).
 \]
-Thus $\epsilon=1/2000$ works throughout the parameter range.
-The sum costs $O(\ln(2w)+wd^2)$, proving
-\eqref{ternary_digits_iteration}.
+Thus $\epsilon=1/2000$ is admissible throughout the parameter range.
+The sum is $O(\ln(2w)+wd^2)$, which proves \eqref{ternary_digits_iteration}.
 
 Now take $a=(h-j)_+$. If $h\ge j$, then $I_h(j)=F_h$.
-If $h<j$, split after $h$ gaps. The tail vanishes modulo $3^h$,
-but it affects the total and may affect the residue modulo $Q$.
-Reveal
+If $h<j$, we split after $h$ gaps. The remaining gaps contribute
+zero modulo $3^h$ but affect the total duration and may affect
+the residue modulo $Q$. We condition on
 \[
  (s_h,[Y_h]_Q,[Y_h]_{3^{h-1}}),\qquad
  (s'_{j-h},[Y'_{j-h}]_Q).
 \]
-These data determine $\Xi_h(j;Q)$. The second pair is independent
-of the first list, so the mean squared character after refinement
-is $I_h(h)=F_h$. Apply \cref{lem_ternary_character_facts}(ii) to
-obtain $I_h(j)\le F_h$.
+These data determine $\Xi_h(j;Q)$. The pair formed from the
+remaining gaps is independent of the initial list of gaps. Thus
+under the finer conditioning the mean squared character is
+$I_h(h)=F_h$. By \cref{lem_ternary_character_facts}(ii) we obtain
+$I_h(j)\le F_h$.
 
-Finally $12^pw_0\le h$. By monotonicity $F_h\le F_{12^pw_0}$.
+Since $12^pw_0\le h$, monotonicity gives $F_h\le F_{12^pw_0}$.
 All $w_i$ satisfy the size conditions, so iterating
 \eqref{ternary_digits_iteration} from $F_{w_0}\le1$ gives the product
-bound. The first norm estimate is \cref{lem_ternary_character_facts}(i).
+bound. The first norm estimate follows from
+\cref{lem_ternary_character_facts}(i).
 \end{proof}
 
 \begin{proof}[Proof of \cref{eng_digit_lemma}\textup{(a)}]
-Take $v=1/2$ and $p=\lfloor2B\rfloor+1$. Use
-\cref{lem_digit_iteration} with $a=(h-j)_+$. For either choice
-of $\epsilon_B$, the hypotheses imply
+With $v=1/2$ and $p=\lfloor2B\rfloor+1$, we apply
+\cref{lem_digit_iteration} with $a=(h-j)_+$. For either choice of
+$\epsilon_B$, the hypotheses imply
 \[
  a\le\epsilon_B h\le\frac{h}{2\cdot12^p},\qquad
  L\le\frac{h}{12^{p+1}},
 \]
-where $L=0$ for the larger choice. Thus for $h>2\cdot12^p$ we have
-$w_0=\lfloor h/12^p\rfloor>h/(2\cdot12^p)$, so $w_0>a$ and
-$L\le w_0/2$. Each $w_i$ in the product is comparable to $h$
-with constants depending only on $B$. As $d=0$, we obtain
+where $L=0$ for the larger choice. For $h>2\cdot12^p$,
+\[
+ w_0=\lfloor h/12^p\rfloor>h/(2\cdot12^p),
+\]
+so $w_0>a$ and $L\le w_0/2$. Each $w_i$ in the product is comparable
+to $h$ with constants depending only on $B$. Since $d=0$, we obtain
 \[
  \Upsilon_h(j;Q)\ll_B\left(\frac{\ln(2h)}h\right)^p .
 \]
-Taking the square root gives $O_B(h^{-B})$ in first norm since
-$p>2B$. For smaller $h$ the distance is at most two. Taking
-$h=j+a$ with $a+\log_2 Q\le\epsilon_Bj$ gives both hypotheses
-and hence the asserted $O_B(j^{-B})$.
+Taking square roots gives a first norm error of $O_B(h^{-B})$
+since $p>2B$.
+For smaller $h$ the distance is at most two. When $h=j+a$ and
+$a+\log_2 Q\le\epsilon_Bj$, both the digit and modulus bounds hold,
+giving the asserted error $O_B(j^{-B})$.
 
-For a block, replace the digits from $h$ down to $h_0+1$. At
-position $l$ the lower digits still have their original joint law
-with the total and the residue modulo $Q$. The higher digits already
-replaced are independent and uniform. Since $L\le\epsilon_Bh_0$,
-the cost at this step is $O_B(l^{-B})$. For $B>1$,
+For a block we replace the digits in descending order from $h$
+to $h_0+1$. At position $l$ the lower digits still have their
+original joint law with the duration and the residue modulo $Q$.
+The higher digits have already been replaced by independent uniform
+digits. Since $L\le\epsilon_Bh_0$, the cost at this step is
+$O_B(l^{-B})$. For $B>1$,
 \[
  \sum_{h_0<l\le h} l^{-B}
  \le\min\left((h-h_0)h_0^{-B},\frac{h_0^{1-B}}{B-1}\right).
@@ -545,14 +619,17 @@ The triangle inequality proves the block estimate.
 \end{proof}
 
 For $B=5$ the eleven iterations give
-$\epsilon_5=1/(2\cdot12^{11})>6\cdot10^{-13}$ at $Q=1$.
-This covers the full range of lifts in \cref{ll_extra_digits}.
+\[
+ \epsilon_5=1/(2\cdot12^{11})>6\cdot10^{-13}
+\]
+at $Q=1$. This covers the full range of lifts in \cref{ll_extra_digits}.
 
 \subsection{The starting class and the state}
 
-Two quantities limit the length of the parity word we can use.
-The first $t$ steps read $t$ bits, and an interval of length $D$
-contains complete blocks of length $2^s$ only for $s\le\log_2D$.
+Both the observation time and the length of the interval limit the
+length of the parity word. The first $t$ steps read $t$ bits, and
+an interval of length $D$ contains complete blocks of length $2^s$
+only for $s\le\log_2D$.
 
 \begin{proposition}[The residue lemma, T1]\label{eng_residue_lemma}
 For every $B>0$ there is $0<\epsilon_*=\epsilon_*(B)<1$ with the
@@ -564,33 +641,33 @@ $1\le q\le2^{\epsilon_*u}$ and every class $a\bmod q$,
  \bigl\|\mathcal L(Z_t(x)\mid x\equiv a\bmod q)
                  -\mathcal L(Z_t(x))\bigr\|_1\ll_B u^{-B}.
 \]
-In particular the following estimates hold for the same distance.
+The same distance satisfies the following bounds.
 \begin{enumerate}
 \item[(i)] For fixed $c>0$, if $t\ge c\log_2D$ and
-$q\le D^{\epsilon_*\min(c,1)}$ is odd, it is
+$q\le D^{\epsilon_*\min(c,1)}$ is odd, the distance is
 $O_{B,c}((\log_2D)^{-B})$.
 \item[(ii)] For fixed $0<\varepsilon\le1$, if
-$(\log_2D)^\varepsilon\le t\le\log_2 D$ and
-$q\le2^{\epsilon_*t}$ is odd, it is
-$O_{B,\varepsilon}((\log_2D)^{-B\varepsilon})$.
-\item[(iii)] For $q=3$ and $D\ge\max(3,2^t)$ it is $O_B(t^{-B})$
-for every class.
+$(\log_2D)^\varepsilon\le t\le\log_2 D$ and $q\le2^{\epsilon_*t}$
+is odd, the distance is $O_{B,\varepsilon}((\log_2D)^{-B\varepsilon})$.
+\item[(iii)] For $q=3$ and $D\ge\max(3,2^t)$ the distance is
+$O_B(t^{-B})$ for every class.
 \end{enumerate}
 \end{proposition}
 
 Every conditioning class occurs since $q\le D^{\epsilon_*}<D$
 in the general bound and $D\ge3$ in (iii).
-The case of modulus three in (iii) suffices for the first-visit
+Part~(iii), for modulus three, suffices for the first-visit
 recurrence and the coupling in \cref{sec:fair_walk_coupling}.
-We prove it first. We need just one more digit of the offset than
-the digits specifying the endpoint in a progression.
+We prove this case first. To read the index modulo three we need
+one more ternary digit of the offset than we need to recover the
+endpoint on the progression.
 
 \begin{lemma}[The index digit on a progression]\label{lem_index_digit}
 For each $B>0$ there is $\epsilon'_B>0$ with the following property.
-Let $t\ge1$ be an integer. Take a positive odd integer $M$ with
-$\log_2 M\le\epsilon'_B t$ and $r\in\Z$. Let $z$ be uniform on $N$
-consecutive integers with $Mz+r>0$ throughout, and let $t'\ge t$
-be an integer. Put $Z=Z_{t'}(Mz+r)$. If $N=2^t$, then
+Let $t\ge1$ be an integer. Fix a positive odd integer $M$ such
+that $\log_2 M\le\epsilon'_B t$, and fix $r\in\Z$. Let $z$ be
+uniform on $N$ consecutive integers for which $Mz+r>0$ throughout,
+and let $t'\ge t$ be an integer. Set $Z=Z_{t'}(Mz+r)$. If $N=2^t$, then
 \[
  \bigl\|\mathcal L([z]_3,Z)
     -\mathcal U_3\otimes\mathcal L(Z)\bigr\|_1\ll_B t^{-B}.
@@ -603,12 +680,12 @@ Consequently, for any $N\ge3$ and any class $a\bmod3$,
 \end{lemma}
 
 \begin{proof}
-On a complete block we recover the endpoint, up to a small error,
-from two residues of the offset. The next ternary digit then gives
-the index modulo three.
+On a complete block we can recover the endpoint from the odd count
+and two residues of the offset, except on a set of small probability.
+The next ternary digit then gives the index modulo three.
 
-First take $N=2^t$. It suffices to observe at $t$ since $Z_t$
-determines every later state. Set
+Suppose first that $N=2^t$. We may observe the state at time $t$
+since $Z_t$ determines every later state. Set
 \[
  x=Mz+r,\qquad k=J_t(x),\qquad U=U_t(x),\qquad y=T^t x.
 \]
@@ -620,9 +697,11 @@ $k$ has the binomial law with parameters $t,1/2$, and
 
 \emph{Reading the endpoint from lower digits.}
 Write $M=3^eQ$ with $(Q,6)=1$, and let $z_0$ be the first index.
-Since $y=3^k2^{-t}x+U$, we know
-$y\equiv 3^k2^{-t}r+U\pmod{3^{k+e}Q}$. Take $\widetilde y$
-to be the unique integer in this class in
+Since $y=3^k2^{-t}x+U$, we have
+\[
+ y\equiv 3^k2^{-t}r+U\pmod{3^{k+e}Q}.
+\]
+Let $\widetilde y$ be the unique representative of this class in
 \[
  3^k2^{-t}(Mz_0+r)+[0,M3^k).
 \]
@@ -631,75 +710,86 @@ take it to or beyond the right endpoint only if
 \[
  1-\frac{z-z_0}{2^t}\le\frac{U}{M3^k}\le2^{-k}
 \]
-by \eqref{ternary_digits_word}. For all $k\ge t/3$ together, such
-indices occupy at most the last $2^{-t/3}$ fraction of the block
-up to one index. This bounds the probability of $\widetilde y\ne y$
-in the full sample without conditioning on any particular count.
+by \eqref{ternary_digits_word}. For all $k\ge t/3$ together, the
+exceptional indices lie in the last $2^{-t/3}$ fraction of the
+block, up to one index. This estimate and the binomial lower tail
+bound the probability of $\widetilde y\ne y$ in the full sample
+without conditioning on the count.
 
 \emph{Reading the index from one more digit.}
-Fix $k\ge t/3$. By \cref{lem_gap_word} the word law restricted to
-this count uses $U=Y_k$ with weight
-$W_{t,k}(1/2)=2^{s_k-t}\ind_{\{s_k\le t\}}$ under the fair gap law.
-The two residues $[Y_k]_Q,[Y_k]_{3^{k+e}}$ determine
-$\widetilde y$. On the support of the weight define
+Fix $k\ge t/3$. By \cref{lem_gap_word}, the word law restricted
+to this count gives $U=Y_k$ under the fair gap law with weight
+\[
+ W_{t,k}(1/2)=2^{s_k-t}\ind_{\{s_k\le t\}}.
+\]
+The two residues $[Y_k]_Q,[Y_k]_{3^{k+e}}$ determine $\widetilde y$.
+On the support of the weight, define
 \[
  \widetilde z=\frac{2^t(\widetilde y-Y_k)-3^k r}{3^{k+e}Q}.
 \]
-This is an integer since $2^tY_k$ is integral and the congruence
-for $\widetilde y$ gives divisibility. Also $\widetilde z=z$
-whenever $\widetilde y=y$. Write $u=[Y_k]_{3^{k+e}}$ and
+The quotient is an integer since $2^tY_k$ is integral and the
+congruence for $\widetilde y$ makes the numerator divisible by
+the denominator. By definition, $\widetilde z=z$ whenever
+$\widetilde y=y$. Write $u=[Y_k]_{3^{k+e}}$ and
 $\zeta=\dig_{k+e+1}(Y_k)$. Substitution modulo $3^{k+e+1}$ gives
 \[
  \widetilde z\equiv
  Q^{-1}\left(\frac{2^t(\widetilde y-u)-3^k r}{3^{k+e}}
              -2^t\zeta\right)\pmod3.
 \]
-The quotient here is integral, so with the residues fixed this
-is a permutation of the next digit, with coefficient $-2^tQ^{-1}$.
+The quotient in parentheses is integral. With the residues fixed,
+the coefficient $-2^tQ^{-1}$ is a unit modulo three, so the
+congruence permutes the three possible values of the next digit.
 
 Use $\epsilon'_B=\epsilon_{B+1}/6$ with the smaller choice in
 \cref{eng_digit_lemma}(a). For sufficiently large $t$,
 \[
  e+1+\log_2 Q\le 1+\log_2 M\le\epsilon_{B+1}k .
 \]
-Apply part~(a) with exponent $B+1$ and excess $e+1$. The estimate
-keeps $s_k$ and both residues. Hence \cref{lem_gap_word} and the
-permutation give a cost $O_B(k^{-B-1})$ to replace $[\widetilde z]_3$
-by a uniform digit independent of $\widetilde y$ in the measure
-restricted to count $k$. Sum over the counts, include the lower
-tail, and restore the true index and endpoint in the joint law
-and the endpoint in its marginal. This gives $O_B(t^{-B})$, with
-bounded $t$ covered by increasing the constant.
+Part~(a) with exponent $B+1$ and excess $e+1$ retains $s_k$ and
+both residues. By \cref{lem_gap_word} and the permutation above,
+it costs $O_B(k^{-B-1})$ to replace $[\widetilde z]_3$ by a uniform
+digit independent of $\widetilde y$ in the measure restricted to
+count $k$. We sum these errors over the counts and include the
+lower tail. We then restore the true index and endpoint in the
+joint law and the true endpoint in its marginal. The total error
+is $O_B(t^{-B})$, with bounded $t$ covered by increasing the
+constant.
 
 \emph{Passing to a prescribed class.}
-For $N\ge3$, partition the indices into blocks of $2^t$ and a
-remainder. Average the joint comparisons with the proportions of
-the full blocks. The remainder costs at most twice its proportion,
-so with $\mu=\mathcal L(Z)$ we have
+For $N\ge3$ we partition the indices into blocks of $2^t$ and a
+remainder. We weight the joint comparison on each full block by
+the fraction of indices in that block. The remainder contributes
+at most twice its fraction, so with $\mu=\mathcal L(Z)$ we have
 \[
  \Delta=\|\mathcal L([z]_3,Z)-\mathcal U_3\otimes\mu\|_1
        \ll_B t^{-B}+2^t/N .
 \]
-Write $\mu_a$ for the law in the prescribed class, whose probability
-is $p_a=1/3+O(1/N)$. Restricting the comparison to this class gives
-$\|p_a\mu_a-\mu/3\|_1\le\Delta$, hence $|p_a-1/3|\le\Delta$.
-Thus $p_a\|\mu_a-\mu\|_1\le2\Delta$. Since
-$p_a\ge\lfloor N/3\rfloor/N\ge1/5$, this proves
+Let $\mu_a$ be the conditional law in the prescribed class and
+write $p_a=1/3+O(1/N)$ for the probability of that class.
+Restricting the comparison to this class gives
+\[
+ \|p_a\mu_a-\mu/3\|_1\le\Delta,
+\]
+so the total masses satisfy $|p_a-1/3|\le\Delta$.
+The triangle inequality yields $p_a\|\mu_a-\mu\|_1\le2\Delta$.
+Since $p_a\ge\lfloor N/3\rfloor/N\ge1/5$, this proves
 \eqref{ternary_digits_index_blocks}.
 \end{proof}
 
 \begin{proof}[Proof of \cref{eng_residue_lemma}\textup{(iii)}]
-For $t\ge2$ take $M=1$, $r=0$ and $N=D$ in
-\eqref{ternary_digits_index_blocks}. Use blocks of length
-$2^{\lfloor t/2\rfloor}$ and observe at time $t$. The error is
+For $t\ge2$ we take $M=1$, $r=0$ and $N=D$ in
+\eqref{ternary_digits_index_blocks}, using blocks of length
+$2^{\lfloor t/2\rfloor}$ and observing at time $t$. The error is
 $O_B(t^{-B}+2^{-t/2})$ since $D\ge2^t$. At $t=1$ every class is
-present since $D\ge3$, and the bound two suffices.
+present since $D\ge3$, and the distance is at most two.
 \end{proof}
 
-For sums over short intervals it is convenient to include even empty
-classes. Let $\mathcal I$ consist of $D$ consecutive positive integers
-and let $G$ take values of norm at most one in $\ell^1$ on a countable
-set. For every integer $t\ge1$, $a\bmod 3$ and $B>0$,
+The estimate in sum form applies even when a residue class is
+absent from a short interval. Let $\mathcal I$ consist of $D$
+consecutive positive integers, and let $G$ take values of norm
+at most one in $\ell^1$ on a countable set. For every integer
+$t\ge1$, every class $a\bmod 3$ and every $B>0$,
 \begin{equation}\label{ternary_digits_interval_sum}
  \left\|\sum_{x\in\mathcal I}
    (3\ind_{\{x\equiv a\bmod3\}}-1)G(Z_t(x))\right\|_1
@@ -711,15 +801,17 @@ Otherwise the sum has norm at most $2D\ll2^t$.
 
 \subsection{The offset at a modulus prime to six}
 
-In the example $160z+6$, the five-step image lies in $2\bmod5$.
-As the word varies, this image class depends on the count and the
-offset modulo five. To handle a general factor $Q$ prime to six,
-we need uniformity of the offset modulo $Q$ with the count retained.
+In the example $160z+6$, the five-step image lies in the class
+$2\bmod5$. As the parity word varies, the image class depends on
+the odd count and the offset modulo five. For a general factor
+$Q$ prime to six, we need the offset to be nearly uniform modulo
+$Q$ with the count retained.
 
 \begin{lemma}[The offset modulo $Q$ prime to six]\label{lem_offset_mod_q}
-For every $B>0$ there is $\epsilon''_B>0$ such that for integers
-$m,Q\ge1$ with $(Q,6)=1$ and $\log_2 Q\le\epsilon''_B m$, and any
-random integer $x$ uniform modulo $2^m$,
+For every $B>0$ there is $\epsilon''_B>0$ with the following
+property. Let $m,Q\ge1$ be integers with $(Q,6)=1$ and
+$\log_2 Q\le\epsilon''_B m$. If the random integer $x$ is uniform
+modulo $2^m$, then
 \[
  \bigl\|\mathcal L([U_m(x)]_Q,J_m(x))
     -\mathcal U_Q\otimes\mathcal L(J_m(x))\bigr\|_1
@@ -728,16 +820,16 @@ random integer $x$ uniform modulo $2^m$,
 \end{lemma}
 
 \begin{proof}
-We first bound one Fourier coefficient, allowing its phase to
-depend on the odd count. A sign contributed by one bit of the word
-gives cancellation. There may be exponentially many frequencies.
-To sum over them we use a second moment bound from the distinctness
-of word numerators.
+For a single Fourier coefficient, the sign contributed by one bit
+of the word gives cancellation even when the phase depends on the
+odd count. Since the number of frequencies can be exponential,
+we also use the distinctness of word numerators to bound the sum
+of squares of the coefficients.
 
-Suppose $Q>1$, as the case $Q=1$ is immediate. By
-\cref{lemma_parity_bijection}, the parity word read backwards
-consists of independent fair bits $\varepsilon_1,\ldots,\varepsilon_m$.
-Extend the list with independent fair bits and put
+We may assume $Q>1$, since the claim is immediate for $Q=1$. By
+\cref{lemma_parity_bijection}, the reversed parity word consists
+of independent fair bits $\varepsilon_1,\ldots,\varepsilon_m$.
+We extend this sequence by independent fair bits and set
 \[
  K_j=\sum_{i=1}^j\varepsilon_i,\qquad
  W_j=\sum_{i=1}^j\varepsilon_i3^{K_{i-1}}2^{-i}.
@@ -745,8 +837,9 @@ Extend the list with independent fair bits and put
 Then $K_0=W_0=0$ and $(W_m,K_m)=(U_m(x),J_m(x))$ by
 \eqref{ternary_digits_word}. We have $\E W_j=j/4$, since
 $\varepsilon_i$ is independent of $K_{i-1}$ and
-$\E 3^{K_{i-1}}=2^{i-1}$. Splitting the reversed word into
-two independent pieces gives
+$\E 3^{K_{i-1}}=2^{i-1}$. Splitting the reversed word into two
+independent pieces and using primes for quantities from the second
+piece, we obtain
 \begin{equation}\label{ternary_digits_words}
  W_{l+s}=W_l+3^{K_l}2^{-l}W'_s,\qquad
  K_{l+s}=K_l+K'_s .
@@ -761,16 +854,17 @@ define
        =\E\bigl|\E(\chi(aW_l)\mid K_l)\bigr|,\\
  R_l&=\max_{a\not\equiv0\bmod Q}F_l(a).
 \end{align*}
-Indeed we can choose the complex phase of $\psi$ separately for
-each count. In \eqref{ternary_digits_words}, after factoring out
-$\chi(aW_l)$, the average over the second word is
+The equality follows because we can choose the phase of $\psi$
+separately for each count. Applying \eqref{ternary_digits_words}
+inside the character, we factor out $\chi(aW_l)$ and average over
+the second word to obtain
 \[
  f(j)=\E\bigl[\chi(3^j2^{-l}aW'_s)\psi(j+K'_s)\bigr],
  \qquad j=K_l .
 \]
-Thus $|f(j)|\le F_s(3^j2^{-l}a)$. Bounding
-$|\E[\chi(aW_l)f(K_l)]|$ by $F_l(a)\max_j|f(j)|$ and using
-that $3^j2^{-l}$ is a unit modulo $Q$ gives
+Thus $|f(j)|\le F_s(3^j2^{-l}a)$. By definition,
+$|\E[\chi(aW_l)f(K_l)]|$ is at most $F_l(a)\max_j|f(j)|$.
+Since $3^j2^{-l}$ is a unit modulo $Q$, we obtain
 \begin{equation}\label{ternary_digits_characters}
  F_{l+s}(a)\le F_l(a)\max_{0\le j\le l} F_s(3^j2^{-l}a),
  \qquad R_{l+s}\le R_l R_s .
@@ -782,81 +876,87 @@ Write $a=2^{n-1}a_0$ with $a_0$ odd. At length $n$ we have
 \begin{equation}\label{ternary_digits_sign}
  \chi(aW_n)=(-1)^{\varepsilon_n}\mathrm e(aW_n/Q).
 \end{equation}
-Indeed $aW_n=a_0(2^nW_n)/2$, the integer $2^nW_n$ has parity
-$\varepsilon_n$, and $(Q+1)/2$ represents the inverse of two
-modulo $Q$. The exponential on the right uses the real value of
-$W_n$.
+Indeed, $aW_n=a_0(2^nW_n)/2$, where the integer $2^nW_n$ has
+parity $\varepsilon_n$. The sign comes from using $(Q+1)/2$ as
+the inverse of two modulo $Q$. The exponential on the right uses
+the real value of $W_n$.
 
-First we show $F_{\max(n,2)}(a)\le\lambda_0$ for an absolute
-$\lambda_0<1$. For $n\ge2$ fix the first $n-2$ bits. The endings
-$00$ and $11$ contribute at most $1/2$ in total. The endings
-$01$ and $10$ have the same count and opposite signs in
-\eqref{ternary_digits_sign}. Their values of $W_n$ differ by
-$3^{K_{n-2}}2^{-n}$. Since $|\mathrm e(v)-1|\le2\pi|v|$,
-the contribution from this pair, averaged over the first bits,
-is at most
+First we show that $F_{\max(n,2)}(a)\le\lambda_0$ for an absolute
+constant $\lambda_0<1$. For $n\ge2$ we fix the first $n-2$ bits.
+The endings $00$ and $11$ contribute at most $1/2$ in total.
+The two remaining endings $01$ and $10$ have the same count and
+opposite signs in \eqref{ternary_digits_sign}. Their values of
+$W_n$ differ by $3^{K_{n-2}}2^{-n}$. Since
+$|\mathrm e(v)-1|\le2\pi|v|$, their combined contribution, averaged
+over the initial bits, is at most
 \[
  \frac14\,2\pi\frac{|a|}{Q}\,
        2^{-n}\E 3^{K_{n-2}}\le\frac{\pi}{16}.
 \]
-If $n=1$, use a two-bit word. The mixed endings have
-$W_2=1/4,1/2$. Their phases differ by $(a/Q+j)/4$ turns modulo
-one, where $4\mid a+jQ$. As $a$ is odd, $j$ is odd, so with
-$|a|/Q<1/2$ the distance to a whole turn is at least $1/8$.
-The mean of these two unit complex numbers has modulus at most
+For $n=1$ we use a two-bit word. The two mixed endings give
+$W_2=1/4,1/2$. The phases of the corresponding characters differ
+by $(a/Q+j)/4$ turns modulo one, where $4\mid a+jQ$. Since $a$
+is odd, $j$ is odd. As $|a|/Q<1/2$, the phases are separated by
+at least $1/8$ of a turn.
+The mean of the two unit complex numbers has modulus at most
 $\cos(\pi/8)$. We can therefore take
 \[
  \lambda_0=\max\left\{\tfrac12+\frac\pi{16},
                         \frac{1+\cos(\pi/8)}2\right\}<1 .
 \]
 
-For $n\ge2$ the sign also gives $F_n(a)\ll n^{-1/2}$. To see
-this, put $r=\lfloor n/2\rfloor$ and replace $W_n$ by $W_{n-r}$
-only in the real exponential of \eqref{ternary_digits_sign}.
+For $n\ge2$ the sign also gives $F_n(a)\ll n^{-1/2}$.
+We set $r=\lfloor n/2\rfloor$ and replace $W_n$ by $W_{n-r}$
+only in the argument of the exponential in \eqref{ternary_digits_sign}.
 By \eqref{ternary_digits_words} and
-$|\mathrm e(v)-1|\ll\sqrt{|v|}$, the mean absolute error is
+$|\mathrm e(v)-1|\ll\sqrt{|v|}$, the mean absolute error in this
+replacement is
 \[
  \ll \E\bigl(3^{K_{n-r}/2}2^{-(n-r)/2}\bigr)\E\sqrt{W_r}
  \ll \kappa_0^{n-r}\sqrt r,\qquad
  \kappa_0=\frac{1+\sqrt3}{2\sqrt2}<1 .
 \]
-Here we used $\E W_r=r/4$. Given the first $n-r$ bits and
-the count $k$ in the last $r$ bits, the truncated exponential and
-$\psi(K_n)$ are fixed. The sign has conditional mean $1-2k/r$ by
-symmetry among the last $r$ bits. The binomial variance gives
-$\E|1-2k/r|\le r^{-1/2}$, proving the bound after averaging.
+Here we used $\E W_r=r/4$. Given the first $n-r$ bits and the
+count $k$ in the last $r$ bits, the truncated exponential and
+$\psi(K_n)$ are fixed. The conditional mean of the sign is $1-2k/r$
+by symmetry among the last $r$ bits. The binomial variance gives
+$\E|1-2k/r|\le r^{-1/2}$. We obtain the bound by averaging and
+adding the truncation error.
 
 \emph{Iteration.}
-We claim $R_m\ll m^{-1/4}$ when $\log_2 Q\le m/2$.
-Apply \eqref{ternary_digits_characters} repeatedly. At each step
-center the current frequency in $(-Q/2,Q/2)$, determine its $n$
-as above, and use a piece of length $\max(n,2)$. Stop after
-the first piece with $n\ge\sqrt m$ or after $\lceil c\ln m\rceil$
-pieces, whichever comes first, with $c=1/\ln(1/\lambda_0)$.
-Before such a large $n$ occurs, the pieces use
-$O(\sqrt m\ln m)=o(m)$ bits. Since $2^{n-1}\le |a|<Q/2$,
-we have $n<\log_2 Q\le m/2$. Thus even a large piece fits for
-large $m$. Its factor is $O(m^{-1/4})$. If no such piece occurs,
-the product is at most
-$\lambda_0^{c\ln m}=m^{-1}$. The bound holds for every choice in
-the maxima, and the coefficient of the unused word is at most one.
+We first prove $R_m\ll m^{-1/4}$ for $\log_2 Q\le m/2$ by
+iterating \eqref{ternary_digits_characters}. At each step we take
+the representative of the current frequency in $(-Q/2,Q/2)$,
+determine $n$ as above and use a piece of length $\max(n,2)$.
+We stop at the first piece with $n\ge\sqrt m$ or after
+$\lceil c\ln m\rceil$ pieces, whichever comes first, where
+$c=1/\ln(1/\lambda_0)$.
 
-For any $E>0$ take $p=\lfloor4E\rfloor+1$ and split into $p$
-pieces with lengths differing by at most one. If
-$\log_2Q\le m/(3p)$, each length is at least $2\log_2 Q$ for
-large $m$. The product bound in \eqref{ternary_digits_characters}
-now gives
+The pieces preceding the first large value of $n$ use a total of
+$O(\sqrt m\ln m)=o(m)$ bits. Since $2^{n-1}\le |a|<Q/2$, we have
+$n<\log_2 Q\le m/2$. For sufficiently large $m$ this leaves room
+even for a large piece. Its factor is $O(m^{-1/4})$. If no such
+piece occurs, the product is at most $\lambda_0^{c\ln m}=m^{-1}$.
+These estimates hold for every choice of frequency in the maxima,
+and the coefficient of the unused part of the word is at most one.
+
+For any $E>0$, set $p=\lfloor4E\rfloor+1$ and split the word into
+$p$ pieces whose lengths differ by at most one. If
+$\log_2Q\le m/(3p)$, each piece has length at least $2\log_2 Q$
+for large $m$. We apply the preceding estimate to each piece and
+use the product bound in \eqref{ternary_digits_characters} to obtain
 \begin{equation}\label{ternary_digits_frequency}
  R_m\ll_E m^{-E}\qquad
  \bigl(\log_2Q\le\zeta_E m,\quad \zeta_E=1/(3p)\bigr).
 \end{equation}
 
 \emph{Summing the coefficients.}
-We use the first $l=\lceil\log_2 Q\rceil$ bits to bound a sum of
-squares, and \eqref{ternary_digits_frequency} on the remaining
-bits. Take $E=3B+6$ and $\epsilon''_B=\min(1/4,\zeta_E/2)$,
-so $l\le m/2$ for large $m$. Set $H=m^{B+3}$. At count $j$ of
-the first piece, form the restricted measure and its transform
+The first $l=\lceil\log_2 Q\rceil$ bits give a bound on the sum
+of squares. We apply \eqref{ternary_digits_frequency} to the
+remaining bits. Choose $E=3B+6$ and
+$\epsilon''_B=\min(1/4,\zeta_E/2)$ so that $l\le m/2$ for large
+$m$. Set $H=m^{B+3}$. Conditional on count $j$ in the first
+piece, define the restricted measure and its Fourier transform by
 \begin{align*}
  \mu_j(z)&=\Pr([W_l]_Q=z,\ W_l\le H\mid K_l=j),\\
  \widehat\mu_j(a)&=\sum_{z\bmod Q}\mu_j(z)\chi(az).
@@ -869,7 +969,8 @@ class $2^lz\bmod Q$. Thus
  \sum_{z\bmod Q}\mu_j(z)^2
  \le \max_z\mu_j(z)\le\frac{1+2^l H/Q}{\binom lj}.
 \]
-The binomial weights cancel the denominator. By orthogonality,
+Averaging over the count cancels the binomial coefficient in
+the denominator. By orthogonality,
 \begin{align*}
  \E\sum_{a\bmod Q}|\widehat\mu_{K_l}(a)|^2
   &= Q\,\E\sum_{z\bmod Q}\mu_{K_l}(z)^2\\
@@ -877,40 +978,42 @@ The binomial weights cancel the denominator. By orthogonality,
    \le(l+1)(1+H).
 \end{align*}
 
-Now condition on counts $j,k$ in the two pieces of lengths $l,m-l$.
-Write $\mu_{j,k}$ for the resulting law of $[W_m]_Q$ restricted to
-$W_l\le H$, with its original mass. By independence and
+We now condition on counts $j,k$ in the pieces of lengths $l,m-l$.
+Let $\mu_{j,k}$ be the conditional law of $[W_m]_Q$ restricted to
+$W_l\le H$ without renormalization. By independence and
 \eqref{ternary_digits_words},
 \[
  \widehat\mu_{j,k}(a)=\widehat\mu_j(a)\,
     \E\bigl(\chi(3^j2^{-l}aW'_{m-l})\mid K'_{m-l}=k\bigr).
 \]
-For $a\ne0\bmod Q$ the squared modulus of the second factor has
-mean over $k$ at most $F_{m-l}(3^j2^{-l}a)\le R_{m-l}$, since
-the modulus is at most one. By Cauchy--Schwarz and orthogonality,
+For $a\ne0\bmod Q$ the second factor has modulus at most one.
+Its mean squared modulus over $k$ is therefore bounded by its
+mean modulus $F_{m-l}(3^j2^{-l}a)\le R_{m-l}$.
+By Cauchy--Schwarz and orthogonality,
 \[
  \bigl\|\mu_{j,k}-\widehat\mu_{j,k}(0)\mathcal U_Q\bigr\|_1^2
  \le\sum_{a\ne0\bmod Q}|\widehat\mu_{j,k}(a)|^2 .
 \]
-Average first in $k$, then in $j$, and take a square root. The
-mean distance is at most
+We average first over $k$ and then over $j$. Taking square roots,
+we find that the mean distance is at most
 \[
  \sqrt{(l+1)(1+H)R_{m-l}}\ll_B m^{-B-1}
 \]
 by \eqref{ternary_digits_frequency}, since $m-l\ge m/2$ and
 $\log_2Q\le\zeta_E(m-l)$. Restoring the discarded mass on both
-sides costs at most $2\Pr(W_l>H)\le l/(2H)$ in the average.
-Keeping just the sum of the two counts proves the lemma.
+sides costs at most $2\Pr(W_l>H)\le l/(2H)$ on average. Retaining
+only the sum of the two counts cannot increase the distance, which
+proves the lemma.
 \end{proof}
 
 \subsection{Removing an odd residue condition}
 
 \begin{proof}[Proof of \cref{eng_residue_lemma}, general case]
-After fixing a short parity word, we remove the powers of three
-one by one using \eqref{ternary_digits_index_blocks}. This works
-with the same observation time throughout. We then average over
-the word using \cref{lem_offset_mod_q}. This last step removes the
-dependence on the original class while preserving the odd count.
+After fixing a short parity word, we use \eqref{ternary_digits_index_blocks}
+to remove one factor of three at a time, keeping the observation
+time fixed. Averaging over the word by \cref{lem_offset_mod_q}
+then removes the dependence on the original class while preserving
+the odd count.
 
 \emph{Choice of lengths.}
 Put $u=\min(t,\log_2D)$ and $B'=B+3$. With the constants of
@@ -923,113 +1026,119 @@ depending only on $B$ so that
  \min\left(\frac1{16},\frac{\epsilon'_{B'}}{16},
                   \frac{\epsilon''_{B'}\varsigma}{2}\right).
 \]
-Use $m=\lfloor\varsigma u\rfloor$ steps for the initial word and
-blocks of $2^s$ indices with $s=\lfloor u/4\rfloor$ for the
-subsequent comparisons. For sufficiently large $u$ in terms of
+The initial word has length $m=\lfloor\varsigma u\rfloor$.
+For subsequent comparisons we use blocks of $2^s$ indices with
+$s=\lfloor u/4\rfloor$. For $u$ sufficiently large in terms of
 $B$, we have $s\ge u/8$ and $m\ge\varsigma u/2$. Thus
 \begin{equation}\label{ternary_digits_scales}
  m+s+\epsilon_*u\le u/2,\qquad
  \theta m+\epsilon_*u\le\epsilon'_{B'}s,\qquad
  \epsilon_*u\le\epsilon''_{B'}m .
 \end{equation}
-In particular $t-m\ge s$. We assume $u$ this large for now.
+In particular, $t-m\ge s$. We treat smaller $u$ at the end of the proof.
 
 \emph{The image of a word.}
-Take $x$ uniform on the integers of $\mathcal I=[x_0,x_0+D)$ with
-$x_0\ge1$ integral. Condition on $x\equiv a\bmod q$, where $q$
-is odd and $q\le 2^{\epsilon_*u}$. By \cref{lemma_parity_bijection}
-and the Chinese remainder theorem, prescribing also the first $m$
-parities gives one class modulo $2^mq$. Its size in $\mathcal I$
-is $D/(2^mq)+O(1)$, whereas the initial class has size $D/q+O(1)$.
-The first inequality of \eqref{ternary_digits_scales} makes both
-sizes large. Each word thus has probability $2^{-m}+O(q/D)$.
-Replacing the word law by the fair law while keeping the conditional
-distribution within each word costs $O(2^m q/D)$ in first norm.
+Let $x$ be uniform on the integers in $\mathcal I=[x_0,x_0+D)$,
+where $x_0\ge1$ is an integer. We condition on $x\equiv a\bmod q$,
+where $q$ is odd and $q\le 2^{\epsilon_*u}$. By
+\cref{lemma_parity_bijection} and the Chinese remainder theorem,
+fixing the first $m$ parities as well selects a single class
+modulo $2^mq$. In $\mathcal I$ this class has size $D/(2^mq)+O(1)$,
+and the initial class has size $D/q+O(1)$. Both sizes tend to infinity by
+the first inequality of \eqref{ternary_digits_scales}.
+Each word therefore has conditional probability $2^{-m}+O(q/D)$.
+Replacing the word law by the fair law while preserving the
+conditional distribution within each word costs $O(2^m q/D)$
+in first norm.
 
-Fix a word with count $k$ and offset $U$. Its conditional endpoint
-$y=T^m x$ is uniform on the progression
+Given a word with count $k$ and offset $U$, the endpoint $y=T^m x$
+is uniform on the progression
 \begin{equation}\label{ternary_digits_image}
  y\in 3^k2^{-m}\mathcal I+U,\qquad
  y\equiv 3^k2^{-m}a+U\pmod{3^kq}.
 \end{equation}
-Indeed the affine map takes the input progression of step $2^mq$
-bijectively onto the indicated class of step $3^kq$ and maps the
-real interval onto the displayed interval. We observe $Z_{t-m}(y)$,
-adding $k$ to its count to obtain $Z_t(x)$.
+The affine map takes the input progression of step $2^mq$
+bijectively onto the class of step $3^kq$. It also maps the real
+interval onto the displayed interval. We observe $Z_{t-m}(y)$
+and add $k$ to its count to obtain $Z_t(x)$.
 
 \emph{The powers of three.}
 Write $q=3^eQ$ with $(Q,6)=1$. In \eqref{ternary_digits_image}
-reduce the modulus from $3^{k+e}Q$ to $Q$ with the same real
-interval. At a step from $3M$ to $M$ write the points in the
-class modulo $M$ as $Mz+r$, where $z$ runs through $N$ consecutive
-integers. We have
+we reduce the modulus from $3^{k+e}Q$ to $Q$ while keeping the real
+interval fixed. At each reduction from $3M$ to $M$, we write the
+points in the class modulo $M$ as $Mz+r$, where $z$ runs through
+$N$ consecutive integers. The length of the interval and the scale
+bounds give
 \[
  N\ge 3^k2^{-m}D/M-1\ge 2^{-m}D/q-1,\qquad
  \log_2M\le\theta m+\epsilon_*u\le\epsilon'_{B'}s .
 \]
-The class modulo $3M$ prescribes one class of $z$ modulo three.
-By \eqref{ternary_digits_index_blocks} with block size $2^s$
-and observation time $t-m\ge s$, the cost of each step is
+The class modulo $3M$ specifies one class of $z$ modulo three.
+By \eqref{ternary_digits_index_blocks} with block size $2^s$ and
+observation time $t-m\ge s$, the cost of dropping this restriction
+is
 \[
  \ll_B s^{-B'}+2^s/N
  \ll_B s^{-B'}+2^{s+m}q/D
  \ll_B s^{-B'}+2^{-u/2}
 \]
-by \eqref{ternary_digits_scales}. Every step compares state laws
+by \eqref{ternary_digits_scales}. Each comparison concerns the state
 after the same $t-m$ iterations. The triangle inequality over
-$k+e\le m+e=O(u)$ steps gives $O_B(u^{1-B'}+u2^{-u/2})$.
+$k+e\le m+e=O(u)$ steps gives a total error of
+$O_B(u^{1-B'}+u2^{-u/2})$.
 
 \emph{The factor prime to six.}
-Keep the class modulo $Q$ but remove the shift $U$ from the real
-interval in \eqref{ternary_digits_image}. Both intervals remain
-positive. Within the class the symmetric difference contains
-$O(1+U/Q)$ integers, and both sets have size $3^k2^{-m}D/Q+O(1)$.
-Thus the first norm cost for the uniform laws is
+Keeping the class modulo $Q$ fixed, we remove the shift $U$ from
+the real interval in \eqref{ternary_digits_image}. Both intervals
+lie in the positive half-line. Within the chosen class, their
+symmetric difference contains $O(1+U/Q)$ integers, and each set
+has size $3^k2^{-m}D/Q+O(1)$. The distance in first norm between
+the two uniform laws is
 \[
  \ll\frac{1+U/Q}{3^k2^{-m}D/Q}\ll\frac{2^m q}{D}
 \]
 by \eqref{ternary_digits_word}. Observing the state cannot increase
 this cost.
 
-Now the choice of the word and initial class affects the experiment
-only through
+The state law now depends on the word and the initial class only
+through
 \[
  k,\qquad [3^k2^{-m}a+U]_Q .
 \]
 Under the fair word law, \cref{lem_offset_mod_q} with exponent
-$B'$ makes $[U]_Q$ uniform independently of $k$ at cost
-$O_B(m^{-B'})$ since $\log_2Q\le\epsilon''_{B'}m$. Translation
-by $3^k2^{-m}a$ preserves that uniform law for each $k$.
-All the classes modulo $Q$ occur in the unshifted interval by
+$B'$ allows us to replace $[U]_Q$ by a uniform residue independent
+of $k$ at cost $O_B(m^{-B'})$, since $\log_2Q\le\epsilon''_{B'}m$.
+Translation by $3^k2^{-m}a$ preserves the uniform law for each $k$.
+Every class modulo $Q$ occurs in the unshifted interval by
 \eqref{ternary_digits_scales}, so sampling $y$ in the chosen
-class and taking the remaining steps cannot increase this error.
+class and taking the remaining steps cannot increase the error.
 
-The resulting state law is independent of $a$. The total cost
-is $O_B(u^{-B})$ uniformly in $a$. Average with the actual
-probabilities of the initial classes to compare the unconditioned
-law with this same law. The triangle inequality proves the required
-bound. For bounded $u$ every class occurs since
-$q\le D^{\epsilon_*}\le D$, and distance at most two suffices.
+The resulting state law is independent of $a$, and the total error
+is $O_B(u^{-B})$ uniformly in $a$. Averaging with the actual
+probabilities of the initial classes gives the same bound for the
+distance from the unconditioned law to this common law. The triangle
+inequality proves the assertion. For bounded $u$ every class occurs
+since $q\le D^{\epsilon_*}\le D$, and the distance is at most two.
 
-If $t\ge c\log_2D$, then $u\ge\min(c,1)\log_2D$, giving (i)
-for $q\le D^{\epsilon_*\min(c,1)}$. For
-$(\log_2D)^\varepsilon\le t\le\log_2D$ we have $u=t$, giving
-(ii) with exponent $B\varepsilon$ for $q\le 2^{\epsilon_*t}$.
-Part~(iii) was proved directly above.
+If $t\ge c\log_2D$, then $u\ge\min(c,1)\log_2D$, which proves (i)
+for $q\le D^{\epsilon_*\min(c,1)}$. In the range
+$(\log_2D)^\varepsilon\le t\le\log_2D$ we have $u=t$, so (ii)
+holds with exponent $B\varepsilon$ for $q\le 2^{\epsilon_*t}$.
+We proved part~(iii) directly above.
 \end{proof}
 
-The dependence on the length $D$ is essential even when $t$ is
-arbitrarily large. For odd $D\ge3$ and $2^t>D$ take the $D$ starts
-beginning at $2^t$. Exactly one start has $J_t=0$, since this
-requires divisibility by $2^t$. Conditioning on its class modulo $D$
-selects that start. The first norm distance in \cref{eng_residue_lemma}
-would therefore be $2(1-1/D)$ at $q=D$.
+The dependence on the interval length $D$ is essential even for
+arbitrarily large $t$. For odd $D\ge3$ and $2^t>D$, consider the
+$D$ consecutive starts beginning at $2^t$. Exactly one start has
+$J_t=0$, since only the first is divisible by $2^t$. Conditioning
+on its class modulo $D$ selects that start. The first norm distance
+in \cref{eng_residue_lemma} would therefore be $2(1-1/D)$ at $q=D$.
 
 \begin{remark}[Scope of the digit estimate]\label{rem_digit_scope}
 \emph{Averaging over classes.}
-For $1\le l<j$, take $Q=1$, $h_0=l$, $h=j$ in
-\cref{eng_digit_lemma}(a) and forget $s_j$. With exponent $B+1$
-this gives, for every $B>0$,
+For $1\le l<j$, set $Q=1$, $h_0=l$, $h=j$ in the block estimate
+of \cref{eng_digit_lemma}(a) and discard $s_j$. Applying the
+estimate with exponent $B+1$ gives, for every $B>0$,
 \[
  \sum_{z\bmod 3^j}
  \left|\Pr([Y_j]_{3^j}=z)
@@ -1042,60 +1151,68 @@ This is Tao's fine-scale mixing estimate
 Equivalently, the average of $|\Pi_j(z)-\Pi_l(z)|$ over the
 $3^j$ classes is $O_B(l^{-B})$.
 
-The class of $-1$ illustrates the difference between this average
-and a conditional probability. Write
-$C_j=2^j\Pr(Y_j\equiv-1\bmod3^j)$. By \cref{atom_leaders},
-$C_j\to C$ with $0<C<\infty$.
-The event that the first $j-1$ digits are all two has probability
-$2^{1-j}C_{j-1}$. Given this event, the probability that digit $j$
-is also two is $C_j/(2C_{j-1})\to1/2$. The event has exponentially
-small mass in the average.
+The class of $-1$ illustrates how the average can conceal a bias
+in a conditional digit law. Write
+\[
+ C_j=2^j\Pr(Y_j\equiv-1\bmod3^j).
+\]
+By \cref{atom_leaders}, $C_j\to C$ with $0<C<\infty$.
+The probability that the first $j-1$ digits are all two is
+$2^{1-j}C_{j-1}$. Given these digits, the probability that digit $j$
+is also two is
+\[
+ C_j/(2C_{j-1})\to1/2.
+\]
+The conditioning event has exponentially small mass in the average.
 
 \emph{Limits on the number of digits.}
-Suppose \cref{eng_digit_lemma}(a) holds with a given $\epsilon_B$,
-$B>1$.
-For $Q=1$ and $K=\lfloor(1+\epsilon_B)j\rfloor$, summing the
-conditional entropy deficits gives
+Suppose \cref{eng_digit_lemma}(a) holds with a given $\epsilon_B$
+for $B>1$. For $Q=1$ and $K=\lfloor(1+\epsilon_B)j\rfloor$,
+summing the conditional entropy deficits gives
 \[
  K\theta-O_B(1)\le\Ent([Y_j]_{3^K}\mid s_j)\le 2j .
 \]
-Indeed $\ln x\le x-1$ gives
-$\theta-\Ent(p)\le 2\Upsilon(p)/\ln 2
- \le 3\|p-\mathcal U_3\|_1/\ln 2$.
-The mean first norm errors are summable for $B>1$, and the gaps
-have entropy $2j$. Hence $\epsilon_B\le 2/\theta-1$.
+Indeed, $\ln x\le x-1$ gives
+\[
+ \theta-\Ent(p)\le 2\Upsilon(p)/\ln 2
+ \le 3\|p-\mathcal U_3\|_1/\ln 2.
+\]
+The mean first norm errors are summable for $B>1$, which gives
+the lower bound. The upper bound is the entropy of the gaps,
+namely $2j$. Hence $\epsilon_B\le 2/\theta-1$.
 
-The auxiliary modulus also has to be limited. If
-$\log_2 Q\ge(2+c)j$ for fixed $c>0$, then $s_j,[Y_j]_Q$
-allow recovery of $Y_j$ with probability $1-o(1)$. In the fair
-law $\E 2^{-g_i}=1/3$, so $\E Y_j=j/3$ by independence.
-Using $\Var(s_j)=2j$ and Markov's inequality for $Y_j$, we have
+There is also a limit on the auxiliary modulus. If
+$\log_2 Q\ge(2+c)j$ for fixed $c>0$, the data $s_j,[Y_j]_Q$
+allow us to recover $Y_j$ with probability $1-o(1)$. Under the fair law
+$\E 2^{-g_i}=1/3$, so independence gives $\E Y_j=j/3$.
+Using $\Var(s_j)=2j$ and Markov's inequality for $Y_j$, we obtain
 $s_j\le(2+c/2)j$ and $Y_j<2^{cj/2}$ with probability $1-o(1)$.
-Then $M_j=2^{s_j}Y_j<Q$, so $[2^{s_j}Y_j]_Q$ gives the integer
-itself. Any digit can therefore be predicted from the data with
-probability $1-o(1)$. A fresh uniform digit agrees with this
-prediction with probability $1/3$.
+On this event $M_j=2^{s_j}Y_j<Q$, so $[2^{s_j}Y_j]_Q$ gives the
+numerator itself. We can therefore predict any digit from the data
+with probability $1-o(1)$. An independent uniform digit agrees with
+the prediction with probability $1/3$.
 
 \emph{The role of the offset modulo $Q$.}
-Multiplying $Y_j$ by $13$ preserves part~(a). Given the lower
-digits, this multiplication permutes the next digit, and
-$[13Y_j]_Q$ is determined by $[Y_j]_Q$. The map with odd branch
-$(3x+13)/2$ and the same even branch has exactly this multiplier
-on word offsets. It has the cycles $(1,8,4,2)$ and $(13,26)$.
-Both branches preserve divisibility by $13$ in both directions.
-The endpoint therefore detects the starting class $0\bmod13$,
-and the residue conclusion fails. For this map the offset is
-always zero modulo $13$, so \cref{lem_offset_mod_q} fails as well.
-The question whether every positive integer reaches one under
-the original map remains open.
+Multiplying $Y_j$ by $13$ preserves part~(a) of the digit lemma.
+Given the lower digits, multiplication by this factor permutes
+the next digit, and $[13Y_j]_Q$ is determined by $[Y_j]_Q$.
+The map with the same even branch and odd branch $(3x+13)/2$
+has precisely this multiplier on word offsets. Its cycles include
+$(1,8,4,2)$ and $(13,26)$. Both branches preserve divisibility by
+$13$ in both directions. The endpoint therefore
+determines whether the start belongs to the class $0\bmod13$,
+so the residue lemma fails. The offset is always zero modulo $13$
+for this map, so \cref{lem_offset_mod_q} fails as well. Whether
+every positive integer reaches one under the original map remains
+open.
 \end{remark}
 
-In \cref{sec:inverse_words} we use a block above the count for
-\cref{ll_extra_digits}, and modulus three in
+In \cref{sec:inverse_words} we use a block of digits above the odd
+count for \cref{ll_extra_digits}. We use modulus three in
 \cref{eng_residue_lemma}(iii) for \cref{ll_fixed_target}.
 The sum form \eqref{ternary_digits_interval_sum} also covers
 incomplete intervals in \cref{sec:first_arrivals_uniform}.
 Modulus three suffices at each restart in \cref{sec:fair_walk_coupling},
 while \cref{sec:landing_law_and_densities,sec:pair_law} also use
 growing odd moduli. The resampling in \cref{prefix_resampling}
-uses a block above the count.
+uses a block of digits above the count.

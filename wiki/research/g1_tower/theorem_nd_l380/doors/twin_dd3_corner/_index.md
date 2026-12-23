@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T22:10:00Z
-updated: 2026-10-07T22:30:02Z
+updated: 2026-12-23T06:31:56Z
 ---
 
 # research/g1_tower/theorem_nd_l380/doors/twin_dd3_corner
@@ -45,14 +45,14 @@ twin side.
 
 **What an attack needs.** No per-pair resource can close the whole
 corner, since the witness is a Dd = 3, k = 1 twin pair that violates
-the rate. What stays open is whether the per-pair rate holds on some
-part of the corner that excludes the witness configuration (for
-instance Dd >= 4, or Dd = 3 with a further side condition); there a
-twin-specific replacement for LEMMA ND-B would need some resource
-other than eps positivity that such a pair must spend. Candidates
-already identified: the quantized dwell obligation (the s1-door genre
+the rate. The
+[[theory/g1_tower/L14489_sharp_twin_anchor_cost/_index|sharp anchor cost]]
+gives violating pairs at every Dd >= 3. A lower cutoff on Dd alone
+cannot restore the per-pair rate. A further side condition could
+exclude these examples. One candidate is the quantized dwell
+obligation (the s1-door genre
 on [[theory/g1_tower/L377_u1_residual_collapse/_index|L377]],
 transported to the twin), or per-pair depth-tax rigidity. Chain forms
-already cover the corner cumulatively. The broader ask, a resource
-every Dd >= 3, small-k twin pair must spend, is refuted by the witness
-at Dd = 3.
+already cover the corner cumulatively. The witness at Dd = 3 rules out any cost
+common to every small-k twin pair with Dd >= 3 that would suffice
+to force 41A > 17O.

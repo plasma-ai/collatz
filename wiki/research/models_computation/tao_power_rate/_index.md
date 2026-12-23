@@ -5,7 +5,7 @@ desc: Conditional power density through joint mixing; positive weighted phases a
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-21T20:56:10Z
+updated: 2026-12-23T04:54:51Z
 ---
 
 # A power rate in the density frame
@@ -13,6 +13,11 @@ updated: 2026-12-21T20:56:10Z
 [[research/models_computation/_index|..]]
 
 [[research/models_computation/tao_power_rate/arithmetic_limits|arithmetic_limits]]: An effective pairwise depth bound, a fixed-description count and exact staircase witnesses leave the growing common-frequency budget open.
+
+[[research/models_computation/tao_power_rate/biased_affine_overlaps|biased_affine_overlaps]]: A report on a bounded high moment of the Hellinger affinity
+over all odd slopes and translations modulo a power of two.
+When the current slope is one, a run of equal letters affects
+the next displacement through its length and odd count.
 
 [[research/models_computation/tao_power_rate/component_minimum|component_minimum]]: The least member coprime to three determines the minimum odd count in each sufficiently high dyadic interval. A bound on arithmetic progressions measures how rarely a unit fails to save one odd step.
 
@@ -22,6 +27,15 @@ updated: 2026-12-21T20:56:10Z
 
 [[research/models_computation/tao_power_rate/fixed_height_fourier|fixed_height_fourier]]: Exact composition windows retain the mixing target; polynomially probable overlapping long triangles rule out a local exponential overlap charge.
 
+[[research/models_computation/tao_power_rate/fixed_ternary_addresses|fixed_ternary_addresses]]: A report on the pointwise limits of Syracuse offset masses
+for geometric gaps. Counting lists by their excess makes it
+possible to sum the weights of first visits to minus one.
+
+[[research/models_computation/tao_power_rate/late_integer_mergers|late_integer_mergers]]: A report on the last equal-count merger of a random parity word.
+A short block determines the displacement at its start. A longer
+block tests how long the pair can avoid a meeting. The same cost
+also gives a deterministic restriction on two fixed starts.
+
 [[research/models_computation/tao_power_rate/meeting_time_densities|meeting_time_densities]]: Two midpoints share one endpoint. Counting their meetings with a bounded time difference recovers each cycle length's share of the positive integers.
 
 [[research/models_computation/tao_power_rate/overlap_continuation|overlap_continuation]]: An exact central-fiber restart retains an exponentially growing quotient core; finite counts locate later white marks but leave uniform decay open.
@@ -30,9 +44,29 @@ updated: 2026-12-21T20:56:10Z
 
 [[research/models_computation/tao_power_rate/phase_and_passage_tests|phase_and_passage_tests]]: Finite head-phase and integer-passage tests distinguish actual joint mixing from height-only countermodels and generic operator contraction.
 
+[[research/models_computation/tao_power_rate/pitman_endpoints|pitman_endpoints]]: A report on how the full Pitman path of the odd count can
+determine a shortcut endpoint even when it leaves the starting
+integer ambiguous. The last different step has to take one
+walk to a strict new minimum.
+
 [[research/models_computation/tao_power_rate/quotient_core_bounds|quotient_core_bounds]]: An exact hypergeometric restart narrows the actual growing-core question; finite certificates and a gauge obstruction leave its uniform rate open.
 
 [[research/models_computation/tao_power_rate/reached_energy|reached_energy]]: An exact loss identity, a necessary profile for failure of joint mixing, and finite actual-frequency tests of an open late-phase observation.
+
+[[research/models_computation/tao_power_rate/recovery_from_large_divisors|recovery_from_large_divisors]]: A report on how many large divisors of successive odd sites
+determine the first site when the numbers of halvings are
+hidden. A merger gives the sharp obstruction below the
+threshold. The bound at the threshold is ineffective.
+
+[[research/models_computation/tao_power_rate/sharp_modular_lines|sharp_modular_lines]]: A report on sharp maximal bounds for lines with first direction
+coordinate one. A separate list of slopes in each other coordinate
+gives a weighted bound at prime powers and the exact constant for
+cosets of the powers of three modulo powers of two.
+
+[[research/models_computation/tao_power_rate/stationary_affine_families|stationary_affine_families]]: A report on the joint law of finitely many affine starts under
+the shortcut map. The argument allows a biased bit when all
+parities agree. It distinguishes identical lines from lines that
+agree forever on one prescribed input.
 
 [[research/models_computation/tao_power_rate/tree_and_pinning|tree_and_pinning]]: Exact permutation and pinning mechanisms retain their narrower scopes; the missing step is a uniform common-frequency lower tail or weighted description bound.
 

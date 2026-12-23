@@ -1,18 +1,18 @@
 \section{Stopping times and continuation rates}
 \label{sec:stopping_times_rates}
 
-At a deadline of $n$ shortcut steps, how many starts $x\le X$ have
-stayed at or above $x$? In \cref{theorem_e_long_parity_words}\textup{(2)}
-we obtain the exponent of this count for $0\le n\le(87/59)\log_2X$,
-with the same exponent for strict survival. This bounds the number
-of starts that never descend. A start that misses one can descend
-immediately. Indeed if $x$ misses one, so does $2x$, and $T(2x)=x$.
+For each deadline of $n$ shortcut steps, we count the starts $x\le X$
+whose orbits have stayed at or above $x$. In
+\cref{theorem_e_long_parity_words}\textup{(2)} we obtain the exponent
+of this count for $0\le n\le(142/95)\log_2X$. Strict survival gives the
+same exponent. The count also bounds the number of starts that never
+descend. Failure to reach one would still allow immediate descent.
+Indeed, if $x$ never reaches one, neither does $2x$, and $T(2x)=x$.
 
-The other question, in
-\cref{theorem_e_long_parity_words}\textup{(3)(b)}, concerns the
-next $\ell$ parities given the number of ones in the first $m$.
-Use the progression of \cref{def_cont_progressions}. For fixed
-$c\ge0$ take integers
+In \cref{theorem_e_long_parity_words}\textup{(3)(b)} we study the
+distribution of the next $\ell$ parities given the number of ones in
+the first $m$. We use the progression of \cref{def_cont_progressions}.
+For fixed $c\ge0$ we consider integers satisfying
 \[
  x=x_0+3^Ku,\qquad x_0\ge1,\quad m\ge1,\quad
  0\le K\le cm,\quad 0\le u<2^m .
@@ -20,10 +20,10 @@ $c\ge0$ take integers
 By the parity bijection of Terras~\cite[Theorem~1.2 and
 Corollary~1.3]{terras1976} and Everett~\cite[Theorem~1]{everett1977},
 also given by Lagarias~\cite[Theorem~B]{lagarias1985}, the first $m$
-parities determine $u$. Here $3^K$ is odd, so the progression runs
-through all residues modulo $2^m$. Write $\Pr^{(\alpha)}$ for the
-law making these letters independent, with probability $\alpha$ of
-a one, where $1/2\le\alpha\le\lambda=\log_3 2$. Thus
+parities determine $u$. Indeed, $3^K$ is odd, so the progression
+visits each residue modulo $2^m$ exactly once. Under the law
+$\Pr^{(\alpha)}$ these letters are independent and each is one
+with probability $\alpha$, where $1/2\le\alpha\le\lambda=\log_3 2$. Thus
 $\Pr=\Pr^{(1/2)}$ is uniform on the progression. Recall that
 $\theta=\log_2 3=1/\lambda$.
 
@@ -36,12 +36,16 @@ in this slice give the following starts and states.
  T^4x&1&2&2&4&8&8
  \end{array}
 \]
-Indeed $16T^4x=9x+N(w_4(x))$, with numerators $7,14,5,10,20,11$
-respectively by \cref{def_state_offset_correction}. The conditional
-probability that $T^4x$ is odd is $1/6$. Passing to $x+16$
-preserves the four letters and adds $9$ to $T^4x$, reversing the
-fifth letter in each case by \cref{lemma_parity_bijection}.
-We will control continuation probabilities up to factors $2^{o(m)}$.
+The states satisfy
+\[
+ 16T^4x=9x+N(w_4(x)),
+\]
+where the numerators, in column order, are $7,14,5,10,20,11$ by
+\cref{def_state_offset_correction}. On this slice the conditional
+probability that $T^4x$ is odd is $1/6$. The shift to $x+16$
+preserves the four letters and adds $9$ to $T^4x$. This reverses the
+fifth letter in each column by \cref{lemma_parity_bijection}.
+We estimate continuation probabilities up to factors of $2^{o(m)}$.
 
 \subsection{The number of free letters}
 
@@ -52,44 +56,48 @@ $k_i$ its number of ones. In either base we use $Q$ for
 the modulus, $q$ for the width of a cell and $h=\log_2(Q/q)$ for
 the logarithm of the number of cells.
 
-For $N=m+\ell$ each word of length $N$ determines an index $v$
-modulo $Q=2^N$ by \cref{lem_cont_index}. It occurs on our progression
-exactly when the high $\ell$ bits of $v$ vanish, placing it in the
-first cell of width $q=2^m$. In the example, $11000$ has index $2$,
-while $11001$ has index $18$. We estimate the mass of any specified
-high bits. Put
+For $N=m+\ell$, each word of length $N$ determines an index $v$
+modulo $Q=2^N$ by \cref{lem_cont_index}. The word occurs on the
+progression exactly when the high $\ell$ bits of $v$ vanish, so
+that the index lies in the first cell of width $q=2^m$. In the
+example, $11000$ has index $2$, while $11001$ has index $18$.
+We estimate the mass of words with any prescribed pattern of high
+bits. Let
 \[
- d_*=\frac{28}{87},\qquad a_*=\frac1{1-d_*}=\frac{87}{59}.
+ d_*=\frac{47}{142},\qquad a_*=\frac1{1-d_*}=\frac{142}{95}.
 \]
 The same inequality $\ell\le d_*M$ gives both ranges.
 \[
  \begin{array}{l|c|c|c}
   \text{test}&M&\text{required inequality}&\text{range}\\ \hline
-  \text{given continuation}&m&87\ell\le28m&\ell\le28m/87\\
-  \text{survival}&m+\ell&87\ell\le28(m+\ell)&N\le87m/59
+  \text{given continuation}&m&142\ell\le47m&\ell\le47m/142\\
+  \text{survival}&m+\ell&142\ell\le47(m+\ell)&N\le142m/95
  \end{array}
 \]
-For survival we may randomize all $N$ letters and count only words
-that pass the barrier. With a given continuation the suffix is fixed
-before randomization.
+For survival we choose all $N$ letters and count the words that pass
+the barrier. For a given continuation only the first $m$ letters
+are free.
 
-The upper bound uses two independent groups of blocks. Each must
-supply a squared norm estimate on the scale $2^{-\ell}$, after
-accounting for the change of bias. The smaller of the two digit
-exponents is $56/87$. Alternating blocks of nearly equal length
-between the groups yields $d_*=(56/87)/2$. A finite estimate on
-nine ternary digits supplies this exponent. For the lower bounds
-we match the desired digits in two stages. These bounds use only
-the binary convolution estimate, even when the digits to be matched
-are ternary. Both arguments use the Subspace Theorem through
-\cref{eng_separation}, so the error thresholds are ineffective.
+For each fixed list of block counts and deviations, we assign
+alternate blocks to two independent groups. We split the gain from
+changing the bias equally between the two norm estimates. The smaller
+digit exponent, $47/71$, comes from fixing the units digit of a sum
+over sixteen geometric gaps and estimating the law of its other
+fifteen ternary digits. Each group contains about half the free
+letters, giving $d_*=(47/71)/2$.
+
+For the lower bounds we match the desired digits in two stages. Both
+lower bounds use only the binary convolution estimate, even when we
+match ternary digits. The upper and lower bounds use the Subspace
+Theorem through \cref{eng_separation}, so the error thresholds are
+ineffective.
 
 \subsection{Block contributions to the index}
 
-For a word write $J_j$ for the number of ones in its first $j$ positions.
-When restricting a law on words we retain each word's original mass
-unless conditioning is specified. Separate restrictions on independent
-blocks thus give a product of measures of mass at most one.
+For a word, let $J_j$ count the ones in its first $j$ positions.
+Unless we explicitly condition, a restriction leaves the mass of
+each retained word unchanged. Separate restrictions on independent
+blocks therefore give a product of measures, each of mass at most one.
 
 \begin{lemma}[Block contributions]\label{lem_rate_blocks}
 Partition a word of length $N$ into consecutive blocks. A block $[s,t)$
@@ -110,14 +118,19 @@ one has $N(w)<2^E\max(2^d,3^k)$.
 \end{lemma}
 
 \begin{proof}
-The $a$th one contributes
-$-2^{s+i_a}3^{-K-J_s-a}=\mathfrak c\,2^{i_a}3^{k-a}$.
-Since $a\ge ki_a/d-\operatorname{dev}(w)$,
+The $a$th one in the block contributes
+\[
+ -2^{s+i_a}3^{-K-J_s-a}=\mathfrak c\,2^{i_a}3^{k-a}.
+\]
+Since $a\ge ki_a/d-\operatorname{dev}(w)$, the base-two logarithm
+of the corresponding term in the numerator satisfies
 \[
  i_a+\theta(k-a)
  \le (i_a/d)d+(1-i_a/d)\theta k+\theta\operatorname{dev}(w).
 \]
-There are at most $d$ terms.
+The first two terms on the right form a convex combination, bounded
+by the larger of its two endpoints. Exponentiating and summing over
+at most $d$ terms gives the stated bound.
 \end{proof}
 
 \begin{lemma}[Low-deviation partition]\label{lem_rate_partition}
@@ -128,9 +141,10 @@ with total deviation at most $\epsilon M$.
 \end{lemma}
 
 \begin{proof}
-Start with the least power of two at least $L_0$ and multiply the
-number of blocks at each refinement by a fixed power of two
-$R>4/\epsilon$. The partitions are nested even with the floors.
+Initially the number of blocks is the smallest power of two at least
+$L_0$. At each refinement we multiply that number by a fixed power
+of two $R>4/\epsilon$. The old boundaries remain boundaries after
+rounding down.
 Let $b_j$ and $b'_j$ be the averages of the letters in the old
 and new blocks containing position $j$. Since $b'_j-b_j$ sums to
 zero on each old block,
@@ -138,15 +152,20 @@ zero on each old block,
  \frac1M\sum_{j<M} (b'_j-b_j)^2
    =\frac1M\sum_{j<M}(b'_j)^2-\frac1M\sum_{j<M} b_j^2.
 \]
-The mean squares are at most one. In more than $4/\epsilon^2$
-refinements some increase is at most $\epsilon^2/4$. Use the old
-partition at that step. At a new boundary the signed deviation
-in its old block is the sum of $b'_j-b_j$ over the preceding
-positions in that block. Bound its magnitude by the sum of the
-absolute differences over the whole block. Between boundaries
-add at most one new block length, at most $M/(LR)+1$.
-Cauchy--Schwarz bounds the total deviation by
-$\epsilon M/2+M/R+L\le\epsilon M$ for large $M$.
+The mean squares are at most one. Among more than $4/\epsilon^2$
+refinements, at least one increases the mean square by at most
+$\epsilon^2/4$. Consider the old partition at that step. At a new
+boundary, the signed deviation in the old block is the sum of
+$b'_j-b_j$ over the preceding positions in that block. Its magnitude
+is at most the sum of the absolute differences over the whole block.
+Between consecutive boundaries the deviation can change by at most
+the length of one new block, which is at most $M/(LR)+1$.
+Summing over the old blocks and applying Cauchy--Schwarz bounds the
+total deviation by
+\[
+ \epsilon M/2+M/R+L\le\epsilon M
+\]
+for large $M$.
 \end{proof}
 
 \subsection{Convolution by digit laws}
@@ -155,7 +174,7 @@ $\epsilon M/2+M/R+L\le\epsilon M$ for large $M$.
 For $\Omega=\beta^a$, $\beta\in\{2,3\}$, $a$ a nonnegative integer,
 use the following probability laws $Z$ on the integers in $[0,\Omega)$.
 \begin{itemize}
-\item For $\beta=2$ fix $\alpha'\in[3/8,\lambda]$. Given the lower bits,
+\item For $\beta=2$ fix $\alpha'\in[1/3,\lambda]$. Given the lower bits,
 each bit takes its two values with probabilities $\alpha',1-\alpha'$,
 in either order.
 \item For $\beta=3$ take any unit multiple modulo $3^a$ of the law
@@ -167,93 +186,72 @@ $\mathcal Y_a$ of
 with independent gaps of law
 $\Pr(g_i=n)=\lambda(1-\lambda)^{n-1}$ for $n\ge1$.
 \end{itemize}
-For $a=0$ use the point mass at zero. Write
-$(f*Z)(x)=\sum_z Z(z)f(x-z)$ on $\Z/\Omega\Z$.
+For $a=0$ we use the point mass at zero. We write
+\[
+ (f*Z)(x)=\sum_z Z(z)f(x-z)
+\]
+on $\Z/\Omega\Z$.
 \end{definition}
 
-The binary law allows the order of the two probabilities to depend
-on the whole lower string. In the ternary law the bias of the
-geometric gaps is $\lambda$, so even the first digit differs from
-the one for fair parity letters. The parity of $g_1$ determines it.
-Summing the odd and even gap probabilities gives
+In the binary law the order of the two probabilities may depend on
+the entire string of lower bits. In the ternary law the geometric
+gaps have parameter $\lambda$, so the distribution of the first digit already
+differs from that for fair parity letters. The parity of
+$g_1$ determines this digit. Summing over odd and even gaps gives
 \[
  \mathcal Y_1(2)=\frac{1}{2-\lambda},\qquad
  \mathcal Y_1(1)=\frac{1-\lambda}{2-\lambda}.
 \]
 
-\begin{lemma}[Two conditional laws up to affine maps]
+\begin{lemma}[Conditioning on the first ternary digit]
 \label{lem_rate_halving}
-Let $D_8=3^8$. For a unit $y\bmod 9$ represented in $[0,9)$, let
-$\nu^{(y)}$ be the law on $\Z/(3D_8)\Z$ of the top nine digits of
-$\mathcal Y_{11}$ given that the two low digits represent $y$.
-The laws within each row below are images of one another under
-translations and multiplications by units.
+Let $Y_a$ have law $\mathcal Y_a$ for $a\ge1$. Write
 \[
- \begin{array}{c|c}
-   \text{representative}&\text{residues }y\\ \hline
-   2&2,1,5,7\\
-   8&8,4
- \end{array}
+ [Y_a]_{3^a}=y+3U,\qquad y\in\{1,2\}.
 \]
+The law of $U$ given $y=1$ is the image of its law given $y=2$
+under multiplication by $2^{-1}$ modulo $3^{a-1}$.
 \end{lemma}
 
 \begin{proof}
-A variable $Y_a$ of law $\mathcal Y_a$ satisfies
-$Y_a=2^{-g_1}(1+3Y'_{a-1})$ modulo $3^a$, where $Y'_{a-1}$ is
-independent of $g_1$ and has law $\mathcal Y_{a-1}$. For $a\ge2$,
-split off $g_1=1$. Given $g_1>1$, the gap $g_1-1$ has the original
-law. Thus for $z\bmod 3^a$,
+Separate the first gap to write
 \[
- \mathcal Y_a(z/2)=(1-\lambda)\mathcal Y_a(z)
-  +\begin{cases}
-    \lambda\mathcal Y_{a-1}((z-1)/3)& z\equiv1\pmod3,\\
-    0 &\text{otherwise}.
-   \end{cases}
+ Y_a=2^{-g_1}(1+3Y'_{a-1})\pmod{3^a},
 \]
-The second term vanishes also for $z\equiv1\pmod9$, since
-$\mathcal Y_{a-1}$ is supported on units. Hence
-$\mathcal Y_a(z/2)=(1-\lambda)\mathcal Y_a(z)$ throughout the
-initial class of each arrow below, with classes taken modulo nine.
-\[
- 2\longmapsto1\longmapsto5\longmapsto7,\qquad
- 8\longmapsto4\pmod9 .
-\]
-All six classes have positive mass since $2$ generates the units
-modulo nine and one may vary $g_1$ with the remaining gaps fixed.
-For $z=y+9x$ and $y'=[y/2]_9$ the map on high digits is
-\[
- x\longmapsto 2^{-1}\bigl(x+(y-2y')/9\bigr)\pmod{3D_8}
-\]
-at $a=11$. Normalizing the masses on both classes cancels the
-constant ratio.
+where $Y'_{a-1}$ has law $\mathcal Y_{a-1}$ and is independent of
+$g_1$. The event $y=1$ means that $g_1$ is even. Given this event,
+$g_1-1$ has the law of $g_1$ given that it is odd. Thus doubling
+$Y_a$ given $y=1$ gives the law of $Y_a$ given $y=2$. Since
+$2(1+3U)=2+3(2U)$, the assertion follows.
 \end{proof}
 
 \begin{lemma}[Hypercontractivity of digit laws]
 \label{lem_hypercontractive_digits}
-Use uniform probability norms on $\Z/\Omega\Z$, so
-$\|f\|_r=(\Omega^{-1}\sum_x |f(x)|^r)^{1/r}$. For every $f\ge0$
-and $Z$ as in \cref{def_digit_noise_laws},
+We use the uniform probability norms on $\Z/\Omega\Z$,
+\[
+ \|f\|_r=(\Omega^{-1}\sum_x |f(x)|^r)^{1/r}.
+\]
+For every $f\ge0$ and $Z$ as in \cref{def_digit_noise_laws},
 \[
  \|f*Z\|_2\le C^{(\beta)}\|f\|_{r_\beta},\qquad
  \begin{array}{ll}
    r_2=1+(2\alpha'-1)^2,& C^{(2)}=1,\\
-   r_3=174/143,& C^{(3)}=3^{10(1/r_3-1/2)} .
+   r_3=71/59,& C^{(3)}=3^{15(1/r_3-1/2)} .
  \end{array}
 \]
 \end{lemma}
 
 \begin{proof}
-For binary digits we can induct from one bit. For ternary digits
-we split off the mean over the highest digit. To bound the centered
-part we need contraction on nine digits, uniformly in the two
-preceding digits. We first determine the contraction required by
-the induction, then verify it for the conditional laws.
+The binary induction starts with one bit. In base three we split
+off the mean over the highest digit. The centered part requires
+a contraction estimate on fifteen digits, uniform in the preceding
+digit. By \cref{lem_rate_halving} a single calculation suffices for
+both values of this digit.
 
 \emph{Binary digits.}
 The one-bit estimate is the two-point case of Bonami's inequality
 \cite[Ch.~III, Th\'eor\`eme~3, p.~376]{bonami1970}.
-We give the argument since the passage to a cyclic group must
-also account for carries.
+On a cyclic group the induction must also account for carries.
 On one bit, convolution preserves the mean and multiplies a mean-zero
 function by $\pm(2\alpha'-1)$. For $r=r_2=1$ the law is uniform. For
 $r>1$ put $a_0=\E f$, $g=f-a_0$ and $f_t=a_0+tg$. Suppose $a_0>0$,
@@ -264,250 +262,280 @@ H\"older's inequality gives
  \ge 2(r-1)(\E f_t^r)^{2/r-1}\E(f_t^{r-2}g^2)
  \ge 2(r-1)\|g\|_r^2 .
 \]
-Indeed apply H\"older to
-$(f_t^{r-2}g^2)^{r/2}(f_t^r)^{1-r/2}=|g|^r$.
-The first derivative vanishes at zero and $\|g\|_r=\|g\|_2$ on two
+The second inequality follows by applying H\"older to the factors in
+\[
+ (f_t^{r-2}g^2)^{r/2}(f_t^r)^{1-r/2}=|g|^r.
+\]
+The first derivative vanishes at zero, and $\|g\|_r=\|g\|_2$ on two
 equiprobable points. Integration and continuity at $t=1$ give
-$\|f\|_r^2\ge a_0^2+(r-1)\|g\|_2^2$. Thus the one-bit bound has
-constant one.
+\[
+ \|f\|_r^2\ge a_0^2+(r-1)\|g\|_2^2.
+\]
+Thus the one-bit bound has constant one.
 
-Split off the lowest bit. For fixed input and output bits the lowest
-noise bit and the carry are fixed. The remaining noise, conditional on
-that bit, is another binary digit law. By the triangle inequality and
-induction, the two-norm over the higher output bits is at most the
-one-bit convolution of the two input section $r$-norms. Apply the
-one-bit bound to this list. This gives constant one at every length.
+Fixing the lowest input and output bits determines both the lowest
+noise bit and the carry. Conditional on that noise bit, the remaining
+noise has a binary digit law. By the triangle inequality and induction,
+the two-norm over the higher output bits is at most the one-bit
+convolution applied to the $r$-norms of the two input sections.
+Applying the one-bit estimate to this pair gives constant one at
+every length.
 
 \emph{An inequality on three points.}
-On a uniform triple put
-$\mathcal L(u)=\E(u\ln u)-(\E u)\ln(\E u)$, with $0\ln0=0$, and
-$C_{\mathrm{LS}}=3\ln2$. We first show the logarithmic Sobolev inequality
-\begin{equation}\label{stopping_times_rates_sobolev}
- \mathcal L(f^2)\le C_{\mathrm{LS}}\Var(f)\qquad(f\ge0).
-\end{equation}
-Maximize the left side minus the right on $\E f^2=1$. Increasing a zero
-entry improves the difference to first order, since normalization and
-the entropy cost change it by $o(t)$ for an increment $t$. At an interior
-maximum the multiplier equation is
-$\ln x^2+C_{\mathrm{LS}}(\E f)/x=\mathrm{constant}$ for every entry $x$.
-The left side decreases and then increases, so there are at most two
-values. By homogeneity we may take the triple $(1,1,t)$. The inequality
-becomes
-\[
- F(t)=2\ln2\,(t-1)^2+(t^2+2)\ln((t^2+2)/3)-t^2\ln t^2\ge0.
-\]
-Direct substitution gives $F(1)=F'(1)=F(2)=F'(2)=0$ and
-\[
- F''(1)=4\ln2-8/3>0,\qquad F''(2)=2\ln2-4/3>0 .
-\]
-Here $\ln2>2/3$ by the strict midpoint bound for the integral of
-$1/x$ on $[1,2]$. Since $F'''(t)=8(t^2-2)/(t(t^2+2)^2)$ has only
-one positive zero, Rolle's theorem excludes a further zero of $F$
-on $(0,\infty)$. Thus $F$ is nonnegative.
-
-Use the varying exponent argument of Gross
-\cite[\S2, (2.4) and (2.6)]{gross1975} on this triple.
-For $1<r<2$ put $f_s=\E f+e^{-s}(f-\E f)$ and
-$q=1+(r-1)e^{4s/C_{\mathrm{LS}}}$. For $f>0$,
-\[
- \frac{d}{ds}\ln\|f_s\|_q
- =\frac{q'\mathcal L(f_s^q)/q^2-\Cov(f_s^{q-1},f_s)}
-        {\E f_s^q}\le0 .
-\]
-Indeed \eqref{stopping_times_rates_sobolev} applies to $f_s^{q/2}$,
-and
-\[
- (x^{q/2}-y^{q/2})^2
- \le\frac{q^2}{4(q-1)}(x^{q-1}-y^{q-1})(x-y)
-\]
-by integrating the derivative and using Cauchy--Schwarz. Averaging
-over two independent entries of $f_s$ gives the required variance
-bound. At $q=2$ the squared contraction is
-$e^{-2s}=(r-1)^{C_{\mathrm{LS}}/2}$. Thus for a nonnegative triple
-with mean $a_0$ and standard deviation $v$, by continuity,
+Write $r=71/59$ and $c_0=77/400$. For a nonnegative function on
+three equiprobable points with mean $a_0$ and standard deviation $v$,
+we claim that
 \begin{equation}\label{stopping_times_rates_triple}
- \|f\|_r^2\ge a_0^2+(r-1)^{C_{\mathrm{LS}}/2}v^2 .
+ \|f\|_r^2\ge a_0^2+c_0v^2 .
 \end{equation}
+The induction below uses this estimate on the highest ternary
+digit. One can derive a similar inequality by varying the exponent
+as in Gross~\cite[\S2, (2.4) and (2.6)]{gross1975}. Here we need
+the constant at a single exponent and compute it directly.
 
-\emph{A centered estimate on nine ternary digits.}
-Use $D_8=3^8$ and the law $\nu=\nu^{(y)}$ of \cref{lem_rate_halving}.
-Put $\omega=e^{2\pi i/3}$ and form the correlations
+Maximize $(1-c_0)a_0^2+c_0\E f^2$ subject to $\|f\|_r=1$ and
+$f\ge0$. A maximum exists by compactness. Increasing a zero entry
+by $\epsilon>0$ gives a positive gain of order $\epsilon$ before
+renormalization, which costs only $O(\epsilon^r)$. Thus the
+maximum is interior. Each entry $x$ satisfies
+\[
+ A x^{r-1}-c_0x=(1-c_0)a_0
+\]
+for a common Lagrange multiplier $A>0$. Strict concavity gives at
+most two possible values of $x$. We may therefore scale and permute
+the entries to get $(1,1,u^{59})$ with $u>0$. The ratio of the two
+sides of \eqref{stopping_times_rates_triple} is
+\[
+ R(u)=\frac{((2+u^{71})/3)^{118/71}}
+              {(554u^{118}+1292u^{59}+1754)/3600}.
+\]
+The logarithmic derivative of $R$ has the sign of
+\[
+ P(u)=646u^{71}-1108u^{59}+1754u^{12}-1292 .
+\]
+Descartes' rule of signs gives at most three positive roots. One is
+$1$. To locate the other two, put
+\[
+ u_-=1.018607,\qquad u_+=1.018608.
+\]
+Direct substitution gives $P(1.01)>0>P(u_-)$ and $P(u_+)>0$.
+Since $P(0)<0$, the only minima of $R$ occur at $1$ and between
+$u_-$ and $u_+$. We have $R(1)=1$. On the latter interval, bound
+the numerator from below at $u_-$ and the denominator from above
+at $u_+$. The following integer comparisons give $R(u)>1$ there.
+\[
+ \begin{gathered}
+ (2+u_-^{71})/3>1.90076,\qquad
+ (554u_+^{118}+1292u_+^{59}+1754)/3600<2.90762,\\
+ 190076^{118}>290762^{71}\,10^{235}.
+ \end{gathered}
+\]
+
+\emph{The centered estimate.}
+Put $D=3^{14}$, $n=3D$. We use the law $\nu$ of the upper fifteen
+digits of $Y_{16}$ given that its low digit is $2$. Let
+$\omega=e^{2\pi\mathrm i/3}$ and form the correlations
 \[
  \begin{aligned}
- C_h&=\sum_{z\bmod 3D_8}\nu(z)\nu(z+h) &&(h\bmod 3D_8),\\
- O_h&=|C_h+\omega C_{h+D_8}+\omega^2C_{h+2D_8}| &&(0\le h<D_8).
+ C_h&=\sum_{z\bmod n}\nu(z)\nu(z+h) &&(h\bmod n),\\
+ O_h&=|C_h+\omega C_{h+D}+\omega^2C_{h+2D}| &&(0\le h<D).
  \end{aligned}
 \]
-Translating the law leaves $C_h$ unchanged. A unit multiplier
-permutes the differences $h$, taking each triple over $h\bmod D_8$
-to another such triple. Permuting three real coefficients leaves
-the modulus of their sum against $1,\omega,\omega^2$ unchanged.
-Thus the list of $O_h$ up to order depends only on the row of
-\cref{lem_rate_halving}. The finite comparison we need is
-\begin{equation}\label{stopping_times_rates_certificate}
- D_8^{9/14}\left(\sum_{h<D_8}O_h^{14/5}\right)^{5/14}<0.2023 .
-\end{equation}
-Suppose $g$ on $\Z/(3D_8)\Z$ has mean zero on each triple above
-$x\bmod D_8$, with standard deviation $v(x)$. Put $r_0=28/23$. Then
-\[
- \|g*\nu\|_2^2
- \le D_8^{-1}\sum_{x,h\bmod D_8}v(x)v(x+h)O_h
- \le 0.2023\|v\|_{r_0}^2 .
-\]
-For the first inequality expand the squared norm. The kernel between
-two triples at difference $h$ is a circulant matrix with first row
-$(C_h,C_{h+D_8},C_{h+2D_8})$ up to a cyclic shift or reversal. On
-centered triples its norm is $O_h$, by the two nonconstant characters.
-For the second inequality use Young's convolution inequality in
-its three-factor form. Indeed apply H\"older to the pairwise products
-of $v(x)^{r_0},v(x+h)^{r_0},O_h^{14/5}$ with weights $9/14$ for
-the first pair and $5/28$ for each other pair. The sums of these
-products factor because any two of $x,x+h,h$ determine the third.
-This gives
-\[
- \sum_{x,h\bmod D_8}v(x)v(x+h)O_h
- \le \left(\sum_x v(x)^{r_0}\right)^{2/r_0}
-      \left(\sum_h O_h^{14/5}\right)^{5/14}.
-\]
-Dividing by $D_8$ and using probability norms for $v$ gives the
-factor $D_8^{2/r_0-1}=D_8^{9/14}$ in
-\eqref{stopping_times_rates_certificate}.
+Translating the law leaves $C_h$ unchanged. Multiplication by a
+unit permutes the triples and the entries within them. Since $O_h^2$
+is half the sum of the three squared pairwise differences, the
+multiset of values $O_h$ is unchanged. By \cref{lem_rate_halving}
+the same multiset therefore applies to either low digit.
 
-We can decrease $r_0$ to $r=r_3=174/143$ because only the list
-of $D_8$ standard deviations changes norm. The cost in the squared
-estimate is $D_8^{2/r-2/r_0}=D_8^{1/1218}$. The comparison with the
-squared contraction in \eqref{stopping_times_rates_triple} is
-\[
- 0.2023 D_8^{1/1218}
- <0.2023\cdot1.0073<0.2039
- <(31/143)^{26/25}<(r-1)^{C_{\mathrm{LS}}/2}.
-\]
-Indeed $D_8<(1.0073)^{1218}$ and $0.2039^{25}<(31/143)^{26}$.
-Also $\ln2<52/75$ gives $C_{\mathrm{LS}}/2<26/25$ and $0<r-1=31/143<1$.
-Consequently
+Suppose $g$ on $\Z/n\Z$ has mean zero on each triple above
+$x\bmod D$, with standard deviation $v(x)$. We will prove
 \begin{equation}\label{stopping_times_rates_centered}
- \|g*\nu\|_2^2\le 0.2039\|v\|_r^2 .
+ \|g*\nu\|_2^2\le c_0\|v\|_r^2 .
 \end{equation}
-The same holds for any translate or unit multiple of $\nu$.
-
-\emph{Finite verification of \eqref{stopping_times_rates_certificate}.}
-The program \texttt{check\_rates.py} checks the rational comparisons
-above and implements the following bounds. Use the scale $B=10^{24}$
-and start with $A_0(0)=B$. For $d=1,\ldots,11$ initialize an array
-$A_d$ of zeros indexed modulo $3^d$. For each $0\le x<3^{d-1}$
-start with
+Expand the squared norm. For $0\le x,h<D$, the matrix between
+the triples over $x$ and $[x+h]_D$ is
 \[
- z=1+3x,\qquad w=\lfloor0.63092975357145\,A_{d-1}(x)\rfloor .
+ \bigl(C_{h+(j-i-e)D}\bigr)_{0\le i,j<3},
+ \qquad e=\lfloor(x+h)/D\rfloor .
 \]
-Perform the following three operations in order, $64$ times. Halve
-$z$ modulo $3^d$, add $w$ to $A_d(z)$, and replace
-$w$ by $\lfloor0.36907024642854\,w\rfloor$. By the first-gap
-recursion in \cref{lem_rate_halving} these steps include all gaps
-of lengths $1$ through $64$. At each depth $A_d/B$ is a pointwise
-lower bound for $\mathcal Y_d$. Indeed both decimals round down,
-respectively from $\lambda$ and $1-\lambda$, and all omitted terms
-are nonnegative. To check the directions of rounding and the
-bound on $\ln 2$, use $z=2,3$ and $t=(z-1)/(z+1)$ in
+This matrix is circulant. Its first row is a cyclic shift of
+$(C_h,C_{h+D},C_{h+2D})$. Its two
+nonconstant Fourier modes have modulus $O_h$. On the mean-zero
+subspace this is the operator norm. Averaging the inner product
+on each triple and then over $x$ gives
+\[
+ \|g*\nu\|_2^2\le D^{-1}\sum_{x,h\bmod D}v(x)v(x+h)O_h .
+\]
+Set $q=71/24$, so $2/r+1/q=2$. By Young's convolution inequality
+in counting norms,
+\[
+ \sum_{x,h\bmod D} v(x)v(x+h)O_h
+ \le\left(\sum_x v(x)^r\right)^{2/r}
+    \left(\sum_h O_h^q\right)^{1/q}.
+\]
+Indeed, apply H\"older to the pairwise products of $v(x)^r$,
+$v(x+h)^r$ and $O_h^q$, with weights $47/71$ on the first pair
+and $12/71$ on each other pair. Each sum factors because any two
+of $x,x+h,h$ determine the third. Converting the norm of $v$
+to a probability norm leaves the factor $D^{2/r-1}$. It suffices
+to verify
+\begin{equation}\label{stopping_times_rates_certificate}
+ D^{47/71}\left(\sum_{h<D}O_h^{71/24}\right)^{24/71}<c_0 .
+\end{equation}
+
+\emph{Verification of \eqref{stopping_times_rates_certificate}.}
+The programs \texttt{check\_rates.py} and \texttt{rates.cpp}
+verify the bound by integer arithmetic.
+
+Start with $A_0(0)=B=10^{23}$. Use the lower bounds
+\[
+ l=0.630929753571457<\lambda,\qquad b=0.369070246428542<1-\lambda.
+\]
+They follow by setting $z=2,3$ and $t=(z-1)/(z+1)$ in
 \begin{equation}\label{stopping_times_rates_log}
  0<\ln z-2\sum_{i=0}^{23}\frac{t^{2i+1}}{2i+1}
- \le \frac{2t^{49}}{49(1-t^2)} \qquad(z>1).
+ \le\frac{2t^{49}}{49(1-t^2)}\qquad(z>1).
 \end{equation}
-This follows by integrating the geometric series for $2/(1-t^2)$.
+This inequality follows by integrating the geometric series for
+$2/(1-t^2)$.
 
-For each $y=1,2,4,5,7,8$ put $a_i=A_{11}(y+9i)$, $B_y=\sum_i a_i$,
-and $b_h=\sum_i a_i a_{i+h}$ with indices cyclic modulo $3D_8$.
-The program multiplies the coefficient list $(a_i)$ by its reversal,
-packing both as integers in base $2^{200}$. The product term $a_j a_k$
-is at position $3D_8-1+j-k$, so we add the coefficient at position
-$i$ to $b_{[i-3D_8+1]_{3D_8}}$. No coefficient can exceed
-$B^2<2^{200}$.
+For $j=1,\ldots,16$, initialize an array $A_j$ of zeros indexed
+modulo $3^j$. For each $x\bmod 3^{j-1}$ start with
+$w=\lfloor l A_{j-1}(x)\rfloor$. For $i=1,\ldots,64$, add $w$ to
+\[
+ A_j\big([2^{-i}(1+3x)]_{3^j}\big)
+\]
+and replace $w$ by $\lfloor bw\rfloor$. These are the contributions
+of first gaps of lengths $1$ through $64$ in \cref{lem_rate_halving}.
+We round down and omit only nonnegative terms. Thus
+$A_j/B\le\mathcal Y_j$ pointwise.
 
-For $0\le h<D_8$ and $(u,v,w)=(b_h,b_{h+D_8},b_{h+2D_8})$,
-take the least nonnegative integer $s_h$ with
+Put $a_i=A_{16}(2+3i)$ for $0\le i<n$. The deficit and the retained
+mass in this class are
 \[
- s_h^5 B_y^{28}\ge B^5(u^2+v^2+w^2-uv-vw-wu)^7 .
+ \Delta=B-\sum_z A_{16}(z)=2947907304,\qquad
+ B_2=\sum_i a_i=73042271030916448094045 .
 \]
-For the law $\widehat\nu(i)=a_i/B_y$ the corresponding quantity
-$\widehat O_h$ satisfies
-$\widehat O_h^2=(u^2+v^2+w^2-uv-vw-wu)/B_y^4$.
-Thus $\widehat O_h^{14/5}\le s_h/B$. The deficit
-$\Delta=B-\sum_x A_{11}(x)$ is $174347953838$ and every $B_y$
-exceeds $0.011B$. The integer sums computed separately for all six
-classes are
+Write $\widehat\nu(i)=a_i/B_2$, and let $\widehat O_h$ be the
+corresponding moduli. For $b_h=\sum_i a_i a_{[i+h]_n}$ set
+$(u,v,w)=(b_h,b_{h+D},b_{h+2D})$. Then
 \[
- \begin{array}{c|r}
- y&\sum_{h<D_8}s_h\\ \hline
- 1,2,5,7&562406127741969\\
- 4,8&1534396745362618
- \end{array}
+ \widehat O_h^2=\frac{(u-v)^2+(v-w)^2+(w-u)^2}{2B_2^4}.
 \]
-The symmetry in \cref{lem_rate_halving} concerns the exact laws.
-Truncation and rounding need not preserve it. We use only the
-separate upper bounds, without assuming equality within a row.
-The row containing $-1\bmod9$ gives the tighter comparison. For each
-class the fourteenth power of the left side of
-\eqref{stopping_times_rates_certificate} for $\widehat\nu$ is at most
+This identity leaves only integer comparisons. For $0\le h<D$ take
 \[
- D_8^9\left(\sum_{h<D_8}s_h/B\right)^5 < 0.20225^{14}.
+ z_h=\lceil 2^{96}\widehat O_h^2\rceil,\qquad
+ t_h=\min\{t\in\Z_{\ge0}:t^{48}\ge z_h^{71}\}.
 \]
-In units of $1/B$ the true mass vector in this class is $(a_i)$
-plus nonnegative errors of total at most $\Delta$. Normalizing
-therefore gives
-$\sum_i|\nu(i)-\widehat\nu(i)|\le2\Delta/B_y<4\cdot10^{-11}$.
-Autocorrelation at most doubles this error, by changing one factor
-at a time. The sum of the absolute changes in the $O_h$ is at most
-the sum for the $C_h$, and bounds the change of the counting
-$14/5$-norm. With the factor $D_8^{9/14}$ the total error is at most
-$4D_8\Delta/B_y<10^{-6}$. Since $0.20225+10^{-6}<0.2023$, this proves
-\eqref{stopping_times_rates_certificate}.
+It follows that $2^{142}\widehat O_h^{71/24}\le t_h$. Summing gives
+\[
+ S=\sum_{h<D}t_h=3506920748531835337849468335,\qquad
+ D^{47}(S/2^{142})^{24}<0.192^{71}.
+\]
+
+To compute the $b_h$, \texttt{rates.cpp} convolves $(a_i)$
+cyclically with $(a_{[-i]_n})$. It works separately modulo the
+three pairwise coprime integers
+\[
+ 1152921505870819351,\qquad1152921507420501307,\qquad
+ 1152921507937061959.
+\]
+For each modulus $p$ it checks $p\equiv1\pmod n$ and finds a root
+$\xi$ satisfying
+\[
+ \xi^n\equiv1\pmod p,\qquad\gcd(\xi^{n/3}-1,p)=1 .
+\]
+As $n$ is a power of three, $\xi$ has order $n$ modulo every
+prime factor of $p$. Thus $1-\xi^j$ is a unit for $0<j<n$, so
+Fourier inversion holds modulo $p$. Multiplying the coefficients
+at opposite frequencies and inverting gives the correlations.
+The product of the moduli exceeds $B^2$, which bounds every $b_h$.
+The residues determine $b_h$ uniquely. The symmetry $b_h=b_{[-h]_n}$
+gives $t_h=t_{D-h}$ for $1\le h<D$.
+
+It remains to restore the discarded mass. On this class the exact
+masses in units of $1/B$ are $a_i$ plus nonnegative errors of sum
+at most $\Delta$. After normalization,
+\[
+ \sum_i|\nu(i)-\widehat\nu(i)|\le 2\Delta/B_2 .
+\]
+Replacing the two factors in the correlation one at a time and
+applying the triangle inequality gives
+$\sum_h|O_h-\widehat O_h|\le4\Delta/B_2$. This also bounds the
+counting $q$-norm of the difference. The left side of
+\eqref{stopping_times_rates_certificate} is therefore at most
+\[
+ 0.192+4D^{47/71}\Delta/B_2
+ <0.192+10^{-6}<c_0 .
+\]
 
 \emph{Induction in base three.}
-Write $C_*=C^{(3)}$. Up to $a=10$ use
-$\|f*\mathcal Y_a\|_2\le\|f\|_2\le C_*\|f\|_r$. For $a\ge11$ split
-$f=a_0+g$ into its mean over the highest digit and a function centered
-there. Let $v$ be its standard deviation over that digit. The two parts
-remain orthogonal after convolution, since averaging over the highest
-digit commutes with translations. Reducing $\mathcal Y_a$ modulo
-$3^{a-1}$ simply drops the last term, so the mean part has norm at most
-$C_*\|a_0\|_r$ by induction at length $a-1$.
-
-Reveal the first $a-11$ gaps. Removing their terms and dividing by
-$3^{a-11}2^{-s_{a-11}}$, with $s_0=0$, leaves an independent
-eleven-gap sum. Given these gaps, prescribing the lowest $a-9$
-noise digits fixes just its residue modulo nine. Thus the top
-nine digits have one of the preceding conditional laws up to a
-translation and a unit. For a fixed lower input $x\bmod 3^{a-9}$,
-let $V(x)$ be the $r$-norm of $v$ over the next eight digits. At lower
-output $z$ the two-norm of $g*\mathcal Y_a$ over the top nine digits
-is at most
+Write $C_*=C^{(3)}$. For lengths through $a=15$ we have
 \[
- \sqrt{0.2039}\,(V*\mathcal Y_{a-9})(z).
+ \|f*\mathcal Y_a\|_2\le\|f\|_2\le C_*\|f\|_r.
 \]
-Indeed $x,z$ fix the low noise and the carry. Apply
-\eqref{stopping_times_rates_centered} and the triangle inequality over
-the reveals and the lower inputs. Taking the norm over $z$, use induction
-at length $a-9$ and $\|V\|_r=\|v\|_r$. Together the two bounds give
+For $a\ge16$, write $f=a_0+g$ as the sum of the mean over the highest
+digit and the centered remainder. Let $v$ denote the standard deviation
+over that digit. The two parts remain orthogonal after convolution
+because averaging over the highest digit commutes with translations.
+Reducing $\mathcal Y_a$ modulo $3^{a-1}$ drops the last term, so the
+mean part has norm at most $C_*\|a_0\|_r$ by induction at length $a-1$.
+
+Reveal the first $b=a-16$ gaps and let $P$ denote their contribution.
+With $s_0=0$ we have
+\[
+ Y_a=P+3^b2^{-s_b}Y'_{16}\pmod{3^a},
+\]
+where $Y'_{16}$ is independent of the revealed gaps and has law
+$\mathcal Y_{16}$. Put $M=3^{b+1}$. Given these $b$ gaps, the
+residue of $Y_a$ modulo $M$ determines precisely the first digit
+of $Y'_{16}$. Thus the law $\nu_y$ of the upper fifteen digits
+given the lower residue $y$ is a mixture of translates of unit
+multiples of the two conditional laws above.
+
+For $0\le x,z<M$ put
+\[
+ g_x(t)=g(x+Mt),\qquad y_x=[z-x]_M,\qquad e_x=(x+y_x-z)/M.
+\]
+Adding the lower digits produces a carry $e_x=1$ precisely when
+$x>z$. Hence
+\[
+ (g*\mathcal Y_a)(z+Mt)=
+ \sum_{x=0}^{M-1}\mathcal Y_{a-15}(y_x)
+                 (g_x*\nu_{y_x})(t-e_x),
+\]
+where we omit terms of zero weight. Let $V(x)$ be the $r$-norm of
+$v$ over the next fourteen digits above $x$. The centered estimate
+\eqref{stopping_times_rates_centered} and the triangle inequality give
+\[
+ \big\|(g*\mathcal Y_a)(z+M\,\cdot)\big\|_2
+ \le\sqrt{c_0}\,(V*\mathcal Y_{a-15})(z).
+\]
+Taking the norm over $z$
+allows us to use induction at length $a-15$ and the identity
+$\|V\|_r=\|v\|_r$. Combining the mean and centered bounds gives
 \[
  \begin{aligned}
  \|f*\mathcal Y_a\|_2^2
- &\le C_*^2(\|a_0\|_r^2+0.2039\|v\|_r^2)\\
- &\le C_*^2\|a_0^2+0.2039v^2\|_{r/2}
+ &\le C_*^2(\|a_0\|_r^2+c_0\|v\|_r^2)\\
+ &\le C_*^2\|a_0^2+c_0v^2\|_{r/2}
  \le C_*^2\|f\|_r^2 .
  \end{aligned}
 \]
-For the second line use reverse Minkowski for nonnegative functions,
-obtained by normalizing the summands separately and using concavity of
-$x^{r/2}$, then \eqref{stopping_times_rates_triple}. Unit multiples
-follow by a change of variables.
+The first inequality on the second line is the reverse Minkowski
+inequality for nonnegative functions. It follows by normalizing the
+summands separately and using the concavity of $x^{r/2}$. The last
+inequality follows from \eqref{stopping_times_rates_triple}.
+A change of variables gives the result for unit multiples.
 \end{proof}
 
 \subsection{Replacing one block by a uniform integer}
 
-To estimate the distribution of the index we will replace individual
-numerators by uniform integers. The exponent on the uniform term
-in the next inequality measures how much this saves in the norm
-of the sum. From now on use counting norms for measures, so a
-uniform law on $H$ points has two-norm $H^{-1/2}$. Write
+To estimate the distribution of the index we replace individual
+block numerators by uniform integers. The exponent on the uniform
+term in the next inequality measures the resulting reduction in the
+norm of the sum. From now on we use counting norms for measures.
+Thus a uniform law on $H$ points has two-norm $H^{-1/2}$. Write
 $\mathcal U_\Omega$ for uniform probability on the integers in
 $[0,\Omega)$ and $\mathfrak c\mu$ for the image of a measure under
 multiplication by $\mathfrak c$.
@@ -524,29 +552,30 @@ measure $f$ on the group,
        \|f*(\mathfrak c\mathcal U_\Omega)\|_2^{\alpha_0},
  \qquad \alpha_0=a_\beta=2/r_\beta-1 .
 \end{equation}
-Omit the first norm if $\alpha_0=1$. In particular
+If $\alpha_0=1$, omit the first norm on the right. In particular
 \[
  a_2(\alpha')=\frac{1-(2\alpha'-1)^2}{1+(2\alpha'-1)^2},
- \qquad a_3=\frac{2\cdot143}{174}-1=\frac{56}{87}=2d_* .
+ \qquad a_3=\frac{2\cdot59}{71}-1=\frac{47}{71}=2d_* .
 \]
 \end{lemma}
 
 \begin{proof}
-Split $\mu$ into at most $\lceil 2^E\rceil$ successive intervals of
-length $\Omega$. By translation and positivity it suffices to use the
-full digit law on $[0,\Omega)$. Split $f$ on each coset of
-$\langle\mathfrak c\rangle$ into successive pieces $f_j$ of length
-$\Omega$ in the order given by $\mathfrak c$, allowing a short last
-piece. Their convolutions have bounded overlap, since each extends
-by fewer than $\Omega$ positions.
+Restrict $\mu$ to each of at most $\lceil 2^E\rceil$ consecutive
+intervals of length $\Omega$. By translation and positivity it
+suffices to use the full digit law on $[0,\Omega)$ for each piece.
+Split $f$ on each coset of $\langle\mathfrak c\rangle$ into
+successive pieces $f_j$ of length $\Omega$ in the order given by
+$\mathfrak c$, allowing a shorter last piece. The convolutions of
+these pieces have bounded overlap because each extends by fewer than
+$\Omega$ positions.
 
-Unwrap a piece on the integers and fold its convolution modulo
-$\Omega$. By positivity the folded two-norm dominates the unwrapped
-one. Returning to the original group increases the unwrapped norm
-by at most $\sqrt2$, since the support has length at most $2\Omega$
-and the order is at least $\Omega$. By
-\cref{lem_hypercontractive_digits}, conversion to counting norms and
-interpolation, the folded norm is at most an absolute constant times
+View a piece as a function on the integers and fold its convolution
+modulo $\Omega$. By positivity the folded two-norm dominates the
+two-norm on the integers. Returning to the original group increases
+the latter by at most $\sqrt2$, since the support has length at most
+$2\Omega$ and the order is at least $\Omega$. After conversion to
+counting norms, \cref{lem_hypercontractive_digits} and interpolation
+bound the folded norm by an absolute constant times
 \[
  \Omega^{1/2-1/r_\beta}\|f_j\|_{r_\beta}
  \le \Omega^{-\alpha_0/2}\|f_j\|_1^{\alpha_0}\|f_j\|_2^{1-\alpha_0}.
@@ -572,33 +601,40 @@ original intervals of $\mu$.
 Fix a count $k$ in a block of length $d$ and impose any further
 restrictions on its words, keeping their weights at bias $\alpha'$.
 Modulo $2^d$ the measure of $N(w)$ is dominated by a binary digit
-law for $3/8\le\alpha'\le\lambda$. Throughout this range
-$a_2(\alpha')>6/7$. At $\alpha'=\lambda$ the measure modulo $3^k$
+law for $1/3\le\alpha'\le\lambda$. We have
+\[
+ a_2(\alpha')\ge4/5\quad (1/3\le\alpha'\le\lambda),\qquad
+ a_2(\alpha')>6/7\quad (1/2\le\alpha'\le\lambda).
+\]
+At $\alpha'=\lambda$ the measure modulo $3^k$
 is dominated by the image of $\mathcal Y_k$ under multiplication
 by $2^d$.
 \end{lemma}
 
 \begin{proof}
 Modulo $2^d$ the numerator is $-3^k$ times the initial residue of the
-word by \cref{def_state_offset_correction}. Keep this odd multiplier
-fixed and remove all restrictions from the law of the initial residue.
-By \cref{lemma_parity_bijection}, given the lower bits, each bit is
-the corresponding parity letter or its complement. Odd multiplication
-has the same property. Now $a_2(\alpha')>6/7$ is equivalent to
-$(2\alpha'-1)^2<1/13$. Since $3^{53}>2^{84}$ gives
-$\lambda<53/84$, we have $|2\alpha'-1|\le11/42<1/\sqrt{13}$.
+word by \cref{def_state_offset_correction}. Holding this odd multiplier
+fixed and dropping the restrictions on the initial residue can only
+increase the mass at each point. By \cref{lemma_parity_bijection},
+given the lower bits, each bit is the corresponding parity letter or
+its complement. Odd multiplication preserves this property.
 
-Read the word backwards, taking $g_i$ to be the number of letters up
-to and including the next one, starting after the previous one.
-Then $s_i=g_1+\cdots+g_i$ and
+For $1/3\le\alpha'\le\lambda<2/3$ we have $|2\alpha'-1|\le1/3$,
+which gives the first bound. For $\alpha'\ge1/2$ we have
+$0\le2\alpha'-1\le11/42<1/\sqrt{13}$ since $3^{53}>2^{84}$
+gives $\lambda<53/84$. This proves the second bound.
+
+Read the word backward. Let $g_i$ count the letters through the next
+one, starting at the beginning of the reversed word or just after
+the previous one. Then $s_i=g_1+\cdots+g_i$ and
 \[
  N(w)=2^d\sum_{i=1}^k3^{i-1}2^{-s_i}.
 \]
-The gap list determines the word once its length is given. Its
-geometric mass is $\lambda^k(1-\lambda)^{s_k-k}$, whereas the
-word has mass $\lambda^k(1-\lambda)^{d-k}$. Since $s_k\le d$,
-omitting the trailing zeros of the reversed word can only increase
-the mass. Take $s_0=0$ for the all-zero word.
+The gap list determines the word once its length is given. The list
+has geometric mass $\lambda^k(1-\lambda)^{s_k-k}$, whereas the word
+has mass $\lambda^k(1-\lambda)^{d-k}$. Since $s_k\le d$, omitting
+the trailing zeros of the reversed word can only increase the mass.
+For the all-zero word we take $s_0=0$.
 \end{proof}
 
 \subsection{Separation and one group of blocks}
@@ -609,12 +645,12 @@ cells of width $q$, starting at zero. Put
 \[
  \operatorname{cell}(z)=\lfloor[z]_Q/q\rfloor,\qquad h=\log_2(Q/q).
 \]
-We need sums of uniform integers from several blocks to occupy
-distinct cells. Increasing powers of one prime separate their
-coefficients, while powers of the other occur in the denominators.
-For the index the first prime is two. To prescribe a continuation
-at fixed count we will interchange the primes and work with the
-state at time $m$.
+In selected blocks we restrict the integers to short intervals so
+that distinct tuples give sums in distinct cells. In the coefficients,
+increasing powers of one prime occur in the numerators and powers
+of the other in the denominators. For the index the numerator prime is two. To prescribe
+a continuation at a fixed count, we interchange the primes and work
+with the state at time $m$.
 
 \begin{lemma}[Separation of block sums]\label{lem_rate_separation}
 Let $(p,p')$ be either ordering of $2,3$. Take a bounded number $r$
@@ -639,11 +675,11 @@ at distinct tuples have circular distance greater than $q$ modulo $Q$.
 \end{lemma}
 
 \begin{proof}
-In a putative collision retain only the nonzero differences
-$\Delta_i$ of the $n_i$ and renumber, retaining the same terminal
-exponent of $Q$. The gaps can only increase. Choose an integer
-$D_0$ representing the difference of the sums with $|D_0|\le q$.
-Put
+Suppose two distinct tuples violate the separation bound. Keep only
+the nonzero differences $\Delta_i$ of the $n_i$ and renumber, keeping
+the terminal exponent of $Q$ unchanged. The gaps between successive
+exponents can only increase. The difference of the sums has an
+integer representative $D_0$ with $|D_0|\le q$. Define
 \[
  z_j=D_0-\sum_{i\le j}\mathfrak c_i\Delta_i
        \qquad(0\le j\le r).
@@ -663,10 +699,10 @@ since $0<|\Delta_i|<H_i$. This proves the inequalities down to
 $z_0=D_0$ and in particular rules out $D_0=0$.
 All coordinates are nonzero with linearly separated valuations at $p$.
 
-Use the coordinate forms at $2,3$, and $z_0$ followed by successive
-differences at infinity. These are fixed bases in each dimension.
-Since $\nu_{p'}(z_i)\ge-b_i$, the logarithm of the product of the
-absolute values of the forms is at most
+We use the coordinate forms at $2,3$. At infinity we use $z_0$
+followed by successive differences. These give fixed bases in each
+dimension. Since $\nu_{p'}(z_i)\ge-b_i$, the logarithm of the product
+of the absolute values of the forms is at most
 \[
  \begin{aligned}
  &-\Bigl(a_{r+1}+\sum_i a_i\Bigr)\log_2 p
@@ -675,22 +711,25 @@ absolute values of the forms is at most
  \le -\epsilon'm .
  \end{aligned}
 \]
-Indeed the terms involving $a_i,b_i$ cancel for $1\le i\le r$,
-leaving $-h+\sum_i\log_2 H_i$. Clearing denominators by $(p')^{b_r}$
-preserves the product since the primes and infinity are all included,
-and gives integer vectors of norm $2^{O(m)}$. Here the interval
-translations have disappeared and only the bounds on $|\Delta_i|$
-matter. On an infinite sequence of collisions fix the dimension and
-the ordering of the primes on a subsequence. By
-\cref{eng_separation}\textup{(b)} at $p$ no fixed rational relation
-recurs. Part \textup{(a)} with $\mathcal S=\{\infty,2,3\}$ then gives
-a lower bound $2^{-o(m)}$, a contradiction.
+The terms involving $a_i,b_i$ cancel for $1\le i\le r$, leaving
+$-h+\sum_i\log_2 H_i$. Clearing denominators by $(p')^{b_r}$
+preserves the product because both primes and infinity are included.
+The resulting integer vectors have norm $2^{O(m)}$. The interval
+translations cancel when we take differences, so only the bounds on
+$|\Delta_i|$ matter.
+
+If collisions occurred for arbitrarily large lengths, we could pass
+to a subsequence with fixed dimension and fixed ordering of the
+primes. By \cref{eng_separation}\textup{(b)} at $p$, no fixed
+rational relation holds infinitely often. Part \textup{(a)} with
+$\mathcal S=\{\infty,2,3\}$ then gives a lower bound $2^{-o(m)}$
+for the product, contradicting the upper bound.
 \end{proof}
 
-In particular, for disjoint blocks $[s_i,t_i)$ listed in forward order
-in a word of length $N=O(m)$, use $Q=2^N$, $a_i=s_i$,
-$b_i=K+J_{t_i}$ for $i\ge1$.
-With $t_0=0$ the available widths in the minimum are at least
+For disjoint blocks $[s_i,t_i)$ in forward order in a word of length
+$N=O(m)$, take $Q=2^N$, $a_i=s_i$ and $b_i=K+J_{t_i}$ for $i\ge1$.
+With $t_0=0$, the minimum in the bound on the logarithmic width is
+at least
 \begin{equation}\label{stopping_times_rates_forward}
  \min\bigl(d_i,\theta(J_{t_i}-J_{t_{i-1}})\bigr),\qquad d_i=t_i-s_i .
 \end{equation}
@@ -700,14 +739,14 @@ by decreasing its fixed parameter.
 
 \begin{proposition}[Norm bound for one group of blocks]
 \label{prop_rate_group}
-Fix $L$. Take at most $L$ disjoint blocks of total length at most
-$3m$, with lengths $d_i$ and counts $k_i$. In each block take
-$\Omega_i=2^{d_i}$ or $3^{k_i}$, with base $\beta_i$. Take a measure on
-the integers and a coefficient $\mathfrak c_i\in\Z/Q\Z$ satisfying
-\cref{lem_rate_replace} with parameters $\Omega_i,E_i$. Denote the
-corresponding exponent $a_{\beta_i}$ by $\alpha_i$. Let $\mu$ be the
-convolution of their images under the $\mathfrak c_i$, with any fixed
-translation.
+Fix $L$ and consider at most $L$ disjoint blocks of total length at
+most $3m$, with lengths $d_i$ and counts $k_i$. For each block choose
+$\Omega_i=2^{d_i}$ or $3^{k_i}$, with base $\beta_i$. For that block
+let a measure on the integers and a coefficient
+$\mathfrak c_i\in\Z/Q\Z$ satisfy \cref{lem_rate_replace} with
+parameters $\Omega_i,E_i$. Denote the corresponding exponent
+$a_{\beta_i}$ by $\alpha_i$. Let $\mu$ be any fixed translate of the
+convolution of the images of the measures under the $\mathfrak c_i$.
 
 Fix $0<\epsilon,\epsilon'<1$. Choose $0\le h_i\le\log_2\Omega_i$ so
 that on every sublist, translated intervals of lengths $H_i\ge2$
@@ -727,10 +766,10 @@ whenever $\mu$ has positive mass.
 \end{proposition}
 
 \begin{proof}
-We first smooth the measure on the group so that nearby residues
-are counted together. After replacing the blocks we will use
-separation for enough of the uniform intervals to estimate the
-smoothed norm.
+We smooth the measure on the group to count nearby residues together.
+After replacing the blocks by uniform integers, we estimate the
+smoothed norm by selecting intervals whose sums satisfy the separation
+bound.
 
 \emph{Smoothing.}
 Convolving the part of $\mu$ in a cell of mass $w$ with
@@ -742,11 +781,11 @@ Its squared norm is therefore at least $w^2/(2q)$. By positivity
 
 \emph{Replacing the blocks.}
 Apply \eqref{stopping_times_rates_replace} one block at a time to
-the norm on the right. In the logarithm the two terms have weights
-$1-\alpha_i$ for deleting block $i$ and $\alpha_i$ for using a
-uniform integer in its place. Thus, for independent indicators $I_i$
-of means $\alpha_i$ and $Z$ the convolution of the laws
-$\mathfrak c_i\mathcal U_{\Omega_i}$ for $I_i=1$, we obtain
+the norm on the right. Taking logarithms assigns weight $1-\alpha_i$
+to deleting block $i$ and weight $\alpha_i$ to replacing it with a
+uniform integer. Let $I_i$ be independent indicators
+with means $\alpha_i$. Let $Z$ be the convolution of the laws
+$\mathfrak c_i\mathcal U_{\Omega_i}$ for which $I_i=1$. Then
 \[
  \log_2\|\mu*\mathcal U_q\|_2
  \le \sum_i E_i+O(L)+\E\log_2\|Z*\mathcal U_q\|_2 .
@@ -759,10 +798,11 @@ For each retained block take
 \[
  H_i=\beta_i^{\lfloor(h_i-\epsilon d_i)_+/\log_2\beta_i\rfloor}.
 \]
-This divides $\Omega_i$. Split its uniform law into a mixture over
-consecutive intervals of length $H_i$. By the triangle inequality we
-may bound the norm uniformly at fixed translates. Let $S$ be the sum
-of $\log_2 H_i$ over retained indices. Then
+Since this length divides $\Omega_i$, the uniform law is a mixture
+of uniform laws on consecutive intervals of length $H_i$. By the
+triangle inequality it suffices to bound the norm uniformly over
+the choices of intervals. Let $S$ be the sum of $\log_2 H_i$ over
+the retained indices. Then
 \[
  \begin{aligned}
  0\le W-\E S&\le\sum_i(\epsilon d_i+\log_2\beta_i)
@@ -772,9 +812,10 @@ of $\log_2 H_i$ over retained indices. Then
 \]
 by the rounding rule and independence.
 
-Ignore singleton intervals. Stop before the first excess over
-$h-\epsilon'm$, taking the empty list if this threshold is negative.
-The selected total log length satisfies
+Ignore singleton intervals. Select intervals in order until adding
+the next one would bring the sum of the logarithms of their lengths
+above $h-\epsilon'm$. If this threshold is negative, select none.
+The sum for the selected intervals satisfies
 \[
  s\ge\min(h,S)-\epsilon'm-O\left(\sqrt{\sum_i d_i^2}\right),
 \]
@@ -782,17 +823,17 @@ since the shortfall at the cutoff is at most
 $\max_i\log_2 H_i\le\theta(\sum_i d_i^2)^{1/2}$. For the
 $2^s$ selected tuples, separation makes the translates of
 $[0,q)$ disjoint. Each of the $q2^s$ points thus has mass
-$(q2^s)^{-1}$. The norm is $(q2^s)^{-1/2}$, and convolution
-by any remaining probability can only decrease it.
-Now
-$|\min(h,S)-\min(h,W)|\le|S-W|$. The bounds on the mean and
-standard deviation of $S$ give
+$(q2^s)^{-1}$. The norm is $(q2^s)^{-1/2}$, and convolution with
+any remaining probability measure can only decrease it. Since
+$|\min(h,S)-\min(h,W)|\le|S-W|$, the bounds on the mean and standard
+deviation of $S$ give
 \[
  \E s\ge\min(h,W)
    -O\left((\epsilon+\epsilon')m+\sqrt{\sum_i d_i^2}+L\right).
 \]
-In the log norm bound $-\tfrac12\log_2q-\tfrac12\E s$ the first
-term cancels the contribution of $q^{1/2}$ from smoothing.
+For the random convolution, the expected logarithm of the smoothed
+norm is at most $-\tfrac12\log_2q-\tfrac12\E s$. The first term
+cancels the contribution of $q^{1/2}$ from smoothing.
 \end{proof}
 
 \subsection{One prescribed high residue}
@@ -813,32 +854,34 @@ letters and $z\bmod 2^\ell$.
 \end{proposition}
 
 \begin{proof}
-We split the free letters into alternating groups of blocks. For
-each group we estimate the two-norm on cells of width $2^m$.
-A block with few ones may contribute very little to separation.
-We pay for such blocks by increasing their weight under a reference
-law and recovering the ratio of weights at the end.
+We assign successive blocks of free letters alternately to two groups.
+For each group we estimate the two-norm on cells of width $2^m$.
+A block with few ones may contribute little to separation. To
+compensate, we increase its weight under a reference law and restore
+the original weight at the end.
 
 \emph{Selecting the blocks.}
 Apply \cref{lem_rate_partition} to the first $M$ letters with small
-$\epsilon>0$ and large $L_0$. For fixed $\epsilon,L_0$ there are
+$\epsilon>0$ and large $L_0$. For fixed $\epsilon,L_0$, there are
 only polynomially many choices of the partition, the block counts
-$k_i$ and the ceilings of the deviations. Sum over all such lists
-with the sum of ceilings at most $\epsilon M+L$. Each word occurs
-at least once. For each list the restrictions factor over blocks
-and \cref{lem_rate_blocks} gives
-$\sum_i E_i=O(\epsilon m+L\log_2(m+1))$. Temporarily fix the words
-in the last two blocks. At the end we sum their weights, of total
-at most one. Each remaining coefficient has order
-$2^{N-s_i}\ge\max(2^{d_i},3^{k_i})$ since
+$k_i$ and the ceilings of the deviations. Summing over the lists
+whose ceilings total at most $\epsilon M+L$ counts each word at
+least once. For each list the restrictions factor over blocks, and
+\cref{lem_rate_blocks} gives
+\[
+ \sum_i E_i=O(\epsilon m+L\log_2(m+1)).
+\]
+Temporarily fix the words in the last two blocks. At the end we sum
+over these choices with total weight at most one. Each remaining
+coefficient has order $2^{N-s_i}\ge\max(2^{d_i},3^{k_i})$ because
 \[
  N-s_i\ge d_i+2\lfloor M/L\rfloor\ge\theta d_i
 \]
 for large $m$, where $d_i$ is the block length and $\theta=\log_2 3$.
 
-Put the remaining blocks with odd indices into group one and those
-with even indices into group two. Number from one, put $k_0=0$
-and take
+Number the blocks from one. Among the remaining blocks, assign those
+with odd indices to group one and those with even indices to group
+two. Set $k_0=0$ and define
 \[
  h_i=\min\bigl(d_i,\theta(k_{i-1}+k_i)\bigr).
 \]
@@ -848,46 +891,48 @@ with just $k_1$ at $i=1$. The same widths work on every sublist.
 
 \emph{Changing the bias.}
 Write $p_b(d,k)=b^k(1-b)^{d-k}$ for the weight of one word.
-If $\theta k_i>d_i$ use the ternary law with reference bias
-$b_i=\lambda$. Otherwise use the binary law and choose
-$b_i\in\{\alpha,3/8\}$ maximizing $p_{b_i}(d_i,k_i)$. Thus
-$\Omega_i=\max(2^{d_i},3^{k_i})$, giving the support required in
-\cref{lem_rate_replace} with the $E_i$ above. Use
-\cref{lem_rate_block_laws} for the domination modulo $\Omega_i$,
-and denote the corresponding replacement exponent by $\alpha_i$.
+If $\theta k_i>d_i$, use the ternary law with reference bias
+$b_i=\lambda$. Otherwise use the binary law with the choice of
+$b_i\in\{\alpha,1/3\}$ that maximizes $p_{b_i}(d_i,k_i)$. In both
+cases $\Omega_i=\max(2^{d_i},3^{k_i})$, so the support condition in
+\cref{lem_rate_replace} holds with the $E_i$ above. By
+\cref{lem_rate_block_laws}, we have the required domination modulo
+$\Omega_i$. Denote the corresponding replacement exponent by $\alpha_i$.
 
-For each block the gain in log weight satisfies
+The gain in log weight satisfies
 \[
  A_i=\log_2\frac{p_{b_i}(d_i,k_i)}{p_\alpha(d_i,k_i)}
- \ge \max\{0,\,d_i\log_2(5/4)+k_i\log_2(3/5)\}.
+ \ge\max\{0,\,d_i\log_2(4/3)-k_i\}.
 \]
-In the ternary case $k_i/d_i>\lambda$, so increasing the bias to
-$\lambda$ can only increase the weight. In the binary case
-$A_i\ge0$ by choice. For $k_i\ge d_i/2$ the other lower bound is
-negative, since $(5/4)^2(3/5)=15/16$. Below that count the block
-is binary and $p_\alpha(d_i,k_i)\le 2^{-d_i}$. Now
-$2^{d_i}p_{3/8}(d_i,k_i)=(5/4)^{d_i}(3/5)^{k_i}$.
+Indeed, on a ternary block the frequency of ones exceeds $\lambda$,
+so increasing the bias to $\lambda$ increases the weight or leaves
+it unchanged. On a binary block $A_i\ge0$ by choice. For
+$k_i\ge d_i/2$ the second term in the maximum is negative, since
+$(4/3)^2<2$. Below that count the block is binary,
+$p_\alpha(d_i,k_i)\le 2^{-d_i}$ and
+\[
+ 2^{d_i}p_{1/3}(d_i,k_i)=(4/3)^{d_i}2^{-k_i}.
+\]
 
 \emph{The comparison on adjacent blocks.}
 For $i\ge2$ we claim
 \begin{equation}\label{stopping_times_rates_budget}
  A_{i-1}+A_i+\alpha_i h_i\ge d_*(d_{i-1}+d_i)-1 .
 \end{equation}
-If $h_i=d_i$, we have $\alpha_i\ge 2d_*$ and
-$|d_i-d_{i-1}|\le1$. This is the step that sets the range.
-In the ternary case at bias $\alpha=\lambda$ the gain $A_i$
-vanishes and $\alpha_i=56/87$ exactly. Two adjacent ternary blocks
-of equal lengths then give $d_*=28/87$ per letter in this comparison.
+If $h_i=d_i$, the inequality follows from $\alpha_i\ge 2d_*$ and
+$|d_i-d_{i-1}|\le1$, since both gains are nonnegative. This case
+determines the range. For a ternary block at bias $\alpha=\lambda$,
+the gain $A_i$ vanishes and $\alpha_i=47/71$. Two adjacent ternary
+blocks of equal length then give exactly $d_*=47/142$ per letter.
 
-If $h_i<d_i$, block $i$ is binary and $\alpha_i>6/7$. The left
-side of \eqref{stopping_times_rates_budget} is at least
+If $h_i<d_i$, block $i$ is binary and $\alpha_i\ge4/5$. The
+left side of \eqref{stopping_times_rates_budget} is at least
 \[
- (d_{i-1}+d_i)\log_2(5/4)
-  +(k_{i-1}+k_i)\bigl((6/7)\theta+\log_2(3/5)\bigr).
+ (d_{i-1}+d_i)\log_2(4/3)
+  +(k_{i-1}+k_i)\bigl(4\theta/5-1\bigr).
 \]
-Here $\log_2(5/4)>d_*$ is equivalent to $5^{87}>2^{202}$.
-The count coefficient is positive since $3^{13}>5^7$.
-Thus the comparison holds even when both counts vanish.
+Here $\log_2(4/3)>d_*$ since $2^{237}>3^{142}$, and
+$4\theta/5>1$ since $3^4>2^5$.
 
 \emph{Combining the groups.}
 Let $A=\sum_i A_i$ over the retained blocks and use the weights
@@ -899,20 +944,23 @@ and using nonnegativity gives
 \[
  A+W_j\ge d_*M-O(M/L+L).
 \]
-At $Q=2^N$, $q=2^m$ the number of cells is $2^\ell$. The counts
-fix the coefficients and the prescribed suffix contribution. Include
-all constants in group one. Let $\mu_j$ be the measure on cell
-indices in group $j$ under the reference weights. To reach cell $z$,
-the two indices must sum to $z$ or $z-1$ modulo $2^\ell$, since
-there is at most one carry. For either sum $z'$,
+With $Q=2^N$ and $q=2^m$ there are $2^\ell$ cells. The counts
+determine the coefficients and the contribution of the prescribed
+suffix. Include all constants in group one. Let $\mu_j$ be the
+measure on cell indices induced by group $j$ under the reference
+weights. To reach cell $z$, the two indices must sum to $z$ or $z-1$
+modulo $2^\ell$, since the lower bits produce at most one carry.
+For either sum $z'$, Cauchy--Schwarz gives
 \[
  \sum_y\mu_1(y)\mu_2(z'-y)\le\|\mu_1\|_2\|\mu_2\|_2 .
 \]
 
-Restore the original weights by multiplying by $2^{-A}$. Apply
-\cref{prop_rate_group} with $\epsilon'=\epsilon$, using
-$\sum_i d_i^2=O(m^2/L)$, and sum over the lists. At a maximizing
-list the resulting log probability bound is
+Multiplication by $2^{-A}$ restores the original weights. Apply
+\cref{prop_rate_group} with $\epsilon'=\epsilon$ and use
+$\sum_i d_i^2=O(m^2/L)$. Bounding the sum over the polynomially
+many lists by their number times the largest summand gives the
+following upper bound on the log probability, evaluated at a
+maximizing list.
 \[
  \begin{aligned}
  &-A-\tfrac12\sum_{j=1}^2\min(\ell,W_j)\\
@@ -931,10 +979,13 @@ then let $\epsilon$ decrease to zero and $L_0$ tend to infinity.
 
 \begin{remark}[A restriction from the full gap law]
 \label{rem_rate_unrestricted_law}
-The range above comes from a particular convolution estimate.
-One can bound the possible improvement from changing its exponent
-alone. Suppose $\|f*\mathcal Y_a\|_2\ll\|f\|_r$ holds uniformly in
-$a$ for all nonnegative $f$, in probability norms. Test on
+The full gap law limits the improvement in the range obtainable by
+changing the convolution exponent alone. Suppose the probability
+norms satisfy
+\[
+ \|f*\mathcal Y_a\|_2\ll\|f\|_r
+\]
+uniformly in $a$ for all nonnegative $f$. Test this inequality on
 $f=\ind_{\{0\}}$. Two independent lists of $a$ gaps give the same
 residue whenever they agree term by term, so
 \[
@@ -943,8 +994,11 @@ residue whenever they agree term by term, so
 \]
 The geometric sum is $\lambda/(2-\lambda)$. Taking $a$th roots
 and letting $a$ tend to infinity gives
-$2/r-1\le\log_3((2-\lambda)/\lambda)$. Setting $d=(2/r-1)/2$ in
-the adjacent block comparison would therefore give
+\[
+ 2/r-1\le\log_3((2-\lambda)/\lambda).
+\]
+Setting $d=(2/r-1)/2$ in the comparison of adjacent blocks would
+therefore give
 \[
  \frac1{1-d}\le
  \left(1-\tfrac12\log_3\frac{2-\lambda}{\lambda}\right)^{-1}.
@@ -952,18 +1006,19 @@ the adjacent block comparison would therefore give
 This restriction applies to the full law in
 \cref{lem_rate_block_laws}. Passing to that law discards the
 deviation constraint. For example, $k$ gaps all equal to one in
-a block of length $d_i$ give $0^{d_i-k}1^k$, of deviation
-$k(1-k/d_i)$ at the end of the initial zeros. The argument gives
-no optimality assertion for the restricted blocks.
+a block of length $d_i$ give the word $0^{d_i-k}1^k$. Its deviation
+at the end of the initial zeros is $k(1-k/d_i)$. This argument
+does not establish optimality for the restricted blocks.
 
-The binary reference bias $3/8$ gives a separate restriction on
-\eqref{stopping_times_rates_budget}. At $\alpha=1/2$ take two
-adjacent all-zero blocks. Then $h_i=0$ and
-$A_{i-1}+A_i=(d_{i-1}+d_i)\log_2(5/4)$. Letting the lengths grow
-shows that any replacement for $d_*$ in this comparison must be
-at most $\log_2(5/4)$, regardless of the ternary exponent. By
-\eqref{stopping_times_rates_log} this is less than $0.00009$ above
-$28/87$.
+One can see why the binary reference bias matters by taking
+$\alpha=1/2$ and two adjacent blocks of zeros. Then $h_i=0$.
+For a reference bias $b<1/2$ the gain per letter is
+\[
+ \frac{A_{i-1}+A_i}{d_{i-1}+d_i}=\log_2(2(1-b)).
+\]
+Thus \eqref{stopping_times_rates_budget} requires
+$b\le 1-2^{d_*-1}$ as the lengths tend to infinity. The choice
+$b=1/3$ satisfies this restriction and gives $a_2(b)=4/5$.
 \end{remark}
 
 \begin{proposition}[Largest atom of the continuation law]
@@ -978,20 +1033,21 @@ $1/2\le\alpha\le\lambda$ and $0\le\ell\le d_*m$,
 
 \begin{proof}
 For $\ell>0$ take $M=m$ in \cref{prop_rate_upper} and prescribe $w$.
-For each free word, \cref{lem_cont_index} identifies the event that
-$w$ is its actual continuation with the event that the index of
-the concatenation lies in cell zero. This gives the upper bound.
+By \cref{lem_cont_index}, a free word has continuation $w$ exactly
+when the index of the concatenation lies in cell zero. This gives
+the upper bound.
 The largest probability is at least the average $2^{-\ell}$.
 For $\ell=0$ there is just the empty word.
 \end{proof}
 
 \subsection{Matching a prescribed cell}
 
-An upper bound for the largest atom can allow empty cells. For
-example, the uniform law on half the cells has maximum mass
-$2^{-\ell+1}$ when $\ell\ge1$. To get a lower bound in every cell
-we add a third term to two independent sums. Its digits need only
-have conditional probabilities bounded away from zero.
+The largest atom can satisfy the upper bound even when some cells
+are empty. For example, the uniform law on half the cells has maximum
+mass $2^{-\ell+1}$ when $\ell\ge1$. To obtain a lower bound in every
+cell we add a third term to two independent sums. For each digit of
+this term, the probability of each value given the lower digits need
+only be bounded away from zero.
 
 \begin{lemma}[A lower bound for sums with digit noise]
 \label{lem_rate_reverse}
@@ -1006,8 +1062,8 @@ $B_i$, there is $c'=c'(\varsigma)>0$ such that for every $y$,
 \end{lemma}
 
 \begin{proof}
-Take $X$ uniform independent of $U$ and put $Y=y-X-U$. If $f,g$
-are the densities of $H_1,H_2$ with respect to the uniform law,
+Let $X$ be uniform and independent of $U$, and put $Y=y-X-U$.
+If $f,g$ are the densities of $H_1,H_2$ with respect to the uniform law,
 \[
  \E f(X)g(Y)
    =\frac1\Omega\sum_{x,u}f(x)g(y-x-u)\Pr(U=u)
@@ -1019,28 +1075,37 @@ nonnegative $f,g$, with $0<\nu<1$ depending only on $\varsigma$.
  \E f(X)g(Y)\ge(\E f(X)^\nu)^{1/\nu}(\E g(Y)^\nu)^{1/\nu}.
 \end{equation}
 The lower digits of $X,Y$ determine those of $X,U$ and conversely.
-Given them, the next digit pair of $X,Y$ has uniform marginals and
-every entry has probability at least $\varsigma/\beta$, since the
-borrow is fixed.
+Conditional on these lower digits, the next digits of $X,Y$ have
+uniform marginals. Since the borrow is fixed, every pair of values
+has probability at least $\varsigma/\beta$.
 
-For a single such pair normalize both functions to have mean one,
-with zero means trivial. As $\nu\downarrow0$ the right side tends to
-the product of the two geometric means. Jensen's inequality gives
-strict inequality in this limit unless both functions are constant,
-since the pair has full support. If an entry vanishes the product of
-geometric means is zero and the left side is positive. Near the
-constants write $f=1+u$, $g=1+v$ and $S=\E u^2+\E v^2$.
+First consider one such pair. If either function has mean zero,
+both sides vanish. Otherwise normalize both functions to have mean
+one. As $\nu\downarrow0$, the right side tends to the product of
+the two geometric means. For positive entries, Jensen's inequality
+gives strict inequality in the limit unless both functions are
+constant, since the pair has full support. If an entry vanishes,
+the product of the geometric means is zero and the left side is
+positive.
+
+Near the constants write $f=1+u$, $g=1+v$ and $S=\E u^2+\E v^2$.
 Subtract $\beta\varsigma$ times the uniform product law from the joint
-law. Cauchy--Schwarz on the remainder bounds the left side below by
-$1-(1-\beta\varsigma)S/2$. For fixed $0<\nu<\beta\varsigma$ the right
-side is $1-(1-\nu)S/2+O(S^{3/2})$ by Taylor expansion. Thus the
-inequality holds in a neighborhood of the constants. On the remaining
-compact set of normalized functions and pair laws, each point admits
-a positive exponent giving strict inequality in a neighborhood.
-Take a finite subcover and decrease to the smallest exponent, using
-monotonicity of the power means. One exponent works for both bases
-whenever allowed. This compactness argument gives no explicit
-value of $\nu$ in terms of $\varsigma$.
+law. Cauchy--Schwarz on the remainder gives the lower bound
+$1-(1-\beta\varsigma)S/2$ for the left side. For fixed
+$0<\nu<\beta\varsigma$, Taylor expansion gives
+\[
+ 1-(1-\nu)S/2+O(S^{3/2})
+\]
+for the right side. Comparing the coefficients of the linear terms
+in the two bounds proves the inequality near the constants.
+
+The remaining set of normalized functions and pair laws is compact.
+Each point admits a positive exponent giving strict inequality in a
+neighborhood. Take a finite subcover and include the neighborhood
+of the constants. By monotonicity of the power means, the smallest
+of the corresponding exponents works everywhere. A common exponent
+works for both bases whenever both are allowed. This compactness
+argument gives no explicit value of $\nu$ in terms of $\varsigma$.
 
 Apply the single-pair bound first to the highest digits conditional
 on the lower digits, then repeat downwards. Each new function depends
@@ -1050,14 +1115,14 @@ densities above, $f^\nu\ge f B_1^{\nu-1}$ and
 $g^\nu\ge g B_2^{\nu-1}$ give the claim with $c'=1/\nu-1$.
 \end{proof}
 
-To match all the digits of a cell index at once we would need
-two groups with small norm at full precision, as well as an
-independent addition spanning all those digits. Instead we use
-the first addition to match the low digits. We then fix its block
-counts and distribute its blocks between the two groups. Both
-groups now have more free letters for the norm estimates at full
-precision. We keep every sufficiently large pair of compatible
-fibers and match the remaining digits within each pair.
+Matching all digits of a cell index at once would require two groups
+with small norm at full precision and an independent addition spanning
+all those digits. We first match the low digits with one addition.
+We then fix its block counts and distribute its blocks between the
+two groups. This gives each group more free letters for the norm
+estimate at full precision. We retain every sufficiently large pair
+of fibers with compatible low digits and match the remaining digits
+within each pair.
 
 \begin{lemma}[Two successive matches]\label{lem_rate_match}
 Let $D,D'$ be powers of the same $\beta\in\{2,3\}$ and let $Q=qDD'$.
@@ -1079,14 +1144,14 @@ each value with probability at least $\varsigma$. Outside a set
 of probability at most $2^{-\varepsilon_1 m}$, the samples give
 words with contribution $qU$. On these words the original measure
 dominates $2^{-\xi m}$ times the sampling measure.
-\item \emph{Enlargement at fixed counts.} The good first words
-have only polynomially many possible lists of block counts.
-For each such list enlarge their set at the same counts to a
-product with original weights, independent of the base sums.
-Its factors have mass at most one and give the contributions
-$qU_1,qU_2$ with $U=U_1+U_2\bmod DD'$. The resulting measure
-of each $y_i+U_i\bmod DD'$ has squared counting two-norm at most
-$(DD')^{-1}2^{\xi m}$.
+\item \emph{Enlargement at fixed counts.} The words from
+nonexceptional first samples have only polynomially many possible
+lists of block counts. For each list, enlarge the set of these words
+at the same counts to a product with the original weights, independent
+of the base sums. The two factors have mass at most one and give
+contributions $qU_1,qU_2$ with $U=U_1+U_2\bmod DD'$. The resulting
+measure of each $y_i+U_i\bmod DD'$ has squared counting two-norm
+at most $(DD')^{-1}2^{\xi m}$.
 \item \emph{Final sampling law.} For each list in \textup{(3)}
 sample $U'$ independently of all preceding terms. Each digit of
 $U'\bmod D'$ given its lower digits takes each value with probability
@@ -1111,16 +1176,16 @@ condition on compatible low residues and verify the density
 hypotheses of \cref{lem_rate_reverse} again, now modulo $D'$.
 
 \emph{1. Controlling large atoms and fixing the carry.}
-Discard the atoms of each $y_i\bmod D$ of mass above
+For each $y_i\bmod D$, discard the atoms of mass greater than
 $D^{-1}2^{2\zeta m}$. Dividing the squared norm bound by this
-threshold bounds their total mass by $2^{-\zeta m}$. Take medians
-of $F_1,F_2$ under the remaining laws. If their sum is less than
-$q$, keep the values at or below each median. Otherwise keep those
-at or above each median. These separate restrictions retain at
-least half the remaining mass in each group and fix
-$b=\lfloor(F_1+F_2)/q\rfloor$. Neither addition can change $b$.
-After normalization each density modulo $D$ is at most
-$2^{2\zeta m+o(m)}\le2^{3\zeta m}$.
+threshold gives a total discarded mass of at most $2^{-\zeta m}$.
+Take medians of $F_1,F_2$ under the remaining laws. If the medians
+sum to less than $q$, keep the values at or below each median.
+Otherwise keep those at or above each median. These separate
+restrictions retain at least half the remaining mass in each group
+and fix the carry $b=\lfloor(F_1+F_2)/q\rfloor$. Neither addition
+can change $b$. After normalization each density modulo $D$ is at
+most $2^{2\zeta m+o(m)}\le2^{3\zeta m}$.
 
 \emph{2. Matching modulo $D$.}
 For the desired cell index $z$ use \cref{lem_rate_reverse} with
@@ -1128,20 +1193,24 @@ the first sampling law, before fixing its counts. This gives
 \[
  \Pr(y_1+y_2+U\equiv z-b\pmod D)\ge D^{-1}2^{-6c'\zeta m}.
 \]
-At fixed $U$ and $y_2$, only one residue of $y_1\bmod D$ can
-work. Thus exceptional samples contribute at most
-$D^{-1}2^{(3\zeta-\varepsilon_1)m}$, negligible by
-\eqref{stopping_times_rates_losses}. Restoring the base masses
-and original word weights leaves mass at least
-$D^{-1}2^{-(6c'\zeta+\xi)m-o(m)}$. Since $6c'\zeta<\xi$, one
-list of counts retains mass at least $D^{-1}2^{-2\xi m}$ for
-large $m$, even after the polynomial cost of selecting it.
+For fixed $U$ and $y_2$, the congruence determines $y_1\bmod D$.
+By the density bound, exceptional samples therefore contribute at
+most $D^{-1}2^{(3\zeta-\varepsilon_1)m}$, which is negligible by
+\eqref{stopping_times_rates_losses}. Restoring the base masses and
+original word weights leaves mass at least
+\[
+ D^{-1}2^{-(6c'\zeta+\xi)m-o(m)}.
+\]
+Since $6c'\zeta<\xi$ and there are only polynomially many lists of
+counts, some list retains mass at least $D^{-1}2^{-2\xi m}$ for
+large $m$.
 
 \emph{3. Enlarging at these counts.}
-Keep the base restrictions and enlarge the first words as in
-\textup{(3)}. All matches just found remain available. The squared
-norm bounds for the enlarged sums still hold since restricting
-the base can only decrease masses. Write
+Keep the base restrictions and enlarge the set of words for the
+first addition as in \textup{(3)}. This preserves every match from
+the preceding step. The squared norm bounds for the enlarged sums
+still hold because restricting the base can only decrease masses.
+Write
 \[
  y_i+U_i=L_i+DH_i\pmod{DD'},\qquad 0\le L_i<D .
 \]
@@ -1150,14 +1219,16 @@ since convolution with the measure of $U_i$ averages translates with
 total weight at most one. Each $L_1$ has a unique compatible $L_2$
 given by $L_1+L_2\equiv z-b\pmod D$.
 
-Discard atoms of $y_i+U_i\bmod DD'$ above $(DD')^{-1}2^{5\xi m}$.
-Their total mass per group is at most $2^{-4\xi m}$ by the squared
-norm bound. Multiplying by the maximum possible partner mass gives
-a loss at most $2D^{-1}2^{(2\zeta-4\xi)m}$ on matches. Next discard
-fibers over low residues of mass below $D^{-1}2^{-3\xi m}$. This
-costs at most $2D^{-1}2^{-3\xi m}$ since the partner masses sum to
-at most one in either group. By \eqref{stopping_times_rates_losses}
-both losses are negligible compared to $D^{-1}2^{-2\xi m}$.
+Discard atoms of $y_i+U_i\bmod DD'$ with mass above
+$(DD')^{-1}2^{5\xi m}$. By the squared norm bound their total mass
+in each group is at most $2^{-4\xi m}$. Multiplying by the maximum
+mass of a compatible low residue and summing over the two groups
+bounds the loss of matching mass by $2D^{-1}2^{(2\zeta-4\xi)m}$.
+Next discard fibers over low residues whose mass is below
+$D^{-1}2^{-3\xi m}$. This costs at most $2D^{-1}2^{-3\xi m}$,
+since the masses of the compatible fibers sum to at most one in
+either group. By \eqref{stopping_times_rates_losses}, both losses
+are negligible compared with $D^{-1}2^{-2\xi m}$.
 
 \emph{4. Matching on each remaining pair of fibers.}
 Normalize separately within each compatible pair. The two factors
@@ -1166,14 +1237,14 @@ on each. The normalized density of each $H_i\bmod D'$ is at most
 \[
  D'\frac{(DD')^{-1}2^{5\xi m}}{D^{-1}2^{-3\xi m}}=2^{8\xi m}.
 \]
-The desired sum $H_1+H_2+U'$ is now fixed modulo $D'$ by the
-integer $(z-b-L_1-L_2)/D$. By \cref{lem_rate_reverse} this match
-has probability at least $(D')^{-1}2^{-16c'\xi m}$. As in step~2,
+The sum $H_1+H_2+U'$ must be congruent modulo $D'$ to the integer
+$(z-b-L_1-L_2)/D$. By \cref{lem_rate_reverse}, the probability of
+this match is at least $(D')^{-1}2^{-16c'\xi m}$. As in step~2,
 exceptional samples contribute at most
-$(D')^{-1}2^{(8\xi-\varepsilon_2)m}$, negligible by
-\eqref{stopping_times_rates_losses}. Restore the final weights
-and sum over the disjoint compatible pairs. For large $m$ the
-resulting mass is at least
+$(D')^{-1}2^{(8\xi-\varepsilon_2)m}$, which is negligible by
+\eqref{stopping_times_rates_losses}. Restoring the final weights
+and summing over the disjoint compatible pairs gives, for large $m$,
+a mass of at least
 \[
  \tfrac14 D^{-1}2^{-2\xi m}(D')^{-1}2^{-16c'\xi m}2^{-\psi m},
 \]
@@ -1184,32 +1255,34 @@ as required.
 
 Both applications of \cref{lem_rate_match} use a base of length
 $t$ and a first addition of length $s$, with $t,s$ comparable to
-$m$ and $t+s\le3m$. Read the letters forwards for survival and
-backwards for a prescribed continuation. In either order split
-the two sections into $L_0,L_1$ blocks respectively, with lengths
-within each section differing by at most one. The original word
-weights have bias $\alpha\in[1/2,\lambda]$ throughout.
+$m$ and $t+s\le3m$. We read the letters forward for survival and
+backward for a prescribed continuation. In either order we divide
+the base and the first addition into $L_0,L_1$ blocks, respectively.
+Within each section the block lengths differ by at most one. The
+original word weights have bias $\alpha\in[1/2,\lambda]$ throughout.
 
 \emph{Counts and products.}
 In each base block require every prefix count to differ from its
-expectation by at most $m^{2/3}$. Choose one list of block counts
-retaining mass $2^{-o(m)}$. This works even with a prescribed total
-base count $\alpha t+O(1)$. Its probability is $\gg m^{-1/2}$ by
-\cref{lem_binomial_estimates}\textup{(ii)}, whereas by part
-\textup{(iii)} and a union bound the prefix tests exclude mass
-$O(m\exp(-c_0m^{1/3}))$ for some $c_0>0$. There are at most
-$(m+1)^{O(L_0)}$ lists. At the chosen list the measure with
-original weights factors over the blocks. Each factor has mass
-at most one, so each group retains mass $2^{-o(m)}$.
+expectation by at most $m^{2/3}$. We can choose a list of block
+counts retaining mass $2^{-o(m)}$ even if we prescribe a total base
+count of $\alpha t+O(1)$. The prescribed count has probability
+$\gg m^{-1/2}$ by \cref{lem_binomial_estimates}\textup{(ii)}.
+By part \textup{(iii)} and a union bound, the prefix tests exclude
+mass $O(m\exp(-c_0m^{1/3}))$ for some $c_0>0$. The remaining mass
+is spread over at most $(m+1)^{O(L_0)}$ lists. For a fixed list the
+measure with the original weights factors over the blocks. Each
+factor has mass at most one, so each group retains mass $2^{-o(m)}$
+for the chosen list.
 
 In the first addition require every prefix count to be within
-$\varepsilon m$ of its expectation. Use the block counts as the list
-in \cref{lem_rate_match}. Every such word has within-block prefix
-errors at most $2\varepsilon m$, by subtraction at the left endpoint.
-Enlarge to all words at the same block counts with these within-block
-errors, retaining any specified restriction local to one block.
-The enlarged set is a product. Its words have prefix errors at most
-$2L_1\varepsilon m$ over the whole first addition.
+$\varepsilon m$ of its expectation. The block counts form the list
+in \cref{lem_rate_match}. Subtracting the prefix error at the start
+of a block from the error at any point in the block gives an error
+of at most $2\varepsilon m$ in absolute value. Enlarge the set to
+all words with the same block counts and this bound on prefix errors
+within each block, retaining any specified restriction local to one
+block. The enlarged set is a product. Its words have prefix errors
+of at most $2L_1\varepsilon m$ over the whole first addition.
 
 \emph{Widths and weights.}
 In each section put the first and last blocks in group one, assigning
@@ -1231,24 +1304,26 @@ support bound with $\Omega_i=2^{d_i}$ and
  O(\varepsilon m+\log_2 m)&\text{in the first addition}.
  \end{cases}
 \]
-Use \cref{lem_rate_block_laws} for domination modulo $2^{d_i}$.
+By \cref{lem_rate_block_laws}, we have the required domination
+modulo $2^{d_i}$.
 
-We will check order and separation with $h_i=d_i$ modulo $qD$ for
-the base and modulo $Q=qDD'$ for the two sections together. Provided
-each group's first addition is a multiple of $q$, projection to cells
-of width $q$ then gives $y_i\bmod D$ and $y_i+U_i\bmod DD'$
-respectively. Alternation leaves each group within a bounded number
-of blocks of half the length of each section. Its two weights in
+We check order and separation with $h_i=d_i$ modulo $qD$ for the
+base and modulo $Q=qDD'$ for both sections together. If each group's
+contribution from the first addition is a multiple of $q$, projection
+to cells of width $q$ gives $y_i\bmod D$ and $y_i+U_i\bmod DD'$,
+respectively. By alternation, each group receives half of each
+section up to a bounded number of blocks. Its two weights in
 \cref{prop_rate_group} are therefore
 \begin{equation}\label{stopping_times_rates_weights}
  \tfrac12 a_2(\alpha)t+O(m/L_0),\qquad
  \tfrac12 a_2(\alpha)(t+s)+O(m/L_0+m/L_1).
 \end{equation}
-If the main terms exceed $\log_2D,\log_2(DD')$ respectively by fixed
-positive multiples of $m$, then for large $L_0,L_1$ the minimum in
-\cref{prop_rate_group} is the full log number of cells each time.
-The respective log errors for the squared norms, apart from
-arbitrarily small separation losses and $o(m)$, are
+Suppose the main terms exceed $\log_2D,\log_2(DD')$, respectively,
+by fixed positive multiples of $m$. For large $L_0,L_1$, the
+minimum in \cref{prop_rate_group} then equals the logarithm of the
+number of cells in each case. Apart from arbitrarily small separation
+losses and $o(m)$, the errors in the logarithms of the squared norms
+are respectively
 \[
  O(m/\sqrt{L_0}),\qquad
  O\bigl((L_0^{-1/2}+L_1^{-1/2}+L_1\varepsilon)m\bigr).
@@ -1257,19 +1332,21 @@ Here $L_j^{-1/2}$ comes from the square root of the sum of squared
 lengths, and $L_1\varepsilon$ from the support bounds.
 
 \emph{Order of choices.}
-In each application the digit lower bound $\varsigma$ is fixed
-independently of the small parameters, so $c'$ is fixed first.
-Choose the final sampling law with its cost $\psi$ and exception
-exponent $\varepsilon_2$. Choose $\xi$ small enough for the first
-inequality of \eqref{stopping_times_rates_losses}, then $L_1$
-large and $\varepsilon$ small to keep the last two error terms
-above within $\xi m/2$. Choose the first sampling law to meet
-the weight and prefix bounds $\xi m,\varepsilon m$. This fixes
-$\varepsilon_1$. Take $\zeta$ small enough for the second inequality
-of \eqref{stopping_times_rates_losses} and $L_0$ large enough for
-both norm estimates. Choose the losses in \cref{lem_rate_separation}
-last. Each block length is now bounded below by a fixed positive
-multiple of $m$ as $m$ tends to infinity.
+In each application the digit lower bound $\varsigma$ is independent
+of the small parameters, so we can fix $c'$ first. The final sampling
+law determines the cost $\psi$ and the exponent $\varepsilon_2$ for
+the exceptional probability. Choose $\xi$ small enough for the first
+inequality in \eqref{stopping_times_rates_losses}. Then take $L_1$
+large and $\varepsilon$ small enough to keep the last two terms in
+the second error bound within $\xi m/2$.
+
+The first sampling law must meet the weight and prefix bounds
+$\xi m,\varepsilon m$. This choice fixes $\varepsilon_1$. Take
+$\zeta$ small enough for the second inequality in
+\eqref{stopping_times_rates_losses} and $L_0$ large enough for
+both norm estimates. We choose the losses in \cref{lem_rate_separation}
+last. With these choices, every block length is at least a fixed
+positive multiple of $m$ as $m$ tends to infinity.
 
 \subsection{Barrier counts and the stopping-time rate}
 
@@ -1277,15 +1354,15 @@ multiple of $m$ as $m$ tends to infinity.
 Fix $c,C\ge0$. Take $x=x_0+3^Ku$ with $x_0\ge1$, $0\le K\le cm$
 and $0\le u<2^m$ as in \cref{def_cont_progressions}. Let
 $1/2\le\alpha\le\lambda$ and let $0\le N\le a_*m+C$ be an integer.
-Let $A$ count the indices $u$ satisfying one of the following
-conditions for all $1\le j\le N$, with the three conditions counted
-separately.
+For each of the following three conditions separately, let $A$
+count the indices $u$ for which that condition holds at every
+time $1\le j\le N$.
 \[
  J_j(x)\ge\alpha j,\qquad
  T^jx\ge 2^{-(1-\theta\alpha)j}x,\qquad
  T^jx>2^{-(1-\theta\alpha)j}x .
 \]
-For the two size conditions assume $x_0\ge2^m$. In all three cases
+In all three cases
 \[
  \log_2 A=m-(1-H_2(\alpha))N+o(m)
 \]
@@ -1299,23 +1376,29 @@ Each word of length $N$ with $j$ ones has weight
   =2^{-NH_2(\alpha)}
      \left(\frac{\alpha}{1-\alpha}\right)^{j-\alpha N}
 \]
-under independent letters of bias $\alpha$. For the upper bound
-only the final count will enter this weight. To get a lower bound
-we will impose the whole count barrier while keeping
-$j$ close to $\alpha N$.
+under independent letters of bias $\alpha$. For the upper bound on
+the count we estimate the word weight from below using only the
+final number of ones. For the lower bound we impose the count barrier
+at every step while keeping $j$ close to $\alpha N$.
 
 \emph{Upper bound.}
-Shorten a deadline exceeding $a_*m$ to $\lfloor a_*m\rfloor$,
-at a cost of $O_C(1)$ in the desired exponent. For either size
-test every site up to time $N$ is at least
-$2^{m-(1-\theta\alpha)N}$. Thus \cref{def_state_offset_correction}
-gives
+For the upper bound we may assume $N\le a_*m$. Replacing a larger
+deadline by $\lfloor a_*m\rfloor$ can only increase the count and
+changes the exponent by $O_C(1)$.
+For either size condition, first set aside the at most $2^{m/2}$
+starts below $2^{m/2}$. They contribute negligibly, since
+$H_2(\alpha)\ge H_2(2/3)=\theta-2/3>5/6$ and $a_*<3/2$.
+For each remaining start satisfying the condition, all iterates
+through time $N$ are at least $2^{m/2-(1-\theta\alpha)N}$.
+Thus \cref{def_state_offset_correction} gives
 \[
  \log_2(T^Nx/x)=\theta J_N(x)-N+\mathcal E_N(x),\qquad
- \mathcal E_N(x)\ll N2^{(1-\theta\alpha)N-m}=o(1),
+ \mathcal E_N(x)\ll N2^{(1-\theta\alpha)N-m/2}=o(1),
 \]
-since $a_*(1-\theta/2)<1$. Hence $J_N\ge\alpha N-o(1)$ in all
-three cases. The weight of each such word is at least
+since $a_*(1-\theta/2)<1/2$. Hence $J_N\ge\alpha N-o(1)$ for
+the retained starts in either size test. The count condition gives
+$J_N\ge\alpha N$ directly.
+The weight of each such word is at least
 $2^{-NH_2(\alpha)-o(1)}$ since $\alpha\ge1/2$.
 
 For $N>m$ put $\ell=N-m\le d_*N$. Use \cref{prop_rate_upper}
@@ -1330,43 +1413,44 @@ For $N\le m$ each word occurs $2^{m-N}$ times and the same bound
 follows from total probability one.
 
 \emph{Lower bound for short extensions.}
-The count condition implies the strict size condition even for
-$x_0\ge1$. For $N\ge1$ it forces an initial one, so the affine
+The count condition implies the strict size condition.
+For $N\ge1$ it forces an initial one, so the affine
 offset is positive at every time $1\le j\le N$. The slope
-$3^{J_j(x)}2^{-j}$ is at least $2^{-(1-\theta\alpha)j}$. Thus
-it suffices to count paths satisfying the count condition. For
-$1\le N\le m$ rotate words with $\lceil\alpha N\rceil$ ones at a
-minimum of their partial sums centered at their own mean. By
-\cref{lem_ballot_words}\textup{(1)} and
-\cref{lem_binomial_estimates}\textup{(i)} this gives
+$3^{J_j(x)}2^{-j}$ is at least $2^{-(1-\theta\alpha)j}$. Thus it
+suffices to count paths satisfying the count condition. For
+$1\le N\le m$, consider words with $\lceil\alpha N\rceil$ ones.
+Rotate each word at a minimum of the partial sums of its letters
+centered at the word's mean. By \cref{lem_ballot_words}\textup{(1)}
+and \cref{lem_binomial_estimates}\textup{(i)}, this gives
 \[
  A\ge\frac{2^{m-N}}{N}\binom N{\lceil\alpha N\rceil}
      =2^{m-N+NH_2(\alpha)+O(\log_2(N+1))}.
 \]
 For $N=0$ all indices qualify. If $N=m+\ell$ with $0<\ell=o(m)$,
-rotate instead words of length $m$ with $\lceil\alpha N\rceil$
-ones, a feasible count for large $m$. Their mean is at least
-$\alpha$ and in any continuation $J_j\ge J_m\ge\alpha N$ for
-$m\le j\le N$. Since $\lceil\alpha N\rceil/m=\alpha+o(1)$, this
-gives at least $2^{mH_2(\alpha)-o(m)}$ starts, as required.
+apply the same rotation to words of length $m$ with
+$\lceil\alpha N\rceil$ ones, a feasible count for large $m$. The
+mean of each word is at least $\alpha$, and every continuation
+satisfies $J_j\ge J_m\ge\alpha N$ for $m\le j\le N$. Since
+$\lceil\alpha N\rceil/m=\alpha+o(1)$, we obtain at least
+$2^{mH_2(\alpha)-o(m)}$ starts.
 
 \emph{Binary matching.}
-It remains to work along sequences with $\ell/m$ bounded below by a
-positive constant and $\ell\le(28/59)m+C$. Give all $N$ letters
-independent bias $\alpha$ and require a run of
-$t_0=\lceil\delta m\rceil$ initial ones, with $0<\delta<1/50$ fixed.
-Conditional on this run, put
+Now consider sequences with $\ell/m$ bounded below by a positive
+constant and $\ell\le(47/95)m+C$. Sample all $N$ letters
+independently with bias $\alpha$ and require an initial run of
+$t_0=\lceil\delta m\rceil$ ones, with $0<\delta<1/50$ fixed.
+Conditional on this run, set
 \[
  q=2^m,\qquad \ell_1=\lfloor\ell/2\rfloor,\qquad
  D=2^{\ell_1},\qquad D'=2^{\ell-\ell_1}.
 \]
-Use \cref{stopping_times_rates_groups} with $t=m-t_0$ and $s=\ell_1$.
+In \cref{stopping_times_rates_groups} take $t=m-t_0$ and $s=\ell_1$.
 The final addition consists of the remaining $\ell-\ell_1$ letters.
-Use the full contributions of these additions to the index in
-\cref{lem_cont_index} for $qU,qDU'$. For an addition of length $d$
-starting at position $j$, write $w$ for its word and $a_w$ for the
-corresponding initial residue modulo $2^d$. By \cref{lem_rate_blocks}
-its contribution divided by $2^j$ is
+The full contributions of the two additions to the index in
+\cref{lem_cont_index} are $qU,qDU'$, respectively. For an
+addition of length $d$ starting at position $j$, write $w$ for its
+word and $a_w$ for the corresponding initial residue modulo $2^d$.
+By \cref{lem_rate_blocks}, its contribution divided by $2^j$ is
 \[
  -3^{-K-J_{j+d}}N(w)\equiv3^{-K-J_j}a_w\pmod{2^d}.
 \]
@@ -1380,50 +1464,55 @@ blocks contribute independently and each contribution is divisible
 by $q$.
 
 \emph{Checking the widths.}
-In forward order each coefficient has order at least $2^{d_i}$ at
-each modulus used for its block. In either group the count increment
-in \eqref{stopping_times_rates_forward} includes the current block
-and the preceding block of the same section, even at the start of the
-group, since the end blocks were omitted. In the base this gives at
-least $2\alpha d_i-O(m^{2/3}+1)$ ones and in the addition at least
-$2\alpha d_i-O(\varepsilon m+1)$. Both exceed $d_i/\theta$ for large
-$m$ with $\varepsilon$ small after $L_1$. Thus $h_i=d_i$ is valid.
+In forward order each coefficient has order at least $2^{d_i}$
+for every modulus used for its block. In either group the count
+increment in \eqref{stopping_times_rates_forward} includes both
+the current block and the preceding block of the same section. This
+holds even at the start of a group because we omitted the end blocks.
+The increment is therefore at least $2\alpha d_i-O(m^{2/3}+1)$ in
+the base and at least $2\alpha d_i-O(\varepsilon m+1)$ in the
+addition. Both bounds exceed $d_i/\theta$ for large $m$ when we
+choose $\varepsilon$ sufficiently small after fixing $L_1$. Thus
+we may take $h_i=d_i$.
 Put $u_*=\ell/m$. Since $a_2(\alpha)>6/7$, $t/m\ge49/50-O(1/m)$
-and $s/m=u_*/2+O(1/m)$, the main terms of
-\eqref{stopping_times_rates_weights} exceed $\ell_1,\ell$ by
-margins which, divided by $m$, are at least
+and $s/m=u_*/2+O(1/m)$, we can bound the margins by which the
+main terms of \eqref{stopping_times_rates_weights} exceed
+$\ell_1,\ell$, respectively. After division by $m$ these margins
+are at least
 \[
  \frac37\frac{49}{50}-\frac{u_*}2,\qquad
  \frac37\left(\frac{49}{50}+\frac{u_*}2\right)-u_*
 \]
 up to $O(1/m)$. Both expressions decrease with $u_*$. At
-$u_*=a_*-1=28/59$ they equal $539/2950$ and $139/2950$
+$u_*=a_*-1=47/95$ they equal $82/475$ and $104/3325$
 respectively. The possible further $C/m$ does not affect the
 strict inequalities for large $m$.
 
 \emph{Preserving the barrier.}
-In the last addition require every prefix count within
-$(1-\alpha)t_0/4$ of expectation. In the first use the tolerance
-$\varepsilon m$ of \cref{stopping_times_rates_groups}. Both exceptional
-probabilities are exponentially small by \cref{lem_binomial_estimates}
-and a union bound. Take $2L_1\varepsilon m<(1-\alpha)t_0/4$ uniformly
-in $\alpha$. Then the initial surplus $(1-\alpha)t_0$ covers all
-subsequent errors, including $L_0m^{2/3}$ in the base, even after
-enlargement.
+In the last addition require every prefix count to be within
+$(1-\alpha)t_0/4$ of its expectation. In the first addition use
+the tolerance $\varepsilon m$ of \cref{stopping_times_rates_groups}.
+By \cref{lem_binomial_estimates}\textup{(iii)} and a union bound, the probability
+of violating either tolerance is exponentially small. Require
+$2L_1\varepsilon m<(1-\alpha)t_0/4$ uniformly in $\alpha$. The
+initial surplus of $(1-\alpha)t_0$ ones then covers all subsequent
+errors, including $L_0m^{2/3}$ in the base, even after enlargement.
 
 Apply \cref{lem_rate_match} at cell zero and restore the initial
-run, whose probability is $\alpha^{t_0}\ge2^{-t_0}$. This gives
-mass at least $2^{-\ell-O(\xi m)-O(\delta m)}$. Every retained
-word has count $\alpha N+O(\delta m)+o(m)$, hence weight at most
-$2^{-NH_2(\alpha)+O(\delta m)+o(m)}$. Since the words in cell
-zero give distinct indices in the progression, division yields
+run, whose probability is $\alpha^{t_0}\ge2^{-t_0}$. This gives mass
+at least $2^{-\ell-O(\xi m)-O(\delta m)}$. Every retained word has
+count $\alpha N+O(\delta m)+o(m)$ and hence weight at most
+$2^{-NH_2(\alpha)+O(\delta m)+o(m)}$. The words in cell zero give
+distinct indices in the progression, so dividing the mass bound by
+the maximum word weight gives
 \[
  \log_2 A\ge NH_2(\alpha)-\ell-O(\xi m)-O(\delta m)-o(m).
 \]
-Use $N=m+\ell$ and let $\xi$ and then $\delta$ decrease to get the
-lower bound. Uniformity follows since any sequence in the range with
-$N>m$ has a subsequence on which $\ell/m$ tends to zero or stays
-bounded below by a positive constant.
+Substitute $N=m+\ell$ and let $\xi$ and then $\delta$ decrease to
+obtain the lower bound. Any sequence violating uniformity in the
+range $N>m$ would have a subsequence on which $\ell/m$ tends to
+zero or stays bounded below by a positive constant. The two cases
+just proved exclude both possibilities.
 \end{proof}
 
 \begin{proof}[Proof of \cref{theorem_e_long_parity_words}\textup{(2)}]
@@ -1431,48 +1520,53 @@ Take $\alpha=\lambda$ in \cref{prop_rate_barrier}. Then
 $\theta\alpha=1$ and $1-H_2(\alpha)=\eta$. The weak size condition
 is exactly $\tdown(x)>n$ at deadline $n$.
 
-Put $L=\lfloor\log_2 X\rfloor$ and fix $0<\epsilon<1-a_*\eta$.
-For $0\le n\le a_*\log_2X$ the octaves $[2^m,2^{m+1})$ with
-$0\le m\le\epsilon L$ contribute at most $2^{\epsilon L+1}$ starts
-in total, which is $o(X^{1-a_*\eta})$. For $\epsilon L<m\le L$
-use $x_0=2^m$, $K=0$ and the shortened deadline
-$\min(n,\lfloor a_*m\rfloor)$. Under either convention the count
-on each such octave is at most
+In fact the estimate holds throughout every interval $(z,z+X]$,
+uniformly in $z\ge0$. Put $m=\lfloor\log_2 X\rfloor$ and
+$x_0=\lfloor z\rfloor+1$. The integers in the interval form an
+initial segment of the progression starting at $x_0$ with $K=0$,
+of length between $2^m$ and $2^{m+1}$. For
+$0\le n\le a_*\log_2X$ we have $n\le a_*m+2$. Apply
+\cref{prop_rate_barrier} with $C=2$ to the first $2^m$ and the
+first $2^{m+1}$ terms. In both cases the binary logarithm of the
+count is
 \[
- 2^{m-\eta\min(n,a_*m)+o(L)}
+ m-\eta n+o(m)=\log_2X-\eta n+o(\log X).
 \]
-since rounding costs $O(1)$ and the $o(m)$ error is $o(L)$
-uniformly over these octaves. The main exponent
-increases with $m$ since $a_*\eta<1$. At $m=L$ the shortened deadline
-differs from $n$ by $O(1)$. Summing over $L+1$ octaves gives log
-count at most $\log_2X-\eta n+o(\log_2X)$. For the lower bound take
-the full octave $m=L-1$. Here $n\le a_*m+3$ since $2a_*<3$.
-The proposition with $C=3$ gives the required lower bound even for
-strict inequalities.
+These two counts bound the required count from below and above.
 
 Every start with infinite stopping time survives the finite deadline
-$n=\lfloor a_*\log_2 X\rfloor$ in the weak sense. Thus
+$n=\lfloor a_*\log_2 X\rfloor$ in the weak sense. Thus, uniformly in
+$z\ge0$,
 \[
- \#\{1\le x\le X:\ \tdown(x)=\infty\}\le X^{1-a_*\eta+o(1)}.
+ \#\{z<x\le z+X:\ \tdown(x)=\infty\}\le X^{1-a_*\eta+o(1)}.
 \]
-For the numerical exponent, $H_2$ decreases on $[1/2,1]$. At
-each endpoint $p$ of the interval
-$0.63092975357145<\lambda<0.63092975357146$, use
-\eqref{stopping_times_rates_log} at $1/p$, $1/(1-p)$ and $2$
+To bound the numerical exponent, we use the fact that $H_2$
+decreases on $[1/2,1]$. At each endpoint $p$ of the interval
+\[
+ 0.630929753571457<\lambda<0.630929753571458,
+\]
+apply \eqref{stopping_times_rates_log} at $1/p$, $1/(1-p)$ and $2$
 to bound
 \[
  H_2(p)=\frac{p\ln(1/p)+(1-p)\ln(1/(1-p))}{\ln2}.
 \]
-The rational comparisons of \texttt{check\_rates.py} give
-$0.926205607887<1-(87/59)\eta<0.926205607889$.
+The rational comparisons in \texttt{check\_rates.py} give
+\[
+ 0.925196682744<1-(142/95)\eta<0.925196682746.\qedhere
+\]
 \end{proof}
 
 \begin{remark}[Deadlines proportional to $\log_2 x$]
 \label{rem_rate_individual_deadline}
-For fixed $0\le a\le a_*$, the count with deadline
-$\lfloor a\log_2 x\rfloor$ is $X^{1-a\eta+o(1)}$ for either convention.
-Use $\lfloor am\rfloor$ on each octave for the upper bound and
-$\lfloor a\log_2X\rfloor$ on the full octave for the lower bound.
+For fixed $0\le a\le a_*$, the number of starts $x\le X$
+surviving through $\lfloor a\log_2 x\rfloor$ is $X^{1-a\eta+o(1)}$
+under either convention. On $[2^m,2^{m+1})$ use the earlier deadline
+$\lfloor am\rfloor$ for the upper bound. By \cref{prop_rate_barrier}
+this gives at most $2^{(1-a\eta)m+o(m)}$ starts per octave. Summing
+gives the upper bound since $1-a\eta>0$. For the lower bound impose
+the later deadline $\lfloor a\log_2 X\rfloor$ on every $x\le X$
+and apply \cref{theorem_e_long_parity_words}\textup{(2)}.
+
 Lagarias \cite[Theorems~D and~F]{lagarias1985} gives the density
 bound $2^{-\eta n}$ at a fixed deadline and an upper bound of order
 $X^{1-\eta}$ for infinite stopping. Here the matching upper and
@@ -1496,17 +1590,18 @@ The error depends only on $K_0$.
 
 \begin{proof}
 Fixing the continuation leaves no free letters after time $m$ for
-the two additions in the preceding proof. Instead we prescribe a
-ternary cell for the state $T^mx$ and read the first $m$ letters
-backwards. The odd count determines the modulus. We will reserve
-enough ones for the additions and use a slightly increased bias
-to fit the associated gaps into the available lengths.
+the two additions used in the barrier argument. We therefore prescribe
+a ternary cell for the state $T^mx$ and read the first $m$ letters
+backward. For a fixed progression, the number of ones determines the
+modulus. We reserve enough ones for the two additions and slightly
+increase the bias so that their gaps fit within the available lengths.
 
-Every first word on this slice has mass $2^{-mH_2(\alpha)+O(1)}$
-under $\Pr^{(\alpha)}$. The upper bound follows by dividing the
-bound of \cref{prop_rate_atom} by this common mass. For the lower
-bound take $\ell=\lfloor d_*m\rfloor$. We seek joint mass at
-least $2^{-\ell-o(m)}$ on this slice with the given continuation.
+Every prefix on this slice has mass $2^{-mH_2(\alpha)+O(1)}$ under
+$\Pr^{(\alpha)}$. Dividing the bound in \cref{prop_rate_atom} by
+this common mass gives the upper bound. For the lower bound, take
+$\ell=\lfloor d_*m\rfloor$. We seek mass at least $2^{-\ell-o(m)}$
+for the joint event of lying on the slice and having the prescribed
+continuation.
 
 \emph{A sufficient ternary cell.}
 Let $a_w$ be the initial residue of $w$ modulo $2^\ell$ and
@@ -1519,42 +1614,51 @@ unique integer congruent to $2^{-m}(3^kx_0+P)$ modulo $Q$ in
 \[
  [A_0+P2^{-m},\,A_0+P2^{-m}+Q).
 \]
-Indeed $Y=A_0+P2^{-m}+Qu/2^m$ with $0\le u<2^m$, and the interval
-has length $Q$. For the one positions $i_1<\cdots<i_k$,
+Indeed, the identity
+\[
+ Y=A_0+P2^{-m}+Qu/2^m
+\]
+with $0\le u<2^m$ places the state in this interval of length $Q$.
+For the positions $i_1<\cdots<i_k$ of the ones,
 \[
  \frac{P2^{-m}}Q=3^{-K}\sum_{a=1}^k2^{i_a-m}3^{-a}
  \le \frac12\sum_{a=1}^k3^{-a}<\frac14 .
 \]
-The interval $[A_0+Q/4,A_0+Q)$ therefore works for every such word.
+Thus $[A_0+Q/4,A_0+Q)$ lies in the defining interval for every
+such word.
 
-Take $t_3=\lceil\ell/\theta\rceil+3$ and $q=Q/3^{t_3}$, an integer
-for large $m$ since $\theta(k-t_3)\ge(\theta/2-d_*)m-O(1)$.
-It suffices to prescribe one cell of width $q$ for
+Take $t_3=\lceil\ell/\theta\rceil+3$ and $q=Q/3^{t_3}$. The cell
+width is an integer for large $m$ since
+$\theta(k-t_3)\ge(\theta/2-d_*)m-O(1)$. It suffices to prescribe
+one cell of width $q$ for
 \begin{equation}\label{stopping_times_rates_ternary}
  \mathcal V=2^{-\ell}\bigl(2^{-m}(3^kx_0+P)-a_w\bigr)\pmod Q .
 \end{equation}
-Indeed, the real $v$ satisfying
-$A_0+Q/4\le a_w+2^\ell v<A_0+Q$ form an interval of length
-$3Q/(4\cdot2^\ell)>2q$ since $3^{t_3}\ge27\cdot2^\ell$.
-It contains a whole cell $[lq,(l+1)q)$ with $l$ integral. Prescribe
-cell $l\bmod 3^{t_3}$ for $\mathcal V$ and take its integer
-representative $v$ in the real cell. Then $a_w+2^\ell v$ belongs
-to the interval defining $Y$ and has the required residue modulo
-$Q$. By uniqueness $Y=a_w+2^\ell v$, which gives the word $w$.
+The real values of $v$ satisfying
+\[
+ A_0+Q/4\le a_w+2^\ell v<A_0+Q
+\]
+form an interval of length $3Q/(4\cdot2^\ell)>2q$ since
+$3^{t_3}\ge27\cdot2^\ell$. This interval contains a whole cell
+$[lq,(l+1)q)$ with $l$ integral. Prescribe cell $l\bmod 3^{t_3}$
+for $\mathcal V$ and choose its integer representative $v$ in the
+real cell. Then $a_w+2^\ell v$ lies in the interval defining $Y$
+and has the required residue modulo $Q$. Uniqueness gives
+$Y=a_w+2^\ell v$, so the continuation is $w$.
 
 \emph{Reading backwards.}
 Put $t_1=\lfloor t_3/2\rfloor$, $D=3^{t_1}$ and $D'=3^{t_3-t_1}$,
-so $Q=qDD'$. Each one read gives a further factor of three in all
-later contributions to $\mathcal V$. We choose $k-t_3-1$ ones
-for the base so that the first addition starts with the factor
-$3^{k-t_3-1}=q/3^{K+1}$. Fixing $K+1$ low digits of its remaining
-sum will allow us to adjust a constant and obtain a multiple of
-$q$. The extra digit even at $K=0$ lets us fix the units digit,
+so $Q=qDD'$. As we read backward, each one introduces a factor of
+three in all subsequent contributions to $\mathcal V$. We assign
+$k-t_3-1$ ones to the base so that the first addition begins with
+the factor $3^{k-t_3-1}=q/3^{K+1}$. By fixing $K+1$ low digits of
+the remaining sum, we can subtract a constant to obtain a multiple
+of $q$. Even at $K=0$, the extra digit lets us fix the units digit,
 which cannot take all three values.
 
-For $f_j=\lfloor(j+1)/\alpha\rfloor$ split the first word into
-three parts. The rows follow the order of reading, with positions
-numbered from zero in forward order.
+With $f_j=\lfloor(j+1)/\alpha\rfloor$, divide the prefix into three
+parts. The rows follow the backward reading order, but the positions
+are numbered from zero in forward order.
 \[
  \begin{array}{l|ccc}
   &\text{forward positions}&\text{length}&\text{ones}\\ \hline
@@ -1563,7 +1667,8 @@ numbered from zero in forward order.
  \text{last addition}&[0,f_{t_3-t_1})& f_{t_3-t_1}&t_3-t_1+1
  \end{array}
 \]
-In particular,
+The prescribed base count differs from its expectation by a bounded
+amount, since
 \[
  k-t_3-1-\alpha t=k-\alpha m-(t_3+1-\alpha f_{t_3})=O(1).
 \]
@@ -1575,16 +1680,16 @@ Since $\theta\alpha>3/4$ and $\theta t_3=d_*m+O(1)$,
  \frac{t+s}{m}\ge1-\frac{2d_*}{3}-O(1/m).
 \]
 The main terms of \eqref{stopping_times_rates_weights} must exceed
-$\log_2D=\theta t_1$ and $\log_2(DD')=\theta t_3$. Using
-$a_2(\alpha)>6/7$ and dividing by $m$, we obtain lower bounds
-for the respective margins, up to $O(1/m)$,
+$\log_2D=\theta t_1$ and $\log_2(DD')=\theta t_3$, respectively.
+Using $a_2(\alpha)>6/7$ and dividing by $m$, we obtain, up to
+$O(1/m)$, the following lower bounds for the two margins.
 \[
- \frac37\left(1-\frac{4d_*}{3}\right)-\frac{d_*}{2}=\frac{17}{203},
+ \frac37\left(1-\frac{4d_*}{3}\right)-\frac{d_*}{2}=\frac{21}{284},
  \qquad
- \frac37\left(1-\frac{2d_*}{3}\right)-d_*=\frac3{203}.
+ \frac37\left(1-\frac{2d_*}{3}\right)-d_*=\frac3{994}.
 \]
 The smaller bound is $(3-9d_*)/7$, positive since $d_*<1/3$.
-Thus neither match sets the endpoint $28/87$.
+Thus neither match sets the endpoint $47/142$.
 
 \emph{Separation at three.}
 For a block of length $d_i$ let $u_i$ and $j_i$ be the numbers of
@@ -1595,38 +1700,41 @@ ones after it. Thus its forward word $w_i$ contributes
  2^{-\ell-m}2^{m-v_i}3^{j_i}N(w_i)=\mathfrak c_i N(w_i),
  \qquad \mathfrak c_i=3^{j_i}2^{-\ell-v_i}
 \]
-to \eqref{stopping_times_rates_ternary}. Apply
-\cref{lem_rate_separation} in each group with $p=3$, $p'=2$,
-$a_i=j_i$, $b_i=\ell+v_i$ in reverse order. For either modulus
-$qD$ or $Q$, take the terminal exponent $a_{r+1}$ to be its exponent
-of three. The surplus over the number of ones in the sections used
-in the two estimates is respectively
+to \eqref{stopping_times_rates_ternary}. In each group, list the
+blocks in reverse order and apply \cref{lem_rate_separation} with
+$p=3$, $p'=2$, $a_i=j_i$ and $b_i=\ell+v_i$. For each modulus
+$qD$ or $Q$, set the terminal exponent $a_{r+1}$ equal to the
+exponent of three in that modulus. Subtracting the number of ones
+in the sections used for each estimate gives the respective surpluses
 \[
  \begin{aligned}
  (k+K-t_3+t_1)-(k-t_3-1)&=K+1+t_1,\\
  (k+K)-(k-t_3-1+t_1)&=K+1+t_3-t_1 .
  \end{aligned}
 \]
-The denominator increment
-$b_i-b_{i-1}$ is at least $d_i$. Each $a_{i+1}-a_i$ includes the
-count of the current block and of the next block of the same section,
-even at the final retained block, since the end blocks were omitted.
-By the count tolerances these two blocks have at least
-$2\alpha d_i-O(m^{2/3}+1)$ ones in the base and
+The denominator exponent increases by $b_i-b_{i-1}$, which is at
+least $d_i$. Each increment $a_{i+1}-a_i$ includes the counts of
+the current block and the next block in the same section. This
+holds even for the final retained block because we omitted the end
+blocks. By the count tolerances, these two blocks have at least
+$2\alpha d_i-O(m^{2/3}+1)$ ones in the base and at least
 $2\alpha d_i-O(\varepsilon m+1)$ ones in the addition. Both bounds
-exceed $d_i/\theta$ for large $m$ and small enough $\varepsilon$
-after $L_1$. Thus the coefficient order $3^{a_{r+1}-a_i}$ is at
-least $2^{d_i}$ and separation holds with $h_i=d_i$ on every sublist.
+exceed $d_i/\theta$ for large $m$ when we choose $\varepsilon$
+sufficiently small after fixing $L_1$. Thus the coefficient order
+$3^{a_{r+1}-a_i}$ is at least $2^{d_i}$ and separation holds with
+$h_i=d_i$ on every sublist.
 
 \emph{Sampling the additions.}
-For either addition write $d$ for its length, $g$ for its prescribed
-count and $u_0$ for the number of letters already read. Put $j=0$
-for the first addition and $j=t_1$ for the last. Generate $g$
-independent geometric gaps $g_i$ of parameter
-$\alpha'=\alpha+\delta<3/4$, using a separate small $\delta>0$ for
-each addition. Thus $\Pr(g_i=n)=\alpha'(1-\alpha')^{n-1}$ for
-$n\ge1$. Write $s_i=\sum_{a\le i}g_a$. Before imposing any duration
-constraint assign the sample the contribution
+For either addition, let $d$ be its length, $g$ its prescribed number
+of ones and $u_0$ the number of letters already read. Set $j=0$ for
+the first addition and $j=t_1$ for the last. Sample $g$ independent
+geometric gaps $g_i$ with parameter $\alpha'=\alpha+\delta<3/4$,
+choosing a separate small $\delta>0$ for each addition. Only the
+sampling law uses this larger bias. In the norm estimates the words
+retain their original weights at bias $\alpha$. Thus we sample with
+$\Pr(g_i=n)=\alpha'(1-\alpha')^{n-1}$ for $n\ge1$. Write
+$s_i=\sum_{a\le i}g_a$. Before requiring that the gaps fit within
+the addition, assign the sample the contribution
 \[
  3^{k-t_3-1+j}\Sigma,\qquad
  \Sigma=2^{-\ell-u_0}\sum_{i=1}^g3^{i-1}2^{-s_i}.
@@ -1636,76 +1744,88 @@ forward position $m-u_0-s_i$ and has $k-t_3-1+j+i-1$ ones
 after it. The lengths and counts in the table fix $j,u_0$ before
 either addition is sampled.
 
-Fix a most likely string $z$ of the low $K+1$ ternary digits of each
-$\Sigma$ in advance, and condition on it. Each conditioning increases
-probabilities by at most $3^{K+1}$, bounded since $K\le K_0$.
-Put the two fixed terms $3^{k-t_3-1+j}z$ and the constant terms in
-\eqref{stopping_times_rates_ternary} into group one of the base.
-The remaining contribution is divisible by
-$q3^j=3^{k-t_3-1+j}3^{K+1}$. After division it is
-$(\Sigma-z)/3^{K+1}$, from which we need $t_1$ random ternary
-digits in the first addition and $t_3-t_1$ in the last.
+For each addition, choose in advance a most likely string $z$ of the
+lowest $K+1$ ternary digits of $\Sigma$ and condition on that string.
+Each conditioning increases probabilities by a factor of at most
+$3^{K+1}$, which is bounded because $K\le K_0$. Assign the two fixed
+terms $3^{k-t_3-1+j}z$ and the constant terms in
+\eqref{stopping_times_rates_ternary} to group one of the base.
+The remaining contribution from each addition is divisible by
+\[
+ q3^j=3^{k-t_3-1+j}3^{K+1}.
+\]
+The quotient is $(\Sigma-z)/3^{K+1}$. We need $t_1$ random ternary
+digits of this quotient in the first addition and $t_3-t_1$ in
+the last.
 
 \emph{Conditional digit bounds.}
-Number digits from zero. Before conditioning on $z$, for every
-$1\le i\le g+K$ each value of digit $i$ of $\Sigma$ given its lower
-digits has probability bounded below in terms of $K_0$ alone. To
-see this for $1\le i<g$, reveal the gaps through $i-1$, the parity
-of $g_i$ and the value of $g_{i+1}$. This fixes all lower digits.
-Up to a fixed additive term, a unit and the factor $3^{i-1}$,
-the two relevant terms are
+Number the digits from zero. Before conditioning on $z$, consider
+any $1\le i\le g+K$. Given the lower digits, each value of digit
+$i$ of $\Sigma$ has probability bounded below by a positive constant
+depending only on $K_0$.
+
+For $1\le i<g$, reveal the gaps through $i-1$, the parity of $g_i$
+and the value of $g_{i+1}$. This fixes all lower digits. We
+subtract a fixed term and factor out a unit and $3^{i-1}$. The
+two terms relevant to the next digit then have sum
 \[
  2^{-g_i}(1+3\cdot2^{-g_{i+1}}).
 \]
 The three smallest positive gaps of the given parity give the three
 lifts modulo nine because $2^{-2}$ has order three there and the
-parenthesis is a unit.
+factor in parentheses is a unit.
 
 For digit $g-1+b$, $1\le b\le K+1$, reveal the first $g-1$ gaps
-and the class of $g_g$ modulo $2\cdot3^{b-1}$. This determines
-the lower digits. Indeed $2$ has order $2\cdot3^{b-1}$ modulo $3^b$,
+and the residue class of $g_g$ modulo $2\cdot3^{b-1}$. This determines
+the lower digits. Indeed, $2$ has order $2\cdot3^{b-1}$ modulo $3^b$,
 since $4=1+3$ and $\nu_3(x^3-1)=\nu_3(x-1)+1$ when $x>1$ is
-congruent to one modulo three.
-The three least positive representatives in the class therefore give
-the three lifts modulo $3^{b+1}$ in the last gap term after removing
-its factor $3^{g-1}$. Here is the other use of bounded $K$.
-The three representatives are at most $2\cdot3^{K_0+1}$. In
-both cases a specified representative $n$ has mass at least
-$4^{-n}$ since $1/2\le\alpha'<3/4$, and conditioning on its
-class can only increase this probability. Thus we may take
+congruent to one modulo three. The three least positive representatives
+in this class therefore give the three lifts modulo $3^{b+1}$ in
+the contribution of the last gap after we remove
+its factor $3^{g-1}$. Boundedness of $K$ also ensures that all
+three representatives are at most $2\cdot3^{K_0+1}$. In both cases
+a specified representative $n$ has mass at least $4^{-n}$ since
+$1/2\le\alpha'<3/4$, and conditioning on its class can only increase
+this probability. Thus we may take
 \[
  \varsigma=4^{-2\cdot3^{K_0+1}} .
 \]
 Averaging over the revealed information given the lower digits
-preserves this bound. Conditioning on $z$ leaves the bounds
-unchanged from digit $K+1$ on. In the first addition $g=t_1$
-so we need all digits from $K+1$ through $g+K$. In the last
-$g=t_3-t_1+1$, so the last digit needed is $g+K-1$.
+preserves this bound. Conditioning on $z$ leaves the bound unchanged
+from digit $K+1$ onward because the lower digits already determine
+the string. In the first addition $g=t_1$, so we need all digits from
+$K+1$ through $g+K$. In the last addition $g=t_3-t_1+1$, so the last
+digit needed is $g+K-1$.
 
 \emph{Returning to the original weights.}
 Here $g$ is comparable to $m$ and $d=g/\alpha+O(1)$. For an absolute
-$C_1$ and some $c_\delta>0$, except with probability at most
-$2^{-c_\delta m}$ we have
+constant $C_1$ and some $c_\delta>0$, the following bounds hold
+except with probability at most $2^{-c_\delta m}$.
 \[
  d-C_1\delta m\le s_g\le d,\qquad
  \max_{i\le g}|s_i-i/(\alpha+\delta)|\le C_1\delta m .
 \]
-Indeed before conditioning the mean of $s_g$ falls below $d$ by
-$g\delta/(\alpha(\alpha+\delta))+O(1)$, comparable to $\delta m$.
-For $\alpha'=\alpha+\delta$ the moment generating function of one gap
-is $\alpha'e^z/(1-(1-\alpha')e^z)$. Near zero its natural logarithm is
-$z/\alpha'+O(z^2)$ uniformly. Exponential Markov bounds with $z$ of
-either sign and magnitude a sufficiently small multiple of $\delta$,
-followed by a union bound over $i$, prove the claim. The bounded
-conditioning cost preserves an exponential bound.
+Before conditioning, the mean of $s_g$ falls below $d$ by
+$g\delta/(\alpha(\alpha+\delta))+O(1)$, a quantity comparable to
+$\delta m$. For $\alpha'=\alpha+\delta$, the moment generating
+function of one gap is
+\[
+ \alpha'e^z/(1-(1-\alpha')e^z).
+\]
+Near zero its natural logarithm is $z/\alpha'+O(z^2)$ uniformly.
+Apply the exponential Markov bound with $z$ of either sign and
+magnitude a sufficiently small multiple of $\delta$, then take a
+union bound over $i$. The bounded cost of conditioning preserves
+an exponential bound.
 
-Fill the $d-s_g$ unused places at the start in forward order with
-zeros. This preserves the contribution, and the resulting word recovers
-the gaps. A reverse prefix of length $l$ with $i<g$ ones
-satisfies $s_i\le l<s_{i+1}$ with $s_0=0$, so the count differs
-from $\alpha l$ by $O(\delta m+1)$. The same bound through the
-padding follows from $d-s_g=O(\delta m)$ and $g=\alpha d+O(1)$.
-The original word weight divided by the unconditioned gap weight is
+Fill the $d-s_g$ unused positions at the start of the forward word
+with zeros. This preserves the contribution, and the resulting word
+determines the gaps uniquely. A prefix of length $l$ in reverse order
+with $i<g$ ones satisfies $s_i\le l<s_{i+1}$ with $s_0=0$, so its
+count differs from $\alpha l$ by $O(\delta m+1)$. The same bound
+extends through the padding because $d-s_g=O(\delta m)$ and
+$g=\alpha d+O(1)$. The ratio of the original word weight to the
+unconditioned gap weight is
 \[
  \frac{\alpha^g(1-\alpha)^{d-g}}
       {(\alpha')^g(1-\alpha')^{s_g-g}}
@@ -1713,37 +1833,40 @@ The original word weight divided by the unconditioned gap weight is
   \left(\frac{1-\alpha}{1-\alpha'}\right)^{s_g-g}
   (1-\alpha)^{d-s_g}.
 \]
-Each changed bias costs $O(\delta)$ per letter in the logarithm
-and padding costs $O(\delta m)$. Even after conditioning on $z$
-the original weight is therefore at least
+In the logarithm of this ratio, changing the bias costs $O(\delta)$
+per letter and padding costs $O(\delta m)$. Even after conditioning
+on $z$, the original weight is therefore at least
 $2^{-O(\delta m)-O_{K_0}(1)}$ times the sampling weight.
 
 \emph{Enlargement and the count.}
-In the first addition retain the low string restriction on enlargement
-at fixed block counts. The first block read has more than $K+1$ ones
-for large $m$ by the count tolerance, so this restriction is local to
-that block, in group one. Subtract its fixed term there. Every later
-block of the addition already has at least $K+1$ extra factors of
-three. Hence each group contributes a multiple of $q$ separately,
-and the enlarged measure is the required product. This justifies
-the two applications of \cref{prop_rate_group} in
+When enlarging the first addition at fixed block counts, retain the
+restriction on the low digits. By the count tolerance, the first
+block read has more than $K+1$ ones for large $m$. The restriction
+therefore depends only on this block, which belongs to group one.
+Subtract the fixed term in that group. Every subsequent block of
+the addition already has at least $K+1$ extra factors of three.
+Thus each group separately contributes a multiple of $q$, and the
+enlarged measure has the required product form. This justifies both
+applications of \cref{prop_rate_group} in
 \cref{stopping_times_rates_groups}.
 
-Choose the final tilt $\delta_2$ first, giving $\psi=O(\delta_2)$
-and a positive $\varepsilon_2$. Choose the first tilt $\delta_1$
-after $\xi,\varepsilon$ so that the cost and prefix error bounds
-are at most $\xi m$ and $\varepsilon m$ respectively. Complete the
-choices as in \cref{stopping_times_rates_groups}. Now
-\cref{lem_rate_match} gives original mass at least
+First choose the tilt $\delta_2$ for the final addition. This gives
+$\psi=O(\delta_2)$ and a positive $\varepsilon_2$. Choose the tilt
+$\delta_1$ for the first addition after fixing $\xi,\varepsilon$,
+so that the cost and prefix error are at most $\xi m$ and
+$\varepsilon m$, respectively. Complete the choices as in
+\cref{stopping_times_rates_groups}. Then \cref{lem_rate_match}
+gives original mass at least
 \[
  3^{-t_3}2^{-O_{K_0}(\xi m)-O(\delta_2 m)}
 \]
-with exactly $k$ ones and the required continuation. Let $\xi$ and
-then $\delta_2$ decrease. Since $\theta t_3=\ell+O(1)$, the joint
-mass is at least $2^{-\ell-o(m)}$. Dividing by the common first
-word weight gives the claimed count at $\ell=\lfloor d_*m\rfloor$.
-For a word of length $\ell'<\ell$ sum the lower bounds for its
-$2^{\ell-\ell'}$ disjoint extensions, using uniformity in $w$.
+with exactly $k$ ones and the prescribed continuation. Let $\xi$
+and then $\delta_2$ decrease. Since $\theta t_3=\ell+O(1)$, the
+joint mass is at least $2^{-\ell-o(m)}$. Dividing by the common
+prefix weight gives the claimed count at $\ell=\lfloor d_*m\rfloor$.
+For a shorter word of length $\ell'<\ell$, sum the lower bounds
+over its $2^{\ell-\ell'}$ disjoint extensions. This is valid because
+the bound is uniform in $w$.
 \end{proof}
 
 \begin{theorem}[Continuation probabilities on progressions]
@@ -1774,25 +1897,28 @@ The error depends only on $K_0$.
 \end{theorem}
 
 \begin{proof}
-For \textup{(2)} choose a bias $\alpha$ witnessing admissibility.
-Since $\mathcal A$ lies in a single count slice, the conditional
-law is unchanged by \cref{lem_cont_admissible_examples}\textup{(1)}.
-Thus for $E_w=\{w_\ell(T^mx)=w\}$, \cref{prop_rate_atom} gives
+For \textup{(2)}, choose a bias $\alpha$ witnessing admissibility.
+Since $\mathcal A$ lies in a single count slice, changing to this
+bias preserves the conditional law by
+\cref{lem_cont_admissible_examples}\textup{(1)}. Thus for
+$E_w=\{w_\ell(T^mx)=w\}$, \cref{prop_rate_atom} gives
 \[
  \Pr(E_w\mid\mathcal A)
  =\frac{\Pr^{(\alpha)}(E_w\cap\mathcal A)}
          {\Pr^{(\alpha)}(\mathcal A)}
  \le m^s\,2^{-\ell+o(m)}=2^{-\ell+o(m)} .
 \]
-For \textup{(3)} take $\alpha=\min(\lambda,\max(1/2,k/m))$.
-Then $|k-\alpha m|\le1$, including at both rounded endpoints.
-Divide the count in \cref{thm_rate_every} by the size of the slice,
-$\binom mk=2^{mH_2(\alpha)+O(\log_2 m)}$ by
-\cref{lem_binomial_estimates}\textup{(i)}.
+For \textup{(3)}, take $\alpha=\min(\lambda,\max(1/2,k/m))$.
+Then $|k-\alpha m|\le1$, even at the rounded endpoints. Divide the
+count in \cref{thm_rate_every} by the size of the slice, which is
+\[
+ \binom mk=2^{mH_2(\alpha)+O(\log_2 m)}
+\]
+by \cref{lem_binomial_estimates}\textup{(i)}.
 \end{proof}
 
 \begin{proof}[Proof of \cref{theorem_e_long_parity_words}\textup{(3)(b)}]
-Set $d_*=28/87$ in \cref{thm_rate_e3_clauses23}\textup{(3)}.
+Set $d_*=47/142$ in \cref{thm_rate_e3_clauses23}\textup{(3)}.
 Taking $K=0$ gives the full interval and the same estimate holds
 uniformly for bounded $K$. The upper bound extends to $0\le K\le cm$
 by part \textup{(2)}, since these slices are admissible with $s=1$
@@ -1801,19 +1927,19 @@ by \cref{lem_cont_admissible_examples}\textup{(2)}.
 
 \begin{remark}[Scope of the continuation estimates]\label{rem_rate_e3_scope}
 The upper bound in \cref{thm_rate_e3_clauses23}\textup{(2)} holds
-for any event of uniform mass $2^{-o(m)}$, by taking bias $1/2$ in
-\cref{prop_rate_atom} and dividing by that mass. On a single count
-slice the same argument works for mass $2^{-o(m)}$ under an allowed
-bias. In both extensions the exponent error includes
-$\log_2(1/\Pr^{(\alpha)}(\mathcal A))$, with $\alpha=1/2$ in
-the first case. The estimates are uniform for a fixed sublinear
-upper bound on this loss.
+for any event of uniform mass $2^{-o(m)}$. Take bias $1/2$ in
+\cref{prop_rate_atom} and divide by that mass. On a single count
+slice the same argument applies to any event of mass $2^{-o(m)}$
+under an allowed bias. In both cases the error in the exponent includes
+$\log_2(1/\Pr^{(\alpha)}(\mathcal A))$, with $\alpha=1/2$ in the
+first case. The estimates are uniform for a fixed sublinear upper
+bound on this loss.
 
-For bounded $K$ the lower bound for each word also holds without
-conditioning under $\Pr^{(\alpha)}$. Take $k=\lfloor\alpha m\rfloor$
+For bounded $K$, the lower bound for each word also holds under
+the unconditional law $\Pr^{(\alpha)}$. Take $k=\lfloor\alpha m\rfloor$
 in \cref{thm_rate_every} and restore the individual word weights.
-With growing $K\le cm$ or with additional ballot constraints we
-have a two-sided estimate for admissible events up to $\ell\le b_0m$
-by \cref{thm_cont_e3_clause1}. The longer estimates give no relative
-error tending to zero.
+For growing $K\le cm$ or additional ballot constraints, the two-sided
+estimate for admissible events holds up to $\ell\le b_0m$ by
+\cref{thm_cont_e3_clause1}. The estimates for longer continuations
+do not give a relative error tending to zero.
 \end{remark}

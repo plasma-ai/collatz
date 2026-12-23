@@ -1,197 +1,251 @@
 \section{Related work}\label{sec:related_work}
 
-A start $x\le X$ that first reaches $1$ at time $H$ contributes
-once to the visitor count through $X$, once to the first-visit
-count at $H$ and once to each level $H,H+2,H+4,\ldots$ of the
-backward tree. We compare the results of
-\cref{sec:introduction} with earlier work and give some deductions
-from the cited estimates, including the transfer of the growth
-rate from all visits to first visits.
+A start $x\le X$ that first reaches $1$ at time $H$ contributes once
+to the visitor count through $X$ and once to the first-visit count at
+$H$. Since the orbit then returns every two steps, the same start
+contributes once to each level $H,H+2,H+4,\ldots$ of the backward tree.
+We compare the results of \cref{sec:introduction} with earlier work
+and draw several consequences from the cited estimates. In particular,
+the growth rate for all visits carries over to first visits.
 
 \begin{remark}[Standing of the cited preprints]
 \label{remark_standing_of_cited_preprints}
-We treat repository preprints, online manuscripts and rStation
-papers and comments as unrefereed. We give handles as listed in
-the bylines. Each comparison concerns the version cited. Deductions
-in this section assume the indicated estimates in those versions.
-We prove all the Collatz estimates needed for our results, including
-those adapted from these sources.
+We treat repository preprints, online manuscripts and rStation papers
+and comments as unrefereed. We give each handle as it appears in the byline.
+Each comparison concerns the version cited, and our deductions here
+assume the indicated estimates from that version. We prove all the
+Collatz estimates needed for our results, including those we adapt
+from these sources.
 
-We use the preliminary text for Wirsching's 2003 paper, the submitted
-text for Knight and the arXiv versions for Sinai and for Krasikov
-and Lagarias. We cite Arratia's dissertation for historical context.
-We use the written statements of Banthia. We have not checked
-external formalizations or verified the cited preprints in full.
+We use the preliminary text of Wirsching's 2003 paper, Knight's
+submitted text and the arXiv versions of the papers by Sinai and by
+Krasikov and Lagarias. We cite Arratia's dissertation for historical context
+and use Banthia's written statements. We have not checked external
+formalizations or verified the cited preprints in full.
 \end{remark}
 
 \subsection{The problem and the three clocks}
 
-For the history of the problem see Lagarias's surveys
+For the history of the problem, see Lagarias's surveys
 \cite{lagarias1985,lagarias2010} and annotated bibliographies
 \cite{lagarias2003,lagarias2006a}. A path of $H$ shortcut steps
-with $n$ odd departures takes $H+n$ steps of $\Col$. From one
-odd site to the next, the entire path counts as one step of the
-Syracuse map. In passing from $\Col$ to $T$ even sites can disappear.
-For example, $5$ visits $16$ only under $\Col$. The first entry from
-above into $[1,K]$ is preserved, since every omitted site before
-entry exceeds $K$.
+with $n$ odd departures takes $H+n$ steps of $\Col$. The segment
+from one odd site to the next counts as one step of the Syracuse
+map. Passing from $\Col$ to $T$ can omit even sites. For example,
+the orbit of $5$ visits $16$ only under $\Col$. The first site
+reached from above in $[1,K]$ is the same on both paths, since
+every site omitted before entry exceeds $K$.
 
 \subsection{Typical orbits and arrival times}
 
-The first $m$ parities are exactly fair on a complete period of
-$2^m$ starts by Terras \cite[Theorem~1.2 and Corollary~1.3]{terras1976}
-and Everett \cite[Theorem~1]{everett1977}. Both proved density-one
-descent below the start
+The first $m$ parities are independent fair bits on a complete period
+of $2^m$ starts, as shown by Terras
+\cite[Theorem~1.2 and Corollary~1.3]{terras1976} and Everett
+\cite[Theorem~1]{everett1977}. Both proved that the starts whose
+orbits descend below their initial value have density one
 \cite[Theorems~1.11 and~1.17]{terras1976}, \cite[Theorem~2]{everett1977}.
 Tao \cite[Proposition~1.11]{tao2022} compared the first
 odd sites at or below a growing threshold for two logarithmically weighted
 samples. Mazur's preprint \cite[Theorem~1.1(ii)]{mazur2026a} gives
 descent to any diverging bound in logarithmic time for a set of
-natural density one. After a delay, Theorem~A(1) identifies the
-position and odd count with those from a new start, shifting time
-by the walk's stopping time and adding its accumulated odd count.
-The new start is uniform given the entire bit sequence. For comparison,
-Inselmann's preprint \cite[Theorem~2.18]{inselmann2024} approximates
-the path by $2^{-\gamma j}x$ within factors $x^{\pm\epsilon}$ up to
-$j=(\log_2 x)/\gamma$, with a power saving in the exceptional count.
+natural density one. Inselmann's preprint
+\cite[Theorem~2.18]{inselmann2024} approximates the path by
+$2^{-\gamma j}x$ within factors $x^{\pm\epsilon}$ up to
+$j=(\log_2 x)/\gamma$, with a power saving in the number of
+exceptional starts.
 
-For the Gaussian law of the logarithmic change after $m$ odd
-returns see Sinai \cite[\S3, Theorem~3.1]{sinai2003}. The density
-limit among starts prime to six is taken first at fixed $m$.
+In Theorem~A(1) let $\tau$ be the first time the walk $v_i$ falls
+to or below $r$, where $2\le r<v$. Given all the bits of the walk,
+the new start $x'$ is uniform on the integers in $[1,2^{v_\tau}]$.
+We couple the two orbits so that, for every $A>0$, outside an event
+of probability $O_A(r^{-A})$,
+\[
+                     T^nx=T^{n-\tau}x'
+            \qquad(n\ge\tau+c\,r^{1/8}).
+\]
+At these times the odd counts differ by the number of ones in
+the first $\tau$ bits of the walk.
+
+For each fixed $m$, Sinai \cite[\S3, Theorem~3.1]{sinai2003}
+takes relative density among starts prime to six. As $m\to\infty$,
+the standardized logarithmic displacement after $m$ odd returns
+converges in law to a standard normal variable.
 Leen \cite[Theorem~1.1 and Corollary~9.1]{leen2026gaussian}
 gives a Gaussian law for the time to reach $1$ among visitors.
 For $x$ uniform among visitors through $X$, the standardized time,
-$x/X$ and $\nu_2(x)$ have independent limits, respectively standard
-normal, uniform on $[0,1]$ and geometric with masses $2^{-j-1}$ at
-$j\ge0$.
+$x/X$ and $\nu_2(x)$ have independent limits. The first is standard
+normal, the second is uniform on $[0,1]$ and the third is geometric
+with mass $2^{-j-1}$ at each $j\ge0$.
 
 Valbuena \cite[Proposition~5 and Theorems~16--17]{valbuena2026basins}
-gives natural densities for $P(y)$ at every fixed positive target
-and convergence in total variation for the component of a uniform
-start through $X$. This includes uniformity over unions of components
-and countable additivity on invariant sets. By his Theorem~17
-the density of $P(y)$ is positive precisely for $3\nmid y$.
-His Theorem~16 identifies the natural and logarithmic means of
-$D_x^{(y)}$, set equal to zero on a miss. For $3\nmid y$ this
-is the first moment of $\mu_y$ in \cref{theorem_arrival_profile}.
+gives the natural density of $P(y)$ for each fixed positive target
+and obtains convergence in total variation for the law of the
+component of a uniform start through $X$. The convergence is uniform over
+unions of components, and the density is countably additive on
+invariant sets. By his Theorem~17 the density of $P(y)$ is positive
+precisely for $3\nmid y$. His Theorem~16 identifies the natural and
+logarithmic means of $D_x^{(y)}$, taken to be zero on a miss.
+For $3\nmid y$ the common mean is the first moment of $\mu_y$
+in \cref{theorem_arrival_profile}.
+
+For the map with $3x+c$ in the odd branch, Nashida
+\cite[Theorem~1.1]{nashida2026generalized} bounds the proportion
+of starts whose minimum exceeds $M$ by a negative power of $M$,
+uniformly in the sampling range. The shortcut skips the even site
+$3x+c$ but retains its half, so the minimum is unchanged. In
+\cref{entrance_level_mass} we need only a bound tending to zero
+and prove it directly.
+
+For a cycle of the map with $3x+c$, Sultanow \cite[Conjecture~2]{sultanow2026basins}
+asks for the Ces\`aro limit of the sum of $1/x$ over each level
+of the backward tree, restricted to $x\ge c/2$ prime to three.
+By \cref{entrance_level_mass} these sums converge without
+averaging. For general finite target sets the contributions from
+individual residue classes can have periodic limits.
 
 Leen's Brownian motion preprint
 \cite[Theorems~1--4 and Corollary~1.3]{leen2026brownian} gives
 a process limit independent of the orbit minimum. To deduce the
-finite-set clauses of Theorem~A(2)--(3) from his Theorem~2, sum
-the Gaussian entrance law over first entrances into $[1,K]$
-as in \cref{sec:fair_walk_coupling}. Once this interval contains
-the targets and all defects of a mark, the entrance site determines
-the mark and, on success, the target and bounded additional time.
-This also gives the conditioning in \cref{arrival_time_law}.
+finite-set clauses of Theorem~A(2)--(3) from his Theorem~2, we sum
+the Gaussian entrance law over first entrances into $[1,K]$ as in
+\cref{sec:fair_walk_coupling}. Once this interval contains the
+targets and all defects of a mark, the entrance site determines
+the mark. On success it also determines the target and the bounded
+additional time to reach it. The same argument gives the conditioning
+in \cref{arrival_time_law}.
 
 The penalty in $2^{i/16}T^ix$ can change the minimizing site.
-Assuming \cite[Corollaries~10.1--10.2]{leen2026brownian}, we
-show that $\Pr(\Lambda(x)>K)\ll_A(\ln K)^{-A}$ for every $A>0$
-and $K\ge2$, uniformly for starts through $X$.
-First take $x$ uniform among the odd integers in $[Y,2Y)$.
-Put $a=1.001$, $z_i=Y^{a^{-i}}$, $s_0=0$ and let $s_i$ for $i\ge1$
+Assuming \cite[Corollaries~10.1--10.2]{leen2026brownian}, we obtain
+\[
+ \Pr(\Lambda(x)>K)\ll_A(\ln K)^{-A}
+\]
+for every $A>0$ and $K\ge2$, uniformly for starts through $X$.
+
+First let $x$ be uniform among the odd integers in $[Y,2Y)$.
+Set $a=1.001$, $z_i=Y^{a^{-i}}$ and $s_0=0$. Let $s_i$, for $i\ge1$,
 be the first shortcut time at or below $z_i$. For $z_{i+2}\ge B$
 with $B$ large, put
 \[
  D_i=\log_2(z_{i+1}/z_{i+2}),\qquad b_i=\lfloor15D_i\rfloor .
 \]
-For $i\ge1$ take a fresh odd start $w$ uniform in $[z_i^a,2z_i^a)$.
-For $i=0$ use $w=x$. Then
-$\log_2(w/z_{i+2})\le1+(1+a+a^2)D_i$. Since $b_i\le0.015\log_2 z_i$,
-each parity word has probability $O(2^{-b_i})$. The bound
-$T^{b_i}w\le 3^{J_{b_i}(w)}2^{-b_i}w+(3/2)^{b_i}$,
-the inequality $15\gamma>1+a+a^2$ and a binomial tail give
+For $i\ge1$ let $w$ be a fresh odd start, uniform in $[z_i^a,2z_i^a)$.
+For $i=0$ use $w=x$. In both cases
+\[
+ \log_2(w/z_{i+2})\le1+(1+a+a^2)D_i.
+\]
+Since $b_i\le0.015\log_2 z_i$, each parity word has probability
+$O(2^{-b_i})$. We have
+\[
+ T^{b_i}w\le 3^{J_{b_i}(w)}2^{-b_i}w+(3/2)^{b_i}.
+\]
+Since $15\gamma>1+a+a^2$, a binomial tail bound now gives
 $T^{b_i}w\le z_{i+2}$ except with probability $O(z_i^{-c})$.
 
 For $i\ge1$ the first odd landing $P$ at or below $z_i$ determines
-the shortcut entrance $2^{\lfloor\log_2(z_i/P)\rfloor}P$. Test
-whether reaching $[1,z_{i+2}]$ from there takes more than $b_i$
-steps. By Corollary~10.1(b) the mass of successful landings passing
-this test agrees at scales $z_i^a$ and $Y$ up to relative error
-$o(1)$ and additive error $O_A((\ln z_i)^{-A})$. The first mass
-is $O(z_i^{-c})$ by the preceding bound. Corollary~10.2 bounds
-the chance of missing $[1,z_i]$ by $O_A((\ln z_i)^{-A})$.
-Since the logarithms grow geometrically in reverse order,
-$s_{i+2}\le s_i+b_i$ throughout except with probability
+the shortcut entrance $2^{\lfloor\log_2(z_i/P)\rfloor}P$. Consider
+those landings for which the passage from this entrance to
+$[1,z_{i+2}]$ takes more than $b_i$ steps. By Corollary~10.1(b)
+their mass agrees at scales $z_i^a$ and $Y$ up to relative error
+$o(1)$ and additive error $O_A((\ln z_i)^{-A})$. At the first
+scale the preceding bound gives mass $O(z_i^{-c})$.
+Corollary~10.2 bounds the probability of missing $[1,z_i]$ by
+$O_A((\ln z_i)^{-A})$. The logarithms grow geometrically in
+reverse order, so summing the errors gives
+\[
+ s_{i+2}\le s_i+b_i
+\]
+simultaneously at all these levels except with probability
 $O_A((\ln B)^{-A})$.
 
 For $s_i\le t<s_{i+1}$ we then have
-$2^{(s_{i+2}-t)/16}T^{s_{i+2}}x\le2^{15D_i/16}z_{i+2}<T^tx$.
-Thus if $z_m$ is the last level at least $B$ and $m\ge2$, the
-minimizer occurs at or after $s_{m-1}$, so $\Lambda(x)\le
-z_{m-1}<B^{a^2}$. If $z_2<B$ use $\Lambda(x)\le x<2B^{a^2}$.
-Initial halvings preserve $\Lambda$. Sum over powers of two
-and dyadic intervals for the odd part, extending each last partial
-interval to a full one. This gives the claimed bound at $K=2B^{a^2}$.
-By \cref{label_facts}(c) restarting at the first entrance into
+\[
+ 2^{(s_{i+2}-t)/16}T^{s_{i+2}}x\le2^{15D_i/16}z_{i+2}<T^tx.
+\]
+If $z_m$ is the last level at least $B$ and $m\ge2$, the minimizer
+therefore occurs at or after $s_{m-1}$, so
+\[
+ \Lambda(x)\le z_{m-1}<B^{a^2}.
+\]
+If $z_2<B$, we use $\Lambda(x)\le x<2B^{a^2}$. Initial halvings
+preserve $\Lambda$. We sum over powers of two and over dyadic
+intervals for the odd part, extending each last partial interval
+to a full one. This proves the bound at $K=2B^{a^2}$.
+
+By \cref{label_facts}(c), restarting at the first entrance into
 $[1,K]$ preserves the label and adds the entrance time to the
 remaining delay unless $\Lambda(x)>K$. The finite-set argument
-therefore gives the joint limit as first $X$ and then $K$ tend
-to infinity. The tail bound alone gives no estimate of order
+therefore gives the joint limit by letting first $X$ and then $K$
+tend to infinity. The tail bound alone gives no estimate of order
 $1/z$ for the mass of each head $z$.
 
 Leen's preprint \cite[Corollary~1.1 and Lemma~7.1]{leen2026brownian}
 also gives the weak limit in \cref{critical_time_law} after a
 change of clock. At $X=(4/3)^m$ the odd count at the first minimum
-has center $m$ and asymptotic Gaussian scale $\sqrt{2m}/(2\gamma)$,
-independently in the limit of the minimum and hence of the component.
-On cyclic components the odd count at cycle entry differs by a
-tight amount, as is seen by restricting the minimum to a finite set.
-Each complete lap contributes $1/p_C-\theta$ per odd departure
-to the logarithmic correction on average. The distinct sites before
-entry and in a partial lap contribute $O(\ln(m+1))$ in $m$ returns.
+has center $m$ and asymptotic Gaussian scale $\sqrt{2m}/(2\gamma)$.
+In the limit the normalized count is independent of the minimum
+and hence of the component. On cyclic components the odd count at
+cycle entry differs from the count at the first minimum by a tight
+amount. To see this, restrict the minimum to a finite set.
+Over a complete lap the mean contribution to the logarithmic
+correction is $1/p_C-\theta$ per odd departure. The distinct
+sites before entry and in a partial lap contribute $O(\ln(m+1))$
+in $m$ returns.
 For the growing moments one must control the tail beyond the
 moderate deviations in \cite[Theorems~10.7 and~10.11]{leen2026brownian}.
-In \cref{component_spectrum,critical_law_and_spectrum} the same
-distribution of cycle frequencies weighted by component densities
-is recovered from a difference of mean running maxima.
-The largest rise in \cref{largest_rise_law} concerns the ratio of two sites
-in time order. In the repeated walk model of Lagarias and Weiss
-\cite[\S2, Theorem~2.3]{lagarias1992} the walks from different starts
-are independent. The limsup of the logarithm of the maximum height
-divided by the logarithm of the start is two almost surely.
+In \cref{component_spectrum,critical_law_and_spectrum} we recover
+the same distribution of cycle frequencies, weighted by component
+densities, from a difference of mean running maxima.
+
+The largest rise in \cref{largest_rise_law} concerns the ratio of
+two sites in time order. In the repeated walk model of Lagarias
+and Weiss \cite[\S2, Theorem~2.3]{lagarias1992} the walks from
+different starts are independent. In this model the limsup of the
+logarithm of the maximum height divided by the logarithm of the
+start is two almost surely.
 
 \subsection{First visits at an exact date}
 
 For visitors to $1$ the periodic factor in
-\cref{theorem_arrival_profile} is Leen's
+\cref{theorem_arrival_profile} is the one obtained by Leen
 \cite[Theorem~A and Theorem~A.3]{leen2026}. His logarithmic
-correction is $-\log_2 D_x^{(1)}$. Its limiting measure before
-conditioning has mass $\rho$. Thus, in the notation of
-\cref{first_arrivals_uniform_local}, for shortcut time $H$,
+correction is $-\log_2 D_x^{(1)}$. Before conditioning, the
+limiting measure of this correction has mass $\rho$. Thus in the
+notation of \cref{first_arrivals_uniform_local}, for shortcut time $H$,
 \[
   3W_1(q)=\frac{2\gamma}{\theta}\rho\,\Omega_1(\theta q),
   \qquad q=\frac{H-\log_2 X}{\theta}.
 \]
-Indeed $3\cdot3^{-\{-q-\log_3u\}}=2^{[\theta q+\log_2u]_\theta}$
+Indeed,
+\[
+ 3\cdot3^{-\{-q-\log_3u\}}=2^{[\theta q+\log_2u]_\theta}
+\]
 except at the cuts $q+\log_3u\in\Z$, which have zero $\mu_1$ mass.
 The factor $\rho$ accounts for the conditioning on visits in Leen's
 formula.
 
-For both shortcut and ordinary time Leen obtains an error tending
+For both shortcut and ordinary time, Leen obtains an error tending
 to zero in $\ell^1$ over dates. The profiles have periods $\theta$
 and $\theta+1$, respectively, in the real phase variable.
-In any fixed central window he gives relative asymptotics
-outside $o(\sqrt{\ln X})$
-dates and a lower bound of order $X/\sqrt{\ln X}$ starts at
-\emph{each} date \cite[Corollary~A.4 and Theorem~A.5]{leen2026}.
-An excess of that same order at a single date would contribute
-only $O(1/\sqrt{\ln X})$ to the summed probability error.
-For the estimates before summation see
+In any fixed central window he gives relative asymptotics for
+all but $o(\sqrt{\ln X})$ dates. His lower bound of order
+$X/\sqrt{\ln X}$ starts holds at \emph{each} date in the window
+\cite[Corollary~A.4 and Theorem~A.5]{leen2026}.
+An excess of that order at a single date would contribute only
+$O(1/\sqrt{\ln X})$ to the summed probability error.
+For the estimates before summation, see
 \cite[\S5 and Proposition~8.2]{leen2026gaussian} and
 \cite[Lemma~2.1, Proposition~3.5 and Appendix~A]{leen2026}.
-A passage from those estimates to a single date must control
+To pass from those estimates to a single date, one must control
 the mass of shrinking intervals of corrections uniformly in their
 position and account for both ends of each octave.
 
 For fixed $y\in U_3$ and $v=\log_2(X/y)$, \cref{arrival_profile}
 gives absolute error $o(v^{-1/2})$ uniformly over all dates.
-This gives relative asymptotics throughout central windows but
-no relative estimate in the tails.
-We assign fixed coprime nonnegative integer costs to the even and
-odd departures up to the first shortcut visit. For even targets
-under $\Col$ see \cref{profile_ordinary}.
+This error yields relative asymptotics throughout central windows
+but no relative estimate in the tails. We assign fixed coprime
+nonnegative integer costs to the even and odd departures up to the
+first shortcut visit. For even targets under $\Col$, see
+\cref{profile_ordinary}.
 
 Leen also weights visitors to $1$ by $w(x/X)$
 \cite[Theorem~A.15]{leen2026}. His fixed nonnegative Borel weight
@@ -206,44 +260,46 @@ Mellin integral of $w$. The summed error for the Gaussian alone
 tends to zero exactly when all these products vanish. For
 $w=\ind_{(0,a]}$, $0<a\le1$, the cutoff changes from $X$ to $aX$.
 The phase shifts by $-\log_2a$ and the unconditioned main term
-acquires a factor $a$. Summing and dividing already treats any
-selection occupying a positive proportion of a central window at
-target $1$, since its probability stays bounded below.
-\Cref{conditional_start_law} also treats a single central date,
-where the denominator has order $v^{-1/2}$. The limiting law of
-$x/X$ at a fixed phase is singular, whereas any growing consecutive
-window of central dates gives the uniform law.
+acquires a factor $a$. At target $1$ we can sum the estimates over
+any selection of dates occupying a positive proportion of a central
+window and divide by the probability of that selection, which stays
+bounded below. \Cref{conditional_start_law} also treats a single
+central date, where the denominator has order $v^{-1/2}$. At a
+fixed phase the limiting law of $x/X$ is singular. Any growing
+window of consecutive central dates gives the uniform law.
 
 \subsection{The support of the correction}
 
-Leen \cite[version~2, Theorem~B]{leen2026structure} treats first
-attainment of the minimum of the entire orbit, both conditional
+Leen \cite[version~2, Theorem~B]{leen2026structure} studies the
+first time the orbit attains its global minimum, both conditional
 on a fixed minimum of positive probability and in the mixture over
-minima. This stopping rule agrees with first arrival at $1$ on
-visitors. For a general $y$ a first visit need not be a minimum.
-For example, the path from $5$ first visits $8$ after one step
-and has minimum $1$.
+minima. For visitors this time is the first arrival at $1$.
+A first visit to a general $y$ need not attain the minimum. For
+example, the orbit of $5$ first visits $8$ after one step and has
+minimum $1$.
 
-Under hypotheses on passage, invariant densities, terminal limits,
-orbit sparsity and synchronization in both position and count,
-u/lyapunov\_weaver
+The preprint of u/lyapunov\_weaver
 \cite[Theorem~1 and \S\S8--10]{lyapunovweaver2026terminal}
-obtains singular continuous terminal laws of exact dimension one
-for the positive-mass minimum classes. The laws have carriers of
-zero Hausdorff measure for gauges $r(\ln(1/r))^s$, $0\le s<1/2$.
-The profiles for the two clocks are continuous with variation
-$2P\ln2$ over a period $P$. At $1$ Leen gives the distributional
-derivative of the profile and a census argument for nonconstancy
+assumes conditions on passage, invariant densities, terminal limits,
+orbit sparsity and synchronization in both position and count.
+Under these conditions the terminal laws for the positive-mass
+minimum classes are singular continuous and have exact dimension one.
+They have carriers of zero Hausdorff measure for gauges
+$r(\ln(1/r))^s$, $0\le s<1/2$. The profiles for the two clocks
+are continuous with variation $2P\ln2$ over a period $P$. At $1$
+Leen gives the distributional derivative of the profile and a
+census argument for nonconstancy
 \cite[Proposition~3.9(b) and Corollary~6.1]{leen2026}.
 
 A carrier of length zero can have closure of positive length.
 For the logarithmic correction and a consequence of positive
-length see \cite[\S\S1 and~6]{lyapunovweaver2026terminal}.
-The preprint asks at the end of \S12 whether the closed support
+length of the closed support, see
+\cite[\S\S1 and~6]{lyapunovweaver2026terminal}.
+At the end of \S12 the preprint asks whether the closed support
 at $1$ has positive length. By \cref{arrival_support}, even the
 closure of the corrections of \emph{all} starts reaching a fixed
-positive $y$ has length zero. This answers the question at $1$
-since $u\mapsto-\log_2u$ is bi-Lipschitz on $[D_*,1]$.
+positive $y$ has length zero. The answer at $1$ is therefore
+negative, since $u\mapsto-\log_2u$ is bi-Lipschitz on $[D_*,1]$.
 We deduce nonconstancy from singularity using the derivative
 formula, as in \cite[\S10, (19)]{lyapunovweaver2026terminal}.
 The right endpoints of gaps in the closed support give the least
@@ -255,23 +311,61 @@ an unknown target up to the links in \eqref{decode_link} and
 distinguish finite mixtures even over several odd targets
 (\cref{decode_target,decode_odd_list}).
 
-The size of the interval containing the correction matters for
-recovery from one period. Nikzad, Frinkle and Bagherzadeh
+Recovery from one period depends on the width of the interval
+containing the correction. Nikzad, Frinkle and Bagherzadeh
 \cite[\S2.3, Corollary~2.21 and Theorem~2.22]{nikzad2026} give the
 stronger bound $4/3$ for the product over distinct odd sites greater
-than one on one orbit. They assume the two finite records in their
-(34)--(35), on delays and on the product at $993$. For ordinary
-time and the role of the endpoint see u/lyapunov\_weaver
-\cite[Theorem~1]{lyapunovweaver2026signed}, which also gives a
-proof on positive paths using a delay record. The use of later
-drops to control the cost of an odd step is related to the sliding
-minima in that work.
+than one on a single orbit. They assume the two finite records in
+their (34)--(35), one on delays and the other on the product at
+$993$. For ordinary time and the role of the endpoint, see
+u/lyapunov\_weaver \cite[Theorem~1]{lyapunovweaver2026signed}.
+That preprint also gives a proof on positive paths using a delay
+record. Our use of later drops to control the cost of an odd step
+is related to the sliding minima in that work.
 
-In \cref{conditional_high,conditional_product_bound} all finite
-checks are included. The bound $40/27$ suffices because the
-smallest ratio between successive scales at a fixed date is
-$3/2$. The estimate for large sites also applies to many orbits
-at once. We use it in \cref{cor_sparse_joint,endpoint_maximum}.
+We include all finite checks in
+\cref{conditional_high,conditional_product_bound}. The bound $40/27$
+suffices because the smallest ratio between successive scales at a
+fixed date is $3/2$. In \cref{cor_sparse_joint,endpoint_maximum} we
+apply the estimate for large sites to many orbits at once.
+
+\subsection{Zeros of Collatz polynomials}
+
+Hohertz and Kalantari \cite{hohertz2020} use the successive
+sites up to the first visit to one as coefficients of a polynomial.
+Hohertz \cite[Theorems~III and IV]{hohertz2022} characterizes
+the occurrence of zeros on $|z|=2$ and shows that the corresponding
+starts have density zero. We count only visitors and make no
+assumption about other starts. In the limiting law for a uniform
+visitor up to $X$, the greatest modulus is strictly below two
+almost surely. Its essential supremum is two.
+
+Questions 3--5 of \cite[\S5]{hohertz2022} concern zero-free regions,
+zeros near one and the coefficient criterion of Hughes and
+Nikeghbali \cite[Theorems~1 and~5]{hughes2007}. By
+\cref{decode_zero_disks} the accumulation set is the closed
+annulus $2/3\le |z|\le2$. In particular the zeros approach one
+from both sides of any parabola through it. If the closure
+of a disk lies in $|z|<2/3$, \eqref{decode_zero_finite} leaves
+only finitely many possible starts. One must still determine
+which of them visit one.
+
+The coefficient criterion fails at the original scale in both
+sampling schemes. Among fixed rescalings $P_x(vz)$ with $v>0$,
+it holds only for $v=2/\sqrt3$ when sampling by starting value
+and only for $v=2/\sqrt[4]3$ when sampling by degree
+(\cref{decode_zero_laws,decode_zero_fixed},
+\eqref{decode_zero_scale}).
+
+Kabluchko and Zaporozhets \cite[Theorems~2.9 and~2.10]{kabluchko2012}
+obtain rotationally invariant limits from exponential profiles
+of coefficients with independent random multipliers. In
+\cref{decode_zero_mixtures} the coefficients are successive sites
+of a single orbit. We prescribe the number of odd steps in each
+of several consecutive blocks. For a given limiting mixture of
+circles we bound the exponential growth rate of the number of
+starts at each degree. The bounds agree when all radii lie in
+$[2/3^{1/3},2]$.
 
 \subsection{Positive density and first visits}
 
@@ -282,9 +376,9 @@ ask whether, for each $a\in\Z$ prime to three, some $c_a>0$ gives
  \#\{x\in\Z: |x|\le X,\ T^j x=a\text{ for some }j\ge0\}
       \ge c_a X\qquad(X\ge |a|).
 \]
-For $a>0$ all these starts are positive, so
-\cref{theorem_b_densities}\textup{(1)} gives the positive case
-with $c_a=c/a$. El Jaouhari's preprint
+For $a>0$ every such start is positive, so
+\cref{theorem_b_densities}\textup{(1)} proves the bound for positive
+targets with $c_a=c/a$. El Jaouhari's preprint
 \cite[Theorems~A--B]{eljaouhari2026a} states the result for both
 signs and the consequent growth exponent one.
 
@@ -298,29 +392,30 @@ least $X^{0.84}$ starts for $X\ge X_0(a)$. Pratiher's preprint
 \cite[version~9, Theorem~7.6]{pratiher2026} states the analogous
 bound for each exponent strictly below $0.8812$.
 
-Mazur \cite[Theorem~1.1 and Corollary~1.2]{mazur2026c}
-gives positive lower density at each fixed $y\in U_3$ under $\Col$
-and deduces that density one of visitors implies convergence for
-every positive start. Apply the density bound at $2y$ to obtain
-positivity for $P(y)$, since even if the shortcut skips $2y$ it
-retains the next site $y$. See also Lau
+Mazur \cite[Theorem~1.1 and Corollary~1.2]{mazur2026c} gives
+positive lower density at each fixed $y\in U_3$ under $\Col$ and
+deduces that if the visitors have density one, every positive
+start converges. Applying the density bound at $2y$ gives positive
+lower density for $P(y)$, since even if the shortcut skips $2y$,
+it retains the next site $y$. See also Lau
 \cite[Corollary~1.6]{lau2026} for the density-one criterion.
 Valbuena \cite[Theorem~22]{valbuena2026october} gives
 $d(y)\gg1/y$ uniformly for $y\in U_3$, including periodic targets.
 
 The online preprint of u/fourier\_wren
 \cite[Theorem~1 and \S3]{fourierwren2026a} gives the cumulative
-bound uniformly for $y\in U_3$ and $X\ge y$. Its proof reduces to
-a nonperiodic unit below $22y$. Indeed, among the integral
-$(2^gy-1)/3$ with $1\le g\le6$ two are prime to three and at most
-one is periodic, since their next odd site is the odd part of $y$.
-Lifting the odd predecessors into $(X/2,X]$ by powers of two
-gives the interval count in Theorem~B(1), as explained before
+bound uniformly for $y\in U_3$ and $X\ge y$. Its proof reduces the
+problem to a nonperiodic unit below $22y$. Among the integer values
+of $(2^gy-1)/3$ with $1\le g\le6$, two are prime to three. At most
+one is periodic, since both have the odd part of $y$ as their next
+odd site. Lifting the odd predecessors into $(X/2,X]$ by powers of
+two gives the interval count in Theorem~B(1), as explained before
 \cref{predecessor_density_bound}.
-Existence of the densities in B(1)--(2) follows separately from
-\cite[Proposition~5 and Theorem~16]{valbuena2026basins} or
-\cref{landing_law}. For B(2) the least member $b$ of a nonempty
-invariant set is odd, so $Tb\le2b$ is prime to three and the set
+
+The existence of the densities in B(1)--(2) follows independently
+from \cite[Proposition~5 and Theorem~16]{valbuena2026basins} or
+\cref{landing_law}. For B(2), the least member $b$ of a nonempty
+invariant set is odd. Hence $Tb\le2b$ is prime to three and the set
 contains $P(Tb)$. For $3\mid y$ the only predecessors are doublings.
 
 \subsection{Deadlines and entrance distributions}
@@ -333,19 +428,19 @@ gives at least $\lfloor Xy^{-25/11}/D\rfloor$ odd starts $x<X$
 reaching $y$ within $10.46\ln(x/y)$ ordinary steps, with an
 explicit absolute $D$. For each fixed $y\in U_3$, Shaik
 \cite[Theorem~I.2]{shaik2026} gives an effective positive lower
-density bound for success by $c\ln x$ ordinary steps, uniform
-in $c>3/\ln(4/3)$.
+density bound for starts that reach the target within $c\ln x$
+ordinary steps, uniformly in $c>3/\ln(4/3)$.
 
-Banthia gives explicit constants for first entrance
+Banthia states explicit constants for first entrance
 \cite[Landings/\allowbreak Landing.lean, lines~63--67]{banthia2026}.
-Take $y\in U_3$ and integers $B,X$ with $y\le B<2y$.
+Let $y\in U_3$ and let $B,X$ be integers with $y\le B<2y$.
 For sufficiently large $X/y$, at least $cX/y$ odd starts
 $x\in(X/3,X)$ first enter $[1,B]$ at $y$ within
-$\lfloor10.42818\ln(x/y)\rfloor$ ordinary steps. For the definitions
+$\lfloor10.42818\ln(x/y)\rfloor$ ordinary steps. For the definitions,
 see \cite[Landings/\allowbreak FirstAt.lean, lines~18--22]{banthia2026}.
-For fixed $1\le y\le B$ the limiting proportion of starts
-first entering at $y$ is the same on each fixed progression.
-It is positive exactly for $3\nmid y$ and $B<2y$
+For fixed $1\le y\le B$ the limiting proportion of starts first
+entering at $y$ is the same on every fixed progression. This
+proportion is positive exactly for $3\nmid y$ and $B<2y$
 \cite[Results.lean, lines~58--66]{banthia2026}.
 
 El Jaouhari \cite[Theorem~C]{eljaouhari2026c} gives $\gg X/y$
@@ -360,147 +455,182 @@ is sufficiently large, with both counts in central windows.
 \Cref{theorem_entrance_rate} concerns the entire distribution
 of first entrance into $[1,R]$, including failure. We sample
 uniformly through $X=R2^h$ for integer $R\ge1$ and real $h\ge1$.
-For comparison, Berkes and Borda
-\cite[p.~2]{berkesborda2022} review the bound $O(n^{-1/(2\tau)})$
-in Kolmogorov distance to uniform measure for walks on the circle
-with steps $\alpha Z_i$, where the $Z_i$ are independent copies
-of a nonconstant integer random variable with finite second moment
-and $\inf_{k\ge1} k^\tau\|k\alpha\|>0$.
-For the connection in renewal theory between Diophantine
-conditions and the zeros of one minus a Fourier--Laplace transform
-see Boyer \cite[Proposition~2.18]{boyer2015}.
-Here the two possible logarithmic increments $-1,\theta-1$
-lead to the equation $2^{-s}+(3/2)^s=2$ in
-\cref{entrance_harmonics}. By \cref{entrance_powers} the condition
-with $\alpha=\theta$ is necessary and sufficient for the bound
-$O(h^{-1/(2\tau)})$ in total variation uniformly over $R$, for each
-$\tau\ge1$. The upper bound holds for first entrance into
-any set of at most $R$ positive integers. The lower estimate
-uses $R\to\infty$ at fixed $h$ for the intervals $[1,R]$.
-It gives no lower rate at $R=1$.
+Berkes and Borda \cite[p.~2]{berkesborda2022} review the bound
+$O(n^{-1/(2\tau)})$ in Kolmogorov distance to uniform measure for
+walks on the circle with steps $\alpha Z_i$. Here the $Z_i$ are
+independent copies of a nonconstant integer random variable with
+finite second moment, and the Diophantine condition is
+\[
+ \inf_{k\ge1} k^\tau\|k\alpha\|>0.
+\]
+For the connection in renewal theory between Diophantine conditions
+and the zeros of one minus a Fourier--Laplace transform, see Boyer
+\cite[Proposition~2.18]{boyer2015}.
+
+In our problem the two possible logarithmic increments $-1,\theta-1$
+lead to the equation
+\[
+ 2^{-s}+(3/2)^s=2
+\]
+in \cref{entrance_harmonics}. By \cref{entrance_powers}, the
+Diophantine condition with $\alpha=\theta$ is necessary and
+sufficient for the bound $O(h^{-1/(2\tau)})$ in total variation
+uniformly over $R$, for each $\tau\ge1$. The upper bound holds for
+first entrance into any set of at most $R$ positive integers.
+The lower bound uses $R\to\infty$ at fixed $h$ for the intervals
+$[1,R]$. It gives no lower rate at $R=1$.
 
 \subsection{First visits with both counts specified}
 
-Assume the estimates for the selected blocks of El Jaouhari
-\cite[Lemmas~4.2--4.3]{eljaouhari2026} used by u/fourier\_wren
-\cite[\S4.3, (4.3)]{fourierwren2026a} and u/lyapunov\_weaver
-\cite[Lemma~13 and Appendix~A, (60)]{lyapunovweaver2026d}.
-We deduce Theorem~F(2) and then compare the ranges in B(3).
-For positive inverse gaps $g_1,\ldots,g_k$ use the partial sums
-$s_i$ and offsets $Y_i$ of \cref{ll_words_progressions}.
-For all large $k$, $|d-2k|\le C\sqrt k$ and every $z$ in one fixed
-invertible class $z_0\bmod3^q$, one retains
-$\gg_C 2^d3^{-k}/\sqrt k$ distinct words satisfying
+For this comparison only, we assume El Jaouhari's estimates
+for selected blocks \cite[Lemmas~4.2--4.3]{eljaouhari2026}.
+Both u/fourier\_wren \cite[\S4.3, (4.3)]{fourierwren2026a}
+and u/lyapunov\_weaver
+\cite[Lemma~13 and Appendix~A, (60)]{lyapunovweaver2026d}
+use these estimates. We deduce Theorem~F(2) from them and
+compare the resulting ranges of moduli with those in B(3). For positive inverse gaps $g_1,\ldots,g_k$ we
+use the partial sums $s_i$ and offsets $Y_i$ of \cref{ll_words_progressions}.
+For all sufficiently large $k$, every duration with $|d-2k|\le C\sqrt k$
+and every $z$ in one fixed invertible class $z_0\bmod3^q$, the
+selection retains $\gg_C 2^d3^{-k}/\sqrt k$ distinct words satisfying
 \[
  s_k=d,\qquad Y_k\equiv z\pmod{3^k},\qquad Y_k\le B_0 .
 \]
-Lemma~13 states this for $C=2$. For any fixed $C$ use (4.3) before
-the final change of target. Each word has weight $2^{-d}$ and
-$2^{-d}\binom{d-1}{k-1}\asymp_C k^{-1/2}$ is the total-duration
-mass. Its ratio under bounded shifts of $k,d$ tends uniformly to
-one by cancellation of factorials. The initial class and constants
-may depend on $C$.
+Lemma~13 states this bound for $C=2$. For any fixed $C$ we use
+(4.3) before the final change of target. Each word has weight
+$2^{-d}$, and the probability of the prescribed total duration is
+\[
+ 2^{-d}\binom{d-1}{k-1}\asymp_C k^{-1/2}.
+\]
+Under bounded shifts of $k,d$, the ratio of the shifted probability
+to the original one tends uniformly to one by cancellation of
+factorials. The initial class and constants may depend on $C$.
 
-Of the first $i$ gaps, the $r$ in completed blocks take at least
-$1.9r$ steps. Including any free end, $i-r\le 2b_j$ for the next
-block length $b_j$. Since $b_{j+1}=b_j+\lfloor b_j/100\rfloor$,
-we have $2b_j\le2b_0+0.02r$. Thus
-$s_i\ge i+0.9r\ge1.88i-O(1)$ and $3^i2^{-15s_i/16}\le B_1$
-for a fixed $B_1\ge1$.
+Of the first $i$ gaps, let $r$ be the number in completed blocks.
+These gaps take at least $1.9r$ steps. Counting any free end,
+we have $i-r\le 2b_j$ for the next block length $b_j$.
+Since $b_{j+1}=b_j+\lfloor b_j/100\rfloor$, we have
+$2b_j\le2b_0+0.02r$. Thus
+\[
+ s_i\ge i+0.9r\ge1.88i-O(1)
+\]
+and hence $3^i2^{-15s_i/16}\le B_1$ for a fixed $B_1\ge1$.
 
-Fix $A,K_0>0$ and take $|H-2n|\le A\sqrt n$ and
-$2^{-K_0\sqrt n}\le\zeta\le1/4$.
-Use $C>A+K_0+2$. For $y\in U_3$ choose
-$g=\log_2(1/\zeta)+O(1)$ with
+Fix $A,K_0>0$ and suppose that $|H-2n|\le A\sqrt n$ and
+$2^{-K_0\sqrt n}\le\zeta\le1/4$. Choose $C>A+K_0+2$. For
+$y\in U_3$ we choose $g=\log_2(1/\zeta)+O(1)$ so that
 \[
  z=(2^gy-1)/3\equiv z_0\pmod{3^q},\qquad
  2^{-g}(1+3B_0)<\zeta,\qquad z-B_0>B_1\,2^{g/16}y .
 \]
-This uses the order $2\cdot3^q$ of two modulo $3^{q+1}$
-\cite[proof of Lemma~3.1]{wirsching1996}. Set
-$k=n-1$, $d=H-g$, so $|d-2k|\le C\sqrt k$ for large $n$.
+The choice of gap uses the order $2\cdot3^q$ of two modulo
+$3^{q+1}$ \cite[proof of Lemma~3.1]{wirsching1996}. With
+$k=n-1$ and $d=H-g$, we have $|d-2k|\le C\sqrt k$ for large $n$.
 The inverse sites $2^{s_i}3^{-i}(z-Y_i)$ exceed
-$2^{(g+s_i)/16}y$. Intermediate doublings preserve the inequality.
-One odd step and $g-1$ halvings take $z$ to $y$, also when $y$ is even.
-By \cref{ll_words_progressions} the starts are distinct and equal
-to $(y-2^{-g}(1+3Y_k))Z$, where $Z=2^H/3^n$. This gives
-$\gg\zeta Z/\sqrt n$ strict first arrivals in $((y-\zeta)Z,yZ)$,
-including F(2) at fixed $\zeta$.
+$2^{(g+s_i)/16}y$, and intermediate doublings preserve this
+inequality. One odd step and $g-1$ halvings take $z$ to $y$, including
+the case of even $y$. By \cref{ll_words_progressions} the starts are
+distinct and have the form
+\[
+ (y-2^{-g}(1+3Y_k))Z,
+\]
+where $Z=2^H/3^n$. We obtain $\gg\zeta Z/\sqrt n$ strict first
+arrivals in $((y-\zeta)Z,yZ)$. For fixed $\zeta$ this gives F(2).
 
-For B(3) put $R=X/y$, $L=\log_2 R$. Take fixed $0<\zeta,\delta\le1/4$ with
-$(1-\zeta)2^{-\delta}>\alpha$. Put $H=\lfloor L+\theta n\rfloor$
+For B(3) let $R=X/y$ and $L=\log_2 R$. Fix $0<\zeta,\delta\le1/4$
+with $(1-\zeta)2^{-\delta}>\alpha$. Set $H=\lfloor L+\theta n\rfloor$
 and restrict $\theta(n-L/(2\gamma))/\sqrt L$ to a closed interval
 of positive length inside $(u_1,u_2)$. Irrational rotation gives
 $\gg\sqrt L$ choices with $\{L+\theta n\}\in(\delta/2,\delta)$.
-Then $H-2n=O(\sqrt n)$ and $H-L/\gamma=\theta(n-L/(2\gamma))+O(1)$.
-The source interval lies strictly inside $(\alpha X,X]$ with fixed
-relative slack. The sets of starts are disjoint by first arrival,
-giving $\gg R$ starts in all.
+Then $H-2n=O(\sqrt n)$ and
+\[
+ H-L/\gamma=\theta(n-L/(2\gamma))+O(1).
+\]
+The source interval lies inside $(\alpha X,X]$ with a fixed relative
+margin at both ends. Since we count first arrivals, the sets of starts
+are disjoint and give $\gg R$ starts in all.
 
 For prescribed classes, u/lyapunov\_weaver and u/fourier\_wren
 \cite[Lemma~7, (76)--(79)]{lyapunovweaver2026e} allow every lift
-of a fixed invertible class to depth $k+h$, $h\le c_1k$, at cost
-$3^{-h}$ in the lower bound. Again the printed width is two.
-Assume this estimate for the selected family at any fixed width,
-using the duration comparison above in (75) and (79). The free
-end in (78) still has length below twice the next block length.
-To impose $x\equiv b\bmod3^h$ take the lift
-$Y_k\equiv z-3^k2^{-d}b\bmod3^{k+h}$.
+of a fixed invertible class to depth $k+h$, $h\le c_1k$, at a cost
+of a factor $3^{-h}$ in the lower bound. The stated width is again
+two. We assume this estimate for the selected family at any fixed
+width, using the duration comparison above in (75) and (79).
+The free end in (78) still has length below twice the next block
+length. To impose $x\equiv b\bmod3^h$ we use the lift
+\[
+ Y_k\equiv z-3^k2^{-d}b\bmod3^{k+h}.
+\]
 
 For $m=2^j3^r$ with $j+r\le c_2 L$ and $c_2$ sufficiently small,
 write $p$ for the odd count of the prescribed binary prefix. By
-\cref{ll_words_progressions} it leaves one class modulo $3^{p+r}$.
-Use the preceding count with $H-j,n-p$ in place of $H,n$.
-The balance in B(3) keeps the new pair central, with $k\asymp L$
-and $h=p+r\le c_1k$. This gives $\gg Z/(m\sqrt L)$ starts per pair
-since $Z$ is replaced by $3^p2^{-j}Z$. Restoring the prefix shifts
-the source interval down by less than $2^j=o(X)$. The prefix sites
-are at least $x2^{-j}>2^{H/16}y$ if $c_2<1-1/(16\gamma)$.
+\cref{ll_words_progressions} this prefix leaves one class modulo
+$3^{p+r}$. We apply the preceding count with $H-j,n-p$ in place
+of $H,n$. The balance condition in B(3) keeps the new pair in the
+central range, with $k\asymp L$ and $h=p+r\le c_1k$. We obtain
+$\gg Z/(m\sqrt L)$ starts per pair since $Z$ is replaced by
+$3^p2^{-j}Z$. Restoring the prefix shifts the source interval
+down by less than $2^j=o(X)$. Each prefix site is at least
+$x2^{-j}>2^{H/16}y$ if $c_2<1-1/(16\gamma)$.
 
-Separately, let $2\le m\le2^{c_3\sqrt L}$ with $c_3$ small.
-At $t=\lfloor c_2 L\rfloor$ the block bound in the preprint of
-u/functor\_vector \cite[Theorem~1]{functorvector2026tails} and the
-binomial law give a positive fraction of classes modulo $2^t$ on
-which all $m$ translates $x,\ldots,x+m-1$ coalesce by $t$ and
-$|2J_t(x)-t|\le K_1\sqrt L$ for a large fixed $K_1$. Indeed the
-failure probability is $O(\ln m/\sqrt t)$, and the test depends
-only on those bits. Summing the preceding binary bound
-$\gg R/2^t$ in each such class gives $\gg R$ starts. Shift each
-upward by less than $m$ into the prescribed class. The interval
-has room for the shift. The prefix bound still applies and the
-later sites agree. Multiplicity is at most $m$, giving $\gg R/m$ starts.
-The two ranges are separate. With the balance in B(3),
-\cref{landing_small_moduli} allows all $m\le R^{\delta_0}$ with
-an effective threshold. For $m\le R^{1-\epsilon}$ with the stated
-prime support, \cref{class_supply_completion} uses the Subspace
-Theorem and gives no effective threshold in general.
+For a second range of moduli, let $2\le m\le2^{c_3\sqrt L}$ with
+$c_3$ small. At $t=\lfloor c_2 L\rfloor$ the block bound in the
+preprint of u/functor\_vector \cite[Theorem~1]{functorvector2026tails}
+and the binomial law give a positive fraction of classes modulo
+$2^t$ on which all $m$ translates $x,\ldots,x+m-1$ coalesce by
+$t$ and $|2J_t(x)-t|\le K_1\sqrt L$ for a large fixed $K_1$.
+Indeed, the probability of failure to coalesce is $O(\ln m/\sqrt t)$,
+and the test depends only on those bits. Summing the preceding
+binary bound of $\gg R/2^t$ starts per class over these classes
+gives $\gg R$ starts. We shift each start upward by less than $m$
+into the prescribed class. The margin at the upper endpoint allows
+this shift. The prefix bound still applies, and the later sites
+agree. Each shifted start has at most $m$ preimages, so we obtain
+$\gg R/m$ starts.
+
+The two arguments cover separate ranges. Under the balance condition
+in B(3), \cref{landing_small_moduli} allows all $m\le R^{\delta_0}$
+with an effective threshold. For $m\le R^{1-\epsilon}$ with the
+stated prime support, \cref{class_supply_completion} uses the
+Subspace Theorem and gives no effective threshold in general.
 
 \subsection{Pairs and intervals of starts}
 
 Garner \cite[Theorem~1]{garner1985} constructed families of adjacent
 starts that meet. Elia and Tucker \cite[Theorem~4.1]{eliatucker2015}
 found other patterns. Gao's dyadic question \cite[pp.~264--265]{gao1993}
-uses an ordinary deadline, equal halving counts and avoidance of $1$. The
-preprints of Said Duran \cite[Theorems~A--B]{saidduran2026gao} and
-Leen \cite[Theorem~A]{leen2026rates} give density one and the leading
-constant of the deficiency, respectively. In his preprints Leen gives
-a uniform translation bound \cite[Theorem~1.5]{leen2026quantitative},
-exact tails for fixed admissible affine states
-\cite[Theorems~7.2--7.3]{leen2026rates} and a relative estimate for
-nonzero integer translations from equal counts at time $t$ when
-$\ln(2+|I|)=o(t)$ \cite[Theorem~9.4 and Corollary~9.5]{leen2026late}.
+requires an ordinary deadline, equal halving counts and avoidance
+of $1$. Said Duran's preprint \cite[Theorems~A--B]{saidduran2026gao}
+gives density one, and Leen's preprint \cite[Theorem~A]{leen2026rates}
+gives the leading constant of the deficiency. Leen's preprints
+also give a uniform translation bound
+\cite[Theorem~1.5]{leen2026quantitative}
+and exact tails for fixed admissible affine states
+\cite[Theorems~7.2--7.3]{leen2026rates}. For equal initial counts and a nonzero integer shift $I$,
+his relative estimate for failure to coalesce by time $t$
+holds when $\ln(2+|I|)=o(t)$
+\cite[Theorem~9.4 and Corollary~9.5]{leen2026late}.
 
-The uniform upper bound of Theorem~C is in the online preprint of
-u/lyapunov\_weaver \cite[Lemma~2]{lyapunovweaver2026blocks}. The
-lower bound follows by reflection for the simple walk of changes
-of the count difference. From equal counts a nonzero intercept
-forces a first move after its initial factors of two are removed.
+The departure constant in \cref{pair_absolute_gap} is Leen's
+$h$ for integer states. We allow the initial count gap and the
+translation to vary together. For positive integer starts,
+\cref{pair_law_fixed_shift} gives a relative estimate for the
+probability of never coalescing with the specified offset and the
+joint law of the two labels on that event.
 
-For the limit in C, take fair binary digits and let $H$ be the
-first tie $J_H(x)=d+J_H(y)$, $A$ the first tie with equal sites,
-and $I_H=T^Hy-T^Hx$ the intercept at the first tie. The preprint
-of u/functor\_vector \cite[Lemmas~3--4]{functorvector2026tails}
-gives, uniformly in $d\ge0$ and integer $I$,
+The uniform upper bound of Theorem~C appears in the online preprint
+of u/lyapunov\_weaver \cite[Lemma~2]{lyapunovweaver2026blocks}.
+The lower bound follows by reflection for the simple walk obtained
+by recording each change in the count difference. When the counts
+are equal, a nonzero intercept forces a first move once its initial
+factors of two have been removed.
+
+For the limit in C, take fair binary digits. Let $H$ be the first
+time the counts tie, $J_H(x)=d+J_H(y)$, and let $A$ be the first
+tie at which the sites also agree. Write $I_H=T^Hy-T^Hx$ for the
+intercept at the first tie. The preprint of u/functor\_vector
+\cite[Lemmas~3--4]{functorvector2026tails} gives, uniformly in
+$d\ge0$ and integer $I$,
 \[
  \Pr(H>m)=\operatorname{erf}(d/\sqrt m)+o(1),\qquad
  \E|I_H|^r\le C_r+(|I|/3^d)^r\quad(0<r<1).
@@ -512,46 +642,126 @@ On the fresh bits at $H$, Leen's translation bound
  \sqrt{\frac{1+\ln(1+\E|I_H|^r)}{t}}
  \ll_r\sqrt{\frac{1+\ln(2+|I|/3^d)}{t}} .
 \]
-Under the hypotheses of the limit in C, take $t=\lfloor\delta m\rfloor$
+Under the hypotheses of the limit in C, let $t=\lfloor\delta m\rfloor$
 for fixed $0<\delta<1$. Then
-$\Pr(H>m)\le\Pr(A>m)\le\Pr(H>m-t)+o(1)$.
+\[
+ \Pr(H>m)\le\Pr(A>m)\le\Pr(H>m-t)+o(1).
+\]
 Letting $\delta\downarrow0$ gives the limit on a complete binary
 period by \cref{pair_low_digits}.
 
-For $D\ge2$ consecutive starts the online preprint of
+For $D\ge2$ consecutive starts, the online preprint of
 u/functor\_vector \cite[Theorem~1]{functorvector2026tails} gives
-failure probability of order $\min(1,\ln D/\sqrt{t+1})$ at a
-finite deadline $t$ on fair bits. For $x$ uniform through $X$
-put $m=\min(t,\lfloor\log_2 X\rfloor)$. Periodicity at $m$ and
-persistence give the upper bound $O(\min(1,\ln D/\sqrt{m+1}))$
-for failure by $t$, including $t=\infty$. The reverse bound for
-eventual failure in \cref{short_intervals_window} uses continuation
-on integers. For general $D$ apply that lower bound to the first
+a failure probability of order $\min(1,\ln D/\sqrt{t+1})$ at a
+finite deadline $t$ on fair bits. For $x$ uniform through $X$,
+let $m=\min(t,\lfloor\log_2 X\rfloor)$. Periodicity at $m$ and
+persistence of coalescence give the upper bound
+$O(\min(1,\ln D/\sqrt{m+1}))$ for failure by $t$, including
+$t=\infty$. The lower bound for eventual failure in
+\cref{short_intervals_window} uses continuation on integers.
+For general $D$ we apply that bound to the first
 $2^{\lfloor\log_2D\rfloor}$ starts.
 
 In proving near-total agreement of ordinary values at time $2h$,
 Leen's preprint \cite[proof of Theorem~7.1]{leen2026quantitative}
 bounds the mean fraction still separated in site or count at
-shortcut time $h$. \Cref{short_intervals_law} compares the logarithm
-of the exceptional fraction with that of the fraction accounted
-for by counted blocks in a single other class. The preprint of
-u/lean\_assurance\_lab \cite[main display]{leanassurancelab2026disagreements}
-counts disagreements of binary marks at fixed affine starts.
-The mark of visiting $5$ differs at
-$4$ and $5$, although their sites and odd counts agree at time three.
+shortcut time $h$. In \cref{short_intervals_law} we compare the exceptional fraction
+with the largest fraction of the interval covered by blocks
+that coalesce early and belong to a single class other than
+that of the initial site. The two rescaled negative logarithms converge
+jointly in law to the same random variable.
+
+Frinkle and Nikzad \cite[Theorem~7.5]{frinkle2026streaks} show that
+two starts that visit one coalesce exactly when their charges agree.
+They ask \cite[\S9]{frinkle2026streaks} whether every negative
+charge occurs and how the lengths of runs of one charge are
+distributed in a growing dyadic shell. The bounds for first visits
+in \cref{ph_off_center} give a linear bound for the least charge
+under a constraint on the odd count (\cref{charge_minimum}).
+For each fixed charge, \cref{charge_runs} gives an asymptotic count
+and the limiting length law of a uniformly chosen run. The first-visit
+measure gives the frequency of the charge. To count boundaries we
+also need the joint law of the odd counts while the paths are separate.
+
+The preprint of u/lean\_assurance\_lab
+\cite[main display]{leanassurancelab2026disagreements} counts
+disagreements of binary marks at fixed affine starts. The indicator
+of visiting $5$ takes different values at $4$ and $5$, although
+the two orbits agree in site and odd count at time three.
+
+\subsection{Individual Fourier coefficients of a late parity}
+
+At frequencies $c3^j$ with fixed $c$ prime to six and
+$j=k/2+O(\sqrt k)$, u/fourier\_wren and u/lyapunov\_weaver
+\cite[Theorem~1.1]{rstation95} give a binomial profile for the
+Fourier coefficients of $(-1)^{T^k x}$. The online preprint of
+u/lean\_assurance\_lab \cite[C1354]{rstation353} gives a nonzero
+leading constant for some such $c$. Together these results give
+a lower bound of order $k^{-1/2}$ for the largest coefficient.
+Whitesides \cite[Theorem~1a(2)]{whitesides2026} reports
+$|G_1|>0.22809$. We follow his strategy of using a polynomial
+majorant, finite bands and orthogonality on powers of three.
+Our separate integer calculation also determines the sign of each
+coordinate (\cref{late_explicit_profile}). For growing $c$ we
+determine the sharp order of the profile in terms of the number
+of bits and the exact range of uniformity in the larger windows
+(\cref{late_shifted_profile,late_two_powers,late_profile_range}).
+
+u/cassian\_mahler \cite[\S7, item~1]{rstation384} asks whether
+the matching upper bound holds at all frequencies.
+\Cref{late_parities_character} gives this bound for every
+nonconstant dyadic character of $T^k x$, uniformly in the
+denominator. We pair the reversed bits in the count decomposition
+of \cite[\S2]{rstation95}. In the triangle argument after Tao
+\cite[\S7]{tao2022}, we use the same height of the walk for all
+counts.
+
+For centered inputs of unit $L^2$ norm the worst case has order
+$k^{-1/4}$ by \cite[Theorem~1]{rstation384}.
+\Cref{late_parities_norms} recovers this order at $p=2$ and
+gives the dependence on the $\ell^p$ norm of the input Fourier
+coefficients for every $1\le p\le\infty$. The proof of sharpness
+is independent of the profile results.
 
 \subsection{Rational values of free words}
 
-For a binary word $w$ of length $n$, distinguish the affine map
-$b\mapsto(3^{|w|_1}b+N(w))/2^n$ from its value at one integer $b$.
-Lagarias \cite[Theorem~2.1 and Corollary~2.1a]{lagarias1990}
-gives the numerator in the rational return equation and proves
-that $N(w)$ determines the positions of the ones given their
-number. This also follows from the parity bijection of Terras
+For a binary word $w$ of length $n$, we distinguish the affine map
+\[
+ b\mapsto(3^{|w|_1}b+N(w))/2^n
+\]
+from its value at one integer $b$. Lagarias
+\cite[Theorem~2.1 and Corollary~2.1a]{lagarias1990} gives the
+numerator in the rational return equation and proves that $N(w)$
+determines the positions of the ones once their number is fixed.
+The same conclusion follows from the parity bijection of Terras
 and Everett \cite[Theorem~1.2 and Corollary~1.3]{terras1976},
-\cite[Theorem~1]{everett1977}. Indeed $-3^{-|w|_1}N(w)$ recovers
-the starting residue modulo $2^n$. Thus a coincidence of values
-at $b$ requires different counts.
+\cite[Theorem~1]{everett1977}. Indeed, $-3^{-|w|_1}N(w)$ recovers
+the starting residue modulo $2^n$. Thus distinct words with equal
+values at $b$ must have different counts.
+
+The Equidistribution Conjecture of Lagarias
+\cite[\S4.1, (4.2a)--(4.2b)]{lagarias1990} bounds the largest
+residue class of $N(w)$ over \emph{all} length-$n$ words.
+The estimate fails on both sides of $M=2^n$, even after fixing
+the weight and requiring primitive words in distinct rotation
+classes (\cref{word_value_residues}). In these examples the
+modulus grows exponentially with the length. The online preprint
+of u/konan108 \cite[Theorem~1]{rstation245} treats a fixed
+$M\ge5$ dividing $2^n-3^k$. At weight $k$, with $k/n$ in a
+compact subinterval of $(0,1)$, the proportion in the zero
+class tends to $1/M$ exponentially fast. The same conclusion
+holds for primitive words alone.
+
+Allowing the divisor to vary with $n$, Hong
+\cite[Lemma~9 and Theorem~11]{hong2026cycles} bounds the moments
+of $\gcd(N(w),2^n-3^k)$ over all words of a given weight $k$
+with $1/2\le k/n<\log_3 2$. When the upper exponential rate is
+positive, his examples attaining it are proper powers. In \cref{cor_cycles_primitive_moments}
+we obtain the same rate for the average over primitive words alone.
+At $k=\lfloor n\log_3 2\rfloor$ our primitive examples disprove
+the entropy conjecture of u/konan108 \cite[\S6]{rstation245} and
+give a negative answer to Hong's question
+\cite[\S8, condition~(M)]{hong2026cycles}.
 
 The coincidence at $b=1$ preceding \cref{theorem_k_word_values}
 follows from Lagarias's example after Corollary~2.1a
@@ -559,19 +769,20 @@ follows from Lagarias's example after Corollary~2.1a
 \[
           N(10001)=2^4+3=2^2+2\cdot3+3^2=N(11100).
 \]
-These words give $19/32$ at zero. The first branch takes zero to
-$1/2$. Halving $1$ also gives $1/2$, so the words $00001$ and
-$01100$ give the same value at $1$.
+Both words give $19/32$ at zero. Their common first letter takes
+zero to $1/2$. Halving $1$ also gives $1/2$, so replacing that
+letter by a zero gives the words $00001$ and $01100$ with equal
+values at $1$.
 
 In \cref{theorem_k_word_values} the branches are free and only
 one word gives an integer. The Gaussian transition concerns the
 fraction of distinct rational values as $b$ varies with $n$.
 The proof in \cref{word_value_window} bounds multiplicities by
-comparing several actual paths on common bits. For the second
-part take $n=k+m$ and $b=x+2^k$. Requiring the denominator to
-divide $2^m$ fixes just the actual $k$-letter prefix at $x$
-by \cref{word_value_prefix}. The two choices of $m$ therefore
-test the same odd count $J_k(x)$ at different thresholds.
+comparing several actual paths on common bits. For the second part
+let $n=k+m$ and $b=x+2^k$. Requiring the denominator to divide
+$2^m$ fixes only the actual $k$-letter prefix at $x$, by
+\cref{word_value_prefix}. The two choices of $m$ therefore test
+the same odd count $J_k(x)$ at different thresholds.
 
 \subsection{Marks at related starts}
 
@@ -582,50 +793,65 @@ is the fraction of variance retained by observing the other digits
 \cite[(2.9)]{garban2010}. Tsirelson's preprint
 \cite[Proposition~1.3 and (1.4)]{tsirelson1999} identifies a projected
 spectral sample for coalescing walks with the zeros of a walk run
-backwards at double speed from a uniform time. For the Brownian
-version see Tsirelson
-\cite[\S7d]{tsirelson2004} and for the reversal of reflected and
-absorbed transitions see Warren and Watanabe
-\cite[Theorem~1.2 and Lemma~3.1]{warren2004}. Parts (1) and (5)
-of Theorem~D use ordinary digits of one integer. Time runs back from $1$, and
-erasing $[a,b)$ tests the enlarged interval $(\gamma a,b)$ in
-reversed time. For one interval the answer is L\'evy's last-zero
-law \cite[(44)]{levy1940}. The arcsine laws in Leen's preprint
-\cite[Corollary~1.2(c)]{leen2026brownian} concern the fraction of
-time above the trend and the relative time of greatest lag up to
-the first minimum.
+backward at double speed from a uniform time. For the Brownian
+version, see Tsirelson \cite[\S7d]{tsirelson2004}. For the reversal
+of reflected and absorbed transitions, see Warren and Watanabe
+\cite[Theorem~1.2 and Lemma~3.1]{warren2004}.
 
-Once the limiting set in D(5) is identified, its geometric number
-of components follows from Gnedin and Pitman
+Parts (1) and (5) of Theorem~D use ordinary digits of one integer.
+Time runs back from $1$, and erasing $[a,b)$ tests the enlarged
+interval $(\gamma a,b)$ in reversed time. For one interval this
+gives L\'evy's last-zero law \cite[(44)]{levy1940}. The arcsine
+laws in Leen's preprint \cite[Corollary~1.2(c)]{leen2026brownian}
+concern the fraction of time above the trend and the relative time
+of greatest lag up to the first minimum.
+
+Once we identify the limiting set in D(5), the geometric law for
+its number of components follows from Gnedin and Pitman
 \cite[\S8.3]{gnedin2005}. In the coordinate $-\ln(1-s)$ the
 Brownian zeros form the closed range of an increasing process
 killed at rate one. Jumps larger than $\ln(1/\gamma)$ open gaps
-between components. Their rate is $(1-\gamma)^{-1/2}-1$, so the
-probability of killing before the next gap is $\sqrt{1-\gamma}$.
+between components. These jumps have rate $(1-\gamma)^{-1/2}-1$,
+so the probability of killing before the next gap is $\sqrt{1-\gamma}$.
 The same representation factors the law of successive gap endpoints.
-\Cref{spectral_sample_block_cost} counts the groups of Walsh terms
-needed to retain a given fraction of the variance, grouping terms
-by the set of digit blocks they use.
+\Cref{spectral_sample_block_cost} groups Walsh terms by the set of
+digit blocks they use and counts the groups needed to retain a
+given fraction of the variance.
 
-For D(3), agreement of the same mark in density when the nonconstant
-parts have ratio $2^a3^c$, $a,c\in\Z$, follows from Said Duran's
-finite tests \cite[Corollary~C]{saidduran2026gao}. By
-\cref{pair_low_digits}, failure of neighbors to coalesce by $m$
-depends only on residues modulo $2^m$. The bad residues have
-Haar mass tending to zero. For a polynomial $P$ as in D(3), the
-limiting failure frequency at $P(x)$ for fixed $m$ is their mass
-under the image of $2$-adic Haar measure by $P$. This image is
-absolutely continuous since on small enough balls away from the
-finitely many zeros of $P'$ distances scale by a fixed factor.
-For large $x$ both paths stay above all defects through time $m$.
-Let $m$ grow and telescope to obtain agreement for every fixed
-translation. Thus for $u=P(x)$,
+In D(3), suppose the nonconstant parts of two polynomials have
+ratio $2^a3^c$, $a,c\in\Z$. Agreement in density for the same mark
+then follows from Said Duran's finite tests
+\cite[Corollary~C]{saidduran2026gao}. By \cref{pair_low_digits},
+failure of neighbors to coalesce by $m$ depends only on residues
+modulo $2^m$. The Haar mass of the exceptional residues tends to
+zero. For a polynomial $P$ as in D(3), the limiting failure
+frequency at $P(x)$ for fixed $m$ is the mass of these residues under
+the image of $2$-adic Haar measure by $P$. This image measure is
+absolutely continuous. Indeed, away from the finitely many zeros of
+$P'$, distances on each sufficiently small ball scale by a fixed
+factor. For large $x$ both paths stay above all defects through
+time $m$. Letting $m$ grow gives agreement in density for neighbors.
+Telescoping gives agreement for every fixed translation. Thus for
+$u=P(x)$,
 \[
  f(3u)=f(3u-1)=f(2u-1)=f(2u)=f(u)
 \]
 in density, using $T(2u-1)=3u-1$. Clearing denominators and
 translating constants gives the stated ratios. The marginal law
 at a polynomial still requires a separate argument.
+
+For the $k\ge3$ affine starts driven by common bits in
+\cref{tracks_first_pair}, let $\sigma$ be the first time two
+sites and their adjusted odd counts agree. Put $p=\binom{k}{2}$.
+In the preprint \cite[C1410]{leanassurancelab2026merger},
+u/lean\_assurance\_lab gives the bound
+\[
+              \Pr(\sigma>n)=O_\epsilon(n^{-p/2+\epsilon})
+\]
+and examples attaining the exponent $-p/2$. We obtain a limit
+for $n^{p/2}\Pr(\sigma>n)$ and a joint law for the ordered
+counts. The limit is positive for every triple of distinct
+integer translates.
 
 For partial proportionality, \cref{thm_polynomial_samples} uses
 coalescing Brownian motions in the sense of Arratia
@@ -637,11 +863,11 @@ receive independent draws from the corresponding marginal laws.
 Monks \cite[Theorem~1.1]{monks2006} proved that every component
 meets every nonconstant arithmetic progression of positive integers.
 Leen's preprint \cite[Lemma~4.1 and Theorem~7.1]{leen2026joint}
-controls dependence between a label and a residue in sum over
-classes. For $Q=X^{o(1)}$ its shift argument gives the independent
-limit in D(4). For $x$ uniform in $[X,2X)$ both prefixes stay above
-the defects through $h=\lfloor(\log_2 X)/4\rfloor$, so the
-translation bound gives
+bounds the dependence between a label and a residue after summing
+over classes. For $Q=X^{o(1)}$ his shift argument gives the
+independent limit in D(4). For $x$ uniform in $[X,2X)$, the original
+and shifted paths both stay above the defects through
+$h=\lfloor(\log_2 X)/4\rfloor$, so the translation bound gives
 \[
  \max_{0\le d<Q}\Pr(\mathbf f(x+d)\ne\mathbf f(x))=o(1).
 \]
@@ -652,42 +878,56 @@ tends to zero, as does the mean error in its product with itself.
 For individual classes the online preprint of u/lyapunov\_weaver
 \cite[Corollary~2]{lyapunovweaver2026clocks} gives uniformity on
 an octave for $Q=X^{o(1)}$. For sets invariant outside a finite
-set, the preprint of Petojevi\'c and Tamura
+set, Petojevi\'c and Tamura's preprint
 \cite[Theorem~13.30]{petojevictamura2026} compares class densities
-through $X$ with the overall proportion to fixed absolute tolerance
-for $Q\le X^{\kappa(\epsilon)}$. In
-\cref{odd_residue_classes} the error from the interval mean is
-$O_{A,f}((\ln D)^{-A})$ in each class for odd $Q\le D^{\kappa_A}$
-on $D$ consecutive starts. In D(4) the diagonal probability is
-the number of occupied classes divided by the sample size. The interval
-form of D(2) in \cref{prop_label_shift_law} controls the other pairs
-at shifts comparable with $X$, by \eqref{shifts_and_residues_moving}.
+through $X$ with the overall proportion to within a fixed absolute
+tolerance for $Q\le X^{\kappa(\epsilon)}$.
 
-For words of fixed length in an integer base see Borel
+In \cref{odd_residue_classes} the error from the interval mean is
+$O_{A,f}((\ln D)^{-A})$ in each class for odd $Q\le D^{\kappa_A}$
+on $D$ consecutive starts. In D(4) the diagonal probability equals
+the number of occupied classes divided by the sample size.
+The interval form of D(2) in \cref{prop_label_shift_law} controls
+the off-diagonal pairs at shifts comparable with $X$, by
+\eqref{shifts_and_residues_moving}.
+
+For words of fixed length in an integer base, see Borel
 \cite[\S\S10--13]{borel1909}. Weyl \cite[Satz~21]{weyl1916} gives
 uniform distribution of $tq^k$ modulo one for fixed $q>1$ and
-almost every $t$. Thus even at $4/3$
-the integer parts are equidistributed in each fixed modulus, by
-applying the result to $t$ divided by that modulus. Koksma
-\cite[Satz~3]{koksma1935} also allows a fixed nonzero multiplier and
-almost every ratio $q>1$. The mark in D(6) need not depend on finitely
-many low digits. At $4/3$ the unbounded set of averaging lengths
-is fixed before $t$. Both extremes then occur simultaneously for
-all indicated marks and samplings.
+almost every $t$. In particular, at ratio $4/3$ the integer parts
+are equidistributed modulo each fixed modulus. To see this, apply
+Weyl's result to $t$ divided by that modulus. Koksma
+\cite[Satz~3]{koksma1935} also allows a fixed nonzero multiplier
+and almost every ratio $q>1$.
+
+The mark in D(6) need not depend on finitely many low digits.
+At ratio $4/3$ fix any unbounded set of averaging lengths.
+For almost every $t>0$, the averages along this set have
+liminf zero and limsup one simultaneously for all the binary
+marks and index sequences specified in D(6).
 
 \subsection{Cubes and three translates}
 
 The online preprint of u/cassian\_mahler
 \cite[version~1, Theorems~1 and~4]{rstation384} treats Fourier
-fourth moments and additive configurations for sets specified
-by an iterate at a given time modulo a power of two. The
-observables in \cref{theorem_m_three_translates} are marks on
-integers, such as the indicator of ever visiting $5$. Membership
-then has no prescribed deadline.
+fourth moments and additive configurations for sets specified by
+the residue of a fixed-time iterate modulo a power of two.
+The observables in \cref{theorem_m_three_translates} are marks on
+integers, such as the indicator of ever visiting $5$. This mark
+imposes no deadline on the visit.
 
-The vanishing of the centered Gowers cube averages of each fixed
-order $s\ge2$ in M(1) gives counts of progressions of any fixed
-length with prescribed marks, averaged over the difference
+For the observation at a given time, Vael
+\cite[Theorems~2--3]{rstation386} gives a logarithmic upper
+bound at order three and a power lower bound for a mean-zero
+sign function that can depend on $k$. \Cref{cube_given_date}
+matches the lower bound at order three and gives a power bound
+at every higher order by \cref{eng_pair_lemma}. It applies to
+centered bounded observables on $\Z_2$ without a limit on
+the number of digits they read.
+
+For each fixed order $s\ge2$, the centered Gowers cube averages
+vanish by M(1). This gives counts of progressions of any fixed
+length with prescribed marks, averaged over the common difference
 \cite{gowers2001,greentao2008}. For three terms, M(2) gives the
 product law even for prescribed, possibly unequal gaps comparable
 with the sampling length. The proof compares the three paths
@@ -709,123 +949,269 @@ The online preprints of u/lyapunov\_weaver and u/fourier\_wren
 give $q_n\asymp n^{-3/2}2^{-\eta n}$
 \cite[Lemma~6]{rstation_collatz_87_v1} and a relative estimate on
 dyadic intervals beyond the input length
-\cite[Corollary~2 and (43)]{rstation_collatz_91_v1}. Write
-$v=\log_2 X$ and $F(v)=(\ln v)^2/\ln\ln v$. At $N=n+1$ the last
-bit is free. Among survivors the interval discrepancy of the normalized
-source residue, averaged over records, is $O(e^{-cF(N)})$.
-Applying this to the final incomplete period gives relative
-error $O(2^Ne^{-cF(N)}/X)$ for coefficient survival.
-For $n\asymp v$, $n\le v+c'F(v)$ with $c'$ small, the switch to
-either actual inequality costs at most $O(\sqrt X/(Xq_n))$ by
-\cref{lem_stop_size_parity}. Thus the additive extension of order
-$F(v)$ also holds for general $X$.
+\cite[Corollary~2 and (43)]{rstation_collatz_91_v1}.
 
-At slope $\lambda$ we can deduce E(3)(a) for $\ell+K\le c'F(m)$
-from the finer record in \cite[\S1 and (43)]{rstation_collatz_91_v1}.
-It identifies $1101$ with $1110$ in aligned four-bit blocks and
-keeps all other bits. The case $\ell=0$ is exact. Otherwise take
+To pass to general cutoffs, write $v=\log_2 X$ and
+$F(v)=(\ln v)^2/\ln\ln v$. Take $N=n+1$. The survival test uses only the first $n$ bits,
+so the last bit is free. The record in
+\cite[\S1 and (43)]{rstation_collatz_91_v1} identifies $1101$
+with $1110$ in aligned four-bit blocks and keeps all other bits.
+Among survivors, the interval discrepancy of the normalized
+source residue, averaged over these records, is $O(e^{-cF(N)})$.
+For coefficient survival, the final incomplete period therefore
+contributes a relative error of
+\[
+ O(2^Ne^{-cF(N)}/X).
+\]
+For $n\asymp v$ and $n\le v+c'F(v)$ with $c'$ small, replacing
+coefficient survival by either inequality for the actual orbit
+costs at most $O(\sqrt X/(Xq_n))$ by \cref{lem_stop_size_parity}.
+Thus the additive extension of order $F(v)$ holds for general $X$.
+
+In a preprint on the signed average over surviving words,
+u/fourier\_wren \cite{rstation101} identifies its two factors along
+sequences approaching phases outside a countable exceptional set.
+Section~9 asks about the two sides of a contact and about uniformity.
+A second preprint \cite{rstation115} gives computer-assisted lower
+bounds outside the exceptional set. These include $c=\pm1$, $r=0$,
+and $c=\pm5$ for $-20\le r\le-2$. That preprint leaves open the
+offsets $-1$ and $0$ for $c=\pm5$. In \cref{stop_phase_five} we
+combine the grouping of paths from that paper with a bound for
+every continuation and a separate integer calculation to treat
+both offsets, including the exceptional phases.
+
+For the walk at the barrier, compare Vatutin and Wachtel
+\cite[Theorem~5]{vatutin2007positive}. We give a direct lattice
+calculation with an error term in \cref{stop_positive_transition}.
+It yields the moving-phase estimate, dense jumps for every fixed
+family in \cref{stop_phase_fourier} and the distribution of the
+scaled counts in \cref{stop_phase_count}.
+\Cref{stop_phase_intervals} treats the actual descent tests even
+on part of a period.
+
+At slope $\lambda$ the record based on blocks of four gives E(3)(a) for
+$\ell+K\le c'F(m)$. The case $\ell=0$ is exact. Otherwise let
 $K'=4\lceil K/4\rceil$, $r=m\bmod4$ and $N=K'+m+\ell$.
-Group the admissible prefixes by their last $r$ bits. Prepend
+We group the admissible prefixes by their last $r$ bits, prepend
 $K'$ ones and replace the last $r$ bits and the continuation by
 $r+\ell$ ones. Within each group the new words form a union of
-record classes. The two merged blocks preserve the ballot
+record classes, since the two merged blocks preserve the ballot
 condition from nonnegative height and end at the same height.
+
 Within a group the first $m-r$ original bits have fixed count,
 so restoring a prescribed tail translates the source residue
 modulo $2^N$. Removing the initial ones and passing to
-$u=3^{-K}(x-x_0)\bmod 2^{m+\ell}$ multiplies the normalized
-residue by $3^{K'-K}\le27$ up to translation modulo one. Thus
-$u<2^m$ tests a bounded union of intervals of total length
-$2^{-\ell}$. By \cref{lem_ballot_words} there are
-$\gg 2^{(1-\eta)m}m^{-3/2}$ admissible prefixes. Dividing the
-summed discrepancy by their number times $2^{-\ell}$ gives
-relative error $O(m^{3/2}2^{(1-\eta)(K'+\ell)+\ell}e^{-cF(N)})$.
+\[
+ u=3^{-K}(x-x_0)\bmod 2^{m+\ell}
+\]
+multiplies the normalized residue by $3^{K'-K}\le27$ up to
+translation modulo one. Thus $u<2^m$ tests membership in a bounded
+union of intervals of total length $2^{-\ell}$. By
+\cref{lem_ballot_words} there are $\gg 2^{(1-\eta)m}m^{-3/2}$
+admissible prefixes. Dividing the summed discrepancy by the number
+of prefixes times $2^{-\ell}$ gives relative error
+\[
+ O(m^{3/2}2^{(1-\eta)(K'+\ell)+\ell}e^{-cF(N)}).
+\]
 
 Theorem~E(1) extends the relative estimate by a fixed fraction of
 $v$. Both continuation ranges in E(3) are linear in $m$. The
 longer one gives an error $o(m)$ in the logarithm.
 
-For infinite stopping, Nashida's preprint
-\cite[Theorem~1.2 and Corollary~1.3]{nashida2026d} gives the upper
-bound $X^{1-\eta-5.84\cdot10^{-11}+o(1)}$ and treats finite deadlines
-beyond $87v/59$. The interval counts of u/lyapunov\_weaver
-\cite[\S8.3]{lyapunovweaver2026c} and the permanent avoidance
-bound of u/fourier\_wren \cite[Theorem~1]{rstation_collatz_67_v1}
-each give $O(X^{1-\eta-\delta})$ for some unspecified $\delta>0$.
-Indeed, if $x\in[2^M,2^{M+1})$ never descends, its orbit stays
-above $x/2$ and at or above $2^M$. The matching exponents in
-Theorem~E(2) concern finite survival through $87v/59$. For
-infinite stopping we record only the resulting upper exponent
-$1-87\eta/59$. A bound on starts that never descend need not
-bound the number that miss $1$.
+For the number of starts with infinite stopping time, Nashida's
+preprint \cite[Theorem~1.2 and Corollary~1.3]{nashida2026d} gives
+the upper bound
+\[
+ X^{1-\eta-5.84\cdot10^{-11}+o(1)}.
+\]
+Its finite estimates extend beyond $142v/95$. The interval
+counts of u/lyapunov\_weaver \cite[\S8.3]{lyapunovweaver2026c}
+and the permanent avoidance bound of u/fourier\_wren
+\cite[Theorem~1]{rstation_collatz_67_v1} each give
+$O(X^{1-\eta-\delta})$ for some unspecified $\delta>0$. Indeed,
+if $x\in[2^M,2^{M+1})$ never descends, its orbit stays above
+$x/2$ and at or above $2^M$.
+
+The matching exponents in Theorem~E(2) concern finite survival
+through $142v/95$. For infinite stopping time we record the
+resulting upper exponent $1-142\eta/95$. A bound on the number of
+starts that never descend need not bound the number that miss $1$.
 
 Lagarias and Weiss \cite[(1.5) and Conjecture~3]{lagarias1992}
 give the lower bound $\theta$ for the maximum-excursion exponent
 using $2^k-1$ and conjecture the value two. Theorem~E(4) exceeds
 $\theta$ by a fixed amount at a common time for exponentially many
-starts in each sufficiently large octave. The long convergent
-trajectories of Applegate and Lagarias
-\cite[Theorem~1.1]{applegate2003} concern time to $1$.
+starts in each sufficiently large octave.
+
+The long convergent trajectories of Applegate and Lagarias
+\cite[Theorem~1.1]{applegate2003} concern the time to $1$. Their
+inverse trees give a certificate with odd fraction $14/29$.
+Skryl \cite[Theorem~1]{skryl2026entropy} considers the least cost
+of $n$ legal inverse gaps at each ternary unit. He proves that the
+maximum of these costs over the units is asymptotic to $n/p_*$.
+See also Garcia-Labiad \cite[Corollary~6.1]{garcialabiad2026totals}.
+This asymptotic identifies $p_*$ as the supremum in the bounded
+path test. Below the supremum one can use a fixed large number of
+gaps. Above it, concatenation would contradict the cost asymptotic.
+
+Equality is excluded even for walks of variable length with repeated
+sites (\cref{ph_certificate}). The exclusion also follows from
+\cite[\S8]{garcialabiad2026totals}. A common depth bound $D$
+would allow concatenation up to the $n$th odd move at cost at
+most $n/p_*+D$ from every root. Even with padding, only
+$O(n^{-1/2})$ of the classes admit such a word.
+
+Lagarias and Weiss \cite[Conjecture~1]{lagarias1992} predict
+$\Gamma_*$ as the limit superior of the time to one divided by
+$\ln x$ over visitors. Their Theorem~2.2 gives the expected
+counting exponent for slow starts in the repeated random walk.
+See also Kontorovich and Lagarias \cite[preprint, \S4.2,
+Theorem~4.2 and Figure~4.3]{kontorovich2010} for the exponent
+and the predicted shape of long paths.
+
+Skryl \cite[\S5]{skryl2026pressure} constructs visitors to one
+attaining both limiting time ratios along a single sequence.
+His common-time theorem \cite{skryl2026clocks} gives at least
+$2^d$ odd starts in $(X/2,X]$ per invertible class modulo $3^g$
+when $d=o(\ln X)$ and $3^g=o(\ln X)$. The same two times work
+for every class. At adjusted time ratios the theorem also gives a
+lower bound of a positive power of $X$ on the number of starts.
+The two-gap construction in \cref{ph_trit_repair} is the case $g=1$ of the
+adjustment in \cite[\S1]{skryl2026clocks}. That section also
+gives the unrestricted words of \cref{ph_free_clocks}.
+
+Garcia-Labiad \cite[Theorem~5.1]{garcialabiad2026totals}
+prescribes both the total length $H$ and the number $n$ of
+gaps with $n/H\to p\in(0,p_*)$. At any odd root prime to three
+he obtains the lower exponent $H_2(p)-\theta p$ per step.
+The estimate allows an arbitrarily small fixed bound on the real
+offset and any odd starting class modulo $2^q3^b$ when $q\ge1$
+and $3^{q+b}=o(n)$. An offset below $1/4$ suffices for first
+visits on both clocks. Indeed, let $s_i$ be the partial gap sums
+and write
+\[
+ Y_i=\sum_{j=1}^i3^{j-1}2^{-s_j}
+\]
+with $Y_0=0$. Then the $i$th odd predecessor is
+\[
+ \frac{2^{s_i}}{3^i}(y-Y_i)
+     =\frac{y-Y_i}{3(Y_i-Y_{i-1})}>y .
+\]
+The intermediate doublings stay above $y$ as well. At $y=1$,
+rounding $(H\ln2-\ln X)/\ln3$ up to obtain $n$ therefore
+gives the single-date lower bound in the introduction.
+In \cref{ph_slow_paths,ph_slow_date} the exponent holds in
+every class for arbitrary moduli up to $(X/y)^{o(1)}$.
+We obtain common dates on both clocks, a vanishing offset
+and a bound on the entire path for any target prime to three.
+
+Roosendaal \cite[Class Records]{roosendaalwondrous} groups visitors
+to $1$ by their ordinary time and considers the
+least start in each group. The bound in
+\cref{conditional_product_bound} implies his weak residue
+conjecture, 2a, for these visitors. It does not identify the
+maximum in 2b. For an unconditional bound see also
+\cite[Theorem~2.16]{nikzad2026}. The ordering of odd counts in
+\cref{ph_strength} follows from \cite[Theorem~3.5]{nikzad2026}.
+For arrivals at $1$, Lemma~6.2 and the proof of Theorem~6.3 in
+the same paper give the occupied counts and the extremal count.
+
+For unrestricted starts, the answers to both questions in
+\cite{roosendaalstrength} follow from these facts and the preceding
+results on long paths. For instance, the chain from five in
+\cite[\S5]{skryl2026pressure} has $n+1$ odd steps at ordinary
+dates $D_n\sim(1+1/p_*)n$. Doubling fills the intervening dates at
+a cost of $o(D_n)$ extra halvings. Thus at delay $D$ the largest
+odd count is at least $(p_*/(1+p_*)-o(1))D$, and every smaller
+nonnegative count occurs. Theorem~5.1 of
+\cite{garcialabiad2026totals} also gives the exponential lower
+bound for fixed strength without a residue restriction.
+In \cref{ph_strength} the multiplicity and the lower bound
+for the least start hold separately in every class, for all
+moduli up to $2^{o(D)}$.
 
 \subsection{Digit and parity frequencies}
 
 For the same start and prescribed parities, u/gaylord
 \cite[version~1, Theorem~2, (2)--(3)]{rstation393} gives the
 joint conclusion in \cref{theorem_l_joint_digits}\textup{(1)}.
-With a stationary ergodic parity source $\nu$ of positive entropy
-rate, a parity block $u$ alongside a digit block $v$ of the same
-fixed length $\ell$ has limiting frequency $\nu[u]2^{-\ell}$
-almost surely, although each entire row determines the other.
+Suppose the parity source $\nu$ is stationary and ergodic with
+positive entropy rate. A parity block $u$ alongside a digit
+block $v$ of the same fixed length $\ell$ then has limiting
+frequency $\nu[u]2^{-\ell}$ almost surely, even though each
+entire row determines the other.
 
-In the other direction, for independent digits of common bias
-$0<p<1$, the same author
+When the digits are independent with common bias $0<p<1$,
+u/gaylord, Chadwick and Claude
 \cite[version~2, Theorems~1--2, spacing one]{rstation301}
-gives normal parity frequencies with an exponential bound uniform
-in the offset. These are marginal frequencies of parity blocks.
-See also \cite[Theorem~8 and Corollary~12]{rstation301} for further
+give normal marginal frequencies for parity blocks with an
+exponential bound uniform in the offset. See also
+\cite[Theorem~8 and Corollary~12]{rstation301} for further
 independent inputs and certain Markov laws.
 
-In \cref{entropy_affine} either row can be sampled. We compare
-digits of $X_n$ with parities of $c_n+m_nX_n$, where $m_n$ is
-odd and both coefficients may vary with the length if chosen
-before sampling. The entropy argument uses the stationary
+For fair digits at positions divisible by $\sigma$ and zeros
+elsewhere, u/gaylord, Chadwick and Claude
+\cite[Lemmas~2.2 and 2.3]{rstation293} give the block chain
+on $\Z_2^2$ and its stationary distribution. They prove
+uniqueness for spacings two through six
+\cite[Theorem~2]{rstation296}, and u/lean\_assurance\_lab
+\cite[Theorem~7]{rstation297} proves it for all spacings.
+In \cite[\S11, Problem~3]{rstation296} u/gaylord, Chadwick and Claude
+ask whether the chain started at zero converges in law at
+individual times. We use their second moment argument at
+stationarity and their collision argument. For suffix moments and a comparison of two frequencies we
+draw on \cite{rstation298,rstation302}. In \cref{block_chain_law}
+the number of odd steps already observed determines the length of
+each binomial comparison. The estimate is uniform in the starting
+state and holds even when we restrict the count to a growing
+interval. The obstruction in \cref{block_chain_fixed} uses a
+starting clock that varies with the observation time.
+
+In \cref{entropy_affine} we may sample either row. We compare the
+digits of $X_n$ with the parities of $c_n+m_nX_n$, where $m_n$ is
+odd. Both coefficients may vary with the length, provided we choose
+them before sampling. The entropy argument uses the stationary
 Shannon--McMillan--Breiman theorem for finite alphabets
-\cite[Theorem~3.1.1, (3.1)--(3.4)]{gray2023}. Almost surely the
+\cite[Theorem~3.1.1, (3.1)--(3.4)]{gray2023}. Almost surely, the
 information per letter in the sampled prefix tends to the entropy
 rate of the sampled ergodic component. The entropy rate of the
 stationary law is the average of these component rates. For an
-example where the component rates differ see \cref{entropy_mixture}.
-For the exponential bounds in \cref{entropy_tests}
-we assume that, given all the other sampled bits, the conditional
-probabilities of both values of each bit are bounded away from zero.
+example in which the component rates differ, see \cref{entropy_mixture}.
+For the exponential bounds in \cref{entropy_tests} we assume that
+each bit, conditional on all the other sampled bits, takes both
+values with probabilities bounded away from zero.
 
 For the reflection $X_n\mapsto a-X_n$ in
-\cref{theorem_l_joint_digits}\textup{(2)} both records consist
+\cref{theorem_l_joint_digits}\textup{(2)}, both records consist
 of parities. The bound in \cref{reflection_law} is uniform in $a$
-and for independent input bits with bias in a compact subinterval
-of $(0,1)$. It also holds at a prescribed count $j$ with $j/n$
-in that subinterval. Positive entropy alone would be insufficient
-for this pair of records, as the exchanged blocks $001$ and $100$
-in \cref{reflection_blocks} show. None of these typical frequency
-statements determines the parities of a fixed positive integer.
+and, for independent input bits, in the bias on any compact
+subinterval of $(0,1)$. It also holds at a prescribed count $j$
+with $j/n$ in that subinterval. The exchanged blocks $001$ and
+$100$ in \cref{reflection_blocks} show why positive entropy alone
+would be insufficient for this pair of records. None of these
+typical frequency statements determines the parities of a fixed
+positive integer.
 
 \subsection{The backward tree}
 
 Wirsching asked for a common lower bound $c/y$ on lower predecessor
 density at noncyclic $y\in U_3$
 \cite[preliminary version, Definition~1]{wirsching2003}.
-For $n>0$ his path count with $n$ odd and $H-n$ even steps has
+For $n>0$ his count of paths with $n$ odd and $H-n$ even steps has
 mean $\binom Hn/(2\cdot3^{n-1})$ over invertible target classes.
-His sufficient condition uses the ratio to this mean in a central window
+His sufficient condition uses the ratio of the count to this mean
+in a central window
 \cite[preliminary version, (1.1)--(1.5) and Theorem~1]{wirsching2003}.
 Tavares's preprint \cite[Theorem~4.3]{tavares2026} transfers a
-lower ratio bound for the generators to the full paths in a
-window of one third the radius. The preprints of El Jaouhari
-\cite[Theorem~A and \S4]{eljaouhari2026} and u/fourier\_wren
-\cite[Theorem~2]{fourierwren2026a} give uniform lower bounds for
-residue probabilities, respectively after summing over durations
-and at a fixed central duration. El Jaouhari's selected blocks
-also enter the fixed-duration argument. See also his later preprint
+lower bound on the ratio for generators to the full paths in a
+window of one third the radius.
+
+El Jaouhari's preprint \cite[Theorem~A and \S4]{eljaouhari2026}
+gives a uniform lower bound on residue probabilities after summing
+over durations. The preprint of u/fourier\_wren
+\cite[Theorem~2]{fourierwren2026a} gives a uniform lower bound at
+a fixed central duration. El Jaouhari's selected blocks also enter
+the fixed-duration argument. See also El Jaouhari's later preprint
 \cite[Theorem~B]{eljaouhari2026c} for the conditioned estimate.
 
 For fixed $y\in U_3$, as $n\to\infty$ with $H=2n+O(\sqrt n)$,
@@ -848,32 +1234,69 @@ value. With $\kappa=\tfrac12\ln(4/3)$ his formula becomes
 \]
 Each extra lap contributes $k_C$ odd steps in $\ell_C$ shortcut
 steps. For $y\in U_3$ the ordinary limit in \cref{ll_fixed_target}
-therefore gives $c_y=g(y)$.
-The factor $2/3$ enters only in the comparison with Wirsching's
-mean. Valbuena \cite[Corollaries~1.3--1.4]{valbuena2026envelope}
-also gives convergence in absolute Ces\`aro mean and unboundedness
-of $g$ on the positive odd integers in every invertible residue
+therefore gives $c_y=g(y)$. The factor $2/3$ enters only in the
+comparison with Wirsching's mean. Valbuena
+\cite[Corollaries~1.3--1.4]{valbuena2026envelope} also gives
+convergence in absolute Ces\`aro mean and shows that $g$ is
+unbounded on the positive odd integers in every invertible residue
 class modulo a power of three.
-\Cref{ll_theorem_f1} fixes both counts and also permits a class
-on the starting side. For strict arrivals with offset in $(0,z)$,
-$2^{-A_0\sqrt L}\le z\le1/4$, the relative estimate in
-\cref{strict_bands_classes} retains the odd count on a short final
-segment when $\log_2(1/z)$ is of order $\sqrt L$. Here $L$ is
-the time left after the prescribed prefix. The estimate for
-general intervals is additive.
 
-Leen's entropy dimension formula \cite[Theorem~C]{leen2026tilted}
-has the threshold $p_*$ for a homogeneous law of geometric gaps.
+\Cref{ll_theorem_f1} fixes both counts and also allows us to
+prescribe a class for the start. For strict arrivals with offset
+in $(0,z)$, $2^{-A_0\sqrt L}\le z\le1/4$, the relative estimate
+in \cref{strict_bands_classes} retains the odd count on a short
+final segment when $\log_2(1/z)$ is of order $\sqrt L$. Here $L$
+is the time left after the prescribed prefix. For general intervals
+the estimate is additive.
+
+Leen \cite[Theorem~C]{leen2026tilted} computes the entropy
+dimension of the infinite offset for independent geometric gaps
+of parameter $p$. For $p>p_*$ the law is singular. At $p=p_*$
+the dimension is one, and u/lyapunov\_weaver
+\cite[Theorem~1]{lyapunovweaver2026singular} proves singularity.
+For $p=1/4$ Leen \cite[Theorem~A]{leen2026tilted} proves that
+the density belongs to $L^{41/20}$. On the interval
+$0.017574\le p\le0.552695$, u/cassian\_mahler
+\cite[Theorem~2]{cassianmahler2026buffer} obtains a density
+in $L^{1+\epsilon(p)}$ with $\epsilon(p)>0$.
+
+In \cref{ph_tilted_law} we obtain such a density for every
+$0<p<p_*$. If $f_{p_0}\in L^q$ for $1\le q<\infty$, then
+$f_p\in L^{q+\eta}$ for all $p$ near $p_0$, with the same
+$\eta>0$ throughout that neighborhood. The proof gives no
+explicit lower bound for $\eta$. We first estimate the entropy
+at a fixed duration, even when the number of ternary digits
+exceeds the number of gaps. From this we obtain the estimate
+for a single digit jointly with all lower digits in
+\cref{ph_precision_digits}. For individual primitive Fourier
+coefficients Leen \cite[Theorem~E]{leen2026tilted} proves decay
+throughout the larger range $0<p<1/\theta$.
+
 Theorem~F(3) prescribes time-dependent marginals at every unit
 target. For the occurrence of prescribed finite valuation words
 on a random inverse path see u/lyapunov\_weaver
-\cite[Theorem~9]{lyapunovweaver2026d}. In \cref{ph_menu_threshold}
-each alphabet consists of words of a common length beginning
-with one and containing $k$ ones. For every sufficiently long
-list of $m$ alphabets from a fixed menu we require strict arrivals
-of exponent $1/128$ at every unit target, with the prescribed
-totals and $o(m)$ wrong entries. The exact threshold for each
-alphabet is $3^k$ words.
+\cite[Theorem~9]{lyapunovweaver2026d}.
+
+In \cref{ph_menu_threshold} each alphabet consists of words of a
+common length beginning with one and containing $k$ ones. For every
+sufficiently long list of $m$ alphabets from a fixed menu, we
+require strict arrivals of exponent $1/128$ at every unit target,
+with the prescribed totals and only $o(m)$ entries outside their
+assigned alphabets. The exact threshold for each alphabet is
+$3^k$ words. Under this condition we also give the exponential
+count at each individual target. The upper bound comes from
+\cref{ph_weighted_blocks}, where the number of choices and their
+weights can vary across blocks.
+
+The upper bound in Theorem~F(3) concerns the minimum size
+over unit targets. With only one-time marginals it holds at each
+target if every $a_i\le1/3$, and no larger ceiling suffices.
+By \cref{ph_target_entropy} the ceiling rises to $p_*$ if, for
+each fixed $h\ge1$,
+\[
+ \sum_{i=0}^{H-h-1}
+ \left|\Pr(e_i=e_{i+h}=1)-a_i a_{i+h}\right|=o(H).
+\]
 
 \subsection{The growth of a level}
 
@@ -883,9 +1306,9 @@ divisible by three. Conditioning their unpruned sum on targets
 prime to three gives $\tfrac32(4/3)^H-\tfrac12$, since every
 omitted target has exactly one predecessor at depth $H$.
 Applegate and Lagarias \cite[Theorem~1.1]{applegate1995a}
-give exponential bounds. Their Conjecture~B, credited to Lagarias
-and Weiss \cite[p.~412, (1.5)]{applegate1995a}, asks for the rate
-$4/3$ at each integer root prime to three for the full tree.
+give exponential bounds. They credit Conjecture~B to Lagarias
+and Weiss \cite[p.~412, (1.5)]{applegate1995a}. It asks for the
+rate $4/3$ in the full tree at each integer root prime to three.
 Conjecture~C \cite[p.~418]{applegate1995a}, restated in
 \cite[p.~197]{applegate1995c}, asks for that rate at both extrema
 for the pruned tree. Garcia-Labiad's preprint
@@ -896,31 +1319,84 @@ Leen's preprint \cite[Theorem~A(a)]{leen2026tilted}. The preprint
 in the release by \texttt{singletaps} \cite[Theorem~1]{singletaps2026trees}
 gives the same rates by a different lower-bound argument.
 
-Both counts allow earlier visits. The rate carries over to first
-visits. It suffices to consider a periodic root $y$. Among $y,2y,4y,8y$
-one is $2$ or $8$ modulo nine, since doubling cycles through
-$1,2,4,8,7,5$ modulo nine. That site has two predecessors
-prime to three. At most one belongs to the cycle. Choosing the
-other gives a path to $y$ of length at most four, with no earlier
-visit. Every path ending at the chosen predecessor avoids $y$,
-so the lower rate transfers. For the ingredients see
-\cite[p.~243]{lagarias1992}, \cite[proof of Theorem~2.1]{applegate1995a}.
+Both counts allow earlier visits. To transfer the rate to first
+visits we need only consider a periodic root $y$, since a second
+visit forces periodicity. Among $y,2y,4y,8y$ one is $2$ or $8$
+modulo nine, since doubling cycles through $1,2,4,8,7,5$ modulo
+nine. That site has two predecessors prime to three, at most one
+of which belongs to the cycle. Choosing the other gives a path to
+$y$ of length at most four with no earlier visit. Every path ending
+at the chosen predecessor avoids $y$, so appending this short path
+transfers the lower growth rate to first visits. For the ingredients,
+see \cite[p.~243]{lagarias1992}, \cite[proof of Theorem~2.1]{applegate1995a}.
 At $1$ this gives the rate in \cite[Conjecture~2]{lagarias1992}.
+
 In \cref{corollary_f1_rootwise_growth} we obtain the lower bound
 from the prescribed histories of Theorem~F(3). We include a proof
 of the upper bound using the quarter-bias case of Garcia-Labiad's
 moment theorem \cite[Theorem~1.5]{garcialabiad2026trees}.
 
+The maximum weighted growth rate in
+\cref{prescribed_histories_maximum_growth} appears in
+\cite[Supplement B, (1)]{lyapunovweaver2026delay} under the
+moment bound just cited. For the maximum at a prescribed odd
+count, see (4) in the same supplement and
+\cite[\S9]{garcialabiad2026totals}. Skryl
+\cite[Theorem~2]{skryl2026entropy} fixes the number of inverse
+gaps and weights their total length exponentially. Garcia-Labiad
+\cite[Theorem~1.1]{garcialabiad2026totals} computes the minimum
+count at a prescribed total in the interior range.
+
+In \cref{ph_typical_weight} we fix the length and weight the odd
+count. We give a concentration estimate outside an explicit
+exceptional fraction of roots. For the maximum we use success
+probabilities up to $1/3$. At bias $1/10$ this gives the spectral
+radius in \cref{ph_bergman} via Béhani's norm formula
+\cite[Proposition~4.2]{behani2023}.
+
+For the ordinary map $\Col$, Garcia-Labiad
+\cite[Theorem~1.1]{garcialabiad2026full} obtains the exponential
+rate $(3+\sqrt{21})/6$ for first visits to $1$. Cerd\'a Bennassar
+\cite[\S2 and Problem~7.3]{cerda2026grundy} asks whether a single
+Grundy word can account for exponentially many such visits at a
+given depth. \Cref{ph_grundy_words} rules this out. We give the
+count of distinct words at prescribed odd counts as well, for
+positive limiting fractions at most one third on the shortcut clock.
+
+Cerd\'a Bennassar also asks how many inverse steps are needed
+to reach a given class modulo $3^k$ when each Syracuse exponent
+is bounded \cite[Problem~7.1]{cerda2026grundy}. For unit classes,
+u/lyapunov\_weaver and u/fourier\_wren
+\cite[Theorem~8]{lyapunovweaver2026e} give $O(k)$ steps
+of mean exponent two and maximum exponent at most
+$\tfrac32\log_2(k+1)+O(1)$.
+For $k\ge2$ and a positive unit $y$, u/lyapunov\_weaver
+\cite[Theorem~1]{lyapunovweaver2026routing} bounds the number
+of steps from $y$ with all exponents at most five by
+\[
+             \nu_3(13y-1)+\exp(2^{90}k^2 9^k).
+\]
+With mean exponent $18$ and every exponent at most $35$,
+\cref{ph_bounded_route} gives $O(k)$ steps uniformly in $y$.
+More generally, for odd $M$ divisible by three the theorem
+reaches every class $a\bmod M$ with $3\nmid a$ when
+$M\le2^{cn}$, where $n$ is the prescribed number of steps.
+For odd $M$ prime to three, prescribe the desired residue
+modulo $M$ and $1\bmod3$, provided $3M\le2^{cn}$.
+
 \subsection{The two largest Syracuse classes}
 
-Maximizing a residue probability and fixing a target before
-letting the depth grow give very different scales. Write
-$\pi_n(y)=3^{-n}\Pi_n(y)$ for the Syracuse law. This is exactly
-Pratiher's probability \cite[version~9, Proposition~4.2(b,c),
-(6)--(7)]{pratiher2026}. His equation~(9) is the recurrence
-used in \eqref{atom_halving} after multiplication by $2^n$.
-For the law, its recurrence by the first gap and the first
-two rows see also Tao \cite[arXiv version, (1.22), Lemma~1.12
+The largest residue probability and the probability at a fixed
+target have different orders as the depth grows. Write
+\[
+ \pi_n(y)=3^{-n}\Pi_n(y)
+\]
+for the Syracuse law. This is exactly Pratiher's probability
+\cite[version~9, Proposition~4.2(b,c),
+(6)--(7)]{pratiher2026}.
+The recurrence in \eqref{atom_halving} follows by multiplying his
+equation~(9) by $2^n$. For the law, the recurrence by the first gap
+and the first two rows, see also Tao \cite[arXiv version, (1.22), Lemma~1.12
 and the following example]{tao2022}.
 Pratiher \cite[Theorem~4.5 and Remark~4.6]{pratiher2026}
 credits M.~Winkler with the convergence of $2^n\pi_n(-1)$ to a
@@ -934,48 +1410,84 @@ tends to $3/4$. He also gives finite comparisons for the candidate
 second classes $-1+3^r/2^{r+1}$, $0\le r<n$.
 
 Pratiher's Conjecture~4.8 for the Syracuse law
-\cite[p.~8 and Q3, p.~23]{pratiher2026} asks for a limiting
-second mass after rescaling, about $0.753C_*$, and for uniqueness
-of the mode $-1$ at every depth. A strict limiting gap alone would
-settle uniqueness only for sufficiently large depths.
-\Cref{theorem_j_two_classes} proves both assertions, gives the
-unique second class at every depth and bounds the ratio by
-$0.754$ uniformly. Its proof in \cref{atom_leaders} uses finite
-integer comparisons. For any fixed $y\in U_3$,
-$2^n\pi_n(y)=(2/3)^n\Pi_n(y)\to0$ by \cref{ll_fixed_target}.
+\cite[p.~8 and Q3, p.~23]{pratiher2026} asks whether the rescaled
+second largest mass tends to a limit of about $0.753C_*$ and
+whether $-1$ is the unique mode at every depth. A strict limiting
+gap alone would settle uniqueness only for sufficiently large
+depths. \Cref{theorem_j_two_classes} proves both assertions,
+identifies the unique second class at every depth and bounds the
+ratio of the second largest mass to the largest by $0.754$
+uniformly. The proof in \cref{atom_leaders} uses finite integer
+comparisons. For any fixed $y\in U_3$,
+\[
+ 2^n\pi_n(y)=(2/3)^n\Pi_n(y)\to0
+\]
+by \cref{ll_fixed_target}.
+
+\subsection{Binary residues for geometric gaps}
+
+For $k$ independent geometric gaps, let $Y_*$ be the endpoint
+from the least positive odd start with precisely these gaps.
+Rees \cite[Conjecture~1, pp.~3--4]{rees2024} asks for an upper
+bound on the probability that $Y_*$ lies in a given set of
+residues modulo $2^p$. In her Conjecture~4.1 she takes blocks
+of binary digits of $-3^{-i}$ at positions determined by the
+gaps. If $S$ is the sum of these blocks, her formula~(4.1.1)
+uses $-3^k S$. By \eqref{cont_rees_digits} the unreduced sum
+$W_k$ satisfies
+\[
+                 W_k\equiv -3^k S\pmod{2^p}.
+\]
+The odd factor $-3^k$ permutes the residues modulo $2^p$.
+
+For the least nonnegative residue $Y=[W_k]_{3^k}$, the online
+preprint of u/lyapunov\_weaver
+\cite[(8)--(9) and Theorems~3,~6]{rstation_collatz_30_v2}
+gives a relative estimate for each residue when $p$ is at most
+a small multiple of $\log k$. At linear precision the same
+preprint gives decay of individual character averages over a
+wider range than we need. For $p\le ck$ with $c>0$ sufficiently
+small, \cref{cont_compositions} gives relative estimates at
+a fixed total duration $m$ when $k/m$ stays in a compact
+subinterval of $(0,1)$. Even then $Y$ and $W_k$ can differ
+modulo $2^p$. We use \cref{thm_cont_profile} for $Y$ and sum
+the absolute values of the nontrivial character averages for
+$W_k$. The endpoint $Y_*$ is the odd one of $Y$ and $Y+3^k$.
+Averaging over the total gives \cref{cont_geometric} for all
+three laws.
 
 \subsection{Ranking and weighting the inverse paths}
 
-At a given depth and target one can minimize the total number
-of divisions along an inverse path. This is the optimization used in
-the covering problem of u/lean\_assurance\_lab
-\cite[version~1, \S1 and Theorem~1]{rstation330}.
+At a given depth and target, the covering problem of
+u/lean\_assurance\_lab \cite[version~1, \S1 and Theorem~1]{rstation330}
+uses the minimum number of divisions along an inverse path.
 In \cref{theorem_n_inverse_duration} we fix a unit $y$, allow
 repeated visits and rank the unit sources $x$ with $S^nx=y$
-by increasing $x2^{-H_n(x)}$. Only after minimizing this value
-do we bound the duration $H_n(x)$. At $y=25$, $n=3$, the minimum
-normalized value is $3781/4096$ and requires twelve divisions,
-yet a path of nine divisions gives $473/512=3784/4096$
-(\cref{rank_two_minima}). The distinction between first and
-repeated visits matters for the limit as well. At $y=1$ the
+by increasing $x2^{-H_n(x)}$. We bound the duration $H_n(x)$
+only after minimizing this value. At $y=25$, $n=3$, the minimum
+normalized value is $3781/4096$ and requires twelve divisions.
+A path of nine divisions gives $473/512=3784/4096$
+(\cref{rank_two_minima}).
+
+Allowing repeated visits also affects the limit. At $y=1$ the
 inverse path staying at $1$ gives $a_n(1)=(3/4)^n$, while the
 first-visit law has left endpoint $m(1)>0$.
 
-For the real and ternary coordinates of a random affine offset,
-u/lyapunov\_weaver studies a stationary joint law
+u/lyapunov\_weaver studies a stationary joint law for the real and
+ternary coordinates of a random affine offset
 \cite[version~2, \S9.2, (F1)--(F3)]{rstation19}.
 At a positive odd unit the construction takes Ces\`aro averages
-of unnormalized restrictions and then normalizes. See
-\cite[\S9.2, (F9)--(F13)]{rstation19}, in particular (F13) for
-the change of measure on inverse paths. A description of the
+of unnormalized restrictions and then normalizes the averages.
+See \cite[\S9.2, (F9)--(F13)]{rstation19}, in particular (F13)
+for the change of measure on inverse paths. A description of the
 support of the joint law does not determine the closed support
 of the first-visit correction at a particular integer.
 
-To compare \cref{theorem_o_inverse_mass} with the averaged
-limits of Valbuena, take $y=1$. In the sum defining $\Pi_n(1)$
-each odd $x$ with $S^nx=1$ has weight $3^n2^{-H_n(x)}$.
-A repeated visit appends the return from $1$ to itself, multiplying
-the weight by $3/4$. Thus for $n\ge1$, with $\Pi_0(1)=1$,
+To compare \cref{theorem_o_inverse_mass} with Valbuena's averaged
+limits, take $y=1$. In the sum defining $\Pi_n(1)$ each odd $x$
+with $S^nx=1$ has weight $3^n2^{-H_n(x)}$. Appending the return
+from $1$ to itself gives a repeated visit and multiplies the
+weight by $3/4$. Thus for $n\ge1$, with $\Pi_0(1)=1$,
 \[
  \int u\,d\eta_{n,1}(u)
     =\Pi_n(1)-\tfrac34\Pi_{n-1}(1)\longrightarrow c_1/4.
@@ -983,13 +1495,15 @@ the weight by $3/4$. Thus for $n\ge1$, with $\Pi_0(1)=1$,
 In \cref{mass_first_visit} we sum $1/x$ over all odd sources
 making their first visit at depth $n$, with no size cutoff.
 The entire correction measure converges on intervals to
-$\kappa\mu_1$, of mass $\kappa\rho$. The display tests only its
-first moment. The same measure comparison holds at every fixed
-unit. Uniformity over units is equivalent to absence of escape.
+$\kappa\mu_1$, of mass $\kappa\rho$. The displayed identity tests
+only the first moment of the correction measure. The same measure
+comparison holds at every fixed unit. Uniformity over units is
+equivalent to absence of escape.
+
 For the differences in \cref{theorem_o_inverse_mass}\textup{(2)--(3)}
 we include all returns and take norms over odd sites above $1$.
-The moving sites in those norms are essential to the test for
-convergence of every orbit.
+Allowing the sites in these norms to vary is essential to the test
+for convergence of every orbit.
 
 \subsection{Segments without repetitions}
 
@@ -1000,25 +1514,28 @@ using estimates of Heppner \cite{heppner1978}, obtain a power
 saving on translated intervals for sets on which each iterate
 is injective. Curry's preprint
 \cite[Theorem~2.3 and Proposition~3.1]{curry2026} gives explicit
-bounds and convergence of the reciprocal sum on escaping positive
-orbits. For $1-\eta<s<1$ Valbuena's preprint
-\cite[Lemma~1]{valbuena2026basins} gives
-$O_s(X^s)$ distinct sites through $X$ and a reciprocal tail
-$O_s(X^{s-1})$ above $X$. Leen's preprint \cite[Appendix~C]{leen2026}
-gives the count on translated intervals of length $X$.
+bounds and convergence of the reciprocal sum on escaping
+positive orbits. For $1-\eta<s<1$, Valbuena's preprint
+\cite[Lemma~1]{valbuena2026basins} gives a bound of $O_s(X^s)$ for the
+number of distinct sites through $X$ and a bound of $O_s(X^{s-1})$
+for the reciprocal tail above $X$. Leen's preprint \cite[Appendix~C]{leen2026}
+gives the counting bound on translated intervals of length $X$.
 
 The online preprint of u/lyapunov\_weaver
 \cite[Theorems~1 and~A]{lyapunovweaver2026c} gives a logarithmic
 saving at $1-\eta$ and then a power saving. In a separate online
-preprint u/lyapunov\_weaver and u/fourier\_wren
-\cite[Theorem~1]{rstation_collatz_110_v1} bound the number of pairs
-of site and odd count after $k^2$ steps from an interval of length
-$m$ by $O(m^{1-\eta-1/251})$, where $k=\lceil\log_2m\rceil$.
-This gives the same exponent for a segment of distinct sites.
-Remove its last $k^2$ sites before mapping the others forward.
+preprint, u/lyapunov\_weaver and u/fourier\_wren
+\cite[Theorem~1]{rstation_collatz_110_v1} count pairs consisting
+of the site and odd count after $k^2$ steps from an interval of
+length $m$. They obtain the bound $O(m^{1-\eta-1/251})$, where
+$k=\lceil\log_2m\rceil$. The same bound holds for the number of sites of a non-repeating
+segment in any interval of length $m$. Omit the last $k^2$ sites
+of the segment. The $k^2$-step images of the remaining sites
+lie in the segment and are pairwise distinct.
+
 In Theorem~G(1) the elementary estimate gives the constant ten.
-The estimate with $s>s_0$ uses only the sites after $O_s(k)$
-steps, with starts in an initial interval.
+The estimate with $s>s_0$ uses only the sites after $O_s(k)$ steps,
+with starts in an initial interval.
 
 For reciprocal sums \cref{prop_sparse_walk} uses Everett's
 parity identity \cite[Theorem~1, (4)]{everett1977} on the signed
@@ -1041,12 +1558,16 @@ words for escaping positive rationals of odd denominator
 superlinear limit of G(2) even for signed rational orbits
 of odd denominator that never repeat \cite[\S1]{lyapunovweaver2026complexity}.
 The latter paper also tests complexity at $m=\lfloor\log_2|x|\rfloor$
-on the first $Km$ parities under $|T^t x|\ge|x|^\delta$ for
-$0\le t\le Km$, with denominator at most a fixed power of $|x|$.
-Our finite estimates assume distinctness of the integer sites.
-They allow any test length $m$ with $\log_2 x=O(m)$, and give
-the leading coefficient one in the height bound when complexity
-is at most linear at every length.
+on the first $Km$ parities. It assumes $|T^t x|\ge|x|^\delta$ for
+$0\le t\le Km$ and a denominator at most a fixed power of $|x|$.
+
+Our finite estimates assume that the integer sites are distinct.
+They allow any test length $m$ with $\log_2 x=O(m)$ and give the
+leading coefficient one in the height bound when complexity is at
+most linear at every length. For a test length proportional to the
+number of sites, \cref{factor_complexity_profile} bounds the
+proportion of distinct factors in terms of the initial height.
+The initial site may vary with the length of the segment.
 
 Monks and Yazinski \cite[Theorem~2.7(b)]{monks2004} give
 $\liminf J_n/n\ge\lambda$ on a divergent orbit. Theorem~G(3)
@@ -1056,38 +1577,45 @@ measure \cite[Theorem~1]{dobrowolski1979} and a linear form in
 $\ln 2,\ln 3$. Wu and Wang \cite[Theorem~1]{wu2014} state that
 for each $\epsilon>0$ and integers $p,q_1,q_2$ with
 $H=\max(|q_1|,|q_2|)$ sufficiently large,
-$|p+q_1\ln2+q_2\ln3|\ge H^{-4.1163051-\epsilon}$.
+\[
+ |p+q_1\ln2+q_2\ln3|\ge H^{-4.1163051-\epsilon}.
+\]
 Taking $(p,q_1,q_2)=(0,-h,j)$ with $j$ nearest to $h\lambda$
 would give \cref{lem_irrationality_log3_2}.
-We prove the needed bound directly. The two rates printed on
-p.~271 agree to six places with those for adjacent intervals,
-whereas the nested intervals on p.~268 give equal rates along
-the subsequence used here. We use their seven factors
-\cite[p.~267]{wu2014} and the adjacent intervals of Bondareva,
-Luchin and Salikhov \cite[(10) and Lemma~4]{bondareva2018}.
-To make the exponent $25/206$ in
-\cref{entrance_powers} effective we use Axler's bound
-\cite[Theorem~1, (1.5)]{axler2018} on the sum over primes,
+
+We prove the bound directly using two distinct exponential rates.
+Along our subsequence the nested intervals $[35,40]$ and
+$[35,42]$ on p.~268 of Wu and Wang give equal rates. We use
+their seven factors \cite[p.~267]{wu2014} with the adjacent
+intervals $[35,40]$ and $[40,42]$ of Bondareva, Luchin and
+Salikhov \cite[(10) and Lemma~4]{bondareva2018}. The resulting
+rates agree with those printed on p.~271 of Wu and Wang
+when truncated to six decimal places.
+
+To make the exponent $25/206$ in \cref{entrance_powers} effective,
+we use Axler's bound \cite[Theorem~1, (1.5)]{axler2018} on the
+sum over primes,
 \[
                  \sum_{p\le x}\ln p<x+\frac{0.15x}{(\ln x)^3}
                  \qquad(x>1).
 \]
 
 Berg and Meinardus \cite[(14)]{berg1994} considered the forward
-series. Bell and Lagarias \cite[\S7, (7.2)]{bell2015b} asked about
-its rationality on divergence. At radius one the P\'olya--Carlson
-theorem \cite[Theorem~2.2]{bell2015b} gives a natural boundary
-for any nonrational series with integer coefficients.
-The online preprint of
-u/lyapunov\_weaver \cite[Theorem~1]{rstation106} treats recurrences
-with polynomial coefficients for unshortened iterates and for odd
-returns sampled at a fixed stride. The online preprint of
-u/cassian\_mahler \cite[Theorems~1 and~3]{rstation369} treats
+series. Bell and Lagarias \cite[\S7, (7.2)]{bell2015b} asked
+whether the series is rational on a divergent orbit. At radius one
+the P\'olya--Carlson theorem \cite[Theorem~2.2]{bell2015b} gives a
+natural boundary for any nonrational series with integer coefficients.
+
+For unshortened iterates and for odd returns sampled at a fixed
+stride, u/lyapunov\_weaver \cite[Theorem~1]{rstation106}
+studies recurrences with polynomial coefficients.
+u/cassian\_mahler \cite[Theorems~1 and~3]{rstation369} studies
 meromorphic continuation to a larger disk in all three clocks.
-For orbits that never repeat it gives a natural boundary at radius
-one and bounds on the singular set at smaller radii for the shortcut
-and unshortened series. For the shortcut series Theorem~G(4)
-gives singularity at every point of the circle even at smaller radii.
+For non-repeating orbits the latter work gives a natural
+boundary at radius one and bounds the singular set at smaller
+radii for the shortcut and unshortened series. For the shortcut
+series, Theorem~G(4) gives a natural boundary even when the
+radius is less than one.
 
 For fractional parts of rational powers see Mahler
 \cite[\S\S1--3]{mahler1968} and Flatto, Lagarias and Pollington
@@ -1096,13 +1624,13 @@ For fractional parts of rational powers see Mahler
 the correspondence in \cref{cor_ratio_9_8} between the symmetric
 $1/9$ window and the two parity blocks, using pairs of odd steps.
 \Cref{prop_rational_path_dictionary} treats coprime $p>q\ge2$.
-At $9/8$, the ceiling map restricted to $0,7\bmod 8$ and the
-implication from its termination to nonexistence of a
-$Z_{9/8}$-number appear in Dubickas and Mossinghoff
+At $9/8$, both the ceiling map restricted to $0,7\bmod 8$ and
+the result that its termination rules out a $Z_{9/8}$-number
+appear in Dubickas and Mossinghoff
 \cite[(1.1) and Proposition~3.1]{dubickas2009c}. For the direct
-calculation using $9<2\cdot8$ see the proof of \cref{cor_ratio_9_8}.
-The one-sided condition on fractional parts suffices for an
-infinite path. Its necessity is not asserted.
+calculation using $9<2\cdot8$, see the proof of \cref{cor_ratio_9_8}.
+The one-sided condition on fractional parts suffices for an infinite
+path. We make no claim of necessity.
 
 \subsection{Cycles}
 
@@ -1110,87 +1638,110 @@ B\"ohm and Sontacchi \cite[Propositions~4--5]{bohm1978} give
 the integer return equation, and Lagarias
 \cite[Theorem~2.1, p.~39 before (2.7), and \S3]{lagarias1990}
 gives the rational return and its reduced denominator.
-For concatenation, the extremal rotation and the positive-sign
-gcd formula see Halbeisen and Hungerb\"uhler
+For concatenation, the extremal rotation and the positive-sign gcd
+formula, see Halbeisen and Hungerb\"uhler
 \cite[(4) and Lemmas~5 and~9]{halbeisen1997}.
-At fixed length and odd count the \emph{high cycle} maximizes
-the least point among positive rational cycles. See also the
-preprint of Fern\'andez and Ib\'a\~nez \cite[Theorem~7.3]{fernandez2026}
-for uniqueness up to rotation. The argument in Knight's HAL preprint
-\cite[version~1, proof of Theorem~5.4]{knight2026} excludes positive
-integral high cycles apart from $\{1,2\}$.
+At fixed length and odd count the \emph{high cycle} maximizes the
+least point among positive rational cycles. For uniqueness up to
+rotation, see also the preprint of Fern\'andez and Ib\'a\~nez
+\cite[Theorem~7.3]{fernandez2026}. The argument in Knight's HAL
+preprint \cite[version~1, proof of Theorem~5.4]{knight2026}
+excludes all positive integral high cycles except $\{1,2\}$.
 
 The word identity for adjacent parents appears in Borel and Laubie
 \cite[proof of Proposition~1]{borel1993}. The determinant for two
 adjacent Christoffel words is equivalent to the formula of L\'opez and Stoll
 \cite[(10) and Lemma~19]{lopez2009} for consecutive convergents.
-For the valuation determinant and coprimality of the numerator
-and denominator of a single mechanical word with coprime length
-$\ell$ and odd count $k$, $1<\ell/k<2$, see the online preprint of
-u/cassian\_mahler \cite[Theorem~3]{cassianmahler2026a}.
-For coprime counts and $D>1$ the coprimality also follows from
-the proof of Theorem~4.4 in Mghirbi's preprint
+For a single mechanical word with coprime length $\ell$ and odd
+count $k$, $1<\ell/k<2$, the online preprint of u/cassian\_mahler
+\cite[Theorem~3]{cassianmahler2026a} gives the valuation determinant
+and coprimality of the numerator and denominator. For
+coprime counts and $D>1$ this coprimality also follows from the
+proof of Theorem~4.4 in Mghirbi's preprint
 \cite[Theorem~4.2 and Lemma~4.3]{mghirbi2026}.
+
 In \cref{thm_christoffel_pairs} we group all occurrences of each
-block. Taking determinants with the two parent vectors shows that
-the common divisor of the coordinates, being prime to six, divides
-both positive coefficient sums. When $D(a)D(b)>0$ this yields the
-reduced-denominator bound of Theorem~H for either sign and every
-order using both blocks. The exclusion concerns a complete return.
+block. The common divisor of the coordinates is prime to six.
+Taking determinants with the two parent vectors therefore shows
+that this divisor divides both positive coefficient sums. When
+$D(a)D(b)>0$, this gives the reduced-denominator bound of Theorem~H
+for either sign and every ordering that uses both blocks. The
+exclusion concerns a complete return.
 
 The rank rotation and the factor two for valuations in $\{1,2\}$
-are in the online preprint of u/lyapunov\_weaver, u/cassian\_mahler
+appear in the online preprint of u/lyapunov\_weaver, u/cassian\_mahler
 and u/fourier\_wren \cite[Theorems~9 and~11]{lyapunovweaver2026b}.
-This implies \cref{thm_narrow_cycles}. If the odd sites of a
-nontrivial positive integer cycle lie in $[m,2m]$ with minimum
-$m$, a valuation at least three would give a next odd site at
-most $(6m+1)/8<m$.
+To deduce \cref{thm_narrow_cycles}, suppose the odd sites of a
+nontrivial positive integer cycle lie in $[m,2m]$ with minimum $m$.
+If a valuation were at least three, the next odd site would be
+bounded above by
+\[
+ (6m+1)/8<m,
+\]
+contradicting minimality.
 
 \subsection{Finite-state comparisons}
 
-The preprints of Dhiman and Pandey prove undefinability of
-iteration in base two with a third track recording the clock as $2^k$
-\cite[Theorem~8]{dhiman2026a} and of exact reachability in base three
-for $T$ \cite[Theorem~2]{dhiman2026b}. Theorem~I allows additional
-pairs. In I(1) the two heads move independently and the bases may
-differ. We assume transitivity. For the common rate and expanding
-endpoints in the binary case compare the max-plus argument of
-Nashida's preprint
+In one preprint Dhiman and Pandey prove that iteration is undefinable
+in base two with a third track recording the clock as $2^k$
+\cite[Theorem~8]{dhiman2026a}. In another they prove undefinability
+of exact reachability in base three for $T$ \cite[Theorem~2]{dhiman2026b}.
+Theorem~I allows additional pairs. In I(1) the two heads move
+independently and the bases may differ. We assume transitivity in
+this part.
+For the common rate and expanding endpoints in the binary case,
+compare the max-plus argument of Nashida's preprint
 \cite[Lemma~6.2 and Theorems~B.3, B.8 and~6.8]{nashida2026c}.
 
-In I(1) the exceptional set $E$ indexes all rows missing even
+Nashida also asks whether additive weights on overlapping windows
+of letters can remove a rule used to simulate a Collatz step
+\cite[Question~2]{nashida2026c}.
+\Cref{window_weight_tiling} rules out such a removal for windows of
+width two or three in both the forward and reversed simulations of
+the specified family. By \cref{window_weight_proposition}, the
+contributions of the interior digits cancel in every base whenever
+a bounded correction makes the sum of the window weights
+nonincreasing along Collatz steps above a cutoff.
+
+In I(1) the exceptional set $E$ indexes the rows missing at least
 one target prime to three. By \cref{automatic_relations_column},
 $E$ and the union $F$ of these rows are automatic in their respective
-bases, of density zero, with $T(E\setminus\{1\})\subseteq F\subseteq E$.
-At this point finiteness for either base outside the powers of two
+bases. Both have density zero, and
+\[
+ T(E\setminus\{1\})\subseteq F\subseteq E.
+\]
+If either base is not a power of two, the finiteness of both sets
 also follows from the online preprint of u/lyapunov\_weaver
 \cite[Theorem~1]{lyapunovweaver2026density}. In such a base an
 infinite automatic set closed under $T$ above a cutoff has positive
 lower density. Finiteness of either set implies finiteness of both
-since each site has at most two preimages. For the examples of every
-logarithmic degree compare the fixed odd-step levels of Shallit and
-Wilson \cite[Theorem~3.1]{shallit1992}.
+since each site has at most two preimages. For examples of every
+logarithmic degree, compare the fixed odd-step levels of Shallit
+and Wilson \cite[Theorem~3.1]{shallit1992}.
 
 The online preprint of u/fourier\_wren
 \cite[Theorem~A(a) and end of \S5]{fourierwren2026c} gives a
 predecessor of every $y\in U_3$ in every automatic set of positive
 upper density, in any base. The same author's counting comments,
-including the correction \cite{fourierwren2026counting}, give
-positive lower density of this intersection using the linear
-lower bound for the full predecessor count.
+including the correction \cite{fourierwren2026counting}, use the
+linear lower bound on the full predecessor count to show that the
+intersection of the predecessor set with the automatic set has
+positive lower density.
 
-For invariance above a cutoff $M$ in bases $2^i3^j>1$ see
+For invariance above a cutoff $M$ in bases $2^i3^j>1$, see
 \cite[Theorem~8 and \S7]{fourierwren2026b}. The comment
 \cite{fourierwren2026comment} treats global invariance in every
-base. To handle $M>0$ take a side of positive upper density.
-For $y>M$ prime to three choose a lift $2^jy$ missed by all
-orbits from $[1,M]$. Each contains only finitely many distinct
-lifts, since a lift leads to $y$ and any lift after that visit
-forces periodicity. The visits result gives a path from the
-chosen side to the lift avoiding $[1,M]$. Append the halvings
-to put $y$ on that side. Odd multiples of three above $M$ map to larger
-sites prime to three. Thus only successive doubles of multiples
-of three in $(M/2,M]$ can be exceptions above $M$.
+base. To handle $M>0$, choose the set or its complement so that
+the chosen side has positive upper density. For $y>M$ prime to
+three, choose a lift $2^jy$ missed by all orbits from $[1,M]$.
+Each such orbit contains only finitely many distinct lifts, since
+a lift leads to $y$ and any lift after that visit forces periodicity.
+The predecessor result gives a path from the chosen side to this
+lift. By the choice of lift the path avoids $[1,M]$. Appending
+the halvings puts $y$ on the chosen side. Odd multiples of three
+above $M$ map to larger sites prime to three. Thus only successive
+doubles of multiples of three in $(M/2,M]$ can be exceptions
+above $M$.
 
 The online preprint of u/carry\_finch
 \cite[Lemmas~1--2 and Theorems~2--3]{carryfinch2026} gives simultaneous
@@ -1200,39 +1751,43 @@ comparisons covering halted pairs. The proof of Theorem~2
 already gives a two-cycle of comparisons.
 
 A variant of Lemma~2 gives a binary witness at the first parity
-change. By reversal use a deterministic automaton reading high
-digits first. Choose a prefix entering a closed communicating
-class against padding. With this prefix, target $y\in U_3$ and
-suffixes $0,1$, the lemma gives consecutive starts above $y$
-forming halted pairs with $y$. Choose one $b$ prime to three,
-then $k$ with $(3/2)^k>b+1$ and arbitrarily large $f$ with
-$3^{k+1}\mid2^fb+1$. Put
+change. By reversal we can use a deterministic automaton that reads
+the high digits first. Choose a prefix that enters a closed
+communicating class against padding. With this prefix, target
+$y\in U_3$ and suffixes $0,1$, the lemma gives consecutive starts
+above $y$ forming halted pairs with $y$. Choose one such start $b$
+prime to three. Then choose $k$ with $(3/2)^k>b+1$ and arbitrarily
+large $f$ with $3^{k+1}\mid2^fb+1$. Set
 \[
  u=2^f b,\qquad a=2^k(u+1)/3^k-1 .
 \]
 Then $a$ is a unit with $y<a<2^f$ and $\hat T(a)=T^ka=u$.
 Both $a$ and $u$ reach $y$ via $b$.
-For each state of the class choose a word returning it to the
-state after $b$. Use the lemma again with prefix $b$, target $a$
-and all these return words followed by $0^f$. Append to the common
-high part the suffix for its ending state. The resulting start $z$
-gives a halted pair $(z,a)$. Since $a<2^f$, the second tape reads
-padding up to the last $f$ places. Replacing the high part and
-return by $b$ preserves acceptance, giving $(u,a)$ as well as
-$(a,u)$ in the relation. Theorem~I(2) gives positive lower density
-of such witnesses in every base without transitivity. Opposite
-comparisons alone imply no cycle of $T$.
+
+For each state of the class, choose a word returning it to the
+state reached after reading $b$. Apply the lemma again with prefix
+$b$, target $a$ and all these return words followed by $0^f$.
+Read the common high part and append the suffix corresponding to
+the state just reached. The resulting start $z$ gives a
+halted pair $(z,a)$. Since $a<2^f$, the second tape reads padding
+up to the last $f$ places. Replacing the high part and return word
+by $b$ preserves acceptance, so the relation contains $(u,a)$ as
+well as $(a,u)$.
+
+Theorem~I(2) gives positive lower density of such witnesses in every
+base without transitivity. Opposite comparisons alone do not imply
+a cycle of $T$.
 
 \subsection{Arithmetic inputs}
 
-For $2$-adic parity coding see Lagarias \cite[Theorem~L]{lagarias1985}.
-For the inverse see Bernstein \cite[(1)--(2) and Theorem~1]{bernstein1994}
-in the ordinary convention, where the odd step sends the code
-$Q$ to $Q-1$, and Bernstein and Lagarias
-\cite[(1.3)--(1.6)]{bernstein1996} for the shortcut.
-\Cref{lifts_parity_criterion} compares a single late parity at
-corresponding lifts of two starts. It requires arbitrarily large
-scales. The question whether every start passes the test is open.
+For $2$-adic parity coding, see Lagarias \cite[Theorem~L]{lagarias1985}.
+Bernstein \cite[(1)--(2) and Theorem~1]{bernstein1994} gives
+the inverse in the ordinary convention, where the odd step sends
+the code $Q$ to $Q-1$. Bernstein and Lagarias
+\cite[(1.3)--(1.6)]{bernstein1996} give the inverse for the
+shortcut. \Cref{lifts_parity_criterion} compares a single late
+parity at corresponding lifts of two starts. The test requires
+arbitrarily large scales. Whether every start passes it is open.
 
 For the ternary digits of the Syracuse offset, Tao
 \cite[Proposition~1.14, (1.26)--(1.27)]{tao2022} controls the
@@ -1242,27 +1797,29 @@ and Leen \cite[Proposition~3.2]{leen2026gaussian} fix the total
 duration in a central range. For the joint law see the online
 preprints of u/lyapunov\_weaver \cite[Theorem~1]{lyapunovweaver2026mixing}
 and u/fourier\_wren \cite[Proposition~3]{fourierwren2026renewal}.
-Even the central estimates suffice for the extra ternary digit
-used in \cref{fair_walk_coupling}. Sum over the total with its
-probability weights, taking a window $K\sqrt{k\ln k}$ about $2k$
-with $K$ large enough for the desired power saving on the tails.
-Let $M_k(s)$ be the mass function of $Y_k\bmod3^{k+1}$ jointly with
-$s_k=s$. At the same modulus translate the corresponding mass for
-$k+1$ gaps by $-3^k2^{-s}$ to obtain
+The central estimates alone suffice for the extra ternary digit
+used in \cref{fair_walk_coupling}. We sum over the total duration
+with its probability weights, using a window $K\sqrt{k\ln k}$
+about $2k$ with $K$ large enough for the desired power saving in
+the tails. Let $M_k(s)$ be the mass function of $Y_k\bmod3^{k+1}$
+jointly with $s_k=s$. At the same modulus, translating the
+corresponding mass for $k+1$ gaps by $-3^k2^{-s}$ gives
 \[
  N(s)=\sum_{a\ge1}2^{-a}M_k(s-a),\qquad M_k(s)=2N(s+1)-N(s).
 \]
 Translation commutes with averaging over the last digit, so the
-sum of the digit errors increases by a factor of at most three.
+second identity increases the sum of the digit errors by a factor
+of at most three.
 
 Theorem~6 of the online preprint by u/lyapunov\_weaver and
-u/fourier\_wren \cite[(65)--(66)]{lyapunovweaver2026e} already
-allows a positive fraction of extra ternary digits.
-Part~(a) of \cref{eng_digit_lemma} also retains a residue modulo
-$Q$ with $\gcd(Q,6)=1$. Part~(b) treats two paths driven by
-common bits. The squared character and entropy argument in
-\cref{eng_digit_split_budget} follows the method of Leen's preprint
-\cite[(3), (6) and Lemmas~3.1--3.4]{leen2026tilted}.
-For the Subspace Theorem see Schmidt \cite{schmidt1972}.
+u/fourier\_wren \cite[(65)--(66)]{lyapunovweaver2026e} allows a
+positive fraction of extra ternary digits. Part~(a) of
+\cref{eng_digit_lemma} also retains a residue modulo $Q$ with
+$\gcd(Q,6)=1$. Part~(b) treats two paths driven by common bits.
+The squared character and entropy argument in
+\cref{eng_digit_split_budget} follows the method of Leen's
+preprint \cite[(3), (6) and Lemmas~3.1--3.4]{leen2026tilted}.
+
+For the Subspace Theorem, see Schmidt \cite{schmidt1972}.
 The version with finitely many primes in \cref{eng_subspace_theorem}
 is a specialization of Schlickewei \cite[Theorem~4.1, (4.1)]{schlickewei1976}.

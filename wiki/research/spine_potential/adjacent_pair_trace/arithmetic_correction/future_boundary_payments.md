@@ -1,10 +1,10 @@
 ---
 name: research/spine_potential/adjacent_pair_trace/arithmetic_correction/future_boundary_payments
-desc: "Compensated energy, failed minimum-endpoint foresight, and the open payment for records exposed by a larger-endpoint horizon."
+desc: "Compensated energy, failure of uniform drift for both endpoint clocks and the open cumulative estimate for each fixed start."
 tags: []
 sources: []
 created: 2026-10-24T20:45:00Z
-updated: 2026-10-25T00:49:58Z
+updated: 2026-12-22T21:08:49Z
 ---
 
 # research/spine_potential/adjacent_pair_trace/arithmetic_correction/future_boundary_payments
@@ -106,11 +106,12 @@ window gives 11/2, while the full future penalized maximum is 187/2 at lag
 certified over the whole future of this one input. Unit drift fails at
 times 29 and 30, where W changes from 64 to 227/2.
 
-The direct repair replaces min by max. It is the precise open claim
-[[theory/models_computation/pair_trace/L1408_maximum_clock_payment/_index|L1408]].
-The bounded-shadow proof no longer covers its whole window. The pair 27,28
-still gives an exact failure of unit drift for every beta>=0, but no
-counterfamily excluding every larger uniform constant is held.
+Replacing min by max gives
+[[theory/models_computation/pair_trace/L1408_maximum_clock_payment/_index|L1408's refuted uniform bound]].
+The pair 27,28 violates unit drift for every beta>=0. A separate family
+of converging adjacent starts reaches (233,1,D) with D arbitrarily large.
+At this configuration lag 17 enters the next window and forces a jump
+of at least 5D+51/2 for D>=5 and every beta>=0.
 
 ## Exact newly exposed record term
 
@@ -159,11 +160,11 @@ quadratically with height and discrepancy. They discard the previous record
 M_t, the very credit supplied by the maximum. No upper estimate comparing
 the new record with M_t is established here.
 
-There are three distinct possible inputs:
+The three forms of payment have different scope.
 
 1. A uniform bound on the larger-clock B_t is equivalent to uniform
    upper drift, up to the additive constant lambda_0, by the exact identity
-   above. This is the same unpaid input in different coordinates.
+   above. For lambda_0=1 the L1408 family gives B_t>=5D+49/2.
 2. For every fixed original n, a finite C_n with
    sum_(t<H) B_t(n)<=C_n(1+H) for all H would suffice for convergence.
    This input is itself equivalent to convergence: if all starts converge,
@@ -187,10 +188,10 @@ does not bound its signed endpoint differences.
 The forecast fails because an initially empty square reappears after a
 long odd run. Run-end height pays that run but increases at a revelation.
 Putting the height inside a finite maximum anticipates some revelations,
-yet a minimum-only clock ignores the remaining large endpoint. The larger
-clock is a concrete repaired function; its record-payment inequality is
-still unknown. Its missing input is the full arithmetic boundary comparison,
-retaining the prior maximum instead of dropping it in the coarse bound.
+yet a minimum-only clock ignores the remaining large endpoint. Even the
+larger clock can expose a new record when both endpoints are small and
+the accumulated discrepancy is large. Any cumulative estimate must
+control these records along the same original orbit.
 The required tests are n=27, the one-terminal-endpoint progression, both
 revelation orientations, the complete common-odd run, the prefixed rational
 shadows and returns, and the two cyclic controls. Fixed-prefix information
@@ -207,8 +208,7 @@ and discrepancy-clock attempt]] carries this comparison through positive
 gate witnesses, a conditional surplus budget, stopped spatial averages
 and coalescence censoring. The resulting broken link is signed payment
 for surviving future records. Its exact local and block failures leave
-the larger window and cumulative statements open; no concrete global
-payment law is held.
+the stopped window and cumulative statements open.
 
 An exact full-endpoint coordinate for such a law is
 u(x)=(x+1)/(2^a(x)3^b(x)), a=v_2(x+1), b=v_3(x+1). It is a positive

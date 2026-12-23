@@ -4,7 +4,7 @@ desc: "A fixed-annulus argument with scoped arithmetic obstructions and an open 
 tags: []
 sources: []
 created: 2026-10-24T14:56:03Z
-updated: 2026-10-27T10:37:35Z
+updated: 2026-12-22T21:08:49Z
 ---
 
 # research/spine_potential/adjacent_pair_trace/arithmetic_correction
@@ -19,7 +19,7 @@ updated: 2026-10-27T10:37:35Z
 
 [[research/spine_potential/adjacent_pair_trace/arithmetic_correction/descent_stopped_payments|descent_stopped_payments]]: First-descent and discrepancy-clock repairs, a conditional surplus budget, and exact failures at the surviving-record payment.
 
-[[research/spine_potential/adjacent_pair_trace/arithmetic_correction/endpoint_payments|endpoint_payments]]: Concrete arithmetic payment attempts, fixed-forecast and prefix-coefficient obstructions, and the remaining larger-endpoint boundary estimate.
+[[research/spine_potential/adjacent_pair_trace/arithmetic_correction/endpoint_payments|endpoint_payments]]: Concrete arithmetic payment attempts and obstructions to fixed forecasts, prefix coefficients and both endpoint clocks.
 
 [[research/spine_potential/adjacent_pair_trace/arithmetic_correction/evidence/_index|evidence/]]: Exact reservoir, parameter, stopped-window, first-descent and original-annulus certificates.
 
@@ -27,7 +27,7 @@ updated: 2026-10-27T10:37:35Z
 
 [[research/spine_potential/adjacent_pair_trace/arithmetic_correction/full_unit_transport|full_unit_transport]]: Exact unit transport, finite-residue landing obstructions, and the remaining arithmetic estimate for original-weight survivors.
 
-[[research/spine_potential/adjacent_pair_trace/arithmetic_correction/future_boundary_payments|future_boundary_payments]]: Compensated energy, failed minimum-endpoint foresight, and the open payment for records exposed by a larger-endpoint horizon.
+[[research/spine_potential/adjacent_pair_trace/arithmetic_correction/future_boundary_payments|future_boundary_payments]]: Compensated energy, failure of uniform drift for both endpoint clocks and the open cumulative estimate for each fixed start.
 
 [[research/spine_potential/adjacent_pair_trace/arithmetic_correction/inverse_height_spectrum/_index|inverse_height_spectrum/]]: Exact positive-source height and inverse spectra expose a moving-endpoint gain still needed to exclude divergence, with scoped failures of three proposed suppliers.
 
@@ -368,15 +368,16 @@ boundary argument]] uses Qhat=d^2+dr+r^2/2 to cancel common-odd and
 terminal-cycle costs. Putting run-end height inside a finite maximum still
 fails for every minimum-only clock by
 [[theory/models_computation/pair_trace/L1407_minimum_clock_obstruction/_index|L1407]].
-The explicit larger-endpoint repair is
-[[theory/models_computation/pair_trace/L1408_maximum_clock_payment/_index|L1408]],
-open at its new-record payment. Its fixed-original-orbit cumulative boundary
-bound is equivalent to convergence, not a weaker established substitute.
+[[theory/models_computation/pair_trace/L1408_maximum_clock_payment/_index|L1408's doubled larger-endpoint clock also fails]].
+Converging pairs reach (233,1) with arbitrarily large positive discrepancy.
+The cumulative boundary bound for each fixed original orbit remains
+equivalent to convergence.
 No coefficient law crossing all resets is held. Full arithmetic endpoint
 corrections, adaptive penalties and original-annulus signed comparison remain
 outside the proved exclusions.
 
-These are elementary author arguments, without imported analytic premises.
+The reachability argument for L1408 uses first-visit and coalescence
+estimates. The other exclusions above are elementary author arguments.
 The [[theory/models_computation/pair_trace/L1401_discounted_potential_obstruction/evidence/_index|original exact evidence]]
 retains the finite parity calibration and both cyclic controls. The new
 claims retain their own exact finite witnesses; neither these checks nor

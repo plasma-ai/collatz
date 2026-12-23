@@ -5,7 +5,7 @@ desc: "Exact cyclic denominator identities, block bounds, rotation defects and o
 tags: []
 sources: []
 created: 2026-10-27T10:24:13Z
-updated: 2026-12-04T02:00:45Z
+updated: 2026-12-23T04:56:43Z
 ---
 
 # Shifted gcds of rational unit cycles
@@ -135,6 +135,16 @@ updated: 2026-12-04T02:00:45Z
 [[theory/g0_cycles/shifted_gcd/L11932_polynomial_numerical_cancellation/_index|L11932_polynomial_numerical_cancellation/]]: Polynomial and numerical word cancellation.
 
 [[theory/g0_cycles/shifted_gcd/L11933_long_periodic_source_criterion/_index|L11933_long_periodic_source_criterion/]]: Exact long-periodic source criterion.
+
+[[theory/g0_cycles/shifted_gcd/L14461_shifted_denominators_and_prime_power_cycles/_index|L14461_shifted_denominators_and_prime_power_cycles/]]: With at most thirty exponents above one, the shifted
+denominator satisfies the sharp bound, with all equality
+cases. Separately an integer cycle with odd exponents
+and prime power sites needs over 7800 primes in one class.
+
+[[theory/g0_cycles/shifted_gcd/L14462_two_sided_residues_for_mixed_returns/_index|L14462_two_sided_residues_for_mixed_returns/]]: For the mixed returns with t at least eleven, every
+ordinary cyclic coordinate exceeds 2^200. The period
+exceeds 2^158 and at least 222 letters expand. The
+argument allows arbitrary switching.
 
 [[theory/g0_cycles/shifted_gcd/L2730_global_bound/_index|L2730_global_bound/]]: L2730: Global shifted-gcd bound.
 

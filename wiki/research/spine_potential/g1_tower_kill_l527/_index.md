@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-22T21:20:15Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527
@@ -158,8 +158,8 @@ positive runs, positive gaps and positive Perron projections, including
 singular matrices and reducible characteristic polynomials. It proves
 DIV*/TENDING for a displayed family outside
 [[theory/g1_tower/L765_perron_schedule_seed_transcendence/_index|L765's
-finite cone]], whose stronger individual-value independence remains
-open. L821 uses
+finite cone]]. On that cone L765 gives the stronger individual-value
+independence at tier 0 by a direct Subspace Theorem argument. L821 uses
 [[theory/g1_tower/L823_lacunary_run_seed_transcendence/_index|L823's
 finite-unit degree bound]] and does not consume the
 [[research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/source_audit|unresolved

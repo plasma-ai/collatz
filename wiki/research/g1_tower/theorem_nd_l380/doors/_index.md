@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:09:55Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-12-23T04:56:43Z
 ---
 
 # research/g1_tower/theorem_nd_l380/doors
@@ -30,8 +30,8 @@ holds, if anywhere, only on a part of the corner that excludes it.
 
 ***
 
-The doors of the deep-top pricing claim. Both are open: the twin
-corner is the region beyond Dd <= 2 where the per-pair naked rate
-is not proved, and the recorded witness in the claim's evidence
-violates it at Dd = 3; the integrality residual is the one face
-every atlas mechanism prices but none kills.
+Two questions remain. The
+[[theory/g1_tower/L14489_sharp_twin_anchor_cost/_index|reflected examples]]
+violate the per-pair rate at every drop of at least three.
+Which further restrictions on arrivals suffice for the rate?
+The integrality residual also remains open.

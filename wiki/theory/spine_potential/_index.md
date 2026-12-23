@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:43:30Z
-updated: 2026-12-09T06:02:12Z
+updated: 2026-12-23T04:56:43Z
 ---
 
 # theory/spine_potential
@@ -510,6 +510,12 @@ rate (e >= 2p) descent is forced. On 5n+1 the line flips
 with the L112 episode budget it is the LP hook. Proved; map:
 Syr, 5n+1 mirror in-statement.
 
+[[theory/spine_potential/L14338_moments_at_repeated_half_descents/_index|L14338_moments_at_repeated_half_descents/]]: For the complete incoming weights at repeated half descents,
+a moment through time A times the binary height is summable
+for Ap at most 41/20 by elementary estimates, and through
+7/3 using a progression estimate. Expanded endpoints are
+included. The time factor is fixed.
+
 [[theory/spine_potential/L143_negation_mirror_transfer/_index|L143_negation_mirror_transfer/]]: L143 (negation mirror transfer): no valid 3n+1 descent certificate over the
 ingredient dialect has a check set invariant under the mirror substitution
 (cells r -> -r, valuation anchors c -> -c, step data b -> -b), since a
@@ -517,6 +523,18 @@ sign-invariant certificate would certify 3n-1 descent on Z_{>=1}, refuted by
 the 3n-1 cycle {5, 7, 10}. Kills b-blind (word-only) certificates outright
 and forces a mu-breaking check. Proved; map: shortcut T_{a,b}, 3n-1
 falsifier in-statement.
+
+[[theory/spine_potential/L14422_radicals_of_split_affine_corrections/_index|L14422_radicals_of_split_affine_corrections/]]: Under four-entry abc the log radical of a two-part positive
+split is at least t/3-o(t) for a fixed odd start with sublinear
+endpoint log height. This is sharp for arbitrary splits.
+On an escape with sublinear maximum log height, partitions
+of the actual terms with short overlap cost t+o(t) under
+ordinary abc and L6000.
+
+[[theory/spine_potential/L14473_linear_horizon_for_band_future_comparison/_index|L14473_linear_horizon_for_band_future_comparison/]]: The quarter moment on a dyadic band contracts against the
+full future comparison through 0.906 times the band index
+for indices at least 2^32. This crosses the typical tilted
+destination height. Longer futures remain open.
 
 [[theory/spine_potential/L1540_strict_pole_green_classification/_index|L1540_strict_pole_green_classification/]]: An explicit strict pole potential has finite physical mass exactly when Collatz holds and its value at one is finite.
 

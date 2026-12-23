@@ -226,4 +226,4 @@ def run(check):
             raise ValueError("budget fixture did not terminate")
         check.check(f"conditional surplus budget finite fixture {n}", good)
     print("Exact stopped-window, collision, surplus and finite annular checks completed.")
-    print("L1408, Usharp, ZA and LOG-U remain open.")
+    print("Usharp, ZA and LOG-U remain open.")

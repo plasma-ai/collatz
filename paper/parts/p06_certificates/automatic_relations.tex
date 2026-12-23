@@ -6,49 +6,59 @@ On the path
             \longrightarrow5\longrightarrow8\longrightarrow4
             \longrightarrow2\longrightarrow1
 \]
-the first visit time to $1$ decreases by one at every step, even
-at the two increases in value. More generally, on the set of starts
-that reach $1$, the first visit time $t_1$ is a ranking function.
-Its values lie in the nonnegative integers and $t_1(Tx)<t_1(x)$
-for each $x>1$ in this set.
+the time to the first visit to $1$ decreases by one at every step,
+even at the two steps where the orbit increases. On the set of
+starts that reach $1$, the first visit time $t_1$ is a ranking
+function. It takes nonnegative integer values and satisfies
+$t_1(Tx)<t_1(x)$ for each $x>1$ in this set.
 
-Suppose one could certify descent on all positive integers by a
-relation $\mathcal R$ containing every edge $(x,Tx)$ for $x>1$.
-Write $\mathcal R(x,y)$ for $(x,y)\in\mathcal R$, with the larger
-rank first when comparing ranks. The required property is
+To certify descent on all positive integers, consider a relation
+$\mathcal R$ containing every edge $(x,Tx)$ for $x>1$. We write
+$\mathcal R(x,y)$ for $(x,y)\in\mathcal R$ and put the larger rank
+first in rank comparisons. The certificate requires
 \emph{well-foundedness}, the absence of an infinite chain
 $x_0\,\mathcal R\,x_1\,\mathcal R\,x_2\cdots$. Indeed, an orbit
-missing $1$ would give such a chain. Comparing values of any ranking
-function into a well-ordered set by strict decrease gives a
-well-founded strict order. A strict order is irreflexive and
-transitive. These two properties alone allow infinite chains,
-as the usual relation $<$ on the positive integers illustrates.
+missing $1$ would give such a chain. Any ranking function into a
+well-ordered set gives a well-founded strict order by comparing
+ranks in strictly decreasing order. A strict order is irreflexive
+and transitive. These properties alone allow infinite chains, as
+the usual relation $<$ on the positive integers illustrates.
 
-\Cref{theorem_i_no_automatic_well_founded_relation} concerns the
-recognition of the comparisons from the two numerals. We first prove
-part~\textup{(2)}. With aligned digits, covering all halted paths
-forces opposite comparisons between distinct sites, even on paths
-to $1$. Part~\textup{(1)} allows the two heads to move independently.
-For a transitive relation covering the edges we find a single target
-whose column determines which starts compare to every positive
-integer prime to three. This forces self-comparisons. We also count
-the exceptional starts and realize every possible logarithmic degree.
+\Cref{theorem_i_no_automatic_well_founded_relation} concerns which
+comparisons an automaton can recognize from the two numerals. We
+first prove part~\textup{(2)}. If an automaton reads aligned digits
+and accepts all halted pairs, it must accept both directions of some
+comparison between distinct sites on a path to $1$. Part~\textup{(1)}
+allows the two heads to move independently. For a transitive relation
+covering the edges, call a start exceptional if it fails to compare
+to some positive integer prime to three. We find a single target
+prime to three whose column detects exactly these exceptions.
+Every other start prime to three compares to itself.
+If the set $E$ of exceptional starts is infinite, then
+\[
+               \#(E\cap[1,X])\sim c(\ln X)^d
+\]
+for some $c>0$ and integer $d\ge1$. Every such degree occurs.
 
 \subsection{Reading the digits}
 
 Recall from \cref{def_automatic_relations} that a \emph{halted pair}
 $(x,T^n x)$ has $n\ge1$ and $T^i x>1$ for $0\le i<n$. The path
 may stop at $1$ but cannot continue past it. Thus $(13,5)$ and
-$(13,1)$ are halted pairs, whereas $(1,2)$ is not. Membership in
-the predecessor set $P(y)=\{x:T^n x=y\text{ for some }n\ge0\}$
-allows time zero and steps past $1$. Halted pairs compose and are
+$(13,1)$ are halted pairs, whereas $(1,2)$ is not. The definition
+of the predecessor set
+\[
+                  P(y)=\{x:T^n x=y\text{ for some }n\ge0\}
+\]
+allows time zero and steps past $1$. Halted pairs compose and form
 exactly the transitive closure of the edges from $x>1$. Throughout
 this section $U_3=\{y\in\Z_{>0}:3\nmid y\}$.
 
 \begin{definition}[Numerals and comparisons]\label{def_synchronous_automatic}
-For an integer $b\ge2$ let $\langle x\rangle_b$ be the canonical
-base-$b$ numeral of $x\in\Z_{>0}$, low digit first, and put
-$\ell_b(x)=|\langle x\rangle_b|$. Thus the last digit is nonzero.
+For an integer $b\ge2$, let $\langle x\rangle_b$ be the canonical
+base-$b$ numeral of $x\in\Z_{>0}$, least significant digit first,
+and write $\ell_b(x)=|\langle x\rangle_b|$ for its length. Thus
+the last digit is nonzero.
 A set is \emph{base-$b$ automatic} if its numerals form a regular
 language, that is, a language accepted by a finite automaton.
 
@@ -69,8 +79,8 @@ no prescribed bound on the delay between the heads.
 \begin{example}[Two tests on binary numerals]
 \label{automatic_relations_reading}
 The edge relation $\{(x,Tx):x>1\}$ is synchronous in every base.
-Test parity and $x>1$ by finite automata, and test $2y=x$ for even
-$x$ or $2y=3x+1$ for odd $x$ by bounded carry. For instance,
+Finite automata test parity and $x>1$. A bounded carry suffices
+to check $2y=x$ for even $x$ or $2y=3x+1$ for odd $x$. For instance,
 the edge $(5,8)$ gives the binary columns
 \[
              (1,0)\ (0,0)\ (1,0)\ (0,1)
@@ -84,32 +94,35 @@ the map and must stop on reaching $1$.
 Consider instead the halving paths $(2^{2m},2^m)$, $m\ge1$.
 An asynchronous binary transducer reads two zeros on the first
 tape for each zero on the second, then reads the two final ones
-together. More explicitly, repeat $(0,0)(0,\varepsilon)$ at least
-once and finish with $(1,1)$, where $\varepsilon$ reads nothing.
+together. It repeats $(0,0)(0,\varepsilon)$ at least once and
+finishes with $(1,1)$, where $\varepsilon$ reads nothing.
 The synchronous input with padding symbol $\diamond$ would be
 \[
        (0,0)^m(0,1)(0,\diamond)^{m-1}(1,\diamond).
 \]
-For large $m$ a finite automaton accepting this word would repeat
-a state during the first $m$ columns. Inserting another copy of
-the intervening $p>0$ columns would give acceptance for exponents
-$2m+p,m+p$, which fail the required equality. Thus this relation
-is rational in binary and has no synchronous binary test.
+For large $m$, an accepting run of a finite automaton on this word
+would repeat a state during the first $m$ columns. Repeating the
+intervening $p>0$ columns would make the automaton accept the pair
+with exponents $2m+p,m+p$, although the first exponent is no longer
+twice the second. Thus this relation is rational in binary and has
+no synchronous binary test.
 \end{example}
 
-Reversing paths allows both words to be read high digit first. In the
-synchronous case the two padding conventions give the same relations.
-One can guess the end of the shorter numeral and verify its last
-nonzero digit and the subsequent padding. A transducer can also
+Reversing the accepting paths lets the automaton read both words
+most significant digit first. In the synchronous case the two
+padding conventions give the same relations. The automaton can
+guess where the shorter numeral ends, check that its last digit
+is nonzero and verify the subsequent padding. A transducer can also
 simulate a synchronous comparison by reading nothing on a finished
 tape. The second test in \cref{automatic_relations_reading} shows
 that the converse fails.
 
 Fixing either word of a rational comparison gives a regular language
-on the other tape, by recording the position on the fixed tape.
-More generally, restricting one tape to a regular language and
-projecting onto the other preserves regularity, by keeping the state
-of the restricting automaton and allowing empty moves.
+on the other tape. The automaton need only record the position on
+the fixed tape. More generally, restricting one tape to a regular
+language and projecting onto the other preserves regularity. The
+projected automaton tracks the state of the restricting automaton
+and allows empty moves.
 
 For synchronous strict orders one can decide both edge containment
 and well-foundedness by the results in \cref{rem_other_presentations}.
@@ -129,18 +142,18 @@ By the theorem of Bruy\`ere, Hansel, Michaux and Villemaire
 \cite[Theorem~6.1]{bruyere1994}, a comparison is synchronous in
 base two exactly when it is first-order definable in
 $\langle\N,+,V_2\rangle$. Here $0\in\N$, $V_2(0)=1$ and
-$V_2(x)=2^{\nu_2(x)}$ for $x>0$. Thus both clauses apply to these
-definable comparisons under their respective containment and
-transitivity hypotheses.
+$V_2(x)=2^{\nu_2(x)}$ for $x>0$. Thus both parts of the theorem on
+automatic relations apply to these definable comparisons under
+their respective containment and transitivity hypotheses.
 
-Represent zero by a single zero digit for this argument. Addition
-uses finite carry, and for positive input the graph
-of $V_2$ marks the lowest one bit. Boolean operations preserve
-regularity on valid encodings. For existential quantification, project
-away the witness track and allow a suffix of all-zero columns to be
-removed if the witness was longer. Declare a state final whenever
-such a suffix takes it to a final state of the original automaton,
-then restrict to canonical tuples.
+For this argument we represent zero by a single zero digit.
+Addition uses finite carry, and on positive inputs the graph
+of $V_2$ marks the least significant one bit. Boolean operations
+preserve regularity on valid encodings. For existential quantification
+we project away the witness track. A longer witness leaves a suffix
+of all-zero columns that we must allow the automaton to omit. We
+declare a state final if some such suffix takes it to an original
+final state. We then restrict to canonical tuples.
 
 Conversely, for a power $p$ of two, the bit of $x$ at $p$ is one
 exactly when $x=u+v$ with $u>0$, $V_2(u)=p$ and $0\le v<p$.
@@ -155,14 +168,18 @@ zero padding.
 
 \subsection{Automatic sets and visits}
 
-Fixing the second input $y$ leaves a column of sources. If the
-relation contains all halted pairs, its rejected column misses every
-halted predecessor of $y$. To control the size of this column we
-ask how often elements of an automatic set visit $y$.
+Fixing the target $y$ gives a column of sources. The rejected
+column consists of the sources for which the comparison fails.
+If the relation contains all halted pairs, this column contains
+no halted predecessor of $y$. To bound its size we study how
+often elements of an automatic set visit $y$.
 
-Call a set $A\subseteq\Z_{>0}$ \emph{thin} if
-$\#(A\cap[1,X])=O(X^{1-\delta})$ for some $\delta>0$. A factor of a
-word is a contiguous string of its letters.
+We call a set $A\subseteq\Z_{>0}$ \emph{thin} if
+\[
+                 \#(A\cap[1,X])=O(X^{1-\delta})
+\]
+for some $\delta>0$. A factor of a word is a contiguous string
+of its letters.
 
 \begin{lemma}[Factors and aligned blocks]
 \label{automatic_relations_regular_sets}
@@ -180,13 +197,16 @@ meets $A$.
 
 \begin{proof}
 If a word of length $f$ is missing, test for it in disjoint blocks.
-At most $b^n(1-b^{-f})^{\lfloor n/f\rfloor}$ words of length $n$
-survive. Summing over lengths gives thinness. Conversely, if every
-word of length $n$ occurs, complete its path to an accepting path
-using shortest entrance and exit paths. The added lengths are bounded
-in terms of the automaton. Each completed word has only boundedly
-many such decompositions. Thus $\gg b^n$ accepted words have lengths
-between $n$ and $n+O(1)$.
+At most
+\[
+                 b^n(1-b^{-f})^{\lfloor n/f\rfloor}
+\]
+words of length $n$ pass these tests. Summing over lengths gives
+thinness. Conversely, suppose every word of length $n$ occurs. Extend a
+path for each word to an accepting path using shortest entrance
+and exit paths. The automaton bounds both added lengths, so any
+completed word has only boundedly many such decompositions. Thus $\gg b^n$ accepted
+words have lengths between $n$ and $n+O(1)$.
 
 Read high digits first in a complete deterministic automaton. After
 the initial nonzero digit, independent uniform digits give a finite
@@ -203,15 +223,15 @@ of the positive return lengths to $q$. All large multiples of $\ell$
 are return lengths. Indeed, finitely many lengths already have this
 greatest common divisor, and their nonnegative sums realize every
 multiple of $\ell$ modulo any one of them. States reached from $q$
-in lengths congruent modulo $\ell$ form a cyclic subclass. The
-residue is well defined by appending a path back to $q$. From every
-state in the subclass of $q$ a path of the same sufficiently large
-length $L\equiv0\bmod\ell$ returns to $q$. After any $m-L$ digits
-following the prefix, the state is in this subclass. The final $L$
-digits can therefore be chosen to give acceptance. This proves the
-block assertion. The intervals in the display have successive sizes
-in ratio $b^\ell$, so the last complete interval below $X$ supplies
-$\gg X$ elements.
+in lengths congruent modulo $\ell$ form a cyclic subclass. Appending
+a path back to $q$ shows that the residue is well defined. For the
+subclass of $q$, we can choose one sufficiently large length
+$L\equiv0\bmod\ell$ so that each state has a path of that length
+back to $q$. After any $m-L$ digits following the prefix, the state
+lies in this subclass. In each aligned block we can therefore
+choose the final $L$ digits to reach an accepting state. Successive
+intervals in the lemma have lengths in ratio $b^\ell$, so the last
+complete interval below $X$ supplies $\gg X$ elements.
 \end{proof}
 
 For automatic sets of positive upper density, the preprint
@@ -220,19 +240,27 @@ of \texttt{u/fourier\_wren}
 gives a predecessor of each $y\in U_3$ in any base. The same author's
 online comments \cite{fourierwren2026counting}, including the
 correction to the count, transfer a linear lower bound for $P(y)$
-to its intersection with the automatic set. This gives positive
-lower density. We determine the relative frequency even when the
-automatic set has no natural density.
+to its intersection with the automatic set. The intersection
+therefore has positive lower density. We determine the relative
+frequency of visits to the target even when the automatic set has
+no natural density.
 
 For example, let $A$ consist of integers of even binary length.
-Through both $2^{2k}-1$ and $2^{2k+1}-1$ the count in $A$ is
-$\sum_{j=1}^k 2^{2j-1}=2(4^k-1)/3$. The two proportions tend to
-$2/3$ and $1/3$. Even so, the proportion of the selected starts
-visiting $5$ tends to $d(5)$ along the full sequence of cutoffs.
+At the cutoffs $2^{2k}-1$ and $2^{2k+1}-1$ the count in $A$ is
+the same, namely
+\[
+                  \sum_{j=1}^k 2^{2j-1}=2(4^k-1)/3.
+\]
+The two proportions tend to $2/3$ and $1/3$, respectively. The
+proportion of the selected starts visiting $5$ tends to $d(5)$
+along the full sequence of cutoffs.
 
 \begin{lemma}[Sampling on automatic sets]\label{automatic_relations_sampling}
-Let $f$ be bounded with natural mean $\mu$ and
-$\sum_{1\le n<X}|f(n+1)-f(n)|=o(X)$. For every automatic set $A$,
+Suppose $f$ is bounded, has natural mean $\mu$ and satisfies
+\[
+                 \sum_{1\le n<X}|f(n+1)-f(n)|=o(X).
+\]
+Then for every automatic set $A$,
 \[
                 \sum_{n\le X}\ind_A(n)(f(n)-\mu)=o(X).
 \]
@@ -243,17 +271,17 @@ form a halted pair with a fixed $y\in U_3$ tends to $d(y)>0$.
 \begin{proof}
 Subtract $\mu$ from $f$ and extend the centered function by zero
 above $X$. This adds at most one bounded jump. Let $m_0$ be the
-base-$b$ length of $\lfloor X\rfloor$. Keep all numerals of lengths
-$m_0-D+1$ through $m_0$, using the extension on the final length.
-The shorter numerals cost $O(Xb^{-D})$.
+base-$b$ length of $\lfloor X\rfloor$. We retain the numerals of
+lengths $m_0-D+1$ through $m_0$, using the extension for the last
+length. Omitting the shorter numerals changes the sum by $O(Xb^{-D})$.
 
 Read high digits first in a complete deterministic automaton.
-For each retained length $m$, first average $\ind_A$ over the last
-$r$ digits. On each block of $b^r$ integers its difference from its
-average sums to zero. The change in the weighted sum is therefore
-at most $b^r$ times the oscillation of the centered function on
-that block. Summing over blocks costs $o(X)$ for fixed $r$ by
-the variation bound.
+For each retained length $m$, replace $\ind_A$ by its average over
+the last $r$ digits. On each block of $b^r$ integers the differences
+between the indicator and its average sum to zero. The weighted
+sum on the block therefore changes by at most $b^r$ times the
+oscillation of the centered function there. By the variation bound
+the total error over all blocks is $o(X)$ for fixed $r$.
 
 For fixed $D,k,r$ we have $m>k+r$ once $X$ is large. If the first
 $k$ digits lead to a state in a closed class, that
@@ -268,30 +296,33 @@ the transition probabilities have a common positive mass, so
 iteration contracts their total variation distance geometrically.
 Any remaining steps preserve the bound.
 
-Thus the block averages may be replaced by weights depending only
-on $m$ and the first $k$ digits, at cost
-$O(\rho_0^k X)+o_{r\to\infty}(1)X$. These weights are constant on
-a bounded number of intervals for fixed $D,k$. On each interval
-subtracting two initial sums gives $o(X)$ by the mean assumption.
-Let $X$ tend to infinity first, then increase
-$r,k,D$.
+We can thus replace the block averages by weights depending only
+on $m$ and the first $k$ digits. Prefixes outside the closed classes
+and variation within a cyclic subclass contribute a total error of
+\[
+                 O(\rho_0^k X)+o_{r\to\infty}(1)X.
+\]
+For fixed $D,k$ the weights are constant on a bounded number of
+intervals. On each interval the sum of the centered function is
+the difference of two initial sums, hence $o(X)$ by the mean
+assumption. Let $X$ tend to infinity first, then increase $r,k,D$.
 
 Take $f=\ind_{P(y)}$. Its mean $d(y)$ exists by \cref{landing_law_uses}
 and is positive by \cref{predecessor_density_bound}\textup{(b)}.
-Put $t=\lfloor(\log_2 X)/2\rfloor$. By
+Let $t=\lfloor(\log_2 X)/2\rfloor$. By
 \cref{neighbours_coalesce}\textup{(i)},
-all but $O(X/\sqrt t)$ neighboring pairs through $X$ coalesce by $t$.
-If either member visits $y$ by then its start is at most $2^t y$,
-since $Tx\ge x/2$. Otherwise coalescence implies equal values of
-$f$. Thus
+all but $O(X/\sqrt t)$ neighboring pairs through $X$ coalesce by
+time $t$. A member of the pair that visits $y$ by then has starting
+value at most $2^t y$, since $Tx\ge x/2$. If neither member has yet
+visited the target, coalescence implies equal values of $f$. Thus
 \[
  \sum_{1\le n<X}|f(n+1)-f(n)|
           \ll X/\sqrt t+2^t y=o(X)
 \]
-for fixed $y$.
-For $x>\max(y,2)$ the first visit to $y$ gives a halted pair.
-Only $1,2$ occur after hitting one, and a start above two passes
-through two before its first visit to one. Divide by
+for fixed $y$. For $x>\max(y,2)$ the first visit to $y$ gives a
+halted pair. Only $1,2$ occur after the orbit reaches one, and a
+start above two passes through two before its first visit to one.
+The proportion now follows by dividing the sampling estimate by
 $\#(A\cap[1,X])\gg X$ from \cref{automatic_relations_regular_sets}.
 \end{proof}
 
@@ -300,26 +331,25 @@ $\#(A\cap[1,X])\gg X$ from \cref{automatic_relations_regular_sets}.
 For binary comparisons, the preprint of
 \texttt{u/carry\_finch}
 \cite[version~2, \S3, Theorems~2 and~3]{carryfinch2026}
-considers starts above a cutoff reaching one within twice their
+considers starts above a cutoff that reach one within twice their
 binary length. For any strict binary automatic order and any fixed
 deadline $K\ge1$, some such start admits no descent in that order
-within $K$ steps. The preprint also gives an infinite directed
-clique for binary automatic relations covering the endpoint pairs of
-paths of length at least $K$ whose vertices all qualify. With cutoff
-and deadline one, these paths give a subset of the halted pairs.
-The proof of Theorem~2 already yields a two-cycle of comparisons
-in this case.
-The changed high digits preserve one comparison and the return
-path supplies the reverse comparison.
+within $K$ steps. The preprint also gives an infinite directed clique
+for binary automatic relations covering the endpoint pairs of paths
+of length at least $K$ whose vertices all qualify. When both the
+cutoff and the deadline are one, these paths give a subset of the
+halted pairs. In this case the proof of Theorem~2 already yields a
+two-cycle of comparisons. Changing the high digits preserves one
+comparison, and the return path supplies the reverse comparison.
 
 We prescribe a later visit and locate the two comparisons at the
-first change of parity, writing $\hat T(u)$ for the first site after
-$u$ of parity opposite to $u$. For instance, $\hat T(13)=20$ and
-both sites reach $5$. The comparison $(13,20)$ is required. If the
-automaton also accepts $(20,13)$, the chain
-$13,20,13,20,\ldots$ disproves well-foundedness. The proof finds
-a set of such starts of positive lower density in every base.
-Which starts work can depend on the automaton.
+first change of parity. Write $\hat T(u)$ for the first site after
+$u$ whose parity differs from that of $u$. For instance,
+$\hat T(13)=20$ and both sites reach $5$. The automaton must
+accept $(13,20)$. If it also accepts $(20,13)$, the infinite chain
+$13,20,13,20,\ldots$ disproves well-foundedness. In every base the
+proof gives a set of such starts of positive lower density. The
+set may depend on the automaton.
 
 \begin{proof}[Proof of
 \cref{theorem_i_no_automatic_well_founded_relation}\textup{(2)}]
@@ -331,33 +361,37 @@ We then use an increasing run of odd steps to make $v=\hat T(u)$.
 \smallskip
 \noindent\emph{A common condition for all columns.}
 For $u\in U_3$ the rejected column
-$E_u=\{v:\neg\mathcal R(v,u)\}$ is automatic. It contains no halted
-predecessor of $u$. If it were nonthin,
-\cref{automatic_relations_first_visits} below with $s=q=1$ would
-give a visit to $u$ from $E_u$ with every earlier site at least
-$2u$. Thus $E_u$ is thin. Fix $m=\ell_b(u)$ and $0\le r<b^m$. The set
+\[
+                         E_u=\{v:\neg\mathcal R(v,u)\}
+\]
+is automatic and contains no halted predecessor of $u$. If it
+were nonthin, \cref{automatic_relations_first_visits} below with
+$s=q=1$ would give a visit to $u$ from $E_u$ with every earlier
+site at least $2u$. Such a visit is halted, so $E_u$ is thin.
+Fix $m=\ell_b(u)$ and $0\le r<b^m$. The set
 \[
  B_{u,r}=\{w\ge1:b^m w+r\in E_u\}
 \]
-is thin by a fixed change of scale. To take the union over all
-$u,r$ we need no uniform exponent of thinness. In a deterministic
-automaton reading low digits first, the first $m$ columns pair the
-digits of $r$, extended to length $m$, with those of $u$. Only
-the resulting state matters for the remaining test of $w$ against
-padding. Thus only finitely many distinct sets $B_{u,r}$ occur.
-Their union $B$ is thin. In particular, for $w\ge1$ outside $B$,
+is thin by a fixed change of scale. To form the union over all
+$u,r$, consider a deterministic automaton reading low digits first.
+The first $m$ columns pair the digits of $r$, extended to length
+$m$, with those of $u$. The resulting state determines the test
+of $w$ against padding. Hence only finitely many distinct sets
+$B_{u,r}$ occur. Their union $B$ is thin without any need for a
+uniform exponent. In particular, for $w\ge1$ outside $B$,
 \[
  \mathcal R(b^{\ell_b(u)}w+r,u)
  \qquad(u\in U_3,\ 0\le r<b^{\ell_b(u)}).
 \]
-This is the use of alignment. An asynchronous run need not have
-read $\ell_b(u)$ source digits when it finishes reading $u$.
+Alignment fixes the number of source digits read when the target
+ends. An asynchronous run need not have read $\ell_b(u)$ source
+digits when it finishes reading $u$.
 
 \smallskip
 \noindent\emph{An increasing run.}
-Choose a large integer $w\notin B$ and take $k$ least with
-$\beta=(3/2)^k>w$. Since $\beta\le3w/2<bw$, we may take
-a nonempty open interval $I$ with terminating base-$b$ endpoints
+Choose a large integer $w\notin B$ and let $k$ be the least integer
+with $\beta=(3/2)^k>w$. Since $\beta\le3w/2<bw$, we can choose a
+nonempty open interval $I$ with terminating base-$b$ endpoints
 and closure contained in
 \[
               (1/b,1)\cap(w/\beta,(w+1)/\beta).
@@ -366,24 +400,28 @@ For all sufficiently large lengths $m$ take the integers $u$ with
 \[
        u/b^m\in I,\qquad u\equiv2^k-1\pmod{2^{k+1}},\qquad 3\nmid u .
 \]
-These tests define an automatic set. They compare leading digits
-with fixed finite expansions and test two fixed congruences.
-Each such length gives $|I|b^m/(3\cdot2^k)+O(1)$ choices, so the
-set has positive lower density.
+The set is automatic because the tests compare leading digits
+with fixed finite expansions and check two fixed congruences.
+At each such length there are $|I|b^m/(3\cdot2^k)+O(1)$ choices,
+so the set has positive lower density.
 
-For odd $x$, $Tx+1=3(x+1)/2$. Thus $u+1=2^k h$ with $h$ odd gives
-$T^i u=3^i2^{k-i}h-1$ for $0\le i\le k$. The first $k$ departures
-are odd and the endpoint
+For odd $x$, $Tx+1=3(x+1)/2$. Writing $u+1=2^k h$ with $h$ odd
+and iterating gives
+\[
+                     T^i u=3^i2^{k-i}h-1
+\]
+for $0\le i\le k$. The first $k$ departures are odd and the endpoint
 \[
          v=\hat T(u)=\beta(u+1)-1
          \quad\text{satisfies}\quad
          \lfloor v/b^m\rfloor=w,\qquad v\in U_3 .
 \]
-The closure condition on $I$ absorbs the bounded additive term.
-All departures in this run are above $1$ and the run increases.
-Consequently $(u,v)$ is halted, so $\mathcal R(u,v)$ holds.
-Writing $v=b^m w+r$ with $0\le r<b^m$ gives $\mathcal R(v,u)$
-by the common condition. The two sites have opposite parities.
+The closure condition on $I$ ensures that the bounded additive
+term cannot change the leading digits for these large lengths.
+Every departure in the increasing run is above $1$. Consequently
+$(u,v)$ is halted, so $\mathcal R(u,v)$ holds. Writing $v=b^m w+r$
+with $0\le r<b^m$ gives $\mathcal R(v,u)$ by the common condition.
+The two sites have opposite parities.
 
 \smallskip
 \noindent\emph{A prescribed visit.}
@@ -401,33 +439,32 @@ $(u,y)$ halted tends to $d(y)>0$. Since the original set has
 positive lower density, so does this subset.
 \end{proof}
 
-In particular, take $y=1$. Here the reverse comparison
-$\mathcal R(v,u)$ \emph{cannot} be an orbit segment. If $v$ returned
-to $u$, the odd site $u>1$ would be periodic, although it reaches
-the cycle $\{1,2\}$. Thus even a path known to terminate forces
-a failure of the proposed descent certificate. This also rules
-out synchronous recognition of exact reachability, whether or
-not one includes time zero or allows steps after reaching $1$.
+In particular, take $y=1$. The reverse comparison
+$\mathcal R(v,u)$ cannot represent an orbit segment. If $v$ returned
+to $u$, the odd site $u>1$ would be periodic, yet it reaches the
+cycle $\{1,2\}$. Thus even a path known to terminate rules out the
+proposed descent certificate. The same argument rules out synchronous
+recognition of exact reachability, whether or not one includes time
+zero or allows steps after reaching $1$.
 For exact reachability in base three with unrestricted
 times $n\ge0$ see the preprint of Dhiman and Pandey
 \cite[Theorem~2]{dhiman2026b}.
 
-There is also a direct obstruction to \emph{exact} reachability for
-rational comparisons in any pair of bases. It uses only the visit
-property in the preprint of \texttt{u/fourier\_wren}
-\cite[version~3, \S5]{fourierwren2026c}, also proved with extra
-conditions in \cref{automatic_relations_first_visits} below.
+A rational comparison cannot recognize exact reachability in any
+pair of bases. A direct proof uses only the visit property in the
+preprint of \texttt{u/fourier\_wren}
+\cite[version~3, \S5]{fourierwren2026c}, which we also prove with
+extra conditions in \cref{automatic_relations_first_visits} below.
 The column of $5$ would be automatic in the source base. Above $5$
-it contains every halted predecessor of $5$ and no predecessor of
-$16$. Indeed $5$ and $16$ both go to $8$, then to $4,2,1$, and
-neither visits the other. A common predecessor would have to visit
-one before the other. If the column were nonthin it would contain
-arbitrarily large predecessors of $16$. If its complement were
-nonthin it would contain arbitrarily large predecessors of $5$.
-These visits occur before reaching $1$. Both alternatives contradict
-exactness, yet two thin sets cannot cover all positive integers.
-The same reasoning does not apply to relations allowed to accept
-extra pairs.
+it would contain every halted predecessor of $5$ and no predecessor
+of $16$. Indeed, $5$ and $16$ both go to $8$, then to $4,2,1$,
+and neither visits the other. A common predecessor would have to
+visit one before the other. If the column were nonthin, it would
+contain arbitrarily large predecessors of $16$. If the complement
+were nonthin, it would contain arbitrarily large predecessors of
+$5$. These visits occur before reaching $1$. Either case contradicts
+exactness, and two thin sets cannot cover the positive integers.
+The argument depends on excluding extra pairs.
 
 In \cref{automatic_relations_two_steps} we also find a walk of two
 $\mathcal R$-edges from each start outside one thin set to every
@@ -435,19 +472,18 @@ target in $U_3$.
 
 \subsection{First visits with two congruence conditions}
 
-For the transducer argument we need a halted predecessor of each
-$y\in U_3$ in each nonthin automatic set. The following construction
-is independent of the density estimates for visits and of the
-coalescence law. It also prescribes the time and the odd count
-modulo fixed integers and controls how low the path can go
-before the visit, as needed in \cref{automatic_relations_invariant}.
+The transducer argument requires a halted predecessor of each
+$y\in U_3$ in each nonthin automatic set. We construct one without
+using the density estimates for visits or the coalescence law. The
+construction also prescribes the time and the odd count modulo
+fixed integers and gives a lower bound on every site before the
+visit, as needed in \cref{automatic_relations_invariant}.
 
-An aligned block meeting the set is available by
-\cref{automatic_relations_regular_sets}. We do not know which of
-its starts belongs to the set. We therefore arrange for every
-start in the block to reach the same site at the same time with
-the same odd count. For instance, the adjacent starts $8v+4,8v+5$
-give
+By \cref{automatic_relations_regular_sets}, an aligned block meets
+the set, but we do not know which start in the block belongs to it.
+We therefore arrange for every start in the block to reach the
+same site at the same time with the same odd count. For instance,
+the adjacent starts $8v+4,8v+5$ give
 \[
  \begin{aligned}
  8v+4&\longrightarrow4v+2\longrightarrow2v+1\longrightarrow3v+2,\\
@@ -459,9 +495,9 @@ the construction for a pair.
 
 The following merger is the equal-length case of Lemma~1 in the
 preprint of \texttt{u/carry\_finch} \cite[version~2, \S3.1]{carryfinch2026}.
-Take the binary suffixes representing $0,\ldots,M-1$ padded to
-one common width. Equality of the slopes in the remaining quotient
-gives equality of the odd counts. For the two-start construction
+We pad the binary suffixes representing $0,\ldots,M-1$ to a common
+width. Equality of the slopes in the unread quotient then implies
+equality of the odd counts. For the two-start construction
 see also the preprint of \texttt{u/fourier\_wren}
 \cite[version~3, Lemma~17]{fourierwren2026b}. For the reduction of
 the gap at equal odd counts see Said Duran's preprint
@@ -481,24 +517,29 @@ with $r<2^t$ and $c<3^h$ such that for every integer $v\ge1$,
 \end{lemma}
 
 \begin{proof}
-After choosing $t$ low bits of the first start, every current site
-is affine in the common unread quotient $v$, with slope $3^j$ where
-$j$ is its own odd count. This follows from
-\cref{lemma_parity_bijection} even when $r+i\ge2^t$. In particular,
-choosing the next $l$ bits of $v$ can prescribe any residue of one
-site modulo $2^l$.
+Once we choose $t$ low bits of the first start, each current site
+is affine in the common unread quotient $v$. Its slope is $3^j$,
+where $j$ is the odd count for that start. This follows from
+\cref{lemma_parity_bijection} even when $r+i\ge2^t$. Since the
+slope is odd, choosing the next $l$ bits of $v$ lets us prescribe
+any residue of one site modulo $2^l$.
 
 \smallskip
 \noindent\emph{Equalizing counts.}
-Suppose that for two current sites $x_1,x_2$ the count at $x_1$
-exceeds the count at $x_2$ by $g>0$. Then $I=x_1-3^g x_2$ is
-constant in the unread quotient. If $I=0$, make both sites odd
-for one step. The gap in counts remains $g$ and $I$ becomes
-$(1-3^g)/2\ne0$. Take $l=\nu_2(I)$ for the nonzero difference and
-prescribe $x_2\equiv2^l\bmod 2^{l+1}$. Then
-$x_1=3^gx_2+I\equiv0\bmod2^{l+1}$. After $l$ joint halvings the
-first site is even and the second odd. The next step decreases
-$g$ by one. Repeat until the counts agree.
+Suppose the counts at two current sites $x_1,x_2$ differ, with the
+count at $x_1$ exceeding that at $x_2$ by $g>0$. The difference
+$I=x_1-3^g x_2$ is constant in the unread quotient. If $I=0$,
+we can make both sites odd for one step. The gap in counts remains
+$g$ and $I$ becomes $(1-3^g)/2\ne0$.
+
+For the nonzero difference let $l=\nu_2(I)$ and prescribe
+$x_2\equiv2^l\bmod 2^{l+1}$. Then
+\[
+                     x_1=3^gx_2+I\equiv0\bmod2^{l+1}.
+\]
+After $l$ joint halvings the first site is even and the second
+odd. The next step decreases $g$ by one. Repeating this procedure
+equalizes the counts.
 
 \smallskip
 \noindent\emph{Equalizing sites.}
@@ -526,10 +567,10 @@ At $j=t$ this proves $0\le c<3^h$. The same calculation works
 after any further prescribed steps.
 \end{proof}
 
-For binary suffixes the use of a common leading part to reach
-a prescribed target is in the preprint of \texttt{u/carry\_finch}
-\cite[Lemma~2]{carryfinch2026}. We impose two simultaneous residue
-conditions and allow every base.
+For binary suffixes, the preprint of \texttt{u/carry\_finch}
+\cite[Lemma~2]{carryfinch2026} uses a common leading part to reach
+a prescribed target. We impose two simultaneous residue conditions
+and allow every base.
 
 \begin{proposition}[First visits in an automatic set]
 \label{automatic_relations_first_visits}
@@ -543,11 +584,11 @@ large $x\in A$ first visiting $y$ at a positive time $n$ with
 \end{proposition}
 
 \begin{proof}
-We will merge a block of starts at a site $2^k y$ and append $k$
-halvings. A short parity word before this site lets us adjust the
-time and the odd count separately. We first make the two residue
-conditions compatible, then place the block in the required interval
-of leading digits.
+We merge a block of starts and continue along a common path to
+$2^k y$, followed by $k$ halvings. A short parity word on the
+common path lets us adjust the time and odd count separately.
+We first make the two residue conditions compatible, then place
+the block in the required interval of leading digits.
 
 \smallskip
 \noindent\emph{The common path.}
@@ -561,10 +602,12 @@ new parity can be prescribed since the common slope is odd. In
            t=t_0+e+d+1,\qquad h=h_0+d,\qquad
            c\equiv-1/2\pmod{3^d}.
 \]
-Indeed, if $W$ begins the odd run then
-$2(3^h v+c)+1=3^d(W+1)/2^d$. Thus the residue of $c$ modulo
-$3^d$ is independent of the delay $e$, even though $c$ itself
-may change.
+Indeed, if $W$ is the first site of the odd run, then
+\[
+                      2(3^h v+c)+1=3^d(W+1)/2^d.
+\]
+Thus the residue of $c$ modulo $3^d$ is independent of the delay
+$e$, even though $c$ itself may change.
 
 \smallskip
 \noindent\emph{Choosing the exponents.}
@@ -586,14 +629,17 @@ If $b=2^\alpha$, choose $d$ also so that
 This is possible by irrational rotation, since the step in the
 progression for $h$ is $q$ and $q\log_2 3/(\alpha\ell)$ is irrational.
 
-Now solve $2^{k_0}y\equiv-1/2\bmod 3^d$. Choose $0\le e<s'$
-so that $t+k_0\equiv\tau\bmod s'$ and thus fix $t,r,c$.
-As $c$ is prime to three, the solutions of
-$2^k y\equiv c\bmod3^h$ form one class modulo $\phi_h$.
-They all reduce to $k_0\bmod\phi_d$. Since
-$\gcd(s',\phi_h)\mid\phi_d$, this class is compatible with
-$t+k\equiv\tau\bmod s'$. We obtain an unbounded progression of $k$
-on which $v=(2^k y-c)/3^h$ is a positive integer for large $k$.
+First solve $2^{k_0}y\equiv-1/2\bmod 3^d$. Choosing $0\le e<s'$
+so that $t+k_0\equiv\tau\bmod s'$ fixes $t,r,c$. Since $c$ is
+prime to three, the solutions of $2^k y\equiv c\bmod3^h$ form
+one class modulo $\phi_h$. They all reduce to $k_0\bmod\phi_d$.
+The divisibility $\gcd(s',\phi_h)\mid\phi_d$ makes this class
+compatible with $t+k\equiv\tau\bmod s'$. We obtain an unbounded
+progression of $k$ on which the quotient
+\[
+                         v=(2^k y-c)/3^h
+\]
+is a positive integer for large $k$.
 
 \smallskip
 \noindent\emph{Placing the block.}
@@ -605,11 +651,14 @@ For $b=2^\alpha$ our choices of $h$ and $t+k$ place this quantity in
 \]
 Otherwise $\log_b 2$ is irrational, so varying $k$ in its progression
 gives the same placement infinitely often by rotation modulo $\ell$.
-The margins tend to infinity. The $M$ starts therefore lie in the
-required prefix interval and contain an entire aligned block of $b^L$
-integers. Take $x\in A$ in that block. For $i\le t$ we have
-$T^i x\ge x/2^i\ge v>2y$ eventually. The final $k$ halvings first
-reach $y$ at $n=t+k$ with $J_n(x)=h$.
+The distances to the ends of the required prefix interval tend to
+infinity. Thus all $M$ starts lie in that interval and include an
+entire aligned block of $b^L$ integers. Choose $x\in A$ in that
+block. For all sufficiently large choices and all $i\le t$ we have
+\[
+                         T^i x\ge x/2^i\ge v>2y.
+\]
+The final $k$ halvings first reach $y$ at $n=t+k$ with $J_n(x)=h$.
 \end{proof}
 
 The lower bound $2y$ is attained just before arrival and cannot
@@ -634,32 +683,38 @@ when $M>0$.
 \label{automatic_relations_invariant}
 Let $A$ be base-$b$ automatic and suppose
 $\ind_A(x)=\ind_A(Tx)$ for every $x>M$, where $M\ge0$.
-Above $M/2$ the indicator has a single common value with the
-following possible exceptions when $b$ is a power of two.
-Each multiple $h$ of three in $(M/2,M]$ may have its own common
-value on the ray $\{2^j h:j\ge0\}$. At and below $M/2$ all values
-are free. Every such assignment works. In particular for $M=0$
-the set is empty or full.
+Above $M/2$ the indicator is constant except possibly on the
+following rays. When $b$ is a power of two, each multiple $h$ of
+three in $(M/2,M]$ may have its own constant value on the ray
+$\{2^j h:j\ge0\}$. At and below $M/2$ all values are free.
+Every such assignment works. In particular, for $M=0$ the set is
+empty or full.
 \end{corollary}
 
 \begin{proof}
-At least one of $A$ and its complement is nonthin. It contains every
-$y>M$ in $U_3$, since \cref{automatic_relations_first_visits}
-supplies a path to $y$ staying above $M$. Doubling shows that the
-same side contains every $y>M/2$ in $U_3$. An odd $x>M$ divisible
-by three maps to a larger element of $U_3$, so it too belongs to
-this side. Halve any remaining multiple of three above $M$ as long
-as it is even and exceeds $M$. This leaves only the indicated rays
-as possible exceptions, and the value is constant on each.
+At least one of $A$ and its complement is nonthin. Any such side
+contains every $y>M$ in $U_3$, since
+\cref{automatic_relations_first_visits} supplies a path to $y$
+staying above $M$. Doubling shows that the same side contains
+every $y>M/2$ in $U_3$. An odd $x>M$ divisible by three maps to
+a larger element of $U_3$, so it too belongs to this side. Halve
+any remaining multiple of three above $M$ as long as it is even
+and exceeds $M$. Only the indicated rays can be exceptional, and
+the indicator is constant on each.
 
-If the other side is infinite, read high digits first and repeat a
-loop after a nonzero leading digit in a sufficiently long accepted
-word. With fixed prefix, loop of length $l\ge1$ and fixed suffix,
-the values have the form $A_0b^{lj}+B_0$ for $j\ge0$, with
-$A_0>0$ and rational $A_0,B_0$, by summing a geometric series.
-Unless $b$ is a power of two their binary logarithms are dense
-modulo one, whereas finitely many rays give only finitely many
-values modulo one. A nonempty exceptional ray is infinite.
+If the other side is infinite, consider its automaton reading high
+digits first. In a sufficiently long accepted numeral we can repeat
+a loop after a nonzero leading digit. For a fixed prefix, a loop
+of length $l\ge1$ and a fixed suffix, summing a geometric series
+gives the values
+\[
+                          A_0b^{lj}+B_0
+\]
+for $j\ge0$, with $A_0>0$ and rational $A_0,B_0$. Unless $b$ is
+a power of two, their binary logarithms are dense modulo one.
+Finitely many rays give only finitely many values modulo one.
+Since an exceptional ray would make this side infinite, no such
+ray can occur in these bases.
 
 Conversely, in base $2^\alpha$ each ray is automatic by splitting
 the exponent modulo $\alpha$. Finite changes are automatic in any
@@ -668,14 +723,268 @@ above $M$ stays above $M$ and lands in $U_3$, while halving preserves
 the assigned value. This verifies every choice.
 \end{proof}
 
+\subsection{Weights on consecutive digits}\label{automatic_relations_weights}
+
+Suppose we assign a real weight to each pair of consecutive digits
+and add the weights along a numeral. With weight $v-u$ on the pair
+$uv$, the sum telescopes to the last digit minus the first. The
+interior digits must cancel in this way whenever adding a bounded
+function of the numeral makes the sum nonincreasing under $T$
+above a cutoff. The same holds for windows of any fixed width.
+
+\begin{proposition}[Weights on digit windows]\label{window_weight_proposition}
+Fix $b\ge2$ and $k\ge1$. We read digits from most to least
+significant. Let $\phi$ assign real weights to the base-$b$ words
+of length $k$, and let $A$ be a bounded real function. Write
+\[
+ V(n)=A(n)+\sum_{j=1}^{L-k+1}\phi(d_j\cdots d_{j+k-1}),
+ \qquad n=(d_1\cdots d_L)_b,\quad d_1\ne0.
+\]
+Suppose that for some $N$ we have
+\[
+            V(n)\ge V(Tn)\qquad(n,Tn\ge N).
+\]
+There is a function $g$ on words of length $k-1$ such that
+\[
+ \phi(u_1\cdots u_k)
+    =g(u_2\cdots u_k)-g(u_1\cdots u_{k-1}).
+\]
+In particular, $V$ is bounded. If the weights are nonnegative, they
+all vanish.
+\end{proposition}
+
+\begin{proof}
+We first compare the contributions of the middle digits in the
+steps $2m\mapsto m$ and $2m+1\mapsto3m+2$. Regard $\phi$ as a
+step function on $\R/\Z$ by reading the first $k$ fractional
+digits, using the terminating expansion at endpoints. Put
+\[
+ S_h(x)=\sum_{j=0}^{h-1}\phi(b^j x),\qquad
+ \mu=\int_0^1\phi(x)\,dx.
+\]
+We claim that, uniformly in $x$ and $h$,
+\[
+      S_h(2x)\ge\max\{S_h(x),S_h(3x)\}-O(1).
+\]
+
+Indeed, for $0\le x<1$ write $b^h x=u+z$, where $u$ is an
+integer and $0\le z<1$. Fix $B=b^s\ge24$ and choose an integer
+$0\le t<B$ so that
+\[
+ \left\lfloor\frac{2t}{B}\right\rfloor
+   =\left\lfloor\frac{2t+1}{B}\right\rfloor=\lfloor 2z\rfloor,
+ \qquad
+ \left\lfloor\frac{3t+2}{B}\right\rfloor=\lfloor3z\rfloor .
+\]
+To arrange the carries, divide $[0,1)$ at $1/3,1/2,2/3$ into
+intervals closed on the left. Let $v$ be the midpoint of the
+interval containing $z$ and take $t=\lfloor Bv\rfloor$. Since
+$v$ is at least $1/12$ from either endpoint, the rounding and
+the offsets in the numerators preserve the required integer parts.
+For
+\[
+                      m=B(b^h+u)+t
+\]
+the $h$ digits just above the last $s$ places in $m,2m,2m+1,3m+2$
+are therefore the first $h$ fractional digits of $x,2x,2x,3x$,
+respectively. Only a bounded number of windows meet either end
+of these blocks or lie outside them. For large $h$ both steps stay
+above the cutoff. Applying monotonicity to each step gives the claim,
+since the windows at the ends and the correction contribute only a
+bounded error.
+
+The three sums have the same integral. Subtracting either sum on
+the right from the sum on the left gives a difference of mean zero
+with a uniform lower bound. Its positive and negative parts therefore
+have equal, uniformly bounded integrals. The triangle inequality now
+bounds the $L^1$ norms of all pairwise differences independently of $h$.
+For the centered sum we also have
+\[
+                        \|S_h-h\mu\|_4=O(\sqrt h).
+\]
+Within each residue class of $j$ modulo $k$, the summands use
+disjoint digits and are independent under Lebesgue measure. In the
+fourth moment expansion for the centered sum over one class, a term
+vanishes if any index occurs only once. The fourth moment is therefore
+$O(h^2)$ in each class. The triangle inequality gives the stated bound
+for the full sum and, up to a constant factor, for the pairwise
+differences. Interpolating between the two norm estimates yields
+\[
+       \|S_h(a\,\cdot)-S_h\|_2=O(h^{1/3})
+       \qquad(a=2,3).
+\]
+
+For $q\in\Z$ with $b\nmid q$ put
+\[
+                  C(q)=\sum_{i=0}^{k-1}\widehat\phi(b^i q).
+\]
+The coefficient of $S_h$ at $b^j q$ equals $C(q)$ for
+$k\le j<h$, since $\widehat\phi$ vanishes at nonzero multiples
+of $b^k$. For each $a=2,3$ the coefficient of $S_h(a\,\cdot)$
+at the same frequencies is again independent of $j$. The two
+coefficients must agree. By Parseval, a fixed nonzero difference
+at $h-k$ frequencies would force the squared norm to grow at least
+linearly in $h$, contrary to the interpolation bound. Hence
+\[
+ C(q)=
+ \begin{cases}
+  C(q/a), & a\mid q,\\
+  C(bq/a),& a\nmid q,\ a\mid b,\\
+  0,      & a\nmid bq.
+ \end{cases}
+\]
+If either prime does not divide $b$, removing its factors from
+$q$ gives $C(q)=0$ by the last case. Otherwise write $b=2^u d$
+with $d$ odd and $d\ge3$. The first case lets us remove all factors
+of two from $q$. For odd $q$ the first two cases give
+\[
+                       C(q)=C(bq/2)=C(dq).
+\]
+Iteration and Fourier decay give $C(q)=0$ in this case as well.
+
+To recover the weights, put $f=\phi-\mu$ and
+\[
+ Pf(x)=\frac1b\sum_{r=0}^{b-1}f\left(\frac{x+r}{b}\right),
+ \qquad g=\sum_{i=1}^{k-1}P^i f .
+\]
+The operator $P$ averages out the first digit, so $P^k f=0$
+and $g$ depends only on the first $k-1$ digits. We have
+\[
+                        f(x)+g(x)=g(bx).
+\]
+At frequencies $q$ with $b\nmid q$, equality of the Fourier
+coefficients amounts to $C(q)=0$. At $bq$ it follows from
+$\widehat{Pf}(q)=\widehat f(bq)$ and $P^k f=0$. Both sides are
+constant on each digit interval, so the identity holds everywhere.
+
+When we sum over the windows, the centered contributions telescope
+to a difference of end values. Hence
+\[
+                       V(n)=\mu\ell_b(n)+O(1).
+\]
+For a fixed integer $z>N+1$, the $j$ halvings from $2^j z$ to $z$ decrease the
+length by an amount that tends to infinity as the run grows.
+Monotonicity therefore forces $\mu\ge0$. The $j$ odd steps from
+$2^j z-1$ to $3^j z-1$ give an unbounded increase in length, so
+$\mu\le0$. Thus $\mu=0$, and the identity for the centered weights
+gives the stated formula. Nonnegative weights of mean zero all vanish.
+\end{proof}
+
+\begin{corollary}[Weights determined by the ends]\label{window_weight_ends}
+Under the hypotheses of \cref{window_weight_proposition}, suppose
+that $A(n)$ depends only on the first and last $r$ digits and on
+the length modulo a fixed positive integer. If $r\ge k-1$ and
+$\ell_b(N)\ge r$, then
+\[
+                V(y)=\min_{x\ge N} V(x)
+                  \qquad(y\ge N,\ 3\nmid y).
+\]
+If $3\nmid b$, then $V$ is constant on $[N,\infty)$.
+\end{corollary}
+
+\begin{proof}
+After cancellation, $V$ depends only on the same data and hence
+takes finitely many values. Each choice of data defines an automatic
+set of numerals. Whenever the data occur, the set is nonthin because
+all middle digits are free at every sufficiently large admissible
+length. By \cref{automatic_relations_first_visits}, a path from a
+class attaining the minimum reaches $y$ without going below $N$.
+The value cannot increase along the path, so the endpoint also
+attains the minimum.
+
+When $3\nmid b$, varying a single interior digit gives a
+representative prime to three for every choice of data.
+\end{proof}
+
+When $3\mid b$, the last digit alone gives the nonconstant
+example $\ind_{3\mid n}$. Indeed, no step from an integer prime
+to three leads to a multiple of three.
+
+In Nashida's simulations a step of $T$ is a sequence of string
+rewrites. A tiling of width $k$ records the overlapping windows
+of $k$ letters in the padded string. Each window receives a weight.
+For a rewrite at the root, the first window on each side can carry
+a separate weight. The total weight must be nonincreasing at every
+rewrite. Removing a rule or root pair by this test requires a strict
+decrease each time it is used.
+
+\begin{corollary}[Weights after tiling]\label{window_weight_tiling}
+Consider the orbit segments of positive length $m$ in
+\cite[Lemma~5.6 and \S8.1]{nashida2026c}. Each starts at
+\[
+              n=r+2^m t,\qquad 0\le r<2^m,\quad t\ge1,
+\]
+and its parity word is a concatenation of $10110110$ and
+$10110110110$. In Nashida's forward and reversed simulations
+\cite[\S\S8.2--8.3, Question~2]{nashida2026c}, additive weights
+on a full tiling of width two or three cannot remove any rule
+or root pair used by this family. The same holds for rule removal
+by additive weights after flat context closure with root labeling.
+\end{corollary}
+
+\begin{proof}
+We describe the encoding to identify which weights survive the
+cancellation. In the forward simulation write
+\[
+           n=2^\nu M+u,\qquad 9\le M<18,\quad 0\le u<2^\nu.
+\]
+The string is $L d_1d_2 w R$, with end markers $L,R$. The two
+ternary digits $d_1d_2$ represent $M-9$, and the $\nu$ binary digits
+$w$ represent $u$, including initial zeros. The reversed simulation
+uses the reversal of $L w R$, where $w$ is the binary numeral
+of $n$ without its leading one.
+
+For width $k$ pad each end with $k-1$ copies of $R$. Write $V(n)$
+for the sum of the window weights. A rewrite replaces precisely the windows
+that meet the rewritten string. For a root step with dependency
+pairs, the lists before and after the rewrite both begin with a
+marked window. Summing the weak inequalities for the rules and
+pairs gives $V(n)\ge V(Tn)$. A strict decrease at any rewrite makes
+the inequality strict for the whole simulation.
+
+Consider all simulations with
+\[
+                n,Tn\ge N=\max\{72,9\cdot2^{k-1}\}.
+\]
+The forward simulation is defined from $62$ onward. In either
+encoding the ordinary windows wholly inside $w$ give the binary
+window sum up to a bounded error. In the reversed system we reverse
+the argument of each weight. By \cref{window_weight_proposition},
+the sum over these windows reduces to a difference of end values.
+Since each tail $w$ has length at least $k-1$, the remaining weights
+depend only on the prefix and suffix of $w$, each of length $k-1$,
+and, in the forward case, on $M$. Fixing these data still
+leaves arbitrarily many free middle digits. The minimum argument
+in \cref{window_weight_ends}, applied in base two to these
+classes, gives equality at every step of each such simulation.
+The weights stage precedes any restriction by the dependency graph
+or usable rules, so all these steps are present in the first round
+and survive each successive round.
+
+For $k=2,3$ the cutoff is $72$. In each segment of the family,
+the first $i$ letters contain at least $i/2$ ones, so
+\[
+                  T^i n\ge 2^{m-i}3^{i/2}\ge 3^{m/2}\ge81
+                  \qquad(0\le i\le m).
+\]
+Thus the whole segment stays above the cutoff. For root labeling,
+each position records the next letter, with fixed terminal context.
+Flat context closure includes the preceding letter whenever its
+label can change. The same width-two calculation therefore applies
+with a fixed end convention.
+\end{proof}
+
 \subsection{Growth between two normal numerals}
 
-For the transducer proof we will minimize the number of source digits
-needed to accept a given target. By transitivity this minimum cannot
-increase as the target follows a halted path. To show that its least
-asymptotic rate per target digit is zero, we construct paths along
-which the target length grows by a fixed proportion while both
-endpoints have uniform digit frequencies.
+In the proof of \cref{theorem_i_no_automatic_well_founded_relation}\textup{(1)}
+we restrict the sources to $U_3$, the positive integers prime to
+three. For each target accepted with some such source, consider
+the least base-$a$ length of an accepted source in $U_3$. By transitivity and
+edge containment, this minimum cannot increase as the target
+follows a halted path. To show that the least asymptotic ratio
+of source length to target length is zero, we construct paths
+along which the base-$b$ length grows by a fixed proportion and
+the digit frequencies at both ends are uniform.
 
 Nashida's preprint
 \cite[Theorems~B.8 and~6.8]{nashida2026c} uses binary digit
@@ -684,20 +993,21 @@ automata. There the parity words are built from random blocks.
 Here we use one long odd run so that we can start in any prescribed
 nonthin automatic set and obtain the digit frequencies in any base.
 
-A sequence of finite words is \emph{normal in base $b$}
-if the lengths tend to infinity and, for each fixed nonempty digit
-word $w$, the number of overlapping occurrences of $w$ divided by
-the full length tends to $b^{-|w|}$. For random words we use the
-same definition with convergence in probability.
+Consider a sequence of finite words whose lengths tend to infinity.
+The sequence is \emph{normal in base $b$} if, for each fixed
+nonempty digit word $w$, the number of overlapping occurrences of
+$w$ divided by the length of the whole word tends to $b^{-|w|}$.
+For random words we use the same definition with convergence in
+probability.
 
 \begin{lemma}[Digits in a progression]\label{automatic_relations_digit_law}
-Fix a base $b\ge2$. Let $p=2$ or $3$, $B=p^e\to\infty$ and
-$0\le D<B$ an integer.
-Let $W$ be uniform on $N\ge B^2$ consecutive integers between fixed
-positive multiples of $N$. If $b$ is a power of $p$, suppose the
-$e$ low base-$p$ digits of $D$, including zeros up to width $e$,
-are normal as $e\to\infty$. Then the numerals of $BW+D$ are normal
-in probability in base $b$.
+Fix a base $b\ge2$. Let $p=2$ or $3$, let $B=p^e\to\infty$ and
+let $0\le D<B$ be an integer. Let $W$ be uniform on a block of
+$N\ge B^2$ consecutive integers between fixed positive multiples
+of $N$. If $b$ is a power of $p$, suppose the $e$ low base-$p$
+digits of $D$, padded with zeros to width $e$, are normal as
+$e\to\infty$. Then the numerals of $BW+D$ are normal in probability
+in base $b$.
 \end{lemma}
 
 \begin{proof}
@@ -707,32 +1017,39 @@ are independent. Thus the word frequencies converge in probability.
 The same holds under any law bounded by a fixed multiple of the
 uniform law.
 
-Cut the numeral at $n=\lfloor\log_b N\rfloor$ low digits. The high
-quotient is comparable to $B$. Each possible value has probability
-$O(1/B)$, since the corresponding interval for $W$ has length
-$b^n/B$. Its digits are therefore normal in probability, by comparison
-with uniform words in the bounded range of possible lengths.
-The low $n$ digits have law bounded by twice the uniform law on the
-class of $D$ modulo $\gcd(B,b^n)$. Indeed the period in $W$ is
-$b^n/\gcd(B,b^n)\le N$, with each possible residue modulo $b^n$
-in that class occurring once per period.
+Separate the low $n=\lfloor\log_b N\rfloor$ digits from the high
+quotient, which is comparable to $B$. Each possible quotient has
+probability $O(1/B)$, since the corresponding interval for $W$ has
+length $b^n/B$. Comparison with uniform words over the bounded
+range of possible lengths shows that the digits of the quotient
+are normal in probability.
+
+The law of the low $n$ digits is bounded by twice the uniform law
+on the class of $D$ modulo $\gcd(B,b^n)$. Indeed, the period in
+$W$ is
+\[
+                         b^n/\gcd(B,b^n)\le N,
+\]
+and each possible residue modulo $b^n$ in that class occurs once
+per period.
 
 \smallskip
 \noindent\emph{When $b=p^s$.}
-The first $\lfloor e/s\rfloor$ digits are obtained
-by grouping the prescribed digits in blocks of $s$. Grouping preserves
-normality. To see this, fix a test word of $f$ grouped digits and a
-tolerance. In a uniform window of $l$ original digits its expansion
-of length $sf$ has frequency within tolerance of $p^{-sf}$ among
-starts in each phase modulo $s$, outside a fraction of windows
-tending to zero as $l\to\infty$. This follows by the same variance
-bound for each phase. For fixed $l$, normality gives the same limiting
-fraction of exceptional sliding windows in the prescribed digits.
-In each window count starts aligned with the original grouping.
-Each interior aligned occurrence is counted $l-sf+1$ times, and
-boundary effects vanish as $e\to\infty$ for fixed $l$. Now let $l$
-increase and the tolerance decrease. This proves the assertion about
-grouping. Among the remaining $n-\lfloor e/s\rfloor$ digits at most
+The first $\lfloor e/s\rfloor$ digits come from grouping the
+prescribed digits in blocks of $s$. To see why grouping preserves
+normality, fix a test word of $f$ grouped digits and a tolerance.
+In a uniform window of $l$ original digits, count occurrences of
+its expansion of length $sf$. Call the window exceptional if the
+frequency differs from $p^{-sf}$ by more than the tolerance for
+some class of starting positions modulo $s$. The fraction of
+exceptional windows tends to zero as $l\to\infty$ by the variance
+bound for each phase. For fixed $l$, normality gives the same
+limiting fraction of exceptional sliding windows in the prescribed
+digits. In each window count starts aligned with the original
+grouping. Each interior aligned occurrence is counted $l-sf+1$
+times, and boundary effects vanish as $e\to\infty$ for fixed $l$.
+Letting $l$ increase and the tolerance decrease proves that grouping
+preserves normality. Among the remaining $n-\lfloor e/s\rfloor$ digits at most
 $s-1$ base-$p$ digits are prescribed, so their law is bounded by
 $2p^{s-1}$ times uniform. This remaining length tends to infinity
 since $N\ge B^2$.
@@ -740,15 +1057,15 @@ since $N\ge B^2$.
 \smallskip
 \noindent\emph{When $b$ has a prime factor different from $p$.}
 Write $b=p^s q$ with $s\ge0$, $q>1$ and $p\nmid q$.
-Use first the uniform law on the residue class above. At position
-$j$ counted from zero, with $j+f\le n$, a given word of length $f$
-has probability $b^{-f}+O(q^{-j})$. Indeed modulo $b^{j+f}$ the
-law is uniform on a progression of spacing
+First consider the uniform law on the residue class above. At
+position $j$, counting from zero and assuming $j+f\le n$, a given
+word of length $f$ has probability $b^{-f}+O(q^{-j})$. Indeed,
+modulo $b^{j+f}$ the law is uniform on a progression of spacing
 $p^{\min(e,s(j+f))}$, and the prescribed word selects an interval
 of length $b^j$. The error in probability is at most the spacing
-divided by $b^{j+f}$. For $j\ge i+f$ condition on all digits
-below position $i+f$. This fixes one class modulo $b^{i+f}$.
-The intersection is again a uniform progression modulo $b^{j+f}$,
+divided by $b^{j+f}$. For $j\ge i+f$, conditioning on the digits
+below position $i+f$ fixes one class modulo $b^{i+f}$. The
+conditional law modulo $b^{j+f}$ is again uniform on a progression,
 now of spacing
 \[
   \operatorname{lcm}\bigl(b^{i+f},p^{\min(e,s(j+f))}\bigr)
@@ -757,17 +1074,21 @@ now of spacing
 Dividing by $b^{j+f}$ bounds the error by $q^{-(j-i)}$ uniformly
 in the conditioning digits. Thus for the occurrence indicator $X_j$
 the conditional mean differs from $\E X_j$ by $O(q^{-(j-i)})$.
-The same digits determine $X_i$, so multiplying this difference
-by $X_i$ and averaging gives $\Cov(X_i,X_j)=O(q^{-(j-i)})$.
-Summation over separations and the $O_f(n)$ overlapping pairs
-gives variance $O_f(n)$. Summing
-the unconditioned probabilities gives mean $nb^{-f}+O_f(1)$.
-This proves convergence in probability on the uniform residue class,
-hence also under the actual law.
+The same digits determine $X_i$, so multiplying the difference
+by $X_i$ and averaging gives
+\[
+                     \Cov(X_i,X_j)=O(q^{-(j-i)}).
+\]
+Summing over separations and including the $O_f(n)$ overlapping
+pairs bounds the variance of the count by $O_f(n)$. Summing the
+unconditional probabilities gives mean $nb^{-f}+O_f(1)$. This
+proves convergence in probability under the uniform law on the
+residue class and hence under the actual law.
 
-In both cases the frequency in the whole word is a weighted average
-of the frequencies in the parts, up to at most $f-1$ occurrences
-per cut. The parts need not be independent.
+In both cases the frequency in the whole word is a weighted
+average of the frequencies in the parts, apart from at most
+$f-1$ occurrences that cross each cut. The parts need not be
+independent.
 \end{proof}
 
 \begin{proposition}[Growth with normal digits at both ends]
@@ -782,11 +1103,11 @@ numerals normal in base $b$, and
 \end{proposition}
 
 \begin{proof}
-We use a run of $k$ odd steps to gain $k\log_b(3/2)+o(k)$
-digits. Prescribing this run fixes long strings of digits of the
-start in base two and of the endpoint in base three. We arrange
-short paths on either side so that those strings are normal. The
-preceding lemma will then handle the remaining digits and bases.
+A run of $k$ odd steps gains $k\log_b(3/2)+o(k)$ digits. Prescribing
+the run fixes long strings of digits at the start in base two and
+at the endpoint in base three. We choose short paths on either
+side of the run to make these strings normal. The preceding lemma
+then gives normality for the remaining digits and bases.
 
 \smallskip
 \noindent\emph{The two progressions.}
@@ -798,20 +1119,28 @@ $d\to\infty$. Retain the notation $t,h,r,c$ of
 $t=d+O(1)$, $h=d+O(1)$, $0\le c<3^h$ and $c\equiv1\bmod3$ by the last two
 steps. In particular $1\le c+1<3^h$ and $3\nmid c+1$.
 
-Put $k=6^{2d}$, so that $k$ grows faster than either $3^h$ or
-$2^d$. As $3^h$ is odd, there is a unique $0\le u<2^k$ with
-$3^h u+c+1=2^k v_0$ for $v_0$ integral. Then $1\le v_0\le3^h$.
-For a positive integer $W$ and a parameter $U$ substitute
+Let $k=6^{2d}$, so that $k$ grows faster than either $3^h$ or
+$2^d$. Since $3^h$ is odd, there is a unique $0\le u<2^k$ with
+\[
+                         3^h u+c+1=2^k v_0
+\]
+for an integer $v_0$. Then $1\le v_0\le3^h$. For a positive
+integer $W$ and a parameter $U$ substitute
 \[
               v=2^k(2^d W+U)+u
 \]
 in \eqref{automatic_relations_merger}. The common site is now
-$2^k(3^h(2^d W+U)+v_0)-1$. The next $k$ odd steps take it to
-$3^k(3^h(2^d W+U)+v_0)-1$. Choose $0\le U<2^d$ to make this
-divisible by $2^d$, possible uniquely because the coefficient of
-$U$ is odd. This choice is independent of $W$ since the term
-in $W$ is already divisible by $2^d$. After $d$ halvings we have
-the starts and endpoint
+\[
+                       2^k(3^h(2^d W+U)+v_0)-1.
+\]
+The next $k$ odd steps take it to
+\[
+                       3^k(3^h(2^d W+U)+v_0)-1.
+\]
+There is a unique $0\le U<2^d$ making this last site divisible
+by $2^d$, since the coefficient of $U$ is odd. This choice is
+independent of $W$ because the term in $W$ is already divisible
+by $2^d$. After $d$ halvings the starts and endpoint are
 \[
 \begin{aligned}
     x_i&=BW+D+i, & B&=2^{t+k+d}, & D&=2^{t+k}U+2^t u+r,\\
@@ -825,12 +1154,13 @@ increases and the final halvings end above one.
 
 \smallskip
 \noindent\emph{The prescribed digits.}
-We verify the hypothesis on $D$ in \cref{automatic_relations_digit_law}
-and the corresponding one on $F$.
+We check the normality hypothesis on $D$ in
+\cref{automatic_relations_digit_law} and its counterpart for $F$.
 The $k$ bits of $D$ beginning at position $t$ are the low bits of
 $-(c+1)/3^h$. The low $k$ trits of $F$ are those of $-1/2^d$.
-For $(p,H,s_0)=(2,3^h,c+1)$ or $(3,2^d,1)$ generate the low
-digits $a_j$ of $-s_0/H$ by choosing $0\le a_j<p$ with
+In both cases, with $(p,H,s_0)=(2,3^h,c+1)$ or $(3,2^d,1)$,
+we generate the low digits $a_j$ of $-s_0/H$ by choosing
+$0\le a_j<p$ with
 \[
                   s_{j+1}=(s_j+a_jH)/p\in\Z .
 \]
@@ -843,16 +1173,17 @@ Thus the block of length $f$ at $j$ represents $-s_j/H\bmod p^f$.
 Since $H$ is prime to $p$, the blocks correspond bijectively to
 classes of $s_j$ modulo $p^f$.
 
-For $p=2$ a period runs through all the invertible classes modulo
-$3^h$, by the order calculation in the proof of
-\cref{automatic_relations_first_visits}. For $p=3$ and $d\ge3$
-it runs through exactly the integers below $2^d$ congruent to
-$1$ or $3\bmod8$. Indeed $\nu_2(3^{2^i}-1)=i+2$ for $i\ge1$ by
+For $p=2$, the residues in one period run through all invertible
+classes modulo $3^h$ by the order calculation in the proof of
+\cref{automatic_relations_first_visits}. For $p=3$ and $d\ge3$,
+a period contains exactly the integers below $2^d$ congruent to
+$1$ or $3\bmod8$. Indeed, $\nu_2(3^{2^i}-1)=i+2$ for $i\ge1$ by
 successive squaring, so the order is $2^{d-2}$, the size of these
 two classes together. In either case each residue modulo $p^f$
 has proportion $p^{-f}+O_f(1/H)$ in a period, by coprimality with
-the spacing of the classes. The incomplete period costs $O(H/k)$.
-The other digits of $D$ or $F$ occupy only $O(d)$ places. Thus
+the spacing of the classes. An incomplete period changes this
+frequency by $O(H/k)$. The other digits of $D$ or $F$ occupy
+only $O(d)$ places. Thus
 for each fixed word of length $f$ the frequency in the full
 prescribed string is
 \[
@@ -866,33 +1197,42 @@ through the integers with
 \[
             (z+1/4)b^m\le BW+D\le(z+1/2)b^m .
 \]
-Their count $N$ is comparable to $b^m/B$ and they lie between
-fixed positive multiples of $N$. Even at $b=2$,
-$\log_2 N\ge7k-O(d)$, whereas
-$\log_2\max(B^2,Q^2)\le2k\log_2 3+O(d)$.
-Apply \cref{automatic_relations_digit_law} to $x_0$ and $y$.
-For each finite list of words, a union bound gives simultaneous
-convergence in probability of the frequencies. Taking successively
-longer finite lists and decreasing tolerances gives a sequence of
-choices on which both numerals are normal.
+The number $N$ of such integers is comparable to $b^m/B$, and
+they lie between fixed positive multiples of $N$. Even at $b=2$
+we have
+\[
+                     \log_2 N\ge7k-O(d).
+\]
+The required sample size satisfies
+\[
+                 \log_2\max(B^2,Q^2)\le2k\log_2 3+O(d).
+\]
+Thus the sample is large enough to apply
+\cref{automatic_relations_digit_law} to $x_0$ and $y$. For each
+finite list of words, a union bound gives simultaneous convergence
+in probability of their frequencies. Taking successively longer
+lists and decreasing tolerances gives a sequence of choices on
+which both numerals are normal.
 
-Adding any $0\le i<M$ to $x_0$ preserves normality. A carry beyond
-a bounded number of low digits changes at most a run of maximal
-digits and one more digit. If $r_m$ is the longest such run, it
+Adding any $0\le i<M$ to $x_0$ preserves normality. Beyond a bounded
+number of low digits a carry changes at most a run of maximal digits
+and one further digit. The longest such run, of length $r_m$,
 contributes at least $r_m-f+1$ occurrences of the word of $f$
-maximal digits. Thus $\limsup r_m/m\le b^{-f}$ for each $f$ and
-$r_m=o(m)$. The $M$ starts contain a whole aligned block in the
-required interval, so one of them belongs to $A$. Its length
-is $m+O(1)$ and the target length is $m+\log_b(Q/B)+O(1)$.
-Since $\log_b(Q/B)=k\log_b(3/2)+O(d)$ and $m=8k+O(1)$, the
-stated ratio follows.
+maximal digits. Normality gives $\limsup r_m/m\le b^{-f}$ for
+each $f$, so $r_m=o(m)$. The $M$ starts include a whole aligned
+block in the required interval, so one of them belongs to $A$.
+This start has length $m+O(1)$ and the target has length
+$m+\log_b(Q/B)+O(1)$. The stated ratio follows from
+\[
+                   \log_b(Q/B)=k\log_b(3/2)+O(d)
+\]
+and $m=8k+O(1)$.
 \end{proof}
 
-For synchronous comparisons the growth result has a direct
-consequence. From most starts we can reach every target in $U_3$
-in two comparisons. Only the second comparison is required to be
-a halted pair. The set of excluded starts is the same for all
-these targets.
+For synchronous comparisons, the growth result gives a walk of
+two comparisons from each start outside a single thin set to
+every target in $U_3$. Only the second comparison is required
+to be a halted pair.
 
 \begin{proposition}[Two synchronous comparisons]
 \label{automatic_relations_two_steps}
@@ -905,11 +1245,12 @@ of two $\mathcal R$-edges from $x$ to $y$.
 \end{proposition}
 
 \begin{proof}
-Let $E_0$ consist of the starts whose row restricted to $U_3$ is
-thin. Take a deterministic automaton testing both $\mathcal R(x,z)$
-and $z\in U_3$, low digits first. For each state consider the
-language of canonical positive high parts of $z$ accepted from
-that state against padding on the first tape.
+Let $E_0$ consist of the starts for which the row restricted to
+$U_3$ is thin. Take a deterministic automaton testing both
+$\mathcal R(x,z)$ and $z\in U_3$, low digits first. For each state,
+its continuation language consists of the canonical numerals of
+positive high parts of $z$ that the automaton accepts from that
+state against padding on the first tape.
 
 For fixed $x$ put $m=\ell_b(x)$. The targets below $b^m$ are finite
 in number. After the $m$ digits of $x$ have been read against any
@@ -922,38 +1263,45 @@ these digits is a finite-state test, so $E_0$ is automatic.
 
 If $E_0$ were nonthin, \cref{automatic_relations_growth} would give
 halted pairs from $E_0$ to $U_3$ with normal numerals at both ends
-and limiting length ratio greater than one. The high part of every
-sufficiently long target beyond the source length belongs to the
-finite union of the thin continuation languages. This union misses
-some fixed factor of length $f$ by \cref{automatic_relations_regular_sets}.
-These high parts occupy a positive limiting fraction $\alpha$
-of the target digits. For each fixed $l\ge f$, at least a fraction
-$\alpha-o(1)$ of the length-$l$ windows must miss the factor.
-Normality bounds the limiting fraction by
-$(1-b^{-f})^{\lfloor l/f\rfloor}$, a contradiction for large $l$.
-For $x\notin E_0$ apply \cref{automatic_relations_first_visits}
-to its row restricted to $U_3$ to obtain the intermediate $z$.
+and limiting length ratio greater than one. For each sufficiently
+long target, the digits beyond the source length form a word in
+the finite union of the thin continuation languages. By
+\cref{automatic_relations_regular_sets} this union omits some fixed
+factor of length $f$. The high parts occupy a positive limiting
+fraction $\alpha$ of the target digits. For each fixed $l\ge f$,
+at least a fraction $\alpha-o(1)$ of the length-$l$ windows lie in
+the high part and hence miss the factor. By normality the limiting
+fraction missing the factor is at most
+\[
+                       (1-b^{-f})^{\lfloor l/f\rfloor},
+\]
+a contradiction for large $l$. For $x\notin E_0$ we apply
+\cref{automatic_relations_first_visits} to the row restricted
+to $U_3$ to obtain the intermediate $z$.
 \end{proof}
 
 \subsection{Minimum cost on normal words}
 
-When the heads move independently the state after a fixed number
+When the heads move independently, the state after a fixed number
 of target digits does not determine how much of the source remains.
-Charge one unit per digit on the first tape. For a fixed
-word on the second tape the minimum accepting cost is the length of
-a shortest source. We will minimize this cost per target digit along
-normal sequences. It is important to attain the least rate on a
-nonthin regular language, since we must still choose expanding
-paths with starts in that language.
+We restrict the first tape to sources in $U_3$ and charge one
+unit per digit read on that tape. For a fixed target, the minimum
+cost of acceptance is the length of a shortest such source. We minimize the cost per target digit
+along normal sequences. To apply the growth result, we need a
+nonthin regular language on which this minimum rate is attained,
+so that we can choose expanding paths with starts in the language.
 
 For a strongly connected component supporting every binary word,
 Nashida's preprint \cite[Lemma~6.2 and Theorem~B.3]{nashida2026c}
 gives the permutation action and the common rate for uniform words
 in max-plus form. For integral costs $c$ one can assign each edge
 reward $K-c$.
-Maximizing total reward between fixed endpoints then minimizes total
-cost. We give the argument for arbitrary bases, pass to normal words
-and identify a regular sublanguage attaining the least rate.
+In the automaton of the next lemma each edge reads one digit,
+so all paths reading a given word have the same length.
+For fixed endpoints and a fixed word, maximizing total reward
+minimizes total cost. We give the argument for arbitrary bases,
+pass to normal words and identify a regular sublanguage attaining
+the least rate.
 
 \begin{lemma}[Minimum cost per digit]\label{automatic_relations_cost}
 Consider a finite automaton reading one base-$b$ digit per edge,
@@ -965,25 +1313,27 @@ words
 \[
                      \liminf\frac{\mathsf c(v)}{|v|}\ge\mu .
 \]
-Some nonthin regular sublanguage has limit $\mu$ along every normal
-sequence in it. If $\mu=0$, every finite word occurs as a factor
-of an accepted word of uniformly bounded cost.
+On some nonthin regular sublanguage the cost per digit tends to
+$\mu$ along every normal sequence. If $\mu=0$, every finite word
+occurs as a factor of an accepted word of uniformly bounded cost.
 \end{lemma}
 
 \begin{proof}
 We first allow arbitrary endpoints inside a single component.
-To impose endpoints we will use a fixed word $w$ near each end
-of a long block. Its possible transitions split into rectangles.
-The intervening digits permute the indices of the rectangles,
-so it suffices to control the cost for finitely many indices.
+To prescribe endpoints, we use a fixed word $w$ near each end of
+a long block. The possible pairs of endpoints for this word form
+a union of rectangles. The intervening digits permute the indices
+of these rectangles, reducing the problem to bounding the cost
+for each of finitely many indices.
 
 Remove states outside accepting paths. Call a strongly connected
-component \emph{full} if each finite word labels some path entirely
-inside the component. There is a full component. Otherwise
-concatenate a missing word from each component
-and repeat that string more times than there are components. Each
-copy requires a change of component. The resulting word cannot be
-a factor, contradicting \cref{automatic_relations_regular_sets}.
+component \emph{full} if every finite word labels some path entirely
+inside it. There must be a full component. Otherwise concatenate
+one missing word from each component and repeat the resulting
+string more times than there are components. Each copy requires
+a change of component, and a path cannot return to a component
+it has left. The repeated string therefore cannot be a factor of
+any accepted word, contradicting \cref{automatic_relations_regular_sets}.
 
 \smallskip
 \noindent\emph{Cost with free endpoints.}
@@ -993,16 +1343,17 @@ length $n$. Splitting paths gives $c(uv)\ge c(u)+c(v)$. Put
 \[
                      \mu_G=\sup_{n\ge1}\frac{\E c(W_n)}n .
 \]
-Then $c(W_n)/n\to\mu_G$ in probability and in mean. Indeed,
+Then $c(W_n)/n\to\mu_G$ in probability and in mean. To see this,
 split $W_n$ into independent blocks of fixed length $l$ and a
-remainder. The weak law on these blocks controls the lower tail
-at every level below $\E c(W_l)/l$, which can be taken arbitrarily
-close to $\mu_G$. Thus the expected negative part of
-$c(W_n)/n-\mu_G$ tends to zero by boundedness. Its expected
-positive part is no larger, by the definition of $\mu_G$.
-This convergence persists when a bounded number of digit positions
-are prescribed, since the conditioning probability stays bounded
-below.
+remainder. By the weak law of large numbers for the block costs,
+the probability that the cost per digit falls below any fixed
+level less than $\E c(W_l)/l$ tends to zero. The block length can
+be chosen to bring this threshold arbitrarily close to $\mu_G$.
+By boundedness the expected negative part of $c(W_n)/n-\mu_G$
+therefore tends to zero. The expected positive part is no larger
+by the definition of $\mu_G$. This convergence persists when a
+bounded number of digit positions are prescribed, since the
+conditioning probability stays bounded away from zero.
 
 \smallskip
 \noindent\emph{The endpoint relation of $w$.}
@@ -1015,20 +1366,21 @@ minimizing the cardinality of the family
 \]
 We can take $w$ nonempty, since appending a letter cannot increase
 the cardinality. For each word $x$ the map $D\mapsto Dxw$ on
-$\mathcal L$ is onto. Indeed its image is the family for $wxw$,
-which is contained in $\mathcal L$ and has at least its cardinality.
-This bijection fixes $\varnothing$ and preserves unions, hence
-inclusion. Its inverse also preserves inclusion, being a power
-of the bijection on this finite family. Thus the map permutes
-the minimal nonempty members $B_1,\dots,B_k$ of $\mathcal L$.
-Denote the permutation by $\psi_x$,
-so $B_ixw=B_{\psi_x(i)}$.
+$\mathcal L$ is onto. Indeed, its image is the family for $wxw$,
+a subset of $\mathcal L$ of at least the same cardinality by
+minimality. This bijection fixes $\varnothing$ and preserves
+unions, hence inclusion. Its inverse is a power of the bijection
+on this finite family and also preserves inclusion. Thus the map
+permutes the minimal nonempty members $B_1,\dots,B_k$ of $\mathcal L$.
+Write $\psi_x$ for the permutation, so $B_ixw=B_{\psi_x(i)}$.
 
-Each nonempty $\{q\}w$ equals one of the $B_i$. Choose a path on
-some $x$ from a state of $B_1$ to $q$. Then $\{q\}w\subseteq B_1xw$,
-which is minimal among the nonempty members. Conversely each $B_i$
-is a union of singleton images and hence occurs as one. With
-$A_i=\{q:\{q\}w=B_i\}$ the endpoint relation on $w$ is exactly
+Each nonempty $\{q\}w$ equals one of the $B_i$. Choose a path
+reading some $x$ from a state of $B_1$ to $q$. Then
+$\{q\}w\subseteq B_1xw$, and the latter set is minimal among
+the nonempty members. Conversely, each $B_i$ is a union of
+images of singletons, so minimality forces each nonempty image
+in this union to equal the whole set. With $A_i=\{q:\{q\}w=B_i\}$,
+the endpoint relation on $w$ is exactly
 \[
                         \bigcup_{i=1}^k A_i\times B_i .
 \]
@@ -1048,18 +1400,18 @@ $A_{\psi_x(i)}$ inside $G$. We claim that
       \frac{\max_i b_i(W_n)}n\longrightarrow\mu_G
                     \quad\text{in probability}.
 \end{equation}
-To compare the different costs, insert words that send each
-current index to a uniform index. Choose one representative word
-for each group element. For $r\ge2$ take independent uniform
-$n$-letter words $x_1,\dots,x_r$. Independently choose
-$z_1,\dots,z_{r-1}$ as the representatives of independent uniform
-group elements. Form
+To compare the costs, we insert random words that send each
+current index to a uniformly distributed index. Choose one
+representative word for each group element. For $r\ge2$, take
+independent uniform $n$-letter words $x_1,\dots,x_r$. Independently
+choose $z_1,\dots,z_{r-1}$ as the representatives of independent
+uniform group elements. Form the word
 \[
            W=w x_1 w z_1 w x_2 w z_2 w\cdots w z_{r-1}w x_r w .
 \]
-For fixed $r$ its length is $rn+O_r(1)$. Conditional on the
-representatives only boundedly many letters are prescribed.
-Consequently $\E c(W)/(rn)\to\mu_G$.
+For fixed $r$ its length is $rn+O_r(1)$. Conditioning on the
+representatives fixes only a bounded number of letters and leaves
+the others independent and uniform. Thus $\E c(W)/(rn)\to\mu_G$.
 
 Each displayed copy of $w$ on a path for $W$ has its endpoints in
 some $A_i\times B_i$. Tracking the indices at the copies immediately
@@ -1069,22 +1421,26 @@ before the $x_j$ gives
     i_{j+1}=\psi_{z_j}\bigl(\psi_{x_j}(i_j)\bigr).
 \]
 Conditional on all the $x_j$ and a fixed $i_1$, the remaining
-indices are independent uniform indices. At each step the fresh
-uniform group element sends any given index to a uniform index
-by transitivity. Discard the nonnegative first summand.
-For each choice of $i_1$ the remaining sum has conditional mean
-$\sum_{j=2}^r k^{-1}\sum_i b_i(x_j)$ and conditional mean absolute
-deviation at most $Kn\sqrt r$, by the variance bound for independent
-terms in $[0,Kn]$. The loss from taking the minimum is bounded by
-the sum of the $k$ absolute deviations, regardless of the dependence
-between different choices of $i_1$. Thus
+indices are independent and uniform. By transitivity, each fresh
+uniform group element sends any given index to a uniformly
+distributed index. Discard the nonnegative first summand. For
+each choice of $i_1$ the remaining sum has conditional mean
+\[
+                      \sum_{j=2}^r k^{-1}\sum_i b_i(x_j).
+\]
+Its conditional mean absolute deviation is at most $Kn\sqrt r$
+by the variance bound for independent terms in $[0,Kn]$. The
+loss from taking the minimum is at most the sum of the $k$
+absolute deviations, regardless of the dependence between different
+choices of $i_1$. Thus
 \[
  \frac{\E c(W)}{rn}\ge
  \frac{r-1}{r}\frac{\sum_i\E b_i(W_n)}{kn}-\frac{kK}{\sqrt r}.
 \]
-Take the upper limit of the average on the right as $n\to\infty$
-for fixed $r$, then let $r\to\infty$. It is at most $\mu_G$.
-Since each $b_i\ge c$ and $\E c(W_n)/n\to\mu_G$, we get
+Take the upper limit of the average cost per digit over the indices
+as $n\to\infty$ for fixed $r$. Letting $r\to\infty$ then shows
+that this upper limit is at most $\mu_G$. Since each $b_i\ge c$
+and $\E c(W_n)/n\to\mu_G$, we obtain
 \[
    \E\bigl(\max_i b_i(W_n)-c(W_n)\bigr)
    \le\sum_i\E\bigl(b_i(W_n)-c(W_n)\bigr)=o(n).
@@ -1101,32 +1457,34 @@ and last $L$ letters, with the intervening word $x$ satisfying
 \[
                  \max_i b_i(x)\le(\mu_G+\epsilon)|x|.
 \]
-Indeed the two end intervals miss $w$ with total probability at
-most $2\epsilon$. For each pair of possible positions the intervening
-word is uniform and has length at least $n-2L$. By
-\eqref{automatic_relations_uniform_cost} the probability of a cost
-failure for any of the at most $L^2$ choices is at most $\epsilon$
-once $n$ is large enough. We use this bound before choosing the
-positions.
+The probability that either end interval misses $w$ is at most
+$2\epsilon$. For each fixed pair of possible positions, the
+intervening word is uniform and has length at least $n-2L$. By
+\eqref{automatic_relations_uniform_cost} and a union bound over
+the at most $L^2$ pairs, the probability that the cost bound fails
+for at least one pair is at most $\epsilon$ for all sufficiently
+large $n$. We apply this estimate before choosing the positions.
 
-In a normal sequence, a word of length $m\to\infty$ has at most
-$(3\epsilon+o(1))m$ failing sliding windows of length $n$. Partition
-it into disjoint windows of length $n$, leaving fewer than $2n$
-letters at the ends. With the initial offset uniform modulo $n$,
-each sliding window belongs to the partition with probability
-$1/n$. Some offset therefore covers at most $(3\epsilon+o(1))m$
-letters by failing windows.
+Call a window bad if it fails the preceding conditions. In a normal
+sequence, a word of length $m\to\infty$ has at most
+$(3\epsilon+o(1))m$ bad sliding windows of length $n$. Partition
+the word into disjoint windows of length $n$, leaving fewer than
+$2n$ letters at the ends. If the initial offset is uniform modulo
+$n$, each sliding window belongs to the partition with probability
+$1/n$. Hence some offset leaves at most $(3\epsilon+o(1))m$
+letters in bad windows.
 
 Take any path with the prescribed endpoints inside $G$. In each
-good window retain the exterior endpoints of $wxw$. If its two
-copies of $w$ use indices $i,j$, then $j=\psi_x(i)$. Replace
-the intervening path by one
-attaining $b_i(x)$. The two copies of $w$ can join its new endpoints
-to the old exterior endpoints, since all pairs in $A_i\times B_i$
-and $A_j\times B_j$ are available. This replacement is independent
-in adjacent windows. The two copies and the remaining ends of
-each good window use at most $2L$ letters in all. The minimum cost
-per digit for these endpoints is therefore at most
+good window keep the exterior endpoints of $wxw$ fixed. If the two
+copies of $w$ use indices $i,j$, then $j=\psi_x(i)$. Replace the
+intervening path by one attaining $b_i(x)$. The two copies of $w$
+can join its new endpoints to the old exterior endpoints, since
+all pairs in $A_i\times B_i$ and $A_j\times B_j$ are available.
+Keeping the exterior endpoints fixed lets us make these replacements
+independently in adjacent windows. The two copies and the remaining
+ends of each good window use at most $2L$ letters in all. The
+minimum cost per digit for the prescribed endpoints is therefore
+at most
 \[
            \mu_G+\epsilon+K(3\epsilon+2L/n+o(1)).
 \]
@@ -1135,29 +1493,33 @@ $n$ and finally decrease $\epsilon$ to zero.
 
 \smallskip
 \noindent\emph{Passing between components.}
-Take $\mu$ to be the least $\mu_G$ over full components. For
-a word $v$ of length $l$ let $c_*(v)$ be the minimum cost within
-any single component. Each nonfull component misses some fixed word
-and hence the probability it can read $W_l$ tends to zero.
-The finitely many full components have the convergence in probability
-and mean already proved. Hence $\E c_*(W_l)/l\to\mu$.
+Let $\mu$ be the least $\mu_G$ over full components. For a word
+$v$ of length $l$, let $c_*(v)$ be the minimum cost within any
+single component. Each nonfull component misses a fixed word, so
+the probability that it can read $W_l$ tends to zero. In each of
+the finitely many full components the minimum cost per digit
+converges in probability and in mean. Hence
+\[
+                          \E c_*(W_l)/l\to\mu.
+\]
 
 On an accepting path all but $O(l)$ sliding windows of length $l$
-stay inside one component, since each change of component is final.
-Summing $c_*$ over the retained windows charges each edge at most
-$l$ times. For fixed $l$, normality gives a lower limit for the cost
-per digit of at least $\E c_*(W_l)/l$. Let $l$ grow to obtain the
-lower bound. Within a single full component the same argument with
-$c$ gives the lower bound $\mu_G$.
+stay inside one component, since the path can leave each component
+only once. Summing $c_*$ over these windows charges each edge at
+most $l$ times. For fixed $l$, normality gives a lower limit for
+the cost per digit of at least $\E c_*(W_l)/l$. Letting $l$ grow
+gives the lower bound. Within a single full component the same
+argument with $c$ gives the lower bound $\mu_G$.
 
 In a minimizing component choose one entrance path to each vertex
-from an initial state, and one exit path from each vertex to a final
-state. Allow every path inside the component between the chosen
-entrance and exit. The resulting language is regular, being a finite
-union over endpoint pairs, and contains every factor. Thus it is
-nonthin. Removing the bounded ends preserves normality, so the
-prescribed-endpoint bound gives the upper limit $\mu$ there.
-The lower bound gives convergence.
+from an initial state and one exit path from each vertex to a
+final state. Allow every path inside the component between these
+entrances and exits. The resulting language is regular, being a
+finite union over endpoint pairs. It contains every factor and is
+therefore nonthin. Removing the bounded entrance and exit words
+preserves normality, so the bound for prescribed endpoints gives
+an upper limit of $\mu$ for the cost per digit. The lower bound
+then gives convergence.
 
 If $\mu=0$, the supremum formula for $\mu_G$ gives $\E c(W_n)=0$
 at every length in this component. Nonnegativity and the positive
@@ -1172,12 +1534,12 @@ relation. Transitivity gives $\mathcal R_y\subseteq\mathcal R_x$
 whenever $\mathcal R(x,y)$. In particular, if $\mathcal R$ contains
 the edges then each row is closed under $T$ off $1$.
 
-A transducer can also compute labels for a quotient of the map.
-For instance, the companion note of Kadyrbekov and Kadirbekov
-\cite[lines~419--511]{kadyrbekov2026factor} gives a transducer for
-a factor map of the accelerated map on odd sites. The quotient
-there uses single steps, with no assumption of rationality on the
-transitive closure.
+The companion note of Kadyrbekov and Kadirbekov
+\cite[lines~419--511]{kadyrbekov2026factor} gives a transducer
+for a factor map of the accelerated map on odd sites. It works
+with single steps and makes no rationality assumption on the
+transitive closure. Here transitivity and edge containment
+require the transducer to accept every halted pair.
 
 \begin{proposition}[A single column]\label{automatic_relations_column}
 Assume the hypotheses of
@@ -1197,11 +1559,11 @@ is thin and base-$b$ automatic, and
 \end{proposition}
 
 \begin{proof}
-We seek one $x_*\in U_3$ with a nonthin row. Every such row
-contains $U_3$. Indeed it is base-$b$ automatic, so for any
-$y\in U_3$ it contains a halted predecessor of $y$ by
-\cref{automatic_relations_first_visits}. Closure under $T$ along
-the path puts $y$ itself in the row.
+It suffices to find one $x_*\in U_3$ with a nonthin row. Every
+such row contains $U_3$. Indeed, the row is base-$b$ automatic,
+so for each $y\in U_3$ it contains a halted predecessor of $y$
+by \cref{automatic_relations_first_visits}. Closure under $T$
+along the halted path then puts $y$ itself in the row.
 
 \smallskip
 \noindent\emph{Minimum source length.}
@@ -1209,37 +1571,43 @@ Restrict the sources to $U_3$. On the union of their rows put
 \[
       \mathsf c(y)=\min\{\ell_a(x):x\in U_3,\ \mathcal R(x,y)\}.
 \]
-This domain contains $U_3$ by taking $x=2y$, and is therefore
-nonthin. If $y>1$ is in the domain, every source counted at $y$
-also works at $Ty$, by transitivity and edge containment. Thus $Ty$
-belongs to the domain and $\mathsf c(Ty)\le\mathsf c(y)$.
+The domain contains $U_3$ by taking $x=2y$, so it is nonthin.
+If $y>1$ belongs to the domain, transitivity and edge containment
+imply that every source accepted with $y$ is also accepted with
+$Ty$. Thus $Ty$ belongs to the domain and $\mathsf c(Ty)\le\mathsf c(y)$.
 
-Include tests for canonical syntax on both tapes and for $3\nmid x$
-on the source tape in the transducer states. Charge one per source
-digit. For each pair of states and target digit keep the least cost
-of a path between them reading just that digit on the target tape,
-allowing moves that read no target digit at either end. Omit
-impossible choices. On either side of the transition reading the
-target digit we can remove any loop without increasing the cost.
-Thus for $N$ states we can choose a minimizing piece with at most
-$2N-1$ transitions. The automaton on target words has bounded nonnegative
-integer costs. Each accepting path of the transducer splits into
-pieces of this kind, since the target is nonempty. Conversely,
-concatenating minimizing pieces yields an accepting path in the
-product with the syntax and source tests. Thus the minimum accepting
-cost on $\langle y\rangle_b$ is exactly $\mathsf c(y)$.
+The transducer states record the tests for canonical syntax on
+both tapes and for $3\nmid x$ on the source tape. Charge one unit
+per source digit. For each pair of states and each target digit,
+keep the least cost of a path between those states reading just
+that digit on the target tape. The path may have moves that read
+no target digit at either end. Omit the transition if no such path
+exists. On either side of the transition reading the target digit
+we can remove any loop without increasing the cost. Thus for $N$
+states a minimizing path segment needs at most $2N-1$ transitions.
+The resulting automaton on target words has bounded nonnegative
+integer costs.
+
+Since the target is nonempty, each accepting path of the transducer
+splits into segments of this kind. Conversely, concatenating
+minimizing segments gives an accepting path in the product of the
+transducer with the syntax and source tests. Thus the minimum
+accepting cost on $\langle y\rangle_b$ is exactly $\mathsf c(y)$.
 
 \smallskip
 \noindent\emph{Growth forces zero rate.}
 By \cref{automatic_relations_cost} there is a nonthin base-$b$
-automatic set $A$ in the domain on which the minimum cost per digit
-tends to $\mu$ along normal sequences. Apply
-\cref{automatic_relations_growth} to $A$, obtaining halted pairs
+automatic set $A$ in the domain on which the minimum cost per
+digit tends to $\mu$ along normal sequences. Applying
+\cref{automatic_relations_growth} to $A$ gives halted pairs
 $(u_i,v_i)$ with $u_i\in A$, both sequences normal in base $b$ and
-$\ell_b(v_i)/\ell_b(u_i)\to\beta>1$. Both $u_i$ and $v_i$ play
-the role of targets in the cost function. Along the halted path
-$\mathsf c(v_i)\le\mathsf c(u_i)$. The words for $v_i$ need not
-belong to the minimizing language, but they are accepted, so
+\[
+                   \ell_b(v_i)/\ell_b(u_i)\to\beta>1.
+\]
+Both $u_i$ and $v_i$ are targets in the cost function. Along the
+halted path we have $\mathsf c(v_i)\le\mathsf c(u_i)$. The words
+for $v_i$ need not belong to the minimizing language. Since they
+are accepted, the lower bound on cost per digit still applies, so
 \[
  \begin{aligned}
  \beta\mu
@@ -1252,11 +1620,12 @@ This forces $\mu=0$.
 
 \smallskip
 \noindent\emph{From a row to a column.}
-Every finite word now occurs as a factor of a target supplied by
-one of finitely many sources in $U_3$ of bounded length. One source
-$x_*$ has a row realizing every factor. Otherwise concatenating
-one missing word per row gives a missing factor for the union.
-By \cref{automatic_relations_regular_sets} this row is nonthin,
+Every finite word now occurs as a factor of a target numeral
+accepted with one of finitely many sources in $U_3$ of bounded
+length. Some source $x_*$ has a row realizing every factor.
+Otherwise, concatenating one missing word per row would give a
+missing factor for their union. By
+\cref{automatic_relations_regular_sets} this row is nonthin,
 so $U_3\subseteq\mathcal R_{x_*}$. If $\mathcal R(x,x_*)$, then
 \[
           U_3\subseteq\mathcal R_{x_*}\subseteq\mathcal R_x
@@ -1264,16 +1633,15 @@ so $U_3\subseteq\mathcal R_{x_*}$. If $\mathcal R(x,x_*)$, then
 by transitivity. The converse uses $x_*\in U_3$.
 
 Fixing $x_*$ on the second tape gives a regular language on the
-first tape. Complementing this language within the canonical
-numerals gives the base-$a$ automatic set $E$. This step requires
-no complementation of a two-tape relation. The set $E$ contains
-no halted predecessor of $x_*$, so it is thin by
-\cref{automatic_relations_first_visits} in base $a$. Restricting
-the source to $E$ and projecting gives the base-$b$ automatic set
-$F$. If $x\in E$ and $y\in\mathcal R_x$, then
-$\mathcal R_y\subseteq\mathcal R_x$ misses $x_*$ as well.
-Thus $F\subseteq E$ and $F$ is thin. Edge containment gives
-$T(E\setminus\{1\})\subseteq F$.
+first tape. Taking its complement within the canonical numerals
+gives the base-$a$ automatic set $E$. Only this one-tape language
+needs to be complemented. The set $E$ contains no halted predecessor
+of $x_*$, so it is thin by \cref{automatic_relations_first_visits}
+in base $a$. Restricting the source to $E$ and projecting gives
+the base-$b$ automatic set $F$. If $x\in E$ and $y\in\mathcal R_x$,
+then the inclusion $\mathcal R_y\subseteq\mathcal R_x$ shows that
+the row of the target also misses $x_*$. Thus $F\subseteq E$
+and $F$ is thin. Edge containment gives $T(E\setminus\{1\})\subseteq F$.
 \end{proof}
 
 \subsection{Counting exceptional starts}
@@ -1281,9 +1649,10 @@ $T(E\setminus\{1\})\subseteq F$.
 In any base with an odd prime factor, every infinite automatic set
 closed under $T$ above a cutoff has positive lower density by the
 preprint of \texttt{u/lyapunov\_weaver}
-\cite[version~1, Theorem~1]{lyapunovweaver2026density}. Applied to
-the two thin sets in \cref{automatic_relations_column}, this gives
-the finiteness conclusion when either base has such a factor.
+\cite[version~1, Theorem~1]{lyapunovweaver2026density}. Applying
+this result to the two thin sets in \cref{automatic_relations_column}
+gives finiteness of the exceptional set when either base has an
+odd prime factor.
 
 We give an elementary proof and determine the counting function
 in the remaining bases. For the argument with limiting logarithms
@@ -1304,13 +1673,13 @@ There are an integer $d\ge1$ and a constant $c>0$ such that
 \end{theorem}
 
 \begin{proof}
-Thinness restricts the limiting leading digits to a null set.
-Closure under $T$ gives a rule for the possible changes of the
-leading digits in logarithmic coordinates. In odd bases we can
-force long runs of halvings. In even bases with an odd prime
-factor we use the action of integer multiplication on digit
-sequences. For powers of two we obtain a uniform bound on the
-number of odd steps before entering a finite set.
+Thinness confines the limits of the leading fractions to a set
+of measure zero. Closure under $T$ restricts how their logarithms
+can change at each step. In odd bases we can force long runs of
+halvings. In even bases with an odd prime factor we use the action
+of integer multiplication on digit sequences. For powers of two
+we obtain a uniform bound on the number of odd steps before
+entry into a finite set.
 
 \smallskip
 \noindent\emph{Limit sets.}
@@ -1318,16 +1687,16 @@ Read high digits first, allowing any number of leading zeros.
 Remove states outside accepting paths. Let $Y$ be the set of
 values on $\R/\Z$ of the base-$b$ fractions $0.d_1d_2\ldots$
 read along infinite paths in this graph, starting at any state.
-The set is compact by finite branching. Every length-$n$ path
-word can be completed at either end by boundedly many digits to
-an accepted word. Thus there are $O(b^{(1-\delta)n})$ such words
-for some $\delta>0$, since each accepted integer has just one
-representation of any specified padded length and the two added
-lengths have boundedly many choices. Covering by intervals of length
-$b^{-n}$ shows that $Y$ has measure zero. All limits modulo one of
-$x/b^m$ for $x\in A$, $m\to\infty$, lie in $Y$, by taking the last
-$m$ digits with leading zeros if necessary and extracting a limiting
-path.
+The set is compact by finite branching. Each word read along a
+length-$n$ path extends to an accepted word by adding boundedly
+many digits at each end. Thus the number of distinct path words
+is $O(b^{(1-\delta)n})$ for some $\delta>0$. Indeed, each accepted
+integer has only one representation of a given padded length,
+and the two added lengths have boundedly many choices. Covering
+by intervals of length $b^{-n}$ shows that $Y$ has measure zero.
+All limits modulo one of $x/b^m$ for $x\in A$, $m\to\infty$, lie
+in $Y$. To obtain a limiting path, take the last $m$ digits, pad
+with leading zeros if necessary and pass to a subsequence.
 
 Let $K$ be the nonempty compact set of limits modulo one of
 $\log_b x$ as $x\in A$ tends to infinity. Leading fractions
@@ -1338,16 +1707,19 @@ $K$ has measure zero. Each $s\in K$ has a successor
              s+\log_b(3^e/2)\in K
              \qquad\text{for some }e\in\{0,1\}.
 \end{equation}
-Indeed, along a subsequence of fixed parity $e$ the image under $T$
-is in $A$ and its ratio to the start tends to $3^e/2$.
+Indeed, take a subsequence of fixed parity $e$ realizing the
+given limit. The images under $T$ lie in $A$, and the ratio of
+each image to its start tends to $3^e/2$.
 
 \smallskip
 \noindent\emph{Odd bases.}
-Repeat a loop after a nonzero leading digit in a sufficiently long
-accepted numeral, obtaining
-$x_j=A_0 b^{lj}+B_0\in A$ for $j\ge0$ with $l\ge1$,
-$A_0>0$ and $A_0,B_0$ rational. Let $c_0=\nu_2(x_2-x_0)$.
-For $j>i$,
+In a sufficiently long accepted numeral we can repeat a loop
+after a nonzero leading digit. This gives
+\[
+                         x_j=A_0 b^{lj}+B_0\in A
+\]
+for $j\ge0$ with $l\ge1$, $A_0>0$ and $A_0,B_0$ rational.
+Let $c_0=\nu_2(x_2-x_0)$. For $j>i$,
 \[
  x_{2j}-x_{2i}=(x_2-x_0)b^{2li}
                  \frac{b^{2l(j-i)}-1}{b^{2l}-1},
@@ -1360,14 +1732,17 @@ in the geometric sum gives an odd factor.
 
 Fix $n>c_0$. As $j$ ranges over any $2^{n-c_0}$ consecutive indices,
 the $x_{2j}$ realize all lifts of $x_0\bmod 2^{c_0}$ modulo $2^n$.
-Their first $c_0$ parities are fixed with, say, $h$ odd departures.
-By \cref{lemma_parity_bijection}, changing the lift by $2^{c_0}v$
-changes the site at time $c_0$ by $3^h v$. One lift therefore gives
-a site divisible by $2^{n-c_0}$, making the next $n-c_0$ steps even.
-For arbitrarily large such $j$ all sites through time $n$ exceed
-one. By closure, $T^n x_{2j}\in A$, and
-$T^n x_{2j}=3^h 2^{-n}x_{2j}+O_n(1)$. Taking the limit for each
-fixed $n$ gives
+The first $c_0$ parities are fixed, with $h$ odd departures. By
+\cref{lemma_parity_bijection}, changing the lift by $2^{c_0}v$
+changes the site at time $c_0$ by $3^h v$. Since the coefficient
+of the shift is odd, one lift gives a site divisible by $2^{n-c_0}$,
+making the next $n-c_0$ steps even. For arbitrarily large such $j$
+all sites through time $n$ exceed one. By closure, $T^n x_{2j}\in A$,
+and the fixed parities give
+\[
+                     T^n x_{2j}=3^h 2^{-n}x_{2j}+O_n(1).
+\]
+Taking logarithms and passing to the limit for each fixed $n$ gives
 \[
                     \log_b(A_0 3^h)-n\log_b2\in K
                     \pmod1 \qquad(n>c_0).
@@ -1384,15 +1759,16 @@ Suppose first that $Y(G)$ is infinite. Fix a path of positive length
 from a vertex of $G$ to acceptance, with final digit of parity $e$.
 Such a path exists by adjoining a loop if necessary.
 
-Given any infinite path in $G$, take its first $n$ digits, connect
-the endpoint to the chosen vertex inside $G$, then append the fixed
-path to acceptance. Before the $n$ digits prepend a path from the
-initial state containing a nonzero digit. This is possible because
-$G$ has a nonzero edge and is strongly connected. The resulting
-integers $x_n$ lie in $A$, tend to infinity and have parity $e$
-since $b$ is even. If $m$ counts the digits from the beginning of
-the $n$-digit segment to the end, the fractional parts of $x_n/b^m$
-converge on the circle to the value of the given path. Now
+For any infinite path in $G$, take its first $n$ digits, connect
+the endpoint to the chosen vertex inside $G$ and append the fixed
+path to acceptance. Prepend to the $n$ digits a path from the
+initial state that reads a nonzero digit. Such a path exists
+because $G$ has a nonzero edge and is strongly connected. The
+resulting integers $x_n$ lie in $A$, tend to infinity and have
+parity $e$ since $b$ is even. Let $m$ count all digits from the
+beginning of the $n$-digit segment to the end. The fractional
+parts of $x_n/b^m$ then converge on the circle to the value of
+the given path. Now
 \[
      \frac{Tx_n}{b^{m-1}}
      =\frac{b3^e}{2}\frac{x_n}{b^m}+\frac{e}{2b^{m-1}} .
@@ -1400,17 +1776,18 @@ converge on the circle to the value of the given path. Now
 Since $Tx_n\in A$ for large $n$ and $q_G=b3^e/2$ is an
 integer, it follows that $q_G Y(G)\subseteq Y$.
 
-In fact $q_G Y(G)\subseteq Y(G')$ for one component $G'$.
+In fact $q_G Y(G)\subseteq Y(G')$ for a single component $G'$.
 Choose an infinite path in $G$ containing every finite path of $G$
-infinitely often, by enumerating these paths with repetitions and
-joining them inside $G$. The limit points of successive digit shifts
-of its value $\xi$ are exactly $Y(G)$. The point $q_G\xi\in Y$
-has a representing path which eventually stays in a single component
-$G'$. Its shift limits thus lie in $Y(G')$. Integer multiplication
-commutes with digit shift on the circle, giving the claimed inclusion.
-The image is infinite since the multiplier has finite fibers.
-Iterating on the finite list of components gives an infinite $Y(G)$
-mapped into itself by $b$ and by some
+infinitely often. We can enumerate the finite paths with repetitions
+and join them inside $G$. The successive digit shifts of the value
+$\xi$ of this infinite path have limit set $Y(G)$. The point
+$q_G\xi\in Y$ has a representing path that eventually stays in
+one component $G'$, so all its shift limits lie in $Y(G')$.
+Integer multiplication commutes with digit shift on the circle,
+giving the claimed inclusion. The image of the infinite set is
+infinite because the multiplier has finite fibers. Iterating on
+the finite set of components eventually repeats a component. We
+thus obtain an infinite $Y(G)$ mapped into itself by $b$ and by some
 \[
                    q=(b/2)^r3^h,\qquad r\ge1,\quad 0\le h\le r.
 \]
@@ -1418,65 +1795,74 @@ Here $q>1$ and $\log_b q$ is irrational. Otherwise
 $(3^h/2^r)^v=b^u$ for integers $v>0,u$. The valuation at two
 forces $u<0$, impossible at any odd prime dividing $b$.
 
-To see the effect of these two multipliers, repeat a loop of
-length $l$ in this component forever, giving a rational value
-$\xi_0$. There is a path of distinct value $\xi_1$ from the same
-vertex. Indeed some vertex admits infinitely many values, and a
-fixed path to it from the chosen vertex gives an injective affine
-map on real expansions. Following the loop $n$ times before taking
-the second path gives
+To use both multipliers, repeat a loop of length $l$ in this
+component indefinitely, giving a rational value $\xi_0$. From the
+same vertex there is a path with a different value $\xi_1$. Indeed,
+some vertex admits infinitely many values. Prepending a fixed
+path from the chosen vertex to that vertex acts by an injective
+affine map on real expansions. Following the loop $n$ times
+before taking the second path gives
 \[
                     \xi_0+b^{-ln}(\xi_1-\xi_0)\in Y(G)
                     \pmod1 .
 \]
 On an infinite arithmetic progression of $j$ the values
-$q^j\xi_0$ are constant modulo one, by eventual periodicity
-modulo its denominator. Along that progression
+$q^j\xi_0$ are constant modulo one, since the powers of the
+multiplier are eventually periodic modulo the denominator of
+the rational value. Along that progression the factors
 $q^j b^{-ln}$ can approach any given positive real as
 $j,n\to\infty$, by irrational rotation of $j\log_b q$ modulo
-$l$. Applying $q^j$ to the displayed values and using closedness
-forces $Y(G)$ to contain the entire circle. This contradicts nullity.
+$l$. Applying $q^j$ to the displayed values and taking limits
+therefore forces the closed set $Y(G)$ to contain the entire
+circle. This is impossible for a set of measure zero.
 
 \smallskip
 \noindent\emph{The countable case in these even bases.}
 Thus every $Y(G)$ is finite. Each infinite path eventually stays
-inside one component. Allowing all finite prefixes makes $Y$
-countable, since there are at most two real representatives in
-$[0,1]$ for each circle value. The leading fractions then make
-$K$ countable as well. We show that no nonempty countable compact
-set can have property \eqref{automatic_relations_successor}.
-No nonempty sum of its two possible increments is zero modulo one,
-by the same valuation argument applied to $3^h/2^r$.
+in one component. It follows that $Y$ is countable, since there
+are only countably many finite prefixes and each circle value has
+at most two real representatives in $[0,1]$. The leading fractions
+show that $K$ is countable as well. We show that no nonempty
+countable compact set can have property
+\eqref{automatic_relations_successor}. No nonempty sum of the two
+possible increments is zero modulo one, by the same valuation
+argument applied to $3^h/2^r$.
 Enumerate the points of $K$ starting at $i=1$. Around point $i$
 choose an open interval disjoint from its translates by every sum
-of one through $2^{i+1}$ increments. This is possible since only
-finitely many sums are involved. On an infinite chain of successors
-the upper frequency in this interval is at most $2^{-i-1}$, because
-two visits must be separated by more than $2^{i+1}$ steps.
-A finite subcover of $K$ gives total upper frequency at most
-$\sum_{i\ge1}2^{-i-1}=1/2$, which is impossible.
+of one through $2^{i+1}$ increments. Only finitely many sums are
+involved, so such an interval exists. Along an infinite chain of
+successors the upper frequency of visits to this interval is at
+most $2^{-i-1}$, since two visits must be separated by more than
+$2^{i+1}$ steps. A finite subcover of $K$ would therefore bound
+the upper frequency of visits to the whole set by
+\[
+                         \sum_{i\ge1}2^{-i-1}=1/2,
+\]
+although every term of the chain lies in the set.
 
 \smallskip
 \noindent\emph{Powers of two.}
 Let $b=2^l$. The limit phases of $\log_2 x$ form the compact null
 set $lK$ on the circle. Fix a closed interval $I$ of positive length
-disjoint from $lK$. All sufficiently large members of $A$ avoid
-$I$ in phase. By irrational rotation and compactness, there is an
-$h$ such that every translate of $\{j\log_2 3:0\le j\le h\}$ meets
-the middle third of $I$.
+disjoint from $lK$. The phases of all sufficiently large members of
+$A$ lie outside $I$. By irrational rotation and compactness, there
+is an $h$ such that every translate of $\{j\log_2 3:0\le j\le h\}$
+meets the middle third of $I$.
 
 For $x>N_0$ a halving preserves phase, and at an odd departure
 \[
      \log_2(Tx)-\log_2 x
          \equiv\log_2 3+\log_2(1+1/(3x))\pmod1 .
 \]
-Take $N_0$ large enough that all members of $A$ above $N_0$ avoid
-$I$ and $h\log_2(1+1/(3N_0))<|I|/3$. If a path in $A$ made
-$h+1$ odd departures before entering $[1,N_0]$, their phases would
-lie within $|I|/3$ of the successive points of a translate of the
-displayed rotation set. At least one would lie in $I$. An all-even
-tail must enter $[1,N_0]$, so every start in $A$ reaches this
-interval after at most $h$ odd departures.
+Choose $N_0$ large enough that all members of $A$ above $N_0$
+have phases outside $I$ and $h\log_2(1+1/(3N_0))<|I|/3$. If a path
+in $A$ made $h+1$ odd departures before entering $[1,N_0]$, the
+accumulated error would be less than $|I|/3$. The departure phases
+would therefore be within that distance of the successive points
+of a translate of the displayed rotation set. At least one phase
+would lie in $I$, a contradiction. An all-even tail must enter
+$[1,N_0]$, so every start in $A$ reaches this interval after at
+most $h$ odd departures.
 
 For $x\le X$ there are at most $\log_2 X+h$ halvings before entry,
 since each odd step at most doubles its input. The terminal site,
@@ -1489,45 +1875,52 @@ the steps. There are at most $h+1$ such runs. Thus
 
 \smallskip
 \noindent\emph{The exact leading term.}
-Take a deterministic automaton for the
-\emph{canonical} numerals, again removing states outside accepting
-paths. Two outgoing edges in the same strongly connected component
-from a single vertex would yield two return words starting with
-different digits. Repeat them to equal lengths and concatenate
-freely, with fixed entrance and exit paths. The resulting exponential
-growth in word length contradicts the polynomial bound just proved.
-Thus each component with a cycle is a simple directed cycle.
+Take a deterministic automaton for the canonical numerals and again
+remove states outside accepting paths. If a vertex had two outgoing
+edges in its strongly connected component, it would admit two
+return words starting with different digits. Repeat the words to
+equal lengths and concatenate them freely, with fixed entrance and
+exit paths. The number of words would grow exponentially with
+length, contradicting the polynomial bound just proved. Thus each
+component with a cycle is a simple directed cycle.
 
 Fix a route through the components, including its joining edges
-and final state. Its paths have lengths
-$n_0+\sum_{i=1}^k l_i j_i$, with $j_i\ge0$ the numbers of full
-turns on the $k$ cycles of lengths $l_i$. The fixed shortest arcs
-are included in $n_0$. Every tuple gives one word and the words
-from different tuples or routes are distinct by determinism.
-For $k\ge1$ the number through length $n$ is
+and final state. The paths along this route have lengths
+\[
+                       n_0+\sum_{i=1}^k l_i j_i,
+\]
+where $j_i\ge0$ are the numbers of full turns on the $k$ cycles
+of lengths $l_i$. The fixed shortest arcs contribute to $n_0$.
+Each tuple gives one word, and determinism makes the words from
+different tuples or routes distinct. For $k\ge1$ the number of
+words through length $n$ is
 \[
                 \frac{n^k}{k!\prod_{i=1}^k l_i}+O(n^{k-1}).
 \]
-Indeed the unit cubes based at admissible nonnegative integer
-tuples cover the nonnegative simplex of threshold $n-n_0$ for
-$\sum_i l_i j_i$, and lie inside the simplex of threshold
-$n-n_0+\sum_i l_i$. A route without a cycle gives just one word.
-Let $d$ be the largest $k$ among the finitely many routes, positive
-by infinitude. The count through $X$ lies between the counts through
-lengths $\lfloor\log_b X\rfloor$ and $\lfloor\log_b X\rfloor+1$.
+Indeed, the unit cubes based at admissible nonnegative integer
+tuples cover the simplex in the nonnegative orthant with upper
+bound $n-n_0$ on $\sum_i l_i j_i$. They lie inside the simplex
+with upper bound $n-n_0+\sum_i l_i$. A route without a cycle gives
+just one word. Let $d$ be the largest $k$ among the finitely many
+routes. This maximum is positive since there are infinitely many
+accepted words. The count through $X$ lies between the counts
+through lengths $\lfloor\log_b X\rfloor$ and $\lfloor\log_b X\rfloor+1$.
 This gives \eqref{automatic_relations_count} with
 \[
               c=\frac1{d!(\ln b)^d}
                 \sum_{\text{routes with }d\text{ cycles}}
-                         \frac1{\prod_{i=1}^d l_i}>0 .
+                         \frac1{\prod_{i=1}^d l_i}>0 .\qedhere
 \]
 \end{proof}
 
 \begin{proof}[Proof of
 \cref{theorem_i_no_automatic_well_founded_relation}\textup{(1)}]
-By \cref{automatic_relations_column}, $E$ is exactly the set of starts
-missing some target in $U_3$, and $T(E\setminus\{1\})\subseteq F
-\subseteq E$. In particular both sets are closed under $T$ off one.
+By \cref{automatic_relations_column}, $E$ is exactly the set of
+starts missing some target in $U_3$, and
+\[
+                 T(E\setminus\{1\})\subseteq F\subseteq E.
+\]
+In particular, both sets are closed under $T$ off one.
 Since each site has at most two immediate predecessors and $Tx\le2x$,
 \[
        \#(F\cap[1,X])\le\#(E\cap[1,X])
@@ -1539,9 +1932,9 @@ of two and \eqref{automatic_relations_count} gives the asserted
 count for $E$.
 
 In every case $\mathcal R$ contains
-$(\Z_{>0}\setminus E)\times U_3$. Thus $\mathcal R(x,x)$ holds at
-every $x\in U_3\setminus E$. Repeating even one such comparison
-gives an infinite chain, and irreflexivity already fails. In fact
+$(\Z_{>0}\setminus E)\times U_3$. Thus $\mathcal R(x,x)$ holds
+at every $x\in U_3\setminus E$. Any such comparison violates
+irreflexivity and gives an infinite chain by repetition. In fact,
 $U_3\setminus E$ is a nonthin base-$a$ automatic set. By
 \cref{automatic_relations_first_visits} it contains arbitrarily
 large starts reaching $1$. For any such $x>2$ the self-comparison
@@ -1563,50 +1956,54 @@ of each power of two misses $5$, and every other row contains
 all targets. Thus the exceptional count is
 $1+\lfloor\log_2 X\rfloor$ in this case.
 
-Shallit and Wilson \cite[Theorem~3.1]{shallit1992} give binary
-automaticity for each fixed odd count under the unshortened map.
-The inserted even steps leave the count before first arrival
-unchanged. For a direct proof start with $A_0$ and separate the
-first odd site, giving
+Shallit and Wilson \cite[Theorem~3.1]{shallit1992} prove binary
+automaticity of the set of starts with each fixed odd count under
+the unshortened map. The inserted even steps leave the count before
+first arrival unchanged. For a direct proof, start with $A_0$ and
+classify the remaining starts by their first odd site. This gives
 \[
    A_{h+1}=A_0\cup
    \{2^m u:m\ge0,\ u>1\ \text{odd},\ Tu\in A_h\}.
 \]
-The condition on $u$ is binary automatic by finite carry for
-$3u+1=2Tu$ and projection. Allowing arbitrary low zeros preserves
-regularity. This proves automaticity by induction, and grouping
-bits, with a possibly shorter last group, works in every base
-$2^l$. Hence the comparison is rational whenever both bases are
-powers of two, and synchronous in any common such base.
+The condition on $u$ is binary automatic by the finite carry test
+for $3u+1=2Tu$ and projection. Allowing arbitrary low zeros preserves
+regularity. This proves automaticity by induction. Grouping bits,
+with a possibly shorter last group, gives automaticity in every
+base $2^l$. Hence the comparison is rational whenever both bases
+are powers of two and synchronous in any common such base.
 
 The halving-run count in \cref{automatic_relations_thin_sets},
 with terminal site one, gives
-$\#(A_h\cap[1,X])\ll_h(1+\ln X)^{h+1}$. Thus $A_h$ misses some
-element of $U_3$, so the exceptional set is exactly $A_h$.
-For a matching lower bound let
-$L=\lfloor(\log_2 X)/(h+1)\rfloor$ and start at $u_0=1$.
-For $1\le i\le h$ choose $3\le e_i\le L$ with
+\[
+                \#(A_h\cap[1,X])\ll_h(1+\ln X)^{h+1}.
+\]
+Thus $A_h$ misses some element of $U_3$, so the exceptional set
+is exactly $A_h$.
+
+For a matching lower bound, let $L=\lfloor(\log_2 X)/(h+1)\rfloor$
+and start at $u_0=1$. For $1\le i\le h$ choose $3\le e_i\le L$ with
 \[
            2^{e_i}u_{i-1}\equiv4\ \text{or}\ 7\pmod9,\qquad
            u_i=(2^{e_i}u_{i-1}-1)/3 .
 \]
 Each new $u_i$ is odd, greater than one and prime to three.
-Two classes of $e_i$ modulo six work at each stage, since two
+At each stage two classes of $e_i$ modulo six work, since two
 generates the invertible classes modulo nine. All $2^m u_h$ with
 $0\le m\le L$ lie in $A_h$ and are at most $2^{(h+1)L}\le X$.
-Their halving runs before first arrival have successive lengths
-$m,e_h-1,\dots,e_1-1$, recovering every choice. For $h=0$ only
-the initial run occurs. This gives $\gg_h(\ln X)^{h+1}$ distinct
-starts and proves the claimed degree in \eqref{automatic_relations_count}.
+The successive halving runs before first arrival have lengths
+$m,e_h-1,\dots,e_1-1$. These lengths recover every choice. For
+$h=0$ only the initial run occurs. We thus obtain
+$\gg_h(\ln X)^{h+1}$ distinct starts, proving the claimed degree
+in \eqref{automatic_relations_count}.
 \end{example}
 
 \subsection{Binary comparisons at changes of parity}\label{run_pairs_binary}
 
-The positive lower density assertion of
-\cref{theorem_i_no_automatic_well_founded_relation}\textup{(2)} assumes that
-$\mathcal R$ contains every halted pair. In base two, comparisons
-at individual changes of parity already force a directed cycle in
-$\mathcal R$. We give an elementary proof that also allows a
+The positive lower density conclusion of
+\cref{theorem_i_no_automatic_well_founded_relation}\textup{(2)}
+assumes that $\mathcal R$ contains every halted pair. In base two,
+comparisons at individual changes of parity already force a directed
+cycle in $\mathcal R$. The elementary proof below also works on a
 restricted domain.
 
 \begin{definition}\label{def_halted_and_run_pairs}
@@ -1614,11 +2011,12 @@ A \emph{run pair} is $(n,\hat T^r(n))$ with $r\ge1$ and
 $\hat T^i(n)\ne1$ for $0\le i<r$. A \emph{run step} is the case $r=1$.
 \end{definition}
 
-For instance the path from $13$ begins with the run steps
+For instance, the path from $13$ begins with the run steps
 $(13,20)$ and $(20,5)$. Thus $(13,5)$ is a run pair, while
-$(13,10)$ is halted but ends during the run of halvings. Every
-run pair is halted. Before the next change of parity the sites of
-an even run are at least two, and those of an odd run increase.
+$(13,10)$ is halted but ends partway through the run of halvings.
+Every run pair is halted. Before the next change of parity the
+sites of an even run are at least two, and those of an odd run
+increase.
 
 \begin{definition}\label{def_admissible_domain}
 A nonempty $\mathcal D\subseteq U_3$ is \emph{admissible} if
@@ -1627,8 +2025,9 @@ $n\in\mathcal D$ whenever $n\in U_3$, $n>1$ and $Tn\in\mathcal D$.
 
 Since $T(2n)=n$, $\mathcal D$ is closed under doubling. A halted path
 from $U_3$ ending in $\mathcal D$ lies entirely in $\mathcal D$.
-Indeed, halving preserves membership in $U_3$ on even inputs and
-$2Tn\equiv1\pmod3$ on odd inputs. Now apply the definition backwards.
+Indeed, halving preserves membership in $U_3$ on even inputs, and
+$2Tn\equiv1\pmod3$ on odd inputs. Admissibility now gives membership
+at each preceding site, working backward from the endpoint.
 
 \begin{theorem}[Comparison cycles from run pairs]\label{thm_run_pair_cycles}
 Let $\mathcal D$ be admissible. Suppose a complete deterministic
@@ -1650,10 +2049,10 @@ $\mathcal R$ need not be transitive.
 \end{theorem}
 
 \begin{proof}
-We construct a sequence of odd sites whose successive run steps
-allow long strings of zero digits on one tape. Repetition of a
-state then lets us change one endpoint of a comparison. For
-\textup{(a)} we also lengthen a string of zeros to close the cycle.
+We construct a sequence of odd sites whose run steps produce
+long strings of zeros on one tape. A repeated state then lets us
+change one endpoint of a comparison. In \textup{(a)} we also
+lengthen a string of zeros to close the cycle.
 
 Write $\diamond$ for either padding letter of
 \cref{def_synchronous_automatic}. For an automaton reading high digits
@@ -1662,9 +2061,12 @@ first, count the states after reversal, determinization and completion.
 \smallskip
 \noindent\emph{A path with a long string of zeros.}
 Given $z\in\mathcal D$, choose $k\ge1$ with $3^k>2^{k+N+1}z$.
-Choose $1\le j\le 2\cdot3^k$ with $2^jz\equiv-1\pmod{3^{k+1}}$.
-Indeed $\nu_3(4^{3^r}-1)=r+1$ by successive cubing, so $4$ has
-order $3^k$ modulo $3^{k+1}$. Since $2$ has even order already
+We can then choose $1\le j\le 2\cdot3^k$ such that
+\[
+                          2^jz\equiv-1\pmod{3^{k+1}}.
+\]
+Indeed, $\nu_3(4^{3^r}-1)=r+1$ by successive cubing, so $4$ has
+order $3^k$ modulo $3^{k+1}$. Since $2$ already has even order
 modulo $3$, it generates the units modulo $3^{k+1}$
 \cite[proof of Lemma~3.1]{wirsching1996}. Put
 \[
@@ -1678,17 +2080,20 @@ Then $h$ is odd and divisible by three. Induction on the odd steps gives
 The terms for $i<k$ are odd and at least five. The ensuing $j$
 halvings complete a halted path to $z$. Since $3\mid h$ we have
 $x\equiv-1\pmod3$, so $x\in\mathcal D$. The choice of $k$ gives
-$x\ge3\cdot2^k-1>2^k>(3/2)^k>z$ and
+\[
+                         x\ge3\cdot2^k-1>2^k>(3/2)^k>z.
+\]
+The same choice bounds the length of the source numeral, since
 \[
     x<2^kh\le 2^{k+j+1}z/3^k<2^{j-N}.
 \]
 Thus at least $N$ of the low $j$ zeros of $2^jz$ remain after the
 last digit of $x$.
 
-Fix $y\in\mathcal D$. Start with $y_0=y$ if $y$ is odd. Otherwise
-take the odd $x$ just constructed for $z=y$ as $y_0$. The path
-from this $y_0$ to $y$ may end partway through an even run.
-Iterate the construction with $z=y_m$ to obtain odd integers
+Fix $y\in\mathcal D$. Set $y_0=y$ if $y$ is odd. Otherwise use
+the odd $x$ constructed for $z=y$ as $y_0$. In this case the path
+from $y_0$ to $y$ may end partway through an even run. Iterating
+the construction with $z=y_m$ gives odd integers
 $y_0<\cdots<y_N$ in $\mathcal D$ with
 \begin{equation}\label{run_pairs_chain}
     \hat T(y_{m+1})=2^{j_m}y_m,\qquad
@@ -1703,10 +2108,12 @@ can equal one.
 For words of equal length let $[w/w']$ denote their paired digits.
 Among the $N+1$ words $[0^{\ell_2(z)}/\langle z\rangle_2]$ for
 $z=y_0,\ldots,y_N$, two lead to the same state, say those for
-$y_i,y_r$ with $i<r$. In comparing
-$2^{\ell_2(z)+s}u$ with $z$, the remaining input is
-$[0/\diamond]^s[\langle u\rangle_2/\diamond^{\ell_2(u)}]$, independent
-of $z$. Hence for $u\in\mathcal D$ and integers $s\ge0$,
+$y_i,y_r$ with $i<r$. When comparing $2^{\ell_2(z)+s}u$ with $z$,
+the automaton still has to read the suffix
+\[
+                 [0/\diamond]^s[\langle u\rangle_2/\diamond^{\ell_2(u)}],
+\]
+which is independent of $z$. Hence for $u\in\mathcal D$ and integers $s\ge0$,
 \begin{equation}\label{run_pairs_transfer}
    \mathcal R(2^{\ell_2(y_i)+s}u,y_i)
    \quad\Longleftrightarrow\quad
@@ -1720,21 +2127,23 @@ The automaton accepts the run step $(y_{i+1},2^{j_i}y_i)$.
 Between the end of $\langle y_{i+1}\rangle_2$ and the start of
 $\langle y_i\rangle_2$ it reads $j_i-\ell_2(y_{i+1})\ge N$
 copies of $[\diamond/0]$.
-Among the states after $0,\ldots,N$ copies two coincide. Repeating
+Two of the states after $0,\ldots,N$ copies coincide. Repeating
 the intervening $p$ copies gives $\mathcal R(y_{i+1},2^Jy_i)$
-for every $J=j_i+pt$ with $t\ge0$ integral.
+for every $J=j_i+pt$ with integer $t\ge0$.
+
 Choose such a $J\ge\ell_2(y_r)$. With $s=J-\ell_2(y_r)$ and $u=y_i$,
-the left side of \eqref{run_pairs_transfer} holds by a run step, giving
-$\mathcal R(2^Jy_i,y_r)$. Follow \eqref{run_pairs_chain} from
-$y_r$ down to $y_{i+1}$, taking two run steps per index.
+the left side of \eqref{run_pairs_transfer} holds by a run step.
+The right side gives $\mathcal R(2^Jy_i,y_r)$. Now follow
+\eqref{run_pairs_chain} from $y_r$ down to $y_{i+1}$, taking two
+run steps per index.
 The two additional comparisons are
 \[
         y_{i+1}\ \mathcal R\ 2^Jy_i\ \mathcal R\ y_r .
 \]
-They close a walk of length $2(r-i-1)+2=2(r-i)\le2N$.
+These comparisons close a walk of length $2(r-i-1)+2=2(r-i)\le2N$.
 The odd vertices $y_{i+1},\ldots,y_r$ are distinct. The even
-vertices have distinct odd parts $y_i,\ldots,y_{r-1}$, so this
-is a cycle, also when $r=i+1$.
+vertices have distinct odd parts $y_i,\ldots,y_{r-1}$. Thus the
+walk is a cycle even when $r=i+1$.
 
 \smallskip
 \noindent\emph{Part \textup{(b)}.}
@@ -1748,10 +2157,10 @@ $a>y_0\ge y$.
 
 In either case the cycle can be repeated indefinitely in the
 comparison relation. The transfer in \eqref{run_pairs_transfer}
-preserves acceptance. It gives no assertion that the new pair
-lies on a forward orbit. When $1\in\mathcal D$, taking $y=1$ in
-part~\textup{(b)} again gives an odd $a>1$ for which a return from
-$\hat T(a)$ to $a$ is impossible.
+preserves acceptance. It does not imply that the new pair lies
+on a forward orbit. When $1\in\mathcal D$, taking $y=1$ in
+part~\textup{(b)} again gives an odd $a>1$ for which a return
+from $\hat T(a)$ to $a$ is impossible.
 
 \begin{corollary}[Comparisons on an admissible domain]
 \label{cor_no_automatic_strict_order}
@@ -1765,8 +2174,8 @@ $(a,y)$ is a halted pair.
 \begin{proof}
 Every halted path with endpoints in $\mathcal D$ stays there.
 Transitivity therefore gives all run pairs in $\mathcal D^2$.
-Apply it once more to the two comparisons in
-\cref{thm_run_pair_cycles}\textup{(b)}.
+The self-comparison follows by applying transitivity once more
+to the two comparisons in \cref{thm_run_pair_cycles}\textup{(b)}.
 \end{proof}
 
 In particular, take $\mathcal D=U_3\setminus\mathcal F$ whenever
@@ -1777,9 +2186,9 @@ so the corollary gives infinitely many reflexive points there.
 
 These obstructions concern comparisons on the specified numeral
 encodings. Comparing the values of a ranking function that decreases
-at every step from $x>1$ would give a strict order. That order
+at every step from $x>1$ would give a strict order. Such an order
 cannot be rational in the stated bases. The argument leaves open
-descent by other comparisons. A finite calculation such as the
-thirteen-state proof of \cref{rank_duration} bounds the duration
-of an optimal inverse path at a prescribed depth. It makes no
-comparison of ranks across all forward edges.
+descent by other comparisons. The thirteen-state proof of
+\cref{rank_duration}, for example, bounds the duration of an
+optimal inverse path at a prescribed depth. This finite calculation
+makes no comparison of ranks across all forward edges.

@@ -4,7 +4,7 @@ title: "Mahler's 3/2 problem: do Z-numbers exist?"
 desc: |
   Mahler (1968): does a Z-number exist, a positive real x with the fractional
   part of x (3/2)^n in [0, 1/2) for every n ≥ 0? Open; Mahler's (24) bounds
-  their number eventually, and no project claim concerns the problem.
+  their number eventually. L14479 gives a translated interval bound.
 tags:
 - diophantine
 - diophantine_rational_approximation
@@ -12,7 +12,7 @@ tags:
 status: open
 claim: none
 created: 2026-10-07T04:31:28Z
-updated: 2026-12-04T02:20:16Z
+updated: 2026-12-23T06:31:56Z
 ---
 
 # Mahler's 3/2 problem: do Z-numbers exist?
@@ -75,11 +75,13 @@ unrefereed; Section 5.5 and Question 7.11 read), whose Proposition 5.13 shows
 that the integer parts of a Z-number follow x ↦ ⌈3x/2⌉ and are never ≡ 3
 (mod 4), so that by Corollary 5.14 (page 27) no Z-number exists if the map
 taking x to ⌈3x/2⌉ off the class 3 mod 4 and to ⌈x/2⌉ on it has no increasing
-orbit, a premise the paper leaves open. At the base 3/2 the two premises
-coincide: the proof of Theorem 1.5 uses only that every orbit of
-x ↦ ⌈3x/2⌉ from a positive integer has two consecutive odd terms, and an odd
-g has ⌈3g/2⌉ odd exactly when g ≡ 3 (mod 4); both rest on Mahler's recurrence
-(2), by which an odd integer part of a Z-number is followed by an even one.
+orbit, a premise the paper leaves open. At the base 3/2, the proof of
+Theorem 1.5 needs only one consequence of normality. Every orbit of
+x ↦ ⌈3x/2⌉ from a positive integer must contain two consecutive odd terms.
+This condition is equivalent to Vasilyev's premise. An odd g has ⌈3g/2⌉
+odd exactly when g ≡ 3 (mod 4), so the second map increases strictly until
+it encounters this residue and then decreases at that step. Mahler's
+recurrence (2) rules out consecutive odd integer parts for a Z-number.
 Strauch (Uniform Distribution Theory 16 (2021), 49–70, refereed) states as
 Theorem 12 (page 70) that for a Z-number ξ, if one exists, the averages of
 {ξ(3/2)^n} over n ≤ N tend to 0, and derives it from his Theorem 9 (page 66);
@@ -109,7 +111,10 @@ mahler_sparse_decoupling lead, a project lead that uses Mahler's recurrence
 
 ## Project claims and leads
 
-No project claim card concerns the problem.
+[[theory/models_computation/L14479_mahler_three_halves_count/_index|L14479]]
+bounds the count in translated intervals of length $X$ by
+$O(X^{0.498914})$ under the finite-place Subspace Theorem.
+This leaves existence open.
 [[research/spine_potential/g1_tower_kill_l527/leads/mahler_sparse_decoupling/_index|L527's
 mahler_sparse_decoupling lead reads the tower horn's size recursion as
 Mahler's decoupled Z-number integer-part map and quarries the published

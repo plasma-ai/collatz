@@ -3,13 +3,14 @@
 
 Run uv run --no-sync python wiki/theory/models_computation/tao_power_rate/L14009_variable_inversion_density/evidence/main.py
 from the repository root. Allow tens of minutes, 12 GiB free RAM and
-a C++17 compiler with 128-bit integers. Check five sweeps and the
+a C++17 compiler with 128-bit integers. Check six sweeps and the
 tree bounds with integers, rationals and outward-rounded intervals.
 --quick checks the original policies, initial headers, scalar bounds
 and depth 11. The full run also regenerates the variance curves, tests
 all 443 new policies, builds five starting tables and checks depth 20.
-Neither mode establishes the imported score, support, expansion and
-counting hypotheses or the infinite argument.
+Neither mode derives the adaptive starting bounds, proves the binary
+likelihood inequalities or establishes the imported score, support,
+expansion and counting hypotheses or the infinite argument.
 """
 
 from __future__ import annotations
@@ -80,7 +81,8 @@ def main() -> int:
             'price',
             'opening',
             'segments',
-            'calendar_bounds',
+            'adaptive',
+            'terminal',
         ):
             result = run([sys.executable, '-B', UTIL / f'{name}.py'], cwd=work)
             check.check(
@@ -270,11 +272,56 @@ def main() -> int:
                 'Transfer rates on the eighteen units',
                 len(mix.read_text().splitlines()) == 61,
             )
+            grid = run(
+                [sys.executable, '-B', UTIL / 'grid.py'],
+                cwd=work,
+                check=True,
+                stdout=PIPE,
+            )
+            with (ASSETS / 'stationary.txt').open('rb') as law:
+                startup = run(
+                    [compile_program('bridge'), '6', '34', '13'],
+                    cwd=work,
+                    check=True,
+                    stdin=law,
+                    stdout=PIPE,
+                )
+            run(
+                [compile_program('hinges')],
+                cwd=work,
+                check=True,
+                input=grid.stdout + startup.stdout,
+            )
+            factors = run(
+                [sys.executable, '-B', UTIL / 'products.py'],
+                cwd=work,
+                check=True,
+                stdout=PIPE,
+            )
+            run(
+                [compile_program('products')],
+                cwd=work,
+                check=True,
+                input=factors.stdout,
+            )
+            run([compile_program('interval')], cwd=work, check=True)
+            transfer = compile_program('whole', '-DTHREE_TRITS')
+            run(
+                [
+                    transfer,
+                    mix,
+                    ASSETS / 'starts.txt',
+                    ASSETS / 'charged.txt',
+                    ASSETS / 'continuations.txt',
+                ],
+                cwd=work,
+                check=True,
+            )
             entry = work / 'eighteen.txt'
             with entry.open('w') as stream:
                 run(
                     [
-                        compile_program('whole', '-DTHREE_TRITS'),
+                        transfer,
                         mix,
                         union,
                         ASSETS / 'charged.txt',

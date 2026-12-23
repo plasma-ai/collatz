@@ -1,61 +1,66 @@
 \section{Scope and open problems}\label{sec:scope_and_open_problems}
 
-The Collatz conjecture remains open. Proving that the set of visitors
-to $1$ has density one would settle it, by \cref{misses_dichotomy}.
-For descent below the starting value we already have density one.
+The Collatz conjecture remains open. If the set of visitors to $1$
+has density one, the conjecture follows by \cref{misses_dichotomy}.
+The set of starts that descend below their initial value already has
+density one.
 
 \begin{remark}[Descent within a component]\label{rem_empty_if_conjecture}
 Suppose a component $C$ misses $1$. By
-\cref{theorem_b_densities}\textup{(2)} it has density
+\cref{theorem_b_densities}\textup{(2)}, its density satisfies
 $d_C\ge c/(2m_C)>0$. Only $o(X)$ starts through $X$ have infinite
-stopping time by \cref{theorem_e_long_parity_words}\textup{(2)}.
-Dividing by $d_C X+o(X)$ shows that even within $C$ the proportion
-of starts that descend tends to one. Yet its least member $m_C$
-can never descend.
+stopping time, by \cref{theorem_e_long_parity_words}\textup{(2)}.
+Dividing this count by the number $d_C X+o(X)$ of starts in $C$
+gives an upper bound on the proportion that fail to descend.
+Thus the proportion that descend tends to one, even within the
+component. Its least member $m_C$ can never descend, since its orbit
+stays in the component.
 
 If every start reaches $1$, there is just one component and every
 invariant set is empty or full. The restrictions on escaping orbits
-and additional positive cycles then hold vacuously. Those on finite
-segments without repetitions still apply.
+and additional positive cycles then hold vacuously. The restrictions on
+finite segments without repetitions still apply.
 \end{remark}
 
 \begin{remark}[The role of invariance]\label{rem_passes_through_five}
 The indicators of passage through $1$ and through $5$ both satisfy
 the laws for marks, and both targets satisfy the lower bound of
-\cref{predecessor_density_bound}. Yet $0<d(5)<1$ by
-\cref{mark_five_mean}. The set $V=P(1)$ is invariant. The step
-$5\mapsto8$ leaves $P(5)$.
+\cref{predecessor_density_bound}. We have $0<d(5)<1$ by
+\cref{mark_five_mean}. The set $V=P(1)$ is invariant, whereas the step
+$5\mapsto8$ takes the orbit out of $P(5)$.
 \end{remark}
 
 \begin{example}[A fixed point at five]\label{ex_fixed_point_at_five}
-Change only the value of $T$ at $5$, setting it to $5$ as in
-\cref{landing_law_scope}. This preserves every path up to its first
-visit to $5$. Only the targets $8,4,2,1$ on the subsequent path
-lose predecessors. Since $P(5)\subset V$ and $1$ never reaches $5$,
-the set reaching $1$ under the modified map is $V\setminus P(5)$,
-of density $\rho-d(5)<\rho$.
+Modify $T$ only at $5$ by setting its value there to $5$, as in
+\cref{landing_law_scope}. Every path is unchanged up to its first
+visit to $5$. Only the targets $8,4,2,1$ on the original path after
+that visit lose predecessors. Since $P(5)\subset V$ and $1$ never
+reaches $5$, the set of starts that reach $1$ under the modified map
+is $V\setminus P(5)$. Its density is $\rho-d(5)<\rho$.
 \end{example}
 
 \begin{question}[Density of misses]\label{q_upper_bound_misses}
 Can one prove $1-\rho<1/2$, or equivalently $G(5/3)<1/6$?
-For a test using just $5v$ steps, take the mean of
-$\max_{0\le i\le5v}(3i-5J_i(x))$ through $2^v$ and subtract its
-mean through $3\cdot2^{v-2}$. By \cref{component_spectrum} the
-difference tends to $3G(5/3)=1-\rho$ as the integer $v$ tends to
-infinity.
+A test using only $5v$ steps compares two means of the maximum
+\[
+ \max_{0\le i\le5v}(3i-5J_i(x)).
+\]
+From the mean over starts through $2^v$ subtract the mean over starts
+through $3\cdot2^{v-2}$. By \cref{component_spectrum}, the difference
+tends to $3G(5/3)=1-\rho$ as the integer $v$ tends to infinity.
 \end{question}
 
 \subsection{Which first visits are counted?}
 
-At $1$ the distinction between first arrival and attainment of the
-tilted minimum affects even the leading term of a central count.
+For first arrivals at $1$, the leading term of the count in the central
+range changes if we require the tilted minimum to occur at arrival.
 
 \begin{example}[First arrivals and tilted minima at one]
 \label{scope_and_open_problems_strict}
-For $T^Hx=1$, strict arrival in \eqref{strict_bands_rows} means
-that all earlier tilted values $2^{i/16}T^ix$ exceed $2^{H/16}$.
-Every later tilted value exceeds it as well. Thus strict arrival
-is equivalent to $H=t_1(x)$ and $\Lambda(x)=1$.
+When $T^Hx=1$, the strict arrival condition in \eqref{strict_bands_rows}
+requires every earlier tilted value $2^{i/16}T^ix$ to exceed $2^{H/16}$.
+Every later tilted value also exceeds this threshold. Thus the arrival
+is strict if and only if $H=t_1(x)$ and $\Lambda(x)=1$.
 
 Take $z=704623\equiv1\pmod3$. Iterating $T$ and counting odd
 departures gives
@@ -66,89 +71,92 @@ departures gives
  J_i(z)&47&84&119&155&187&187
 \end{array}
 \]
-To check the table by runs, at an odd $u$ take $a=\nu_2(u+1)$.
-The next $a$ departures are odd and give $3^a(u+1)/2^a-1$.
-At an even $u$ take $\nu_2(u)$ halvings. For example, the first
-four odd steps and one halving give $1783579$.
-The visit to $4$ rules out an earlier $1$, since $\{1,2\}$ is
-closed. Since $z<3\cdot2^{18}$ and $3^4<2^7$, we have
-$z^{16}<2^{316}$. Thus every start in $P(z)$ has a smaller
-tilted value at $z$ than at its first visit to $1$. Hence
-\cref{landing_law_lower_bound,predecessor_density_bound} give
+One can check the table a run at a time. For odd $u$, let
+$a=\nu_2(u+1)$. The next $a$ departures are odd and lead to
+$3^a(u+1)/2^a-1$. For even $u$, the run consists of $\nu_2(u)$
+halvings. For example, the first four odd steps followed by one
+halving give $1783579$.
+The visit to $4$ rules out an earlier visit to $1$ because $\{1,2\}$
+is closed. The inequalities $z<3\cdot2^{18}$ and $3^4<2^7$ imply
+$z^{16}<2^{316}$. Thus every start in $P(z)$ has a smaller tilted
+value at $z$ than at its first visit to $1$. The bounds in
+\cref{landing_law_lower_bound,predecessor_density_bound} therefore give
 \[
  \rho-\varpi(1)=\varpi(V)-\varpi(1)\ge d(z)\ge c/z>0 .
 \]
 
-Among the first arrivals at $1$ at time $2n$ with $n$ odd steps,
-the strict arrivals and $P^\flat_{2n-316,n-187}(z)$ are disjoint.
-Divide all counts by $2^{2n}3^{-n}/\sqrt{\pi n}$. The normalized
-strict count tends to $B_1(\R)$ by
-\eqref{strict_bands_scalar} with $j=0$, $q=1$, $I=\R$, since
-$p_{2n}(n)\sim1/\sqrt{\pi n}$. For the other two counts use
-\cref{first_arrivals_at_one}. We have
-$(2n-316)-2(n-187)=58$, and $z$ lies off the cycle, so
-$c_z^\flat=c_z>0$. We obtain
+Consider the starts that first reach $1$ at time $2n$ with $n$ odd
+steps. Two disjoint subsets are the starts that arrive strictly and
+the starts in $P^\flat_{2n-316,n-187}(z)$. Divide all three counts by
+$2^{2n}3^{-n}/\sqrt{\pi n}$. The normalized count of strict arrivals tends
+to $B_1(\R)$ by \eqref{strict_bands_scalar}
+with $j=0$, $q=1$, $I=\R$, since $p_{2n}(n)\sim1/\sqrt{\pi n}$.
+For the total count and the count of starts passing through the
+intermediate target, apply \cref{first_arrivals_at_one}. The shifted
+indices satisfy $(2n-316)-2(n-187)=58$, and $z$ lies off the cycle,
+so $c_z^\flat=c_z>0$. Disjointness now gives
 \[
  \frac{c_1}{4}-B_1(\R)\ge 3^{187}2^{-316}c_z>0 .
 \]
 \end{example}
 
 \begin{question}[The mean arrival time]\label{q_mean_arrival}
-Put $v=\log_2 X$. Do the late visitors satisfy
+Let $v=\log_2 X$. Do the arrival times of late visitors satisfy
 \[
          \sum_{\substack{x\le X,\ x\in V\\ t_1(x)>5v}} t_1(x)
                       =o(Xv) \qquad(X\to\infty)?
 \]
 Equivalently, is the mean of $t_1(x)$ over visitors through $X$
-asymptotic to $v/\gamma$? Indeed $t_1(x)/v$ converges in probability
-on this sample to $1/\gamma<5$ by \cref{corollary_a1_arrival_time}.
-Setting it to zero above $5$ gives a bounded variable with the
-same limit, and the sample has size $\rho X+o(X)$ with $\rho>0$.
-\Cref{theorem_arrival_profile} controls the sum of the absolute
-errors over dates without the weight $t_1$.
+asymptotic to $v/\gamma$? On this sample, $t_1(x)/v$ converges in
+probability to $1/\gamma<5$ by \cref{corollary_a1_arrival_time}.
+Replacing values above $5$ by zero preserves this limit and gives a
+bounded variable, so its mean has the same limit. The sample has size
+$\rho X+o(X)$ with $\rho>0$. \Cref{theorem_arrival_profile} bounds
+the sum of the absolute errors over dates without the weight $t_1$.
 \end{question}
 
 \begin{question}[A shrinking interval at a fixed target]
 \label{scope_and_open_problems_fixed_target}
-Fix $y\in U_3$ and $b>0$. Among strict arrivals at time $2k$ with
-$k$ odd steps, restrict the offset $y-3^k2^{-2k}x$ to
+Fix $y\in U_3$ and $b>0$. Consider strict arrivals at time $2k$ with
+$k$ odd steps for which the offset $y-3^k2^{-2k}x$ lies in
 $I_k=(0,2^{-g})$, where $g=\lfloor b\sqrt{2k}\rfloor$. Is
 \[
         \frac{D_{2k}^{I_k}(k;y)}{B_y(I_k)p_{2k}(k)}
                    \longrightarrow e^{-b^2/2}?
 \]
-The numerator gives each such start weight $3^k2^{-2k}$.
+The numerator assigns weight $3^k2^{-2k}$ to each such start.
 Here $B_y$ is the limiting offset measure of
 \cref{strict_bands_measure} and $p_l(h)=2^{-l}\binom lh$.
 A one among the last $g$ letters would contribute at least $2^{-g}$
-to the offset. With just these $g$ final zeros prescribed, the
-mean count in a fair word falls from $k$ to $k-g/2$.
-\Cref{strict_bands_boundary} gives the displayed limit in mean
-absolute error over targets prime to three in a full block
-modulo $3^m$, with $m$ as in \cref{strict_bands_classes}.
+to the offset, so these letters must all be zero. Prescribing only
+these $g$ final zeros reduces the expected number of ones in a fair
+word from $k$ to $k-g/2$. \Cref{strict_bands_boundary} gives the
+displayed limit in mean absolute error over targets prime to three
+in a full block modulo $3^m$, with $m$ as in \cref{strict_bands_classes}.
 \end{question}
 
 \begin{question}[The prime factors of the modulus]\label{q_arrival_moduli}
-Does \cref{theorem_b_densities}\textup{(3)} hold with arbitrary
-odd $q$, retaining $m=2^jq\le (X/y)^{1-\epsilon}$ and the balance
-condition on the first $j$ parities? The lower bound and threshold
-should be uniform in $q$. \Cref{landing_small_moduli} allows this
-when $m\le (X/y)^{\delta_0}$ for a small absolute $\delta_0>0$.
+Does \cref{theorem_b_densities}\textup{(3)} hold for arbitrary odd
+$q$ if we retain $m=2^jq\le (X/y)^{1-\epsilon}$ and the balance
+condition on the first $j$ parities? Both the lower bound and the
+threshold should be uniform in $q$. \Cref{landing_small_moduli}
+gives this uniformity for $m\le (X/y)^{\delta_0}$ with a small
+absolute $\delta_0>0$.
 \end{question}
 
 \subsection{Prescribing a shift}
 
-For a uniform integer $x$ in $[X,2X)$ and a fixed positive shift
-$h$, the marks $f(x)$ and $f(x+h)$ agree with probability tending
-to one by \cref{neighbours_coalesce}\textup{(iii)}. For $h\asymp X$
-they become independent in the limit by
+Let $x$ be uniform on the integers in $[X,2X)$. For each fixed
+positive shift $h$, the marks $f(x)$ and $f(x+h)$ agree with
+probability tending to one by \cref{neighbours_coalesce}\textup{(iii)}.
+For $h\asymp X$, the marks are independent in the limit by
 \cref{theorem_d_mark_at_related_starts}\textup{(2)}. At intermediate
 scales the size and parity of $h$ need not determine the limit.
 
 \begin{remark}[Individual shifts]\label{scope_and_open_problems_shifts}
 Let $x$ be uniform on the integers in $[0,2^n)$ and let $f$ be a
 mark with $\Vard(f)>0$. Fix $0\le a<b<1$ and put
-$A=\lfloor an\rfloor$, $B=\lfloor bn\rfloor$. Independently of $x$
+$A=\lfloor an\rfloor$, $B=\lfloor bn\rfloor$. Independently of $x$,
 choose $h$ uniformly among the multiples of $2^A$ in $[2^{B-1},2^B)$.
 Then
 \[
@@ -157,152 +165,170 @@ Then
    =\Vard(f)\,\frac2\pi\arcsin\sqrt{\frac{1-b}{1-\gamma a}}.
 \]
 
-To see this, add modulo $2^n$ at cost $O_f(2^{-(1-b)n})$.
-Take $a<b-\epsilon<b+\epsilon<1$ and put
+Performing the addition modulo $2^n$ changes the average covariance by
+$O_f(2^{-(1-b)n})$, since only sums that cross the upper endpoint
+are affected. Choose $a<b-\epsilon<b+\epsilon<1$ and write
 $P_\pm=\mathcal P_{[a,b\pm\epsilon)}$ as in
-\cref{def_erased_positions}. Center the first factor in the
-covariance. In $\E_h f(x+h)$ replace $f$ by $P_-f$.
-In each complete dyadic block of length
-$2^{\lfloor(b-\epsilon)n\rfloor}$ traversed by $x+h$, the low
-$A$ bits stay fixed and the intervening bits take all possible
-values. The sum on that block is unchanged. The two end pieces
-cost $O_f(2^{-\epsilon n})$ in the average.
+\cref{def_erased_positions}. Center the first factor in the covariance.
+In $\E_h f(x+h)$, we can replace $f$ by $P_-f$ on each complete
+dyadic block of length $2^{\lfloor(b-\epsilon)n\rfloor}$
+traversed by $x+h$. The low $A$ bits stay fixed on the block and
+the intervening bits take all possible values, so the replacement
+preserves the sum there. The two end pieces contribute an error of
+$O_f(2^{-\epsilon n})$ to the average.
 
-Since $x+h$ is uniform, replacing $P_-f$ by $P_+f$ now costs
-$O_f(\|(P_- - P_+)f\|_2)$ by Cauchy--Schwarz. By nesting, the
-squared norm is $\Var(P_-f)-\Var(P_+f)$. This tends to zero as
-$n\to\infty$ and then $\epsilon\downarrow0$ by
-\cref{thm_erased_digits,lem_psi_properties}. Finally
-$P_+f(x+h)=P_+f(x)$ unless the addition crosses a boundary of a
-block of length $2^{\lfloor(b+\epsilon)n\rfloor}$, an event of
-probability $O(2^{-\epsilon n})$. This leaves
-$\Cov(f,P_+f)=\Var(P_+f)$, giving the limit.
+Since $x+h$ is uniform, replacing $P_-f$ by $P_+f$ incurs an
+error of $O_f(\|(P_- - P_+)f\|_2)$ by Cauchy--Schwarz.
+The projections are nested, so the squared norm equals
+\[
+ \Var(P_-f)-\Var(P_+f).
+\]
+This difference tends to zero as $n\to\infty$ and then
+$\epsilon\downarrow0$ by \cref{thm_erased_digits,lem_psi_properties}.
+Finally, $P_+f(x+h)=P_+f(x)$ unless the addition crosses a boundary
+of a block of length $2^{\lfloor(b+\epsilon)n\rfloor}$. The probability
+of such a crossing is $O(2^{-\epsilon n})$. Up to these errors the
+average covariance is $\Cov(f,P_+f)=\Var(P_+f)$, which gives the
+stated limit.
 
-Increasing each even shift by one costs $o(1)$ by
-\cref{neighbours_coalesce}\textup{(iii)} with shift one through
-$2^{n+1}$. The averages for $a=0$ and $a=b/2$ now use only odd
-shifts in the same interval. Since
-$\Psi([0,b))<\Psi([b/2,b))$, the minimum and maximum covariances
-over these odd shifts stay separated.
+Increasing every even shift by one changes the average covariance
+by $o(1)$. This follows from \cref{neighbours_coalesce}\textup{(iii)}
+with shift one through $2^{n+1}$. The averages for $a=0$ and $a=b/2$ then
+involve only odd shifts in the same interval. Since
+$\Psi([0,b))<\Psi([b/2,b))$, the two averages have distinct limits.
+The minimum and maximum covariances over the odd shifts in that
+interval therefore stay separated.
 \end{remark}
 
 \begin{question}[Laws at individual shifts]\label{q_individual_shifts}
-For $x,f$ as above, which sequences of integers
+For $x,f$ as above, which sequences of integer shifts satisfying
 $|h_n|=2^{bn+o(n)}$, $0<b<1$, give convergence in law of
-$(f(x),f(x+h_n))$? What determines the limit? A specific test is
-passage through $5$ at the two starts $x$ and $x+2^{\lfloor bn\rfloor}$.
+$(f(x),f(x+h_n))$? What determines the limit? One test case is the
+joint law of the indicators of passage through $5$ for the starts
+$x$ and $x+2^{\lfloor bn\rfloor}$.
 \end{question}
 
 \begin{question}[Four prescribed translates]\label{q_four_translates}
-Does \cref{theorem_m_three_translates}\textup{(2)} extend to
-the four shifts $0,h,k,l$ with $h,k-h,l-k\ge aX$ and $l\le BX$,
-uniformly for fixed $0<3a<B$? For example, for a uniform integer
-$x$ in $[N,2N)$, does the probability that all four orbits from
-$x,x+N,x+2N,x+3N$ visit $5$ tend to $d(5)^4$?
+Does \cref{theorem_m_three_translates}\textup{(2)} extend to the
+four shifts $0,h,k,l$ with $h,k-h,l-k\ge aX$ and $l\le BX$,
+uniformly for fixed $0<3a<B$? For example, if $x$ is uniform on the
+integers in $[N,2N)$, does the probability that all four orbits
+from $x,x+N,x+2N,x+3N$ visit $5$ tend to $d(5)^4$?
 \Cref{cube_progressions} averages over the common difference.
-In the proof for three translates, when two counts stay together,
-one can average the third mark separately. With four counts one
-would have to handle two separated pairs, each moving together.
+In the proof for three translates, when two counts of odd steps
+stay together, one can average the third mark separately. For four
+counts one would also have to handle two separated pairs, each
+moving together.
 \end{question}
 
 \subsection{Long words and free choices of branches}
 
 \begin{question}[Twice the input length]\label{q_double_length}
-For $m\to\infty$, does the fair-bit exponent still give
+As $m\to\infty$, does the fair-bit exponent give
 \[
         \#\{1\le x\le 2^m:\tdown(x)>2m\}
                     =2^{(1-2\eta)m+o(m)}?
 \]
-Here $\tdown$ is the first time below $x$ and
+Here $\tdown$ is the first time the orbit falls below $x$ and
 $\eta=1-H_2(\log_3 2)$. The rate in
-\cref{theorem_e_long_parity_words}\textup{(2)} holds through
-$87m/59$ steps. The first $m$ parities already determine $x$.
+\cref{theorem_e_long_parity_words}\textup{(2)} is known through
+$142m/95$ steps. The first $m$ parities already determine $x$.
 \end{question}
 
 \begin{question}[The error for distinct rational values]
 \label{q_word_value_error}
 Allow either branch at each of $n$ steps. What is the sharp order
 of the uniform error in \cref{theorem_k_word_values}\textup{(1)}?
-Put $\rho_n(b)=2^{-n}\#\{w(b):|w|=n\}$ and
-$z_n(b)=(\log_2|b|-\gamma n)/((\theta/2)\sqrt n)$ for $b\ne0$.
-Taking $\Phi(z_n(0))=0$, we have by \cref{word_value_window}
+Write $\rho_n(b)=2^{-n}\#\{w(b):|w|=n\}$ for the number of distinct
+values divided by the number of words. The normal approximation uses
+\[
+ z_n(b)=(\log_2|b|-\gamma n)/((\theta/2)\sqrt n)
+\]
+for $b\ne0$. With the convention $\Phi(z_n(0))=0$,
+\cref{word_value_window} gives
 \[
  \frac1{2\sqrt n}\le
        \sup_{b\in\Z}|\rho_n(b)-\Phi(z_n(b))|\ll n^{-1/6}.
 \]
-Indeed, at $b=0$ the normal term is zero and the words with
-$\lfloor n/2\rfloor$ ones all give different values.
+The lower bound follows by taking $b=0$. The normal term then vanishes,
+and all words with $\lfloor n/2\rfloor$ ones give distinct values.
 \end{question}
 
 \begin{question}[Reflection at small bias]\label{q_reflection_rate}
 Fix $0<\epsilon<1/\log_2(34/11)-1/2$. Choose the integer
 $X\in[0,2^n)$ by prescribing its first $n$ parities as independent
-bits with probability $p$ of one. For each positive integer $a$,
-is there a fixed $0<p<1$ such that
+bits, each equal to one with probability $p$. For each positive
+integer $a$, is there a fixed $0<p<1$ such that
 \[
  \liminf_{n\to\infty}-\frac1n
    \ln\Pr\left\{J_n(a-X)\ge(1/2+\epsilon)n\right\}>-\ln(1-p)?
 \]
-Take $-\ln0=+\infty$ and use the shortcut formulas on all of $\Z$.
-\Cref{reflection_law} gives a positive rate at each interior $p$.
-The proposed comparison would imply that $a$ reaches $1$.
-Indeed if $a$ misses $1$, the all-zero input gives $X=0$ and
-belongs to the event for all large $n$ by \cref{lemma_odd_frequency}.
-Its probability alone is $(1-p)^n$. See \cref{reflection_endpoint}.
+Use the convention $-\ln0=+\infty$ and the shortcut formulas on all
+of $\Z$. \Cref{reflection_law} gives a positive rate at each interior
+$p$. The proposed inequality would imply that $a$ reaches $1$.
+If $a$ misses $1$, the all-zero input gives $X=0$ and belongs to
+the event for all large $n$ by \cref{lemma_odd_frequency}. This input
+alone has probability $(1-p)^n$, which rules out the strict inequality.
+See \cref{reflection_endpoint}.
 \end{question}
 
 \subsection{Individual paths and comparisons}
 
-The restrictions on a single orbit concern both the sites it can
-occupy and the order in which its parities can occur. A bound for
-finite segments can be tested on paths that reach $1$.
+The sites an orbit visits and the order of its parities are both
+subject to restrictions. Bounds for finite segments can be tested
+on paths that reach $1$.
 
 \begin{question}[Effective bounds for sparse values]
 \label{q_effective_exponent_sparse}
-Can one give explicit $s<H_2(\lambda)$ and $C$ such that every
-non-repeating segment has at most $CX^s$ terms in $[1,X]$ for all
-$X\ge1$? At $s=H_2(\lambda)$, \cref{lem_sparse_counting} gives
+Can one find explicit constants $s<H_2(\lambda)$ and $C$ such that
+every non-repeating segment has at most $CX^s$ terms in $[1,X]$ for
+all $X\ge1$? At $s=H_2(\lambda)$, \cref{lem_sparse_counting} gives
 $C=10$. The proof for $s=0.909$ in
 \cref{theorem_g_orbits_that_do_not_repeat}\textup{(1)} uses the
-Subspace Theorem and gives no explicit $C$. The compactness
-argument also gives no rate for the convergence of $\alpha_k$ to
-$\alpha$ in \cref{sec:sparse_values}.
+Subspace Theorem and gives no explicit $C$. The compactness argument
+gives no bound on how fast $\alpha_k$ tends to $\alpha$ in
+\cref{sec:sparse_values}.
 \end{question}
 
 \begin{question}[The ratio $9/8$]\label{q_ratio_nine_eighths}
 Does every real $\vartheta>0$ satisfy
-$\lVert\vartheta(9/8)^n\rVert>1/9$ infinitely often, with
-$\lVert\cdot\rVert$ denoting distance to the nearest integer?
-By \cref{cor_ratio_9_8} this asks whether every positive integer
-has a parity sequence outside $\{110,101\}^{\N}$. A positive
-start with a sequence in this set would escape.
+\[
+ \lVert\vartheta(9/8)^n\rVert>1/9
+\]
+for infinitely many indices?
+Here $\lVert\cdot\rVert$ denotes distance to the nearest integer.
+By \cref{cor_ratio_9_8}, this is equivalent to asking whether every
+positive integer has a parity sequence outside $\{110,101\}^{\N}$.
+A positive start with a sequence in this set would escape.
 \end{question}
 
 \begin{question}[Christoffel pairs]\label{q_christoffel_non_neighbours}
 Let $a,b$ be distinct lower Christoffel words with $D(a)D(b)>0$.
-Can a concatenation $w$ using both be, up to rotation, the parity
-word of an integer $x\in\Z$ satisfying $T^{|w|}x=x$?
-The length of $w$ need not be the least period. Writing
-$l_a=|a|$, $k_a=|a|_1$ and likewise for $b$, we must have
-$|l_a k_b-k_a l_b|>1$ by \cref{thm_christoffel_pairs}.
+Can a concatenation $w$ containing at least one copy of each word be
+a rotation of the parity word of an integer $x\in\Z$ satisfying
+$T^{|w|}x=x$? The length of $w$ need not be the least period.
+Write $l_a=|a|$, $k_a=|a|_1$ and likewise for $b$. A necessary
+condition is $|l_a k_b-k_a l_b|>1$ by \cref{thm_christoffel_pairs}.
 \end{question}
 
-The cycles through $0,1,-1,-5,-17$ give no such product, even
-over several laps. The product slope lies strictly between the
-block slopes, excluding the constant words. Both slopes must be
-on the same side of $\lambda$ as the product slope.
+None of the cycles through $0,1,-1,-5,-17$ gives such a
+concatenation, even over several laps. The slope of the concatenation
+lies strictly between the two block slopes, which rules out constant
+parity words. Both block slopes must lie on the same side of $\lambda$
+as the slope of the concatenation.
 For the cycle through $1$, of slope $1/2$, the larger block slope
-would lie in $(1/2,\lambda)$. Such a block starts with zero and
-has more ones than zeros, forcing $11$ in an alternating word.
-For the cycle through $-5$, of slope $2/3$, the smaller block slope
-would lie in $(\lambda,2/3)$. The floor formula then gives the
-prefix $010$, which never occurs in the repetition of $011$.
+would lie in $(1/2,\lambda)$. Such a block starts with zero and has
+more ones than zeros. It must contain $11$, which cannot occur in
+an alternating word. For the cycle through $-5$, of slope $2/3$,
+the smaller block slope would lie in $(\lambda,2/3)$. The floor
+formula then gives the prefix $010$, which never occurs in the
+repetition of $011$.
 
-Finally, the word
-$11110111000$ at $-17$ has slope $7/11>\lambda$ and contains $00$.
-Both blocks would have slope above $\lambda>1/2$. In each block
-two successive floor differences sum to at least one. Each block
-also ends in one, so $00$ cannot occur even across a cyclic join.
+The parity word $11110111000$ at $-17$ has slope $7/11>\lambda$
+and contains $00$. Both blocks would have slope above $\lambda>1/2$.
+Within either block, any two successive floor differences sum to
+at least one. Each block also ends in one, so $00$ cannot occur
+even across a cyclic join.
 
 \begin{question}[Asynchronous comparisons]\label{q_asynchronous_comparisons}
 Suppose a binary transducer with independently moving heads accepts
@@ -311,57 +337,59 @@ a directed cycle, even without transitivity?
 \Cref{theorem_i_no_automatic_well_founded_relation}\textup{(1)}
 forces self-comparisons under transitivity. With aligned digits,
 part~\textup{(2)} forces opposite comparisons between distinct sites
-even on paths to $1$. These are cycles of comparisons. They imply
+even on paths to $1$. These cycles in the comparison relation imply
 no additional cycle of $T$.
 \end{question}
 
 \subsection{Fixed and moving targets in the inverse tree}
 
 Which estimates in the inverse tree hold simultaneously at every
-target? This issue arises even for the number of paths with both
-duration and odd count fixed.
+target? Even the number of paths of fixed duration and odd count
+raises this question.
 
 \begin{question}[The largest class at a prescribed duration]
 \label{q_fixed_duration_class}
-For $n\ge1$ count the lists of positive gaps $g_1,\ldots,g_n$
-with partial sums $s_i$ by
+For $n\ge1$, let $g_1,\ldots,g_n$ be positive gaps with partial sums
+$s_i$. Count the lists by residue class using
 \[
  A_n(r)=\#\left\{(g_1,\ldots,g_n):
    s_n=2n,\quad \sum_{i=1}^n3^{i-1}2^{-s_i}\equiv r\pmod{3^n}\right\}.
 \]
-Does $A_n(-1)/\max_r A_n(r)$ have a limit, and what is it?
-For independent gaps with $\Pr(g_i=g)=2^{-g}$ the unique
-most likely class is $-1$ by \cref{theorem_j_two_classes}.
-Conditioning on the mean duration $2n$ gives all these lists
-equal weight and excludes the list of all ones. At $n=1$ the
-only gap is then two, giving $1/4\equiv1\bmod3$.
+Does $A_n(-1)/\max_r A_n(r)$ have a limit, and if so, what is it?
+For independent gaps with $\Pr(g_i=g)=2^{-g}$, the unique most likely
+class is $-1$ by \cref{theorem_j_two_classes}. Conditioning the total
+duration to equal its mean $2n$ gives equal weight to all lists of
+that duration and excludes the list of all ones. At $n=1$, the only
+possible gap is then two, giving $1/4\equiv1\bmod3$.
 
 For fixed $y\in U_3$, $A_n(y)$ counts the odd starts in
 $P_{2n,n}(y)$ by \cref{ll_words_progressions}, so
 \[
            A_n(y)\sim\frac{c_y}{2\sqrt{\pi n}}(4/3)^n
 \]
-by \cref{ll_fixed_target}. Both the class represented by $3^n-1$
-and the maximum require control beyond this fixed-target law.
+by \cref{ll_fixed_target}. The representative $3^n-1$ varies with
+the depth, and the maximum ranges over all residue classes. Both
+require estimates beyond the fixed-target law.
 \end{question}
 
 \begin{question}[Duration at a fixed target]\label{q_fixed_target_duration}
-Fix a unit $y>1$. Among unit sources $x$ with $S^nx=y$, let $z_n(y)$
-minimize $x2^{-H_n(x)}$. Is
+Fix a unit $y>1$. Among unit sources $x$ satisfying $S^nx=y$, choose
+$z_n(y)$ to minimize $x2^{-H_n(x)}$. Is
 \[
                  \limsup_{n\to\infty}
                     \frac{H_n(z_n(y))}{n}<\frac52?
 \]
 The deficit $5n+12-2H_n(z_n(y))$ tends to infinity by
-\cref{rank_rigidity}. The question asks for a linear lower
-bound on the deficit, with a constant allowed to depend on $y$.
-With varying targets the deficit can vanish at arbitrarily large
+\cref{rank_rigidity}. The question asks whether the deficit has a
+linear lower bound with a constant that may depend on $y$. When
+the target varies, the deficit can vanish at arbitrarily large
 depths by \cref{theorem_n_inverse_duration}\textup{(1)}.
 \end{question}
 
+\begin{samepage}
 \begin{question}[A common depth for all targets]\label{q_inverse_increase}
-Count all visits, including repeated ones, from every positive
-odd source. Put
+The reciprocal sum over all positive odd sources counts every visit,
+including repeated visits. Write
 \[
                 M_n(y)=\sum_{\substack{x\ \mathrm{odd}\\S^nx=y}}\frac1x .
 \]
@@ -372,11 +400,16 @@ For every $\epsilon>0$, are there arbitrarily large $n$ such that
 \]
 \end{question}
 
-By \cref{mass_one_sided} an affirmative answer is equivalent to
-the Collatz conjecture. The distinction between a fixed target and
-a moving target matters here. On an escaping component every visit is a first visit. At each
-fixed odd target $y$ there, $M_n(y)\to\kappa d(y)$ by
-\cref{mass_first_visit}, so the difference tends to zero.
-Yet by the proof of \cref{mass_one_sided} that component
-would contain a sequence of targets $y_n$ along which
-$M_{n+1}(y_n)-M_n(y_n)$ tends to a positive constant.
+By \cref{mass_one_sided}, an affirmative answer is equivalent to
+the Collatz conjecture. The same depth must work for all the odd
+targets above one.
+On an escaping component, every visit is a first visit. For each
+fixed odd target $y$ in that component, $M_n(y)\to\kappa d(y)$ by
+\cref{mass_first_visit}, so the difference between successive masses
+tends to zero. The proof of \cref{mass_one_sided} shows how to
+choose targets $y_n$ in that same component so that the differences
+\[
+ M_{n+1}(y_n)-M_n(y_n)
+\]
+tend to a positive constant.
+\end{samepage}

@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:20:00Z
-updated: 2026-12-17T18:28:50Z
+updated: 2026-12-23T03:18:23Z
 ---
 
 # theory/g2_divergence/div
@@ -47,6 +47,44 @@ throughout almost every neighborhood of logarithmic length.
 
 [[theory/g2_divergence/div/L14070_affine_tests_of_nearby_states/_index|L14070_affine_tests_of_nearby_states/]]: Bound the part supported on fixed primes of nonzero affine
 combinations of nearby states on finitely many escaping paths.
+
+[[theory/g2_divergence/div/L14341_divisibility_on_short_incoming_paths/_index|L14341_divisibility_on_short_incoming_paths/]]: On a fixed escape with rare large gains, bound the part of
+each nonzero source residual supported on fixed primes.
+One exceptional set of centers suffices for all short
+incoming paths. Arbitrarily long arrivals are outside the bound.
+
+[[theory/g2_divergence/div/L14342_frequency_of_large_rational_heights/_index|L14342_frequency_of_large_rational_heights/]]: On every escape the dates requiring large rational height at
+the local binary precision have lower density at least 3/8.
+A finite estimate gives at least 1/3 of the dates on any cycle
+staying at or above 2^71.
+
+[[theory/g2_divergence/div/L14343_odd_pairs_with_large_rational_heights/_index|L14343_odd_pairs_with_large_rational_heights/]]: At a positive fraction of dates two successive odd steps occur
+and every nearby state has large rational height at its own
+binary precision. The starts may vary and the paths may repeat
+states if visits to each bounded set are negligible.
+
+[[theory/g2_divergence/div/L14346_binary_substrings_on_mean_drift_horizons/_index|L14346_binary_substrings_on_mean_drift_horizons/]]: Under a vanishing mean absolute drift condition on a fixed
+escape, almost every neighborhood of logarithmic length
+excludes long binary copies and complements inside any one
+state. Shifts can vary and overlaps are allowed. The error
+cap is fixed.
+
+[[theory/g2_divergence/div/L14350_short_rises_and_falls_at_polynomial_heights/_index|L14350_short_rises_and_falls_at_polynomial_heights/]]: A positive fraction of sites below a quadratic or cubic bound
+on a distinct segment forces linearly many short rises and falls
+by factors above 8 or 24/5 respectively. Other heights are free.
+The proof uses the finite-place rational Subspace Theorem.
+
+[[theory/g2_divergence/div/L14351_confinement_with_a_fitted_correction_law/_index|L14351_confinement_with_a_fitted_correction_law/]]: For fixed band ratios between three and four, the time
+outside the band and the information in the corrections
+bound the length of a list of distinct sites. One distribution
+can be fitted to the whole list. A pointwise error of two
+alone permits laps of length proportional to the band floor.
+
+[[theory/g2_divergence/div/L14419_minimum_odd_starts_in_an_eight_thirds_band/_index|L14419_minimum_odd_starts_in_an_eight_thirds_band/]]: For an odd start x above one whose first n odd returns
+stay in [x,8x/3), the square of x exceeds 3^n through
+n=136. At any length a failure must still span more than
+a factor of two after any five sites are trimmed from
+the ends. This leaves the general square bound open.
 
 [[theory/g2_divergence/div/L169_index_fixed_record_identity/_index|L169_index_fixed_record_identity/]]: L169 (index-fixed record identity): for the odd-step map with
 q = p an odd prime (3x+1, 3n-1: p = 3; 5x+1: p = 5), the record

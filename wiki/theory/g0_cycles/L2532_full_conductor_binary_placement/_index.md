@@ -16,7 +16,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T10:52:26Z
+updated: 2026-12-22T21:08:03Z
 ---
 
 # theory/g0_cycles/L2532_full_conductor_binary_placement
@@ -71,9 +71,10 @@ minimizing the real peak without a conductor constraint. Even a proof
 would leave arbitrary-source coverage open.
 
 The [[theory/g0_cycles/L2535_rank_guarded_reset_displacements/_index|rank-guarded reset criterion]]
-is a concrete sufficient construction: source heights bound allowed
-reset displacements, and one modular sum tests their full conductor.
-The [[theory/g0_cycles/L2536_height_guarded_placement_count/_index|nonvanishing statement]]
-for this more restricted family is open. A binary displacement
-restriction fails on rational sources; allowing a value two where
-the source height permits it repairs every retained failure.
+is sufficient. Source heights bound allowed reset displacements,
+and one modular sum tests their full conductor. In the 109 selected
+tests of L2535, allowing a value two where the height permits it
+repairs all 21 binary displacement failures. For the
+[[theory/g0_cycles/L2536_height_guarded_placement_count/_refutation|two period-58 sources in L2536]]
+the sum never vanishes within the height bounds, yet the same
+unrestricted placement lowers the rank of both.

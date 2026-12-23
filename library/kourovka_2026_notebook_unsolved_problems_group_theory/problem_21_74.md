@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T00:43:40Z
-updated: 2026-11-25T05:07:12Z
+updated: 2026-12-23T04:58:23Z
 ---
 
 # Problem 21.74: decidability of block systems and finite cycles in CT(Z)
@@ -82,8 +82,11 @@ it]];
 answers (b) in the negative already for words with {2,3}-smooth moduli and
 (c) for words with {2,3,5,7}-smooth moduli, by reducing from reversible
 counter-machine periodicity and from the existence of a periodic
-configuration]], and nothing in the corpus has a route to (a). It was the
-target of
+configuration]].
+[[../wiki/theory/models_computation/L14474_two_prime_residue_partitions/_index|L14474]]
+gives Π⁰₁-hardness for (a) with any prescribed pair of primes in
+the letter moduli when infinitely many blocks are allowed.
+The finite-partition question remains open. The problem was the target of
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|the
 ct_cycle_finiteness_fence lead, closed by L977]], which records, on the
 computed table of

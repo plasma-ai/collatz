@@ -5,41 +5,49 @@ Consider the shortcut path
 \[
  10\longmapsto5\longmapsto8\longmapsto4\longmapsto2\longmapsto1.
 \]
-Its five departures have parities $01000$, in chronological order.
+In chronological order, the five departures have parities $01000$.
 Only the step from $5$ is odd. The ordinary map inserts $16$ between
-$5$ and $8$, so the path takes six ordinary steps. On the odd integers
-we see just one return, from $5$ to $1$. The word records both the
-multiplier $3/32$ and the additive term $2/32$ in
-$1=(3\cdot10+2)/32$. We will also need the logarithm of the ratio
-of the endpoint to the contribution of the multiplier alone.
+$5$ and $8$, so the path takes six ordinary steps. The odd sites
+give a single return, from $5$ to $1$. The word determines
+the multiplier $3/32$ and the additive term $2/32$ in the identity
+\[
+ 1=(3\cdot10+2)/32.
+\]
+The logarithmic correction measures the effect of the additive term.
+We divide the endpoint by the product of the starting value and
+the multiplier, then take the logarithm of the ratio.
 
 \subsection{Times and starting points}
 
 We write $\N=\{0,1,\ldots\}$ and $\Z_{>0}=\{1,2,\ldots\}$.
-Unless specified otherwise, time counts steps of $T$. At time $n$
-the path has made $J_n(x)=\sum_{i=0}^{n-1} e_i(x)$ odd departures,
-where $e_i(x)$ is the parity of $T^ix$. In particular $J_0=0$.
-A visit at time zero counts. We take $t_y(x)=\infty$ if the path
+Unless specified otherwise, time counts steps of $T$. By time $n$
+the number of odd departures is
+\[
+ J_n(x)=\sum_{i=0}^{n-1} e_i(x),
+\]
+where $e_i(x)$ is the parity of $T^ix$. In particular, $J_0=0$.
+We count visits from time zero. We take $t_y(x)=\infty$ if the path
 never visits $y$. A count of paths of length $H$ with $n$ odd
 departures is zero for $n<0$ or $n>H$.
 
-For a positive integer $x$ the ordinary map $\Col$ takes $x$ to $x/2$
-when even and to $3x+1$ when odd. Each odd step of $T$ includes a
-halving, so
+For a positive integer $x$, the ordinary map $\Col$ takes $x$ to $x/2$
+if the input is even and to $3x+1$ if the input is odd. Each odd step
+of $T$ includes a halving, so
 \[
  T^n x=\Col^{n+J_n(x)}x.
 \]
-This identity matches sites. For instance $16$ on the ordinary path
-above is skipped by $T$. For a positive odd integer $x$ put
+The identity locates each shortcut endpoint on the ordinary path.
+For example, $16$ occurs on the ordinary path above but is skipped
+by $T$. For a positive odd integer $x$, define
 \[
  g(x)=\nu_2(3x+1),\qquad
  Sx=\frac{3x+1}{2^{g(x)}},\qquad H_n(x)=\sum_{j=0}^{n-1}g(S^jx).
 \]
-Here $\nu_p$ is the exponent of a prime $p$ in a nonzero rational,
-with $\nu_p(0)=\infty$. The first return to an odd site takes $g(x)$
-shortcut steps. Thus $S^nx=T^{H_n(x)}x$ and $J_{H_n(x)}(x)=n$,
-including $H_0=0$. For an even start we reach the odd part after
-$\nu_2(x)$ initial halvings.
+Here $\nu_p$ denotes the exponent of a prime $p$ in a nonzero rational,
+and we set $\nu_p(0)=\infty$. The first return to an odd site takes
+$g(x)$ shortcut steps. Thus $S^nx=T^{H_n(x)}x$ and $J_{H_n(x)}(x)=n$.
+For the empty path, $H_0=0$. An even start reaches its odd part
+after $\nu_2(x)$ halvings.
 
 The ring $\Z_2$ of $2$-adic integers consists of compatible residues
 modulo all powers of two. The first $n$ bits are the low bits,
@@ -47,65 +55,77 @@ beginning with the units bit. The rule
 \[
  T(x)=\frac{3^e x+e}{2},\qquad e=x\bmod2\in\{0,1\},
 \]
-acts on $\Z_2$ since the numerator is even. It preserves $\Z$, the
-rationals $\Z_{(2)}$ with odd denominator, and $\Z[1/3]$. Indeed
-the parity of a rational written with odd denominator is that of
-its numerator. We read identities involving division by powers of
-two in the fraction field $\Q_2$. We have $T(0)=0$. All statements
-about logarithmic growth of an orbit concern positive starts.
+defines a map on $\Z_2$ since the numerator is even. The map preserves
+$\Z$, the ring $\Z_{(2)}$ of rationals with odd denominator, and
+$\Z[1/3]$. Indeed, a rational written with odd denominator has the
+parity of its numerator. We interpret identities involving division
+by powers of two in the fraction field $\Q_2$. We have $T(0)=0$.
+Statements about logarithmic growth concern only positive starts.
 
-For a positive integer $q$ and a rational $u$ of denominator prime
-to $q$, let $[u]_q$ be the least nonnegative residue, inverting the
-denominator, and $[u]^\pm_q$ the representative in $[-q/2,q/2)$.
-For $a/b$ in lowest terms with $b>0$ the logarithmic height is
-$\Wh(a/b)=\log_2\max(|a|,b)$. Write $\log_2^+u=\max(0,\log_2u)$
-for $u>0$ and take $0\log_2 0=0$ in entropy formulas. We write
-$\mathrm e(t)=\exp(2\pi\mathrm i t)$, with $\pi$ the usual circle
-constant.
+Let $q$ be a positive integer and $u$ a rational with denominator
+prime to $q$. We write $[u]_q$ for the least nonnegative residue,
+computed by inverting the denominator, and $[u]^\pm_q$ for the
+representative in $[-q/2,q/2)$. For $a/b$ in lowest terms with
+$b>0$, the logarithmic height is
+\[
+ \Wh(a/b)=\log_2\max(|a|,b).
+\]
+We use $\log_2^+u=\max(0,\log_2u)$ for $u>0$ and set $0\log_2 0=0$
+in entropy formulas. We write $\mathrm e(t)=\exp(2\pi\mathrm i t)$,
+where $\pi$ is the usual circle constant.
 
 \subsection{Sampling and distance between laws}
 
 The law $\Pr_v$ is uniform on $\{1,\ldots,\lfloor2^v\rfloor\}$
-for real $v\ge0$, and $\E_v$ denotes its expectation. For a set
-$B$ of positive integers with natural density $d(B)$,
+for real $v\ge0$, and $\E_v$ denotes expectation under this law.
+If a set $B$ of positive integers has natural density $d(B)$, then
 $\Pr_v(B)\to d(B)$ as $v\to\infty$ through the reals. The proportion
-in the octave $\mathcal I_w=[2^w,2^{w+1})$ has the same limit as
-$w\to\infty$. Subtract the initial counts at the two ends, with
-at most two endpoint errors. Harmonic sampling on a nonempty finite
-set $I$ of positive integers gives $x\in I$ the mass
-$\Prh_I(x)=x^{-1}/\sum_{y\in I}y^{-1}$.
+of integers in the octave $\mathcal I_w=[2^w,2^{w+1})$ belonging
+to the set has the same limit as $w\to\infty$. Subtracting the
+counts up to the two endpoints gives the octave count with an
+error of at most two. Under harmonic sampling on a nonempty finite
+set $I$ of positive integers, the mass at $x\in I$ is
+\[
+ \Prh_I(x)=x^{-1}/\sum_{y\in I}y^{-1}.
+\]
 
-In digit questions we also sample uniformly on
-$\{0,\ldots,2^n-1\}$. This includes zero, where a mark takes the
-value zero. The integer $2^n$ has the same first $n$ parities as
-zero but may give a different mark. Uniform binary words and the
-random gaps used for ternary digits have their own laws, specified
-where they occur.
+For questions about digits we also sample uniformly from
+$\{0,\ldots,2^n-1\}$. Every mark vanishes at zero. The integer $2^n$
+has the same first $n$ parities as zero but may give a different
+mark. We specify the laws of uniform binary words and of the random
+gaps used for ternary digits where they occur.
 
-Write $\mathcal L$ for law, $\mathcal U_q$ for the uniform law on
-$\{0,\ldots,q-1\}$ and $\boldsymbol\delta_z$ for unit mass at $z$.
-For probability measures the total variation distance is
-$\dTV(\mu,\nu)=\sup_E|\mu(E)-\nu(E)|$ over measurable sets $E$.
-On a countable space it equals $\tfrac12\|\mu-\nu\|_1$, where
-$\|\cdot\|_1$ sums the absolute masses. We measure a replacement in
-first norm on the joint laws, including all data retained. Thus for
-countable data $R$ and a residue $Y$ modulo $q$, the cost of
-replacing $Y$ by an independent uniform residue while keeping $R$ is
+We write $\mathcal L$ for the law of a random variable, $\mathcal U_q$
+for the uniform law on $\{0,\ldots,q-1\}$ and $\boldsymbol\delta_z$
+for unit mass at $z$. The total variation distance between probability
+measures is
+\[
+ \dTV(\mu,\nu)=\sup_E|\mu(E)-\nu(E)|,
+\]
+where the supremum is over measurable sets $E$. On a countable space
+this equals $\tfrac12\|\mu-\nu\|_1$, where $\|\cdot\|_1$ sums the
+absolute masses. The cost of a replacement is the first norm of
+the difference between the two joint laws, including all retained
+data. For countable data $R$ and a residue $Y$ modulo $q$, the cost
+of replacing $Y$ by an independent uniform residue while keeping
+$R$ is
 \[
  \|\mathcal L(R,Y)-\mathcal L(R)\otimes\mathcal U_q\|_1
  =\sum_r\Pr(R=r)
    \|\mathcal L(Y\mid R=r)-\mathcal U_q\|_1 ,
 \]
-summing over positive masses. This follows by grouping terms by $r$.
-Restricting to an event in $R$ can only decrease the sum.
-Conditioning on an event of positive probability divides the
-restricted sum by that probability. A small total cost can therefore
-allow a large error at a rare value of $R$.
+where the sum runs over values of positive probability. The identity
+follows by grouping terms by $r$. Restricting the sum to an event
+determined by $R$ can only decrease it. If the event has positive
+probability, conditioning divides the restricted sum by that
+probability. A small total cost can therefore allow a large error
+at a rare value of $R$.
 
-We write $\Rightarrow$ for convergence in law. After division by the
-indicated scale, $O_{\Pr}$ means tightness and $o_{\Pr}$ means
-convergence to zero in probability. For the standard normal density
-$\varphi$ and distribution function $\Phi$ we use
+We write $\Rightarrow$ for convergence in law. Once the random
+variables are divided by the indicated scale, $O_{\Pr}$ means
+tightness and $o_{\Pr}$ means convergence to zero in probability.
+We denote the standard normal density by $\varphi$ and its
+distribution function by $\Phi$. The error functions satisfy
 \[
  \erf(a)=\frac{2}{\sqrt\pi}\int_0^a e^{-u^2}\,du
         =2\Phi(\sqrt2\,a)-1,\qquad \erfc(a)=1-\erf(a).
@@ -115,12 +135,13 @@ $\varphi$ and distribution function $\Phi$ we use
 
 \begin{definition}[State, offset and correction]
 \label{def_state_offset_correction}
-For $x\in\Z_2$ and $n\ge0$ write
+For $x\in\Z_2$ and $n\ge0$, we write
 \[
  Z_n(x)=(T^nx,J_n(x)),\qquad \Delta_n(x)=2J_n(x)-n
 \]
-for the state and the parity walk. For any binary word $w$ of
-length $n$ with $k=|w|_1$ ones at $0\le i_1<\cdots<i_k<n$, put
+for the state and the parity walk, respectively. Let $w$ be a
+binary word of length $n$ with $k=|w|_1$ ones at positions
+$0\le i_1<\cdots<i_k<n$. Define
 \[
  N(w)=\sum_{j=1}^k3^{k-j}2^{i_j},\qquad U(w)=2^{-n}N(w).
 \]
@@ -135,16 +156,18 @@ $w_n(x)=e_0(x)\cdots e_{n-1}(x)$. For a positive integer $x$ the
 \end{definition}
 
 Composing the affine branches prescribed by $w$ gives the map
-$x\mapsto 3^k2^{-n}x+U(w)$. Indeed the additive $1/2$ at $i_j$
-is followed by $n-1-i_j$ divisions by two and $k-j$ multiplications
-by three. Thus
+\[
+ x\mapsto 3^k2^{-n}x+U(w).
+\]
+The term $1/2$ added at step $i_j$ undergoes $n-1-i_j$ further
+divisions by two and $k-j$ multiplications by three. Thus
 \[
  T^nx=3^{J_n(x)}2^{-n}x+U_n(x),\qquad
  2U_{n+1}(x)=3^{e_n(x)}U_n(x)+e_n(x).
 \]
-The empty word gives $U_0(x)=0$. Since $i_j\le n-k+j-1$, putting
-all the ones last maximizes each summand. The resulting geometric
-sum gives
+The empty word gives $U_0(x)=0$. Since $i_j\le n-k+j-1$, placing
+all the ones last maximizes every term in the offset. Summing the
+resulting geometric progression gives
 \[
  0\le U(w)\le \tfrac12\sum_{h=0}^{k-1}(3/2)^h=(3/2)^k-1.
 \]
@@ -158,9 +181,10 @@ For a positive integer $x$ the product of the step ratios gives
    &=\log_2 x-n+\theta J_n(x)+\mathcal E_n(x),
        \qquad \theta=\log_2 3.
 \end{align*}
-For the path from $10$ to $1$ the single odd departure gives
-$\mathcal E_5(10)=\log_2(16/15)$. Indeed $3\cdot10/32=15/16$.
-In general, writing $y=T^nx$, the two descriptions give
+On the path from $10$ to $1$, the single odd departure contributes
+$\mathcal E_5(10)=\log_2(16/15)$. The multiplier alone would give
+$3\cdot10/32=15/16$. In general, if $y=T^nx$, comparison of the
+product and the affine formula gives
 \[
  2^{-\mathcal E_n(x)}
     =\frac{x3^{J_n(x)}}{2^ny}=1-\frac{U_n(x)}y .
@@ -182,19 +206,20 @@ $\Z/2^n\Z$ onto $\{0,1\}^n$. For $x,z\in\Z_2$ we have
 \end{lemma}
 
 \begin{proof}
-At time $i\le n$ the difference of the two sites is
-$2^{n-i}3^{J_i(x)}z$. Indeed this holds at $i=0$, and for $i<n$
-the difference is even, so both paths take the same branch.
-That branch multiplies the difference by $3^{e_i(x)}/2$.
-In particular the two lifts of a residue modulo $2^n$ to residues
-modulo $2^{n+1}$ have opposite parities at time $n$. Starting with
-the empty word, induction gives the bijection for $x_0=0,q=1$.
-The map $u\mapsto x_0+qu$ permutes the residues modulo $2^n$.
+At time $i\le n$ the two sites differ by $2^{n-i}3^{J_i(x)}z$.
+This holds at $i=0$. For $i<n$ the difference is even, so the paths
+take the same branch, which multiplies the difference by
+$3^{e_i(x)}/2$. This proves the formula by induction. In particular,
+the two lifts of a residue modulo $2^n$ to residues modulo $2^{n+1}$
+have opposite parities at time $n$. Starting with the empty word,
+we obtain the bijection by induction for $x_0=0,q=1$. The general
+case follows since $u\mapsto x_0+qu$ has odd slope and hence
+permutes the residues modulo $2^n$.
 \end{proof}
 
-Thus a uniform start on any complete residue system modulo $2^n$
-has $n$ independent fair parities. At length $n+1$ a sample of
-size $2^n$ already misses at least half the words.
+For a uniform start on any complete residue system modulo $2^n$,
+the first $n$ parities are independent fair bits. Among words of
+length $n+1$, a sample of size $2^n$ misses at least half.
 
 \begin{lemma}[Recovering a word from its numerator]
 \label{lem_word_numerator}
@@ -212,8 +237,9 @@ starting residue. The affine formula recovers that residue as
 This also covers $k=0$ and the empty word.
 \end{proof}
 
-Dropping the count can lose the word even with the full numerator.
-In chronological order,
+Without the number of ones, even the full numerator need not
+determine the word. For example, reading the bits in chronological
+order, we have
 \[
  N(10001)=3+16=19,\qquad N(11100)=9+6+4=19.
 \]
@@ -228,29 +254,31 @@ than $\{1,2\}$, or has an unbounded orbit. The cases are disjoint.
 In the third case the terms $T^nx$ are pairwise distinct and
 $T^nx\to\infty$.
 
-Reaching $1$ under $T$ is equivalent both to reaching $1$ under
-$\Col$ and to reaching $1$ under $S$ from the odd part of $x$.
-The positive cycles of $T$ and $\Col$ correspond with the same
-odd elements.
+Reaching $1$ under $T$ is equivalent to reaching $1$ under $\Col$.
+Both are equivalent to reaching $1$ under $S$ from the odd part of $x$.
+The positive cycles of $T$ and $\Col$ correspond. The two cycles
+in each pair have the same odd elements.
 \end{lemma}
 
 \begin{proof}
-A repeated value forces the entire subsequent orbit to be periodic.
-Distinct positive integers leave every finite set, and $1$ belongs
-to the cycle $\{1,2\}$. This proves the trichotomy.
+A repeated value forces the subsequent orbit to be periodic.
+An orbit of distinct positive integers eventually leaves every
+finite set. Since $1$ belongs to the cycle $\{1,2\}$, the three
+cases are disjoint and exhaustive.
 
-The orbit under $\Col$ inserts the even term $3y+1$ after each odd
-$y$ in the orbit under $T$. The odd sites in both orbits start at
-$x/2^{\nu_2(x)}$ and follow the map $S$. Thus they agree in order,
-which proves the assertions about $1$ and about cycles.
+We obtain the orbit under $\Col$ by inserting the even term $3y+1$
+after each odd $y$ in the orbit under $T$. In both orbits the odd
+sites start at $x/2^{\nu_2(x)}$ and follow the map $S$. They
+therefore agree in order, which proves the assertions about $1$
+and about cycles.
 \end{proof}
 
-For a cyclic component $C$ let $\ell_C$ be the shortcut cycle length
-and $k_C$ the number of odd sites in a lap. The odd fraction is
-$p_C=k_C/\ell_C$ and a lap takes $\ell_C+k_C$ ordinary steps.
-There is at least one odd site, since halving
-strictly decreases a positive integer. Multiplying the step ratios
-over a lap gives
+For a cyclic component $C$, let $\ell_C$ be the length of its
+shortcut cycle and $k_C$ the number of odd sites in one lap.
+The fraction of odd sites is $p_C=k_C/\ell_C$, and a lap takes
+$\ell_C+k_C$ ordinary steps. Every cycle contains an odd site,
+since halving strictly decreases a positive integer. Multiplying
+the step ratios over a lap gives
 \[
  2^{\ell_C}=\prod_y(3+1/y),\qquad
  \mathcal E_C=\ell_C-\theta k_C
@@ -281,36 +309,44 @@ Thus $3/5<p_C<\lambda=\log_3 2$. On $\{1,2\}$ we have $p_C=1/2$.
 \end{lemma}
 
 \begin{proof}
-The middle quantity in the first display is the sum of
-$\log_2(3+1/y)$ over the odd departures $y$, with multiplicities.
-This gives both bounds. The orbit
+The middle expression in the first display is the sum of
+$\log_2(3+1/y)$ over the odd departures $y$, counted with
+multiplicity. Bounding each summand gives both inequalities.
+The orbit
 \[
  9,\ 14,\ 7,\ 11,\ 17,\ 26,\ 13,\ 20,\ 10,\ 5,\ 8,\ 4,\ 2,\ 1
 \]
-and $6\mapsto3\mapsto5$ account for every positive start through
-$10$. Hence for a miss one can take $y_0=11$ and use $T^nx\ge1$.
-Put $a=1/\log_2(34/11)$. We have $0.614<a<1$ since
-$34^{307}<2^{500}11^{307}$ and $34/11>2$. Thus
-$a(n-\log_2x)\ge0.614n-\log_2x$. On a nontrivial cycle we also
-have $y_0\ge11$. Apply the first display to a lap, using
-$\mathcal E_C>0$ and $34/11<22/7<2^{5/3}$, the last comparison
-following by cubing.
+and $6\mapsto3\mapsto5$ show that every positive start through
+$10$ reaches one. Thus on a miss we can take $y_0=11$. The upper
+bound and $T^nx\ge1$ give the first lower bound on the odd count.
+For $a=1/\log_2(34/11)$ we have $0.614<a<1$ since
+$34^{307}<2^{500}11^{307}$ and $34/11>2$. Hence
+\[
+ a(n-\log_2x)\ge0.614n-\log_2x.
+\]
+On a nontrivial cycle we also have $y_0\ge11$. The cycle
+inequalities follow by applying the first display to one lap
+and using $\mathcal E_C>0$ and $34/11<22/7<2^{5/3}$. The last
+comparison follows by cubing.
 \end{proof}
 
 Whether any positive start misses $1$ remains open. We can bound
-the correction on a long segment without any assumption on the
-eventual orbit. A lower bound $y_0$ for the odd departures alone
-gives $\mathcal E_n(x)\le J_n(x)/(3y_0\ln 2)$, which grows with the
-count. For distinct sites we can remove this dependence on the length.
+the correction on a finite segment regardless of the subsequent
+orbit. A lower bound $y_0$ for the odd departures alone gives
+\[
+ \mathcal E_n(x)\le J_n(x)/(3y_0\ln 2).
+\]
+This bound grows with the odd count. For distinct sites we can
+bound the correction independently of the length of the segment.
 
 For a divergent orbit, the counting bound of Garcia and Tal
 \cite[Proposition~1, (6) and proof of Corollary~1]{garcia1999}
-implies convergence of the reciprocal sum by summation over octaves.
-Indeed distinct sites of such an orbit stay distinct under any common
-iterate.
-Lagarias~\cite[(2.32)]{lagarias1985} bounds the number of sites on a
-divergent orbit that stay strictly below all later sites.
-We need a tail bound uniform over finite segments.
+implies convergence of the sum of reciprocals by grouping the terms
+into octaves. Indeed, distinct sites of a divergent orbit remain
+distinct under any common iterate. Lagarias~\cite[(2.32)]{lagarias1985}
+bounds the number of sites on a divergent orbit that are strictly
+smaller than every later site. We need a tail bound for the
+reciprocal sum that holds uniformly over finite segments.
 
 \begin{lemma}[A reciprocal bound for distinct sites]
 \label{lemma_reciprocal_bound_distinct_sites}
@@ -332,21 +368,20 @@ contains exactly one full set of starting residues modulo $2^l$.
 The cutoff $3l/5$ lies above the mean odd count of a uniform word
 but below the count $l/\theta$ at which the multiplier reaches one.
 
-Set aside the sites with fewer than $l$ steps left in the segment.
-There are at most $l$ of them. For each remaining site $u$ with
-$J_l(u)\le3l/5$ the offset bound gives
+We set aside the sites with fewer than $l$ steps left in the
+segment, at most $l$ sites in all. For each remaining site $u$
+with $J_l(u)\le3l/5$, the offset bound gives
 \[
  T^lu<2\cdot3^{3l/5}+(3/2)^{3l/5}\le3\cdot3^{3l/5}.
 \]
-If $u=x_i$, its image is $x_{i+l}$. Different indices give distinct
-images by hypothesis, so there are at most $3\cdot3^{3l/5}$ such
-sites. This is the step that requires the images to stay in the
-given segment.
+For each such $u=x_i$, the image $x_{i+l}$ is still in the
+segment. The images are therefore distinct by hypothesis, so
+there are at most $3\cdot3^{3l/5}$ such sites.
 
-For the remaining case we use the entire octave.
-By \cref{lemma_parity_bijection} each word occurs once. Weight each
-word of count $k>3l/5$ by $(3/2)^{k-3l/5}>1$, then include all
-the other words to obtain
+For the larger odd counts we use the entire octave. By
+\cref{lemma_parity_bijection} each word occurs once. To each
+word with $k>3l/5$ ones we assign a weight $(3/2)^{k-3l/5}>1$.
+Extending the weighted sum to all words gives
 \[
  \#\{u\in\mathcal I_l:J_l(u)>3l/5\}
  \le(2/3)^{3l/5}\sum_{k=0}^l\binom lk(3/2)^k
@@ -355,20 +390,21 @@ the other words to obtain
 The two exponential bases have fifth powers $27$ and $3125/108$,
 both below $1.97^5$. Thus the segment contains $O(1.97^l)$ sites
 in this octave, including the sites set aside. Each contributes
-at most $2^{-l}$. For $L=\max(1,\lfloor\log_2 M\rfloor)$ this gives
+at most $2^{-l}$ to the reciprocal sum. For
+$L=\max(1,\lfloor\log_2 M\rfloor)$, summing over octaves gives
 \[
  \sum_{i:\,x_i>M}\frac1{x_i}
  \ll\sum_{l\ge L}(1.97/2)^l
  \ll M^{-\beta},\qquad \beta=\log_2(2/1.97).
 \]
-Finally $\log_2(1+1/(3u))\le 1/(3u\ln 2)$. Apply the bound to
-the segment of departures, adding the possible site $1$ separately
-for the absolute bound.
+Since $\log_2(1+1/(3u))\le 1/(3u\ln 2)$, the tail estimate bounds
+the correction whenever all odd departures exceed the cutoff.
+For the absolute bound we count the site $1$ separately if it occurs.
 \end{proof}
 
-At a first visit $n=t_y(x)<\infty$ all sites through $y$ are
-distinct. A repetition would let us delete a positive number of
-steps and reach $y$ earlier. Thus for an absolute $D_*>0$,
+At a first visit $n=t_y(x)<\infty$, all sites up to and including
+$y$ are distinct. If a site occurred twice, omitting the intervening
+steps would give an earlier visit to $y$. Thus for an absolute $D_*>0$,
 \[
  D_*\le 2^{-\mathcal E_n(x)}=1-U_n(x)/y\le1 ,
 \]
@@ -378,123 +414,128 @@ since each lap adds $\mathcal E_C>0$ to the correction.
 A stronger count of distinct sites with an explicit constant is
 given in \cref{sec:sparse_values}.
 
-There is a second useful bound when $n$ is a time of minimum of
-$2^{i/16}T^ix$ on $0\le i\le n$. Put $y=T^nx$. The earlier
-sites satisfy $T^{n-b}x\ge2^{b/16}y$ for $1\le b\le n$, giving
+Suppose that at time $n$ the tilted value $2^{i/16}T^ix$ attains
+its minimum over $0\le i\le n$. With $y=T^nx$, the earlier sites
+satisfy $T^{n-b}x\ge2^{b/16}y$ for $1\le b\le n$. Summing the
+bounds on their reciprocals gives
 \[
  \mathcal E_n(x)\le\frac1{3y\ln 2}\sum_{b\ge1}2^{-b/16}
                =\frac1{3y\ln 2\,(2^{1/16}-1)} .
 \]
-For the earliest minimum these comparisons are strict. They
-involve only the path through time $n$. For instance $10$ reaches
-$5$ at a strict minimum since $10>2^{1/16}5$, but the minimum over
-the entire orbit is at time five. Its tilted value $2^{5/16}$ is
-below $2$, and all later tilted values exceed it.
+The inequalities for earlier sites are strict at the first minimum.
+They involve only the path through time $n$. For example, the path
+from $10$ reaches $5$ at a strict minimum since $10>2^{1/16}5$.
+The minimum over the entire orbit occurs at time five. The tilted
+value $2^{5/16}$ at that time is below $2$, and all later tilted
+values exceed it.
 
 \subsection{Which estimates enter the proofs}
 
 \begin{remark}[Order of proof]\label{remark_engines_order}
 The probability estimates in \cref{sec:probability_and_analysis}
-are independent of the arithmetic of $T$. In particular the
+are independent of the arithmetic of $T$. In particular, the
 binomial law in \cref{lem_binomial_estimates} concerns independent
-bits. The step that permits its use for a particular sample of
-starts must be justified separately.
+bits. For each sample of starts we must justify the use of this law
+separately.
 
 \emph{T1} (\cref{eng_digit_lemma}) replaces a high ternary digit
 of an offset by an independent uniform digit. For each prescribed
-power saving it gives a range of digits where the saving holds in
-the joint law with lower digits and the duration or odd counts.
+power saving, T1 specifies a range of positions where the saving
+holds for the joint law of the digit, the lower digits and the
+duration or odd counts.
 
 \emph{T2} (\cref{eng_pair_chain,eng_pair_lemma}) gives a Markov
-chain for two paths on common fair bits. For fixed $d\in\Z$ and
-$I\in\Z[1/3]$, put $y=3^dx+I$. After $m$ steps we have
-$T^mx=T^my$ and $J_m(x)=J_m(y)+d$ except with probability
-$O_{d,I}(m^{-1/2})$.
+chain for two paths driven by the same fair bits. For fixed
+$d\in\Z$ and $I\in\Z[1/3]$, let $y=3^dx+I$. After $m$ steps the
+equalities $T^mx=T^my$ and $J_m(x)=J_m(y)+d$ hold simultaneously
+except on an event of probability $O_{d,I}(m^{-1/2})$.
 
 \emph{T3} (\cref{eng_subspace_theorem,eng_separation}) uses a
 fixed basis of rational linear forms in $k$ variables at each
-place of a fixed finite set $\mathcal S$ containing $\infty,2,3$.
-For a sequence $z_n\in\Q^k$ suppose each fixed nonzero rational
-linear form vanishes at $z_n$ for only finitely many $n$.
-If clearing denominators gives integer vectors of norm $2^{O(n)}$
-and the part of the denominator outside $\mathcal S$ is $2^{o(n)}$,
-the product of the local absolute values of the forms at $z_n$
-is at least $2^{-o(n)}$.
+place in a fixed finite set $\mathcal S$ containing $\infty,2,3$.
+Let $z_n\in\Q^k$ be a sequence such that each fixed nonzero
+rational linear form vanishes at $z_n$ for only finitely many $n$.
+Suppose that clearing denominators gives integer vectors of norm
+$2^{O(n)}$ and that the part of the denominator outside $\mathcal S$
+is $2^{o(n)}$. Then the product of the local absolute values of
+the forms at $z_n$ is at least $2^{-o(n)}$.
 
-\emph{T4} (\cref{eng_first_visit_supply}) gives a lower bound
-for strict first visits. For $H=2n+O(\sqrt n)$ and any $y\in U_3$,
-at least a constant times $2^H/(3^n\sqrt n)$ starts $x$ first reach
-$y$ at time $H$ with $n$ odd departures and
-$T^{H-b}x>2^{b/16}y$ for $1\le b\le H$. The estimate also allows
-restrictions on the starting class and the offset.
+\emph{T4} (\cref{eng_first_visit_supply}) bounds the number of
+strict first visits from below. For $H=2n+O(\sqrt n)$ and any
+$y\in U_3$, at least a constant times $2^H/(3^n\sqrt n)$ starts
+$x$ first reach $y$ at time $H$ with $n$ odd departures and satisfy
+\[
+ T^{H-b}x>2^{b/16}y
+\]
+for every $1\le b\le H$. The estimate also allows restrictions on
+the starting class and the offset.
 
 \emph{One path.}
 In T1 the split and entropy bound in \cref{eng_digit_split_budget}
 give the one-track digit estimate \cref{eng_digit_lemma}\textup{(a)}.
-It has two distinct applications. First,
-\cref{eng_residue_lemma}\textup{(iii)} compares laws in residue
-classes modulo three. This gives the averaging step in
-\cref{one_step_averaging} and hence the existence of densities in
-\cref{landing_law}. Second, one extra ternary digit in
-\cref{ll_extra_digits} suffices for \cref{ll_guarded_counts}.
-This gives the unrestricted first-visit bound T4. For the interval
-in B(1), at height $L=\log_2(X/y)$ large, each suitable odd count
-supplies $\gg X/(y\sqrt L)$ starts. Irrational rotation supplies
-$\gg\sqrt L$ such counts. The sets of starts are disjoint because
-the visit is the first.
-This count uses no limiting distribution of the landing site.
-The lower bound for the mass at a head uses this count. The upper
+First, \cref{eng_residue_lemma}\textup{(iii)} uses this estimate
+to compare laws in residue classes modulo three. The comparison
+gives the averaging step in \cref{one_step_averaging} and hence
+the existence of densities in \cref{landing_law}. Second, control
+of one extra ternary digit in \cref{ll_extra_digits} suffices for
+\cref{ll_guarded_counts}, which gives the unrestricted first-visit
+bound T4. In the interval of B(1), when $L=\log_2(X/y)$ is large,
+each suitable odd count contributes $\gg X/(y\sqrt L)$ starts.
+Irrational rotation gives $\gg\sqrt L$ such counts. The sets of
+starts are disjoint because the first visit determines the odd
+count. This argument gives the lower bound on the mass at a head
+without using a limiting distribution of the landing site. The upper
 bound follows from the estimate \eqref{strict_uniform_upper} for
 strict arrivals.
 
 \emph{Two paths.}
 The pair chain T2 in \cref{eng_pair_chain} supplies the additional
-input for \cref{eng_digit_lemma}\textup{(b)}. This two-path digit
-estimate is used in \cref{tracks_erasing_residue} for the restart
-in \cref{tracks_restart}. The comparison of starting classes in the
-backward tree uses T2 directly, through
-\eqref{predecessor_local_limit_pair}. It uses the separation estimate
-T3 in \cref{ll_observations}.
+input for \cref{eng_digit_lemma}\textup{(b)}. We use this two-path
+digit estimate in \cref{tracks_erasing_residue} to justify the
+restart in \cref{tracks_restart}. To compare starting classes in
+the backward tree, we use T2 directly in
+\eqref{predecessor_local_limit_pair} and apply the separation
+estimate T3 in \cref{ll_observations}.
 
 \emph{First visits in a class.}
-For a path of length $H$ with $n$ odd departures, a starting class
-$a\bmod 2^jq$ with $q$ positive and odd and $0\le j\le H$ fixes
-the first $j$ parities. Write
+Consider a path of length $H$ with $n$ odd departures. The starting
+class $a\bmod 2^jq$ (with $q$ positive and odd, $0\le j\le H$)
+fixes the first $j$ parities. Write
 \[
  i=J_j(a),\qquad L=H-j,\qquad k=n-i,\qquad Q=3^i q.
 \]
-Indeed a change of $2^jq$ in the start adds $Q$ at time $j$ by
-\cref{lemma_parity_bijection}. Even when $q=1$ we may need a
-comparison modulo three. For example, the class of odd starts
-maps into the class $2\bmod3$.
+Adding $2^jq$ to the start adds $Q$ to the site at time $j$ by
+\cref{lemma_parity_bijection}. Even when $q=1$, we may need a
+comparison modulo three. For example, every odd start maps into
+the class $2\bmod3$.
 
-In the reduction \cref{first_visit_guard_reduction} for
-\cref{eng_first_visit_supply} the only count requiring this
-comparison is \eqref{first_arrivals_uniform_guard}. At $Q=1$ it
-is immediate from \cref{ll_guarded_counts}. This covers F(2)
-as stated and all uses of T4 for A, B(1)--(2), D(6), F(3) and
-the density in I(2). For general $Q$ the comparison in
-\cref{ll_odd_modulus}\textup{(2)} completes the proof at
-\cref{class_supply_completion}.
+After the reduction in \cref{first_visit_guard_reduction}, the proof
+of \cref{eng_first_visit_supply} needs this comparison only for the
+count in \eqref{first_arrivals_uniform_guard}.
+For $Q=1$ the count follows directly from \cref{ll_guarded_counts}.
+This case covers F(2) as stated and all uses of T4 for A,
+B(1)--(2), D(6), F(3) and the density in I(2). For general $Q$
+the comparison in \cref{ll_odd_modulus}\textup{(2)} completes the
+proof in \cref{class_supply_completion}.
 
 Put $N_L=L-\theta k$. Under the other hypotheses of T4,
-\cref{fa_trivial_class} also covers arbitrary odd $q$ for
-$Q\le2^{\delta_4 N_L}$ with $\delta_4=\epsilon_*(4)/512$, using T1
-alone. The lower bound constant in T4 is effective in principle
+\cref{fa_trivial_class} uses T1 alone to treat arbitrary odd $q$
+in the range $Q\le2^{\delta_4 N_L}$ with $\delta_4=\epsilon_*(4)/512$.
+The constant in the lower bound of T4 is effective in principle
 in every class. The threshold is effective in this smaller range,
-including $Q=1$. The corresponding distinction for strict arrivals
-in intervals is in \cref{strict_bands_classes}, which assumes
-$|2k-L|=O(\sqrt L)$ as $L\to\infty$. There the full range
-$Q\le2^{(1-\epsilon)N_L}$ for fixed $0<\epsilon<1$ requires
-the prime divisors of $q$ to belong to a fixed finite set.
-The class comparison uses T2 and T3 in this range. The Subspace
-Theorem in T3 gives no computable threshold for the comparison.
+including $Q=1$. For strict arrivals in intervals,
+\cref{strict_bands_classes} makes the same distinction under the
+assumption $|2k-L|=O(\sqrt L)$ as $L\to\infty$. To cover the full range
+$Q\le2^{(1-\epsilon)N_L}$ for fixed $0<\epsilon<1$, we require
+all prime divisors of $q$ to lie in a fixed finite set. The class
+comparison in this range uses T2 and T3. The Subspace Theorem in
+T3 gives no computable threshold for the comparison.
 \end{remark}
 
-The table lists selected uses, including applications through
-earlier results. The general erasure law in D(1) uses T3. The
-direct proof for leading digits in \cref{sec:erased_digits} does
-not need it.
+The table lists selected applications of the four estimates,
+including indirect uses through earlier results. The general
+erasure law in D(1) uses T3. The direct proof for leading digits
+in \cref{sec:erased_digits} is independent of T3.
 
 \begin{center}
 \begin{tabular}{@{}p{0.17\linewidth}p{0.25\linewidth}p{0.50\linewidth}@{}}
@@ -524,50 +565,55 @@ None of these & & E(4), the explicit count in G(1), G(3)--(4),
 \end{tabular}
 \end{center}
 
-In \cref{sec:decoding_first_visits} the separation under dilation
-uses T2 and T3 for both rational and irrational ratios.
-In \cref{decode_bins} T2 compares the counts after changing the
-inputs. The low-frequency estimate of \cref{prop_low_frequency_mass}
-uses T3 through \cref{lem_occupied_cells}. We apply it to the two
-rows together in the rational case and to each row separately in
-the irrational case. Thus the comparison gives no effective
-threshold in either case. The passage to first visits also uses
-\cref{first_visit_series,strict_size_law,arrival_profile}. To get
-zero mass on the other closed support in \cref{decode_separation},
-we cut paths at a minimum (\cref{profile_closure}), control
-the counts by \eqref{decode_strict_tail} and use the bound
-for a family of paths in \cref{short_intervals_family}.
+The proof of separation under dilation in
+\cref{sec:decoding_first_visits} uses T2 and T3 for both rational
+and irrational ratios. In \cref{decode_bins} we use T2 to compare
+counts before and after changing the inputs. The low-frequency
+estimate of \cref{prop_low_frequency_mass} uses T3 through
+\cref{lem_occupied_cells}. We apply this estimate to both rows
+together for rational ratios and to each row separately for
+irrational ratios. Neither comparison gives an effective threshold.
+The passage to first visits also uses
+\cref{first_visit_series,strict_size_law,arrival_profile}. To prove
+that the dilated measure gives zero mass to the other closed support
+in \cref{decode_separation}, we cut paths at a minimum
+(\cref{profile_closure}), bound the counts by
+\eqref{decode_strict_tail} and apply the estimate for a family
+of paths in \cref{short_intervals_family}.
 
 For all clocks, gap endpoints give the least period and distinguish
 finite mixtures (\cref{conditional_least_period,conditional_identification}).
 In \cref{sec:clock_mixtures} we use the stronger separation at
-each scale to identify even an unknown target up to the links
-in \eqref{decode_link} and to distinguish finite lists of odd
-targets (\cref{decode_target,decode_odd_list}). The scale formula
-\eqref{decode_scales} turns recovery of a mixing law into the
-question of recovering weighted arithmetic progressions. A single progression
-gives the integral test in \cref{decode_one_sided}. Restrictions
-on both mixtures require successive meetings of progressions
-(\cref{decode_two_sided}). Two averages and M\"obius inversion
-give equal mixtures on disjoint sets of clocks (\cref{decode_failure}).
+each scale to identify an unknown target up to the links in
+\eqref{decode_link} and to distinguish finite lists of odd targets
+(\cref{decode_target,decode_odd_list}). The scale formula
+\eqref{decode_scales} reduces recovery of a mixing law to recovery
+of weighted arithmetic progressions. A single progression gives
+the integral test in \cref{decode_one_sided}. With restrictions
+on both mixtures, we must track successive intersections of
+progressions (\cref{decode_two_sided}). Two averages and M\"obius
+inversion give equal mixtures on disjoint sets of clocks
+(\cref{decode_failure}).
 
-There is another link between parts of the paper.
-The rational approximation bound proved in
-\cref{lem_irrationality_log3_2} serves in G(3), in the entrance
-rate of \cref{entrance_powers} and in both directions of the
-two-sided mixture problem. The elementary count in G(1) gives
-a uniform tail for the products in \cref{endpoint_maximum}.
-It also enters the computed bounds of
-\cref{conditional_high,conditional_product_bound}. These give
-the half-period formula \eqref{conditional_exponential}, the
-threshold one in \cref{critical_time_unit}, the recovery of the
-left endpoint in \cref{endpoint_recovery} and the joint bound
-on cycles in \cref{cor_sparse_joint}.
+\begin{samepage}
+We use the rational approximation bound of
+\cref{lem_irrationality_log3_2} in G(3), in the entrance rate
+of \cref{entrance_powers} and in both directions of the two-sided
+mixture problem. The elementary count in G(1) gives a uniform
+tail bound for the products in \cref{endpoint_maximum} and enters
+the computations in \cref{conditional_high,conditional_product_bound}.
+The resulting bounds give the half-period formula
+\eqref{conditional_exponential}, the threshold of one in
+\cref{critical_time_unit}, the recovery of the left endpoint in
+\cref{endpoint_recovery} and the joint bound on cycles in
+\cref{cor_sparse_joint}.
 
 The local limit F(1) counts paths even if the target was visited
 earlier. Its extension to starting classes uses the same comparison
-as T4, in \cref{ll_odd_modulus}\textup{(1)}. The fixed-target laws
-of \cref{sec:arrival_profiles} stop at the first visit and allow
-relatively prime nonnegative integer costs for even and odd
-departures. Neither kind of count controls the orbit after arrival.
+as T4, here in the form of \cref{ll_odd_modulus}\textup{(1)}. The
+fixed-target laws of \cref{sec:arrival_profiles} count only first
+visits and allow relatively prime nonnegative integer costs for even
+and odd departures. Neither kind of count controls the orbit after
+arrival.
 The Collatz conjecture remains open.
+\end{samepage}

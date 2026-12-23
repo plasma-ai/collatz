@@ -1,41 +1,49 @@
 \section{Strict first arrivals in shrinking intervals}
 \label{sec:strict_arrivals}
 
-Fix both the shortcut time $H$ and the number $n$ of odd departures
-on a path to $y$. Its starting point is $x=2^H3^{-n}(y-U_H(x))$.
-The starts just below $2^H3^{-n}y$ therefore have small positive
-offset. This forces final halvings. For instance,
+Fix the shortcut time $H$ and the number $n$ of odd departures
+on a path to $y$. Its starting point satisfies
+\[
+ x=2^H3^{-n}(y-U_H(x)).
+\]
+Starts just below $2^H3^{-n}y$ have small positive offsets, which
+force the path to end in halvings. For example,
 \[
  341=\frac{2^{10}-1}{3}\longmapsto 512=2^9
        \longmapsto 2^8\longmapsto\cdots\longmapsto 1 .
 \]
-The word has one odd step and nine halvings. Its offset is
-$1-3\cdot341/2^{10}=2^{-10}$. Conversely, an offset in
-$(0,2^{-9})$ forces at least nine final halvings, since a one
-in any of the last nine positions contributes at least $2^{-9}$.
-The open endpoint matters.
+The word consists of one odd step followed by nine halvings. Its offset is
+\[
+ 1-3\cdot341/2^{10}=2^{-10}.
+\]
+Conversely, an offset in $(0,2^{-9})$ forces at least nine final
+halvings. A one in any of the last nine positions would contribute
+at least $2^{-9}$, the excluded upper endpoint.
 
 Recall from \eqref{strict_bands_rows} that a \emph{strict} arrival
 at $y$ satisfies
 \[
  T^{H-b}x>2^{sb}y\qquad(1\le b\le H),\qquad s=1/16.
 \]
-It is a first visit. The example is strict since the earlier sites
-are $2^b$ at distances $1\le b\le9$ and $341>2^{10/16}$ at distance
-ten. We allow all positive starts. For a real interval $I$ with
-either choice at each endpoint, $D_l^I(h;y)$ counts strict arrivals
-with time $l$, count $h$ and offset in $I$, giving each start weight
-$3^h2^{-l}$. Write $D_l^I(h\mid c,p)$ for the part from starts in
-$c\bmod p$ when $y$ is understood. By \cref{strict_bands_measure},
+Every strict arrival is a first visit. In the example, the earlier sites
+are $2^b$ at distances $1\le b\le9$, and $341>2^{10/16}$ at distance ten.
+Thus the arrival is strict.
+
+We allow all positive starts. Let $I$ be a real interval.
+Each endpoint may be open or closed. Then $D_l^I(h;y)$ counts
+strict arrivals in $l$ steps with $h$ odd departures and offset
+in $I$. Each start has weight $3^h2^{-l}$. We write $D_l^I(h\mid c,p)$
+for the contribution from starts in $c\bmod p$ when the target $y$
+is understood. By \cref{strict_bands_measure},
 \[
  \sum_h D_l^I(h;y)\longrightarrow B_y(I),\qquad
  \operatorname{supp} B_y\subset [0,M_s],\qquad
  M_s=\frac{1}{3(2^s-1)}<8.
 \]
 
-The ordinary cutoff $x\le X$ combines all times and counts. By
-\eqref{strict_uniform_upper} the total number of strict arrivals
-below this cutoff is $O(X/y)$ for every $X>0$. For fixed $y$,
+The cutoff $x\le X$ includes all times and counts. By
+\eqref{strict_uniform_upper}, the number of strict arrivals up to
+this cutoff is $O(X/y)$ for every $X>0$. For fixed $y$,
 \cref{strict_size_law} gives, uniformly over intervals,
 \[
  \frac1X\#\{x\le X:x\in\mathcal A_y,\ U_{t_y(x)}(x)\in I\}
@@ -43,42 +51,44 @@ below this cutoff is $O(X/y)$ for every $X>0$. For fixed $y$,
  \qquad \kappa=\gamma\ln2 .
 \]
 Here $\mathcal A_y$ is the set of strict arrivals at $y$.
-We now let the target vary and ask how an offset restriction
-changes an individual count.
-When the number of forced halvings reaches the scale of a binomial
-fluctuation we must retain the distribution of the count on a
-final segment.
+We now allow the target to vary and restrict the offset at a given
+time and odd count. When the number of forced halvings is comparable
+to a binomial fluctuation, the main term must account for the
+distribution of the odd count on a final segment.
 
 \subsection{Time and count after the binary prefix}
 
-For $y\in U_3$, integers $0\le n,j\le H$ and a class $a\bmod2^jq$
-with $q$ positive and odd, let $\mathcal N(I)$ be the number of
-positive $x$ in this class satisfying
+Fix $y\in U_3$ and integers $0\le n,j\le H$. Given a class
+$a\bmod2^jq$ with $q$ positive and odd, let $\mathcal N(I)$ count
+the positive integers $x$ in this class satisfying
 \[
  x\in P_{H,n}(y),\qquad U_H(x)\in I,\qquad
  T^{H-b}x>2^{sb}y\quad(1\le b\le H).
 \]
-Use any positive representative of $a$ to define
+For any positive representative of $a$, set
 \[
  i=J_j(a),\qquad L=H-j,\qquad k=n-i,\qquad
  N_L=L-\theta k,\qquad Q=3^i q.
 \]
-These are the fixed odd count of the prefix, the remaining time
-and count, the remaining scale exponent and the image modulus.
-In particular
+The first three quantities give the odd count of the prefix and the
+remaining time and odd count. The last two give the remaining scale
+exponent and the image modulus. In particular,
 \[
  \frac{2^{N_L}}{Q}=\frac{2^H}{3^n2^jq}.
 \]
-For $a\equiv0\pmod{2^j}$ and $q=1$, for example, the prefix is a
-string of $j$ halvings. We then have $k=n$ and $Q=1$. The central
-condition below becomes $|2n-(H-j)|\le A\sqrt{H-j}$, allowing
-$j$ to exceed $\sqrt H$ by an arbitrary factor.
+For example, if $a\equiv0\pmod{2^j}$ and $q=1$, the prefix consists
+of $j$ halvings. Then $k=n$ and $Q=1$, so the central condition
+in the theorem becomes
+\[
+ |2n-(H-j)|\le A\sqrt{H-j}.
+\]
+This allows $j$ to exceed $\sqrt H$ by an arbitrary factor.
 
 \begin{theorem}[Strict arrivals in a prescribed class]
 \label{strict_bands_classes}
 Fix $A>0$, $A_0\ge1$, $0<\epsilon<1$ and a finite set $\mathcal P$
 of odd primes. Let $L\to\infty$ with $|2k-L|\le A\sqrt L$.
-Allow either of the following ranges.
+We allow either of the following ranges.
 \begin{enumerate}
 \item For arbitrary odd $q$, take $Q\le2^{\delta_4N_L}$ with
 $\delta_4=\epsilon_*(4)/512$ as in \cref{strict_bands_estimate}.
@@ -107,28 +117,27 @@ For arbitrary intervals, with no restriction on width,
 \begin{equation}\label{strict_bands_additive}
  \frac{Q}{2^{N_L}}\mathcal N(I)=B_y(I)p_L(k)+o(L^{-1/2}).
 \end{equation}
-All errors are uniform in the data, including $y$ and the starting
-class, for fixed $A,A_0$ and, in the second range, $\epsilon,\mathcal P$.
-In \eqref{strict_bands_scalar} for $I=(0,z)$ take any fixed
-$o(\sqrt L)$ bound on $\log_2(1/z)$.
+All errors are uniform in the data, including $y$ and the
+starting class. We hold $A,A_0$ fixed and, in the second range,
+we fix $\epsilon,\mathcal P$. In \eqref{strict_bands_scalar} for
+$I=(0,z)$ we also fix an $o(\sqrt L)$ bound on $\log_2(1/z)$.
 \end{theorem}
 
-For the data of \cref{eng_first_visit_supply} we have
+The data of \cref{eng_first_visit_supply} satisfy
 $L\asymp n$, $L-2k=O(\sqrt n)$ and $N_L\asymp n$.
-By \eqref{first_arrivals_uniform_margin},
-$N_L-\log_2 Q\gg n$. Thus the theorem applies there after adjusting
-the fixed constants. In the first range, the class comparison
-uses T1 and is effective in principle. The positivity used for
-relative errors comes from \cref{strict_bands_measure} and
-requires only the unrestricted case of the first-visit bound.
-In the second range the class comparison also uses T2 and T3
-and gives no effective threshold in general.
+By \eqref{first_arrivals_uniform_margin}, $N_L-\log_2 Q\gg n$,
+so the theorem applies after adjusting the fixed constants.
+In the first range the class comparison uses T1 and is effective
+in principle. The positivity needed for the relative errors follows
+from \cref{strict_bands_measure} and requires only the unrestricted
+first-visit bound. In the second range the comparison also uses T2
+and T3 and gives no effective threshold in general.
 
 \begin{proof}[Proof of \cref{strict_bands_classes}]
-We compare odd classes on the remaining $L$ steps. Restoring the
-prefix then changes the offset interval by less than one lattice
-spacing. We check the height inequalities separately, since the
-prefix may be much longer than $L$.
+We first compare odd classes over the remaining $L$ steps. Restoring
+the prefix translates the offset interval by less than one lattice
+spacing. Since the prefix can be much longer than $L$, we check the
+height inequalities separately.
 
 \emph{Odd classes.}
 For now assume $2^{-A_0\sqrt L}\le w\le A_0$ and put
@@ -137,51 +146,55 @@ For every $c\bmod Q$ we claim that
 \begin{equation}\label{strict_bands_odd}
  QD_L^I(k\mid c,Q)=D_L^I(k)+o(B/\sqrt L).
 \end{equation}
-When $Q=1$ this is exact. For $Q\le2^{\delta_4N_L}$
-use \eqref{strict_bands_residue} with $P=4$. Indeed $N_L\le L$,
-$k\le\alpha_s L$ eventually, and the error
-$O(wL^{-4}+2^{-L/20})$ is $o(w/\sqrt L)$. This proves the
-comparison in the first range without using the prime support.
+For $Q=1$ the identity is exact. For $Q\le2^{\delta_4N_L}$ we
+apply \eqref{strict_bands_residue} with $P=4$, since $N_L\le L$
+and eventually $k\le\alpha_s L$. The resulting error
+$O(wL^{-4}+2^{-L/20})$ is $o(w/\sqrt L)$. This proves the comparison
+in the first range without restricting the prime factors.
 
 \emph{Translating the target.}
-For the second range we apply
-\cref{predecessor_local_limit_comparison} at $(L,k,Q)$, with
-three added to $\mathcal P$. We have $k\sim L/2$, so
-$|L-2k|=O_A(\sqrt k)$. The comparison requires a positive
-sampling interval. Since $I$ can extend beyond $y$, choose an
-integer $Y>\sup I+2$ with $Y-y$ a positive multiple of $3^LQ$.
-For any $l\le L$ and count $h\le l$ the same words reach $Y$ as
-reach $y$, by \cref{ll_words_progressions}. For each word the
-positive start at $Y$ exceeds the corresponding start at $y$ by
+In the second range we apply
+\cref{predecessor_local_limit_comparison} at $(L,k,Q)$, adding
+the prime three to $\mathcal P$. Since $k\sim L/2$, we have
+$|L-2k|=O_A(\sqrt k)$. The comparison requires a positive sampling
+interval, but $I$ may extend beyond $y$. We therefore choose an
+integer $Y>\sup I+2$ such that $Y-y$ is a positive multiple of
+$3^LQ$. For each length $l\le L$ and count $h\le l$, the targets
+$Y$ and $y$ admit the same words by \cref{ll_words_progressions}.
+For each word the positive start at $Y$ exceeds the corresponding
+start at $y$ by
 \[
  2^l3^{-h}(Y-y)\in 2^l Q\Z .
 \]
 This preserves the class modulo $Q$ and the offset.
 
-Use $\mathcal D_l$ consisting of the words giving strict arrivals
-at the \emph{original} target $y$. In particular the height tests
-still involve $y$. Suffixes inherit strictness, and
-\eqref{strict_bands_failure} gives the converse for deletions of
-length at most $l/100$ when $h\le0.51l$ and $l$ is large.
-The restriction $Y-2^{-N_L}x\in I$ is imposed only on the initial
-sample at $Y$. These choices give $V_l^J(h)=D_l^J(h;y)$ for every
-interval $J$.
+Let $\mathcal D_l$ consist of the words that give strict arrivals
+at the \emph{original} target $y$. The height tests therefore still
+refer to $y$. Suffixes inherit strictness. Conversely,
+by \eqref{strict_bands_failure}, deleting a prefix of length at
+most $l/100$ can leave a strict suffix only if the word was strict,
+provided $h\le0.51l$ and $l$ is large. We impose the restriction
+$Y-2^{-N_L}x\in I$ only on the initial sample at $Y$. With these
+choices $V_l^J(h)=D_l^J(h;y)$ for every interval $J$.
 
 \emph{Mass and peak of a row.}
 For $l\asymp L$ we need
 \begin{equation}\label{strict_bands_bounds}
  \sum_h D_l^J(h)\ll B,\qquad \max_h D_l^J(h)\ll B/\sqrt L
 \end{equation}
-for any enlargement $J$ of $I$ by at most $2^{-\eta L}$ at either
-end, for each fixed $\eta>0$. First use $J=I$. Since
+whenever $J$ enlarges $I$ by at most $2^{-\eta L}$ at each end,
+for any fixed $\eta>0$. Consider first $J=I$. Since
 $m\ge24\max(0,\log_2(1/w))$ and $m\gg L^{1/4}$, the error in
 \eqref{strict_bands_convolution} at $P=4$ is $O(w/L)$.
 The mass of $D_m^I$ is $B_y(I)+O(w/L)$. Convolution with
-$p_{l-m}$ preserves this mass and has peak at most a constant
-times that mass divided by $\sqrt L$, since $l-m\asymp L$.
-For each nonempty strict count, the lattice spacing
-$3^h2^{-l}\le2^{-sl}$ is also the weight per start.
-Thus the enlargement adds to the whole row at most
+$p_{l-m}$ preserves this mass. The peak of the convolution is
+at most a constant times the mass divided by $\sqrt L$, since
+$l-m\asymp L$.
+
+For each count that occurs among strict arrivals, the offset
+lattice has spacing $3^h2^{-l}\le2^{-sl}$, equal to the weight
+per start. The increase in the mass of the entire row is therefore
+at most
 \[
  2(l+1)(2^{-\eta L}+2^{-sl})=o(w/\sqrt L).
 \]
@@ -199,115 +212,128 @@ is bounded by
  0\le 3^{h-v}2^{-(l-r)}U(W)
        <3^h2^{-(l-r)}\le 2^{-0.18l},
 \]
-using $U(W)<3^v$ and $\theta<8/5$. Enlarge $J$ by
-$2^{-0.18l}$ at each end to obtain a common interval $J'$ for all
-these counts. The remaining count satisfies
+where we used $U(W)<3^v$ and $\theta<8/5$. Enlarging $J$ by
+$2^{-0.18l}$ at each end gives one interval $J'$ for all these
+counts. The remaining count satisfies
 $0\le h-v\le0.51l<\alpha_s(l-r)$. The suffix is strict at $y$.
-Dropping the height tests in the prefix can only enlarge the count.
-Its weight per start changes from $3^h2^{-l}$ to
-$3^{h-v}2^{-(l-r)}$. Therefore \eqref{strict_bands_residue}
-on this image class gives
+Dropping the height tests on the prefix gives an upper bound.
+The weight per start is $3^h2^{-l}$ for the full word and
+$3^{h-v}2^{-(l-r)}$ for the suffix. Applying
+\eqref{strict_bands_residue} to the image class gives
 \begin{align*}
  V_l^J(h\mid W)
  &\le 2^{-r}pD_{l-r}^{J'}(h-v\mid c_W,p)\\
  &\le 2^{-r}\left(D_{l-r}^{J'}(h-v)+O(wL^{-4})\right).
 \end{align*}
 Here $|J'|=w+o(w)$ and the exponential error is $o(wL^{-4})$.
-The counts $h-v$ are distinct as $h$ varies. Applying
-\eqref{strict_bands_bounds} at length $l-r$ with a smaller fixed
-$\eta$ if needed bounds the sum by $O(2^{-r}B)$.
-This verifies \eqref{predecessor_local_limit_rows}.
-Comparison at $Y$ and translation back to $y$ now give
+The counts $h-v$ are distinct as $h$ varies. We can therefore
+sum over these counts using \eqref{strict_bands_bounds} at length
+$l-r$, with a smaller fixed $\eta$ if necessary. The resulting
+bound $O(2^{-r}B)$ verifies \eqref{predecessor_local_limit_rows}.
+We compare the classes at $Y$ and translate back to $y$ to obtain
 \eqref{strict_bands_odd} throughout the second range.
 
 \emph{Restoring the prefix.}
-By \cref{ll_words_progressions} the original starting class maps
-bijectively onto the positive class $T^ja\bmod Q$, including when
-$3\mid q$. A strict arrival from the original class gives a strict
-arrival on the remaining $L$ steps. Conversely take a strict arrival
-in the image class with count $k$ in $L$ steps. A first failure,
-reading back from the target, would have to occur at $b=L+r$
-with $1\le r\le j$. The last $b$ steps include at most
-$\min(r,i)$ odd departures of the prefix, so their odd count $k_b$
-satisfies
+By \cref{ll_words_progressions}, the original starting class maps
+bijectively onto the positive integers in the class $T^ja\bmod Q$,
+even when $3\mid q$. Each strict arrival from the original class
+gives a strict arrival on the remaining $L$ steps. Conversely,
+consider a strict arrival in the image class with count $k$ in
+$L$ steps. If a height inequality fails after we restore the
+prefix, the first failure counting back from the target must
+occur at $b=L+r$ with $1\le r\le j$. The last $b$ steps include
+at most $\min(r,i)$ odd departures from the prefix, so their odd
+count $k_b$ satisfies
 \[
  k_b-\alpha_s b
  \le k+\min(r,i)-\alpha_s(L+r)
  \le k+i-\alpha_s(L+i).
 \]
-The second inequality follows because
-$\min(r,i)-\alpha_s r$ is maximal on $[0,j]$ at $r=i$. By
-$3^i\le Q\le2^{N_L}$ we have
-$i\le L/\theta-k=\gamma L/\theta+O_A(\sqrt L)$.
-Substituting this bound, since $\alpha_s<1$, gives
+The second inequality holds because
+$\min(r,i)-\alpha_s r$ attains its maximum on $[0,j]$ at $r=i$.
+Since $3^i\le Q\le2^{N_L}$,
+\[
+ i\le L/\theta-k=\gamma L/\theta+O_A(\sqrt L).
+\]
+As $\alpha_s<1$, substituting this upper bound gives
 \[
  \theta\big(k+i-\alpha_s(L+i)\big)
  \le \left(s-\frac{(1-s)\gamma}{\theta}\right)L+O_A(\sqrt L).
 \]
-The coefficient is negative since $\theta<8/5$ gives
-$\gamma/\theta>1/8$. This contradicts
+The coefficient is negative because $\theta<8/5$ implies
+$\gamma/\theta>1/8$. The resulting upper bound contradicts
 \eqref{strict_bands_failure} for large $L$, independently of $j$.
 
-For the offset, the prefix adds $2^{-N_L}U_j(a)$, a fixed
-quantity in $[0,2^{-N_L}Q)$. The offsets in the image class are
-spaced by at least $2^{-N_L}Q$. Translating the interval therefore
-loses at most one start at one end and gains at most one at the
-other, for any endpoint conventions. The net count changes by at
-most one. Its normalized change is $O(2^{-N_L}Q)=o(w/\sqrt L)$
-in either range since $N_L=\gamma L+O_A(\sqrt L)$.
+The prefix contributes $2^{-N_L}U_j(a)$ to the offset. This fixed
+increment lies in $[0,2^{-N_L}Q)$. Offsets in the image class differ by at least
+$2^{-N_L}Q$. Translating the interval can therefore remove at most
+one start at one end and add at most one at the other, regardless
+of the endpoint conventions. The count changes by at most one. In
+either range the change in the normalized count is
+\[
+ O(2^{-N_L}Q)=o(w/\sqrt L)
+\]
+since $N_L=\gamma L+O_A(\sqrt L)$.
 Consequently \eqref{strict_bands_odd} gives
 \[
  \frac{Q}{2^{N_L}}\mathcal N(I)=D_L^I(k;y)+o(B/\sqrt L).
 \]
-Apply \eqref{strict_bands_convolution} at $l=L$ and $P=4$ to get
+Applying \eqref{strict_bands_convolution} at $l=L$ and $P=4$ gives
 \eqref{strict_bands_formula}.
 
 \emph{Relative estimates.}
 For $I=(0,z)$, \cref{strict_bands_measure} gives $B_y(I)\gg w$,
 and \eqref{strict_bands_convolution} gives
-$\sum_hD_m^I(h)=B_y(I)+o(w)$. All the binomial factors in the
-sum in \eqref{strict_bands_formula} are comparable to $L^{-1/2}$
-by \eqref{strict_bands_ratio}. For $m=o(\sqrt L)$ their ratios
-to $p_L(k)$ tend uniformly to one, giving
-\eqref{strict_bands_scalar}. Taking $I=(-1,9)$, enlarging $A_0$
-if needed, proves the same for the whole count by the support
-bound and $B_y(\R)\gg1$.
+\[
+ \sum_hD_m^I(h)=B_y(I)+o(w).
+\]
+Each binomial factor in \eqref{strict_bands_formula} is comparable
+to $L^{-1/2}$ by \eqref{strict_bands_ratio}. For $m=o(\sqrt L)$
+the ratios of these factors to $p_L(k)$ tend uniformly to one,
+which proves \eqref{strict_bands_scalar}. For the unrestricted
+count, take $I=(-1,9)$ and increase $A_0$ if necessary. The same
+conclusion follows from the support bound and $B_y(\R)\gg1$.
 
 \emph{Uniform additive estimate.}
-Intersect any interval with $(-1,9)$, which contains every strict
-offset and the support of $B_y$. At widths bounded below by any
-fixed $0<\tau<1$ the same binomial comparison gives
-\eqref{strict_bands_additive} uniformly, since $B_y(I)+w\ll1$.
-For a smaller width enclose the intersection in an interval of
-length $\tau$. Both the count and the proposed main term are
-nonnegative and monotone under inclusion. The estimate for the
-enclosing interval and \cref{strict_bands_measure} bound the
-limit superior of the absolute error times $\sqrt L$ by
-$O(\tau(1+\log_2(1/\tau)))$. Let $\tau$ decrease to zero.
+Intersect the interval with $(-1,9)$, which contains every strict
+offset and the support of $B_y$. If the intersection has width
+at least a fixed $0<\tau<1$, the same binomial comparison gives
+\eqref{strict_bands_additive} uniformly, since $B_y(I)+w\ll1$
+on the restricted interval.
+
+If the width is smaller, enclose the intersection in an interval
+of length $\tau$. The normalized count and the proposed main term
+are nonnegative and monotone under inclusion. By the estimate for
+the enclosing interval and \cref{strict_bands_measure}, the limit
+superior of the absolute error multiplied by $\sqrt L$ is
+$O(\tau(1+\log_2(1/\tau)))$. Letting $\tau$ tend to zero proves
+the uniform estimate.
 \end{proof}
 
-In particular, among the strict arrivals in the class with the
-specified time and count, the fraction with offset in $I$ is
-$B_y(I)/B_y(\R)+o(1)$ uniformly over intervals. This follows by
-dividing \eqref{strict_bands_additive} by the whole normalized
-count, which is $\gg_A L^{-1/2}$.
+Among strict arrivals in the prescribed class with the specified
+time and odd count, the fraction with offset in $I$ is
+\[
+ B_y(I)/B_y(\R)+o(1)
+\]
+uniformly over intervals. This follows by dividing
+\eqref{strict_bands_additive} by the normalized count of all
+such arrivals, which is $\gg_A L^{-1/2}$.
 
 \subsection{The effect of a final string of halvings}
 
-Take $I=(0,z)$ and $g=\lfloor\log_2(1/z)\rfloor$. If the last
-$g$ letters are forced to be zero, a fair count on the remaining
-$L-g$ letters has mean $(L-g)/2$. This differs from $L/2$ by
-$g/2$. At $g$ of order $\sqrt L$ this predicts a shift visible
-in the main term. To verify it, we average over the target
-integers in a full block modulo $3^m$.
+Let $I=(0,z)$ and $g=\lfloor\log_2(1/z)\rfloor$. If the last
+$g$ letters must be zero, the number of ones in the remaining
+$L-g$ fair binary trials has mean $(L-g)/2$. The difference from
+$L/2$ is $g/2$. When $g$ is of order $\sqrt L$, we therefore
+expect a shift in the main term. We verify this prediction by
+averaging over a full block of targets modulo $3^m$.
 
 \begin{proposition}[The square-root boundary]\label{strict_bands_boundary}
 Take $j=0$, $q=1$ in \cref{strict_bands_classes},
-$I=(0,z)$ with $2^{-A_0\sqrt L}\le z\le1/4$, and put
-$g=\lfloor\log_2(1/z)\rfloor$, $d=2k-L$. Write a bar for the mean
-over the positive integers $y$ prime to three in any block of
-$3^m$ consecutive positive integers, with $m$ as in that theorem.
-Then
+$I=(0,z)$ with $2^{-A_0\sqrt L}\le z\le1/4$, and set
+$g=\lfloor\log_2(1/z)\rfloor$, $d=2k-L$. A bar denotes the mean
+over the integers $y$ prime to three in any block of $3^m$
+consecutive positive integers, with $m$ as in that theorem. Then
 \[
  \overline{\left|
  \frac{D_L^I(k;y)}{B_y(I)p_L(k)}
@@ -317,47 +343,55 @@ Then
 \end{proposition}
 
 \begin{proof}
-Every word contributing to $D_m^I$ contains a one, since its
-offset is positive. Its last $g$ letters are zero, since a one in
-these positions would contribute at least $2^{-g}\ge z$.
-We first bound the mean deviation of its count from $(m-g)/2$.
+Every word contributing to $D_m^I$ contains a one because its
+offset is positive. The last $g$ letters must be zero, since a
+one in any of these positions would contribute at least $2^{-g}\ge z$.
+We first bound the mean deviation of the odd count from $(m-g)/2$.
 
 \emph{Averaging the short row.}
 For any word with $h\ge1$ ones, \cref{ll_words_progressions}
 selects one target class modulo $3^h$, necessarily prime to three.
-Thus $3^{m-h}$ of the $2\cdot3^{m-1}$ targets in the mean admit
-the word before the height tests. The fraction $(3/2)3^{-h}$
-cancels the $3^h$ in the weight $3^h2^{-m}$. There are at most
-$\binom{m-g}{h}$ words of count $h$ with these final zeros.
-Dropping the other restrictions now gives, for any nonnegative
-function $f$,
+Before the height tests, $3^{m-h}$ of the $2\cdot3^{m-1}$ targets
+in the average admit the word. Multiplication by the fraction
+$(3/2)3^{-h}$ cancels the factor $3^h$ in the weight $3^h2^{-m}$.
+At most $\binom{m-g}{h}$ words of count $h$ end in the required
+zeros. If we drop all other restrictions, we obtain, for every
+nonnegative function $f$,
 \[
  \overline{\sum_h D_m^I(h;y) f(2h-m+g)}
  \le \frac32\,2^{-g}\sum_h p_{m-g}(h) f(2h-m+g).
 \]
-For $f(v)=1+|v|$ the right side is at
-most $3z(1+\sqrt{m-g})$, since $2^{-g}<2z$ and $2h-m+g$ under
-$p_{m-g}$ has mean zero and variance $m-g$.
+For $f(v)=1+|v|$ the right side is at most
+$3z(1+\sqrt{m-g})$. Indeed, $2^{-g}<2z$ and the variable $2h-m+g$
+under $p_{m-g}$ has mean zero and variance $m-g$.
 
 \emph{The change in the central mass.}
-Let $F(v)=\exp((dv-v^2/2)/L)$. For $|v|\le m$ we have
-$F(v)\ll_{A,A_0}1$ and $F'(v)=(d-v)F(v)/L\ll_{A,A_0}L^{-1/2}$.
-Comparing $v=2h-m$ with $-g$ in \eqref{strict_bands_ratio} gives
+Define
+\[
+ F(v)=\exp((dv-v^2/2)/L).
+\]
+For $|v|\le m$ we have $F(v)\ll_{A,A_0}1$ and
+\[
+ F'(v)=(d-v)F(v)/L\ll_{A,A_0}L^{-1/2}.
+\]
+Using this derivative bound to compare $v=2h-m$ with $-g$ in
+\eqref{strict_bands_ratio} gives
 \[
  \left|\frac{p_{L-m}(k-h)}{p_L(k)}-F(-g)\right|
  \ll_{A,A_0}\frac{1+|2h-m+g|}{\sqrt L}.
 \]
-In \eqref{strict_bands_convolution} take $P=4$ and $l=L$.
-The errors in the count and the row sum are $O(z/L)$ each.
-After division by $p_L(k)\gg_A L^{-1/2}$ in the count, the last
-two displays give
+In \eqref{strict_bands_convolution} with $P=4$ and $l=L$, the
+errors in the count and the row sum are both $O(z/L)$. After we
+divide the count by $p_L(k)\gg_A L^{-1/2}$, the binomial ratio
+estimate and the mean deviation bound give
 \[
  \overline{\left|\frac{D_L^I(k;y)}{p_L(k)}-B_y(I)F(-g)\right|}
  \ll_{A,A_0} z\frac{1+\sqrt m}{\sqrt L}.
 \]
-Finally $B_y(I)\gg z$ for every target in the mean by
-\cref{strict_bands_measure}. Divide each error by $B_y(I)$ and
-use $m=O_{A_0}(\sqrt L)$ and $F(-g)=\exp(-(2dg+g^2)/(2L))$.
+Since $B_y(I)\gg z$ for every target in the average by
+\cref{strict_bands_measure}, we may divide each error by $B_y(I)$
+before averaging. The claim follows from $m=O_{A_0}(\sqrt L)$ and
+$F(-g)=\exp(-(2dg+g^2)/(2L))$.
 \end{proof}
 
 To see the obstruction to a scalar main term, take even $L$,
@@ -366,18 +400,18 @@ $z=2^{-\lfloor b\sqrt L\rfloor}$ and
  k=L/2,\qquad k'=L/2+\lfloor c\sqrt L/2\rfloor
 \]
 for fixed $b,c>0$. Choose $A>c$ and $A_0>\max(1,b)$.
-Both applications of \cref{strict_bands_boundary} average over the
-same block because $m$ depends only on $z,L$. In any such block
-choose a single target at which the sum of the two absolute errors
-is at most its mean. Along these targets the ratio to the scalar
-main term tends to $e^{-b^2/2}$ at $k$ and to $e^{-bc-b^2/2}$ at
-$k'$, since $g/\sqrt L\to b$ and $(2k'-L)/\sqrt L\to c$.
-Consequently
+The two applications of \cref{strict_bands_boundary} use the same
+block of targets because $m$ depends only on $z,L$. In each such
+block there is a target where the sum of the two absolute errors
+is at most its mean. Along the resulting sequence of targets, the
+ratio to the scalar main term tends to $e^{-b^2/2}$ at $k$ and
+to $e^{-bc-b^2/2}$ at $k'$, since $g/\sqrt L\to b$ and
+$(2k'-L)/\sqrt L\to c$. Consequently
 \[
  \frac{D_L^I(k';y)/p_L(k')}{D_L^I(k;y)/p_L(k)}
    \longrightarrow e^{-bc}\ne1.
 \]
-Thus even a coefficient depending on $L,y,z$ cannot multiply the
-unshifted binomial mass with relative error $o(1)$ uniformly over
-the central counts and targets at this scale.
-The argument leaves the limit at an individual fixed target open.
+At this scale, multiplying the unshifted binomial mass by a factor
+depending only on $L,y,z$ cannot give a relative error of $o(1)$
+uniformly over central counts and targets. The argument leaves
+the limit at a fixed target open.

@@ -4,7 +4,7 @@ desc: "First-descent and discrepancy-clock repairs, a conditional surplus budget
 tags: []
 sources: []
 created: 2026-10-24T22:50:00Z
-updated: 2026-10-25T00:49:58Z
+updated: 2026-12-22T21:08:49Z
 ---
 
 # research/spine_potential/adjacent_pair_trace/arithmetic_correction/descent_stopped_payments
@@ -42,10 +42,9 @@ b_reset(x)=0 on odds and a(x/2) on evens.
 
 The original larger-endpoint window is
 W_t=max_(0<=j<=2 bit_length(max(X_t,Y_t)))
-[Qhat_(t+j)+beta P_(t+j)^2-j]. Its uniform upper drift is
-[[theory/models_computation/pair_trace/L1408_maximum_clock_payment/_index|L1408's
-open statement]]. Two exact positive witnesses strengthen the failed
-small-constant tests:
+[Qhat_(t+j)+beta P_(t+j)^2-j].
+[[theory/models_computation/pair_trace/L1408_maximum_clock_payment/_index|L1408's uniform upper bound is false]].
+Two individual positive starts give the following finite comparisons.
 
 | Original n | t | (X,Y,d) | W_t for beta=0 | W_(t+1) for beta=0 | Increment |
 | --- | --- | --- | --- | --- | --- |
@@ -64,13 +63,14 @@ Delta W^(beta)>=5D+49/2
   +beta*((log 10935)^2-(log 2673)^2).                    (2)
 ~~~
 
-Thus an unbounded family of *reachable* D at that same gate would
-refute L1408. Reachability with unbounded D is unknown. Treating D as a
-free integer in a local calculation does not prove it. Exact inverse
-searches for the family n=2^K*w-1, whose time-K pair is
-(3^K*w-1,w,K), did not supply a pump. The positive example n=1279
-reaches (233,2,7) at time 31. The known 22-step adjacent return adds
-equal odd counts to both coordinates, so it is not a discrepancy pump.
+The [[theory/models_computation/pair_trace/L1408_maximum_clock_payment/_refutation|refutation of L1408]]
+uses the other terminal phase (233,1,D). For n=2^K*w-1 the time-K
+configuration is (3^K*w-1,w,K). First visits and coalescence give
+choices with arbitrarily large D at (233,1,D), where the bound in
+(2) holds with 51/2 in place of 49/2. The upper start 2^K*w descends
+at step one for K>=1. The positive example n=1279 reaches (233,2,7)
+at time 31. The known 22-step adjacent return adds equal odd counts
+to both coordinates, so it cannot increase their difference.
 
 There is a valid general envelope necessity. If V>=c*d^2-C_0 and
 Delta V<=C_1 along every admissible trajectory, then every future lag j

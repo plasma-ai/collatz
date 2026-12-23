@@ -1,27 +1,28 @@
 \section{Two-block words and the ratio \texorpdfstring{$9/8$}{9/8}}
 \label{sec:two_block_words}
 
-Can the entire parity word of a positive integer be a concatenation
-of $110$ and $101$? Both blocks have multiplier $9/8$ in three
-shortcut steps. Consider the orbit
+We ask whether the entire parity word of a positive integer can
+be formed by concatenating $110$ and $101$. Both blocks have
+multiplier $9/8$ in three shortcut steps. Consider the orbit
 \[
        9\to14\to7\to11\to17\to26\to13\to20\to10\to5 .
 \]
-The first six departures give $101\,110$. The next three give
-$100$. At the block starts $y=9,11,13$ the coordinate
-$h=(y+5)/2$ takes the values $7,8,9$. The first two updates agree
-with $h\mapsto\lceil9h/8\rceil$. As we will see, the third input
-fails a residue condition. Only $0$ and $7$ modulo $8$ are allowed.
+The first six departures give $101\,110$ and the next three give
+$100$. At the block starts $y=9,11,13$, the coordinate $h=(y+5)/2$
+takes the values $7,8,9$. The first two updates agree with
+$h\mapsto\lceil9h/8\rceil$. The third input fails the residue
+condition, which allows only $0$ and $7$ modulo $8$.
 
-In \cref{theorem_k_word_values} the branches of a finite word
-can be chosen freely and the values can be rational. Here the
-branches must be the actual parities of one integer at every time.
-We identify such starts with the positive reals $\vartheta$ for
-which every $\vartheta(9/8)^n$, $n\ge0$, lies within $1/9$ of an
-integer. The correspondence at $9/8$ also appears in El Jaouhari's
-online preprint \cite[Theorem~1 and Proposition~5]{eljaouhari2026ratio}
-in terms of pairs of odd returns. We give the nearest-integer
-calculation for general rational bases.
+In \cref{theorem_k_word_values}, the branches of a finite word can
+be chosen freely and the values can be rational. Here the successive
+parities along the orbit of a single integer determine the branches.
+We identify the possible starting integers with the positive reals
+$\vartheta$ for which each $\vartheta(9/8)^n$, $n\ge0$, lies at a
+distance of at most $1/9$ from an integer. The correspondence at
+$9/8$ also appears in El Jaouhari's online preprint
+\cite[Theorem~1 and Proposition~5]{eljaouhari2026ratio} in terms of
+pairs of odd returns. We derive the nearest-integer description for
+general rational bases.
 
 \subsection{Paths and nearest integers}
 
@@ -88,9 +89,9 @@ The set $\Theta_{p/q}$ is empty or countably infinite.
 
 \begin{proof}
 Since $\gcd(p,q)=1$, the right side of \eqref{two_block_words_path}
-is divisible by $q$ exactly when $q\mid h_n+s_n$. As $q\ge2$,
-this selects at most one digit and then determines $h_{n+1}$.
-Also $h_{n+1}\ge r h_n$, proving \textup{(a)}.
+is divisible by $q$ exactly when $q\mid h_n+s_n$. As $q\ge2$, the
+divisibility condition allows at most one digit, which in turn
+determines $h_{n+1}$. Also $h_{n+1}\ge r h_n$, proving \textup{(a)}.
 
 \emph{From paths to real numbers.}
 For a positive path put
@@ -99,74 +100,85 @@ For a positive path put
  \vartheta=\frac{h_0+\phi_0}{q}.
 \]
 The geometric series gives $0\le\phi_n\le1$. Equality at either
-endpoint would force a constant digit $c$ from $n$ on. Then
-$h_{n+j}+c=r^j(h_n+c)$ for every $j\ge0$, forcing $q^j\mid h_n+c$
-for every $j$, impossible since $h_n+c>0$. Thus $0<\phi_n<1$.
+endpoint would force a constant digit $c$ from $n$ onward. Then
+\[
+                      h_{n+j}+c=r^j(h_n+c)
+\]
+for every $j\ge0$. This would imply $q^j\mid h_n+c$ for every $j$,
+which is impossible since $h_n+c>0$. Thus $0<\phi_n<1$.
 
-By construction $p\phi_n=(p-q)s_n+q\phi_{n+1}$. Adding this to
+The defining series gives
+\[
+                 p\phi_n=(p-q)s_n+q\phi_{n+1}.
+\]
+Adding this identity to the path equation
 $p h_n=q h_{n+1}-(p-q)s_n$ gives
 \[
        p(h_n+\phi_n)=q(h_{n+1}+\phi_{n+1}),\qquad
        q\vartheta r^n=h_n+\phi_n.
 \]
-In particular $h_n=\lfloor q\vartheta r^n\rfloor$. For the
-positive integer $k_n=(h_n+s_n)/q$ we have
+In particular, $h_n=\lfloor q\vartheta r^n\rfloor$. The positive
+integer $k_n=(h_n+s_n)/q$ satisfies
 \begin{equation}\label{two_block_words_error}
  \vartheta r^n-k_n
  =\frac{\phi_n-s_n}{q}
  =\frac{\phi_{n+1}-s_n}{p}.
 \end{equation}
 Since $0<\phi_{n+1}<1$, the error in \eqref{two_block_words_error}
-is negative exactly when $s_n=1$ and its absolute value lies
-strictly between zero and $1/p$. Since $1/p<1/2$,
-$k_n$ is the unique nearest integer and $\vartheta\in\Theta_{p/q}$.
+is negative exactly when $s_n=1$. Its absolute value lies strictly
+between zero and $1/p$. Since $1/p<1/2$, we conclude that $k_n$ is
+the unique nearest integer and $\vartheta\in\Theta_{p/q}$.
 
 \emph{From real numbers to paths.}
-For $\vartheta\in\Theta_{p/q}$ let $k_n$ be the nearest integer to
-$\vartheta r^n$ and put $\varepsilon_n=\vartheta r^n-k_n$.
-We first exclude zero error and both endpoints under the weak
-inequality in the definition. The number
+For $\vartheta\in\Theta_{p/q}$, let $k_n$ be the nearest integer to
+$\vartheta r^n$ and set $\varepsilon_n=\vartheta r^n-k_n$. We first
+exclude zero and the two endpoints of the allowed error interval.
+The quantity
 \[
              b_n=qk_{n+1}-pk_n=p\varepsilon_n-q\varepsilon_{n+1}
 \]
-is integral and $|q\varepsilon_{n+1}|\le q/p<1$. If
-$p\varepsilon_m$ is $0$ or $\pm1$, then
-$q\varepsilon_{m+1}$ is an integer of modulus less than one.
-Thus $\varepsilon_{m+1}=0$ and the same argument forces every
-later error to vanish. This would make
-$k_{m+1}r^j$ integral for every $j\ge0$, although the positive
+is an integer, and $|q\varepsilon_{n+1}|\le q/p<1$. If
+$p\varepsilon_m$ is $0$ or $\pm1$, then $q\varepsilon_{m+1}$ is an
+integer of modulus less than one. Thus $\varepsilon_{m+1}=0$, and
+the same argument forces every later error to vanish. This would
+make $k_{m+1}r^j$ integral for every $j\ge0$. But the positive
 integer $k_{m+1}=\vartheta r^{m+1}$ cannot be divisible by every
 $q^j$. Hence $0<|p\varepsilon_n|<1$ for all $n$.
 
 All $k_n$ are nonnegative. If $k_m=0$, then
-$\vartheta r^m<1/p$, whence $\vartheta r^{m+1}<1/q\le1/2$
-and $k_{m+1}=0$. This would continue forever, contradicting
-$\vartheta r^n\to\infty$.
+$\vartheta r^m<1/p$, so $\vartheta r^{m+1}<1/q\le1/2$ and
+$k_{m+1}=0$. Induction would make every subsequent nearest integer
+zero, contradicting $\vartheta r^n\to\infty$.
 
-Set $s_n=1$ if $\varepsilon_n<0$ and $s_n=0$ otherwise. Now
-$\lfloor p\varepsilon_n\rfloor=\lfloor q\varepsilon_n\rfloor=-s_n$.
+Set $s_n=1$ if $\varepsilon_n<0$ and $s_n=0$ otherwise. Then
+\[
+       \lfloor p\varepsilon_n\rfloor=\lfloor q\varepsilon_n\rfloor=-s_n.
+\]
 Since $p\varepsilon_n-q\varepsilon_{n+1}$ is an integer,
 \[
  b_n=\lfloor p\varepsilon_n\rfloor-\lfloor q\varepsilon_{n+1}\rfloor
      =s_{n+1}-s_n .
 \]
-Consequently $h_n=qk_n-s_n=\lfloor q\vartheta r^n\rfloor$ is
-positive and
+The integers
+\[
+             h_n=qk_n-s_n=\lfloor q\vartheta r^n\rfloor
+\]
+are therefore positive and satisfy
 \[
           qh_{n+1}-ph_n=qb_n-qs_{n+1}+ps_n=(p-q)s_n.
 \]
 
 \emph{The two inverses.}
-Starting from a path we recover $h_0$ by taking the floor, hence
-the whole path by uniqueness. Starting from $\vartheta$, the
-reconstructed $\vartheta'$ has the same floors at every index.
-Thus $q|\vartheta'-\vartheta|r^n<1$ for all $n$, forcing equality.
-This proves \textup{(b)} and \textup{(c)}.
+For a given path, taking the floor recovers $h_0$ and hence the
+whole path by uniqueness. Conversely, for a given $\vartheta$,
+the reconstructed $\vartheta'$ has the same floors at every index.
+Thus $q|\vartheta'-\vartheta|r^n<1$ for all $n$, so the two real
+numbers coincide. This proves \textup{(b)} and \textup{(c)}.
 
-If the bound in \textup{(d)} holds from $n=N$ on, then
-$|\xi|r^N\in\Theta_{p/q}$. Conversely any member of
-$\Theta_{p/q}$ works as $\xi$. By \textup{(b)} the set is at most
-countable, and with each $\vartheta$ it contains the distinct numbers
+If the bound in \textup{(d)} holds from $n=N$ onward, then
+$|\xi|r^N\in\Theta_{p/q}$. Conversely, any member of $\Theta_{p/q}$
+can serve as $\xi$. By \textup{(b)}, the set is at most countable.
+If it contains $\vartheta$, it also contains the distinct numbers
 $\vartheta r^j$ for all $j\ge0$.
 \end{proof}
 
@@ -181,10 +193,13 @@ the \emph{code} of the concatenation.
 Let $B_0=110$ and $B_1=101$. The map $x\mapsto(x+5)/2$ is a bijection
 from the positive integers with $w_\infty(x)\in\{110,101\}^{\N}$
 onto $\mathcal A_{9/8}$. If $h_0=(x+5)/2$, then
-$T^{3n}x=2h_n-5$ for all $n\ge0$, and the path digits are the code of
-$w_\infty(x)$. Equivalently, $\mathcal A_{9/8}$ consists of the positive
-integers from which $h\mapsto\lceil9h/8\rceil$, allowed only at
-$h\equiv0,7\pmod8$, never stops. Every such $x$ escapes.
+\[
+                       T^{3n}x=2h_n-5
+\]
+for all $n\ge0$, and the path digits are the code of $w_\infty(x)$.
+Equivalently, $\mathcal A_{9/8}$ consists of the positive integers
+from which one can iterate $h\mapsto\lceil9h/8\rceil$ indefinitely
+under the restriction $h\equiv0,7\pmod8$. Every such $x$ escapes.
 \end{proposition}
 
 \begin{proof}
@@ -194,52 +209,59 @@ For a binary word $w$ of length $\ell$ and positive integers $y,z$,
  \quad\Longleftrightarrow\quad
  w_\ell(y)=w\ \text{ and }\ T^\ell y=z.
 \end{equation}
-This is the full-prefix case of \cref{word_value_prefix}. Indeed,
-the affine formula following \cref{def_state_offset_correction}
-gives the equation for a start whose word is $w$. Conversely,
-integrality of $z$ forces $3^{|w|_1}y+N(w)\equiv0\pmod{2^\ell}$.
-This picks out one residue class of $y$ because the multiplier of
-$y$ is odd. By \cref{lemma_parity_bijection} the starts following
-$w$ also form one class, so the classes coincide. The affine formula
-then gives $T^\ell y=z$.
+This is the full-prefix case of \cref{word_value_prefix}. The
+affine formula following \cref{def_state_offset_correction} gives
+the equation for a start whose word is $w$. Conversely, integrality
+of $z$ forces
+\[
+                 3^{|w|_1}y+N(w)\equiv0\pmod{2^\ell}.
+\]
+The congruence determines one residue class of $y$ because the
+coefficient of $y$ is odd. By \cref{lemma_parity_bijection}, the
+starts following $w$ also form one class. The affine formula places
+this class inside the congruence class, so the two coincide.
+The original equation now gives $T^\ell y=z$.
 
-We have $N(110)=3+2=5$ and $N(101)=3+4=7$. Thus for a start
-with code $(s_n)$ the odd integers $y_n=T^{3n}x$ satisfy
+We have $N(110)=3+2=5$ and $N(101)=3+4=7$. For an orbit with code
+$(s_n)$, the block starts $y_n=T^{3n}x$ are odd and satisfy
 \[
                      8y_{n+1}=9y_n+5+2s_n.
 \]
-Adding $40$ to both sides absorbs the constant $5$ into
-$9(y_n+5)$. Dividing by two gives
+Adding $40$ to both sides combines the constant $5$ with the
+linear term to give $9(y_n+5)$. Division by two yields
 \[
             h_n=(y_n+5)/2,\qquad 8h_{n+1}=9h_n+s_n.
 \]
 Conversely, a positive $(9/8)$-path has $h_n\equiv-s_n\pmod8$,
 so $h_n\ge7$. The positive integers $y_n=2h_n-5$ satisfy the
-equation for $y_{n+1}$ above. By \eqref{two_block_words_criterion}
-each $y_n$ follows $B_{s_n}$ and $T^3y_n=y_{n+1}$. This gives
-the inverse $x=2h_0-5$.
+block recurrence for $y_{n+1}$. By \eqref{two_block_words_criterion},
+each $y_n$ follows $B_{s_n}$ and $T^3y_n=y_{n+1}$. The inverse is
+therefore $x=2h_0-5$.
 
-On the classes $0,7\bmod8$ the ceiling is respectively $9h/8$
-and $(9h+1)/8$. These are exactly the two allowed updates. Finally
-$y_n\ge(9/8)^nx$ and $T^iy_n\ge2^{-i}y_n$ for $0\le i<3$,
-so $T^t x\to\infty$.
+On the classes $0,7\bmod8$, the ceiling equals $9h/8$ and
+$(9h+1)/8$, respectively. These are exactly the two allowed
+updates. At block starts we have $y_n\ge(9/8)^nx$, and within
+each block we have $T^iy_n\ge2^{-i}y_n$ for $0\le i<3$. Hence
+$T^t x\to\infty$.
 \end{proof}
 
 The two blocks occur on the same negative cycle,
-$-5\to-7\to-10\to-5$. Starting at $-5$ gives $(110)^\infty$
-and $h_n=0$, while starting at $-7$ gives $(101)^\infty$ and
-$h_n=-1$. These are the constant codes $s_n=c$ with $h_n+c=0$.
-Positivity excludes this equality in the divisibility argument
-of \cref{prop_rational_path_dictionary}.
+\[
+                      -5\to-7\to-10\to-5.
+\]
+Starting at $-5$ gives $(110)^\infty$ and $h_n=0$, while starting
+at $-7$ gives $(101)^\infty$ and $h_n=-1$. These are the constant
+codes $s_n=c$ with $h_n+c=0$. Positivity excludes this equality
+in the divisibility argument of \cref{prop_rational_path_dictionary}.
 
-In the infinite concatenation each block ends at the next odd
-block start. The corresponding pairs of successive odd-return
-durations are $(1,2)$ for $110$ and $(2,1)$ for $101$.
-Conversely these pairs, grouped from the first odd site at time
-zero, give the stated blocks. The endpoint matters even for a
-single block. At $x=1$ the path $1,2,1,2$ gives the three
-departures $101$, but its endpoint is even and the first two odd
-returns both take two steps.
+In the infinite concatenation, each block ends at the next odd
+block start. The durations of the two odd returns are $(1,2)$ for
+$110$ and $(2,1)$ for $101$. Conversely, grouping the return times
+in these pairs from the first odd site at time zero gives the
+stated blocks. A single block need not end at an odd site. For
+$x=1$, the path $1,2,1,2$ gives the three departures $101$, but
+the endpoint is even and the first two odd returns both take two
+steps.
 
 \begin{corollary}[Two-block words and the ratio $9/8$]\label{cor_ratio_9_8}
 The following assertions are equivalent. Whether they hold is open.
@@ -254,18 +276,18 @@ $\lVert\xi(9/8)^n\rVert\le1/9$ for all sufficiently large $n$.
 at $h\equiv0,7\pmod8$, has an infinite path from a positive integer.
 \end{enumerate}
 Every $x$ in \textup{(i)} escapes. If a $Z_{9/8}$-number exists, then
-all four assertions hold. Thus if no positive integer escapes, in
-particular if the Collatz conjecture holds, all four assertions are
-false and there is no $Z_{9/8}$-number.
+all four assertions hold. If no positive integer escapes, all four
+assertions are false and there is no $Z_{9/8}$-number. In particular,
+these conclusions follow from the Collatz conjecture.
 \end{corollary}
 
 \begin{proof}
 By \cref{prop_two_block_bijection}, \textup{(i)} and \textup{(iv)}
-each mean $\mathcal A_{9/8}\ne\varnothing$, and every such $x$ escapes.
-By \cref{prop_rational_path_dictionary}\textup{(b)--(d)}, \textup{(ii)}
-and \textup{(iii)} also characterize nonemptiness of $\mathcal A_{9/8}$.
-In fact the bijections match the witnesses in \textup{(i)}
-and \textup{(ii)} by
+are each equivalent to $\mathcal A_{9/8}\ne\varnothing$, and every
+such $x$ escapes. By \cref{prop_rational_path_dictionary}\textup{(b)--(d)},
+\textup{(ii)} and \textup{(iii)} are also equivalent to nonemptiness
+of $\mathcal A_{9/8}$. Under these bijections, the corresponding
+witnesses in \textup{(i)} and \textup{(ii)} satisfy
 \[
              T^{3n}x=2\lfloor8\vartheta(9/8)^n\rfloor-5
              \qquad(n\ge0).
@@ -273,84 +295,94 @@ and \textup{(ii)} by
 
 The implication from a $Z_{9/8}$-number to \textup{(iv)} is the
 contrapositive of the last assertion of Dubickas and Mossinghoff
-\cite[Proposition~3.1]{dubickas2009c} for $p=9$, $q=8$ and the
-two classes $0,7\bmod8$. We give the carry calculation for both
-ratios used here, following \cite[Lemma~3.1]{dubickas2009c}.
+\cite[Proposition~3.1]{dubickas2009c} for $p=9$, $q=8$ and the two
+classes $0,7\bmod8$. To cover both ratios used here, we give the
+carry calculation following \cite[Lemma~3.1]{dubickas2009c}.
 Suppose $2\le q<p<2q$ are coprime and $\xi$ is a $Z_{p/q}$-number.
-Put $g_n=\lfloor\xi(p/q)^n\rfloor$ and $f_n=\{\xi(p/q)^n\}$.
+Let $g_n=\lfloor\xi(p/q)^n\rfloor$ and $f_n=\{\xi(p/q)^n\}$.
 Since $0\le f_n<1/q$, the integer
 \[
  s_n=qg_{n+1}-pg_n=pf_n-qf_{n+1}
  \quad\text{satisfies}\quad -1<s_n<p/q<2.
 \]
 Thus $s_n\in\{0,1\}$. If $g_m=0$, then $qg_{m+1}=s_m\le1$ forces
-$g_{m+1}=0$ since $q\ge2$. Induction would contradict $g_n\to\infty$.
-Hence every $g_n$ is positive. For $p=9$ and $q=8$ we have $p-q=1$,
-so $(g_n,s_n)_{n\ge0}$ is a positive $(9/8)$-path.
+$g_{m+1}=0$ since $q\ge2$. By induction every later integer part
+would vanish, contradicting $g_n\to\infty$. Hence every $g_n$ is
+positive. For $p=9$ and $q=8$, we have $p-q=1$, so $(g_n,s_n)_{n\ge0}$
+is a positive $(9/8)$-path.
 \end{proof}
 
-The equivalence concerns only this family of escaping orbits.
-Excluding these words would leave other possible escapes and
-nontrivial cycles untreated.
+The equivalence concerns only orbits with these two-block words,
+so excluding them would leave open the possibility of other
+escaping orbits and of nontrivial cycles.
 
 For $x$ as in \cref{cor_ratio_9_8}\textup{(i)} with code $s$,
-a length-$3m$ factor of $w_\infty(x)$ is determined by its
-starting offset in a block and $m+1$ successive digits of $s$.
-Thus $\fc_{w_\infty(x)}(3m)\le3\fc_s(m+1)$ for every $m\ge1$.
-Since $x$ escapes, \cref{cor_structured_words}\textup{(b)} gives
-$\fc_s(m)/m\to\infty$.
+a length-$3m$ factor of $w_\infty(x)$ is determined by its starting
+offset within a block and $m+1$ successive digits of $s$. Hence
+\[
+                   \fc_{w_\infty(x)}(3m)\le3\fc_s(m+1)
+\]
+for every $m\ge1$. Since $x$ escapes, this bound together with
+\cref{cor_structured_words}\textup{(b)} gives
+\[
+                         \fc_s(m)/m\to\infty.
+\]
 
 \begin{remark}[The one-sided condition]\label{rem_ratio_one_sided}
-A particular positive $(9/8)$-path $(h_n,s_n)$ comes from the
-integer parts of a $Z_{9/8}$-number by the preceding construction
+In the preceding carry calculation, a positive $(9/8)$-path
+$(h_n,s_n)$ arises from the integer parts of a $Z_{9/8}$-number
 if and only if
 \[
             \phi_n=\frac19\sum_{j\ge0}s_{n+j}(8/9)^j<1/8
             \qquad\text{for every }n\ge0.
 \]
-Indeed, with $r=9/8$ and the corresponding
-$\vartheta\in\Theta_{9/8}$, the proof of
-\cref{prop_rational_path_dictionary} gives
-$8\vartheta r^n=h_n+\phi_n$ with $0<\phi_n<1$.
-Any $\xi$ having $\lfloor\xi r^n\rfloor=h_n$ for all $n$
-satisfies $|\xi-8\vartheta|r^n<1$ for all $n$, so necessarily
-$\xi=8\vartheta$. Then $\{\xi r^n\}=\phi_n$, giving the
-criterion. Whether the existence of a positive $(9/8)$-path
-would imply the existence of one satisfying this extra bound
-remains open.
+Let $r=9/8$ and let $\vartheta\in\Theta_{9/8}$ correspond to the
+path. The proof of \cref{prop_rational_path_dictionary} gives
+\[
+                      8\vartheta r^n=h_n+\phi_n
+\]
+with $0<\phi_n<1$. Any $\xi$ with $\lfloor\xi r^n\rfloor=h_n$ for
+all $n$ satisfies $|\xi-8\vartheta|r^n<1$ for all $n$. Hence
+$\xi=8\vartheta$. Then $\{\xi r^n\}=\phi_n$, which proves the
+criterion. It remains open whether the existence of a positive
+$(9/8)$-path implies that some positive path satisfies this
+extra bound.
 \end{remark}
 
 \begin{remark}[Sampling every third iterate]\label{rem_ratio_series}
-For any start as in \cref{cor_ratio_9_8}\textup{(i)}, the formula
-for matched pairs gives
+For any start as in \cref{cor_ratio_9_8}\textup{(i)}, the floor
+formula for the block starts gives
 \[
                    T^{3n}x=16\vartheta(9/8)^n+O(1).
 \]
 Since $y/2\le Ty\le2y$ at every positive integer $y$, the two
-intervening sites differ from $T^{3n}x$ by factors between $1/4$ and $4$.
-Thus $(T^t x)^{1/t}\to(9/8)^{1/3}$. By
-\cref{thm_natural_boundary}, the full series $F_x$ has a natural
-boundary at radius $(8/9)^{1/3}$. The series of the block starts
-has radius $8/9$ and satisfies
+intervening iterates differ from $T^{3n}x$ by factors between $1/4$
+and $4$. It follows that
+\[
+                      (T^t x)^{1/t}\to(9/8)^{1/3}.
+\]
+By \cref{thm_natural_boundary}, the full series $F_x$ has a natural
+boundary at radius $(8/9)^{1/3}$. The series of block starts has
+radius $8/9$ and satisfies
 \[
        \sum_{n\ge0}(T^{3n}x)z^n
             =\frac{16\vartheta}{1-(9/8)z}+G(z),
 \]
-where $G$ is holomorphic on $|z|<1$ by the bounded error.
-This series would have just one singularity on its circle of
-convergence, a simple pole at $8/9$.
+where the bounded error makes $G$ holomorphic on $|z|<1$. The
+series of block starts would therefore have only one singularity
+on its circle of convergence, a simple pole at $8/9$.
 \end{remark}
 
 \begin{remark}[The ratio $2187/2048$]\label{rem_ratio_2187_2048}
 For $B_0=11110111000$ and $B_1=11110110100$, the map
 $x\mapsto(x+17)/128$ is a bijection from the positive integers with
-$w_\infty(x)\in\{B_0,B_1\}^{\N}$ onto the positive integers $g_0$
-that begin a sequence of positive integers satisfying
+$w_\infty(x)\in\{B_0,B_1\}^{\N}$ onto the set of initial values $g_0$
+of sequences of positive integers satisfying
 \[
  2048g_{n+1}=2187g_n+s_n,\qquad s_n\in\{0,1\}\quad(n\ge0).
 \]
-Both blocks have seven ones. The first six have positions
-$0,1,2,3,5,6$, and the last has position $7+s$. Thus
+Both blocks have seven ones. The first six occur at positions
+$0,1,2,3,5,6$ and the seventh at position $7+s$. Thus
 \[
  \begin{aligned}
  N(B_s)&=3^6+2\cdot3^5+4\cdot3^4+8\cdot3^3
@@ -358,32 +390,40 @@ $0,1,2,3,5,6$, and the last has position $7+s$. Thus
        &=2363+128s=(2187-2048)\cdot17+128s .
  \end{aligned}
 \]
-Writing $y_n=T^{11n}x$, we obtain by \eqref{two_block_words_criterion}
+With $y_n=T^{11n}x$, the criterion \eqref{two_block_words_criterion}
+gives
 \[
              2048(y_{n+1}+17)=2187(y_n+17)+128s_n .
 \]
-As $2187$ is odd, $128\mid y_n+17$. This gives the recurrence
-for $g_n=(y_n+17)/128$. Conversely $y_n=128g_n-17>0$ recovers the
-blocks by the same criterion. The allowed residues for $g_n$ are
-$0,221\bmod2048$, since $139\cdot221=15\cdot2048-1$.
-Here too the zero code comes from a negative cycle. The identity
-$N(B_0)=(2187-2048)\cdot17$ gives a return at $-17$ with word
-$B_0$ by \cref{lem_cycles_cycle_equation}, corresponding to $g_n=0$.
+Since $2187$ is odd, $128\mid y_n+17$. Division by this common
+factor gives the recurrence for $g_n=(y_n+17)/128$. Conversely,
+setting $y_n=128g_n-17>0$ recovers the blocks by the same criterion.
+The allowed residues for $g_n$ are $0,221\bmod2048$, since
+$139\cdot221=15\cdot2048-1$. The zero code again comes from a
+negative cycle. The identity $N(B_0)=(2187-2048)\cdot17$ gives a
+return at $-17$ with word $B_0$ by \cref{lem_cycles_cycle_equation},
+corresponding to $g_n=0$.
 
-In \eqref{two_block_words_path} the coefficient of $s_n$ for this
-ratio is $139$. Thus the paths obtained here have $h_n=139g_n$.
-Conversely, a positive $(2187/2048)$-path gives such integers $g_n$
-provided $139\mid h_0$. Indeed, $h_{n+1}\equiv h_n\pmod{139}$
-as $2187\equiv2048\pmod{139}$ and $\gcd(2048,139)=1$.
-The correspondence therefore uses the points of
-$\Theta_{2187/2048}$ with $139\mid\lfloor2048\vartheta\rfloor$.
+In \eqref{two_block_words_path}, the coefficient of $s_n$ for this
+ratio is $139$. The corresponding paths therefore have $h_n=139g_n$.
+Conversely, a positive $(2187/2048)$-path gives such a sequence
+of positive integers $g_n$ if $139\mid h_0$. Indeed,
+\[
+                   h_{n+1}\equiv h_n\pmod{139}
+\]
+since $2187\equiv2048\pmod{139}$ and $\gcd(2048,139)=1$.
+The correspondence therefore uses the points of $\Theta_{2187/2048}$
+with $139\mid\lfloor2048\vartheta\rfloor$.
 
 Each such $x$ escapes, since
-$T^{11n+i}x\ge2^{-i}(2187/2048)^nx$ for $0\le i<11$.
-A $Z_{2187/2048}$-number would give the required $g_n$ directly
-by the carry calculation in the proof of \cref{cor_ratio_9_8},
-since $2187<2\cdot2048$. Existence is open. The Collatz
-conjecture would exclude both the starts and the $Z$-numbers.
+\[
+                  T^{11n+i}x\ge2^{-i}(2187/2048)^nx
+\]
+for $0\le i<11$. A $Z_{2187/2048}$-number would give the required
+$g_n$ directly by the carry calculation in the proof of
+\cref{cor_ratio_9_8}, since $2187<2\cdot2048$. Whether such a number
+exists remains open. The Collatz conjecture would exclude both
+these starts and the $Z$-numbers.
 \end{remark}
 
 \begin{remark}[Prior work]\label{rem_ratio_prior_work}
@@ -393,31 +433,32 @@ extensions by Flatto \cite[\S7]{flatto1992} and Flatto, Lagarias
 and Pollington \cite[Proposition~2.1]{flatto1995}. The carries
 $qk_{n+1}-pk_n$ for shifted integer parts occur in Dubickas
 \cite[\S2, (5)]{dubickas2006a}, \cite[(2)--(3)]{dubickas2009a}.
-For $q=2$ and odd $p>2$ both residue classes allow a digit at every
-step. Thus every positive integer is admissible and $\Theta_{p/2}$
-is countably infinite. For $3/2$ this recovers the result of Akiyama,
-Frougny and Sakarovitch \cite[Corollary~4]{akiyama2008a}, since
+For $q=2$ and odd $p>2$, both residue classes allow a digit at
+every step. Thus every positive integer is admissible and
+$\Theta_{p/2}$ is countably infinite. For $3/2$, this recovers the
+result of Akiyama, Frougny and Sakarovitch
+\cite[Corollary~4]{akiyama2008a}, since
 \cref{prop_rational_path_dictionary}\textup{(c)} excludes equality
 at the endpoints. Schleischitz
 \cite[(18) in arXiv:1501.07176v6]{schleischitz2017} attributes
 existence for every odd $p\ge3$ to Dubickas \cite{dubickas2008}.
-The argument leaves the existence of Mahler's $Z$-numbers open.
+This argument leaves open whether Mahler's $Z$-numbers exist.
 
 For $3\le q<p<2q$, the only allowed inputs in
 \eqref{two_block_words_path} have residue $0$ or $q-1$ modulo $q$.
 Since $0\le(p-q)s_n<q$, the next integer is $\lceil ph_n/q\rceil$.
-Dubickas and Mossinghoff \cite[\S1, (1.1)]{dubickas2009c} ask about
-termination of such maps. The ratio $9/8$ is the case $q=8$ of their
-example with $p=q+1$ and these two residues.
-For El Jaouhari's treatment via pairs of odd returns see also
-the comparison in \cref{sec:related_work}.
+Dubickas and Mossinghoff \cite[\S1, (1.1)]{dubickas2009c} ask
+whether such maps terminate. The ratio $9/8$ is the case $q=8$
+of their example with $p=q+1$ and these two residues. For El
+Jaouhari's treatment via pairs of odd returns, see also the
+comparison in \cref{sec:related_work}.
 
-For related connections between $3x+1$ and rational powers see
+For connections between $3x+1$ and rational powers, see
 \cite[\S3.3]{lagarias1985}, \cite[Corollary~4 and Theorem~5]{dubickas2009b},
 \cite{kari2012}, \cite[Corollary~8]{eliahou2025} and the preprint
 \cite[\S3.3]{andrieu2026}. Yolcu, Aaronson and Heule
 \cite[\S4.5, (10) in arXiv:2105.14697v3]{yolcu2023} also use a
-partial map to study avoidance of residue classes by Collatz orbits.
+partial map to study whether Collatz orbits avoid residue classes.
 Their branches are $3h/4$ for $h\equiv0\pmod4$ and $(9h+1)/8$ for
 $h\equiv7\pmod8$.
 \end{remark}

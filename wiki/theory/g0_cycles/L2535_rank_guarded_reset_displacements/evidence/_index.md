@@ -4,7 +4,7 @@ desc: "Exact cyclic identities, joint modular counts, height certificates and fu
 tags: []
 sources: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T10:52:26Z
+updated: 2026-12-22T21:08:03Z
 ---
 
 # theory/g0_cycles/L2535_rank_guarded_reset_displacements/evidence
@@ -50,5 +50,7 @@ states these families and their limits.
 The ordinary signed, multiplier-five and offset-59 controls are
 reconstructed with their native forcing and multiplier. These checks
 do not turn rational finite counts into an ordinary-source existence
-theorem. The claim's uniform conditional proof is in its proof page;
-the universal count remains open in L2536.
+theorem. The [[theory/g0_cycles/L2535_rank_guarded_reset_displacements/_proof|conditional proof]]
+applies whenever a solution exists. The
+[[theory/g0_cycles/L2536_height_guarded_placement_count/_refutation|two zero counts in L2536]]
+come from other rational sources.

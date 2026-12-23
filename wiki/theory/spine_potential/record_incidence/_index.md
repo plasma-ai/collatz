@@ -5,12 +5,18 @@ desc: "Precise consumers, fixed-count arithmetic and scoped obstructions for the
 tags: []
 sources: []
 created: 2026-10-28T03:04:11Z
-updated: 2026-10-28T03:04:11Z
+updated: 2026-12-23T04:56:43Z
 ---
 
 # Restricted two-prime record incidence
 
 [[theory/spine_potential/_index|..]]
+
+[[theory/spine_potential/record_incidence/L14459_counting_sources_for_two_rising_branches/_index|L14459_counting_sources_for_two_rising_branches/]]: The two rising branches admit n steps from at most
+O_K(Y^0.41189683) starts in any interval of length
+Y=K(3/2)^n. The bound uses four groups of parity pieces
+and the rational Subspace Theorem. The linear count at
+the positive origin remains open.
 
 [[theory/spine_potential/record_incidence/L8723_positive_path_exclusion/_index|L8723_positive_path_exclusion/]]: Positive A/B path exclusion.
 

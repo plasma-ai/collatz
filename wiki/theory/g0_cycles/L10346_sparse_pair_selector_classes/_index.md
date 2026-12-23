@@ -15,7 +15,7 @@ tier: 0
 depends_on:
 - L328
 created: '2026-10-29T23:48:52Z'
-updated: 2026-10-30T00:39:06Z
+updated: 2026-12-22T21:09:56Z
 ---
 
 # theory/g0_cycles/L10346_sparse_pair_selector_classes
@@ -32,4 +32,7 @@ The [_proof](_proof.md) separates the height reduction, complete finite remainde
 
 ## Roadmap
 
-These are two unbounded classes of [[theory/g0_cycles/L10345_three_disagreement_pair_selector/_index|the open pair selector]]. The [[research/g0_cycles/shared_integer_values/weighted_thresholds/rotation_pairs/selector_classes/_index|remaining small-gcd multi-descent domain]] still needs a uniform certificate, and flat integer cycles have not been placed in the selector's domain.
+[[theory/g0_cycles/L10345_three_disagreement_pair_selector/_index|L10345]]
+covers up to four disagreements at any displacement, including the
+[[research/g0_cycles/shared_integer_values/weighted_thresholds/rotation_pairs/selector_classes/_index|small-gcd cases with many descents]].
+Neither class argument puts all flat integer cycles in this domain.

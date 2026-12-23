@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-20T04:11:06Z
-updated: 2026-12-20T20:10:44Z
+updated: 2026-12-22T16:11:01Z
 ---
 
 # From the failure bound to the two counts
@@ -24,19 +24,28 @@ the mass each can carry. No independence between them is needed.
 
 ## Which proof to follow
 
-All five proofs use the [direct count](band.md) for small scales
+All six proofs use the [direct count](band.md) for small scales
 and the [harmonic comparison](limit.md) for the natural density.
 For large scales the proofs use the following bounds.
 
 | Input set | Opening | Tree | Density exponent | Timed exponent |
 | --- | --- | --- | ---: | ---: |
+| [Starting deficits](continuation.md) and [pack at level 135000](terminal.md) | [Adaptive sweeps](adaptive.md) | [Height cap 18632](adaptive.md) | 25908 | 26102 |
 | [Two tests per precision](eighteen.md) and [shorter pack](deadline.md) for timing | [Eighteen classes](eighteen.md) | [Height at most 9000](segments.md) | 42608 | 42802 |
 | [Six precisions](receivers.md) and [shorter pack](deadline.md) for timing | [Six-state comparison](six.md) | [Height at most 9000](segments.md) | 48938 | 49132 |
 | [Six precisions](receivers.md) | [Variance tests](variance.md) | [Sum over segments](segments.md) | 97425 | 97619 |
 | Full score set | [Five doublings](opening.md) | [Paired branches](paired.md) | 140795 | 140989 |
 | Selected extensions | [Five odd inversions](sweep.md) | [Individual branches](tree.md) | 164039 | 164233 |
 
-For the first row, use the [native preparation](native.md)
+For the adaptive row, the [binary likelihood inequalities](comparison.md)
+bound the conditional divergence after two sweeps by $45.3792785124$.
+The [continuation test](adaptive.md) has mean exponent greater than
+$45.48381$. Their difference supplies a positive moment even after
+allowing for the random number of available trits. Hölder's inequality
+then gives a reciprocal sum greater than $2^{-25836}$. The limiting
+and timed counts cost another 72 and 266 bits respectively.
+
+For the two-test row, use the [native preparation](native.md)
 and [456-trit preparation](coarse.md) at threshold $4.352$ on
 the [revised calendar](early.md). The [eighteen-class comparison](eighteen.md)
 uses a [common bound on discarded openings](discard.md).
@@ -44,17 +53,17 @@ At 4091 trits and 44795 shortcuts the deficit is at least
 $27444615/65536$ bits. The reciprocal sum costs less than
 $42535.635565$ bits. Add 72 bits for density or 266 for timing.
 
-For the second row, the [tilted variance test](tilted.md) adds
-a third starting table to the two in the third row. The
+For the six-state row, the [tilted variance test](tilted.md) adds
+a third starting table to the two in the variance row. The
 [six-state comparison](six.md) gives $27767429/65536$ bits
 of failure deficit at 4149 trits and 51212 shortcuts. This
 exceeds $423.689075$, enough for the shorter height range.
 The reciprocal sum exceeds $2^{-48865.764035}$. The timed
 clause uses the pack with $2D-B\le26119$ and the [new deadline
 calculation](deadline.md). The limiting clause uses the same
-central mass hypothesis as in the third row.
+central mass hypothesis as in the variance row.
 
-For the third row, use the [six score and counting hypotheses](receivers.md).
+For the variance row, use the [six score and counting hypotheses](receivers.md).
 At each precision the [variance tests](growth.md) apply first
 to a fixed address and then to 600-trit classes. The [quantile
 argument](quantiles.md) and the nested sets give two lists of
@@ -70,9 +79,9 @@ from 4460 to 4630. The reciprocal sum uses the smaller count and
 the deadline uses the larger. All lifts have duration 103757, so
 incomparability is preserved. The reciprocal sum exceeds
 $2^{-97352.2689}$. Add 72 bits in the limit or 266 for the timed
-count to get the third row.
+count.
 
-For the fourth row, start with the [nested sets](nested.md).
+For the full score set, start with the [nested sets](nested.md).
 The [calculation from the opening through the count](opening.md)
 uses the row transport in [the original sweep](sweep.md), with
 [averaged profiles](averaged.md), a [single cutoff loss](tangent.md)
@@ -83,7 +92,7 @@ mass on usable crossings. Equation (4) of [the calculation](opening.md)
 then bounds the reciprocal sum from below by $2^{-140722.977695}$.
 The timing and limiting costs are respectively 266 and 72 bits.
 
-The rest of this page proves the fifth row. It uses the fine
+The rest of this page proves the selected-extension row. It uses the fine
 ledger directly and needs none of the extra nested-set estimates.
 
 ## How much mass survives

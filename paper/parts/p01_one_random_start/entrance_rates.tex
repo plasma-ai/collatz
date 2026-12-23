@@ -1,66 +1,70 @@
 \section{Rates for first entrance}\label{sec:entrance_rates}
 
-A first entrance into $[1,R]$ from above must be a halving.
-It therefore lands in $(R/2,R]$. For example, among the starts
-$1,\ldots,10$ only $1$ and $2$ first enter $[1,5]$ in its lower
-half. Both enter at time zero. Their combined probability is $1/5$,
-whereas the limiting law for this cutoff gives them mass zero.
+A shortcut orbit can first enter $[1,R]$ from above only by halving,
+so it lands in $(R/2,R]$. Among the starts $1,\ldots,10$, only $1$ and
+$2$ first enter $[1,5]$ in its lower half. Both enter at time zero.
+Under uniform sampling these two sites have combined entrance probability
+$1/5$, whereas the limiting law for this cutoff assigns them mass zero.
 
-Write $Y_R=\Lambda_{[1,R]}$ for the first site visited in this
-interval by the shortcut orbit, retaining $\mathrm{none}$ on
-failure. For integer $R\ge1$ and real $h\ge1$ we use
+Write $Y_R=\Lambda_{[1,R]}$ for the first site the shortcut orbit visits
+in this interval, with value $\mathrm{none}$ if the orbit never enters.
+For an integer $R\ge1$ and a real number $h\ge1$, write
 \[
  X=R2^h,\qquad x\text{ of law }\Pr_{\log_2 R+h},\qquad
  \alpha_{R,h}=\mathcal L(Y_R(x)),\qquad \pi_R=\varpi_{[1,R]} .
 \]
-Here $\pi_R$ is the fixed-cutoff limit by
-\cref{landing_law}\textup{(c)}. Put
+For each fixed cutoff, $\pi_R$ is the limiting law by
+\cref{landing_law}\textup{(c)}. To measure the error for large cutoffs
+and the worst error over all cutoffs, set
 \[
  m(h)=\liminf_{R\to\infty}\dTV(\alpha_{R,h},\pi_R),\qquad
  \Delta(h)=\sup_{R\ge1}\dTV(\alpha_{R,h},\pi_R).
 \]
-The lower half of the interval gives
+Testing the two laws on the lower half gives
 \begin{equation}\label{entrance_half}
  \dTV(\alpha_{R,h},\pi_R)
  \ge\frac{\lfloor R/2\rfloor}{\lfloor R2^h\rfloor},
  \qquad m(h)\ge 2^{-h-1}.
 \end{equation}
-Thus it is the gap $h$ between the two logarithmic heights that
-must grow for a uniform estimate.
+Thus uniform convergence in the cutoff requires the gap $h$ between
+the two logarithmic heights to tend to infinity.
 
-At large $h$ the mass in \eqref{entrance_half} is too small to
-give the lower bound of \cref{theorem_entrance_rate}. We will
-look at the location of the entrance within the upper half.
-In logarithmic coordinates the fair walk has displacement
-$-n+\theta j$ after $n$ steps with $j$ upward steps, where
-$\theta=\log_2 3$. Summing over $n$ leaves a rotation by $\theta$
-for each increase of $j$ by one.
-For the upper bound we approximate the weights of these rotations
-by a Gaussian. Its Fourier transform gives the exponential in the
-series below. Interpolating the counts for uniform sampling gives
-the derivative bound that supplies the factor $1/k$ at frequency $k$.
-For the lower bound we choose a single bounded function of the
-entrance site that detects many of these frequencies at once.
+For large $h$, the mass in \eqref{entrance_half} is too small to give
+the lower bound in \cref{theorem_entrance_rate}. We therefore study
+the distribution of entrance sites in the upper half. In logarithmic
+coordinates the fair walk has displacement $-n+\theta j$ after $n$
+steps with $j$ upward steps, where $\theta=\log_2 3$. Summing over $n$
+leaves a rotation modulo one by $\theta$ for each increase of $j$ by one.
+For the upper bound we approximate the rotation weights by a Gaussian.
+Its Fourier transform gives the exponential factor in the series below.
+Interpolating the counts for uniform sampling gives a derivative bound,
+which contributes the factor $1/k$ at frequency $k$. For the lower bound
+we construct a single bounded function of the entrance site that detects
+many of these frequencies at once.
 
 Tao \cite[arXiv:1909.03562v7, Proposition~1.11]{tao2022} compares
-first passage locations for the odd map at two scales of
-logarithmically distributed odd starts. Here the sampling is
-uniform on the integers and we compare with the limit at the
-same cutoff. The lower bound concerns this choice of sampling.
+first passage locations for the odd map at two scales, sampling odd
+starts logarithmically. We sample the integers uniformly and compare
+the entrance law with its limit at the same cutoff. Our lower bound
+concerns this sampling law. The renewal estimate also gives the total
+weight at each date of first entry when each start has weight $1/x$
+(\cref{entrance_level_mass}).
 
 \subsection{The series of rotation frequencies}
 
-Recall $\gamma=1-\theta/2$. For $k\in\Z$
-let $\delta_k=k\theta-\lfloor k\theta+1/2\rfloor$, so that
-$|\delta_k|=\|k\theta\|$ is the distance to the nearest integer.
+Recall that $\gamma=1-\theta/2$. For $k\in\Z$ let
+\[
+ \delta_k=k\theta-\lfloor k\theta+1/2\rfloor,
+\]
+so that $|\delta_k|=\|k\theta\|$ is the distance to the nearest integer.
 Write the series of \cref{theorem_entrance_rate} as
 \[
  a=\frac{\pi^2}{2\gamma^3},\qquad
  d_k(h)=\frac{\exp(-ah\delta_k^2)}{k}\quad(k\ge1),\qquad
  D(h)^2=\sum_{k\ge1}d_k(h)^2 .
 \]
-We first estimate how much the series changes when $h$ decreases
-and how many frequencies suffice to recover its order of magnitude.
+We need to estimate how much the series changes as $h$ decreases and
+to recover its order of magnitude from one frequency per dyadic block.
 
 \begin{lemma}[Size and concentration of the series]\label{entrance_series}
 For $h\ge1$ we have $D(h)\gg h^{-1/2}$ and $D(h)\to0$ as
@@ -81,44 +85,50 @@ $|\delta_q|\le(ah)^{-1/2}$. Then $q\le\lceil\sqrt{ah}\rceil$ and
 
 \begin{proof}
 Partition the circle into $N=\lceil\sqrt{ah}\rceil$ equal arcs.
-Two of $0,\theta,\ldots,N\theta$ lie in the same arc. Their
-difference gives the bound on $q$, so
-$D(h)\ge d_q(h)\ge e^{-1}/q\gg h^{-1/2}$.
-Irrationality and dominated convergence give $D(h)\to0$.
-For $t\ge x$ the derivative of $d_k(t)$ has modulus at most
-$1/(e kx)$ since $s e^{-s}\le1/e$ for $s\ge0$. The triangle
-inequality in $\ell^2$ gives the stated change of height.
+Two of $0,\theta,\ldots,N\theta$ lie in the same arc. The difference
+of their indices gives the bound on $q$, and hence
+\[
+ D(h)\ge d_q(h)\ge e^{-1}/q\gg h^{-1/2}.
+\]
+By irrationality each term tends to zero, and the squared terms are
+bounded by the summable inverse squares. Thus $D(h)\to0$ by dominated
+convergence.
+For $t\ge x$ the derivative of $d_k(t)$ has modulus at most $1/(e kx)$
+since $s e^{-s}\le1/e$ for $s\ge0$. Integrating these bounds and applying
+the triangle inequality in $\ell^2$ gives the estimate for the difference
+of the two norms.
 
-Among any $q$ consecutive indices the points $k\theta$ modulo one
-are separated by more than $(ah)^{-1/2}$ by minimality of $q$.
-For any nonempty subset $I$ of such a block, order the distances
-$|\delta_k|$ on each side of zero separately. After the first
-distance $b$ on that side, the $l$th subsequent one is at least
+Among any $q$ consecutive indices, the points $k\theta$ modulo one are
+separated by more than $(ah)^{-1/2}$, since otherwise the difference
+of two indices would contradict the minimality of $q$. For a nonempty
+subset $I$ of such a block, list the distances $|\delta_k|$ in increasing
+order on each side of zero separately. If the smallest distance on one
+side is $b$, the $l$th subsequent distance on that side is at least
 $b+l/\sqrt{ah}$. Consequently
 \[
  \sum_{k\in I}e^{-2ah\delta_k^2}
  \le 2\left(\sum_{l\ge0}e^{-2l^2}\right)
               \max_{k\in I}e^{-2ah\delta_k^2}.
 \]
-Applying this on $[lq,(l+1)q)$ for $l\ge1$ bounds the sum of
-$d_k(h)^2$ over $k\ge q$ by $O(q^{-2})=O(d_q(h)^2)$.
-On each $I_j$ the factor $k^{-2}$ varies by at most four, so the
-sum there is bounded by a constant times its largest term. The
-last block includes $q$ even when $q$ is a power of two. This
-also accounts for the tail, proving the comparison.
+Apply this estimate on $[lq,(l+1)q)$ for $l\ge1$ and sum over the
+blocks. The sum of $d_k(h)^2$ over $k\ge q$ is then
+$O(q^{-2})=O(d_q(h)^2)$. On each $I_j$ the factor $k^{-2}$ varies by
+a factor of at most four, so the sum on that block is bounded by a
+constant times its largest term. The last block contains $q$ even when
+$q$ is a power of two, so its largest term also controls the tail.
 \end{proof}
 
 \subsection{A quantitative renewal estimate}
 
-For a function of logarithmic height put
+For functions of logarithmic height, define the averaging operator
 \[
  (\mathcal P f)(t)=\tfrac12\bigl(f(t-1)+f(t+\theta-1)\bigr).
 \]
-The renewal sum in \cref{first_arrivals_uniform_renewal} gives a
-limit for compactly supported tests. To obtain the rate we group
-the sum by the number of upward steps and use one derivative of
-the test. Control of that derivative in mean square will suffice
-also for the lower bound.
+The renewal sum in \cref{first_arrivals_uniform_renewal} gives a limit
+for compactly supported test functions. To obtain a rate, we group the
+terms by the number of upward steps. A mean square bound on the first
+derivative of the test function suffices for this argument and for the
+lower bound.
 
 \begin{proposition}[Renewal with a summable error]\label{entrance_renewal}
 Suppose $f:[2,\infty)\to\C$ is locally absolutely continuous and
@@ -133,10 +143,10 @@ Then $f(\infty)=\lim_{t\to\infty}f(t)$ exists and
 \end{proposition}
 
 \begin{proof}
-We cut off $f$ below a height $r$. Only the terms near the cut
-need an accurate renewal estimate. Their periodization has a
-square-integrable derivative, which gives the weight $1/k$ in
-$d_k$ after Fourier expansion.
+We cut off $f$ below height $r$. Only the contribution from a neighborhood
+of the cutoff requires a precise renewal estimate. Its periodization has
+a square-integrable derivative, which supplies the factor $1/k$ in $d_k$
+after Fourier expansion.
 
 \paragraph{The cutoff.}
 Extend $f$ by its value at $2$ to the left. For $r\ge4$ let
@@ -145,96 +155,112 @@ $F(x)=f(r+x)$ and $\chi(x)=\min(1,\max(0,x))$. Then
  (I-\mathcal P)(\chi F)=b_r+\chi(I-\mathcal P)F,\qquad
  b_r=\chi\mathcal P F-\mathcal P(\chi F).
 \]
-The function $b_r$ is an average of
-$(\chi(x)-\chi(x+s))F(x+s)$ for $s=-1,\theta-1$. It vanishes
-outside $[1-\theta,2]\subset[-1,2]$. The product rule gives
-$\|b_r\|_\infty+\|b_r'\|_2\ll B$ uniformly in $r$.
+At each point, $b_r$ is the average of $(\chi(x)-\chi(x+s))F(x+s)$
+over $s=-1,\theta-1$. It vanishes outside $[1-\theta,2]\subset[-1,2]$.
+The product rule gives
+\[
+ \|b_r\|_\infty+\|b_r'\|_2\ll B
+\]
+uniformly in $r$.
 
-The walk has mean increment $-\gamma<0$, so
-$\mathcal P^n(\chi F)(x)\to0$ by bounded convergence. Sum the
-identity after applying $\mathcal P^n$ for $n\ge0$.
-Both sums on the right converge absolutely by
-\cref{walk_averaging}\textup{(a)}. Indeed the first uses only
-a bounded interval. For the second, the expected number of visits
-to each $[l,l+1)$ is $O(1)$, and on that interval for $l\ge0$
-the summand before averaging is $O(B(r+l)^{-2})$. Telescoping gives
+The walk has mean increment $-\gamma<0$, so bounded convergence gives
+$\mathcal P^n(\chi F)(x)\to0$. Apply $\mathcal P^n$ to the cutoff
+identity and sum over $n\ge0$. Both series on the right converge
+absolutely by \cref{walk_averaging}\textup{(a)}. The first involves only
+visits to a bounded interval. For the second, the expected number of
+visits to each $[l,l+1)$ is $O(1)$, and for $l\ge0$ the function being
+averaged is $O(B(r+l)^{-2})$ on this interval. Summing these bounds
+and telescoping the left side gives
 \begin{equation}\label{entrance_cutoff}
  f(r+x)=\sum_{n\ge0}\mathcal P^n b_r(x)+O(B/r)\qquad(x\ge1).
 \end{equation}
 
 \paragraph{Grouping by the upward count.}
-Put $H(u)=\sum_{n\in\Z} b_r(u-n)$. This function has period one,
-is absolutely continuous on $[0,1]$ and satisfies
-$\|H\|_\infty+\|H'\|_{L^2([0,1])}\ll B$. For $x>2$ define
+The function
+\[
+ H(u)=\sum_{n\in\Z} b_r(u-n)
+\]
+has period one, is absolutely continuous on $[0,1]$ and satisfies
+$\|H\|_\infty+\|H'\|_{L^2([0,1])}\ll B$. For $x>2$ define the
+Gaussian weight
 \[
  W_x(t)=\sqrt{\frac{2\gamma}{\pi x}}\,
         \exp\left(-\frac{2\gamma^3}{x}
                        \left(t-\frac{x}{2\gamma}\right)^2\right).
 \]
-We claim that, uniformly in $r$ as $x\to\infty$,
+We will show that, uniformly in $r$ as $x\to\infty$,
 \begin{equation}\label{entrance_gaussian}
  \sum_{n\ge0}\mathcal P^n b_r(x)
    =\sum_{j\in\Z}W_x(j)H(x+j\theta)+O(B/\sqrt x).
 \end{equation}
 
-The weight at $u=x-n+j\theta$ on the left is
-$p_n(j)=2^{-n}\binom nj$ for $0\le j\le n$. For fixed $j\ge0$
-at most four integers $n$ give $u\in[-1,2]$, and all satisfy
-$n\ge j$ since $x>2$ and $\theta>1$. Write
+On the left, the term at $u=x-n+j\theta$ has binomial weight
+$p_n(j)=2^{-n}\binom nj$ for $0\le j\le n$. For fixed $j\ge0$ at most
+four integers $n$ satisfy $u\in[-1,2]$. All satisfy $n\ge j$ since
+$x>2$ and $\theta>1$. Write
 \[
  z=\frac{j-x/(2\gamma)}{\sqrt x},\qquad
  n=\frac{x}{\gamma}+\theta z\sqrt x-u,\qquad
  d=j-\frac n2=\gamma z\sqrt x+\frac u2 .
 \]
 For $|z|\le x^{1/12}$ we have $n\asymp x$ and
-$|d|\ll x^{7/12}=o(n^{3/5})$. The fair case of
-Stirling's estimate in the proof of
-\cref{lem_binomial_estimates}\textup{(ii)} gives
+$|d|\ll x^{7/12}=o(n^{3/5})$. For the fair binomial law, Stirling's
+estimate from the proof of \cref{lem_binomial_estimates}\textup{(ii)}
+gives
 \begin{align*}
  \ln p_n(j)
  &=\tfrac12\ln\frac{2}{\pi n}-\frac{2d^2}{n}
        +O\left(\frac1n+\frac{d^2}{n^2}+\frac{d^4}{n^3}\right)\\
  &=\ln W_x(j)+O\left(\frac{1+|z|^3}{\sqrt x}\right).
 \end{align*}
-Indeed the entropy term is even about $1/2$, and the prefactor
-involves $j(n-j)=n^2/4-d^2$. In the second line,
-$n/(x/\gamma)=1+O(|z|/\sqrt x+1/x)$ and
-$d^2=\gamma^2z^2x+O(|z|\sqrt x+1)$. The error is uniformly $o(1)$,
-so it also bounds the relative error up to an absolute factor.
-Summing costs $O(B/\sqrt x)$ since
-$\sum_j W_x(j)(1+|z|^3)\ll1$ by comparison on unit intervals of $z$.
+The first line uses the symmetry of the entropy term about $1/2$ and
+the identity $j(n-j)=n^2/4-d^2$ in the prefactor. For the second line
+we use $n/(x/\gamma)=1+O(|z|/\sqrt x+1/x)$ and
+$d^2=\gamma^2z^2x+O(|z|\sqrt x+1)$. The logarithmic error is uniformly
+$o(1)$, so exponentiation gives the same bound up to an absolute factor
+for the relative error. The total error is $O(B/\sqrt x)$ since
+\[
+ \sum_j W_x(j)(1+|z|^3)\ll1
+\]
+by comparison on unit intervals of $z$.
 
 For $|z|>x^{1/12}$ and $0\le j\le4x/\gamma$ we have
 $n\asymp x$ and $|d|\gg |z|\sqrt x$. For larger $j$ we have
-$n\ll j$ and $d\gg j$. By \cref{lem_binomial_estimates}\textup{(iii)}
-the respective bounds for $p_n(j)$ are $O(e^{-c z^2})$ and
-$O(e^{-c j})$. Their sums and the corresponding Gaussian tails
-are $O(xe^{-c' x^{1/6}})$. Extending $W_x(j)$ to negative $j$
-costs exponentially little. Summing $b_r(u)$ over $n$ at fixed
-$j$ now gives $H(x+j\theta)$, proving \eqref{entrance_gaussian}.
+$n\ll j$ and $d\gg j$. By \cref{lem_binomial_estimates}\textup{(iii)},
+the bounds for $p_n(j)$ in the two ranges are $O(e^{-c z^2})$ and
+$O(e^{-c j})$, respectively. Their sums and the corresponding Gaussian
+tails are $O(xe^{-c' x^{1/6}})$. Extending the sum of $W_x(j)$ to
+negative $j$ adds an exponentially small error. Summing $b_r(u)$ over
+$n$ at fixed $j$ now gives $H(x+j\theta)$, proving
+\eqref{entrance_gaussian}.
 
 \paragraph{The Fourier coefficients.}
-Use $\mathrm e(t)=\exp(2\pi\mathrm i t)$ and
-$\widehat H(k)=\int_0^1 H(u)\mathrm e(-ku)\,du$.
-Parseval gives
-$\sum_k 4\pi^2 k^2|\widehat H(k)|^2=\|H'\|_2^2$.
-Thus the Fourier series of $H$ converges absolutely by
-Cauchy--Schwarz and represents $H$ everywhere by continuity.
+With $\mathrm e(t)=\exp(2\pi\mathrm i t)$, write
+\[
+ \widehat H(k)=\int_0^1 H(u)\mathrm e(-ku)\,du.
+\]
+Parseval's identity for the derivative gives
+\[
+ \sum_k 4\pi^2 k^2|\widehat H(k)|^2=\|H'\|_2^2.
+\]
+By Cauchy--Schwarz the Fourier series of $H$ converges absolutely,
+and by continuity it represents $H$ everywhere.
 In \eqref{entrance_gaussian} the multiplier of $\widehat H(k)$ is
 \begin{align*}
  M_k&=\sum_{j\in\Z} W_x(j)\mathrm e(kx+kj\theta)\\
     &=\frac1\gamma\sum_{m\in\Z} e^{-ax(k\theta-m)^2}
        \mathrm e\left(kx+\frac{(k\theta-m)x}{2\gamma}\right).
 \end{align*}
-The second equality is Poisson summation for the Gaussian.
-Indeed $W_x$ has integral $1/\gamma$ and after normalization
-has mean $x/(2\gamma)$ and variance $x/(4\gamma^3)$.
-Its Fourier transform at $\xi$ therefore has modulus
-$\gamma^{-1}e^{-ax\xi^2}$, giving the constant $a$ above.
+The second equality follows by Poisson summation. The Gaussian $W_x$
+has integral $1/\gamma$ and, after normalization, mean $x/(2\gamma)$
+and variance $x/(4\gamma^3)$. Its Fourier transform at $\xi$ therefore
+has modulus $\gamma^{-1}e^{-ax\xi^2}$, which accounts for the constant
+$a$ in the series.
 
-We have $M_0=1/\gamma+O(e^{-ax})$. On each side of $k\theta$
-the distances to the integers are at least $|\delta_k|+l$,
-in order from $l=0$. Hence $|M_k|\ll e^{-ax\delta_k^2}$, and
+The zero frequency gives $M_0=1/\gamma+O(e^{-ax})$. On each side of
+$k\theta$, list the distances to the integers in increasing order.
+The distances are bounded below by $|\delta_k|+l$, starting at $l=0$.
+Hence $|M_k|\ll e^{-ax\delta_k^2}$, and Cauchy--Schwarz gives
 \[
  \sum_{k\ne0}|M_k\widehat H(k)|
  \le \left(\sum_{k\ne0}\frac{|M_k|^2}{4\pi^2k^2}\right)^{1/2}
@@ -248,30 +274,32 @@ Since $\widehat H(0)=\int_\R b_r$, \cref{entrance_series} and
        \ll B\bigl(D(x)+1/r\bigr)
 \]
 for large $x$, uniformly in $r\ge4$. For fixed $r$ the limiting
-oscillation is $O(B/r)$ since $D(x)\to0$. Letting $r$ grow gives
-the Cauchy criterion. Finally take $r=\sqrt h$ and $x=h-r$ for
-large $h$. Compare $f(h)$ and its limit with the same integral.
-Both $D(h-r)$ and $1/r$ are $O(D(h))$ by \cref{entrance_series}.
-Bounded $h\ge2$ follows from $|f|\le B$ and the lower bound on $D$.
+oscillation of the function is $O(B/r)$ since $D(x)\to0$. Letting $r$
+tend to infinity proves convergence by the Cauchy criterion. Take
+$r=\sqrt h$ and $x=h-r$ for large $h$. We compare $f(h)$ and its limit
+with the same integral. Here $D(h-r)$ and $1/r$ are
+$O(D(h))$ by \cref{entrance_series}. For bounded $h\ge2$, the estimate follows
+from $|f|\le B$ and the lower bound on $D$.
 \end{proof}
 
 \subsection{Uniformity in the stopping set}
 
-The error in \cref{one_step_averaging} decays faster than any
-inverse power of the gap in height. The renewal estimate thus
-sets the rate even when the stopping set extends far above the
-sampling interval.
+The error in \cref{one_step_averaging} decays faster than any inverse
+power of the height gap. The renewal estimate therefore determines
+the rate even for a stopping set with sites far above the sampling
+interval.
 
 \begin{proposition}[Upper bound for sparse defects]\label{entrance_upper}
-Let $u\ge0$, $K\ge1$, $0<\epsilon\le1$ and let $G$ have countable
-range on the positive integers. Suppose $G(Tx)=G(x)$ off a set
-$E$ satisfying
+Let $u\ge0$, $K\ge1$ and $0<\epsilon\le1$. Let $G$ be a function on
+the positive integers with countable range. Suppose $G(Tx)=G(x)$
+outside a set $E$ satisfying
 \[
  \#(E\cap[1,N])\le K2^{\epsilon u}N^{1-\epsilon}
  \qquad(N\ge1).
 \]
-Write $\xi_h$ for the law of $G$ under $\Pr_{u+h}$. With $G$ and
-$u$ fixed, there is a probability limit $\xi_\infty$ with
+Write $\xi_h$ for the law of $G$ under $\Pr_{u+h}$. For fixed $G$
+and $u$, these laws converge to a probability measure $\xi_\infty$
+with
 \[
  \dTV(\xi_h,\xi_\infty)\ll_{K,\epsilon} D(h)
  \qquad(h\ge1).
@@ -287,55 +315,59 @@ with an absolute constant.
 \end{proposition}
 
 \begin{proof}
-For an event $A$ in the range of $G$ the probability $\xi_t(A)$
-is a step function of $t$. To apply \cref{entrance_renewal} put
-$X_t=2^{u+t}$ and take
+For any event $A$ in the range of $G$, the probability $\xi_t(A)$ is
+a step function of $t$. To apply \cref{entrance_renewal}, set $X_t=2^{u+t}$
+and interpolate the count by defining
 \[
  f(t)=\frac1{X_t}\int_0^{X_t}\ind_A(G(\lceil y\rceil))\,dy .
 \]
-Conditioning on $y\le\lfloor X_t\rfloor$ changes this probability
-by at most $1/X_t$ and gives $\xi_t(A)$. The function $f$ is
-locally absolutely continuous with
+Conditioning on $y\le\lfloor X_t\rfloor$ changes the probability by
+at most $1/X_t$ and gives $\xi_t(A)$. The interpolated function $f$
+is locally absolutely continuous with
 \[
  f'(t)=(\ln2)\bigl(\ind_A(G(\lceil X_t\rceil))-f(t)\bigr)
  \quad\text{almost everywhere}.
 \]
 In particular $|f'|\le\ln2$ almost everywhere, uniformly in $A$.
 
-By \cref{one_step_averaging}\textup{(c)} with exponent two at
-height $u+t$, the error in averaging $\xi_t(A)$ at the two
-shifted heights is $O_{K,\epsilon}(t^{-2})$. Rounding at all three
-heights costs $O(2^{-u-t})$. Thus \cref{entrance_renewal} applies
-with $B\ll_{K,\epsilon}1$, and for $t\ge h\ge2$,
+By \cref{one_step_averaging}\textup{(c)} with exponent two at height
+$u+t$, the difference between $\xi_t(A)$ and the average of the
+probabilities at the two shifted heights is $O_{K,\epsilon}(t^{-2})$.
+Rounding at all three heights adds an error of $O(2^{-u-t})$. Thus
+\cref{entrance_renewal} applies with $B\ll_{K,\epsilon}1$. For
+$t\ge h\ge2$ we obtain
 \[
  |\xi_t(A)-\xi_h(A)|\ll_{K,\epsilon}D(h)
 \]
-by monotonicity of $D$ and \cref{entrance_series}. Taking the
-supremum over $A$ gives a Cauchy family in the first norm. Its
-limit is a probability by completeness of $\ell^1$. Let $t$ tend
-to infinity and use boundedness for $1\le h<2$.
+by monotonicity of $D$ and \cref{entrance_series}. Taking the supremum
+over $A$ shows that the laws form a Cauchy family in the first norm.
+Completeness of $\ell^1$ gives a limit, which is a probability measure
+since convergence in this norm preserves positivity and total mass.
+Letting $t$ tend to infinity proves the estimate, with boundedness
+covering $1\le h<2$.
 
-The function $\Lambda_F$ is unchanged by the first step outside
-$F$, including on paths avoiding $F$. Use $K=\epsilon=1$.
-For $\Lambda_F^*$ use $E=\heads_0\cup F$ by
-\cref{stopped_label,label_facts}. For the absolute $\epsilon_0$
-of \cref{label_facts}\textup{(e)},
+The first step preserves $\Lambda_F$ outside $F$, including on paths
+that avoid $F$, so we may take $K=\epsilon=1$. For $\Lambda_F^*$ we
+may take $E=\heads_0\cup F$ by \cref{stopped_label,label_facts}.
+For the absolute $\epsilon_0$ of \cref{label_facts}\textup{(e)},
 \[
  \#(E\cap[1,N])\ll N^{1-\epsilon_0}+\min(N,2^u)
                   \ll 2^{\epsilon_0u}N^{1-\epsilon_0}.
 \]
-This also proves convergence in \cref{landing_law}\textup{(a), (c)}
-and gives the same limits by uniqueness.
+This proves convergence in \cref{landing_law}\textup{(a), (c)} as
+well. Uniqueness identifies the limits.
 \end{proof}
 
-In particular $\Delta(h)\ll D(h)$ by taking $u=\log_2 R$.
-Applying functions to the stopped label contracts total variation.
+In particular, $\Delta(h)\ll D(h)$ on taking $u=\log_2 R$. Applying
+a function to the stopped label cannot increase total variation.
 Thus the laws in \cref{landing_law} and the joint law in
 \cref{landing_law_uses} have error $O(D(h))$ for $\#F\le2^u$.
 
 \begin{corollary}[Rates for densities]\label{entrance_densities}
-Let $u\ge0$ and $h\ge1$. Every mark $f$ with $\#F_f\le2^u$
-satisfies $|\E_{u+h} f(x)-d(f)|\ll\|f\|_\infty D(h)$.
+Let $u\ge0$ and $h\ge1$. Every mark $f$ with $\#F_f\le2^u$ satisfies
+\[
+ |\E_{u+h} f(x)-d(f)|\ll\|f\|_\infty D(h).
+\]
 In particular, for every real $X\ge2$,
 \[
  \sup_{y\ge1}\left|\frac{\#(P(y)\cap[1,X])}{X}-d(y)\right|
@@ -347,17 +379,18 @@ The implied constants are absolute.
 \end{corollary}
 
 \begin{proof}
-Take $F=F_f$. By \cref{landing_law}\textup{(d)} the mean error
-is at most $2\|f\|_\infty$ times the stopped label distance in
-\cref{entrance_upper}. For the densities take $u=0$ and $h=\log_2 X$.
+Take $F=F_f$. By \cref{landing_law}\textup{(d)}, the mean error is at
+most $2\|f\|_\infty$ times the distance between the stopped label laws
+in \cref{entrance_upper}. For the density estimates, take $u=0$ and
+$h=\log_2 X$.
 The only possible defect of $\ind_{P(y)}$ is $y$, and the indicator
 of an invariant set has no defects. Replacing $\lfloor X\rfloor$
 by $X$ in either denominator costs at most $1/X\ll D(h)$ by
 \cref{entrance_series}.
 \end{proof}
 
-These absolute errors give no bound on the time needed to visit
-$y$. In particular they do not decide whether $d(1)=1$.
+These estimates on absolute errors give no bound on the time to visit
+$y$. In particular, they leave open whether $d(1)=1$.
 
 \begin{corollary}[Growing cutoffs]\label{entrance_cutoffs}
 Let $x$ be uniform on the positive integers through $X$, and let
@@ -367,36 +400,39 @@ $R=R(X)$ be a positive integer. As $X\to\infty$,
      \longrightarrow0
  \quad\Longleftrightarrow\quad R=o(X).
 \]
-The criterion is the same for $F=[1,R]$ alone, and in both cases
-for the stopped labels and their own limits.
+The same criterion holds for $F=[1,R]$ alone. In both statements it
+also applies to the stopped labels with their respective limiting laws.
 \end{corollary}
 
 \begin{proof}
-For $R=o(X)$ use \cref{entrance_upper} with $h=\log_2(X/R)\to\infty$.
-Conversely for $F=[1,R]$ the lower half in \eqref{entrance_half}
-has mass $\lfloor\min(X,R/2)\rfloor/\lfloor X\rfloor$ against
-zero in the limit law for that $R$. This mass can tend to zero
-only if $R=o(X)$. Since
-$\Lambda_F(x)=\Lambda_F(\Lambda_F^*(x))$ by \cref{landing_law},
-the stopped label distance is at least the entrance distance.
+When $R=o(X)$, \cref{entrance_upper} applies with
+$h=\log_2(X/R)\to\infty$. Conversely, for $F=[1,R]$, the lower half
+in \eqref{entrance_half} has probability
+\[
+ \lfloor\min(X,R/2)\rfloor/\lfloor X\rfloor
+\]
+in the sample and probability zero under the limiting law for that
+$R$. The sample probability can tend to zero only if $R=o(X)$.
+Since $\Lambda_F(x)=\Lambda_F(\Lambda_F^*(x))$ by \cref{landing_law},
+the distance between the stopped label laws is at least the distance
+between the entrance laws.
 \end{proof}
 
-There is no positive lower bound for every set of a given size.
-For each $X$ take $R$ distinct multiples of three above $X$. Each can be
-reached only from its doublings by \cref{label_facts}\textup{(d)}.
-Their union of predecessor sets misses the entire sample and
-has density zero. Both entrance laws put all mass at
-$\mathrm{none}$.
+No positive lower bound holds for every set of a given size. For each
+$X$, take $R$ distinct multiples of three above $X$. By
+\cref{label_facts}\textup{(d)}, each can be reached only from its
+successive doublings. The union of their predecessor sets misses the
+entire sample and has density zero. The sample and limiting entrance
+laws both put all their mass at $\mathrm{none}$.
 
 \subsection{The correction at a first visit}
 
-The first entrance into a small interval can lose the information
-that a path visits a larger target. For example, the starts
-$5$ and $1$ both reach $1$, since $5\to8\to4\to2\to1$. Only the
-first passes through $5$, as $1\to2\to1$. Stopping on $\{1,5\}$
-preserves this distinction. In general we insert the target $y$
-in the stopping set and estimate the correction incurred before
-the stop.
+The first entrance into a small interval need not reveal whether the
+orbit visits a larger target. For example, the starts $5$ and $1$
+both reach $1$, since $5\to8\to4\to2\to1$. Only the first visits $5$,
+since $1\to2\to1$. Stopping on $\{1,5\}$ preserves this distinction.
+In general we add the target $y$ to the stopping set and estimate the
+correction accumulated before the stop.
 
 \begin{proposition}[Uniform interval error]\label{entrance_marks}
 For $X\ge2$ let $x$ be uniform on the positive integers up to $X$.
@@ -408,9 +444,12 @@ Let $\mu_y^{\log}$ be the image of the measure $\mu_y$ of
            -\mu_y^{\log}(I)\right|
  \ll D(\log_2 X).
 \]
-The suprema are over all positive integer targets and all real
+The suprema range over all positive integer targets and all real
 intervals with either endpoint convention. Equivalently, the same
-bound holds for $D_x^{(y)}=x3^{J_t(x)}/(2^ty)=2^{-\mathcal E_t(x)}$
+bound holds for
+\[
+ D_x^{(y)}=x3^{J_t(x)}/(2^ty)=2^{-\mathcal E_t(x)}
+\]
 with the measure $\mu_y$, where $t=t_y(x)$ on $x\in P(y)$.
 \end{proposition}
 
@@ -420,74 +459,85 @@ Let $v=\log_2 X$ be large and set
  r=\sqrt v,\qquad R=\lfloor2^r\rfloor-1,\qquad
  F=\{1,\ldots,R\}\cup\{y\}.
 \]
-In all cases $\#F\le2^r$, even for $y>X$. Put $z=\Lambda_F(x)$
-and interpret $z\in P(y)$ as false for $z=\mathrm{none}$.
-Since $y\in F$, we have $x\in P(y)$ exactly when $z\in P(y)$.
-On these paths $t_y(x)=t_F(x)+t_y(z)$, so the product formula
-in \cref{def_state_offset_correction} gives
-$D_x^{(y)}=D_x^{(z)}D_z^{(y)}$.
+We have $\#F\le2^r$ even when $y>X$. Write $z=\Lambda_F(x)$ and
+interpret $z\in P(y)$ as false for $z=\mathrm{none}$. Since $y\in F$,
+we have $x\in P(y)$ exactly when $z\in P(y)$. On these paths
+$t_y(x)=t_F(x)+t_y(z)$, so the product formula in
+\cref{def_state_offset_correction} gives
+\[
+ D_x^{(y)}=D_x^{(z)}D_z^{(y)}.
+\]
 
-For $x\in P(y)$ the departures before the stop exceed $R$ and
-are distinct. A repetition would trap the orbit in a cycle
-disjoint from $F$. Thus
-\cref{lemma_reciprocal_bound_distinct_sites} gives, for absolute
-$C,\beta>0$,
+For $x\in P(y)$, the sites visited before the stop all exceed $R$
+and are distinct. A repetition would trap the orbit in a cycle
+disjoint from $F$. Thus \cref{lemma_reciprocal_bound_distinct_sites}
+gives, for absolute $C,\beta>0$,
 \[
  0\le D_z^{(y)}-D_x^{(y)}
  \le 1-D_x^{(z)}
  \le\sum_{i<t_F(x)}\frac1{3T^ix}\le C R^{-\beta}=:\delta .
 \]
-Indeed each odd departure at $w$ contributes a factor $3w/(3w+1)$
-to $D_x^{(z)}$. The empty prefix is allowed.
+Each odd departure from $w$ contributes a factor $3w/(3w+1)$ to
+$D_x^{(z)}$. The product is empty if the orbit stops immediately.
 
-Keep $F$ and $y$ fixed for the moment. For a uniform start up to
-an auxiliary cutoff $Y$ write
+With $F$ and $y$ fixed, consider a uniform start up to an auxiliary
+cutoff $Y$ and write
 \begin{align*}
  A_Y(s)&=\Pr\{x\in P(y),\ D_x^{(y)}\le s\},\\
  \widetilde A_Y(s)&=\Pr\{z\in P(y),\ D_z^{(y)}\le s\}.
 \end{align*}
-Then $\widetilde A_Y(s)\le A_Y(s)\le\widetilde A_Y(s+\delta)$.
+The bound on the correction gives
+\[
+ \widetilde A_Y(s)\le A_Y(s)\le\widetilde A_Y(s+\delta).
+\]
 As $Y\to\infty$,
-$A_Y(s)\to A(s)=\mu_y((-\infty,s])$ at every $s$ by
-\cref{first_visit_series}, since $\mu_y$ is atomless and the
-normalization by $\lfloor Y\rfloor$ costs at most $1/Y$.
-Also $\widetilde A_Y(s)$ tends to the corresponding probability
-$\widetilde A(s)$ under $\varpi_F$. Thus
-$\widetilde A(s)\le A(s)\le\widetilde A(s+\delta)$.
+\[
+ A_Y(s)\to A(s)=\mu_y((-\infty,s])
+\]
+at every $s$ by \cref{first_visit_series}, since $\mu_y$ is atomless
+and normalization by $\lfloor Y\rfloor$ changes the mass by at most
+$1/Y$. Also, $\widetilde A_Y(s)$ tends to the corresponding probability
+$\widetilde A(s)$ under $\varpi_F$. Passing to the limit gives
+\[
+ \widetilde A(s)\le A(s)\le\widetilde A(s+\delta).
+\]
 
-At the original $X$, \cref{entrance_upper} with $u=r$ gives
-$\sup_s|\widetilde A_X(s)-\widetilde A(s)|\ll D(v-r)$.
-Combining both pairs of inequalities yields
+At the original cutoff $X$, \cref{entrance_upper} with $u=r$ gives
+\[
+ \sup_s|\widetilde A_X(s)-\widetilde A(s)|\ll D(v-r).
+\]
+Combining this estimate with the finite and limiting inequalities gives
 \[
  A(s-\delta)-O(D(v-r))\le A_X(s)
        \le A(s+\delta)+O(D(v-r)).
 \]
-The uniform interval bound $\mu_y(I)\ll |I|^\eta$ of
-\cref{first_visit_series} uses the reciprocal tail in
+The uniform interval bound $\mu_y(I)\ll |I|^\eta$ in
+\cref{first_visit_series} follows from the reciprocal tail in
 \cref{first_visit_minima} and the offset estimate in
-\cref{strict_bands_measure}. It holds also for $3\mid y$, when
-$\mu_y=0$. Therefore, uniformly in $s,y$,
+\cref{strict_bands_measure}. The bound also holds for $3\mid y$,
+when $\mu_y=0$. Applying it to the shifts gives, uniformly in $s,y$,
 \[
  |A_X(s)-A(s)|\ll D(v-r)+\delta^\eta\ll D(v)
 \]
-by \cref{entrance_series} and $R\asymp2^{\sqrt v}$. Subtraction
-and left limits give every interval, including singletons.
-The logarithmic change of variable is monotone. Bounded $v\ge1$
+by \cref{entrance_series} and $R\asymp2^{\sqrt v}$. Differences of
+values at the endpoints, with left limits where needed, give the
+bound for every interval, including singletons. Monotonicity transfers
+the bound to the logarithmic variable. For bounded $v\ge1$ the estimate
 follows from \cref{entrance_series}.
 \end{proof}
 
-The estimate sums over all dates and precedes any normalization
-by the probability of a visit. When $d(y)>0$, the finite samples
-are atomic and their limit is atomless, so convergence on intervals
-cannot be strengthened to total variation.
+The estimate sums over all dates without dividing by the probability
+of a visit. When $d(y)>0$, the empirical measures are atomic and the
+limiting measure is atomless, so convergence on intervals cannot be
+strengthened to convergence in total variation.
 
 \subsection{A limit as the cutoff grows}
 
-We turn to the lower bound. Keep $h$ fixed and let $R$ tend to
-infinity. After division by $R$, any fixed number of shortcut
-steps from a uniform start has a limit given by independent fair
-multipliers $1/2$ and $3/2$. In this model we can calculate the
-expectation of certain powers at first entrance exactly.
+For the lower bound, fix $h$ and let $R$ tend to infinity. After
+division by $R$, the path from a uniform start over any fixed number
+of shortcut steps converges in law to a path with independent fair
+multipliers $1/2$ and $3/2$. In this model we can compute the
+expectations of certain powers at first entrance exactly.
 
 Let $L_0=0$ and let $L_n$ have independent increments taking the
 values $-1,\theta-1$ with equal probabilities. For a logarithmic
@@ -495,8 +545,8 @@ starting height $u$ put
 \[
  \tau_u=\min\{n\ge0:u+L_n\le0\}.
 \]
-Negative drift makes this time finite almost surely. For
-$\psi\in C([-1,0],\C)$ extend $\psi$ by zero off $[-1,0]$ and put
+The negative drift makes this stopping time finite almost surely.
+For $\psi\in C([-1,0],\C)$, extend $\psi$ by zero off $[-1,0]$ and set
 \[
  \psi^{(R)}(y)=\psi(\log_2(y/R)),\qquad
  \psi^{(R)}(\mathrm{none})=0 .
@@ -506,9 +556,9 @@ For the model define
  G_\psi(u)=\E\psi(u+L_{\tau_u}),\qquad
  f_\psi(t)=(\ln2)\int_{-\infty}^t2^{u-t}G_\psi(u)\,du .
 \]
-The second expression averages over a starting point $2^u$
-uniform on $(0,2^t]$. For a law $\xi$ write $\xi(\psi^{(R)})$ for the
-expectation of the test.
+The second expression averages the first over a starting point $2^u$
+uniformly distributed on $(0,2^t]$. For a law $\xi$, write
+$\xi(\psi^{(R)})$ for the expectation of the test function.
 
 \begin{lemma}[Two bounds on the limiting difference]\label{entrance_walk}
 For every such $\psi$ the limit $f_\psi(\infty)$ exists. At each
@@ -517,7 +567,10 @@ fixed $h\ge1$,
  \lim_{R\to\infty}\alpha_{R,h}(\psi^{(R)})=f_\psi(h),\qquad
  \lim_{R\to\infty}\pi_R(\psi^{(R)})=f_\psi(\infty).
 \]
-The linear functional $\beta_h(\psi)=f_\psi(h)-f_\psi(\infty)$
+The linear functional
+\[
+ \beta_h(\psi)=f_\psi(h)-f_\psi(\infty)
+\]
 satisfies
 \[
  |\beta_h(\psi)|\ll D(h)\|\psi\|_2,\qquad
@@ -527,25 +580,25 @@ where the norms are on $[-1,0]$.
 \end{lemma}
 
 \begin{proof}
-Fix a horizon $n$. By \cref{lemma_parity_bijection}, each parity
-word of length $n$ occurs on one residue class modulo $2^n$.
-As $R\to\infty$ each class has share tending to $2^{-n}$, and
-within each class $x/R$ tends in law to the same uniform input on
-$(0,2^h]$. By \cref{def_state_offset_correction} the scaled offset
+Fix a time horizon $n$. By \cref{lemma_parity_bijection}, each parity
+word of length $n$ occurs on one residue class modulo $2^n$. As
+$R\to\infty$, the proportion of starts in each class tends to $2^{-n}$.
+Within every class, $x/R$ converges in law to the uniform distribution
+on $(0,2^h]$. By \cref{def_state_offset_correction}, the scaled offset
 at every step through $n$ is at most $(3/2)^n/R$. The limiting
 path thus has positions $2^{u+L_j}$ for $0\le j\le n$, with $2^u$
-independent of the increments. Hitting either endpoint $1/2,1$
-at any of these times has probability zero in the limit. Hence
-both the expected score with zero assigned to paths still above
-the cutoff at every time through $n$, and the probability of
-such paths, converge to their model values. The error of this
-truncation is bounded by $\|\psi\|_\infty$ times the latter
-probability. In the model this tends to zero as $n\to\infty$.
-This proves the first limit, allowing nonentrance for integer
-orbits.
+independent of the increments. The limiting path has probability zero
+of hitting either endpoint $1/2,1$ at any of these times. Assign
+score zero to paths that stay above the cutoff through time $n$.
+Both the expected score and the probability of staying above the
+cutoff converge to their model values. The truncation error is at
+most $\|\psi\|_\infty$ times this probability. In the model the
+probability tends to zero as $n\to\infty$. This proves the first
+limit even if some integer orbits never enter.
 
-To apply \cref{entrance_renewal}, let $I$ be any unit interval.
-Jensen's inequality followed by counting all visits gives
+To apply \cref{entrance_renewal}, let $I$ be any unit interval. We
+apply Jensen's inequality and then bound the contribution at first
+entrance by the sum over all visits. This gives
 \begin{align*}
  \int_I |G_\psi(u)|^2\,du
  &\le\sum_{n\ge0}\int_I \E|\psi(u+L_n)|^2\,du\\
@@ -553,53 +606,54 @@ Jensen's inequality followed by counting all visits gives
  \ll\|\psi\|_2^2
 \end{align*}
 by \cref{walk_averaging}\textup{(a)}. Splitting the integral for
-$f_\psi$ into unit intervals and summing the geometric bounds
-gives $\|f_\psi\|_\infty\ll\|\psi\|_2$. This function is locally
-absolutely continuous with $f_\psi'=(\ln2)(G_\psi-f_\psi)$ almost
-everywhere. Thus the derivative has second norm $O(\|\psi\|_2)$
-on each unit interval.
+$f_\psi$ into unit intervals and summing the resulting geometric
+series gives $\|f_\psi\|_\infty\ll\|\psi\|_2$. The function is locally
+absolutely continuous, with
+\[
+ f_\psi'=(\ln2)(G_\psi-f_\psi)
+\]
+almost everywhere. Thus the derivative has second norm
+$O(\|\psi\|_2)$ on every unit interval.
 
-Above zero the first step gives $G_\psi=\mathcal P G_\psi$.
-At and below zero, $G_\psi=\psi$, so $G_\psi-\mathcal P G_\psi$
-is supported in $[-\theta,0]$ and has first norm $O(\|\psi\|_2)$.
-The convolution defining $f_\psi$ commutes with $\mathcal P$.
-Consequently
+Above zero, conditioning on the first step gives $G_\psi=\mathcal P G_\psi$.
+At and below zero, $G_\psi=\psi$, so $G_\psi-\mathcal P G_\psi$ is
+supported in $[-\theta,0]$ and has first norm $O(\|\psi\|_2)$. The
+convolution defining $f_\psi$ commutes with $\mathcal P$. Applying
+the convolution to this difference gives
 \[
  |(I-\mathcal P)f_\psi(t)|\ll 2^{-t}\|\psi\|_2\qquad(t>0).
 \]
-This proves existence of the limit and the first bound on
-$\beta_h$ by \cref{entrance_renewal}, using the supremum bound
-for $1\le h<2$.
+The limit and the first bound on $\beta_h$ now follow from
+\cref{entrance_renewal}, with the supremum bound covering $1\le h<2$.
 
-Finally, for each fixed auxiliary height $H\ge1$, comparison
-through $\alpha_{R,H}$ gives
+For each fixed auxiliary height $H\ge1$, we compare the limiting
+entrance law with $\alpha_{R,H}$. The first limit gives
 \[
  \limsup_{R\to\infty}|\pi_R(\psi^{(R)})-f_\psi(\infty)|
  \le 2\|\psi\|_\infty\Delta(H)+|\beta_H(\psi)|.
 \]
 The right side tends to zero as $H\to\infty$ by
-\cref{entrance_upper,entrance_series}. This is where we need
-uniformity of the upper bound in $R$. Taking the lower limit in
+\cref{entrance_upper,entrance_series}. This passage to the limit
+uses the uniformity of the upper bound in $R$. Taking the lower
+limit in
 \[
  |\alpha_{R,h}(\psi^{(R)})-\pi_R(\psi^{(R)})|
  \le2\|\psi\|_\infty\dTV(\alpha_{R,h},\pi_R)
 \]
-proves the second bound. Both comparisons use the sum of absolute
-masses and hence apply to complex tests.
+proves the second bound. Both comparisons use the sum of the absolute
+differences of the masses, so they apply to complex-valued tests.
 \end{proof}
 
 \subsection{Harmonic powers and a bounded test}
 
-The equation for a power preserved in expectation by one step
-is
+One step of the model preserves a power in expectation precisely when
 \begin{equation}\label{entrance_equation}
  \tfrac12\bigl(2^{-s}+(3/2)^s\bigr)=1 .
 \end{equation}
-For the relation between Diophantine conditions and the zeros of
-one minus a Fourier--Laplace transform in renewal theory see
-Boyer \cite[Proposition~2.18]{boyer2015}. Here a local calculation
-at the two possible steps recovers the constant $a$ in the
-Gaussian multiplier.
+For the relation between Diophantine conditions and the zeros of one
+minus a Fourier--Laplace transform in renewal theory, see Boyer
+\cite[Proposition~2.18]{boyer2015}. For the two increments here, a
+local expansion recovers the constant $a$ in the Gaussian multiplier.
 
 \begin{lemma}[Harmonic powers]\label{entrance_harmonics}
 For all sufficiently large $h$ and all $k\ge1$ with
@@ -610,8 +664,10 @@ $|\delta_k|\le h^{-1/4}$ there is a solution $s_k$ of
  |w_k|\ll|\delta_k|,\qquad
  \Re w_k=-a\delta_k^2+O(\delta_k^4).
 \]
-For $\psi_k(u)=2^{s_k u}$ on $[-1,0]$ we have
-$|\beta_h(\psi_k)|\asymp d_k(h)$ uniformly in these indices.
+For $\psi_k(u)=2^{s_k u}$ on $[-1,0]$ we have, uniformly in these indices,
+\[
+ |\beta_h(\psi_k)|\asymp d_k(h).
+\]
 \end{lemma}
 
 \begin{proof}
@@ -626,90 +682,99 @@ Taking the analytic logarithm near one gives the equation
  -\gamma w+\pi\mathrm i\delta
       +\ln\cosh(\theta w/2+\pi\mathrm i\delta)=0 .
 \]
-Its derivative in $w$ at $(0,0)$ is $-\gamma$. The implicit
-function $w(\delta)$ through zero is analytic on a neighborhood
-independent of $k$. Its linear term is $\pi\mathrm i\delta/\gamma$.
-Since $1+\theta/(2\gamma)=1/\gamma$, the quadratic term from
-$\ln\cosh$ is $-\pi^2\delta^2/(2\gamma^2)$. Hence
+The derivative with respect to $w$ at $(0,0)$ is $-\gamma$. By the
+implicit function theorem, the solution $w(\delta)$ through zero is
+analytic on a neighborhood independent of $k$. Its linear term is
+$\pi\mathrm i\delta/\gamma$. Since $1+\theta/(2\gamma)=1/\gamma$,
+the quadratic term from $\ln\cosh$ is $-\pi^2\delta^2/(2\gamma^2)$.
+Hence
 \[
  w(\delta)=\pi\mathrm i\delta/\gamma-a\delta^2+O(|\delta|^3).
 \]
-For real $\delta$, uniqueness gives
-$w(-\delta)=\overline{w(\delta)}$, so the real remainder is
-$O(\delta^4)$.
+For real $\delta$, uniqueness gives $w(-\delta)=\overline{w(\delta)}$.
+The real part is even, so its remainder is $O(\delta^4)$.
 
-These bounds are effective. For $|\delta|\le\gamma^2/(32\pi)$
-and $|w|\le\gamma/8$, put $z=\theta w/2+\pi\mathrm i\delta$.
+To make the bounds effective, suppose $|\delta|\le\gamma^2/(32\pi)$
+and $|w|\le\gamma/8$, and set $z=\theta w/2+\pi\mathrm i\delta$.
 Then $|z|\le\gamma/8$. On $|z|\le1/4$ the power series give
-$|\tanh z|\le2|z|$, since
-$|\sinh z|\le |z|\cosh(1/4)$ and
+$|\tanh z|\le2|z|$, since $|\sinh z|\le |z|\cosh(1/4)$ and
 $|\cosh z|\ge2-\cosh(1/4)$. Integration yields
-$|\ln\cosh z|\le |z|^2$. Thus
-$w\mapsto(\pi\mathrm i\delta+\ln\cosh z)/\gamma$ maps the
-indicated disk into itself with derivative of modulus at most
-$1/4$. Iteration gives the analytic branch on the open disk in
-$\delta$, and Cauchy's estimates bound the Taylor remainder on
-the disk of half the radius.
+$|\ln\cosh z|\le |z|^2$. Thus the map
+\[
+ w\mapsto(\pi\mathrm i\delta+\ln\cosh z)/\gamma
+\]
+takes the indicated disk into itself and has derivative of modulus
+at most $1/4$. Iteration gives the analytic branch on the open disk in
+$\delta$, and Cauchy's estimates bound the Taylor remainder on the disk
+of half the radius.
 
-Take $w_k=w(\delta_k)$. For large $h$ the retained indices have
-$-1/2<\Re s_k<0$ and $|1+s_k|\asymp k$, since $\delta_k\ne0$.
+Take $w_k=w(\delta_k)$. For large $h$, every index in the lemma
+satisfies $-1/2<\Re s_k<0$ and $|1+s_k|\asymp k$, since $\delta_k\ne0$.
 
-Put $s=s_k$. Starting from $b=2^u>1$, the process
-$(b2^{L_{n\wedge\tau_u}})^s$ is a martingale by
-\eqref{entrance_equation}. Its modulus is at most one before
-the stop and at most $\sqrt2$ there, since the final position
-lies in $(1/2,1]$. Thus bounded convergence gives $G_{\psi_k}(u)=b^s$.
-For $b\le1$ the immediate score is $b^s$ on $[1/2,1]$ and zero
-below. For $t\ge1$ we obtain
+Put $s=s_k$. Starting from $b=2^u>1$, the stopped process
+$(b2^{L_{n\wedge\tau_u}})^s$ is a martingale by \eqref{entrance_equation}.
+Its modulus is at most one before the stop and at most $\sqrt2$ at
+the stop, since the final position lies in $(1/2,1]$. Thus bounded
+convergence gives $G_{\psi_k}(u)=b^s$. For $b\le1$ the walk stops
+immediately, with score $b^s$ on $[1/2,1]$ and zero below. For
+$t\ge1$ we obtain
 \[
  f_{\psi_k}(t)=2^{-t}\int_{1/2}^{2^t} b^s\,db
        =\frac{2^{ts}-2^{-t-s-1}}{1+s},\qquad
  f_{\psi_k}(\infty)=0.
 \]
-The ratio of the second numerator term to the first has modulus
-$2^{-(t+1)(1+\Re s)}\le1/2$. At $t=h$ the first has modulus
-$\exp(-ah\delta_k^2+O(h\delta_k^4))$, and $h\delta_k^4\le1$.
-Division by $|1+s|$ proves the claim.
+The ratio of the second term in the numerator to the first has
+modulus $2^{-(t+1)(1+\Re s)}\le1/2$. At $t=h$ the modulus of the
+first term is
+\[
+ \exp(-ah\delta_k^2+O(h\delta_k^4)),
+\]
+and $h\delta_k^4\le1$. Division by $|1+s|$ proves the claim.
 \end{proof}
 
-A single power detects one summand. Using only the largest would
-leave a possible factor $O(\sqrt{\ln(2+h)})$ by
-\cref{entrance_series}. We combine frequencies from distinct
-dyadic blocks. A fourth moment bound lets us truncate the sum at
-an absolute height.
+Each power detects one summand. Keeping only the largest could lose a
+factor of $O(\sqrt{\ln(2+h)})$ by \cref{entrance_series}. We therefore
+combine frequencies from distinct dyadic blocks and use a fourth
+moment bound to truncate the sum at an absolute height.
 
 \begin{proposition}[Lower bound for intervals]\label{entrance_lower}
 For every real $h\ge1$ we have $m(h)\gg D(h)$.
 \end{proposition}
 
 \begin{proof}
-For large $h$, choose one maximizer of $d_k(h)$ from each $I_j$
-in \cref{entrance_series}. Discard any chosen $k$ with
-$|\delta_k|>h^{-1/4}$. Even over all positive integers the
-discarded squared sum is at most
-$(\pi^2/6)e^{-2a\sqrt h}=o(D(h)^2)$. Thus the remaining set
-$\mathcal K$ satisfies
+For large $h$, choose one maximizer of $d_k(h)$ in each $I_j$ from
+\cref{entrance_series}. Discard any chosen $k$ with
+$|\delta_k|>h^{-1/4}$. Even if we sum over all positive indices
+satisfying this last inequality, the sum of the squared weights is at most
+\[
+ (\pi^2/6)e^{-2a\sqrt h}=o(D(h)^2).
+\]
+Thus the remaining set $\mathcal K$ satisfies
 \[
  \#\mathcal K\ll\ln h,\qquad \sum_{k\in\mathcal K}d_k(h)^2\gg D(h)^2 .
 \]
-Using \cref{entrance_harmonics}, put
+To align the contributions from \cref{entrance_harmonics}, set
 \[
  b=\left(\sum_{k\in\mathcal K}|\beta_h(\psi_k)|^2\right)^{1/2},\qquad
  c_k=\frac{\overline{\beta_h(\psi_k)}}b,\qquad
  Q=\sum_{k\in\mathcal K}c_k\psi_k .
 \]
-Then $\sum_{k\in\mathcal K}|c_k|^2=1$ and $\beta_h(Q)=b\gg D(h)$.
+The coefficients satisfy $\sum_{k\in\mathcal K}|c_k|^2=1$, and linearity
+gives $\beta_h(Q)=b\gg D(h)$.
 
-On $[-1,0]$ compare $Q$ with
-$Q_0(u)=\sum_{k\in\mathcal K}c_k\mathrm e(ku)$.
+On $[-1,0]$ we compare $Q$ with the trigonometric polynomial
+\[
+ Q_0(u)=\sum_{k\in\mathcal K}c_k\mathrm e(ku).
+\]
 Since $\psi_k(u)=\mathrm e(ku)e^{w_ku}$, Cauchy--Schwarz gives
 \[
  \|Q-Q_0\|_\infty\ll h^{-1/4}\sqrt{\#\mathcal K}\ll1 .
 \]
-For each frequency $n$ in $Q_0^2$ the larger summand of $n=k+l$
-lies in $[n/2,n)$. This meets at most two dyadic blocks, each
-containing at most one index of $\mathcal K$. There are at most four
-ordered pairs. By Parseval and Cauchy--Schwarz,
+For a frequency $n$ in $Q_0^2$, the larger summand in $n=k+l$ lies
+in $[n/2,n)$. This interval meets at most two dyadic blocks, each
+containing at most one index of $\mathcal K$. Each choice of the
+larger summand determines the other, so there are at most four ordered
+pairs. By Parseval and Cauchy--Schwarz,
 \[
  \|Q_0\|_4^4
    =\sum_n\left|\sum_{\substack{k,l\in\mathcal K\\k+l=n}}c_k c_l\right|^2
@@ -717,35 +782,42 @@ ordered pairs. By Parseval and Cauchy--Schwarz,
 \]
 Hence $\|Q\|_4\ll1$.
 
-For $A>0$ let $Q_A=Q$ where $|Q|\le A$ and $Q_A=AQ/|Q|$
-elsewhere. This is a continuous test on $[-1,0]$, and
+For $A>0$, define $Q_A=Q$ where $|Q|\le A$ and $Q_A=AQ/|Q|$ elsewhere.
+This gives a continuous test on $[-1,0]$, with
 \[
  \|Q-Q_A\|_2^2\le\int_{\{|Q|>A\}}|Q|^2
                \le A^{-2}\|Q\|_4^4 .
 \]
-The first estimate of \cref{entrance_walk} gives
-$|\beta_h(Q-Q_A)|\ll D(h)/A$. Fix an absolute $A$ large enough
-to make this at most $b/2$. By the second estimate,
+By the first estimate in \cref{entrance_walk},
+\[
+ |\beta_h(Q-Q_A)|\ll D(h)/A.
+\]
+We can therefore choose an absolute $A$ large enough to make the error
+at most $b/2$. The second estimate then gives
 \[
  D(h)\ll b/2\le|\beta_h(Q_A)|\le2A m(h).
 \]
-The test depends on $h$ but is fixed before $R$ tends to infinity.
-For bounded $h\ge1$ use \eqref{entrance_half} and $D(h)\le\pi/\sqrt6$.
+The test depends on $h$ but stays fixed as $R$ tends to infinity.
+For bounded $h\ge1$, the result follows from \eqref{entrance_half}
+and $D(h)\le\pi/\sqrt6$.
 \end{proof}
 
-For each fixed $h\ge1$ this gives $\dTV(\alpha_{R,h},\pi_R)\gg D(h)$
-for all $R\ge R_0(h)$, with an absolute implied constant.
-We do not estimate $R_0(h)$. The argument uses the whole entrance
-law and gives no matching lower bound for any fixed target, for
-the component law or for the interval error in \cref{entrance_marks}.
+For each fixed $h\ge1$ this gives
+\[
+ \dTV(\alpha_{R,h},\pi_R)\gg D(h)
+\]
+for all $R\ge R_0(h)$, with an absolute implied constant. We do not
+estimate $R_0(h)$. The argument uses the whole entrance law and gives
+no matching lower bound for a fixed target, for the component law or
+for the interval error in \cref{entrance_marks}.
 
 \subsection{Power bounds}
 
 For random walks on a circle, Berkes and Borda
-\cite[p.~2]{berkesborda2022} review the exponent $1/(2\tau)$
-in Kolmogorov distance under a Diophantine condition and a finite
-second moment. Here the error is in total variation for the
-entire entrance law, uniformly over integer cutoffs.
+\cite[p.~2]{berkesborda2022} review the exponent $1/(2\tau)$ for
+Kolmogorov distance under a Diophantine condition and a finite second
+moment. Here we bound the total variation error for the entire entrance
+law, uniformly over integer cutoffs.
 
 \begin{corollary}[Arithmetic criterion for a power bound]
 \label{entrance_powers}
@@ -758,74 +830,84 @@ For every real $\tau\ge1$ we have
  &\quad\Longleftrightarrow\quad
       k^\tau\|k\theta\|\longrightarrow\infty .
 \end{align*}
-In particular $h^{-1/2}\ll\Delta(h)\ll h^{-25/206}$ for $h\ge1$.
-The absolute constants are effective in principle.
+In particular,
+\[
+ h^{-1/2}\ll\Delta(h)\ll h^{-25/206}
+\]
+for $h\ge1$. The absolute constants are effective in principle.
 \end{corollary}
 
 \begin{proof}
-By \cref{entrance_upper,entrance_lower} it suffices to use $D(h)$
-in both tests. Suppose $k^\tau|\delta_k|\ge c>0$ for all $k\ge1$.
-Group the indices into sets
+By \cref{entrance_upper,entrance_lower}, it suffices to prove both
+equivalences for $D(h)$. Suppose $k^\tau|\delta_k|\ge c>0$ for all
+$k\ge1$. Group the indices into the sets
 \[
  E_j(h)=\{k\ge1:j\le\sqrt h\,|\delta_k|<j+1\},
        \qquad j=0,1,\ldots .
 \]
-If $l$ belongs to $E_j(h)$ or is a positive difference of members,
-then $\|l\theta\|\le 2(j+1)/\sqrt h$. It follows that
-$l\ge L_j=(c\sqrt h/(2j+2))^{1/\tau}$. The $i$th index in increasing
-order is at least $iL_j$, starting with $i=1$. Hence
+If $l$ belongs to $E_j(h)$ or is a positive difference of two of its
+members, then $\|l\theta\|\le 2(j+1)/\sqrt h$. The Diophantine bound
+therefore gives
+\[
+ l\ge L_j=(c\sqrt h/(2j+2))^{1/\tau}.
+\]
+In increasing order, the $i$th index is at least $iL_j$, starting
+with $i=1$. Hence
 \[
  h^{1/\tau}\sum_{k\in E_j(h)}d_k(h)^2
  \le\frac{\pi^2}{6}
        \left(\frac{2j+2}{c}\right)^{2/\tau}e^{-2aj^2}.
 \]
-Summing proves the power bound. If $k^\tau|\delta_k|\to\infty$,
-one positive $c$ still works throughout. For fixed $j$ all
-members and all positive differences tend uniformly to infinity,
-since no fixed positive $l$ has $\|l\theta\|=0$. Thus for that
-$j$ we can eventually take $c$ arbitrarily large in the display.
+Summing over the blocks proves the power bound. If
+$k^\tau|\delta_k|\to\infty$, a single positive $c$ still gives a
+summable majorant. For fixed $j$, all members and all positive
+differences tend uniformly to infinity, since no fixed positive $l$
+has $\|l\theta\|=0$. For that $j$ we can therefore take $c$ arbitrarily
+large in the displayed bound once the height is sufficiently large.
 Dominated convergence proves the little-oh bound.
 
-Conversely set $h=|\delta_k|^{-2}$, so that $D(h)\ge e^{-a}/k$.
-The power bound gives $1/k\ll_\tau|\delta_k|^{1/\tau}$.
-For the little-oh assertion, any sequence $k\to\infty$ with
-$k^\tau|\delta_k|$ bounded has $h\to\infty$ and
+Conversely, set $h=|\delta_k|^{-2}$. A single term then gives
+$D(h)\ge e^{-a}/k$, so the power bound implies
+$1/k\ll_\tau|\delta_k|^{1/\tau}$. For the little-oh assertion, any
+sequence $k\to\infty$ with $k^\tau|\delta_k|$ bounded has
+$h\to\infty$ and
 \[
  h^{1/(2\tau)}D(h)\ge
            e^{-a}(k^\tau|\delta_k|)^{-1/\tau},
 \]
-contradicting the asserted decay. This includes $\tau=1$.
+contradicting the asserted decay. The argument includes $\tau=1$.
 
-The lower power follows from \cref{entrance_series,entrance_lower}.
-The disk in \cref{entrance_harmonics} makes the large-$h$ estimates
-effective, and \eqref{entrance_half} covers the bounded range.
-For the upper power take $p$ nearest to $k\theta$, so $1\le p\le2k$.
+The lower bound follows from \cref{entrance_series,entrance_lower}.
+The disk in \cref{entrance_harmonics} makes the estimates for large
+$h$ effective, and \eqref{entrance_half} covers the bounded range.
+For the upper bound, take $p$ nearest to $k\theta$, so $1\le p\le2k$.
 Apply \cref{lem_irrationality_log3_2} to the integer pair $(p,k)$.
 Since $\lambda=\log_3 2=1/\theta$, this gives
 \[
  \|k\theta\|=\theta|k-\lambda p|\gg k^{-4.12}.
 \]
-Now $1/(2\cdot4.12)=25/206$.
+The resulting exponent is $1/(2\cdot4.12)=25/206$.
 
-Only this last numerical exponent uses the two-logarithm estimate.
-To see effectivity, the multiplier
-$70\cdot 2^{0.490974n}\operatorname{lcm}(1,\ldots,n)$ in that
-proof has logarithm divided by $n$ at most
+Only this numerical exponent uses the two-logarithm estimate. To
+check effectivity, consider the multiplier
+\[
+ 70\cdot 2^{0.490974n}\operatorname{lcm}(1,\ldots,n)
+\]
+in that proof. Its logarithm divided by $n$ is at most
 \[
  \frac{\ln70}{n}+0.490974\ln2+1+
         \frac{0.15}{(\ln n)^3}+\frac{\ln n}{\sqrt n}<1.34035
  \qquad(n\ge10^{18}).
 \]
-Indeed Axler \cite[Theorem~1, (1.5)]{axler2018} bounds the sum of
-the logarithms of the primes. Higher powers come only from primes
-at most $\sqrt n$ and cost at most $\ln n$ per prime. The displayed
-bound decreases with $n$ in this range. At $10^{18}$ use
-$\ln70<5$, $2<\ln10<3$ and $\ln2<0.6932$.
-This gives an effective threshold for the prime estimate in
-\cref{lem_irrationality_log3_2}. The integral estimates there
-use fixed rational comparisons. Any remaining finite range of
-denominators admits an effective bound by comparing integer
-powers of two and three.
+Axler \cite[Theorem~1, (1.5)]{axler2018} bounds the sum of the
+logarithms of the primes. Higher powers come only from primes at most
+$\sqrt n$ and contribute at most $\ln n$ per prime. The displayed
+bound decreases with $n$ in this range. At $10^{18}$ it suffices to
+use $\ln70<5$, $2<\ln10<3$ and $\ln2<0.6932$. This gives an effective
+threshold for the prime estimate in \cref{lem_irrationality_log3_2}.
+The integral estimates there use fixed rational comparisons. For any
+remaining finite range of denominators we can obtain an effective
+bound by comparing integer powers of two and three.
 
 The other input for the upper bound,
 \cref{one_step_averaging}\textup{(c)}, uses the effective
@@ -836,9 +918,296 @@ required.
 \end{proof}
 
 \begin{proof}[Proof of \cref{theorem_entrance_rate}]
-Take $u=\log_2 R$ in \cref{entrance_upper}. This gives the bound
-$C D(h)$ for every set of at most $R$ sites, with the same absolute
-constant, hence also for $\Delta(h)$. For $[1,R]$,
-\cref{entrance_lower} gives $cD(h)\le m(h)$, and
-$m(h)\le\Delta(h)$ by definition.
+Taking $u=\log_2 R$ in \cref{entrance_upper} gives the bound $C D(h)$
+for every set of at most $R$ sites, with the same absolute constant.
+The same bound therefore holds for $\Delta(h)$. For $[1,R]$,
+\cref{entrance_lower} gives $cD(h)\le m(h)$, and $m(h)\le\Delta(h)$
+by definition.
+\end{proof}
+
+\subsection{The mass at one entry date}
+
+For the shortcut map $T$, give weight $1/x$ to each start $x$ that
+first reaches $1$ at step $t$. The total weight tends to
+$\tfrac12\ln(4/3)$ times the density of the predecessors of $1$ by
+\eqref{first_arrivals_uniform_mass} with the constant test and
+\cref{first_visit_series}. A direct argument extends this limit to
+an arbitrary finite target set and determines how the weight is
+distributed among residue classes. If we change the constant in the
+odd branch, this distribution can depend periodically on the date.
+
+Fix an odd integer $c\ge-1$ prime to three and put
+\[
+             T_c(x)=
+           \begin{cases}
+              x/2,&x\ \text{even},\\
+              (3x+c)/2,&x\ \text{odd}.
+           \end{cases}
+\]
+Both the starts and the elements of the nonempty finite target set
+$A$ are positive integers. Write $\tau(x)$ for the first $t\ge0$ with
+$T_c^t x\in A$, or $\infty$ if none exists. A start that reaches the
+target set receives the label $y=T_c^{\tau(x)}x$. All other starts
+share a separate label. Let $B_y$ be the set of starts with label $y$.
+
+\begin{theorem}[First entries by residue class]\label{entrance_level_mass}
+Each label has a natural density $\delta_y$. For $y\in A$ write
+\[
+    R_t(a;q)=\sum_{\substack{x\in B_y,\ \tau(x)=t\\x\equiv a\bmod q}}
+             \frac1x,\qquad
+    R_t=R_t(0;1).
+\]
+Then
+\begin{equation}\label{entrance_level_limit}
+      \sum_{t\ge0}|R_{t+1}-R_t|<\infty,\qquad
+      R_t\longrightarrow\tfrac12\ln(4/3)\,\delta_y .
+\end{equation}
+For any fixed integer $q\ge1$ put
+\[
+     g=\gcd(c,q),\qquad H=\{3^i y\bmod g:i\ge0\}.
+\]
+For each residue $a\bmod q$,
+\begin{equation}\label{entrance_level_rotation}
+    \sum_{t\ge0}\left|R_t(a;q)-
+      \frac{g}{q}\frac{R_t}{|H|}
+            \ind_{\{a\bmod g\in 2^t H\}}\right|<\infty.
+\end{equation}
+For $g=1$ the indicator is one. The dependence on $t$ can be
+essential. For $c=q=13$ there is a finite interval $A=[1,M]$ and a
+label $y\in A$ for which the mass vectors have four distinct limits
+as time tends to infinity in the four residue classes modulo four.
+\end{theorem}
+
+For a cycle $A$, the starts with $\tau(x)=j+1$ form the $j$th level
+of its backward tree, counting the off-cycle parents as level zero.
+Nodes divisible by three have only doubling chains above them.
+Omitting these nodes and all $x<c/2$ gives
+\[
+ \lim_{j\to\infty}
+        \sum_{\substack{\tau(x)=j+1,\ x\ge c/2\\3\nmid x}}\frac1x
+       =\frac{\ln(4/3)}{3}\sum_{y\in A}\delta_y .
+\]
+To obtain this limit, sum \eqref{entrance_level_rotation} over the two
+unit classes modulo three and the finitely many labels in the cycle.
+The discarded small starts occur at only finitely many levels. This
+gives the individual limits in the Ces\`aro formula sought in
+\cite[Conjecture~2]{sultanow2026basins}.
+
+\begin{proof}[Proof of \cref{entrance_level_mass}]
+\emph{An odd modulus.}
+Let $M=\max A$. Consider a subinterval $I$ of $[N,2N)$ with $N=2^s$.
+Choose $m$ with $1\le m\le s$ and $N/2^m>M$. For an odd $q$, an
+integer $a$ and $g=\gcd(c,q)$, set
+\[
+      w(x)=\ind_{\{x\equiv a\bmod q\}}-
+                (g/q)\ind_{\{x\equiv a\bmod g\}} .
+\]
+Partition the starts by label and date of first entry, with a single
+part for failures. For each fixed $P>1$, the parts $E$ satisfy
+\begin{equation}\label{entrance_level_cancel}
+       \sum_E\left|\sum_{x\in I\cap E}w(x)\right|
+               \ll_{c,q,P} N m^{-P}+2^m .
+\end{equation}
+
+Split $I$ into residue classes modulo $|c|$. On each class write
+$x=cu+2^m b$ with $b$ fixed and $u$ running over consecutive positive
+integers, in reverse order for $c=-1$. This is possible since $c$ is
+odd, and changing $b$ by a multiple of $c$ shifts $u$ by a multiple
+of $2^m$. The first $m$ parities agree with those of $u$ under $T$.
+Induction gives
+\[
+              T_c^m x=cT^m u+3^{J_m(u)} b .
+\]
+Since $T_c x\ge x/2$, no start in the interval enters through step
+$m$. Thus the joint state $(T^m u,J_m(u))$ determines the label and
+date within each class.
+
+On a class with $x\equiv a\bmod g$, the condition modulo $q$ selects
+a single class of $u\bmod q/g$ because $c/g$ and $q/g$ are coprime.
+On all other classes $w=0$. For a piece of length $D\ge2^m$, apply
+\cref{eng_residue_lemma} with the fixed odd modulus $q/g$. Grouping
+states by label and date preserves the first norm bound. Rounding
+the class size introduces an error of at most one, so the contribution
+is $O_{q,P}(Dm^{-P}+1)$, with small $m$ absorbed in the constant.
+Bounding shorter pieces by their lengths proves
+\eqref{entrance_level_cancel}. By partial summation, inserting
+the factor $1/x$ gives a bound of $O_{c,q,P}(m^{-P}+2^m/N)$.
+Choosing $m=\lfloor s/2\rfloor$ in all sufficiently large octaves
+makes this bound summable in $s$, even for arbitrary terminal
+subintervals. In particular,
+\begin{equation}\label{entrance_level_odd}
+            R_t(a;q)=(g/q)R_t(a;g)+e_t,\qquad
+            \sum_{t\ge0}|e_t|<\infty .
+\end{equation}
+Below, $e_t$ may denote a different absolutely summable error at each use.
+
+\emph{Natural densities.}
+For a union $B$ of label classes, write $N_B(X)=\#(B\cap[1,X])$.
+Outside $A$, one step preserves membership. The even branch contributes
+$N_B(X/2)$ up to an error of $O(M)$. The odd branch counts $v\in B$
+up to $(3X+c)/2$ with $2v\equiv c\bmod3$, up to an error of $O_c(M)$
+from the exceptions and small $v$. Hence
+\begin{equation}\label{entrance_level_density}
+ N_B(X)=N_B(X/2)+\tfrac13 N_B(3X/2)
+                          +O_{c,P}\big(X(\ln X)^{-P}\big)
+\end{equation}
+uniformly for large $X\ge M^{1+1/32}$. To estimate the odd branch,
+apply \eqref{entrance_level_cancel} with $q=3$ and $m=\lfloor s/128\rfloor$
+on the octaves $2^s\ge M^{1+1/64}$. The smaller octaves contribute
+$O_c(M^{1+1/64})$. The choice of delay is admissible since
+$(1+1/64)(1-1/128)>1$. The sum of $2^s s^{-P}$ has the order of
+its last term.
+
+Interpolate $N_B$ linearly between integers and put
+$f(h)=2^{-h}N_B(2^h)$. This function is bounded and Lipschitz.
+The recurrence gives
+\[
+ (I-\mathcal P)f(h)\ll_{c,P}h^{-P}
+\]
+for sufficiently large $h\ge(1+1/32)\log_2 M$. With $P=2$ we can
+absorb the bounded initial interval in a constant depending on $M,c$.
+By \cref{entrance_renewal,entrance_series}, the normalized count has
+a limit with error $O_{M,c}(D(h))$. This proves the existence of the
+natural density. The argument applies to any set whose indicator is
+unchanged by $T_c$ off $[1,M]$, since the state at step $m$ still
+determines membership in the comparison on each large octave.
+
+\emph{Mass entering a level.}
+Fix $B=B_y$ with $y\in A$. For each site $v$, the difference between
+the total reciprocal weight of its parents and its own weight is
+\[
+ \phi(v)=\sum_{T_cx=v}\frac1x-\frac1v
+        =\frac{3\ind_{\{2v\equiv c\bmod3\}}-1}{2v}
+                   +O_c(v^{-2}) .
+\]
+The even parent is $2v$ and the only possible odd parent is $(2v-c)/3$.
+By \eqref{entrance_level_cancel} with reciprocal weights, the sums of
+$\phi$ grouped by octave and entry date are absolutely summable over
+these two indices. Each level is finite since $x\le2^t M$ whenever
+$\tau(x)=t$. At a fixed date we have
+\[
+ \sum_{\substack{v\in B\\\tau(v)=t}}\phi(v)
+   =R_{t+1}-R_t+
+      \sum_{\substack{x\in A,\ T_c x\in B\\\tau(T_c x)=t}}\frac1x .
+\]
+The last term accounts for parents that are themselves targets and
+is nonzero at only finitely many dates. Hence $R_t$ has finite total
+variation and a limit $R$.
+
+We can also sum over dates first and then over octaves. For
+sufficiently large $Y$,
+\[
+ \begin{split}
+ \sum_{x\in B}\frac{\ind_{\{T_c x\le Y\}}-\ind_{\{x\le Y\}}}{x}
+  &=\sum_{\substack{v\in B\\v\le Y}}\phi(v)
+      +\sum_{x\in A}\frac{\ind_{\{x\in B\}}-\ind_{\{T_c x\in B\}}}{x}\\
+  &\longrightarrow R.
+ \end{split}
+\]
+The estimate for terminal subintervals covers the last partial octave.
+The finite correction cancels the target terms, including $R_0$.
+
+By the even branch, the even part of $B$ has density $\delta_y/2$,
+so the odd part also has density $\delta_y/2$. On the left, the even
+terms from $(Y,2Y]$ enter with a positive sign and the odd terms from
+$((2Y-c)/3,Y]$ with a negative sign. Partial summation gives
+\[
+ R=(\delta_y/2)(\ln2-\ln(3/2)).
+\]
+
+\emph{All moduli.}
+Write $q=2^d q'$ with $q'$ odd. The class $x\equiv a\bmod q$ fixes
+the first $d$ parities. Let $i$ count the odd steps in this word.
+For a positive representative $a$, the image progression under $T_c^d$
+has residue $T_c^d a$ modulo $3^i q'$. Each sufficiently large member
+$v$ has a unique preimage in the given class, with weight
+\[
+                     \frac1x=\frac{3^i}{2^d v}+O_{c,d}(v^{-2}).
+\]
+Only finitely many starts can enter $A$ by step $d$, and the errors
+in the weights are summable over the dates. We apply
+\eqref{entrance_level_odd} with modulus $3^i q'$, whose greatest common
+divisor with $c$ is still $g$. For $t\ge d$ this gives
+\begin{equation}\label{entrance_level_shift}
+ R_t(a;q)=\frac gq R_{t-d}(2^{-d}3^i a;g)+e_t .
+\end{equation}
+Indeed, modulo $g$ each step divides by two and each odd step also
+multiplies by three.
+
+For $g\mid |c|$, apply this formula with modulus $2g$ and sum over
+the two parities in a given class modulo $g$. Setting
+$P_t(b)=R_t(2^t b;g)$ gives
+\[
+      P_t(b)=\tfrac12(P_{t-1}(b)+P_{t-1}(3b))+e_t(b).
+\]
+The vector is supported on $H$ and sums to $R_t$ by the dynamics
+modulo $g$. Multiplication by three acts on $H$ as a cyclic permutation.
+On the mean-zero subspace of functions on this cycle, the average of
+the identity and the permutation has Euclidean operator norm strictly
+below one. Equality for a unit vector would force invariance under the
+cycle and hence constancy. After projection off the mean, the initial
+vector and each error contribute at most a geometric series times
+their respective norms. Since the errors are summable, this gives
+\[
+      \sum_t\|P_t-R_t\ind_H/|H|\|_2<\infty .
+\]
+For a singleton $H$ the difference is identically zero. Substitution
+in \eqref{entrance_level_shift} proves \eqref{entrance_level_rotation}
+since $3H=H$ and $\sum_{t\ge d}|R_t-R_{t-d}|<\infty$.
+
+\emph{An example with period four.}
+To show that the periodic dependence can persist in the limit, we
+bound the proportion of starts that never enter. Let $A=[1,M]$ and
+let $B$ be the failure set. For every $P>1$ we have
+\begin{equation}\label{entrance_level_tight}
+          \sup_{X\ge1}N_B(X)/X\ll_{c,P}(\ln M)^{1-P}
+                                   \qquad(M\ge2).
+\end{equation}
+A stronger power bound in $M$ is stated in
+\cite[Theorem~1.1]{nashida2026generalized}. The recurrence suffices
+for the weaker estimate above.
+
+Below $M$ the count vanishes. Cover $(M,M^{1+1/32}]$ by the dyadic
+octaves it meets and take $m=\lfloor(\log_2 M)/2\rfloor$. The words
+of the first $m$ parities are uniformly distributed on each full
+octave. Indeed, division by $c$ on binary residues reduces the parity
+calculation to that for $T$ in \cref{lemma_parity_bijection}. For
+a start $v$ in the octave with $j$ odd steps,
+\[
+                       T_c^m v=3^j2^{-m}v+cU_m
+\]
+where $U_m$ is the usual real offset of the parity word.
+By \cref{lem_binomial_estimates}, $j\le0.55m$ except on a fraction
+$O(M^{-\epsilon})$ of the starts for some $\epsilon>0$. Also,
+$|c|U_m\le M/2$ outside a fraction $O_c(m/M)$ since $\E U_m=m/4$.
+For large $M$, outside these two exceptional sets the first term is
+at most
+\[
+ 2M^{1+1/32}(3^{0.55}/2)^m=o(M).
+\]
+Thus the orbit has entered by this step. It follows that
+$f(h)\ll_c M^{-\epsilon}$ for $0\le h\le h_0=(1+1/32)\log_2 M$,
+decreasing $\epsilon$ if necessary. Here we use that the full octaves
+meeting the range up to $X$ have total length $O(X)$.
+
+For $h>h_0$, run the walk of $\mathcal P$ until it first enters
+$[h_0-1,h_0]$. Its drift is $-\gamma<0$, so it stops almost surely.
+To sum the errors in \eqref{entrance_level_density}, define
+\[
+ V(h)=\int_{h_0-1}^h u^{-P}\,du.
+\]
+By concavity, $(I-\mathcal P)V(h)\ge\gamma h^{-P}$ above $h_0$.
+Truncate the stopping time at any fixed time. Telescoping up to this
+truncation bounds the expected sum of the inverse powers of the
+heights by $V(h)/\gamma\ll_P h_0^{1-P}$. We iterate the recurrence
+to the same stopping time and let the truncation tend to infinity.
+Bounded convergence for $f$ then gives \eqref{entrance_level_tight}.
+
+For $c=13$, every start prime to $13$ stays prime to $13$. Choose
+$M$ large enough that the failure density is less than $12/13$.
+Then some $y\in A$ prime to $13$ has $\delta_y>0$. Modulo $13$ we
+have $H=y\{1,3,9\}$. The element $2$ has order four modulo the subgroup
+$\{1,3,9\}$, since $2,4,8$ are outside $\{1,3,9\}$ and $2^4\equiv3$.
+The four disjoint supports in \eqref{entrance_level_rotation} have the
+same positive limiting mass, so the four limiting vectors are distinct.
 \end{proof}

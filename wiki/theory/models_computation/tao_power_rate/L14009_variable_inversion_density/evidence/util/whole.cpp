@@ -208,7 +208,7 @@ void prepare(const char* name){
     }
     assert(f.eof()&&!rows.empty());
 }
-void consume(int i,int n){
+void consume(int i,int n,bool adaptive){
     int T=endNoise(n),delay=(T+5+dc-1)/dc;
     assert(delay<=L && T>155 && T<=7200);
     int O=i-delay;
@@ -220,6 +220,16 @@ void consume(int i,int n){
     Line a=window(i,n,0);
     Int slope=270271+a.slope;
     Int credit=270271LL*dp[i-1][n-5]-118LL*den+a.credit;
+    if(adaptive){
+        // Select one of two valid bounds at a trial deficit. The chosen
+        // line is then used at the actual deficit, whatever its value.
+        Int ref=dp[i-1][n]+1000+dp[i-1][n]/850;
+        Int next=3LL*U*dp[i-1][n-7]-4LL*den+a.credit;
+        if((3*U+a.slope)*ref-next<slope*ref-credit){
+            slope=3*U+a.slope;
+            credit=next;
+        }
+    }
     // P_b <= (slopes[k]*delta - credits[k])/U, in units of 1/U bit.
     int caps[num];Int credits[num],slopes[num];
     for(int k=0;k<num;k++){
@@ -246,7 +256,12 @@ void consume(int i,int n){
     }
 }
 int main(int argc,char**argv){
+#ifdef THREE_TRITS
+    assert(argc==4 || argc==5);
+#else
     assert(argc==4);
+#endif
+    bool adaptive=argc==5;
     init();prepare_log();prepare_windows(argv[3]);prepare(argv[1]);seed(argv[2]);
     Int best=Int(C)*dc*200000;
     int clockBest=0, nBest=0;
@@ -256,8 +271,20 @@ int main(int argc,char**argv){
             dp[i][n]=max(dp[i][n],dp[i-1][n]);
             for(int k=1;k<=12 && n-k>=nMin;k++)dp[i][n]=max(dp[i][n],dp[i-1][n-k]);
         }
-        if(clock>=6000)for(int n=2500;n<=N;n++)consume(i,n);
+        if(clock>=6000)for(int n=2500;n<=N;n++)consume(i,n,adaptive);
         for(int n=nMin;n<=N;n++)known[i%7][n]=prob(dp[i][n]);
+        if(adaptive && clock==22258){
+            ifstream cells(argv[4]);
+            int q,d,r,count=0;
+            while(cells>>q>>d>>r){
+                assert(q>=2958 && q<=3271 && d>=21731 && d<=clock && d%dc==0);
+                assert(dp[d/dc][q]==r);
+                ++count;
+            }
+            assert(cells.eof() && count==165);
+            printf("Matched all %d continuation cells.\n",count);
+            return 0;
+        }
         if(clock>25000){
             for(int n=N;n>=3000;n--){
                 if(Int(dp[i][n]-62*U)*40000<=11LL*317*n*U)continue;

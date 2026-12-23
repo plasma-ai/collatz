@@ -9,12 +9,16 @@ tags: []
 sources: []
 license: reserved
 created: 2026-10-27T04:03:35Z
-updated: 2026-12-17T06:18:21Z
+updated: 2026-12-22T23:13:12Z
 ---
 
 # Wu–Wang (2014): On the irrationality measure of log 3
 
 [[_index|..]]
+
+[[wu_wang_2014_irrationality_measure_log3/theorem_1|theorem_1]]: Theorem 1 on p. 266 bounds a linear form in 1, ln 2 and ln 3.
+The height omits the constant coefficient. The zero constant
+case bounds the minimum of a cycle in terms of its reduced period.
 
 ***
 

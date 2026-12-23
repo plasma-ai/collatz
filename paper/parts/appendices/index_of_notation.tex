@@ -1,11 +1,13 @@
 \section{Index of notation}\label{sec:index_of_notation}
 
-The last column points to a section defining or using each symbol.
-Time counts steps of $T$ unless specified. A target $y$ as a subscript
-usually indicates a first visit. In the inverse sums, an index $n$
-counts returns to odd sites. In particular $d(y)$ is a density, while
-$d_n(t)$ is a difference of two vectors. The operator $R$ below acts on
-profiles. In the critical-time law $R$ acts on positive integers.
+The last column gives a section where each symbol is defined or used.
+Unless otherwise specified, time counts steps of $T$. A subscript $y$
+usually indicates a first visit to the target. In inverse sums, $n$
+counts returns to odd sites. The symbol $d(y)$ denotes the density of
+starts that reach the target. The difference between successive vectors
+of inverse sums is $d_n(t)$. In the critical-time law, $R$ acts
+on positive integers. We also use $R$ for the shift of first-visit
+profiles and for the entrance cutoff.
 
 \subsection{The map, its clocks and counts}\leavevmode\par
 \smallskip
@@ -17,10 +19,11 @@ profiles. In the critical-time law $R$ acts on positive integers.
 \hline
 \noalign{\vskip 3pt}
 $\Col, T$ &
-  Both halve even $x$. For odd $x$ they give $3x+1$ and $(3x+1)/2$ &
+  Both halve even $x$. For odd $x$ they give $3x+1$ and $(3x+1)/2$,
+  respectively &
   \cref{sec:introduction}\\
 $T^n, x_i$ &
-  Iterate after $n$ steps and site $x_i=T^ix$ &
+  $n$-fold iterate and orbit point $x_i=T^ix$ &
   \cref{sec:introduction}\\
 $e_i(x)$ &
   $T^ix\bmod 2$, equal to $1$ for an odd departure &
@@ -70,19 +73,20 @@ $\xi_i, v, v_i$ &
   $v-i+\theta\sum_{j=1}^i\xi_j$ &
   \cref{sec:introduction}\\
 $r, x'$ &
-  Cutoff and restart, with conditional law $\Pr_{v_\tau}$ given the bits &
+  Height cutoff and fresh start with law $\Pr_{v_\tau}$ given the bits &
   \cref{sec:introduction}\\
 $\tau$ &
   First $i$ with $v_i\le r$ in the coupling &
   \cref{sec:introduction}\\
 $d, I$ &
-  Offset and intercept in $y=3^dx+I$, with counts $J_t(x),d+J_t(y)$ &
+  Offset and intercept in $y=3^dx+I$, with adjusted counts
+  $J_t(x),d+J_t(y)$ &
   \cref{sec:introduction}\\
 $\tdown(x)$ &
   $\inf\{j\ge1:T^jx<x\}$, with $\inf\varnothing=\infty$ &
   \cref{sec:introduction}\\
 $H, n, y$ &
-  Depth in steps of $T$, odd count and target of the backward count &
+  In the backward tree, depth in steps of $T$, odd count and target &
   \cref{sec:introduction}\\
 $P_H(y)$ &
   $\{x\ge1:T^Hx=y\}$, allowing earlier visits &
@@ -192,7 +196,8 @@ $B$ &
   Invariant set, with $x\in B\iff Tx\in B$ &
   \cref{sec:introduction}\\
 $f$ &
-  Bounded mark with $f(Tx)=f(x)$ off a finite set and $f=0$ on $x\le0$ &
+  Mark, a bounded real function with $f(Tx)=f(x)$ off a finite set and
+  $f=0$ on $x\le0$ &
   \cref{sec:introduction}\\
 $d(B)$ &
   Natural density $\lim_{X\to\infty}\#(B\cap[1,X])/X$ &
@@ -204,7 +209,7 @@ $d(z), d_C, \rho$ &
   Densities $d(P(z))$, $d(C)$ and $d(V)$, respectively &
   \cref{sec:introduction}\\
 $\delta_e$ &
-  Density of starts with unbounded orbit &
+  Density of starts with unbounded orbits &
   \cref{sec:introduction}\\
 $\Vard(f)$ &
   $d(f^2)-d(f)^2$, the natural variance &
@@ -217,10 +222,12 @@ $\varpi_F$ &
   \cref{sec:introduction}\\
 \noalign{\vskip 4pt}
 $x,b_i(x)$ &
-  Walsh sample uniform on $[0,2^n)\cap\Z$, with $b_0$ the lowest bit &
+  Uniform sample from $[0,2^n)\cap\Z$ and its binary digits, with $b_0$
+  the lowest bit &
   \cref{sec:introduction}\\
 $A, \chi_A, \widehat f_n(A)$ &
-  Bit set, Walsh sign $(-1)^{\sum_{i\in A}b_i(x)}$ and $\E[f(x)\chi_A(x)]$ &
+  Set of bit positions, Walsh sign $(-1)^{\sum_{i\in A}b_i(x)}$ and
+  $\E[f(x)\chi_A(x)]$ &
   \cref{sec:introduction}\\
 $\mu,\mathcal B,\mu_{\mathcal B}$ &
   Limiting law of a mark vector, block of indices and block marginal &
@@ -260,7 +267,8 @@ $\dTV$ &
   Total variation distance, $\tfrac12\|\mu-\nu\|_1$ on a countable set &
   \cref{sec:conventions_and_engines}\\
 $\Rightarrow, O_{\Pr}, o_{\Pr}$ &
-  Convergence in law, tightness and convergence to zero in probability &
+  Convergence in law. After rescaling, tightness and convergence to zero
+  in probability, respectively &
   \cref{sec:conventions_and_engines}\\
 $N(0,1), \Phi, \varphi$ &
   Standard normal law, its distribution function and density &
@@ -282,8 +290,8 @@ $g_i$ &
   Inverse gaps, independent in T1 with $\Pr(g_i=l)=2^{-l}$ for $l\ge1$ &
   \cref{sec:ternary_digits}\\
 $s_j, Y_j$ &
-  Duration $\sum_{i=1}^j g_i$ and sum $\sum_{i=1}^j3^{i-1}2^{-s_i}$, with
-  $s_0=Y_0=0$ &
+  Duration $\sum_{i=1}^j g_i$ and offset $\sum_{i=1}^j3^{i-1}2^{-s_i}$,
+  with $s_0=Y_0=0$ &
   \cref{sec:ternary_digits}\\
 $M_j$ &
   Integer numerator $2^{s_j}Y_j$ of the inverse word &
@@ -293,7 +301,7 @@ $\mathcal Y_a$ &
   $\Pr(g_i=l)=\lambda(1-\lambda)^{l-1}$ &
   \cref{sec:stopping_times_rates}\\
 $\Pi_j(y)$ &
-  Residue weight $3^j\Pr([Y_j]_{3^j}=[y]_{3^j})$ under the T1 law &
+  Residue weight $3^j\Pr([Y_j]_{3^j}=[y]_{3^j})$ for the fair T1 gaps &
   \cref{sec:ternary_digits}\\
 $c_y$ &
   $\lim_{n\to\infty}\Pi_n(y)$ for $y\in U_3$ &
@@ -315,7 +323,8 @@ $t_F^*,\Lambda_F^*,\varpi_F^*$ &
   $\min(t_F,\tlab)$, the site at this time and its limiting law &
   \cref{sec:landing_law_and_densities}\\
 $\delta_c$ &
-  $1-\rho-\delta_e$, density reaching cycles other than $\{1,2\}$ &
+  $1-\rho-\delta_e$, density of starts reaching cycles other than
+  $\{1,2\}$ &
   \cref{sec:landing_law_and_densities}\\
 $\mathcal P_j, \mathcal V_b(j)$ &
   Mean on dyadic cells of length $2^{-j}$ and $\Var(\mathcal P_j F_b)$ &
@@ -328,8 +337,8 @@ $\Lambda_F^{\mathcal C},\varpi_F^{\mathcal C}$ &
   For $x>0$, first site in $F$ or else $C(x)$, and the limiting law &
   \cref{sec:several_tracks}\\
 $E, x'$ &
-  Finite union of $[a,b)$, $0\le a<b\le1$, and start with bits in $E_n$
-  refreshed &
+  Finite union of intervals $[a,b)$, $0\le a<b\le1$, and start with the
+  bits in $E_n$ replaced by independent fair bits &
   \cref{sec:erased_digits}\\
 $E_n,E^{\rm act}$ &
   Unions of $[\lfloor an\rfloor,\lfloor bn\rfloor)\cap\Z$ and $(\gamma
@@ -369,7 +378,7 @@ $\bar f_N(t)$ &
 \hline
 \noalign{\vskip 3pt}
 $t_y(x),J_{t_y(x)}(x)$ &
-  First visit to $y$ and number of odd steps before the visit &
+  Time of the first visit to $y$ and number of odd steps before that visit &
   \cref{sec:introduction}\\
 $D_x^{(y)}$ &
   Correction $x3^{J_t(x)}/(2^ty)$ at $t=t_y(x)<\infty$ &
@@ -396,27 +405,29 @@ $\nu_{y,P}$ &
   Law of $[-\log_2 u]_P$ for $u$ drawn from $\mu_y/d(y)$ &
   \cref{sec:arrival_profiles}\\
 $\Omega_{y,P}$ &
-  Periodic factor in the probability of a visit at a given cost &
+  Periodic factor in the probability of a first visit at a given cost &
   \cref{sec:arrival_profiles}\\
 $v,A,B_v$ &
   $\log_2(X/y)$, $(a+b)/(2\gamma)$ and $P\sqrt{v/\gamma}/(2\gamma)$ &
   \cref{sec:arrival_profiles}\\
 \noalign{\vskip 4pt}
 $F_\eta,F_z$ &
-  Distribution function of $x/X$ for phase law $\eta$ or phase $z$ &
+  Limiting distribution function of $x/X$ given phase law $\eta$ or phase
+  $z$ &
   \cref{sec:conditional_starts}\\
 $A_{c,N},A_N$ &
   Shifted visit sum for clock $c$ at date $N$, and sum over clocks &
   \cref{sec:conditional_starts}\\
 $G_y,\mathcal V,R$ &
-  $d(y)\Omega_y(z+\log_2 y)$, their span and shift by one &
+  Profiles $d(y)\Omega_y(z+\log_2 y)$, their real span and the one-step
+  date shift &
   \cref{sec:conditional_starts}\\
 \noalign{\vskip 4pt}
 $D_*,\lambda_y$ &
-  Lower bound for the correction and its law $\mu_y/d(y)$ &
+  Lower bound on the correction and normalized correction law $\mu_y/d(y)$ &
   \cref{sec:decoding_first_visits}\\
 $E_y,S_r$ &
-  Full set for the correction law and scaling by $r$ &
+  Set of full measure for the correction law and scaling by $r$ &
   \cref{sec:decoding_first_visits}\\
 $F_{P,z},M_w,I_\alpha$ &
   Start law given a phase, mixture and moment of $2^P/P^\alpha$ &
@@ -429,10 +440,12 @@ $R,h$ &
   Entrance cutoff and relative height $\log_2(X/R)$ &
   \cref{sec:entrance_rates}\\
 $\alpha_{R,h},\pi_R$ &
-  Law of the first site at most $R$ or a miss, and limit in $h$ &
+  First entrance law at cutoff $R$, including nonentry, and limit as $h$
+  grows &
   \cref{sec:entrance_rates}\\
 $\Delta(h),D(h)$ &
-  Uniform error in total variation and its Gaussian estimate &
+  Worst total variation error over cutoffs and its scale, the square root
+  of a sum of Gaussian terms &
   \cref{sec:entrance_rates}\\
 \noalign{\vskip 4pt}
 $\ell_C, k_C, p_C$ &
@@ -452,7 +465,7 @@ $a_C$ &
   $(1/p_C-\theta)/(2\gamma)$ for cyclic $C$, zero for escaping $C$ &
   \cref{sec:critical_time}\\
 $\mathcal C, Z$ &
-  Random component with law $(d_C)$ and independent $N(0,2)$ &
+  Random component with law $(d_C)$ and independent $N(0,2)$ variable &
   \cref{sec:critical_time}\\
 $h_t(x)$ &
   $\max_{0\le i\le t}(i-qJ_i(x))$ for $\theta\le q<2$ &
@@ -504,14 +517,16 @@ $F_n(y)$ &
   Sum of $1/x$ over odd starts first hitting $y$ after $n$ odd returns &
   \cref{sec:odd_first_visits}\\
 $r_n(y),P_n$ &
-  $M^*_{n+1}(y)/M^*_n(y)$ and product over units $y<6\cdot3^{n+1}$ &
+  Ratio $M^*_{n+1}(y)/M^*_n(y)$ and product of these ratios over units
+  $y<6\cdot3^{n+1}$ &
   \cref{sec:profile_endpoints}\\
 $W_n$ &
   Maximum of $r_n(y)$ over $y\in U$ above one &
   \cref{sec:profile_endpoints}\\
 \noalign{\vskip 4pt}
 $\tau_y(x),\eta_{n,y}$ &
-  First $S$-visit, and mass $1/x$ at $1/Q_n(x)$ if $\tau_y(x)=n$ &
+  First $S$-visit time and measure assigning mass $1/x$ at $1/Q_n(x)$ for
+  each odd start with $\tau_y(x)=n$ &
   \cref{sec:odd_first_visits}\\
 $D_\infty(x)$ &
   Limit of $1/Q_n(x)$ on escape, after initial halvings &
@@ -525,8 +540,8 @@ $L(x),a_{C,j}$ &
   $j$ &
   \cref{sec:odd_first_visits}\\
 $M_n(y),m_n(t)(y)$ &
-  Reciprocal mass of all odd starts reaching $y$ after $n$ returns, and
-  its sum with factors $Q_n(x)^{-\mathrm i t}$ &
+  Sum of reciprocals of all odd starts reaching $y$ after $n$ returns, and
+  the same sum weighted by $Q_n(x)^{-\mathrm i t}$ &
   \cref{sec:inverse_mass}\\
 $d_n(t),\mathcal D_p(t)$ &
   Difference $m_{n+1}(t)-m_n(t)$ and limiting $\ell^p$ norm on odd sites
@@ -554,8 +569,9 @@ $w(b)$ &
   Image of $b$ under the branches chosen by $w$, ignoring parity &
   \cref{sec:word_values}\\
 $D_{k,m}(x)$ &
-  Fraction of distinct values at $x+2^k$ with reduced denominator dividing
-  $2^m$ among words of length $k+m$ with that condition &
+  At $x+2^k$, restrict to values with reduced denominator dividing $2^m$.
+  Among words of length $k+m$, divide the number of distinct such values
+  by the number of words giving them &
   \cref{sec:word_values}\\
 $f_n(u,v)$ &
   Frequency of two blocks at the same position in paired words &
@@ -612,7 +628,8 @@ $\mathrm e(t)$ &
   $\exp(2\pi\mathrm i t)$ &
   \cref{sec:conventions_and_engines}\\
 $\mathcal S,|z|_{\mathcal S}$ &
-  Finite set of places and product $\prod_{v\in\mathcal S}|z|_v$ &
+  Finite set of places containing infinity and product
+  $\prod_{v\in\mathcal S}|z|_v$ &
   \cref{sec:separation_lemmas}\\
 $\mathcal S,\mathcal S'$ &
   Sparse sets $\mathcal S'\subseteq\mathcal S\subseteq\Z_{>0}$,
@@ -636,7 +653,8 @@ $\lVert d\rVert_k$ &
   Distance from $d$ to $2^{k-1}\Z$ &
   \cref{sec:late_parities}\\
 $\mathcal W_L(x),D_s(x,L)$ &
-  $[x,x+2^L)\cap\Z$ and its fraction with $Z_s(y)\ne Z_s(x)$ &
+  $[x,x+2^L)\cap\Z$ and the fraction of its elements with $Z_s(y)\ne
+  Z_s(x)$ &
   \cref{sec:short_intervals}\\
 $Z_\infty(x),D_\infty(x,L)$ &
   Class under equality of $Z_t$ at some common finite $t$, and
@@ -646,7 +664,7 @@ $\Pr^{(\alpha)}$ &
   Independent bits with probability $\alpha$ of a one &
   \cref{sec:ballot_continuations}\\
 $a_*,d_*$ &
-  $87/59$ for stopping times and $28/87$ for continuations &
+  $142/95$ for stopping times and $47/142$ for continuations &
   \cref{sec:stopping_times_rates}\\
 $\dH$ &
   Hamming distance, the number of unequal positions &
@@ -656,7 +674,8 @@ $s,p_s$ &
   Strict arrival exponent and $\min\{p_*,(1-s)/\theta\}$ &
   \cref{sec:prescribed_histories}\\
 $a_i, \mathcal A_i$ &
-  Target odd probability at time $i$ and block alphabet $i$ &
+  Prescribed probability of an odd step at time $i$ and alphabet for block
+  $i$ &
   \cref{sec:prescribed_histories}\\
 $E$ &
   $\sum_iH_2(a_i)-\theta n$ or $\sum_i\log_2|\mathcal A_i|-\theta n$ &
@@ -677,14 +696,15 @@ $L^-_N(a),\bar L_N(a)$ &
   modulo $3^{1+r(\Omega)}$ &
   \cref{sec:prescribed_histories}\\
 $T^{(\epsilon)}_{a,b}$ &
-  $v/2$ or $(av+b)/2^\epsilon$ by parity, $a,b$ odd, $a\ge3$,
-  $\epsilon=0,1$ &
+  $v/2$ on even inputs and $(av+b)/2^\epsilon$ on odd inputs, with $a,b$
+  odd, $a\ge3$, $\epsilon=0,1$ &
   \cref{sec:natural_boundaries}\\
 $\vartheta, \lVert\cdot\rVert$ &
   Real parameter and distance to the nearest integer &
   \cref{sec:two_block_words}\\
 $Z_{9/8}$ &
-  A number $\vartheta>0$ with $\{\vartheta(9/8)^n\}<1/8$ for every $n\ge0$ &
+  One-sided condition on $\vartheta>0$ that $\{\vartheta(9/8)^n\}<1/8$ for
+  every $n\ge0$ &
   \cref{sec:two_block_words}\\
 $\mathfrak w_{l,k},\mathfrak w'_{l,k}$ &
   Lower and upper Christoffel words of length $l$ with $k$ ones &
@@ -693,8 +713,8 @@ $V_2(x)$ &
   $2^{\nu_2(x)}$ for $x>0$, with $V_2(0)=1$ &
   \cref{sec:automatic_relations}\\
 $\mathcal D$ &
-  $\varnothing\ne\mathcal D\subseteq U_3$, with $n\in\mathcal D$ if $n>1$,
-  $n\in U_3$, $Tn\in\mathcal D$ &
+  Admissible domain $\varnothing\ne\mathcal D\subseteq U_3$, with
+  $n\in\mathcal D$ if $n>1$, $n\in U_3$ and $Tn\in\mathcal D$ &
   \cref{sec:automatic_relations}\\
 \end{tabular*}\par
 \endgroup

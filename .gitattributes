@@ -89,3 +89,5 @@ wiki/research/spine_potential/g1_tower_kill_l527/proportional_gap/evidence/asset
 wiki/research/spine_potential/g1_tower_kill_l527/proportional_gap/evidence/assets/flat_lattice/full_flat_h6_d15_g36.json.gz filter=lfs diff=lfs merge=lfs -text
 wiki/research/spine_potential/g1_tower_kill_l527/proportional_gap/evidence/assets/real_selection/full_kernel_h6_d14.json.gz filter=lfs diff=lfs merge=lfs -text
 wiki/research/models_computation/nonlinear_divisibility_reserves/joint_energies/evidence/assets/w_strong.json filter=lfs diff=lfs merge=lfs -text
+wiki/theory/models_computation/L14499_coupled_mahler_count/evidence/assets/cert_32_left_M14_d5_k7_2.zlib filter=lfs diff=lfs merge=lfs -text
+wiki/theory/models_computation/L14499_coupled_mahler_count/evidence/assets/cert_32_right_2adic_M11_d12.zlib filter=lfs diff=lfs merge=lfs -text

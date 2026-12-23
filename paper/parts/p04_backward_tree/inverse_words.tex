@@ -1,8 +1,8 @@
 \section{Words and counts at a fixed target}\label{sec:inverse_words}
 
-Fix a positive integer $y$. We count starts by the time $H$ at
-which they visit $y$ and the number $n$ of odd departures before
-that time. For integers $0\le n\le H$, in the notation of
+Fix a positive integer $y$. We count starts by the time $H$ of a
+visit to $y$ and the number $n$ of odd departures before that visit.
+For integers $0\le n\le H$, we use the notation of
 \cref{def_backward_counts},
 \[
  P_{H,n}(y)=\{x\in\Z_{>0}:T^Hx=y,\ J_H(x)=n\}.
@@ -11,32 +11,36 @@ We allow earlier visits, including one at time zero. For instance,
 $1$ belongs to both $P_{0,0}(1)$ and $P_{2,1}(1)$ since
 $1\mapsto2\mapsto1$.
 
-The pair $(H-n,n)$ counts even and odd steps in Wirsching's inverse
-words \cite[(1.1)]{wirsching1996}. His path count is
-$e_n(H-n,y)=\#P_{H,n}(y)$
-\cite[preliminary version, (1.1)--(1.4)]{wirsching2003}.
+The pair $(H-n,n)$ counts the even and odd steps, respectively, in
+Wirsching's inverse words \cite[(1.1)]{wirsching1996}. The identity
+\[
+ e_n(H-n,y)=\#P_{H,n}(y)
+\]
+expresses his path count
+\cite[preliminary version, (1.1)--(1.4)]{wirsching2003} in our notation.
 Applegate and Lagarias use $n$ as a weight in their pruned tree
 \cite[(2.3)]{applegate1995a}. We include starts divisible by three.
 
 As $n\to\infty$ with $H=2n+O(\sqrt n)$, the count for each fixed
 $y$ prime to three is asymptotic to $c_y3^{-n}\binom Hn$ for some
-$c_y>0$. We prove this part of
+$c_y>0$. We prove the asymptotic in
 \cref{theorem_f_backward_tree}\textup{(1)} and show why the estimate
-cannot hold uniformly in $y$. For the uniform lower bound on
-first visits we instead count words satisfying an inequality on
-every suffix. The only digit estimates we need here are the
-one-track estimates of T1.
+cannot hold uniformly in $y$. For the uniform lower bound on first visits,
+we restrict the number of ones in each suffix of the word.
+The only digit estimates we use here are the one-track estimates of T1.
 
 \subsection{The target class of a word}
 
-Write $v$ in time order, starting at position zero. For its length
-$l$ and number $k=|v|_1$ of ones, \cref{def_state_offset_correction}
-gives the affine formula on starts with $w_l(x)=v$,
+Write the word $v$ in time order, numbering positions from zero.
+Let $l$ be its length and $k=|v|_1$ its number of ones.
+By \cref{def_state_offset_correction}, each start with $w_l(x)=v$
+satisfies
 \[
  T^lx=3^k2^{-l}x+U(v),\qquad
  U(v)=2^{-l}N(v),\qquad 0\le U(v)\le(3/2)^k-1.
 \]
-We invert two when reducing an offset modulo an odd integer.
+Modulo an odd integer, we use the multiplicative inverse of two
+in the offset formula.
 
 \begin{example}[Two odd departures on the way to five]
 \label{ll_example_five}
@@ -45,41 +49,47 @@ The path
  17\longmapsto26\longmapsto13\longmapsto20
    \longmapsto10\longmapsto5
 \]
-has word $10100$. Its two ones, read from the end, are at distances
-$3$ and $5$, counting each one itself. Thus
-$U(v)=2^{-3}+3\cdot2^{-5}=7/32$. To reach $y$ with this word we
-need $32y=9x+7$, so $y\equiv5\pmod9$. All positive solutions are
+has word $10100$. With the last letter at distance one, the two ones
+lie at distances $3$ and $5$ from the end. Hence
+\[
+ U(v)=2^{-3}+3\cdot2^{-5}=7/32.
+\]
+A path with this word reaches $y$ only if $32y=9x+7$, which forces
+$y\equiv5\pmod9$. All positive solutions are
 \[
  y=5+9t,\qquad x=17+32t,\qquad t=0,1,\ldots .
 \]
-They all have the same word by \cref{lemma_parity_bijection}.
-The next ternary digit of $y$ tells us whether pruning discards
-$x$, since $3\mid x$ exactly when $t\equiv2\pmod3$.
-Reading the path backwards from $5$ gives gaps $3,2$. They recover
+All these starts have the same word by \cref{lemma_parity_bijection}.
+The next ternary digit of $y$ determines whether pruning discards $x$,
+since $3\mid x$ exactly when $t\equiv2\pmod3$. Reading the path
+backwards from $5$ gives gaps $3,2$. The inverse steps give
 $13=(2^3\cdot5-1)/3$ and then $17=(2^2\cdot13-1)/3$.
 \end{example}
 
-The single class of targets for an inverse word occurs in
-Wirsching \cite[Corollary~1.7]{wirsching1996}. We need the full
-image of a progression of positive starts.
+Wirsching \cite[Corollary~1.7]{wirsching1996} identifies the unique
+target class of an inverse word. We need the full image of a progression
+of positive starts.
 
 \begin{lemma}[Words and progressions]\label{ll_words_progressions}
 For $|v|=l$ and $|v|_1=k$, the map $T^l$ takes the positive starts
 with word $v$ bijectively onto the positive integers
 $y\equiv U(v)\pmod{3^k}$. In particular $U(v)<y$ for every such $y$.
-The numerators $N(v)$ are distinct at fixed $l,k$. For odd $q\ge1$
-and any positive $a$ with word $v$, the positive class
-$a\bmod 2^lq$ maps bijectively onto the positive class
+The numerators $N(v)$ are distinct for fixed $l,k$. For odd $q\ge1$
+and any positive $a$ with word $v$, the map takes the positive integers
+in $a\bmod 2^lq$ bijectively onto the positive integers in
 $T^la\bmod 3^kq$.
 
-Take $r\ge1$ positive integer gaps $g_1,\ldots,g_r$ in inverse
-order. Put
+Let $r\ge1$ and let $g_1,\ldots,g_r$ be positive integer gaps in
+inverse order. Define
 \[
  s_i=\sum_{j=1}^i g_j,\qquad Y_r=\sum_{i=1}^r3^{i-1}2^{-s_i}.
 \]
-Starting at $y\ge1$, the successive inverse steps
-$z\mapsto(2^{g_i}z-1)/3$ are integral exactly when
-$y\equiv Y_r\pmod{3^r}$. They then give a positive odd start
+Starting at $y\ge1$, apply the successive inverse steps
+\[
+ z\mapsto(2^{g_i}z-1)/3.
+\]
+These steps all yield integers exactly when
+$y\equiv Y_r\pmod{3^r}$. In that case the steps give a positive odd start
 \[
  x=2^{s_r}3^{-r}(y-Y_r)
 \]
@@ -89,44 +99,55 @@ $y$ determines whether $3\mid x$.
 \end{lemma}
 
 \begin{proof}
-Choose $a$ with word $v$. By \cref{lemma_parity_bijection} all
-integer starts with this word are $a+2^lt$ for $t\in\Z$, and
+Choose $a$ with word $v$. By \cref{lemma_parity_bijection}, the
+integer starts with this word are exactly $a+2^lt$ for $t\in\Z$, and
 \[
  T^l(a+2^lt)=T^la+3^kt,\qquad T^la\equiv U(v)\pmod{3^k}.
 \]
-Every integer has the same sign as its image under $T$, including
-zero. Restricting this bijection to positive integers therefore gives
-the full positive class. Substituting $qt$ for $t$ proves the
-progression assertion even when $3\mid q$. The strict inequality
+The map $T$ preserves the sign of every integer, including zero.
+The positive members of the two classes therefore correspond
+bijectively. Substituting $qt$ for $t$ proves the progression
+assertion even when $3\mid q$. The strict inequality
 follows from the positive term $3^k2^{-l}x$ in the affine formula.
-Distinctness of the numerators is \cref{lem_word_numerator}.
+The numerators are distinct by \cref{lem_word_numerator}.
 
-For the gaps write $Y_r=2^{-g_1}(1+3Y'_{r-1})$, where $Y'_{r-1}$
-uses the remaining list and $Y'_0=0$. The congruence first gives
-$2^{g_1}y\equiv1\pmod3$, and then becomes
+For the inverse gaps we have
+\[
+ Y_r=2^{-g_1}(1+3Y'_{r-1}),
+\]
+where $Y'_{r-1}$ uses the remaining gaps and $Y'_0=0$. The target
+congruence is equivalent to $2^{g_1}y\equiv1\pmod3$ together with
 \[
  (2^{g_1}y-1)/3\equiv Y'_{r-1}\pmod{3^{r-1}} .
 \]
-Iterate this equivalence. Each integral inverse is positive and odd.
-Going forward from it takes one odd step and $g_i-1$ halvings to
-the preceding target. For even $y$ the last segment stops at $y$
-before the next odd site. This gives the stated positions of the
-ones and hence the offset and $x$. In particular $3\mid x$ exactly
-when $y\equiv Y_r\pmod{3^{r+1}}$.
+Iteration proves the integrality criterion. Each integral inverse
+is positive and odd. From this odd integer, one odd step followed by
+$g_i-1$ halvings returns to the preceding target. For even $y$ the
+last segment stops at $y$ before the next odd site. These segments
+give the stated positions of the ones, hence the offset and the
+formula for $x$. The formula gives $3\mid x$ exactly when
+$y\equiv Y_r\pmod{3^{r+1}}$.
 \end{proof}
 
-For $1\le n\le H$ each word chooses a class prime to three, since
-an odd step gives a value prime to three and halving preserves this
-property. Thus the mean of $\#P_{H,n}(y)$ over the $2\cdot3^{n-1}$
-invertible classes modulo $3^n$ is $\binom Hn/(2\cdot3^{n-1})$.
-At $n=0$ the sole start is $2^Hy$ for every $y$. For later use,
-at any $0\le n\le H$,
+For $1\le n\le H$ each word contributes one start to each target in
+a single class prime to three. Indeed, an odd step gives a value
+prime to three and halving preserves this property. Counting the
+words gives the mean of $\#P_{H,n}(y)$ over the $2\cdot3^{n-1}$
+invertible classes modulo $3^n$ as
+\[
+ \binom Hn/(2\cdot3^{n-1}).
+\]
+At $n=0$ the sole start is $2^Hy$ for every $y$. For all
+$0\le n\le H$ we have
 \begin{equation}\label{ll_word_bound}
  \#P_{H,n}(y)\le\min\left\{\binom Hn,2^{H-n}\right\}.
 \end{equation}
-Indeed each word gives at most one start, and $x=2^H3^{-n}(y-U(v))$
-places all starts in an interval of length
-$2^H3^{-n}((3/2)^n-1)<2^{H-n}$.
+The first bound holds because each word gives at most one start.
+For the second, the formula $x=2^H3^{-n}(y-U(v))$ places all
+starts in an interval of length
+\[
+ 2^H3^{-n}((3/2)^n-1)<2^{H-n}.
+\]
 
 For the independent gaps of \cref{def_ternary_squared_character},
 with $\Pr(g_i=g)=2^{-g}$ for $g\ge1$, the weight at $y$ is
@@ -138,15 +159,16 @@ with $\Pr(g_i=g)=2^{-g}$ for $g\ge1$, the weight at $y$ is
  \end{aligned}
 \end{equation}
 Each admissible list of total duration $H$ has mass $2^{-H}$ and
-gives one odd start. Conversely the distances of the ones from the
-end are $s_1,\ldots,s_n$. For an odd start the first letter is a
-one, so $s_n=H$. Taking differences recovers all $n$ gaps.
+gives one odd start. Conversely, given an odd start, read the
+distances $s_1,\ldots,s_n$ of the ones from the end of its word.
+The first letter is a one, so $s_n=H$. Taking differences recovers
+all $n$ gaps.
 
 \subsection{Guarded words and extra ternary digits}
 
-We now prescribe the duration and allow even starts. To keep
-the real offset bounded independently of the target, we limit
-the number of ones in each suffix.
+At a fixed duration we also allow even starts. To bound the real
+offset independently of the target, we limit the number of ones in
+each suffix.
 
 \begin{definition}[Guarded words]\label{ll_guarded_words}
 For a word $v$ of length $l$ let $k_b(v)$ count the ones in its last
@@ -156,33 +178,35 @@ $b$ letters. Fix $D=32$ and set
  \mu_0=1-0.55\theta>1/16,\qquad
  M=3^D\sum_{b\ge1}2^{-\mu_0 b},\qquad \theta=\log_2 3 .
 \end{gather*}
-For a uniform word of length $l$ and a positive integer $y$ put
+For a uniform word of length $l$ and a positive integer $y$, we define
 \[
  \Pi_l(k,y)=3^k\Pr\bigl(|v|_1=k,\ U(v)\equiv y\pmod{3^k}\bigr).
 \]
 Write $\Pi_l^G(k,y)$ when we also require $v\in G_l$.
-These are $3^k2^{-l}$ times the corresponding numbers of starts in
-$P_{l,k}(y)$ by \cref{ll_words_progressions}. Use zero for counts
-outside $0\le k\le l$, also in $p_l(k)=2^{-l}\binom lk$.
+Both weights equal $3^k2^{-l}$ times the corresponding numbers of
+starts in $P_{l,k}(y)$ by \cref{ll_words_progressions}. Outside
+$0\le k\le l$ we set the counts and $p_l(k)=2^{-l}\binom lk$ to zero.
 \end{definition}
 
 A one at distance $b$ from the end contributes
 $3^{k_b(v)-1}2^{-b}$ to $U(v)$. Thus $U(v)\le M$ on $G_l$.
 The inverse multiplier on each guarded suffix satisfies
-$2^b3^{-k_b(v)}\ge 3^{-D}2^{\mu_0 b}$. The margin
-$\mu_0>1/16$ will give the strict height inequalities for first
-visits. More than half the words pass the guard. Indeed, by
-\cref{lem_binomial_estimates}\textup{(iii)},
+\[
+ 2^b3^{-k_b(v)}\ge 3^{-D}2^{\mu_0 b}.
+\]
+The margin $\mu_0>1/16$ gives the strict height inequalities needed
+for first visits. More than half the words belong to the guarded set,
+since \cref{lem_binomial_estimates}\textup{(iii)} gives
 \[
  \Pr(v\notin G_l)
  \le\sum_{b\ge1}\exp\bigl(-2(0.05b+D)^2/b\bigr)
  \le \frac{\exp(-0.2D)}{\exp(0.005)-1}<\frac12 .
 \]
 
-To prepend an odd departure we must know one digit beyond the
-target class. A prescribed initial word with $b$ ones will require
-$b$ such digits in \cref{ll_odd_modulus}. A lift of $y\bmod3^k$
-is a class $z\bmod3^{k+b}$ with $z\equiv y\pmod{3^k}$.
+Prepending an odd departure requires one more ternary digit of the
+target. A prescribed prefix with $b$ ones requires $b$ such digits
+in \cref{ll_odd_modulus}. A lift of $y\bmod3^k$ is a class
+$z\bmod3^{k+b}$ with $z\equiv y\pmod{3^k}$.
 
 \begin{lemma}[Extra ternary digits]\label{ll_extra_digits}
 Let $l\ge1$ and $0\le k\le0.55l+D+1$ be integers. Take $b=1$ or
@@ -193,88 +217,99 @@ of length $l$ satisfies
  3^{k+b}\Pr\bigl(|v|_1=k,\ U(v)\equiv z\pmod{3^{k+b}}\bigr)
  =\Pi_l(k,y)+O_y(l^{-3}).
 \end{equation}
-On imposing $G_l$ inside the probability and replacing $\Pi_l$ by
+If we impose $G_l$ in the probability and replace $\Pi_l$ by
 $\Pi_l^G$, the error is $O(l^{-3})$ uniformly in $y$.
 \end{lemma}
 
 \begin{proof}
-The factor $3^{k+b}$ could magnify the error in the digit lemma.
-We replace digits in a short prefix and count the possible suffixes
-for each prefix residue. This count absorbs the factor. The case
-$b=0$ is exact and bounded lengths are covered by increasing the
-constants, so take $b\ge1$ and $l$ large.
+To control the effect of $3^{k+b}$ on the error in the digit lemma,
+we replace digits only in a short prefix. For each prefix residue,
+we bound the scaled probability of an admissible suffix. The identity
+is exact for $b=0$, and increasing the constants covers bounded
+lengths. We may therefore assume $b\ge1$ and $l$ large.
 
 \emph{Digits above a random count.}
-Take $0.05l\le m\le l$. Let $h$ count the ones in a uniform word
-of length $m$. Keep $h$ and the lowest $h$ digits of the offset.
-We can replace the next $b$ digits by a uniform block independent of
-these data for a cost $O(l^{-3})$ in the first norm of the joint law.
+For $0.05l\le m\le l$, let $h$ count the ones in a uniform word of
+length $m$. We retain $h$ and the lowest $h$ digits of the offset.
+Replacing the next $b$ digits by a uniform block independent of these
+data changes the joint law by $O(l^{-3})$ in first norm.
 
-By \cref{lem_binomial_estimates}\textup{(iii)} the probability that
+By \cref{lem_binomial_estimates}\textup{(iii)}, the probability that
 $h$ lies outside $[m/3,2m/3]$ is exponentially small. For each
-remaining $h$, apply \cref{eng_digit_lemma}\textup{(a)} to $Y_h$
-with $Q=1$, $B=5$ and digits $h+1,\ldots,h+b$. The choice from
-eleven rounds at $Q=1$ suffices, since for $b\le10^{-14}l$ we have
+remaining $h$, we apply \cref{eng_digit_lemma}\textup{(a)} to $Y_h$
+with $Q=1$, $B=5$ and digits $h+1,\ldots,h+b$. The range allowed
+by eleven rounds at $Q=1$ suffices, since for $b\le10^{-14}l$ we have
 \[
  \frac bh\le6\cdot10^{-13}<\frac{1}{2\cdot12^{11}} .
 \]
-For $b=1$ the ratio is at most $60/l$ and is eventually in range.
-The error is $O(bh^{-5})$ with $s_h$ and $[Y_h]_{3^h}$ retained.
-By \cref{lem_gap_word}, restriction of the word law to count $h$
-amounts to weighting the gap law by
-$2^{s_h-m}\ind_{\{s_h\le m\}}$. This weight depends only on
-retained data and is at most one. We keep the mass of the count,
-so there is no division by $p_m(h)$. Summing over $h$ costs
-$O(bl^{-4})=O(l^{-3})$.
+For $b=1$ the ratio is at most $60/l$, which eventually lies within
+the allowed range. The error is $O(bh^{-5})$ with $s_h$ and
+$[Y_h]_{3^h}$ retained. By \cref{lem_gap_word}, restricting the word
+law to count $h$ amounts to weighting the gap law by
+\[
+ 2^{s_h-m}\ind_{\{s_h\le m\}}.
+\]
+This weight depends only on the retained data and is at most one,
+so it cannot increase the error. The restriction preserves the probability
+of the prescribed count, so we do not divide by $p_m(h)$.
+Summing over $h$ gives a total error of $O(bl^{-4})=O(l^{-3})$.
 
 \emph{Counting suffixes.}
 Write $v=v'v''$ with $p=|v''|=\lfloor0.94l\rfloor$ and
-$m=|v'|=l-p$. In the guarded case test just $v''\in G_p$ for now.
-Given $h=|v'|_1$, the suffix must have $j=k-h$ ones. Counts
-outside $0\le j\le p$ contribute zero. Since
+$m=|v'|=l-p$. In the guarded case we initially impose only
+$v''\in G_p$. For a prefix with $h=|v'|_1$, the suffix must contain
+$j=k-h$ ones. Counts outside $0\le j\le p$ contribute zero. Since
 \[
  U(v)=U(v'')+3^j2^{-p}U(v'),
 \]
-the lifted test is exactly
+the congruence for the lift is equivalent to
 \[
  N(v'')\equiv 2^pz-3^jU(v')\pmod{3^{k+b}} .
 \]
-It uses only $h$ and $[U(v')]_{3^{h+b}}$ from the prefix. For each
-choice of these data, even after replacement, this congruence
-implies $U(v'')\equiv y\pmod{3^j}$. Thus $U(v'')<y$ by
-\cref{ll_words_progressions}, and on $G_p$ we can use $U(v'')\le M$.
-The distinct integers $N(v'')$ lie in one class in $[0,2^py)$ or
-$[0,2^pM]$. Counting them and multiplying by $3^{k+b}2^{-p}$
-bounds the scaled suffix probability by
+The only prefix data in this congruence are $h$ and
+$[U(v')]_{3^{h+b}}$. For every choice of these data, even after
+replacement, the congruence implies $U(v'')\equiv y\pmod{3^j}$.
+Thus $U(v'')<y$ by \cref{ll_words_progressions}, and on $G_p$ we
+also have $U(v'')\le M$. The distinct integers $N(v'')$ lie in
+one residue class, in $[0,2^py)$ without the guard and in
+$[0,2^pM]$ with it. Counting these integers and multiplying by
+$3^{k+b}2^{-p}$ bounds the scaled suffix probability by
 \[
  y+3^{k+b}2^{-p}\quad\text{or, with the guard,}\quad
  M+3^{k+b}2^{-p}.
 \]
-The second summand decays exponentially since
-$\theta(0.55+10^{-14})<0.90$. This bound multiplies the joint
-first norm error only once, since each $h$ fixes $j$.
+The second summand in each bound decays exponentially since
+$\theta(0.55+10^{-14})<0.90$. Each prefix count $h$ fixes the suffix
+count $j$, so we multiply the first norm of the joint error by the
+bound for a single suffix count.
 
-The test modulo $3^k$ uses just the lowest $h$ digits of $U(v')$.
-For fixed lower digits and suffix passing that test, the uniform
-replacement adds a uniform multiple of $3^k$ modulo $3^{k+b}$,
-since $2^{-p}$ is invertible. Each lift therefore receives exactly
-$3^{-b}$ of this mass. This gives \eqref{predecessor_local_limit_lift}
-with the tests imposed so far.
+The test modulo $3^k$ uses only the lowest $h$ digits of $U(v')$.
+Fix these digits and a suffix that passes the test. The replacement
+adds a uniform multiple of $3^k$ modulo $3^{k+b}$, since $2^{-p}$
+is invertible. Each lift therefore receives exactly $3^{-b}$ of
+the mass passing the test. This proves \eqref{predecessor_local_limit_lift}
+with the guard, if imposed, restricted to the suffix.
 
 \emph{Restoring the guard.}
-Set $p'=\lfloor0.90l\rfloor$. On $G_{p'}$ for the last $p'$ letters,
-a violation at any length $i>p$ requires more than $0.55(i-p')$
-ones in the $i-p'$ letters immediately preceding them.
-The probability of this event in the preceding letters is at most
+Set $p'=\lfloor0.90l\rfloor$. The guard already imposed implies
+$G_{p'}$ on the last $p'$ letters. A violation at length $i>p$
+then requires more than $0.55(i-p')$ ones in the $i-p'$ letters
+immediately before this suffix. The probability that such an
+excess occurs for some length is at most
 \[
  \sum_{i=p+1}^l e^{-0.005(i-p')},
 \]
-exponentially small in $l$. For every choice of the first $l-p'$
-letters the same counting argument bounds the scaled probability
-in the last $p'$ by $M+3^{k+b}2^{-p'}=O(1)$. This controls the
-loss from imposing $G_l$ on the left and, with $b=0$, on the
-right. The argument also bounds the cost of a failure at $i=l$
-when the last $l-1$ letters pass $G_{l-1}$.
+which is exponentially small in $l$. For every choice of the first
+$l-p'$ letters, the same counting argument bounds the scaled
+probability in the last $p'$ letters by
+\[
+ M+3^{k+b}2^{-p'}=O(1).
+\]
+Multiplying the probability of the excess by this uniform bound
+shows that imposing $G_l$ changes the left side by an exponentially
+small amount. Taking $b=0$ gives the same conclusion for the right
+side. The argument also bounds the contribution of a violation at
+$i=l$ when the last $l-1$ letters belong to $G_{l-1}$.
 \end{proof}
 
 \begin{lemma}[Guarded counts]\label{ll_guarded_counts}
@@ -294,83 +329,107 @@ $r_\beta\bmod3^{m_\beta}$ throughout which $\beta(y)\ge1/4$.
 \end{lemma}
 
 \begin{proof}
-Suppress $y$ and set $\Delta^G_0=p_0$. For $l\ge1$ put
+We suppress $y$ and set $\Delta^G_0=p_0$. For $l\ge1$ define
+the error in the binomial recursion by
 \[
  \Delta^G_l(k)=\Pi_l^G(k)-\tfrac12\Pi_{l-1}^G(k)
                          -\tfrac12\Pi_{l-1}^G(k-1).
 \]
-We first prove $\sum_k|\Delta^G_l(k)|\ll l^{-2}$ uniformly in $y$.
+We first prove the bound
+\[
+ \sum_k|\Delta^G_l(k)|\ll l^{-2}
+\]
+uniformly in $y$.
 
-For large $l$ prepend a fair bit to a uniform word $v'$ of length
-$l-1$, keeping only $v'\in G_{l-1}$. A zero leaves the offset and
-count unchanged. At new count $k\ge1$ a one adds $3^{k-1}2^{-l}$
-to the old offset. Thus it selects the lift
+For large $l$, we prepend a fair bit to a uniform word $v'$ of length
+$l-1$, retaining only $v'\in G_{l-1}$. Prepending a zero leaves the
+offset and count unchanged. If a one brings the count to $k\ge1$,
+it adds $3^{k-1}2^{-l}$ to the offset and selects the lift
 \[
  U(v')\equiv y-3^{k-1}2^{-l}\pmod{3^k}
 \]
-at old count $k-1$. By \cref{ll_extra_digits} with $b=1$ its
-contribution, including the probability of the new bit and the
-factor $3^k$, is $\tfrac12\Pi_{l-1}^G(k-1)+O(l^{-3})$.
-The old guard gives $k\le0.55(l-1)+D+1$. In this range the last
-step of that proof bounds the cost of the new guard test at length
-$l$ by an exponentially small quantity. Sum over the $l+1$ counts.
-For bounded lengths use $\sum_k\Pi_l^G(k)\le\E 3^{|v|_1}=2^l$.
+at count $k-1$. By \cref{ll_extra_digits} with $b=1$, the
+contribution from prepending a one, including the probability of
+that bit and the factor $3^k$, is
+\[
+ \tfrac12\Pi_{l-1}^G(k-1)+O(l^{-3}).
+\]
+The guard on the shorter word gives $k\le0.55(l-1)+D+1$. In this
+range the last step of the preceding proof shows that imposing the
+guard at length $l$ changes the weight by an exponentially small
+amount. Summing over the $l+1$ counts gives the asserted bound.
+For bounded lengths it suffices to use
+\[
+ \sum_k\Pi_l^G(k)\le\E 3^{|v|_1}=2^l.
+\]
 
-Iterating in $l$ gives a convolution in the count,
+Iterating the recursion in $l$ gives the convolution
 \[
  \Pi_l^G(k)=\sum_{i=0}^l\sum_j\Delta^G_i(j)p_{l-i}(k-j).
 \]
-The row sum is bounded by absolute summability of the errors.
-For $i\le l/2$ the binomial peak is $O(l^{-1/2})$ by
-\cref{lem_binomial_estimates}\textup{(ii)}. The terms with $i>l/2$
-have total norm $O(l^{-1})$. This proves the peak bound and shows
-that cutting the sum at $1\le L<l/2$ costs
-$O(1/(L\sqrt l)+1/l)$ pointwise. For fixed $i,j$ the same binomial
-estimate gives $p_{l-i}(k-j)/p_l(k)\to1$ uniformly in the stated
-window. Letting $l$ tend to infinity first and then $L$ proves the
-central estimate with
+Since each binomial distribution has mass one, absolute summability
+of the errors bounds the row sum. For $i\le l/2$ the binomial peak
+is $O(l^{-1/2})$ by \cref{lem_binomial_estimates}\textup{(ii)}.
+The terms with $i>l/2$ have total norm $O(l^{-1})$. These estimates
+give the peak bound. They also show that truncating the sum at
+$1\le L<l/2$ introduces a pointwise error of $O(1/(L\sqrt l)+1/l)$.
+For fixed $i,j$ the same binomial estimate gives, uniformly in the
+stated window,
+\[
+ p_{l-i}(k-j)/p_l(k)\to1.
+\]
+Letting $l$ tend to infinity and then letting $L$ tend to infinity
+gives the central estimate with
 \[
  \beta(y)=\sum_{i\ge0}\sum_j\Delta^G_i(j).
 \]
 
-The partial sum through $L$ is $\sum_k\Pi_L^G(k,y)$, so
-$\beta(y)\ge0$. Choose $L$ such that the absolute tail is at most
-$1/4$ uniformly. The partial sum is periodic in $y$ modulo $3^L$.
-Its period average equals $\Pr(G_L)>1/2$, since each guarded word
-of count $k$ contributes on a fraction $3^{-k}$ of the period.
-On a class attaining at least the average, $\beta(y)\ge1/4$.
-At $3\mid y$ only the all-zero word contributes, with weight
-$2^{-L}$ at length $L$, so $\beta(y)=0$ there. This proves the
-class assertion with $m_\beta=L$. The tail bound and the finite binomial and digit
-estimates give effective choices in principle for $L$ and the
-central error.
+Summing the convolution over the count shows that the partial sum
+through $L$ is $\sum_k\Pi_L^G(k,y)$, so $\beta(y)\ge0$. Choose $L$
+so that the absolute tail is at most $1/4$ uniformly. The partial
+sum is periodic in $y$ modulo $3^L$. Its average over a period is
+$\Pr(G_L)>1/2$, since each guarded word of count $k$ contributes
+on a fraction $3^{-k}$ of the period. On any class where the
+partial sum is at least its average, the tail bound gives
+$\beta(y)\ge1/4$. When $3\mid y$, only the all-zero word contributes,
+with weight $2^{-L}$ at length $L$. Letting the length grow gives
+$\beta(y)=0$ there. Thus the chosen class consists of units, and
+we may take $m_\beta=L$. The tail bound and the finite binomial
+and digit estimates make the choice of $L$ and the central error
+bound effective in principle.
 \end{proof}
 
-Without a starting class restriction the guarded count is exactly
-$(2^H/3^n)\Pi_H^G(n,y)$. A prescribed prefix of $j$ letters with
-$i$ ones changes a starting modulus $2^jq$, with $q$ odd, to
-$Q=3^iq$ by \cref{ll_words_progressions}. The exact count suffices
-in \cref{first_visit_guard_reduction} when $Q=1$. For $Q>1$ the
-proof in \cref{class_supply_completion} for the full range on a
-fixed set of primes also uses the pair estimate and the Subspace
-Theorem. See \cref{strict_bands_classes} for a smaller range
-allowing arbitrary odd $q$.
+With no restriction on the starting class, the guarded count is
+exactly $(2^H/3^n)\Pi_H^G(n,y)$. A prescribed prefix of $j$ letters
+with $i$ ones takes a starting class modulo $2^jq$, with $q$ odd, to
+a class modulo $Q=3^iq$ by \cref{ll_words_progressions}. The formula for
+the guarded count suffices in \cref{first_visit_guard_reduction} when $Q=1$.
+For $Q>1$, the proof in \cref{class_supply_completion} also uses the
+pair estimate and the Subspace Theorem to cover the full range of
+moduli with prime factors in a fixed set. See \cref{strict_bands_classes}
+for a smaller range allowing arbitrary odd $q$.
 
 \subsection{The count at a fixed target}
 
-We now remove the guard and keep $y$ fixed. Recall the difference
-between $\Pi_H(n,y)=3^n2^{-H}\#P_{H,n}(y)$ and $\Pi_n(y)$ in
-\eqref{ll_gap_counts}. The latter sums over durations but uses only
-odd starts. Valbuena's preprint
-\cite[Theorem~14]{valbuena2026basins} gives its Ces\`aro and Abel
-limits. Here the same coefficient occurs in an ordinary limit and
-in the local count.
+We remove the guard and fix $y$. The normalized count
+\[
+ \Pi_H(n,y)=3^n2^{-H}\#P_{H,n}(y)
+\]
+includes even and odd starts at a fixed duration. The weight
+$\Pi_n(y)$ in \eqref{ll_gap_counts} sums over all durations and
+includes only odd starts. Valbuena's preprint
+\cite[Theorem~14]{valbuena2026basins} gives its Ces\`aro
+and Abel limits. We show that the same coefficient occurs in the
+ordinary limit and in the local count.
 
 \begin{proposition}[The count at a fixed target]\label{ll_fixed_target}
 Fix $y\in U_3$, the set of positive integers prime to three, and
-$A>0$. The limit $c_y=\lim_{n\to\infty}\Pi_n(y)$ exists, and
-$c_y\ge c$ for an absolute $c>0$. As $n\to\infty$, uniformly for
-$|H-2n|\le A\sqrt n$,
+$A>0$. The limit
+\[
+ c_y=\lim_{n\to\infty}\Pi_n(y)
+\]
+exists and satisfies $c_y\ge c$ for an absolute $c>0$.
+As $n\to\infty$, uniformly for $|H-2n|\le A\sqrt n$,
 \begin{equation}\label{predecessor_local_limit_whole}
  \Pi_H(n,y)=\frac{c_y+o(1)}{\sqrt{\pi n}}\,
              \exp\left(-\frac{(H-2n)^2}{4n}\right).
@@ -384,36 +443,37 @@ In addition, as $l\to\infty$,
 \end{proposition}
 
 \begin{proof}
-Splitting paths by the first departure gives the fair binomial
+Splitting paths by their first departure gives the fair binomial
 recursion with an error measuring the bias of predecessors modulo
-three. We sum the absolute errors by grouping paths according to
-the size bound on their starts. The residue estimate applies to
-all counts in one group at once.
+three. To sum the absolute errors, we group paths by the upper bound
+on their starting values. A single residue estimate then controls
+all the counts in each group.
 
 \emph{The recursion.}
-Let $h$ count even departures and $n$ odd departures. On the
-nonnegative quadrant put
+Let $h$ and $n$ count the even and odd departures, respectively.
+On the nonnegative quadrant we define
 \[
  N=h+n-\theta n,\qquad
  u(h,n)=\Pi_{h+n}(n,y)=2^{-N}\#P_{h+n,n}(y),
 \]
 and set $u=0$ elsewhere. Every contributing start is at most
 $y2^N$ by the affine formula, so $0\le u(h,n)\le y$.
-We write
+Define the error in the recursion by
 \begin{equation}\label{predecessor_local_limit_recurrence}
  u(h,n)=\tfrac12u(h-1,n)+\tfrac12u(h,n-1)+B(h,n).
 \end{equation}
-Each $z>0$ has the even predecessor $2z$, with half the weight
-after one more even departure. It has the odd predecessor
-$(2z-1)/3$ precisely when $z\equiv2\pmod3$, with weight multiplied
-by $3/2$. Subtracting the fair contribution of the odd step gives
+Each $z>0$ has the even predecessor $2z$. Prepending this even step
+halves the weight of the path. The odd predecessor $(2z-1)/3$ exists
+precisely when $z\equiv2\pmod3$, and prepending the odd step
+multiplies the weight by $3/2$. Subtracting the fair contribution
+of the odd step gives
 \begin{equation}\label{predecessor_local_limit_source}
  B(h,n+1)=2^{-N-1}\sum_{z\in P_{h+n,n}(y)}
                    \bigl(3\ind_{\{z\equiv2\bmod3\}}-1\bigr)
 \end{equation}
-for $h,n\ge0$. At $n=0$ we have $B(0,0)=1$ from the empty path
-and $B(h,0)=0$ for $h>0$. The array $B$ vanishes outside the
-quadrant. No extension of a path is excluded for a previous visit.
+for $h,n\ge0$. At $n=0$ the empty path gives $B(0,0)=1$, and
+$B(h,0)=0$ for $h>0$. The array $B$ vanishes outside the quadrant.
+We allow all extensions, including those with an earlier visit.
 
 \emph{Absolute summability.}
 For every integer $v\ge4$ and every $R>0$ we claim
@@ -421,35 +481,41 @@ For every integer $v\ge4$ and every $R>0$ we claim
  \sum_{\substack{h,n\ge0\\v\le h+n-\theta n<v+1}}
       |B(h,n+1)|\ll_{y,R}v^{-R}.
 \end{equation}
-Choose $z$ uniformly from $1,\ldots,y2^{v+1}$. This includes every
-start in the sum. For pairs $(h,n)$ in the indicated band form the
-vector with entries
+Choose $z$ uniformly from $1,\ldots,y2^{v+1}$. By the affine bound,
+this interval contains every start in the sum. For the pairs $(h,n)$
+in the indicated band, define a vector with entries
 \[
  f_{h,n}(z)=2^{v-N}\ind_{\{z\in P_{h+n,n}(y)\}} .
 \]
-Each entry is at most one, and $\|f(z)\|_1\ll_y1$. Indeed, if $y$
-is nonperiodic there is at most one visit. Otherwise let $\ell_C$
-be its least period and $k_C$ the odd count in one lap. Consecutive
-visits increase $N$ by $\ell_C-\theta k_C>0$, since the lap has
-positive offset and maps $y$ to itself. Only boundedly many visits
-can lie in a band of width one.
+Each entry is at most one, and $\|f(z)\|_1\ll_y1$. Indeed, a
+nonperiodic target $y$ can be visited at most once. Otherwise let
+$\ell_C$ be its least period and $k_C$ the number of odd departures
+in one period. Consecutive visits increase $N$ by
+$\ell_C-\theta k_C>0$, since the path over one period has positive
+offset and maps $y$ to itself. This fixed increment bounds the
+number of visits in a band of width one.
 
-Put $d=\lfloor v/4\rfloor$. Since $h+n\ge v$, the vector is
-determined by $Z_d(z)=(T^dz,J_d(z))$. By
-\cref{eng_residue_lemma}\textup{(iii)}, conditioning on
-$z\equiv2\pmod3$ changes this state law by $O_R(v^{-R})$ in
-first norm, since $y2^{v+1}\ge\max(3,2^d)$. Multiplying by
-$\sup_z\|f(z)\|_1$ bounds the change in the expectation of the
-whole vector. By \eqref{predecessor_local_limit_source} the
+Set $d=\lfloor v/4\rfloor$. Since $h+n\ge v$, the state
+$Z_d(z)=(T^dz,J_d(z))$ determines the subsequent path and the odd
+count at each time under consideration. It therefore determines the entire
+vector. By \cref{eng_residue_lemma}\textup{(iii)}, conditioning on
+$z\equiv2\pmod3$ changes the state law by $O_R(v^{-R})$ in first
+norm, since $y2^{v+1}\ge\max(3,2^d)$. Multiplying this bound by
+$\sup_z\|f(z)\|_1$ bounds the first norm of the change in the
+expected vector. By \eqref{predecessor_local_limit_source} the
 corresponding error vector is
 \[
  \bigl(B(h,n+1)\bigr)_{v\le N<v+1}
    =y\,\E\bigl[(3\ind_{\{z\equiv2\bmod3\}}-1)f(z)\bigr].
 \]
-As $3\Pr(z\equiv2\bmod3)=1+O(2^{-v})$, this proves
-\eqref{predecessor_local_limit_bands}. For $N<4$ we have $z<16y$
-and each such start has only finitely many visits at these scales
-by the same lap argument. Thus $\sum_{h,n}|B(h,n)|<\infty$.
+Since $3\Pr(z\equiv2\bmod3)=1+O(2^{-v})$, the expectation bound gives
+\eqref{predecessor_local_limit_bands}. For $N<4$ we have $z<16y$,
+and the same argument with the period shows that each such start
+has only finitely many visits in this range. Summing over the
+remaining bands gives
+\[
+ \sum_{h,n}|B(h,n)|<\infty.
+\]
 
 \emph{Row bounds and the local limit.}
 The solution of \eqref{predecessor_local_limit_recurrence} is
@@ -458,195 +524,214 @@ The solution of \eqref{predecessor_local_limit_recurrence} is
  \mathcal K(h,n)=p_{h+n}(n)
 \]
 with the kernel set to zero outside the quadrant. Indeed,
-$\mathcal K(0,0)=1$ and Pascal's identity gives the homogeneous
-recursion at every other point of the quadrant.
-The kernel sums to one on each line $h+n=l\ge0$, which gives
-the row sum bound.
+$\mathcal K(0,0)=1$, and Pascal's identity gives the homogeneous
+recursion at every other point of the quadrant. The kernel sums
+to one on each line $h+n=l\ge0$, so absolute summability of the
+errors gives the row sum bound.
 
-For $0.49l\le k\le0.51l$ consider $u(l-k,k)$. When
-$i+j\le(1-\gamma/4)l$, with $\gamma=1-\theta/2$, the remaining
-length is at least $\gamma l/4$. The kernel is $O(l^{-1/2})$ by
-\cref{lem_binomial_estimates}\textup{(ii)}. For the remaining
-contributing shifts we have $j\le k$ and
+For $0.49l\le k\le0.51l$ we estimate $u(l-k,k)$. A shift with
+$i+j\le(1-\gamma/4)l$, where $\gamma=1-\theta/2$, leaves a
+length of at least $\gamma l/4$. The kernel is then $O(l^{-1/2})$
+by \cref{lem_binomial_estimates}\textup{(ii)}. Every other
+contributing shift satisfies $j\le k$ and
 \[
  i+j-\theta j\ge(1-\gamma/4-0.51\theta)l>\gamma l/2 .
 \]
-For $B(i,j)$ with $j>0$, the scale in
-\eqref{predecessor_local_limit_bands} is $i+j-\theta j+\theta-1$.
-Summing that estimate with arbitrarily large $R$ makes the total
-absolute error from these shifts smaller than any inverse power
-of $l$. This proves the peak bound.
+For $B(i,j)$ with $j>0$, the preceding odd count is one less,
+so the scale in \eqref{predecessor_local_limit_bands} is
+$i+j-\theta j+\theta-1$. Summing the band estimate with arbitrarily
+large $R$ makes the total absolute error from these shifts smaller
+than any inverse power of $l$. This proves the peak bound.
 
-Now take $l=H$, $k=n$, $h=H-n$ with $|H-2n|\le A\sqrt n$.
-This lies in the preceding range for large $n$. For fixed $i,j$,
-the remaining length is $H-i-j$ and the difference of the two
-counts is $H-2n-i+j$. Hence by the same binomial estimate,
+For the local limit, set $l=H$, $k=n$, $h=H-n$ with
+$|H-2n|\le A\sqrt n$. For large $n$ this window lies in the
+preceding range. For fixed $i,j$, the remaining length is $H-i-j$
+and the even count minus the odd count is $H-2n-i+j$.
+The same binomial estimate gives
 \[
  \sqrt{\pi n}\,\mathcal K(h-i,n-j)
  =\exp\left(-\frac{(H-2n)^2}{4n}\right)+o(1)
 \]
-uniformly in the window. On $i+j\le(1-\gamma/4)H$ the scaled
+uniformly in the window. For $i+j\le(1-\gamma/4)H$ the scaled
 kernel is bounded. The other shifts remain negligible even after
-multiplication by $\sqrt n$. Truncate the absolutely summable
-array $B$ at a fixed $i+j$, take $n\to\infty$ and then remove the
-truncation. This proves \eqref{predecessor_local_limit_whole}
-with $c_y=\sum_{i,j}B(i,j)$, since the exponential is bounded
-below by $\exp(-A^2/4)$.
+multiplication by $\sqrt n$. We truncate the absolutely summable
+array $B$ at a fixed upper bound on $i+j$, let $n\to\infty$ and
+then remove the truncation. This proves
+\eqref{predecessor_local_limit_whole} with
+\[
+ c_y=\sum_{i,j}B(i,j),
+\]
+since the exponential is bounded below by $\exp(-A^2/4)$.
 
 \emph{Odd starts and all durations.}
-Let $u_{\mathrm o}(h,n)$ denote the same normalized count restricted
-to odd starts. For $n\ge1$ removing starts with an initial halving
-gives
+Let $u_{\mathrm o}(h,n)$ be the normalized count of odd starts.
+For $n\ge1$, subtracting the contribution of paths that begin with
+a halving gives
 \[
  u_{\mathrm o}(h,n)=u(h,n)-\tfrac12u(h-1,n).
 \]
-The shifted estimate holds in the window with $A$ enlarged by one.
-The exponent changes by $O_A(n^{-1/2})$, so the coefficient for
-odd starts is $c_y/2$.
+Decreasing the even count by one keeps the parameters in the window
+with $A$ enlarged by one. The exponent changes by $O_A(n^{-1/2})$,
+so the coefficient for odd starts is $c_y/2$.
 
 The binomial series gives
-$\sum_{h\ge0}\mathcal K(h,n)=2^{-n}(1-1/2)^{-n-1}=2$.
-Thus the convolution is absolutely summable in $h$ for each $n$,
-and \eqref{ll_gap_counts} gives, for $n\ge1$,
+\[
+ \sum_{h\ge0}\mathcal K(h,n)=2^{-n}(1-1/2)^{-n-1}=2.
+\]
+Since the errors are absolutely summable, the convolution is
+absolutely summable in $h$ for each $n$. Thus \eqref{ll_gap_counts}
+gives, for $n\ge1$,
 \[
  \Pi_n(y)
  =\sum_{h\ge0}u_{\mathrm o}(h,n)
  =\tfrac12\sum_{h\ge0}u(h,n)
  =\sum_{j=0}^n\sum_{i\ge0}B(i,j).
 \]
-Letting $n$ grow identifies the ordinary limit with $c_y$.
+As $n$ tends to infinity, absolute convergence gives $c_y$ as the
+limit of the right side.
 
 \emph{A common positive lower bound.}
 We use the predecessor selection argument of Mazur's preprint
 \cite[Lemma~2.3]{mazur2026c}. Let $r_\beta\bmod3^L$ be the class in
-\cref{ll_guarded_counts}, with $L=m_\beta$. We want a single inverse gap from $y$ to
-an odd integer in that class. Choose $1\le g\le2\cdot3^L$ with
+\cref{ll_guarded_counts}, with $L=m_\beta$. To reach an odd integer
+in this class from $y$ in a single inverse gap, choose
+$1\le g\le2\cdot3^L$ satisfying
 \[
  2^gy\equiv1+3r_\beta\pmod{3^{L+1}} .
 \]
-Such a $g$ exists since $3\nmid y$ and two generates the units
-modulo $3^{L+1}$. Indeed $z\equiv1\pmod3$ gives
+Such a $g$ exists since $3\nmid y$ and the integer two generates
+the group of units modulo $3^{L+1}$. Indeed, $z\equiv1\pmod3$ implies
 $z^2+z+1\equiv3\pmod9$, so successive cubing gives
-$\nu_3(4^{3^i}-1)=i+1$. Thus four has order $3^L$ and two
-has order $2\cdot3^L$.
+\[
+ \nu_3(4^{3^i}-1)=i+1.
+\]
+Thus four has order $3^L$ and two has order $2\cdot3^L$.
 
-The positive odd integer $y'=(2^gy-1)/3$ is in the prescribed
-class. Take each guarded path to $y'$ with duration $2n-g$ and
-$n-1$ odd departures. Appending the $g$ steps from $y'$ to $y$
-adds one odd departure, so
+The positive odd integer $y'=(2^gy-1)/3$ lies in the prescribed
+class. To each guarded path to $y'$ of duration $2n-g$ with $n-1$
+odd departures, append the $g$ steps from $y'$ to $y$. This adds
+one odd departure, so
 \[
  u(n,n)\ge 3\cdot2^{-g}\Pi^G_{2n-g}(n-1,y').
 \]
-Here the imbalance is $2-g$ and $g$ is bounded independently of
-$y$. Since $\sqrt{\pi n}\,p_{2n-g}(n-1)\to1$,
-\cref{ll_guarded_counts} yields
-$c_y\ge 3\cdot2^{-g}\beta(y')\ge 3\cdot2^{-g}/4$.
+For the guarded path, the even count minus the odd count is $2-g$,
+and $g$ is bounded independently of $y$. Since
+$\sqrt{\pi n}\,p_{2n-g}(n-1)\to1$, \cref{ll_guarded_counts} yields
+\[
+ c_y\ge 3\cdot2^{-g}\beta(y')\ge 3\cdot2^{-g}/4.\qedhere
+\]
 \end{proof}
 
 \subsection{Unbounded constants}
 
 For each fixed $y\in U_3$, the ratio of $\#P_{H,n}(y)$ to
-Wirsching's mean in the central window tends to $2c_y/3$, by
-\cref{ll_fixed_target,lem_binomial_estimates}. Also,
+Wirsching's mean tends to $2c_y/3$ in the central window by
+\cref{ll_fixed_target,lem_binomial_estimates}. Convergence of the
+gap weights also gives
 \[
  2^n\Pr(Y_n\equiv y\bmod3^n)=(2/3)^n\Pi_n(y)\longrightarrow0.
 \]
-At $-1\bmod3^n$ the same scaled weight is at least one. The list
-of $n$ gaps equal to one has mass $2^{-n}$ and gives
+For the class $-1\bmod3^n$, the same scaled weight is at least one,
+since the list of $n$ gaps equal to one has mass $2^{-n}$ and gives
 $Y_n=(3/2)^n-1$. See \cref{theorem_j_two_classes} for the two
 largest weights.
 
 The limits $c_y$ for positive targets can be arbitrarily large.
-Valbuena's preprint
-\cite[Corollaries~1.3--1.4]{valbuena2026envelope} gives unboundedness
-of the corresponding averaged limits even among the positive odd
-integers in each prescribed invertible ternary class. We exhibit
-targets with both a large limit and a large count at one date.
+Valbuena's preprint \cite[Corollaries~1.3--1.4]{valbuena2026envelope}
+shows that the corresponding averaged limits are unbounded even
+among positive odd integers in each prescribed invertible ternary
+class. We exhibit targets with both a large limit and a large count
+at a single time.
 
-The relevant comparison comes from consecutive odd departures.
-If $m\ge1$ and
+We compare the weights at two targets joined by consecutive odd
+departures. If $m\ge1$ and
 \[
  z=2^m(y+1)/3^m-1
 \]
-is a positive integer, then $2^m\mid z+1$. Inductively,
-$T^jz+1=(3/2)^j(z+1)$ for $0\le j\le m$, since the right side
-is even for $j<m$ and the next departure is therefore odd.
-Thus $T^mz=y$.
-In the gap law we may require the first $m$ inverse gaps to be
-one, reaching $z$ with probability $2^{-m}$. The remaining gaps
-are independent, so for $n\ge1$,
+is a positive integer, then $2^m\mid z+1$. Induction gives
+\[
+ T^jz+1=(3/2)^j(z+1)
+\]
+for $0\le j\le m$. Indeed, the right side is even for $j<m$, so
+the next departure is odd. Thus $T^mz=y$.
+Under the gap law, if the first $m$ inverse gaps are all one, the
+steps lead to $z$. This event has probability $2^{-m}$. The
+remaining gaps are independent, so for $n\ge1$,
 \begin{equation}\label{ll_consecutive_odd}
  \Pi_{n+m}(y)\ge (3/2)^m\Pi_n(z).
 \end{equation}
-For $y,z\in U_3$ taking $n\to\infty$ gives
-$c_y\ge(3/2)^m c_z$.
+For $y,z\in U_3$, letting $n\to\infty$ gives
+\[
+ c_y\ge(3/2)^m c_z.
+\]
 
 \begin{proposition}[Unbounded constants]\label{ll_unbounded}
-For each integer $m\ge1$ some $y=(4^r-1)/3>1$ in $U_3$ satisfies
+For each integer $m\ge1$, there is some $y=(4^r-1)/3>1$ in $U_3$ such that
 \[
  c_y\ge c(3/2)^m,\qquad
  \frac{3^{2m}}{2^{4m}}\#P_{4m,2m}(y)
      \ge c\,\frac{(81/64)^m}{\sqrt m}
 \]
-with an absolute $c>0$. Every start counted here arrives at $y$
-for the first time at time $4m$.
+with an absolute $c>0$. Every start counted here first visits $y$
+at time $4m$.
 \end{proposition}
 
 \begin{proof}
-We choose $z$ so that many paths of duration $3m$ end there,
-then append $m$ odd steps to reach $y$. Each composition of $3m$
-into $m$ positive gaps admits one target class modulo $3^m$ by
-\cref{ll_words_progressions}. Thus some class $a\bmod3^m$,
-necessarily prime to three, admits at least
-$\binom{3m-1}{m-1}/3^m$ lists.
+We choose $z$ so that many paths of duration $3m$ end there.
+Appending $m$ odd steps to each path leads to $y$. Each composition
+of $3m$ into $m$ positive gaps admits one target class modulo $3^m$
+by \cref{ll_words_progressions}. Averaging over the classes shows
+that some class $a\bmod3^m$, necessarily prime to three, admits
+at least $\binom{3m-1}{m-1}/3^m$ lists.
 
-To put $z$ in this class take $r$ arbitrarily large with
+To put $z$ in this class, we can choose $r$ arbitrarily large with
 \[
  y=(4^r-1)/3\equiv -1+3^m2^{-m}(a+1)\pmod{3^{2m}}.
 \]
-Indeed this prescribes $4^r$ modulo $3^{2m+1}$ in the subgroup
-of residues congruent to one modulo three, generated by four
-as proved in \cref{ll_fixed_target}. Then $y\equiv-1\pmod3$,
-and $z=2^m(y+1)/3^m-1$ is a positive odd integer congruent to
-$a\bmod3^m$. By \eqref{ll_consecutive_odd} and the common lower
-bound for $c_z$ we obtain $c_y\gg(3/2)^m$.
+The congruence prescribes $4^r$ modulo $3^{2m+1}$ in the subgroup
+of residues congruent to one modulo three. As shown in
+\cref{ll_fixed_target}, four generates this subgroup. For such a
+choice of exponent, $y\equiv-1\pmod3$, and $z=2^m(y+1)/3^m-1$ is
+a positive odd integer congruent to $a\bmod3^m$. By
+\eqref{ll_consecutive_odd} and the common lower bound for $c_z$,
+we obtain $c_y\gg(3/2)^m$.
 
-The lists at $z$ give distinct starts at the same duration,
-since their words recover the lists. These starts lie in
-$P_{4m,2m}(y)$. Consequently the normalized count is at least
+The lists at $z$ give distinct starts, since at a fixed duration
+each start determines its word and hence its list. Appending the
+odd steps puts these starts in $P_{4m,2m}(y)$. The normalized count
+is therefore at least
 \[
  3^{2m}2^{-4m}3^{-m}\binom{3m-1}{m-1}
  \gg (81/64)^m/\sqrt m,
 \]
-where $\binom{3m-1}{m-1}=\binom{3m}{m}/3$ and we used Stirling's
-formula. The odd target $y>1$ cannot return to itself since
-$Ty=2^{2r-1}$ and subsequent halvings reach the cycle of one.
+where the estimate uses $\binom{3m-1}{m-1}=\binom{3m}{m}/3$ and
+Stirling's formula. The odd target $y>1$ cannot return to itself,
+since $Ty=2^{2r-1}$ and subsequent halvings reach the cycle of one.
 Hence all the visits counted at time $4m$ are first visits.
 \end{proof}
 
 Multiplying \eqref{predecessor_local_limit_whole} by $2^H3^{-n}$
-and applying \cref{ll_unbounded} proves
-\cref{theorem_f_backward_tree}\textup{(1)}. The extension to
-prescribed starting classes is \cref{ll_theorem_f1}\textup{(2)}.
+and applying \cref{ll_unbounded}, we obtain
+\cref{theorem_f_backward_tree}\textup{(1)}. For the extension to
+prescribed starting classes, see \cref{ll_theorem_f1}\textup{(2)}.
 
 \begin{remark}[No uniformity in an exponential range]
 \label{ll_exponential_range}
-Take $H=2n$ and, for an even integer $m\ge2$, put
+Let $H=2n$ and, for an even integer $m\ge2$, set
 \[
  y=2\cdot3^m-1,\qquad z=2^{m+1}-1.
 \]
-Both integers are prime to three, since $m+1$ is odd.
-They satisfy the relation in \eqref{ll_consecutive_odd}, so
-$c_y\gg(3/2)^m$. But \eqref{ll_word_bound} gives
-$\#P_{2n,n}(y)\le2^n$. Hence
+Both integers are prime to three, since $m+1$ is odd. For this pair,
+the comparison in \eqref{ll_consecutive_odd} gives $c_y\gg(3/2)^m$,
+and \eqref{ll_word_bound} gives $\#P_{2n,n}(y)\le2^n$. Hence
 \[
  \frac{\#P_{2n,n}(y)}{c_y\,2^{2n}/(3^n\sqrt{\pi n})}
  \ll \sqrt n\,(3/2)^{n-m}.
 \]
-This tends to zero for $m=2n$, and already for the least even
-$m\ge n+\log_{3/2}n$. In the latter case
+The ratio tends to zero for $m=2n$ and also for the least even
+$m\ge n+\log_{3/2}n$. For this smaller choice,
 $y=O(3^n n^{\log_{3/2}3})$. Thus a relative local estimate cannot
 hold uniformly in a range containing these targets. The comparison
-concerns a single time and count. It gives no two-sided estimate
-$d(y)\asymp1/y$ for the density of the whole predecessor set.
+concerns a single time and a single odd count. It gives no two-sided
+estimate $d(y)\asymp1/y$ for the density of the whole predecessor set.
 \end{remark}

@@ -9,7 +9,7 @@ status: refuted
 tier: 0
 depends_on: []
 created: '2026-10-29T22:30:00Z'
-updated: 2026-10-29T22:37:41Z
+updated: 2026-12-22T21:09:56Z
 ---
 
 # theory/g0_cycles/L10344_minimum_support_pair_selector
@@ -22,7 +22,9 @@ updated: 2026-10-29T22:37:41Z
 
 **Standing.** Refuted at author tier 0 by the exact counterexample in [_refutation](_refutation.md).
 
-The failure blocks selecting a pair solely by minimum prefix disagreement. [[theory/g0_cycles/L10345_three_disagreement_pair_selector/_index|Allowing every pair within the same mu<=3 domain]] is a different, still-open proposal.
+The failure blocks selecting a pair solely by minimum prefix disagreement.
+[[theory/g0_cycles/L10345_three_disagreement_pair_selector/_index|Allowing
+every pair]] gives a core ratio at most $7/13$ on this domain.
 
 ## How to verify
 
@@ -30,4 +32,5 @@ The [[research/g0_cycles/shared_integer_values/weighted_thresholds/rotation_pair
 
 ## Roadmap
 
-The stated selector is false. The unrestricted pair choice within the restricted word class remains open.
+The stated selector is false. The unrestricted choice can use a pair
+with more than three disagreements.

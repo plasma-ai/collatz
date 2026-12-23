@@ -4,7 +4,7 @@ desc: Complete finite remainder and exact witnesses for rotation-pair exclusions
 tags: []
 sources: []
 created: '2026-10-29T22:30:00Z'
-updated: 2026-10-29T22:37:41Z
+updated: 2026-12-22T21:09:56Z
 ---
 
 # research/g0_cycles/shared_integer_values/weighted_thresholds/rotation_pairs/evidence
@@ -34,7 +34,8 @@ recomputed. Four near-double words calibrate unbounded descent counts.
 
 The diagnostic `util/samples.py` deterministically generates 1500
 three-descent and 113 three-copy words. Its success proves only those
-finite instances, never the open selector. The domain comparison reads
+finite instances. [[theory/g0_cycles/L10345_three_disagreement_pair_selector/_index|L10345]]
+uses a separate exhaustive reduction. The domain comparison reads
 the existing L1057 word and L2183 packing assets by repository path.
 No private path, hash, saved success result or external data is needed.
 

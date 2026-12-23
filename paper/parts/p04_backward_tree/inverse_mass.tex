@@ -1,28 +1,29 @@
 \section{Masses at successive odd returns}\label{sec:inverse_mass}
 
-Give every positive odd start $x$ mass $1/x$. After $n\ge0$ returns
-to the odd integers the mass at $y$ and the part first arriving
-there are, respectively,
+Give each positive odd start $x$ mass $1/x$. After $n\ge0$ returns to
+the odd integers, the total mass at $y$ and the mass arriving there
+for the first time are, respectively,
 \[
  M_n(y)=\sum_{S^nx=y}\frac1x,\qquad
  F_n(y)=\sum_{\substack{S^nx=y\\ S^r x\ne y\ (0\le r<n)}}\frac1x .
 \]
-For example, $3\cdot5+1=2^4$ and $3\cdot1+1=2^2$. Thus $5$
-reaches $1$ in one odd return, taking four shortcut steps, then
-revisits $1$ every two shortcut steps. It contributes $1/5$
-to $M_n(1)$ at every $n\ge1$. More generally
+For example, $3\cdot5+1=2^4$ and $3\cdot1+1=2^2$. Thus $5$ reaches
+$1$ in four shortcut steps (one odd return) and revisits $1$ every
+two shortcut steps. Its mass $1/5$ contributes to $M_n(1)$ for every
+$n\ge1$. More generally,
 \[
  M_n(1)=\sum_{r=0}^n F_r(1),\qquad M_n(5)=F_n(5),
 \]
 since $S1=1$ and $5$ never returns to $5$. By \cref{mass_first_visit},
-$M_{n+1}(1)-M_n(1)\to\kappa\rho$ whereas
+$M_{n+1}(1)-M_n(1)\to\kappa\rho$, whereas
 $M_{n+1}(5)-M_n(5)\to0$, where $\kappa=\gamma\ln2$.
 
 The supremum norm in \cref{theorem_o_inverse_mass}\textup{(2)}
-allows the site $y>1$ to vary with $n$. We compute the contribution
-of each component to $M_{n+1}-M_n$, first retaining $1$ to include
-its component. We then prove the norm limit above one, allowing a
-phase that records the correction to logarithmic growth.
+allows the site $y>1$ to vary with $n$. We first compute each
+component's contribution to $M_{n+1}-M_n$ on all odd sites, including
+$1$. We then restrict to sites above one and prove convergence of the
+norms with a phase factor that records the correction to logarithmic
+growth.
 
 \subsection{A summable source for the differences}
 
@@ -32,15 +33,23 @@ Densities always count all positive starts. For real $t$ put
  h(x)=1/x,\qquad \alpha(x)=\frac{3x}{3x+1},\qquad
  (L_t f)(y)=\sum_{Sx=y}\alpha(x)^{\mathrm i t} f(x).
 \]
-Write $m_n(t)=L_t^nh$, so $M_n=m_n(0)$, and put
-$d_n(t)=m_{n+1}(t)-m_n(t)$. Each inverse step with gap
-$g=g(x)=\nu_2(3x+1)$ gives $x=(2^gy-1)/3$, so
-$L_0h(y)\le\sum_{g\ge1}6\cdot2^{-g}/y=6h(y)$.
-Thus $|m_n(t)|\le M_n\le6^nh$ and the sums converge absolutely
-at each site and date. The $n$ returns take
-$H_n(x)=\sum_{r=0}^{n-1}g(S^rx)$ shortcut steps. Multiplying
-the factors along the path and using \cref{def_state_offset_correction}
-gives
+Write $m_n(t)=L_t^nh$, so $M_n=m_n(0)$, and set
+\[
+ d_n(t)=m_{n+1}(t)-m_n(t).
+\]
+For an inverse step with gap $g=g(x)=\nu_2(3x+1)$, we have
+$x=(2^gy-1)/3$. Hence
+\[
+ L_0h(y)\le\sum_{g\ge1}6\cdot2^{-g}/y=6h(y).
+\]
+It follows that $|m_n(t)|\le M_n\le6^nh$ and that the sums converge
+absolutely at each site and date. The number of shortcut steps in
+the first $n$ returns is
+\[
+ H_n(x)=\sum_{r=0}^{n-1}g(S^rx).
+\]
+Multiplying the phase factors along the path and using
+\cref{def_state_offset_correction} gives
 \begin{equation}\label{mass_phase}
  m_n(t)(y)
    =\sum_{S^nx=y}\frac1x
@@ -49,19 +58,23 @@ gives
 \end{equation}
 
 Replacing the phase $\alpha(x)^{\mathrm i t}$ by the real weight
-$\alpha(x)$ gives an operator $W$. For example, the parents of
-$5$ have exactly the positive odd gaps, since $5\cdot2^g\equiv1
-\pmod3$ precisely then. They start with $3,13,53$, and
+$\alpha(x)$ defines an operator $W$. For example, the parents of
+$5$ correspond to the positive odd gaps, since $5\cdot2^g\equiv1
+\pmod3$ holds exactly for these gaps. The first three parents are
+$3,13,53$, and
 \[
  M_1(5)=\sum_{g\ge1\ \mathrm{odd}}\frac3{5\cdot2^g-1}
      >\sum_{g\ge1\ \mathrm{odd}}\frac3{5\cdot2^g}
      =(Wh)(5)=\frac25 .
 \]
-To iterate $W$ use the weights
-$\Pi_i(y)=3^i\Pr(Y_i\equiv y\bmod 3^i)$ for independent gaps
-of law $\Pr(g_j=g)=2^{-g}$ as in \cref{def_ternary_squared_character}.
-Take $\Pi_0=\nabla_0=1$ and $\nabla_i=\Pi_i-\Pi_{i-1}$ for
-$i\ge1$. We retain each difference only above a cutoff, putting
+To iterate $W$, we use the weights
+\[
+ \Pi_i(y)=3^i\Pr(Y_i\equiv y\bmod 3^i).
+\]
+The gaps are independent with law $\Pr(g_j=g)=2^{-g}$ as in
+\cref{def_ternary_squared_character}. Set $\Pi_0=\nabla_0=1$ and
+$\nabla_i=\Pi_i-\Pi_{i-1}$ for $i\ge1$. We retain each difference only
+at sites above a cutoff, defining
 \begin{align*}
  \beta_0&=h,\qquad
  \beta_i(x)=\ind_{\{x>3^{i-1}\}}\frac{\nabla_i(x)}x
@@ -69,8 +82,8 @@ $i\ge1$. We retain each difference only above a cutoff, putting
  \psi_i(t)&=L_t\beta_i-\beta_{i+1}-\ind_{\{i=0\}}h
                        \quad(i\ge0).
 \end{align*}
-The source $\psi_i(t)$ is a complex mass added at date $i$
-in the following representation of the differences.
+The source $\psi_i(t)$ adds complex mass at date $i$ to the evolution
+of the differences.
 
 \begin{proposition}[Source decomposition]\label{mass_source}
 For $n\ge0$ write $\mathsf U_n=\sum_{i=0}^n\beta_i$. Then
@@ -95,34 +108,36 @@ For $i\ge1$ and $X\ge1$ we also have
 \end{proposition}
 
 \begin{proof}
-We compare $L_t$ with $W$. For $W$ the periodic recursion is
-exact away from the cutoff, and a single ternary digit estimate
-controls the mass near it.
+We compare $L_t$ with $W$. For $W$ the periodic recursion is exact
+away from the cutoff. A single ternary digit estimate controls the
+error introduced by the cutoff.
 
 \smallskip
 \noindent\emph{The periodic recursion.}
-Condition on the first inverse gap in
-$Y_{i+1}=2^{-g_1}(1+3Y'_i)$, where $Y'_i$ uses the remaining gaps.
-At any integer $y$ the congruence modulo $3^{i+1}$ gives
+In the recursion $Y_{i+1}=2^{-g_1}(1+3Y'_i)$, the variable $Y'_i$
+depends on the gaps after the first. For each integer $y$,
+conditioning on the first inverse gap in the congruence modulo
+$3^{i+1}$ gives
 \[
  \Pi_{i+1}(y)=
  \sum_{\substack{g\ge1\\3\mid 2^gy-1}}
    \frac3{2^g}\Pi_i\left(\frac{2^gy-1}{3}\right).
 \]
-At a positive odd $y$ this says $W(\Pi_i h)=\Pi_{i+1}h$,
+At a positive odd $y$ this identity reads $W(\Pi_i h)=\Pi_{i+1}h$,
 since $\alpha(x)/x=3/(2^gy)$ for each parent. The weights
-$3\cdot2^{-g}$ on either parity sum to at most two. Thus
-$\max\Pi_i\le2^i$, and $\Pi_i$ has mean one over a period
-of length $3^i$ by its probability definition.
+$3\cdot2^{-g}$ sum to at most two for each parity of the gap.
+The recursion therefore gives $\max\Pi_i\le2^i$. By definition,
+$\Pi_i$ has mean one over a period of length $3^i$.
 
 Write $\operatorname{av}$ for the mean over all residues in a
 period. For $B>1$,
 \[
  \operatorname{av}|\nabla_i|\ll_B i^{-B}\qquad(i\ge1).
 \]
-Apply \cref{eng_digit_lemma}\textup{(a)} with $Q=1$ and both the
-digit index and the number of gaps equal to $i$, then forget the
-duration. The lower $i-1$ digits of $Y_i$ are those of $Y_{i-1}$.
+To obtain this bound, apply \cref{eng_digit_lemma}\textup{(a)} with
+$Q=1$ and both the digit index and the number of gaps equal to $i$,
+then sum over the duration. The lower $i-1$ digits of $Y_i$ are
+those of $Y_{i-1}$.
 Replacing the last digit by an independent uniform one changes
 the probability at residue $y$ from $3^{-i}\Pi_i(y)$ to
 $3^{-i}\Pi_{i-1}(y)$. For $i\ge2$ the bound is Tao's estimate
@@ -131,58 +146,70 @@ at scales $i-1$ and $i$.
 
 \smallskip
 \noindent\emph{The cutoff.}
-On $Y<x\le2Y$ with $Y\ge3^{i-1}$, $i\ge1$, covering all
-integers by at most $Y/3^i+1$ periods gives
+The integers in $Y<x\le2Y$, where $Y\ge3^{i-1}$ and $i\ge1$,
+can be covered by at most $Y/3^i+1$ periods. Thus
 \[
  \sum_{Y<x\le2Y}|\beta_i(x)|\ll\operatorname{av}|\nabla_i|,
  \qquad
  \sup_{Y<x\le2Y}|\beta_i(x)|\ll 2^i/Y .
 \]
 For $Y=2^r3^{i-1}$ the second bound is $O(2^{-r}(2/3)^i)$.
-Multiply the first bound by the second to the power $p-1$ and
-sum over $r\ge0$ for $1<p<\infty$. The maximum alone handles
-$p=\infty$, and $\beta_0=h$ satisfies the stated bounds directly.
+Multiplying the first bound by the second to the power $p-1$ and
+summing over $r\ge0$ proves the norm estimate for $1<p<\infty$.
+The supremum bound alone suffices for $p=\infty$. For $\beta_0=h$
+the norm estimates are immediate.
 
-In \cref{mass_boundary} we always have $x>X/3$, since $Sx\le2x$.
-Up to $2^{3i}X$ we need only $O(i+1)$ intervals as above starting
-at $\max(X/3,3^{i-1})$. Take $B>A+2$. On
-$2^r X<x\le2^{r+1}X$ with $r\ge3i$, the condition $Sx\le X$
-forces $2^r\mid3x+1$. There are at most $X+1$ such integers,
-of total cost $O(2^{i-r})$. Summing proves \cref{mass_boundary}.
+In both sums of \cref{mass_boundary} we have $x>X/3$, since $Sx\le2x$.
+Up to $2^{3i}X$ we need only $O(i+1)$ such intervals, starting at
+$\max(X/3,3^{i-1})$. The preceding estimate with $B>A+2$ bounds
+their total contribution. On $2^r X<x\le2^{r+1}X$ with $r\ge3i$,
+the condition $Sx\le X$ forces $2^r\mid3x+1$. There are at most
+$X+1$ such integers, and their absolute masses sum to $O(2^{i-r})$.
+Summing over these intervals proves \cref{mass_boundary}.
 
 \smallskip
 \noindent\emph{The two operators.}
-For $i\ge1$, at $y>3^i$ every parent exceeds $3^{i-1}$.
-The periodic recursion therefore gives
+For $i\ge1$ and $y>3^i$, every parent exceeds $3^{i-1}$. The
+periodic recursion therefore gives, at every positive odd site,
 \[
  (W\beta_i-\beta_{i+1})(y)
       =\ind_{\{y\le3^i\}}(W\beta_i)(y).
 \]
-The first sum of \cref{mass_boundary} at $X=3^i$ controls its
-first norm, including inputs with $X/3<x\le X$. At $i=0$,
-$W\beta_0-\beta_1-h=0$ even at $1$, since
-$\Pi_1(1)=\sum_{g\ge2\ \mathrm{even}}3\cdot2^{-g}=1$.
-Finally $|\alpha(x)^{\mathrm i t}-\alpha(x)|\le(1+|t|)/(3x)$
-by $\ln(1+1/(3x))\le1/(3x)$. Hence
+The first sum in \cref{mass_boundary} with $X=3^i$ bounds the sum of
+the absolute values on the right, including contributions from
+$X/3<x\le X$. For $i=0$, the identity $W\beta_0-\beta_1-h=0$ holds
+even at $1$, since
+\[
+ \Pi_1(1)=\sum_{g\ge2\ \mathrm{even}}3\cdot2^{-g}=1.
+\]
+The bound $|\alpha(x)^{\mathrm i t}-\alpha(x)|\le(1+|t|)/(3x)$
+follows from $\ln(1+1/(3x))\le1/(3x)$. Hence
 \[
  \sum_y\sup_{|t|\le R}|((L_t-W)\beta_i)(y)|
   \ll (1+R)\sum_{x>3^{i-1}}\frac{2^i}{x^2}
   \ll (1+R)(2/3)^i .
 \]
-This summable majorant also gives continuity at each site. The
-definition of $\psi_i(t)$ gives $d_0(t)=\beta_1+\psi_0(t)$.
-Using $d_{n+1}(t)=L_t d_n(t)$ gives the second identity of
-\cref{mass_expansion} by induction. Summing it gives the first.
+This summable majorant also gives continuity at each site. By
+definition of $\psi_i(t)$, we have $d_0(t)=\beta_1+\psi_0(t)$.
+Induction using $d_{n+1}(t)=L_t d_n(t)$ proves the second identity
+of \cref{mass_expansion}. Summing that identity over the dates
+yields the first.
 \end{proof}
 
-At $t=0$ we have $\psi_0(0)(y)=\sum_{Sx=y}1/(x(3x+1))$.
-In particular $\psi_0(0)(5)=M_1(5)-2/5>0$. Since $5>3$, the
-same sum with each term multiplied by $\nabla_1(x)\in\{-1,0,1\}$
-gives $\psi_1(0)(5)$. The parent $3$ contributes $-1/30$ and
-the others contribute at most $\sum_{x\ge13}1/(3x^2)<1/36$
-in absolute value. Thus the sources at one site can have both signs.
+At $t=0$ we have
+\[
+ \psi_0(0)(y)=\sum_{Sx=y}1/(x(3x+1)).
+\]
+In particular, $\psi_0(0)(5)=M_1(5)-2/5>0$. Since $5>3$, multiplying
+each summand by $\nabla_1(x)\in\{-1,0,1\}$ gives $\psi_1(0)(5)$.
+The parent $3$ contributes $-1/30$. The combined contribution of
+the other parents is bounded in absolute value by
+\[
+ \sum_{x\ge13}1/(3x^2)<1/36.
+\]
+Thus the two sources at this site have opposite signs.
 
-The subtraction of $\beta_{n+1}$ matters in first norm. In fact
+Absolute summability depends on subtracting $\beta_{n+1}$. Indeed,
 $\nabla_1(3)=-1$, and for $i\ge2$ and $y=1+3a$ the recursion gives
 \[
  \nabla_i(y)-\tfrac14\nabla_i(4y)
@@ -190,11 +217,12 @@ $\nabla_1(3)=-1$, and for $i\ge2$ and $y=1+3a$ the recursion gives
 \]
 The second term on the left removes all gaps greater than two.
 As $a$ varies, $1+4a$ covers every class modulo $3^{i-1}$.
-Induction gives a nonzero value of $\nabla_i$ on some class
-modulo $3^i$, whose odd members have divergent reciprocal sum.
+By induction, $\nabla_i$ is nonzero on some class modulo $3^i$.
+The sum of the reciprocals of its odd members diverges.
 Thus $\beta_{n+1}\notin\ell^1$ for every $n\ge0$.
 Since $|L_t f|\le L_0|f|$ and every input has a single image,
-$\|L_t f\|_1\le\|f\|_1$. Hence $d_n(t)-\beta_{n+1}\in\ell^1$.
+$\|L_t f\|_1\le\|f\|_1$. The source decomposition and its estimates
+therefore give $d_n(t)-\beta_{n+1}\in\ell^1$.
 
 \subsection{Flux through a cutoff}
 
@@ -204,17 +232,16 @@ Put $\mathsf U(x)=\sum_{i\ge0}\beta_i(x)$. The cutoff gives
  \qquad
  \sum_{i\ge0}|\beta_i(x)|\ll x^{-1+\log_3 2}.
 \]
-Indeed the last possible index is $\lceil\log_3 x\rceil$,
-and the numerator at index $i$ is $O(2^i)$. The bound is summable
-over the immediate parents of any one site by geometric spacing.
-Consequently we may sum the source identities at one output,
-using $\beta_0=h$ to obtain
+Indeed, the largest index allowed by the cutoff is
+$\lceil\log_3 x\rceil$, and the numerator at index $i$ is $O(2^i)$.
+The immediate parents of any fixed site are geometrically spaced,
+so the bound is summable over these parents. We may therefore sum
+the source identities at each output and use $\beta_0=h$ to obtain
 \[
- \Psi=\sum_{i\ge0}\psi_i(0)=(L_0-I)\mathsf U
+ \Psi=\sum_{i\ge0}\psi_i(0)=(L_0-I)\mathsf U.
 \]
-pointwise, and $\Psi\in\ell^1$ by \cref{mass_source}. Pairing each
-input with its image in an infinite sum of this difference would
-lose a boundary term.
+We have $\Psi\in\ell^1$ by \cref{mass_source}. Pairing each input with
+its image in the infinite sum would lose a boundary term.
 
 \begin{proposition}[Flux of the reciprocal masses]\label{mass_flux}
 Let $E$ be an invariant set of positive integers or the predecessor
@@ -228,56 +255,61 @@ set $P(y)$ of a positive odd $y$. Then
   \mathsf U(y) & E=P(y),\ y\text{ nonperiodic}.
  \end{cases}
 \]
-At a periodic target $P(y)$ is the whole component, so $b(E)=0$.
+At a periodic target, $P(y)$ is the whole component, so $b(E)=0$.
 The sum over all odd sites is $\kappa$.
 \end{proposition}
 
 \begin{proof}
-We cut off the output before subtracting. For an odd input $x$,
-membership in $E$ is unchanged at $Sx$, except when $E=P(y)$
-with $y$ nonperiodic and $x=y$. This input leaves $E$. Thus for
-all sufficiently large $X$ (take $X\ge Sy$ in the exceptional case),
+We cut off the output before subtracting. For odd $x$, membership
+in $E$ is the same for the input and its image $Sx$, with one
+exception. If $E=P(y)$ with $y$ nonperiodic, the input $x=y$ leaves
+$E$. Thus for all sufficiently large $X$ (with $X\ge Sy$ in the
+exceptional case),
 \[
  \sum_{\substack{u\in E\\u\le X}}\Psi(u)+b(E)
     =\sum_{x\in E}\mathsf U(x)
           \bigl(\ind_{\{Sx\le X\}}-\ind_{\{x\le X\}}\bigr).
 \]
-Here both sums run over odd sites. For fixed $X$ the two terms on
-the right are absolutely summable by the parent bound. Expand
-$\mathsf U=\sum_i\beta_i$. The estimate \cref{mass_boundary}
-allows passage to the limit $X\to\infty$ term by term in $i$.
+Both sums run over odd sites. For fixed $X$ the bound on the
+parents makes both terms on the right absolutely summable, so we
+may expand $\mathsf U=\sum_i\beta_i$. By \cref{mass_boundary} we may
+then take the limit $X\to\infty$ term by term in $i$.
 
-For each fixed $i\ge0$ we can also pass to the limit gap by gap.
-At $g=1$ only $X/2<x\le X$ can contribute, at total cost $O_i(1)$.
-For $g\ge2$ a contributing input has $x>X$, $u=Sx\le X$
-and $x=(2^gu-1)/3$. Thus $u>2^{-g}X$, giving the uniform bound
+For each fixed $i\ge0$, we can also take the limit gap by gap.
+At $g=1$, only inputs with $X/2<x\le X$ can contribute, and their
+absolute masses sum to $O_i(1)$. For $g\ge2$, a contributing input
+satisfies $x>X$, $u=Sx\le X$ and $x=(2^gu-1)/3$. Thus $u>2^{-g}X$,
+which gives the uniform bound
 \[
  \sum_{\substack{x>X,\ Sx\le X\\g(x)=g}}|\beta_i(x)|
   \ll_i 2^{-g}\sum_{2^{-g}X<u\le X}1/u
   \ll_i (1+g)2^{-g}.
 \]
 
-Fix $g$ and one input residue modulo $3^i$. The condition
+Fix $g$ and a residue class of inputs modulo $3^i$. The congruence
 $3x+1\equiv2^g\pmod{2^{g+1}}$ specifies one class with shortcut word
 $1\,0^{g-1}1$ of length $g+1$. By \cref{ll_words_progressions},
-$T^{g+1}$ maps the joint progression bijectively and in order
-onto a class modulo $3^{i+2}$. The mark $f=\ind_E$ has at most
+$T^{g+1}$ maps the intersection of the two classes bijectively
+and in order onto a class modulo $3^{i+2}$. The mark $f=\ind_E$ has at most
 one defect. Its mean $d(E)$ exists by \cref{landing_law}\textup{(d), (e)}.
-Apply \cref{odd_residue_classes} to $f$ on $I=\{1,\ldots,D\}$
-with fixed odd modulus $3^{i+2}$. As $D\to\infty$ we obtain
-relative density $d(E)$ in the image class. Along the fixed word
+Applying \cref{odd_residue_classes} to $f$ on $I=\{1,\ldots,D\}$
+with fixed odd modulus $3^{i+2}$ and letting $D\to\infty$ gives
+relative density $d(E)$ in the image class. Along the fixed word,
 $f(x)=f(T^{g+1}x)$ except for finitely many starts, since each
-fixed shortcut iterate has finite fibers. Thus the same relative
-density holds in the input progression.
+fixed shortcut iterate has finite fibers. The input progression
+therefore has the same relative density.
 
-For this gap $Sx\le X$ means $x\le(2^gX-1)/3$. Partial summation
-over the progression between $X$ and $(2^gX-1)/3$, with a minus
-sign if the latter is smaller, gives the limiting reciprocal
-sum $d(E)\ln(2^g/3)/(2^{g+1}3^i)$. Indeed the count through $u$
-is $d(E)u/(2^{g+1}3^i)+o(u)$, and the ratio of the two cutoffs
-tends to a positive constant. The lower cutoff in $\beta_i$
-is eventually immaterial. Multiplying by the periodic numerator
-and summing the $3^i$ classes gives
+For this gap, $Sx\le X$ means $x\le(2^gX-1)/3$. We sum over the
+marked inputs in the progression between $X$ and $(2^gX-1)/3$,
+taking the negative of the sum if the second endpoint is smaller.
+By partial summation the limiting reciprocal sum is
+\[
+ d(E)\ln(2^g/3)/(2^{g+1}3^i).
+\]
+Indeed, the count through $u$ is $d(E)u/(2^{g+1}3^i)+o(u)$, and the
+ratio of the cutoffs tends to a positive constant. The lower cutoff
+in $\beta_i$ is eventually immaterial. Multiplying by the periodic
+numerator and summing over the $3^i$ classes gives
 \[
  d(E)2^{-g-1}\ln(2^g/3)\operatorname{av}\nabla_i .
 \]
@@ -292,11 +324,11 @@ to odd inputs. For $E=\Z_{>0}$ the progression counts are exact
 up to rounding, so this normalization needs no density theorem.
 \end{proof}
 
-To see how $b(P(y))$ enters first visits, let $\tau_y(x)$ be the
-least $n\ge0$ with $S^nx=y$ for odd $x,y$, taking the value
-$\infty$ if there is no such $n$. When $y$ is
-periodic put $k=k_C$, its period in odd returns. Omit the terms
-with $k$ otherwise and use zero for negative indices. Then
+To see how $b(P(y))$ enters the first-visit formula, let $\tau_y(x)$
+be the least $n\ge0$ with $S^nx=y$ for odd $x,y$. Its value is
+$\infty$ if there is no such $n$. When $y$ is periodic, write
+$k=k_C$ for its period in odd returns. For nonperiodic targets,
+omit terms involving $k$. Terms with negative indices are zero. Then
 \begin{equation}\label{mass_visits}
  \begin{aligned}
  F_n(y)&=M_n(y)-M_{n-k}(y)\\
@@ -304,20 +336,20 @@ with $k$ otherwise and use zero for negative indices. Then
            +\sum_{i+\tau_y(x)<n}\psi_i(0)(x).
  \end{aligned}
 \end{equation}
-Indeed the starts making a repeated visit at date $n$ are
-exactly those at $y$ one lap earlier. In \cref{mass_expansion}
-a source at $(i,x)$ contributes at every visit to $y$ before
-date $n$. Each visit after the first pairs with one before
-date $n-k$ by removing a lap. Thus the difference of the counts
-is $\ind_{\{i+\tau_y(x)<n\}}$. Off cycles this is the count itself.
-In \cref{mass_visits} the $\mathsf U$ terms tend to $b(P(y))$.
-The source sum tends to $\kappa d(y)-b(P(y))$ by absolute
-convergence and \cref{mass_flux}. Thus $F_n(y)\to\kappa d(y)$.
+For a periodic target, a start makes a repeated visit at date $n$
+exactly when it was at $y$ one lap earlier. In \cref{mass_expansion}
+a source at $(i,x)$ contributes once for each visit to $y$ before
+date $n$. Removing one lap pairs each visit after the first with a
+visit before date $n-k$. The difference of the counts is therefore
+$\ind_{\{i+\tau_y(x)<n\}}$. Off cycles this indicator is the count
+itself. In \cref{mass_visits} the $\mathsf U$ terms tend to $b(P(y))$.
+The source sum tends to $\kappa d(y)-b(P(y))$ by absolute convergence
+and \cref{mass_flux}. Adding the limits gives $F_n(y)\to\kappa d(y)$.
 
-With the real weight the mass of all returns is
-$(W^nh)(y)=\Pi_n(y)/y$. At a periodic $y$ one lap takes
-$\ell_C$ shortcut steps and has weight $3^{k_C}2^{-\ell_C}$,
-so the subtraction removes
+With the real weight, the mass of all returns is
+$(W^nh)(y)=\Pi_n(y)/y$. At a periodic $y$, one lap takes
+$\ell_C$ shortcut steps and has weight $3^{k_C}2^{-\ell_C}$.
+To count only first visits, we therefore subtract
 $3^{k_C}2^{-\ell_C}\Pi_{n-k_C}(y)/y$ for $n\ge k_C$.
 At every odd unit $y$ the resulting first moment tends to
 $\kappa\int u\,d\mu_y(u)=c_y^\flat/y$ by \cref{mass_first_visit}.
@@ -325,24 +357,26 @@ In particular $c_1^\flat=c_1/4$.
 
 \subsection{Cycles and escaping components}
 
-For each escaping component $C$ use the chosen ray
-$z_{C,m}=S^mz_{C,0}$ of \eqref{odd_ray}. For a cyclic component
-start this sequence at any odd site of the cycle.
-One lap takes $k_C$ odd returns or $\ell_C$ shortcut steps.
-If $S^a x=z_{C,b}$, put $L(x)=b-a$, reducing modulo $k_C$ in
-the cyclic case. Every odd $x\in C$ has such a meeting, since
-a common shortcut orbit reaches an odd site. All meetings give
-the same level by nonrepetition or by the least period.
-In particular $L(Sx)=L(x)+1$.
+For each escaping component $C$, use the chosen ray
+$z_{C,m}=S^mz_{C,0}$ of \eqref{odd_ray}. For a cyclic component,
+start this sequence at any odd site on the cycle. One lap takes
+$k_C$ odd returns or $\ell_C$ shortcut steps. If $S^a x=z_{C,b}$,
+set $L(x)=b-a$, reducing modulo $k_C$ in the cyclic case.
+Every odd $x\in C$ meets the sequence because the two shortcut
+orbits share a tail containing an odd site. The level is independent
+of the meeting. On an escaping ray no site repeats, and on a cycle
+the choices agree modulo the least period. In particular,
+$L(Sx)=L(x)+1$.
 
-In the formula for $d_n(0)$, a mass $\psi_i(0)(x)$ starts at
-$x$ at date $i$, so its level at date $n\ge i$ is $n+L(x)-i$.
-Group these masses by the difference $q=L(x)-i$, putting
+In the formula for $d_n(0)$, the mass $\psi_i(0)(x)$ starts at
+$x$ at date $i$. Its level at date $n\ge i$ is therefore $n+L(x)-i$.
+We group these masses by the difference $q=L(x)-i$ and write
 \[
  \nu_{C,q}=\sum_{\substack{i\ge0,\ x\in C\ \mathrm{odd}\\L(x)-i=q}}
                     \psi_i(0)(x).
 \]
-Here $q\in\Z$ on escape and $q\in\Z/k_C\Z$ on a cycle.
+Here $q\in\Z$ in an escaping component and $q\in\Z/k_C\Z$ in a
+cyclic component.
 By \cref{mass_source,mass_flux},
 \begin{equation}\label{mass_component}
  \sum_{C,q}|\nu_{C,q}|<\infty,\qquad
@@ -354,11 +388,13 @@ For each component $C$ and each fixed $q$,
 \[
  d_n(0)(z_{C,n+q})\longrightarrow \nu_{C,q},
 \]
-using any integer representative on a cycle.
-On a cyclic component, at each odd cycle site $z$,
-$M_n(z)/n\to\kappa d_C/k_C$. The reciprocal mass of odd starts
-first entering the odd sites of this cycle at date $n$ tends
-to $\kappa d_C$.
+where any integer representative may be used on a cycle.
+At each odd site $z$ on a cycle,
+\[
+ M_n(z)/n\to\kappa d_C/k_C.
+\]
+The reciprocal mass of odd starts first entering the odd sites
+of this cycle at date $n$ tends to $\kappa d_C$.
 
 On an escaping component the level masses satisfy
 \begin{align*}
@@ -367,42 +403,49 @@ On an escaping component the level masses satisfy
  \nu_{C,j}&=a_{C,j-1}-a_{C,j},\qquad
  \sum_{q\le j}\nu_{C,q}=\kappa d_C-a_{C,j}.
 \end{align*}
-In particular $a_{C,j}$ tends to $\kappa d_C$ at $-\infty$
-and to zero at $+\infty$. Its total variation is summable
-even over all escaping components.
+In particular, $a_{C,j}$ tends to $\kappa d_C$ at $-\infty$
+and to zero at $+\infty$. The sum of the total variations over
+all escaping components is finite.
 \end{proposition}
 
 \begin{proof}
-At $z_{C,n+q}$ for $n+q\ge0$, the term $\beta_{n+1}$ in
+At $z_{C,n+q}$ with $n+q\ge0$, the term $\beta_{n+1}$ in
 \cref{mass_expansion} tends to zero by \cref{mass_source}.
 A fixed pair $(i,x)$ contributes for all large $n$ precisely
-if $x\in C$ and $L(x)-i=q$. Indeed after the meeting defining
-$L(x)$ its position is $z_{C,n+L(x)-i}$. The absolute source
-bound permits passage to the limit.
+when $x\in C$ and $L(x)-i=q$. Indeed, after the meeting defining
+$L(x)$, the source is at $z_{C,n+L(x)-i}$. Absolute summability
+of the sources permits passage to the limit.
 
 For a periodic $z$, iterating the first line of \eqref{mass_visits}
-gives $M_n(z)=\sum_{0\le l\le n/k_C}F_{n-lk_C}(z)$. We proved
-after \eqref{mass_visits} that $F_r(z)\to\kappa d(z)=\kappa d_C$.
+gives
+\[
+ M_n(z)=\sum_{0\le l\le n/k_C}F_{n-lk_C}(z).
+\]
+As shown after \eqref{mass_visits}, $F_r(z)\to\kappa d(z)=\kappa d_C$.
 Averaging along each residue class modulo $k_C$ gives the asserted
-linear growth. Write $B_C$ for the odd sites on the cycle.
-Once a start enters $B_C$ it remains there, so at $n\ge1$ the
-first entrance mass is $\sum_{z\in B_C}d_{n-1}(0)(z)$.
-Writing these sites as $z_{C,n-1+q}$ for the $k_C$ classes and
-using \cref{mass_component} proves the limit. This includes
-the cycle of one.
+linear growth. Write $B_C$ for the odd sites on the cycle. Once a
+start enters $B_C$, it remains there. Hence for $n\ge1$ the first
+entrance mass is
+\[
+ \sum_{z\in B_C}d_{n-1}(0)(z).
+\]
+Indexing these sites as $z_{C,n-1+q}$ for the $k_C$ classes and
+using \cref{mass_component} proves the limit, including for the
+cycle of one.
 
-On escape fix $j\in\Z$ and let $n$ grow with $n+j\ge0$.
-The sets $\{x:S^nx=z_{C,n+j}\}$ increase to the odd sites
-of level $j$, so $M_n(z_{C,n+j})$ increases to $a_{C,j}$.
-In the first line of \cref{mass_expansion},
-$\mathsf U_n(z_{C,n+j})\to0$ by the power bound since the sites
-on the ray are distinct.
-A fixed source at $(i,x)$ in $C$ can visit the target at most
-once. Eventually this visit occurs after $r=n+j-L(x)$ returns
-from $x$ and counts precisely when $i+r<n$, or $L(x)-i>j$.
-Sources outside $C$ never contribute. Absolute summability
-now gives the formula for $a_{C,j}$, including its finiteness.
-The remaining claims follow by subtraction and \cref{mass_component}.
+In an escaping component, fix $j\in\Z$ and let $n$ tend to infinity
+with $n+j\ge0$. The sets $\{x:S^nx=z_{C,n+j}\}$ increase to the odd
+sites of level $j$, so $M_n(z_{C,n+j})$ increases to $a_{C,j}$.
+In the first line of \cref{mass_expansion}, the power bound gives
+$\mathsf U_n(z_{C,n+j})\to0$ since the distinct sites of the ray
+eventually leave every bounded interval.
+A fixed source at $(i,x)$ in $C$ can visit the target at most once.
+For all sufficiently large dates, the source reaches the target
+after $r=n+j-L(x)$ returns from $x$. The visit counts precisely
+when $i+r<n$, or $L(x)-i>j$. Sources outside $C$ never contribute.
+Absolute summability gives the formula for $a_{C,j}$ and proves
+that it is finite. The remaining claims follow by subtraction and
+\cref{mass_component}.
 \end{proof}
 
 \begin{corollary}[Errors for first visits]\label{mass_first_errors}
@@ -418,51 +461,49 @@ an empty supremum to be zero. Then
 \end{corollary}
 
 \begin{proof}
-Test the measures in \cref{mass_uniform_first} on the whole
-interval before taking absolute values. Dilation preserves total
-mass. By \cref{mass_levels}, at $y=z_{C,m}$ the two expressions
-under the suprema on the left are, up to uniform $o(1)$,
+We evaluate the measures in \cref{mass_uniform_first} on the whole
+interval before taking absolute values, since dilation preserves
+total mass. By \cref{mass_levels}, at $y=z_{C,m}$ the two expressions
+under the suprema on the left are, up to a uniform $o(1)$ error,
 $|a_{C,m-n}-\kappa d_C|$ and $\sum_{q\le m-n}|\nu_{C,q}|$,
-respectively. Off the rays both are $o(1)$. The available indices
-$m-n\ge-n$ exhaust $\Z$, and the second sum increases to the
-full sum as $m\to\infty$. No monotonicity of $a_{C,j}$ is needed.
+respectively. Off the rays both are $o(1)$. As the date increases,
+the indices $m-n\ge-n$ exhaust $\Z$. The second sum increases to
+the full sum as $m\to\infty$. No monotonicity of $a_{C,j}$ is needed.
 \end{proof}
 
 \subsection{Norm limits above one}
 
-From now on restrict the operators and arrays to odd sites above
-one. This deletes each path on arrival at $1$, including at
-date zero. Since $S1=1$, the restriction gives exactly the same
-entries at every retained site as the calculation on all odd sites.
-In particular \cref{mass_phase,mass_expansion} still hold.
-Norms now run over the retained sites. At any finite date they
-include paths that will visit $1$ later. In the limit only
-components $C$ with $1\notin C$ occur.
+We now restrict the operators and arrays to odd sites above one.
+A path is removed when it reaches $1$, even at date zero. Since
+$S1=1$, this restriction leaves the entries at all other odd sites
+unchanged. In particular, \cref{mass_phase,mass_expansion} still hold.
+At each finite date the norms on the retained sites still include
+paths that will visit $1$ later. Only components $C$ with $1\notin C$
+contribute to the limit.
 
-To describe the limit for $t\ne0$ we must compare phases at a
-common date. For each pair $(i,x)$ with $x$ in such a component
-write
+For $t\ne0$ we compare phases at a common date. For each pair
+$(i,x)$ with $x$ in a component that does not contain one, write
 \[
  \chi_{i,x}(n,t)=\prod_{r=0}^{n-i-1}
                   \alpha(S^rx)^{\mathrm i t}\qquad(n\ge i).
 \]
-Two pairs eventually occupy the same site at equal dates precisely
-when their labels $(C,q)$ agree. This follows from the level formula
-in the proof of \cref{mass_levels}. Choose one representative
-$(i_0,x_0)$ per label. For $(i,x)$ of this label let
+Two paths meet at a common date precisely when their labels
+$(C,q)$ agree, by the level formula in the proof of
+\cref{mass_levels}. Choose one representative $(i_0,x_0)$ per label.
+For any pair $(i,x)$ with that label, set
 \[
  \omega_{i,x}(t)=\frac{\chi_{i,x}(n,t)}{\chi_{i_0,x_0}(n,t)}
 \]
-at any date $n$ after both pairs have started and met. All subsequent
-factors cancel. Define
+at any date $n$ after the paths have met. The quotient is independent
+of the date because all subsequent factors cancel. Define
 \[
  w_{C,q}(t)=
     \sum_{\substack{i\ge0,\ x\in C\ \mathrm{odd}\\ L(x)-i=q}}
        \omega_{i,x}(t)\psi_i(t)(x).
 \]
-The sum converges absolutely by \cref{mass_source}.
-Changing the representative multiplies it by a common phase,
-so its modulus is independent of the choice. At zero frequency
+The sum converges absolutely by \cref{mass_source}. Changing the
+representative multiplies every summand by the same phase, so the
+modulus of the sum is independent of the choice. At zero frequency
 $w_{C,q}(0)=\nu_{C,q}$.
 
 Write $\mathcal D_p(t)$ for the limiting norm at frequency $t$. The norm
@@ -482,24 +523,27 @@ $\|d_n(t)-\beta_{n+1}\|_1$ on the left.
 
 \begin{proof}
 Fix $R>0$ and $\epsilon>0$. In the second line of
-\cref{mass_expansion} retain a finite set $A$ of pairs $(i,x)$
+\cref{mass_expansion}, retain a finite set $A$ of pairs $(i,x)$
 such that
-$\sum_{(i,x)\notin A}\sup_{|t|\le R}|\psi_i(t)(x)|<\epsilon$.
-This is possible by \cref{mass_source}. Since $L_t$ contracts
-first norm, the error from omitted pairs is at most $\epsilon$
-in every indicated norm, at every date. The same bound holds for
-the omitted terms in the array of class sums.
+\[
+ \sum_{(i,x)\notin A}\sup_{|t|\le R}|\psi_i(t)(x)|<\epsilon.
+\]
+Such a set exists by \cref{mass_source}. Since $L_t$ cannot increase
+the sum of absolute values, the omitted pairs contribute at most
+$\epsilon$ in each of the indicated norms at every date. The same
+bound holds for the omitted terms in the array of class sums.
 
-For all sufficiently large $n$ every retained pair has started,
-and those in the component of one have disappeared. Each remaining
-pair has met its representative, and distinct labels occupy distinct
-sites. Thus at each occupied site the finite sum in the difference
-equals its truncated class sum times the representative's phase.
-Its modulus is independent of $n$ simultaneously for all $t$.
-The norm of the finite array is continuous in $t$. Taking
-$\epsilon\to0$ proves local uniform convergence and continuity
-for the norms after subtracting $\beta_{n+1}$. For $p>1$,
-$\|\beta_{n+1}\|_p\to0$ by \cref{mass_source}.
+For all sufficiently large $n$, every retained pair has started.
+Among these pairs, those in the component of one have reached one.
+Each remaining path has met its representative, and distinct labels
+occupy distinct sites. At each occupied site the retained terms
+in the difference therefore sum to the truncated class sum times
+the representative's phase. The modulus of this contribution is
+independent of $n$ simultaneously for all $t$. The norm of the
+finite array is continuous in $t$. Letting $\epsilon\to0$ proves
+local uniform convergence and continuity for the norms after
+subtracting $\beta_{n+1}$. For $p>1$, $\|\beta_{n+1}\|_p\to0$ by
+\cref{mass_source}.
 \end{proof}
 
 \begin{corollary}[A criterion at zero frequency]\label{mass_criterion}
@@ -512,28 +556,28 @@ On the odd sites above one,
  \lim_{n\to\infty}\|d_n(0)-\beta_{n+1}\|_1
    &=\sum_{C,q}|\nu_{C,q}|\ge\kappa(1-\rho).
 \end{align*}
-Both right sides use only $C$ missing one, with empty supremum
-zero. The first limit is zero if and only if every positive integer
-visits one. In that case $\mathcal D_p(t)=0$ for all $t$ and all
-$1<p\le\infty$.
+Both expressions on the right range over components $C$ that do not
+contain one. We take the supremum of the empty set to be zero. The
+first limit is zero if and only if every positive integer visits one.
+In that case $\mathcal D_p(t)=0$ for all $t$ and all $1<p\le\infty$.
 \end{corollary}
 
 \begin{proof}
 Apply \cref{mass_norm_limit} at zero. By
-\cref{landing_law}\textup{(e)} the components missing one have
-total density $1-\rho$. Summing \cref{mass_component} gives the
-inequality. Each such component has positive density by
-\cref{theorem_b_densities}\textup{(2)}, hence has at least one
-nonzero $\nu_{C,q}$. If there are none, the array of class sums
-is empty at every frequency.
+\cref{landing_law}\textup{(e)} the components that do not contain
+one have total density $1-\rho$. Summing \cref{mass_component} gives
+the inequality. Each such component has positive density by
+\cref{theorem_b_densities}\textup{(2)}, so at least one $\nu_{C,q}$
+is nonzero in that component. If there are no such components, the
+array of class sums is empty at every frequency.
 \end{proof}
 
 This proves \cref{theorem_o_inverse_mass}\textup{(2)}.
-An additional cycle gives
-$\mathcal D_\infty(0)\ge\kappa d_C/k_C$. On escape every fixed site $y$
-still has $d_n(0)(y)\to0$ by $M_n(y)=F_n(y)$ and
-the limit after \eqref{mass_visits}. The moving sites of
-\cref{mass_levels} are essential in that case.
+An additional cycle gives $\mathcal D_\infty(0)\ge\kappa d_C/k_C$.
+In an escaping component, every fixed site $y$ satisfies
+$d_n(0)(y)\to0$ by $M_n(y)=F_n(y)$ and the limit after
+\eqref{mass_visits}. To detect the contribution of such a component,
+we need the moving sites of \cref{mass_levels}.
 
 \begin{corollary}[A one-sided criterion]\label{mass_one_sided}
 Every positive integer visits one if and only if for each
@@ -547,16 +591,24 @@ for all sufficiently large $n$.
 
 \begin{proof}
 If every start visits one, \cref{mass_criterion} gives the bound
-for all sufficiently large $n$. Otherwise take a component $C$
-missing one. By \cref{theorem_b_densities}\textup{(2)} and
-\eqref{mass_component}, $\sum_q\nu_{C,q}=\kappa d_C>0$.
-Choose $q$ with $\nu_{C,q}>0$. For all large $n$ the odd site
-$y=z_{C,n+q}$ lies above one, and by \cref{mass_levels}
-$M_{n+1}(y)-M_n(y)\to\nu_{C,q}$. Thus for $\epsilon=\nu_{C,q}/2$
-the bound fails at every sufficiently large $n$.
+for all sufficiently large $n$. Otherwise, let $C$ be a component
+that does not contain one. By \cref{theorem_b_densities}\textup{(2)}
+and \eqref{mass_component},
+\[
+ \sum_q\nu_{C,q}=\kappa d_C>0.
+\]
+We can therefore choose $q$ with $\nu_{C,q}>0$. For all large $n$
+the odd site $y=z_{C,n+q}$ lies above one, and \cref{mass_levels}
+gives
+\[
+ M_{n+1}(y)-M_n(y)\to\nu_{C,q}.
+\]
+Thus for $\epsilon=\nu_{C,q}/2$ the bound fails at every sufficiently
+large $n$.
 \end{proof}
 
 The uniform first-visit limit in \cref{mass_uniformity} holds
-exactly in the absence of escape.
-Vanishing of the limit for all returns would also exclude
-additional cycles. The argument gives no such vanishing estimate.
+exactly when there are no escaping components. If the supremum
+of the absolute differences for all returns tended to zero, this
+would also exclude additional cycles. The argument does not
+establish that convergence.

@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-12-17T07:26:44Z
+updated: 2026-12-23T04:56:43Z
 ---
 
 # theory/g0_cycles/unit_support
@@ -42,6 +42,48 @@ updated: 2026-12-17T07:26:44Z
 the number of odd sites by the size of their prime
 support. The support has size at least 17 with the
 descent checks of L13889.
+
+[[theory/g0_cycles/unit_support/L14204_size_cut_for_consecutive_quadratic_fields/_index|L14204_size_cut_for_consecutive_quadratic_fields/]]: If two positive odd starts give the same ordered pair of
+quadratic fields on consecutive odd departures, their first
+gaps agree. The smaller 9x is below 2^42 at gap one, below
+2^71 at gap two and below C(3+2^a)^17 at any gap a.
+
+[[theory/g0_cycles/unit_support/L14214_distinct_twists_from_nearby_rises/_index|L14214_distinct_twists_from_nearby_rises/]]: Among K distinct consecutive odd departures with at most 8K/5
+halvings, rises yield at least a constant times sqrt(K) distinct
+positive-rank twists of one elliptic curve. Even away from
+two and three the binary dimension of their parameters grows
+faster than log K. The count needs no height bound and leaves
+additional cycles possible.
+
+[[theory/g0_cycles/unit_support/L14215_finite_collisions_of_consecutive_fields/_index|L14215_finite_collisions_of_consecutive_fields/]]: Matveev's real logarithm bound gives an effective ceiling
+on both starts when two distinct positive odd integers share
+an ordered pair of consecutive quadratic fields. Multiples
+of three are allowed.
+A first gap of one rules out a collision. Larger gaps
+leave a finite region undecided.
+
+[[theory/g0_cycles/unit_support/L14446_rise_twists_at_peaks_and_low_sites/_index|L14446_rise_twists_at_peaks_and_low_sites/]]: The last floor(H/20) odd returns to a record of binary log
+height H give at least H/200-O(1) distinct twists. A positive
+fraction of visits below N^(3/2)/log^4 N also gives linearly
+many twists. With the gap-one exclusion of L14215, the rank
+and the prime divisors of a twist each bound how many rise
+inputs can realize it. Neither estimate excludes escape.
+
+[[theory/g0_cycles/unit_support/L14457_prime_divisors_at_nearby_rises/_index|L14457_prime_divisors_at_nearby_rises/]]: A nontrivial positive cycle has two odd prime divisors
+congruent to three modulo four and two congruent to two
+modulo three. More than one site in 48 needs a prime
+outside any chosen pair in the union of those classes.
+
+[[theory/g0_cycles/unit_support/L14484_smooth_odd_return_graphs/_index|L14484_smooth_odd_return_graphs/]]: Among positive odd sites prime to three, the return graph
+with both endpoints 67-smooth has 394 edges for 3x+1
+and 352 for 3x-1. Its only cycles are the four known
+across both signs. The test uses no minimum-site input.
+
+[[theory/g0_cycles/unit_support/L14485_twenty_odd_primes/_index|L14485_twenty_odd_primes/]]: In a positive cycle other than the ordinary one, at least
+twenty primes divide the odd sites. The largest is at least
+83, and at least 131 if there are exactly twenty. A proper
+subgroup modulo 24 forces at least twenty-two. The proof uses finite
+descent through an additional octave.
 
 [[theory/g0_cycles/unit_support/L7850_integral_completion/_index|L7850_integral_completion/]]: An exact divisibility test completes two positive integer neighbors without new primes and yields a cubic mixed-unit identity.
 

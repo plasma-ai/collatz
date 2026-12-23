@@ -1,10 +1,10 @@
 ---
 name: research/spine_potential/adjacent_pair_trace/arithmetic_correction/endpoint_payments
-desc: "Concrete arithmetic payment attempts, fixed-forecast and prefix-coefficient obstructions, and the remaining larger-endpoint boundary estimate."
+desc: "Concrete arithmetic payment attempts and obstructions to fixed forecasts, prefix coefficients and both endpoint clocks."
 tags: []
 sources: []
 created: 2026-10-24T19:10:00Z
-updated: 2026-10-24T21:07:24Z
+updated: 2026-12-22T21:08:49Z
 ---
 
 # research/spine_potential/adjacent_pair_trace/arithmetic_correction/endpoint_payments
@@ -188,9 +188,9 @@ The [[research/spine_potential/adjacent_pair_trace/arithmetic_correction/future_
 attempt]] pays both common-odd and terminal-cycle phases exactly.
 [[theory/models_computation/pair_trace/L1407_minimum_clock_obstruction/_index|L1407
 refutes its finite minimum-endpoint window for every fixed nonnegative
-height coefficient]]. The direct larger-endpoint repair is
-[[theory/models_computation/pair_trace/L1408_maximum_clock_payment/_index|L1408's
-open bounded-drift claim]], with an exact failure of its unit strengthening.
+height coefficient]]. With twice the larger endpoint's bit length,
+[[theory/models_computation/pair_trace/L1408_maximum_clock_payment/_index|L1408's uniform bound fails]]
+even on converging adjacent pairs.
 Original-annulus signed comparison remains possible in principle and must
 retain its fixed original weights rather than import random high bits.
 

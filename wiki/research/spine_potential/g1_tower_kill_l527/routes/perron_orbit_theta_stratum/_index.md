@@ -2,13 +2,15 @@
 name: research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum
 desc: |
   Finite S-unit approximation proves seed transcendence on the
-  positive-run, positive-gap primitive-matrix stratum at tier 1. A general cluster-ratio theorem supplies the arithmetic
-  step; alternative coset and Mahler imports retain their own gaps.
+  positive-run, positive-gap primitive-matrix stratum at tier 1.
+  On the finite cone a direct Subspace Theorem argument gives
+  individual-value independence at tier 0. The alternative coset
+  and Mahler arguments retain their own gaps.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T15:40:00Z
-updated: 2026-12-05T03:44:34Z
+updated: 2026-12-22T21:20:15Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum
@@ -65,9 +67,10 @@ finite-cluster approximation theorem]]. Its source is
 (2002), Theorem 4]], with exact units and one distinguished S-integer.
 The [[theory/g1_tower/L823_lacunary_run_seed_transcendence/evidence/verify/_index|whole-conclusion
 review and passing grade]] cover the stated class, with L823 accepted
-first under its exact polynomial-boundary correction condition. The general coset-cover
-premise (CZ-unit) is not an input to this proof; its source concern stays
-with the alternative argument and L765's stronger independence assertion.
+first under its exact polynomial-boundary correction condition. Neither
+this proof nor [[theory/g1_tower/L765_perron_schedule_seed_transcendence/_index|L765's
+separate tier-0 proof of value independence on the finite cone]] uses
+the general coset-cover premise (CZ-unit).
 No result here proves the full L527 horn.
 
 ## The stratum and its value argument
@@ -178,49 +181,36 @@ radius and are not an r=2 distinct-radius purity interface.
 
 ## The finite-cone composition
 
-L765's proposed stronger composition has the following conditional
-implications. Its appeal to the general analytic theorem fails on the
-[[theory/g1_tower/L765_perron_schedule_seed_transcendence/_refutation|common-scale
-family]], leaving the needed exact-unit coset conclusion unproved.
-L821 establishes the seed corollary without that inference, but not
-the stronger independence assertion.
+L765 gives the following argument at tier 0.
 
 1. The finite cone propagates through the recurrence. Anchor scores decrease
    by D_j, the next-anchor clearance is exactly Q_j, and a point of run
    depth a is pd exactly when 5a>=Q_j. Since Q_j tends to infinity,
    this proves the eventually-always TENDING form of H1. Positive
    increments of h imply P_t tends to infinity, and hence DIV*.
-2. The two signed streams give the exact joint carrier above.
-   The degree-five Perron eigenvector has rationally independent
-   coordinates. For every nonzero character of the joint orbit,
-   either its 3-adic valuation or its 2-adic valuation has a nonzero
-   Perron leading term. Each proper torus coset therefore meets the
-   orbit only finitely often.
-3. An algebraic linear relation among 1,F_1(alpha),F_2(alpha) would
-   make a nonpolynomial algebraic-coefficient series take S-integer
-   values of height O(rho^k) at T^k alpha. The coordinate height sum
-   and the local contraction have matching bounds. A ratio of two
-   coordinates proves the separate projective-height lower bound.
-4. [[../library/corvaja_zannier_2005_ens/_index|Corvaja–Zannier's
-   Theorem 1 at an arbitrary place]] is the proposed input. If its
-   exact-unit coset conclusion is independently established, it covers the orbit by
-   finitely many cosets on which that series is polynomial. The
-   coset calculation forces one of them to be the full torus,
-   contradicting the formal support argument.
+2. An algebraic linear relation among 1,F_1(alpha),F_2(alpha) would
+   express the corresponding weighted tail from block k as a finite
+   sum in the coefficient field, of logarithmic height O(r_k).
+3. Choose J large after fixing the field and place over 2. The tail
+   left after subtracting J blocks has valuation at least r_(k+J)
+   up to a fixed additive constant. The
+   [[theory/g1_tower/L765_perron_schedule_seed_transcendence/_proof|local product
+   calculation in Section 7]] applies the finite-place Subspace Theorem
+   to the tail from k and the next J pairs of units.
+4. A fixed linear relation must then recur among those coordinates.
+   Expand the tail in that relation. Some terms survive, and the
+   valuation gaps g_j and d_(j+1) tend to infinity, so one surviving
+   term has uniquely least valuation. This is impossible.
 5. Thus the three values are linearly independent over Qbar.
    The seed identity makes nu(w) transcendental, so its binary
    expansion does not terminate.
 
-The source is a published arbitrary-place theorem, with all four of its
-height assumptions checked in the proof. The
-[[research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/source_audit|source
-audit records the chosen version, proof reading, and imported lemmas]].
-This route needs no transposition of its analytic estimates from C to C_2.
-This finite-cone composition remains conditional on the exact-unit
-replacement. L765 is open with no tier; the original general-source
-inference does not prove its whole statement. Its proper-coset avoidance proof
-is the interface proposed for L765. The alternative general coset
-argument uses nonpolynomiality on the returned coset itself.
+The [[research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/source_audit|alternative
+coset argument]] would use the height and contraction estimates for
+T^k alpha and the fact that each proper coset meets this orbit only
+finitely often. The [[theory/g1_tower/L765_perron_schedule_seed_transcendence/_refutation|common-scale
+family]] defeats its general near-unit input. The exact-unit coset
+conclusion remains a separate unproved premise for that argument.
 
 ## The Mahler import and its surviving obligations
 
@@ -271,5 +261,5 @@ finite-unit sketch]] composes that position-ratio bound with
 L824's normalized bound, which reaches a near-critical linear-depth
 family outside position lacunarity. A logarithmic-depth family
 satisfies DIV*/TENDING and both bounds; the full horn remains open.
-The generic AF import and L765's independence assertion retain their
-separate obligations; none follows from these value theorems.
+The generic AF import remains open. L765's separate proof of
+independence uses the growing valuation gaps on its finite cone.

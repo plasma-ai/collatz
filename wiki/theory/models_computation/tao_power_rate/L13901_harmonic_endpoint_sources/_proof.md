@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-15T20:30:02Z
-updated: 2026-12-15T20:30:02Z
+updated: 2026-12-22T21:32:38Z
 ---
 
 # theory/models_computation/tao_power_rate/L13901_harmonic_endpoint_sources/_proof
@@ -18,11 +18,13 @@ updated: 2026-12-15T20:30:02Z
 
 Use the notation of
 [[theory/models_computation/tao_power_rate/L13901_harmonic_endpoint_sources/_index|the statement]].
-Only two inputs are needed. The tilted minimum law in
+For (1)–(6) only two inputs are needed. The tilted minimum law in
 [[theory/models_computation/tao_power_rate/L13778_the_law_of_tilted_minima/_index|L13778]]
 gives the component densities. We use the local comparison
 and the agreement after stopping in
 [[theory/models_computation/tao_power_rate/L13790_critical_odd_count/_proof|L13790, Sections 1 and 2]].
+The [signed row proof](signed_row.md) gives the estimates
+in (A)–(C) for the last positions in (5).
 Write $\theta=\log_2 3$ and $\gamma=1-\theta/2$, so
 $c=\gamma\ln2$. A uniform start at height $b$ is uniform
 on the positive integers through $2^b$.
@@ -328,6 +330,19 @@ By (10)–(11) the positive part tends to zero. The
 mass of $\nu_n$ tends to one by the harmonic sum,
 and $M_n$ has mass one. Thus the negative part has
 the same zero limit, proving (1).
+
+## The difference of two consecutive dates
+
+Subtract (5) at $n-1$ from (5) at $n$. Each summand indexed
+by $i<n$ leaves just the term at $j=n-1-i$, so
+$$
+ \mu_n-\mu_{n-1}=B_n+\sum_{0\le i<n} A^{n-1-i}\sigma_i.
+$$
+For $n\ge3$ we have $2^n\le3^{n-1}$. Hence $B_n$ vanishes
+through $2^n$, proving the signed row identity. Both dates
+use this same output range. The input cutoff in (1) plays
+no role. The [remaining proof](signed_row.md) estimates
+this sum by cutting paths at their first tilted minimum.
 
 ## Author's checks
 

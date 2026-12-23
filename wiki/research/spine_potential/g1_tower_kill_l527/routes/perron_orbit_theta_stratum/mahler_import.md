@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T01:15:00Z
-updated: 2026-10-20T01:20:11Z
+updated: 2026-12-22T21:20:15Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/mahler_import
@@ -100,11 +100,12 @@ specified multiplicative-independence assumptions. Reading those
 statements is not an audit of a C_2 multivariate lifting theorem;
 no re-pinning is made here.
 
-The direct S-unit argument in L765 also has an unresolved value step:
-its general analytic source inference fails, and the exact-unit
-replacement is not established there. L821's different finite-cluster
-proof supplies seed transcendence at author standing, without individual
-value independence. The general AF path remains open. Its
+L765 proves value independence on its finite cone at tier 0 using the
+finite-place Subspace Theorem. It avoids the
+[[research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/source_audit|unresolved
+exact-unit coset premise]]. L821's different finite-cluster proof gives
+seed transcendence at tier 1 without individual value independence.
+The general AF path remains open. Its
 next discriminating step, if it is needed for a different carrier, is
 to prove condition (c) for that carrier or produce a genuine
 (c)-free replacement with the exact coefficient class and ring
