@@ -51,7 +51,7 @@ status: proved
 tier: 0
 depends_on: [L13533, L12950]
 created: 2026-12-07T08:47:43Z
-updated: 2026-12-07T09:02:03Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # theory/g2_divergence/L13583_unconditional_occupation_exponent_9273
@@ -152,7 +152,9 @@ with no extra Subspace-theorem invocation beyond `L13533`.
   out existence.
 - **No quadratic growth or sub-polynomial occupation.** Clause (b) does
   not approach `eta >= 1/2` or `A(V) = V^(o(1))`, and does not move the
-  guarded-count threshold `21/64` of `L13529` toward `L527`.
+  guarded-count threshold, which is `21/64` in `L13529` and `1/2` by
+  [[theory/spine_potential/L15000_depth_count_threshold_one_half/_index|L15000 (tier 0), with a stronger predecessor count]],
+  toward `L527`.
 - **Architecture ceiling.** Even under an idealized flat-difference model
   (`b = infinity`, continuous orders `k >= 1`, zero Collatz correlation
   excess), `L13533`'s two-group Cauchy-Schwarz architecture caps near

@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T11:36:01Z
-updated: 2026-12-05T07:13:33Z
+updated: 2026-12-24T11:34:59Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/one_defect_uck_rung/uniform_closure
@@ -62,7 +62,7 @@ author-recorded arguments. Its external inputs are:
   corpus's L183 repair. No proof-verified standing for the whole source is
   asserted here.
 
-L587 is open and is not consumed. No claim about novelty relative to the
+L587 has tier 0 and is unused here. No claim about novelty relative to the
 literature is needed for the theorem.
 
 ## Width and the integer supplied by the transfer

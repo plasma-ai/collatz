@@ -5,7 +5,7 @@ desc: Conditional power density through joint mixing; positive weighted phases a
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-23T04:54:51Z
+updated: 2026-12-24T04:47:00Z
 ---
 
 # A power rate in the density frame
@@ -25,6 +25,11 @@ the next displacement through its length and odd count.
 
 [[research/models_computation/tao_power_rate/evidence/_index|evidence/]]: Exact binomial and cyclic identities, complex phase compositions and finite integer passage diagnostics; no asymptotic certificate.
 
+[[research/models_computation/tao_power_rate/first_missing_binary_extension|first_missing_binary_extension]]: A report on recognizing positive integers in a tree of
+binary inputs. Two nearby depths at which the first
+missing extensions pass a size test force all intervening
+input digits to vanish, once the depths are large enough.
+
 [[research/models_computation/tao_power_rate/fixed_height_fourier|fixed_height_fourier]]: Exact composition windows retain the mixing target; polynomially probable overlapping long triangles rule out a local exponential overlap charge.
 
 [[research/models_computation/tao_power_rate/fixed_ternary_addresses|fixed_ternary_addresses]]: A report on the pointwise limits of Syracuse offset masses
@@ -35,6 +40,11 @@ possible to sum the weights of first visits to minus one.
 A short block determines the displacement at its start. A longer
 block tests how long the pair can avoid a meeting. The same cost
 also gives a deterministic restriction on two fixed starts.
+
+[[research/models_computation/tao_power_rate/matching_word_numerators|matching_word_numerators]]: A report on weighted pairs of parity words of different
+lengths and counts. A prescribed nonzero difference of
+numerators after scaling has bounded total weight over all
+lengths and count differences.
 
 [[research/models_computation/tao_power_rate/meeting_time_densities|meeting_time_densities]]: Two midpoints share one endpoint. Counting their meetings with a bounded time difference recovers each cycle length's share of the positive integers.
 

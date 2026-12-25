@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-10T20:15:39Z
+updated: 2026-12-24T11:12:54Z
 ---
 
 # Open statements near the kills that are not the linear floor
@@ -972,7 +972,15 @@ implication from Theorem A to L527 is known.
   pins the realizable hybrid `L13587` threshold to exact interval width
   `706187 / 10^15 = 7.06187 * 10^(-10)` (`0.113025579` versus
   `0.113025578293813`) and proves physical-bin merger rigidity for
-  `q/B > 2` under prefix strip flatness `|alpha a_i - i| <= w = o(B)`. On width-8 passes without `H1`,
+  `q/B > 2` under prefix strip flatness `|alpha a_i - i| <= w = o(B)`.
+  With no height hypothesis and no Subspace theorem,
+  [[theory/g1_tower/L15009_clearance_rate_quadratic_residence/_index|L15009 (tier 0)]]
+  proves a residence exponent below `1/2` for every divergent `H1` orbit with
+  `limsup G_r/b_(r+1) < mu* = 1.2141918...`. Here `b_r` is the depth at
+  the r-th pd anchor, a present-dominated time that starts a run of odd
+  values, and `G_r` is the stretch from the even exit of that run to the
+  next pd anchor; `H1` alone gives only `limsup G_r/b_(r+1) <= 3/2`.
+  On width-8 passes without `H1`,
   [[theory/g2_divergence/L13591_width8_shifted_agreement_pass_count/_index|L13591 (tier 0)]]
   excludes shifted agreement (`< 0.499445... < 1/2` across
   `|t| <= floor(0.54 n)`), and
@@ -1122,6 +1130,9 @@ reach 1, and b its indicator. A start n is a boundary when `b(n)` and
   [[../library/mazur_2026_positive_lower_density_predecessors/corollary_1_2|Corollary 1.2 of Mazur's note on predecessors, which the library holds as a card]].
   The page says that the note is unrefereed and that the corollary is
   not a premise of the corpus.
+- [[research/consequences_of_joined_claims|A page that joins claims derives the same equivalence with a claim on file in place of the outside premise]]:
+  [[theory/models_computation/tao_power_rate/L14133_density_from_the_least_invariant_element/_index|L14133 (tier 0) gives a positive natural density to every nonempty set that holds x exactly when it holds `T(x)`]].
+  That derivation is author-recorded.
 - *Unconditional `pair_kernel`, Krasikov–Lagarias, `moving_scale_hubs`,
   and `M(17/16)` advances (`L13732`–`L13735`, zero Alpöge premises):*
   [[theory/models_computation/tao_power_rate/L13734_linear_lag_pair_cancellation_and_postcritical_survival/_index|L13734 (tier 0)]]

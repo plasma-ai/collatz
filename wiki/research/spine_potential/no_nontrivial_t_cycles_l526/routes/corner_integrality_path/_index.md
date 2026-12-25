@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-28T14:00:00Z
-updated: 2026-10-07T20:45:28Z
+updated: 2026-12-24T11:34:59Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/corner_integrality_path
@@ -298,23 +298,14 @@ navigation, never standing.
    new_arithmetic door]]).** The band-scale checks above m = 92
    extend the ladder per-m and never terminate on their own; the kill
    needs an instrument consuming Delta = 2^A - 3^K > 0 uniformly in
-   m. The named next stratum -- the two-defect corner/straddle word
-   family past L372's shell -- now holds candidate uniform proofs on
-   BOTH halves:
-   [[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576]]'s dossier
-   is candidate-repaired, audit pending (Lemma SZ re-derived at
-   exact integer predicates after its commissioned audit's exact
-   refutation; status on the
-   [[research/g0_cycles/area1_shell_l372/doors/two_defect_frontier/_index|two_defect_frontier
-   door]]), and the single-seam ray holds a candidate proof at EVERY
-   magnitude,
-   [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]]
-   (open on the ledger, audit pending; inputs L328 and L372 at their
-   ledger standing), and is shown cycle-vacuous above magnitude 1.
-   The straddle residual this gap named is
-   closed per-configuration by the repaired bridge (7357/7357 at
-   j = 7, all 2514 resisting straddles included; the instrument is
-   the mixed X2 shift already in the cover), pending the same audit.
+   m. The two components of the next family have tier 0 proofs.
+   [[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576]] treats two signed unit changes at distinct
+   places. [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]] treats a single change throughout
+   an explicit range. Above magnitude one such a change leaves
+   a nonpositive gap. Both deductions use [[theory/g0_cycles/L15014_two_units_of_displacement/_index|L15014]].
+   The [[research/g0_cycles/area1_shell_l372/doors/two_defect_frontier/_index|two-defect question]]
+   retains its separate verification requirement and the tests
+   of the staircase argument in the straddle case.
    The instrument note gains the Cond_r pointer: the staircase cover
    is r-free (the
    [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/_index|area_r_usable_depth_collapse

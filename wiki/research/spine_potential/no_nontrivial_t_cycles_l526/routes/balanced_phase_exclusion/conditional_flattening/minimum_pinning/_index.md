@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T05:27:47Z
-updated: 2026-12-05T10:34:48Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/balanced_phase_exclusion/conditional_flattening/minimum_pinning
@@ -99,6 +99,10 @@ does not turn (4) into a proof that a rational minimum is integral.
 with `D=abs(2^A-3^K)`, `M=floor(1/abs(2^(A/K)-3))` and `H` that
 number, `H<=A*M`, `3*D*M<=K*max(2^A,3^K)`, and `H<=2*A*K/3` on every
 cell with `D>=2^(A-1)` other than `(1,1)`.
+[[theory/g0_cycles/L15011_closing_word_strip_from_balanced_minimum/_index|L15011 (tier 0, unreviewed) sharpens the integer bound on cells of both signs]]:
+with `rho_minus=sum_(j=0..K-1)3^(K-1-j)*2^floor(j*A/K)` and
+`Q=floor(rho_minus/D)`, the least element is odd and at most `Q`,
+`Q<=M`, and `H<=A*ceil(Q/2)`.
 
 ## Exact survivors of separation and the floor bound
 

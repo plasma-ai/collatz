@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-12-23T04:56:43Z
+updated: 2026-12-24T11:13:02Z
 ---
 
 # theory/g1_tower
@@ -1130,6 +1130,28 @@ estimate, including all window shifts a/n at least -1/4.
 
 [[theory/g1_tower/L1467_three_phase_primitive_margin/_index|L1467_three_phase_primitive_margin/]]: Open primitive-margin supplier for the three-phase all-reset determinant;
 a sufficient special-schedule exclusion, with no claimed converse.
+
+[[theory/g1_tower/L15003_linear_loss_implies_linear_floor/_index|L15003_linear_loss_implies_linear_floor/]]: The linear-loss hypothesis of L1453, a route to L527, contains a uniform
+linear floor for the even steps, with an explicit constant in its slope
+A(eps). For eps < 2 - log2 3, a slope below (1 - eps) log 3/log(3/2)
+would leave no divergent orbit and, up to a margin, give the whole
+conjecture; no slope is below 2(1 - eps). It also gives an admissible
+slope for L13523. The hypothesis stays open for every slope, so no
+floor is proved.
+
+[[theory/g1_tower/L15006_free_ramp_constant_windows/_index|L15006_free_ramp_constant_windows/]]: Suppose a positive integer follows the free ramp of run
+lengths D + j + eps_j. For each fixed R > R_0 = 2.5698...,
+only finitely many windows [s, R s] have constant eps.
+The same R_0 occurs for the slope-four ramp in L3438.
+Shortening the ladder of L12060 at m = 0 gives an explicit
+bound near ratio 3. The general free ramp remains open.
+
+[[theory/g1_tower/L15009_clearance_rate_quadratic_residence/_index|L15009_clearance_rate_quadratic_residence/]]: On a divergent H1 orbit, if the stretch after each late pd anchor is at
+most (1-a)/a times the next pd depth, the residence exponent is at most
+g(a); below the ratio mu* = 1.2141918675... it is below 1/2. No
+Subspace input and no height hypothesis. The ratio is the weight of
+L13495's remark: the hop forces H1_mu. H1 itself gives only the ratio
+3/2, so the quadratic statement stays open.
 
 [[theory/g1_tower/L217_ostrowski_battery_negative/_index|L217_ostrowski_battery_negative/]]: L217 (the area's dead end): the pre-registered Ostrowski
 digit-lattice battery executed exactly as frozen -- 98 target + 404

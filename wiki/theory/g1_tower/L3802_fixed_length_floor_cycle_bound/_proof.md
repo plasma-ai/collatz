@@ -4,7 +4,7 @@ desc: Evertse bounds total clock for floor cycles through each fixed bank and at
 tags: []
 sources: []
 created: 2026-10-28T11:10:47Z
-updated: 2026-10-28T11:10:47Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # theory/g1_tower/L3802_fixed_length_floor_cycle_bound/_proof
@@ -93,7 +93,12 @@ values of min(D,K) are 46,41,41. For K>=12 the eligible interval below
 2^K contains at most one power of three, since
 `3^1000<2^(49*12+1000)`; this justifies testing only the largest power
 there. These are finite enumeration results, not global bounds or a
-search of multiedge cycles. No h above 46 is certified cycle-free.
+search of multiedge cycles.
+[[theory/g1_tower/pointwise_slack/L15004_commuting_tails_without_subspace_premise/_index|L15004]]
+(tier 0) proves that the one-edge lists are complete at every clock:
+with D,K>=2, a one-edge floor cycle at any bank has K<=73, D<=46 and
+b<=13. So no one-edge floor cycle has min(D,K)>46. No h above 46 is
+certified free of multiedge cycles.
 
 `projective_cycle_checks.py` verifies the complete sum, gcd, primitive
 outside product and height account in (P18) on 16 cyclic controls,

@@ -128,7 +128,7 @@ can still factor in the limit.}
 \finding{theorem_g_orbits_that_do_not_repeat}{A segment without repetitions
 has at most $10X^{0.95}$ sites up to $X$, and $O(X^{0.909})$ with
 an ineffective constant. Low complexity forces a large start.}
-\finding{theorem_h_cycles}{We exclude cycles whose parities are built from certain pairs of words.}
+\finding{theorem_h_cycles}{We exclude cycles built from two Farey neighbors on one side of $\log_3 2$.}
 \finding{theorem_i_no_automatic_well_founded_relation}{Two classes of
 finite-state comparisons fail as certificates of descent.}
 \end{tabular}
@@ -351,6 +351,25 @@ the coupling in (1) and the bounds on individual head masses in (2).
 See \cref{sec:related_work} for the comparisons.
 
 \smallskip
+\begin{samepage}
+\noindent\emph{Detecting entry into a cycle.}
+Let $x$ be uniform on the integers in $[1,X]$. Among the
+integers $u$ in that interval with $T^nu=T^nx$, let $p_n(x)$
+be the fraction with $J_n(u)=J_n(x)$. With probability tending
+to one as $X\to\infty$, we have simultaneously for all $n\ge0$
+\[
+             p_n(x)<(\log_2 X)^{-1/4}
+             \quad\Longleftrightarrow\quad
+             T^nx\text{ is periodic}.
+\]
+On this event, the first time the fraction falls below the
+threshold is the time the orbit enters a cycle, before any
+site repeats. On an escaping orbit the fraction stays above
+or at the threshold on this event
+(\cref{walk_periodic_information}).
+\end{samepage}
+
+\smallskip
 \noindent\emph{One date at a time.}
 Fix a nonempty finite set of targets. Let $y$ be one of them and
 let $\delta_y$ be the density of starts that hit this set first
@@ -380,6 +399,23 @@ Gaussian law for visitors. Corollary~9.1 uses the normalization
 at $X$ above. For the earlier model calculation of Borovkov and
 Pfeifer \cite[original, Theorem~5]{borovkov2001}, see \cref{sec:arrival_time}.
 \end{corollary}
+
+\begin{samepage}
+The Gaussian limit leaves open how much late visitors contribute
+to the mean. Following Freund \cite{freund2026ordinary}, consider
+the reciprocal sum over the predecessors of $4$,
+\[
+   H_n(4)=\sum_{T^nx=4}\frac1x,\qquad
+   \Delta_n=H_{n+1}(4)-H_n(4).
+\]
+We have $\sum_{n\ge1}|\Delta_n|<\infty$. By
+\cref{arrival_mean_criterion}, the mean arrival time among
+visitors up to $X$ is asymptotic to $\gamma^{-1}\log_2 X$
+if and only if
+\[
+   \sum_{n=1}^N n|\Delta_n|=o(\ln N).
+\]
+\end{samepage}
 
 \subsection{One date or a window of dates}
 
@@ -628,6 +664,28 @@ last row to $y/2$ and subtract one step, unless the start itself
 is $y/2$. Indeed, on the ordinary orbit every positive-time shortcut
 endpoint $z$ is immediately preceded by $2z$. The exceptional start
 has probability at most $1/\lfloor X\rfloor$.
+
+The periodic factor can survive grouping dates into residue
+classes. For ordinary steps to one, conditional on a visit,
+let $m$ run through denominators of the convergents to
+$1/(1+\theta)$ and take $X=2^{m^4}$. Then $m$ is small
+compared with the Gaussian scale, yet the sum of the
+absolute deviations from $1/m$ stays bounded away from
+zero. This is Freund's example. We give the exact criterion in
+\eqref{clock_scalar} and the size of the error near a
+resonance in \eqref{clock_resonant_error}.
+
+For first entry into a fixed set, let $m_a$ be an
+integer bound on the number of targets in $[2^a,2^{a+1})$.
+Every such set has a limiting distribution of the first site
+visited, with a separate value for no visit, exactly when
+\[
+                      \sum_{a\ge0}\sqrt{m_a/2^a}<\infty .
+\]
+If the series diverges, the probability of first entry
+in a chosen part of the set can oscillate between zero
+and one. See \cref{clock_sparse} for the joint law of
+the site and the two clocks in the convergent case.
 
 \subsection{How much of a path survives in one real number?}
 
@@ -1060,7 +1118,7 @@ For the upper bound, we prove in \cref{lem_irrationality_log3_2}
 that $|j-h\log_3 2|\gg|h|^{-4.12}$ for integers $h\ne0,j$.
 The exponent $25/206$ is $1/(2\cdot4.12)$.
 
-\subsection{Three measurements of exceptional orbits}\label{opening_measurements}
+\subsection{Five measurements of exceptional orbits}\label{opening_measurements}
 
 Limits of finite orbit statistics recover the densities of starts
 that reach $1$, reach a different cycle or escape to infinity.
@@ -1143,6 +1201,59 @@ because the iterates are distinct and the orbit has density zero.
 We can recover the missing mass without computing the constant in
 the exponential. If $A(t)$ denotes the limit, then
 $\delta_e=1-A(2)^2/A(1)$.
+
+A fourth measurement keeps only coincidences at one date. Take
+$L=\log_2 X$ and draw
+\[
+ m=\left\lceil\frac{\theta}{2\gamma}\sqrt{L/\gamma}\right\rceil
+\]
+independent integers from $(X,3X]$ with probabilities proportional
+to $1/x$. Group them by equality of $T^{\lceil5L\rceil}x$ and
+erase the endpoint labels. Rank the groups by size, keeping ties
+and adding empty groups as needed. The third largest group has a
+positive limiting share exactly when there is an extra cycle.
+The fraction of the sample in groups of size two has a
+positive limit exactly when an orbit escapes. Both limits hold
+in probability as $X\to\infty$. Taken together, the limiting
+fractions in groups of each fixed size determine all escaping
+component densities with multiplicity (\cref{endpoint_sample}).
+
+The fifth measurement uses one parity. For $x$ uniform up to
+$X$ write $P_t(X)=\Pr\{T^t x\ {\rm odd}\}$. At
+$t=\lfloor(\log_2 X)/\gamma\rfloor$ the probability tends to
+$1/2$ if the conjecture holds. Otherwise its lower limit
+exceeds $1/2$, by Freund
+\cite[\texttt{local/UNWEIGHTED}]{freund2026delayed}
+and \cref{terminal_bit}. In terms of the density $1-\rho$ of
+misses, \cref{floor_excess} gives
+\[
+          \liminf_{X\to\infty}(P_t(X)-1/2)\gg(1-\rho)^{11.91}.
+\]
+Two observations give a linear bound. Put
+$X_j=2^{\gamma j}=(4/3)^{j/2}$. Then
+\[
+ \liminf_{j\to\infty}
+     \left(\frac{P_j(X_j)+P_{j+1}(X_{j+1})}{2}-\frac12\right)
+ \ \ge\ \frac{1-\rho}{2}
+         \left(\frac{\sqrt2-1}{\sqrt3-1}-\frac12\right).
+\]
+The two dates differ by half a period in the arrival profile
+once we adjust the cutoffs. This spacing with equal weights
+gives the largest guaranteed lower bound in the phase
+integral of \cref{terminal_spaced}.
+
+One can also read the next $h$ parities starting at $T^t x$
+and the residue of $T^{t+h}x$ modulo $m$. The word $w$ of
+parities determines part of that residue. With $q$ ones in
+$w$ the precision in bits is
+\[
+             K(w)=h+\log_2m-\theta\min(q,\nu_3(m)).
+\]
+The modulus may depend on the word. At the same central date
+$t$, the error in the model \eqref{terminal_model} tends to
+zero in first norm exactly when $K(W)/\sqrt t$ tends to zero
+in probability for a uniform word $W$ of length $h$
+(\cref{terminal_resolution}).
 
 \subsection{Two starts}
 
@@ -1233,6 +1344,88 @@ For each mark $f$,
 For the affine form, including restrictions on the low ternary
 digits of $x$, see \cref{pair_law_fixed_shift,pair_mark_increment}.
 
+\smallskip
+\noindent\emph{A typical shift.}
+Let $K\to\infty$ with $\log K=o(\log X)$. For all but $o(K)$
+shifts $1\le k\le K$,
+\[
+ \frac1X\#\{1\le x\le X:x,x+k\ \text{never coalesce}\}
+             \sim\frac2\pi\sqrt{\frac{\log K}{\log X}} .
+\]
+The factor $2/\pi$ comes from the arcsine law for the variance
+of the conditional mean of a mark given the leading binary
+digits (\cref{thm_arcsine_leading_digits,pair_typical_shift,pair_typical_disagreement}).
+
+\smallskip
+\noindent\emph{When can affine sections satisfy a linear identity?}
+Identify sequences that agree for all sufficiently large $n$.
+For a mark $f$ of positive variance, the constant one and
+the affine sections
+\[
+           n\longmapsto f(3^a n+I),
+             \qquad a\in\Z_{\ge0},\quad I\in\Z ,
+\]
+are linearly independent over the field $\R(n)$ of rational
+functions with real coefficients. Even a fixed finite relation with
+$o(X/\sqrt{\log X})$ exceptions through $X$ must be trivial
+(\cref{pair_linear_independence}). This applies to the indicator
+of visits to~$5$. For the
+indicator of visits to $1$, a nontrivial linear identity
+between sections indexed by distinct maps exists if and
+only if every positive integer reaches $1$.
+
+For any mark $f$, the constant one and the translates $f(n+I)$
+satisfy a nontrivial linear relation over $\R(n)$ if and only if
+$f$ is eventually constant. The criterion holds even with
+$o(\log X)$ exceptions through $X$. It is also equivalent to
+the series $\sum_{n\ge1}f(n)z^n$ being \emph{D-finite}, that is,
+satisfying a nonzero homogeneous linear differential equation
+with polynomial coefficients (\cref{tracks_translations}).
+
+To see how independence arises, take a mark of positive variance
+and a finite list of at least two distinct maps. Choose $n$
+uniformly up to $X$. Given that the sections disagree, with
+probability tending to one they take just two values. The
+constants $L_{d,I}$ measure how often a pair is separated.
+Some split isolating one member of the list has positive limiting
+probability among disagreements
+(\cref{tracks_last_split,pair_metric_strict}). The split law extends
+to the group generated by all the displayed maps, with the distances
+of \cref{tracks_affine_group}. For the entire group, independence
+of the sections together with one is again equivalent to positive
+variance.
+
+\smallskip
+\noindent\emph{Meeting on the real line.}
+Inselmann \cite{inselmann2024real} studied the real map
+\[
+         F(x)=3^{[x]\bmod2}\frac{x}{2},
+\]
+where $[x]$ is the nearest integer, with ties rounded down.
+We prove that almost every $x>3/4$ enters $(3/4,9/4]$ and has
+$[3/4,9/4]$ as its set of limit points. On $(3/4,9/4]$ the
+coordinate $\log_3 x\bmod1$ rotates by $-\log_3 2$. For almost
+every $x>0$ the balanced ternary graph of $x$ has exactly one
+path indexed by all integer rows. These results
+(\cref{real_entry,real_history}) answer Conjectures~1.4 and~4.3
+of \cite{inselmann2024real}.
+
+For $y>0$ and an integer $h\ge1$, the ratio
+$F^n(3^h y)/F^n(y)$ is a power $3^d$ with $d\ge0$.
+The two orbits meet when $d=0$. For an integer $s\ge1$ and $y$
+uniform on any interval of length $2^s$ in the positive reals,
+\[
+     \Pr\{F^s(3^h y)\ne F^s(y)\}
+                    \asymp\min\{1,h/\sqrt s\}.
+\]
+The constants are absolute. Through time $s$ the exponent
+$d$ has the law of a walk driven by independent fair bits.
+Each change is equally likely to be $1$ or $-1$. In the walk
+continued with fresh fair bits the mean wait for a change
+at $d>0$ is at most $7+2v_2(d)$ (\cref{real_pair}).
+
+\smallskip
+\noindent\emph{Intervals of consecutive starts.}
 Let $D_\infty(x,L)$ be the fraction
 of integers in $[x,x+2^L)$ that never coalesce with $x$.
 Uniformly for integers $L\ge1$, as $X\to\infty$,
@@ -1580,6 +1773,17 @@ at least $2^{cm}$ integers $x\in[2^m,2^{m+1})$ satisfy
 \end{enumerate}
 \end{maintheorem}
 
+For infinite stopping time, a slightly longer deadline improves
+the upper exponent in \textup{(2)}. Uniformly in $z\ge0$,
+\[
+ \#\{z<x\le z+X:\tdown(x)=\infty\}
+     \le X^{1-\nu+o(1)},\qquad 1-\nu=0.92491131\ldots
+\]
+where $\nu$ is the positive root in \eqref{rate_infinite_root}
+(\cref{cor_rate_infinite}). At a larger fixed multiple of
+$\log_2 X$, the image count used to prove Theorem~G gives $O_s(X^s)$
+for every $s>s_0=0.908296\ldots$ by \eqref{floor_barrier}.
+
 For the earlier extension of the word length by a term of order
 $(\ln\ln X)^2/\ln\ln\ln X$, see \cref{sec:related_work}. Here the
 additional length is proportional to $\log_2 X$. The proof gives no
@@ -1640,6 +1844,86 @@ In \textup{(4)} we can choose at least $2^{cm}$ starts so that
 each path stays strictly above its start at all times
 $1\le j\le n=m+\lfloor m/k\rfloor$ and the final values $T^nx$
 are pairwise distinct (\cref{sec:excursions}).
+
+\smallskip
+\noindent\emph{First contact with a smaller start.}
+Call a visit at time $i\ge0$ shared if
+\[
+             T^i x=T^j y\qquad\text{for some }1\le y<x,\ j\ge0 .
+\]
+The smaller start can take any number of steps. Write $H(x)$ for
+the time of the first shared visit. Number the visits of $x$ to
+odd integers from zero and let $B(x)$ be the index of the first
+shared visit in this list. Set both values to infinity if no visit
+is shared.
+
+For instance, $3$ visits $5,8,4,2,1$ in succession. The orbits
+of $1$ and $2$ contain only $1$ and $2$, so the first shared value
+is $2$ at time $4$. In the odd list $3,5,1,\ldots$ the first shared
+value is $1$ at index $2$. Thus $H(3)=4$ and $B(3)=2$. The same
+path gives $H(5)=B(5)=0$, although $\tdown(5)=2$.
+
+For integers $u,v\ge0$ put $N=\max(u,\theta v)$. Requiring no shared
+visit through time $u$ and no shared odd visit through index $v$
+gives the exponent of \cref{theorem_e_long_parity_words}\textup{(2)}
+at $N$. Uniformly for $0\le N\le(142/95)\log_2 X$,
+\[
+ \log_2\#\{1<x\le X:H(x)>u,\ B(x)>v\}
+                =\log_2 X-\eta N+o(\log X).
+\]
+For each $\delta>0$, all but a fraction $O_\delta(X^{-c_\delta})$
+of these starts have $H(x)$, $\theta B(x)$ and $\tdown(x)$ finite
+and within $\delta\log_2 X$ of $N$, for some $c_\delta>0$
+(\cref{thm_rate_contact}).
+
+\smallskip
+\noindent\emph{How much does part of a parity word tell us?}
+Take $x$ uniform on $1,\ldots,2^m$ and let $N=\lfloor m/\gamma\rfloor$.
+Fix a date $0\le t\le N$. Observe $T^t x$ and the parities at dates
+in a union $I$ of a bounded number of intervals in $[0,t)$.
+Let $M$ count the starts in $[1,2^m]$ giving the same observations
+as $x$. By \cref{parity_windows},
+\[
+ \log_2 M=\max_{0\le s\le t}\{\gamma s-\#(I\cap[0,s))\}+o(m)
+\]
+in probability as $m\to\infty$.
+With just the endpoint, $\gamma t+o(m)$ bits remain unknown.
+For $0\le r\le t$, the first $r$ parities remove
+$\min\{r,\gamma t\}+o(m)$ bits and the last $r$ remove
+$\gamma r+o(m)$ bits.
+The formula for one interval has an elementary proof.
+
+\smallskip
+\noindent\emph{How well can we recover the leading bits from the final site?}
+At $n=\lfloor m/\gamma\rfloor$, take $b\to\infty$ with
+$b=o(\sqrt m)$. Given $T^nx$, the best single guess for
+the first $b$ bits of the $m$-bit expansion of $x-1$
+succeeds with limiting probability $1/3$. Given also the count
+$J_n(x)$, this probability rises to $1/2$. Reporting the
+count modulo a fixed $d$ gives the intermediate value
+\[
+                    \frac{1-3^{-d}}2 .
+\]
+No other report taking $d$ values does better in the limit.
+For translated intervals and lists of guesses see
+\cref{ph_input_bits}, which extends Freund's result
+\cite[\texttt{trace/STATE}]{freund2026delayed}.
+
+\smallskip
+\noindent\emph{Does losing one parity bit matter?}
+Let $h$ be the first date with $m-h+\theta J_h(x)\le r$,
+where $r$ is an integer and $r,m-r\to\infty$. Given $h$,
+the first $r$ parities starting at $h$ recover $T^h x$
+with probability tending to one. With only the first
+$r-1$ parities the best single guess has success probability
+bounded away from one. Its subsequential limits can differ
+by more than one percentage point. Given $h$ and the first
+$r-c$ parities starting there, for fixed $c\ge0$, the
+shortest list that succeeds with probability tending to one has size
+\[
+                          \lceil 2^{c+1}/3\rceil .
+\]
+See \cref{ph_site_lists,ph_site_oscillation}.
 
 \subsection{Counting paths back from a target}
 
@@ -1801,6 +2085,14 @@ $T^ix>2^{s(H-i)}y$ for $0\le i<H$ and fixed $0\le s<1$,
 the same criterion holds with $p_s$ in place of $p_*$.
 See \cref{ph_bounded_route,ph_gap_cost}.
 
+From every root in $U_3$ some inverse walk reaches $4\bmod13$.
+From $5$ we can also choose an infinite inverse walk in $U_3$
+that avoids this class and whose parities are not eventually
+periodic. The roots admitting such a walk have lower density
+greater than $1/3$ among all positive integers. Every such walk
+has at most ten consecutive doublings
+(\cref{ph_avoid,ph_avoid_thirteen}).
+
 The central window and the full tree have different growth rates.
 For fixed $y$, the window $|H-2n|\le\sqrt n$ in (1) contains
 $(4/3)^{H/2+o(H)}$ starts altogether. Indeed, $2^H/3^n=(4/3)^{H/2}$
@@ -1828,7 +2120,12 @@ as $Y\to\infty$. If $3\mid y$, then $\#P_H(y)=1$ for every $H$.
 For the full and pruned trees, see Garcia-Labiad
 \cite[Theorem~1.3 and Corollary~1.4]{garcialabiad2026trees} and
 \texttt{singletaps} \cite[Theorem~1]{singletaps2026trees}.
-The deduction for first visits is in \cref{sec:related_work}.
+Bob\v{c}\'ik \cite[Theorem~1.1]{bobcik2026} proves the pruned
+rate by an entropy argument. For $y\in U_3$ pruning retains
+at least half the level. The last depth at which exactly half
+survive is five if earlier visits are allowed and six for first
+visits (\cref{ph_pruning,ph_pruning_visits}). For the deduction
+of the first-visit rate see \cref{sec:related_work}.
 
 Give each path with $j$ odd moves weight $t^j$ for fixed $t>0$.
 The maximum total weight over roots has exponential rate
@@ -1841,6 +2138,32 @@ Here a typical root is sampled uniformly from the invertible classes
 modulo $3^H$. At $t=1/3$ the maximum gives spectral radius
 $\sqrt{20/9}$ on the Bergman quotient
 (\cref{prescribed_histories_maximum_growth,ph_typical_weight,ph_bergman}).
+
+Choose a predecessor at depth $H$ with probability proportional
+to its weight. For $0<t<3/2$ the frequencies of all fixed
+parity patterns concentrate at those of independent bits of
+bias $t/(3+t)$. The probability of a fixed positive deviation
+decays exponentially at every root prime to three, uniformly in
+the root. In particular, for a uniform choice the gaps between
+odd steps have the pattern frequencies of independent geometric
+variables of mean four. This remains true after pruning or
+restricting to first visits (\cref{ph_typical_patterns}).
+
+Now set $t=3/2$ and fix $0<\delta\le1$. At every root in $U_3$, on
+all intervals of at least $\delta H$ steps simultaneously, the
+frequencies of any fixed list of patterns concentrate near the
+segment joining the frequency vectors for independent bits of
+bias $1/3$ and for the all-ones sequence. The point on the segment
+may vary with the interval. At Haar almost every ternary unit
+root the frequencies concentrate at the bias-$1/3$ endpoint
+in the full and pruned trees.
+For the pruned tree see Bob\v{c}\'ik
+\cite[Theorem~1.1]{bobcik2026critical}.
+
+At the root $3^{H+1}-1$, for $3\mid H$, condition on exactly
+$2H/3$ odd moves. The frequency of $11$ on the whole path then
+concentrates at $5/9$, whereas independent bits of bias $2/3$
+give $4/9$ (\cref{ph_long_intervals}).
 
 \smallskip
 \noindent\emph{How slowly can a visitor reach one?}
@@ -1875,6 +2198,37 @@ can choose both times to give many starts per class, with nearly
 linear paths on the logarithmic scale (\cref{ph_slow_paths,ph_slow_date}).
 For common times in ternary classes, see \cite{skryl2026clocks}.
 
+For each sufficiently large $X$ choose a class modulo
+$m=X^{o(1)}$ and a positive integer $K=X^{o(1)}$. Among the
+visitors $x\le X$ in that class, take the $K$th largest value
+of $t_1(x)$ and divide it by $\ln X$. This ratio has the same
+limit superior as $t_1(x)/\ln x$ over visitors, even if we
+choose the class giving the smallest such time
+(\cref{ph_longest_visitor}).
+
+Suppose that for each $X$ we can choose a class $a$ modulo
+some $m=X^{o(1)}$ such that
+\[
+ \#\{x\le X:x\in V,\ x\equiv a\pmod m,\
+                     t_1(x)\ge\Gamma_*\ln X\}\le X^{o(1)} .
+\]
+Then the limit superior equals $\Gamma_*$. The count excludes
+misses.
+
+When misses are included, consider just one progression of
+$N$ starts at each scale. Take any residue $a\bmod 2^j$,
+where $2^j\le N^B$ with $B$ fixed. If for some fixed
+$C,\delta>0$,
+\[
+ \#\{2^jN<x\le2^{j+1}N:x\equiv a\pmod{2^j},\
+           t_1(x)>C\ln N\}\ll N^{1-\delta},
+\]
+then every positive integer $x$ reaches $1$ in $O(\ln(2x))$
+steps. The class can vary with $N$.
+\Cref{ph_progression_bounds} gives the dependence on the
+initial parities and also treats moduli with odd prime factors
+in a fixed finite set.
+
 For an odd target $y\in U_3$, group the starts by the ordinary
 time $D$ of their first visit to $y$. If there are $k$ odd
 steps, call $8k-3D$ the strength, following Roosendaal
@@ -1889,6 +2243,26 @@ $(3125/2916)^{D/8-o(D)}$ starts of strength $s$. At $y=1$, divide
 the strength of each least start by $D$. Uniform convergence of
 these ratios to $8p_* /(1+p_*)-3$ is equivalent to the prediction
 of Lagarias and Weiss over visitors (\cref{ph_strength}).
+
+\smallskip
+\noindent\emph{Can one walk attain the limiting frequency?}
+Starting at any ternary unit, choose at each step between
+$z\mapsto2z$ and $z\mapsto(2z-1)/3$, keeping the result
+a ternary unit. Write $J_j$ for the number of moves of the
+second kind in the first $j$ steps. There is an infinite walk
+with $J_j/j\to p_*$. For Haar almost every root the following
+bound holds simultaneously for all infinite legal walks
+from that root.
+\[
+      \limsup_{j\to\infty}\frac{p_*j-J_j}{j^{1/3}}
+       \ \ge\ \frac32\left(\frac{3\pi^2p_*(1-p_*)}
+                           {\ln(3p_*/(1-p_*))}\right)^{1/3}.
+\]
+For each $0<p<p_*$ the walks with $J_j=pj+O(1)$ have
+Hausdorff dimension $H_2(p)-\theta p$ at every ternary unit,
+in the metric assigning distance $2^{-k}$ to two words with
+common prefix length $k$. See
+\cref{ph_rays,ph_ray_dimension,ph_prefix_deficit}.
 
 \smallskip
 \noindent\emph{How much of a path does its offset determine?}
@@ -1934,6 +2308,123 @@ $\eta>0$ and an open interval $J$ about $p_0$ the map
 is $C^\infty$ (\cref{ph_tilted_law}). In particular, for each
 $0<p<p_*$ there is an $\epsilon(p)>0$ with $f_p\in L^{1+\epsilon(p)}$.
 
+By Freund's criterion \cite{freund2026ordinary}, for $1<q\le2$
+the offset has a density in $L^q$ precisely when
+\[
+                      (1-p)^q+3^{q-1}p^q<1 .
+\]
+Thus the density is square integrable exactly for $p<1/2$.
+
+For $p=1/2$ we can realize the partial sums $s_i$ as the
+positions of successive ones in a sequence of independent
+fair bits. We show that, conditional on the number of ones in
+every successive block of $t$ bits, the offset law is almost
+surely singular for $t\le14$ and almost surely has a density
+in $L^2$ for $t\ge15$.
+
+Now concatenate independent binary words of the same
+length, chosen from a fixed distribution. Write $p_w>0$
+for the probability of each allowed word and $b_w$ for its
+number of ones. Assume that some $b_w>0$. For $1<q\le2$
+the unconditional offset law has an $L^q$ density if
+\[
+                       \sum_w p_w^q 3^{(q-1)b_w}<1 .
+\]
+This inequality is necessary unless $p_w=3^{-b_w}$ for
+every word. For uniform choice among $3^b$ words with
+$b>0$ ones each, a finite test at roots of unity decides
+between singularity and a bounded density
+(\cref{ph_word_density,ph_mask_test}).
+
+For two independent fair inputs, the offsets agree modulo
+$3^n$ with probability asymptotic to $\mathcal D n/3^n$, where
+$\mathcal D>0$. Let $L_n$ be the length of the longest common
+prefix of the two lists of $n$ gaps. Given agreement,
+$L_n/n$ converges in distribution to the uniform law on $[0,1]$.
+See \cref{ph_strong_tilt,ph_exact_counts,ph_collision_clocks}.
+
+\smallskip
+\noindent\emph{How accurate is the binomial law at a given root?}
+Fix a ternary unit $y$ and take a uniform leaf at depth $H$
+in the pruned shortcut tree. Write $N_H^*(y)$ for the number
+of leaves and $J$ for the number of odd moves. Put $p=1/4$.
+The density $f_p$ and its derivative in $p$ have continuous
+representatives $F_0,F_1$ at this parameter. Uniformly over
+all unit roots, for every $A>0$,
+\[
+ \begin{aligned}
+       (3/4)^H N_H^*(y)&=\tfrac23 F_0(y)+O_A(H^{-A}),\\
+       \sqrt H\,\dTV\big(\mathcal L_y(J),\mathrm{Bin}(H,p)\big)
+          &=\sqrt{\frac{p(1-p)}{2\pi}}\frac{|F_1(y)|}{F_0(y)}
+                          +O(H^{-1/2}).
+ \end{aligned}
+\]
+Bob\v{c}\'ik \cite[Theorems~1.1--1.2]{bobcik2026uniform}
+proves these bounds for integer units. His density is
+$2F_0/3$ and his mean shift is $p(1-p)F_1/F_0$
+(\cref{ph_all_units}). At finite depth the counts use only
+finitely many trits. By continuity the same bounds hold
+on all ternary units. At $1$ the fraction of leaves
+arriving for the first time tends to $7/16$
+\cite[\S5.4]{bobcik2026uniform}.
+
+For an absolute $c>0$ take $\ell+b\le c\ln^2 H$. At every
+unit root the first $\ell$ forward parities and the leaf
+modulo $3^b$ have the law of independent bits of bias $1/4$
+and an independent uniform unit residue, with relative error
+$O_A(H^{-A})$ at each word and residue.
+Given $J=j$ with $|j-H/4|\le\sqrt H$, the reference law
+draws the bits without replacement from $j$ ones and
+$H-j$ zeros (\cref{ph_every_leaf}). If we hide the first
+$m$ inverse bits, we may record the count in each successive
+block of $2^{60}$ remaining bits, the ordered tail and the
+leaf residue. We may also read up to $c\ln^2 m$ specified
+bits among them, with $b\le c\ln^2 m$ and $c$ sufficiently
+small. The hidden count determines the leading error in
+total variation as $m\to\infty$ (\cref{ph_scattered}).
+
+\smallskip
+\noindent\emph{Where does the mean shift occur?}
+Read from the root and write $M_t$ for the number of ones
+among the first $t$ inverse choices. Put
+$h(y)=p(1-p)F_1(y)/F_0(y)$. Without conditioning,
+$\E_y M_H=Hp+h(y)+o(1)$. With the count fixed as above,
+for any $t\to\infty$ up to $H$,
+\[
+       \E_y(M_t\mid J=j)-tj/H=(1-t/H)h(y)+o(1).
+\]
+The unconditioned shift comes from positions near the root.
+Fixing the total spreads a compensating shift over the path.
+In particular, the conditional probability of an odd leaf is
+$j/H-h(y)/H+O(H^{-3/2})$. At one of the fixed roots $1,2$
+this differs from $j/H$ by order $1/H$. Under Haar probability
+on the units, $|h(y)|\ge1/8$ on a set of measure at least
+$2/3$. Some positive integer roots have $h(y)>1$
+(\cref{ph_bit_bias,ph_bias_signs}).
+
+At almost every ternary unit root the unconditioned
+approximation holds in total variation to every inverse
+power for the first $\lfloor H^{1-\delta}\rfloor$ parities
+with $0<\delta<1$. For other weights and ordinary time see
+\cref{ph_level_density,ph_count_shift,ph_leaf_record}.
+
+Now let $j/H\to v\in(0,p_*)$ and put $f(v)=H_2(v)-\theta v$.
+At Haar almost every ternary unit root $y$ there are
+$2^{Hf(v)+o(H)}$ paths with exactly $j$ odd moves in the
+pruned shortcut tree at depth $H$. Choose one uniformly.
+The binary logarithm of the number of such paths agreeing
+with it on the observed parities is
+\[
+        (Hf(v)-\ell H_2(v))_++o(H)
+         \quad\text{or}\quad
+        (H-\ell)f(v)+o(H)
+\]
+in probability, according as we observe the first or the last
+$\ell$ parities in forward order. For a bounded number of
+intervals, \cref{ph_window_root} gives the corresponding
+maximum over prefixes. This entropy estimate leaves open
+the case of a specified integer root.
+
 \subsection{An orbit with no repetitions}
 
 Every orbit either repeats a value and enters a cycle or eventually
@@ -1966,8 +2457,8 @@ For every escaping start $x$,
 \[
  \sum_{t\ge0}1/(T^tx)\le10/\eta<200.
 \]
-Uniformly in the segment, the number of sites up to $X$ is
-$O_s(X^s)$ for every
+Uniformly in the segment and in $z\ge0$, the number of sites in
+$(z,z+X]$ is $O_s(X^s)$ for every
 \[
  s>s_0=\frac{12}{13}\log_2\frac{2307770049}{625000000}
        -\frac{24}{13}\log_3\frac{41}{25}=0.908296\ldots .
@@ -2003,6 +2494,16 @@ $|z|=r$ is a natural boundary.
 \end{enumerate}
 \end{maintheorem}
 
+The same exponent controls how many orbits stay high.
+Choose a start $x$ uniformly through $X$ and write
+$M(x)=\min_{i\ge0}T^i x$. For $0<g<1-s_0$,
+\[
+                 \Pr(M(x)\ge m)\ll_g m^{-g}\qquad(m\ge1).
+\]
+For instance one may take $g=0.0917$. \Cref{floor_theorem}
+also bounds the largest fraction of starts visiting each target,
+allowing a different cutoff at each one.
+
 In (1) the proof gives no effective implied constant in the range
 $s_0<s<1-\eta$. The same segment satisfies
 \[
@@ -2021,6 +2522,19 @@ escaping component. The sum of their reciprocals is less than $2/3$
 even if we count the initial site of each such orbit twice
 (\cref{cor_sparse_joint}).
 
+A mean of orbits that reach one can approximate a single orbit
+to different degrees of accuracy (\cref{mean_orbit_test,mean_orbit_errors}).
+Fix a positive integer $z$ and let $X$ have a fixed law of finite
+mean supported on positive integers that reach one. Write
+\[
+             E_t=\frac{\E[T^tX]}{T^tz}-1 .
+\]
+If $z$ reaches one, taking $X=z$ gives zero error. If $z$ enters
+another cycle, no law gives $E_t\to0$. If $z$ escapes, the
+reciprocal bound in (1) lets us construct a single law with
+$\sum_t|E_t|^p<\infty$ for every $p>1$. No law then gives
+$\sum_t|E_t|<\infty$.
+
 For the test at a single length in (2) one may take any
 $c''>c'+C(c)$, where, with $a=\theta-1$ and $u_+=\max\{u,0\}$,
 \[
@@ -2032,6 +2546,21 @@ $3.585$. Among factors of length $\lfloor n/10\rfloor$ in the
 first $n$ parities of a fixed escaping start, the number of distinct
 factors eventually exceeds $0.4418n$ (\cref{factor_complexity_profile}).
 The proof gives no effective $n_0$ or $m_0$.
+
+\begin{samepage}
+A finite-state predictor with fixed rules guesses the next
+parity from its state, then updates its state using the true parity.
+For every escaping start and every fixed such predictor, the number $e_n$ of errors
+on the first $n$ parities satisfies
+\[
+                         e_n/\ln n\to\infty .
+\]
+If the entire parity word of a positive integer is a concatenation
+of $110$ and $101$, the same limit holds when the predictor
+guesses the next block and $e_n$ counts errors on the first $n$
+blocks. See \cref{ratio_predictor} for finite segments and a
+varying number of states.
+\end{samepage}
 
 For each $0<\eta<1$ there are arbitrarily large $X$ such that
 \textup{(3)} holds with exponent $5$ in place of $8.12$
@@ -2095,7 +2624,21 @@ the odd rule by $(3x+d)/2$ allows an integer return with a
 prescribed word $w$ exactly when the reduced denominator of
 $N(w)/D(w)$ divides $d$ (\cref{lem_cycles_cycle_equation}).
 
-Write $q(w)$ for this reduced denominator. Among words of length
+Write $q(w)$ for this reduced denominator. Subbarao
+\cite[Theorem~1.1]{subbarao2026cycles} removes the neighbor
+condition for the exclusion. Let $w$ be a product of lower
+Christoffel words or a product of upper words, the reversals of
+the lower ones. Suppose at least two distinct slopes $k/l$ occur,
+all below $\log_3 2$ or all above it. If $L$ is the greatest block
+length, then
+\[
+              q(w)\ge5,\qquad q(w)\gg 2^{L/2}L^{-5.12}.
+\]
+For the second bound we combine Subbarao's height argument
+with a lower bound for two logarithms
+(\cref{cycles_mixed_tiles,cycles_longest_tile}).
+
+Among words of length
 $n$, the largest weight $k$ for which $D(w)>0$ is
 \[
           k=\lfloor n\lambda\rfloor,\qquad \lambda=\log_3 2.
@@ -2123,6 +2666,80 @@ counting rotations separately. For every $s>0$,
        \E\bigl[\gcd(N(w),D(w))^s\bigr]
        =\max\{0,s-H_2(\lambda)\}.
 \]
+
+\smallskip
+\noindent\emph{How far must the ones move?}
+Let $4\le k<\ell<2k$ with $\gcd(k,\ell)=1$. Place $k$ ones at
+$\lfloor j\ell/k\rfloor$, $0\le j<k$, on a circle of $\ell$
+positions. Move one of them by one or two places, or two of
+them by one place each. Either direction is allowed for each move.
+No such move that preserves strict cyclic order gives an integer
+cycle. If we take the gaps in the original order, allowing zero
+or negative gaps, exactly five choices give a formal return whose
+reduced denominator is a power of two. In each case $(k,\ell)=(5,8)$
+and two ones coincide (\cref{cycles_two_units}).
+
+Choose $1\le h<k$ with $h\ell\equiv1\pmod k$. Before any ones
+are moved, exactly one of the $k$ sums of $h$ consecutive gaps
+differs from $\lfloor h\ell/k\rfloor$. By \cref{cycles_windows},
+in an integer cycle with these counts at least
+\[
+                  \sqrt{k\log_2 3}-O(\log k)
+\]
+of the sums differ from this value.
+
+For positive integer cycles, the number of distinct least periods
+in an interval of length $H$ is $o(H^{103/153})$ as $H\to\infty$,
+uniformly in the interval (\cref{cycles_periods_interval}).
+
+\smallskip
+\noindent\emph{How close can the greatest odd site come to twice the least?}
+For rationals with odd denominator, $T$ uses the parity of the
+numerator. Let $n$ be the least period of a positive rational cycle
+and $k$ its number of odd sites. Write $m$ and $M$ for the least
+and greatest of them. If $g=\gcd(n,k)>1$, then
+\[
+ M-2m>\frac{(g-1)R^2}{3(1+(g-1)R^2)},\qquad R=3^k/2^n.
+\]
+At $k=\lfloor n\lambda\rfloor$, the sharp lower limit of $M-2m$
+as $g\to\infty$ is $1/3$. For each fixed $g>1$, the sharp lower
+limit as $R\to1$ is $(g-1)/(3g)$ (\cref{cyc_width,cyc_width_examples}).
+
+\smallskip
+\begin{samepage}
+\noindent\emph{Which numerators occur on rational cycles?}
+Let $a$ be a positive integer coprime to six. Lagarias
+\cite[p.~45, Conjecture~P]{lagarias1990} asks whether $a/d$ is
+periodic for infinitely many positive $d$ coprime to $6a$.
+Assume the hypothesis on zeros of finite-order Hecke
+$L$-functions in \cref{cyc_sub_prescribed}, taken from
+\cite{openai2026hecke}. For any fixed residue class $b\bmod q$
+with $\gcd(b,q,6a)=1$, we obtain
+\[
+ \#\left\{1\le d\le Y:
+   \begin{array}{l}
+      d\equiv b\bmod q,\quad \gcd(d,6a)=1,\\
+      a/d\text{ is the least point of a cycle of }T
+   \end{array}\right\}
+          \gg_{a,q}\log Y\,\log\log\log Y .
+\]
+For example, take $a=5$ and $d\equiv7\bmod112$.
+Although every such $d$ is divisible by seven,
+$\gcd(7,112,30)=1$. Infinitely many of these $d$ give cycles
+with least point $5/d$ and initial parities $1100$.
+\end{samepage}
+
+In the proof of \cref{cyc_prescribed_numerator} we start with
+words of weight $k$ and numerator $Am$, where $A$ is a fixed
+multiple of $a$. Using a mean square estimate, we find many pairs
+$(m,p)$ with $p$ a nearby prime congruent to $m$ modulo $3^k$.
+By \cref{theorem_c_pair_law} and a sieve, for all but a
+negligible fraction of these pairs there is a word of the
+same length and weight with numerator $Ap$. For suitable
+primes $p$ we can append enough zeros to cancel $Ap/a$
+from the return fraction and put $d$ in the prescribed class.
+The denominator varies, so the bound gives no
+information about further integer cycles at $d=1$.
 
 \subsection{What can a finite automaton certify?}
 
@@ -2186,6 +2803,38 @@ a two-cycle of comparisons in binary. For a binary witness at
 the first parity change see the variant of Lemma~2 in
 \cref{sec:related_work}. Here we allow every base and obtain the
 density assertion for each $y\in U_3$.
+
+\emph{Predicting a visit.}
+Choose $x$ uniformly from $\{1,\ldots,X\}$. Fix a base and the
+numbers of states and passes. Pad the numeral of $x$ with
+leading zeros to the length of $X$. A deterministic reader uses
+its final state to predict whether the orbit of $x$ visits $5$.
+By \cref{digit_passes}, the best success probability
+tends to
+\[
+                  \max\{d(5),1-d(5)\}<1 .
+\]
+The constant rule that predicts a visit if $d(5)\ge1/2$ and
+a miss otherwise attains this limit. The initial state and
+the direction of each pass may depend on $X$, and the transition
+rules may vary with $X$, the pass and the digit position.
+
+\emph{Three permutations.}
+Kohl \cite{kohl2017} encoded the Collatz conjecture as
+transitivity of a group generated by three swaps of
+residue classes. In every base, no automatic subset of
+the nonnegative integers distinguishes two orbits while
+remaining invariant under these swaps
+(\cref{pair_transpositions}).
+
+For three arbitrary class transpositions, let $m$ be the
+least common multiple of the six moduli. Kohl asked whether
+the action on the nonnegative integers is transitive if
+$0,\ldots,42$ lie in one orbit and no nontrivial union of
+classes modulo $m$ is invariant. In \cref{pair_periods} both
+conditions hold with $m=124$, even with $42$ replaced by $55$.
+An invariant union of two classes modulo $58$ separates $56$
+from $0$.
 
 \subsection{Which residues occur most often?}
 
@@ -2336,6 +2985,35 @@ at the two suffix lengths thus compares the actual odd count with
 two thresholds. The proof in \cref{sec:word_values} also gives a
 test that counts only signs.
 
+For fixed $b\in\Z$, the number of distinct values $w(b)$ and
+the number of distinct fractional parts of these values
+are each asymptotic to $2^{n+1}/\sqrt{\pi n}$. In either
+case let $M$ count the words giving the observed outcome.
+We can choose a word uniformly and record its outcome, or
+choose uniformly among distinct outcomes. The corresponding
+limiting densities of $M/\sqrt n$ on $u>0$ are
+\[
+         \frac4{\sqrt\pi}u^2 e^{-u^2},\qquad 2u e^{-u^2}.
+\]
+The first law weights each value by its multiplicity.
+The negative moments of order $-a$ converge for $0<a<3$
+in the first sample and $0<a<2$ in the second. At and
+beyond these thresholds they tend to infinity
+(\cref{word_two_laws}).
+
+We can recover the odd counts of the integer map even after
+discarding the multiplicities. Fix $\epsilon,\delta>0$,
+take $k\ge\epsilon m^2$ and put $n=\lceil(1+\delta)m\rceil$.
+Group the distinct residues $N(w)\bmod 2^{k+n}$ for words
+of length $k+n$ by their low $k$ bits. Within each row
+form a histogram of the next $m$ bits, counting each
+distinct full residue once. Discard the row labels and
+translate each histogram independently modulo $2^m$,
+preserving its direction. For all sufficiently large $m$,
+histograms from at most $1+1/\delta$ row sizes determine
+$J_m(t)$ for every $t\bmod 2^m$ by binomial comparison
+(\cref{word_unordered}).
+
 Among words of length $n$ and weight $k$, the numerators $N(w)$
 are distinct. For a suitable modulus $M$ prime to six with
 $2^n<M<4\cdot2^n$, a single residue class can contain more than
@@ -2430,6 +3108,56 @@ Near the mean, the relative error tends to zero whenever the
 interval length $L$ tends to infinity. See
 \cref{block_chain_law,block_chain_fixed} for arbitrary initial states
 of the block chain and the obstruction at bounded width.
+
+\emph{Random increments.}
+Fix a positive odd starting integer. At each step choose a positive
+odd increment $a$ independently with the same law and move from
+$x$ to the odd part of $3x+a$. If $1$ and $3$ both have positive
+probability, every positive odd integer can reach every other.
+For a positive odd target $y$, let $\tau_y^+$ be the first step
+$n\ge1$ at which the chain visits $y$. If the law on $\{1,3\}$ or
+$\{1,3,5\}$ is sufficiently close to uniform, $\tau_y^+$ has a
+finite exponential moment from every positive odd start
+(\cref{ik_reach,ik_return}).
+
+\begin{samepage}
+Now randomize only the first move. Let $q(x)$ be the probability
+that the resulting site reaches $1$ under ordinary iteration.
+For any law on a finite set of at least two positive odd increments,
+each of positive probability, \cref{ik_energy} gives
+\[
+ \lim_{X\to\infty}
+   \frac{1}{\sqrt{\log_2 X}}
+       \sum_{\substack{x\le X\\ x\ {\rm odd}}}\frac{q(x)(1-q(x))}{x}
+             = c\,\rho(1-\rho),
+\]
+where $c>0$ depends only on the law and $\rho$ is the density
+of visitors to $1$. If any start misses $1$, the limit is
+strictly positive.
+\end{samepage}
+
+\emph{Products of odd step ratios.}
+At a positive odd integer $d$ the shortcut map $T$ multiplies by
+$(3d+1)/(2d)$. Lagarias calls a positive integer a
+\emph{Wooley integer} if it is a nonempty product of these
+ratios, allowing the arguments to come from unrelated orbits.
+No such integer is divisible by three. Conversely, \emph{every
+sufficiently large integer prime to three is a Wooley integer}.
+Thus the count through $X$ is $2X/3+O(1)$. In particular only
+finitely many primes fail to be Wooley integers.
+
+Each ratio exceeds $3/2$, so a product equal to $n$ has at
+most $\lfloor T_n\rfloor$ factors, where $T_n=\log_{3/2} n$.
+Almost every integer prime to three and almost every prime
+attain this bound. There are constants $0<\rho<1$ and $C>0$
+such that every sufficiently large $n$ prime to three admits
+a product of exactly $k$ ratios for every integer $k$ satisfying
+\[
+               (1-\rho)T_n\le k\le T_n-C(\ln\ln n)^6 .
+\]
+These conclusions hold even if we exclude any fixed finite set
+of arguments. The constants and the threshold for $n$ may
+depend on the set. See \cref{wo_maximum,wo_uniform}.
 
 \subsection{Three translates and averages over cubes}
 
@@ -2756,6 +3484,94 @@ separates this pair from other pairs up to a summable error.
 The test gives no bound on how long one must average to decide
 the question.
 
+\smallskip
+\noindent\emph{Two windows with the site labels retained.}
+Subbarao \cite[Theorem~3.1 and \S7.1]{subbarao2026mass} compares
+averages of increments across disjoint windows of odd returns.
+We can restrict both the starts and the targets to finite sets.
+Take
+\[
+            w=\lfloor\sqrt n\rfloor,\qquad
+            X=2^{n+n^{2/3}},\qquad Y=(3/2)^{n+3w}.
+\]
+Give odd $x\le X$ weight $1/x$. For $a=0,1,2$ write $M_a^X(y)$
+for the total weight at $y$ after $n+aw$ odd returns. On the odd
+sites $1<y\le Y$ put $A_a=(M_{a+1}^X-M_a^X)/w$ for $a=0,1$.
+Then
+\[
+ \frac1\kappa\sum_y|A_0(y)|\to1-\rho,\qquad
+ \frac1{2\kappa}\sum_y|A_1(y)-A_0(y)|\to\delta_e.
+\]
+The difference of these limits is the density $\delta_c$ of
+attraction to other cycles. In the limit the cycle masses cancel
+in the second sum. On each escaping component, uniform masses on
+disjoint segments of one orbit approximate the two averages.
+For the proof and the transition as $\log_2 X$ varies
+on the scale $\sqrt n$ about $n$, see
+\cref{mass_windows,mass_cutoff,mass_cutoff_rate}.
+
+\smallskip
+\begin{samepage}
+\noindent\emph{Testing both obstructions without the site labels.}
+Include the target $1$ and give each positive odd $x\le8^n$ mass
+$1/(\kappa x)$. After $n$ and $n+1$ odd returns, count the positive
+odd sites $y\le3^n$ carrying mass greater than a threshold $t$.
+Write $K_n(t)$ for the later count minus the earlier one.
+Two integrals of this difference give
+\[
+ e_K=\lim_{n\to\infty}\int_0^1 K_n(t)\,dt=\delta_e,\qquad
+ m_K=\lim_{n\to\infty}\frac1n\int_0^\infty tK_n(t)\,dt
+     =\sum_{C\ {\rm cyclic}}\frac{d_C^2}{k_C}.
+\]
+Here $k_C$ counts the odd sites on the cycle of $C$. In the bounds
+\[
+                 m_K\le (1-e_K)^2\le 1
+\]
+the first equality holds exactly when there is no extra cycle,
+the second exactly when no orbit escapes (\cref{mass_count_tests}).
+Thus every positive integer reaches one if and only if $m_K=1$.\par
+\end{samepage}
+
+In fact, on every bounded interval of positive thresholds $K_n$
+converges in $L^1$ to the number of escaping components of density
+greater than $t$. Under $t\mapsto t/n$ the signed measures
+$K_n(t)\,dt$ converge weakly to a measure with mass $\delta_e$ at
+zero and a contribution of mass $d_C$ at $d_C/k_C$ from each
+cyclic component (\cref{mass_count_law}). If we count only mass
+arriving for the first time, the difference eventually gives the
+exact number of escaping components of density greater than $t$
+for each fixed $t>0$ outside a countable set.
+
+\smallskip
+\noindent\emph{A finite sum for the density of starts that reach one.}
+For $n\ge1$, consider the integer strings $2n>e_1>\cdots>e_n=0$.
+Set $R_0=1$ and put
+\[
+ P(e)=\sum_{i=1}^n 3^{i-1}2^{e_i},\qquad
+ R_n=\sum_{\substack{e\\P(e)\equiv4^n\bmod 3^n}}
+            \frac{3^n}{4^n-P(e)} .
+\]
+The congruence alone forces every denominator to be positive.
+If $\rho$ is the natural density of starts that reach one, then
+\[
+ \sqrt{\frac{\pi}{n}}R_n\longrightarrow\kappa\rho,\qquad
+ 2\sqrt{\pi n}\,(R_n-R_{n-1})\longrightarrow\kappa\rho,
+ \qquad \kappa=\tfrac12\ln(4/3).
+\]
+Each term of $R_n$ is the reciprocal of an odd positive integer
+that reaches one after $2n$ shortcut steps with $n$ odd departures.
+Each return from one to itself takes two steps and adds one odd
+departure. Thus $R_n-R_{n-1}$ sums the reciprocals of the odd
+starts making their first visit at that time with that odd count
+(\cref{gap_word_central}).
+
+We also vary the duration and the odd endpoint and impose an
+inequality on $P(e)$. If a fraction $p$ of the sites on another
+cycle are odd, that cycle contributes a uniform measure on $[1/p,2]$
+to the limiting distribution of duration divided by $n$
+(\cref{gap_word_durations}).
+
+\clearpage
 \subsection{Which powers of a number pass through five?}\label{example_power_patterns}
 
 Fix $r\ge1$. For a set of bases $n$ of natural density one,
@@ -2836,20 +3652,23 @@ single base that works for every $r$.
 
 Each entry in the first group is equivalent to the Collatz conjecture.
 The next two groups test for extra cycles and escape separately.
-In those groups $y$ ranges over units greater than one. The final
-group tests a single start. The references at right lead to the
-statements.
+In those groups an explicit variable $y$ ranges over units greater
+than one. The threshold counts still include the target $1$.
+The last group tests a single start. The references at right lead
+to the statements.
 
 \begin{center}
 \small
-\renewcommand{\arraystretch}{1.12}
+\renewcommand{\arraystretch}{1.07}
 \newcommand{\testgroup}[1]{%
   \multicolumn{2}{@{}l}{\textbf{#1}}\\[4pt]}
 \newcommand{\testrow}[2]{%
-  \raggedright #1\strut &\ref{#2}\\[5pt]}
+  \raggedright #1\strut &\ref{#2}\\[2.8pt]}
 \begin{tabular}{@{}p{.894\linewidth}r@{}}
 \testgroup{Every positive integer reaches one}
 \testrow{The density $\rho$ of visitors is one.}{misses_dichotomy}
+\testrow{For $x$ uniform up to $X$, the probability that
+$T^{\lfloor(\log_2 X)/\gamma\rfloor}x$ is odd has lower limit $1/2$.}{terminal_bit}
 \testrow{For $x$ uniform up to $(4/3)^m$, the probability that
 $L_m(x)=L_{m+3}(x)\ge1$ tends to $1/2$ as $m\to\infty$.}{critical_time_unit}
 \testrow{Every $G_u$, $u\in U_3$, occurs in the expansion of
@@ -2862,7 +3681,9 @@ step $5b$ when the leading bits $01$ become $11$ tends to zero
 as $b\to\infty$.}{spectrum_one_digit}
 \raggedright The proportion of bases $n\le X$ for which every positive
 power $n^j$ visits one does not tend to zero as $X\to\infty$.\strut
- & \S\ref{example_power_patterns}\\[5pt]
+ & \S\ref{example_power_patterns}\\[4pt]
+\testrow{The sum of $1/x$ over odd $x>0$ for which exactly one of
+$3x+1$ and $3x+3$ visits $1$ is finite.}{ik_energy}
 \testrow{The ratios $a_n(y)/m(y)$ tend to one uniformly over unit
 targets $y>1$.}{theorem_n_inverse_duration}
 \testrow{The finite products $P_n$ tend to $4/3$.}{endpoint_product}
@@ -2871,21 +3692,31 @@ decreases.}{endpoint_adjacent}
 \testrow{The limiting norm $\mathcal D_\infty(0)$ is zero.}{theorem_o_inverse_mass}
 \testrow{For every $\epsilon>0$, arbitrarily large $n$ give
 $d_n(0)(y)\le\epsilon$ simultaneously at all odd $y>1$.}{mass_one_sided}
+\testrow{The sum $R_n$ over decreasing strings satisfies
+$\sqrt{\pi/n}\,R_n\to\tfrac12\ln(4/3)$.}{gap_word_central}
+\testrow{The first moment $m_K$ of the rescaled differences of
+threshold counts is one.}{mass_count_tests}
+\testrow{The series $\sum_{n\in V}z^n$ of the visitors
+is D-finite.}{tracks_translations}
 \testgroup{No extra cycle}
 \testrow{$R^4\mathcal V\subseteq\mathcal V$.}{theorem_profile_shifts}
 \testrow{$\inf_y a_n(y)/m(y)\to1$ as $n\to\infty$.}{theorem_n_inverse_duration}
 \testrow{The set of real frequencies $\xi$ with $B(\xi)\ne0$ is bounded.}{frequency_cycles}
+\testrow{The threshold counts give $m_K=(1-e_K)^2$.}{mass_count_tests}
 \testgroup{No escaping orbit}
 \testrow{$\sup_y a_n(y)/m(y)\to1$ as $n\to\infty$.}{theorem_n_inverse_duration}
 \testrow{The first-visit measures $\eta_{n,y}$ converge to
 $\kappa\mu_y$ uniformly in the target and the interval of observation.}{theorem_o_inverse_mass}
 \testrow{For the largest rise, $\lim_{t\to\infty}\lim_{b\to\infty}
 \Pr\{\mathcal G_b<tb\}=1$.}{largest_rise_law}
+\testrow{The threshold counts give $e_K=0$.}{mass_count_tests}
 \testgroup{A fixed positive integer $x$ reaches one}
 \testrow{The late parities disagree at most $2^j$ times in the
 test of $4\cdot 2^j$ pairs for arbitrarily large $j$.}{lifts_parity_criterion}
 \testrow{The fraction $D_{k,4k}(x)$ of distinct values tends to zero
 as $k\to\infty$.}{theorem_k_word_values}
+\testrow{For some fixed law of $X$ of finite mean supported on
+starts that reach one, $\sum_{t\ge0}|\E[T^tX]/T^tx-1|<\infty$.}{mean_orbit_test}
 \testrow{For $x=v$ a unit above one, $uvB(\xi_v)<1/2$ with $u$
 chosen as in O\textup{(3)}. The two limits in $n,R$ may be taken
 together at any relative rate.}{theorem_o_inverse_mass}

@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-28T21:43:06Z
-updated: 2026-12-22T21:08:24Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/periodic_structure
@@ -120,6 +120,10 @@ The target is open.
    gives $N_{\mathrm{cycle}}/t>d\log_2 3$, so $0.99$ times that average
    is unbounded. The unit-toll inclusion would refute the sufficient
    generalized-cycle supplier L3789 under this family hypothesis only.
+   The same hypothesis would refute the pointwise-slack suppliers L8833
+   and L8843, by
+   [[theory/g1_tower/pointwise_slack/L15005_unit_toll_cycles_against_slack_suppliers/_index|L15005]]
+   (tier 0).
    It would not refute L527 or L3797, nor construct an infinite orbit
    of one fixed source.
 

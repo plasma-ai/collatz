@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-13T19:20:38Z
+updated: 2026-12-24T11:35:06Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors
@@ -30,13 +30,10 @@ enrichment factoring through the recorded transport interface
 can. Bar: the four exclusion clauses plus L333's consumption
 battery, all exact at toy scale.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/new_arithmetic/_index|new_arithmetic/]]: Open door (rank 2, research): the area's barrier theorems
-prove whole method families can never exclude a nontrivial
-cycle -- what remains must consume Delta > 0; the named next
-stratum is the two-defect corner/straddle word family above the
-closed area-1 shell (the collapsed object is three monomials, not a
-four-term S-unit equation), which L576's open row
-proposes to close at candidate.
+[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/new_arithmetic/_index|new_arithmetic/]]: Open question on excluding nontrivial cycles by using the
+positive conductor. L576 and L587 treat the two components
+at area two. Both proofs are at tier 0. The wider exclusion
+requires further arithmetic.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/recorded_ideation_kills_corner/_index|recorded_ideation_kills_corner/]]: Walled door: recorded ideation kills targeting the cycle corner --
 the syllable sieve, uniform tail artillery, adelic capacity,

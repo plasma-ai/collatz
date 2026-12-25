@@ -66,7 +66,7 @@ status: proved
 tier: 0
 depends_on: [L328]
 created: 2026-07-23T18:20:00Z
-updated: 2026-12-19T06:00:21Z
+updated: 2026-12-24T11:56:11Z
 ---
 
 # theory/g0_cycles/L372_area1_shell
@@ -186,13 +186,10 @@ two-defect corner/straddle family past the shell (not a "4-term S-unit"
 equation: the collapsed object is three monomials, five with the unit
 conductor expanded; the exact object is on
 [[research/g0_cycles/area1_shell_l372/doors/two_defect_frontier/_index|the
-two-defect frontier door]]) is attacked whole, for every convergent
-level j >= 4 and letter-valid words at j = 3, by
-[[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576]]'s
-staircase-normalization dossier, open on the ledger: its first uniform
-bridge (Lemma SZ) was refuted by an independent audit, and the repaired
-dossier is a candidate proof whose one independent audit (refutation
-failed) is filed and ungraded; the
+two-defect frontier door]]) is excluded by [[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576]]
+for every convergent level $j\ge4$ and for positive gaps at $j=3$.
+The tier 0 deduction uses the tests in [[theory/g0_cycles/L15014_two_units_of_displacement/_index|L15014]]. The audit of
+the separate staircase argument is ungraded. The
 "92.8/76.0 percent single-unit closure at j = 7/8" figure has no runnable
 derivation and is unsupported (the door's reconstructions give 94.5/96.7
 whole-cyclic, rising not falling). A
@@ -229,15 +226,11 @@ corner/straddle family]].
   fence-cell conductor, verified with full rank.
 - [x] Among the 91 pairs with 3 <= i < j <= 16, the gcd is 1
   for 90 pairs and 23 for (4, 11). Levels 0, 1, 2 have |D| = 1.
-- [ ] Extend the exclusion to area 2 -- the two-unit-defect component
-  holds a candidate proof at every convergent level j >= 4 (letter-valid
-  words at j = 3),
-  [[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576]] (open on the
-  ledger; one independent audit of the repaired dossier filed, ungraded),
-  and the magnitude-2 single-defect component holds a candidate proof at
-  every j >= 4 (letter-valid words at j = 3) as
-  [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]]
-  (open on the ledger, its audit owed):
+- [x] Extend the exclusion to area two. [[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576]] treats
+  two distinct unit changes and [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]] treats a single
+  change of size two. The exclusions hold for all formal words
+  at $j\ge4$ and for positive gaps at $j=3$. Both claims are at
+  tier 0. See
   [[research/g0_cycles/area1_shell_l372/doors/two_defect_frontier/_index|two_defect_frontier]].
 - [ ] The subspace-theorem gcd upper bound on
   [[../library/bohm_sontacchi_1978_cycles_given_length/proposition_5|Bohm-Sontacchi pairs (card claims checked)]] -- finiteness
@@ -249,13 +242,10 @@ corner/straddle family]].
 
 **Next:**
 
-1. The two-defect frontier: the two-unit-defect component has a
-   candidate proof in L576's repaired staircase dossier and the
-   magnitude-2 single-defect component one in L587, both open on the
-   ledger -- the open acts are grading L576's filed audit and L587's
-   owed audit, with the fence-posts unchanged (Theorem M's m-band
-   confinement; Theorem S's sign wall at area 4, twin-area convention
-   flagged on the door).
+1. Check the uniform proofs of L576 and L587 for the verification
+   standard in the two-defect question. Neither result changes
+   Theorem M's band of possible $m$ or the sign convention in
+   Theorem S.
 2. The BCZ/subspace road: months-scale theory, unwalked; sampled
    gcd decay is already BCZ-shaped, and success closes both twins'
    cycle finiteness with the verified floor finishing below threshold.

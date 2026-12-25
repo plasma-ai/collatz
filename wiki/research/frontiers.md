@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:40:29Z
-updated: 2026-12-22T21:20:15Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # research/frontiers
@@ -2161,9 +2161,11 @@ repeat.
 if no odd start keeps, for 16 odd terms per bit, more odd terms than
 `9/4` times the gaps on every suffix without falling below half its
 bit length, then the slope `16/7` holds; and a failing slope above
-`16/7` gives at least `2^(21h/64)` such starts of h bits along a
-sequence of h, so an exponent below `21/64` for their number is
-enough.
+`16/7` gives at least `2^((21/64 - o(1)) h)` such starts of h bits
+along a sequence of h.
+[[theory/spine_potential/L15000_depth_count_threshold_one_half/_index|L15000 (tier 0) raises that number to `2^((1/2 - o(1)) h)`, so an exponent below `1/2` for the number of such starts is enough for L527]];
+it rests on
+[[theory/models_computation/tao_power_rate/L13795_explicit_first_visit_bound/_index|L13795 (tier 0), an explicit count of predecessors that has no independent review]].
 [[theory/spine_potential/L13530_no_long_core_above_half_floor/_index|L13530 is the open statement that there is no such start]].
 [[theory/spine_potential/L13528_starts_above_floor_counts/_index|L13528 (tier 0) bounds their number with no hypothesis]],
 with an exponent below 1, and shows that starts above a floor cannot
@@ -2181,7 +2183,7 @@ below that value, by separating many pieces of the word at once and
 charging them together; its estimate holds on every set of `2^h`
 consecutive integers.
 [[theory/spine_potential/L13537_guarded_count_horizon_171/_index|L13537 (tier 0) brings it to `0.96446`, with the same estimate at the horizon `171/100`, longer blocks and a finer clock]];
-the exponent that is needed is `21/64`.
+what is asked for is an exponent below `1/2`.
 [[research/g1_tower/starts_above_floor_l13528/_index|A research page records the measured shells, the two closed routes and a barrier]].
 No case of L527 is removed.
 

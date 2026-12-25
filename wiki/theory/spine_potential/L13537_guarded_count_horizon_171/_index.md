@@ -5,8 +5,8 @@ desc: |
   their bit length number at most C H^3 2^(0.96446 H). This lowers the
   exponent 0.9654 of L13533 by 0.00094, with the same estimate at the
   horizon 171/100, moments of blocks of 8, 14 and 16 letters, and a
-  finer clock. The constant is not effective. The exponent that L13529
-  needs is 21/64.
+  finer clock. The constant is not effective. By L15000 an exponent
+  below 1/2 is enough for L527.
 tags: []
 sources: []
 id: L13537
@@ -22,7 +22,7 @@ status: proved
 tier: 0
 depends_on: [L13528, L13531, L13533]
 created: 2026-12-02T04:43:09Z
-updated: 2026-12-02T04:45:23Z
+updated: 2026-12-24T11:12:54Z
 ---
 
 # theory/spine_potential/L13537_guarded_count_horizon_171
@@ -66,9 +66,11 @@ Lean declaration covers the claim. The constant is not effective.
 
 **What it says, and its measure.** Clause (d) of L13533 has the
 exponent `0.9654`. This claim has `0.96446`: a gain of `0.00094`.
-[[theory/spine_potential/L13529_core_above_floor_slope/_index|L13529 (tier 0) needs an exponent below `21/64 = 0.328125`]].
-The distance to it is `0.636`, so the gain bears on nothing. The claim
-is the proved row of the ladder of exponents on the card of
+[[theory/spine_potential/L13529_core_above_floor_slope/_index|L13529 (tier 0) needs an exponent below `21/64 = 0.328125`]],
+and
+[[theory/spine_potential/L15000_depth_count_threshold_one_half/_index|L15000 (tier 0) needs only one below `1/2`]].
+The distance to `1/2` is `0.46446`, so the gain bears on nothing. The
+claim is the proved row of the ladder of exponents on the card of
 [[theory/spine_potential/L13530_no_long_core_above_half_floor/_index|L13530]].
 
 **How the proof goes.** It is the argument of clause (d) of L13533 with
@@ -131,8 +133,9 @@ reading below is a filed review, and they give no tier.
 
 **What must not be concluded.**
 
-- **Nothing for L527 or for the slope of L13529.** They need an
-  exponent below `21/64`.
+- **No conclusion for L527 or the slopes in L13529.** By L15000 an
+  exponent below `1/2` suffices for L527 and every slope strictly
+  above `16/7`. Clause (b) of L13529 alone asks for one below `21/64`.
 - **No start is excluded.** The claim is a count.
 - **No effective constant.**
 
@@ -149,4 +152,4 @@ To raise the standing: an independent review of the proof page and of
 the program. To go further: the calculation has the horizon, the block
 lengths, the menus and the meshes as free parameters, and other
 choices may lower the exponent by amounts of this size; nothing of this
-kind reaches `21/64`.
+kind reaches `1/2`.

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:43:30Z
-updated: 2026-12-23T04:56:43Z
+updated: 2026-12-24T11:12:54Z
 ---
 
 # theory/spine_potential
@@ -290,15 +290,18 @@ no odd y has a core of at least 16 b(y) odd terms above half its bit
 length with 16 G <= 7 j, the slope 16/7 of L13523 is admissible and
 L527 holds. If a slope above 16/7 fails, the number of such starts of
 h bits has upper exponent at least max((21/32)(1 - tau),
-1 - 25 tau/11): 21/64 at the half floor. With no hypothesis the
-exponent is at most 1 - I tau. The gap between the two is open.
+1 - 25 tau/11): 21/64 at the half floor; L15000 raises it to 1 - tau.
+With no hypothesis the exponent is at most 1 - I tau. The gap between
+the two is open.
 
-[[theory/spine_potential/L13530_no_long_core_above_half_floor/_index|L13530_no_long_core_above_half_floor/]]: Open: no odd y has a core of >= 16 b(y) odd terms (16 G <= 7 j) all staying
-above half the bit length of y. By L13529 this yields L13523 slope 16/7 and
-L527 (exponent < 21/64 on h-bit counts already suffices). Proved exponent is
-0.96446, beating the 0.96664 barrier of separate chunk fourth moments; one
-free-parity block cannot pass ~0.95, while independent parities predict no
-large y. None exists below 2^40.
+[[theory/spine_potential/L13530_no_long_core_above_half_floor/_index|L13530_no_long_core_above_half_floor/]]: It is open whether an odd y has a core of at least 16 b(y)
+odd terms with 16 G <= 7 j all above half the bit length of y.
+Nonexistence would give slope 16/7 and L527 by L13529. By L15000
+an exponent below 1/2 in the count by bit length suffices for
+L527 and every slope strictly above 16/7. The proved upper
+exponent is 0.96446, below the 0.96664 limit of separate
+fourth moments. One free block gives a limit near 0.95.
+Independent parities predict no large y. None occurs below 2^40.
 
 [[theory/spine_potential/L13531_two_parity_windows_half_floor/_index|L13531_two_parity_windows_half_floor/]]: The odd starts of H bits whose first 16H odd terms stay above half
 their bit length number O(H^3 2^(0.97518 H)) by an elementary
@@ -328,8 +331,8 @@ are ineffective.
 their bit length number at most C H^3 2^(0.96446 H). This lowers the
 exponent 0.9654 of L13533 by 0.00094, with the same estimate at the
 horizon 171/100, moments of blocks of 8, 14 and 16 letters, and a
-finer clock. The constant is not effective. The exponent that L13529
-needs is 21/64.
+finer clock. The constant is not effective. By L15000 an exponent
+below 1/2 is enough for L527.
 
 [[theory/spine_potential/L13595_face_freeze_collapse_and_l528_equivalences/_index|L13595_face_freeze_collapse_and_l528_equivalences/]]: Row-free properties of eventually periodic positive T-orbits (CT, H2,
 Bdd, and ACT_C across all three canonical checkpoint readings),
@@ -535,6 +538,14 @@ ordinary abc and L6000.
 full future comparison through 0.906 times the band index
 for indices at least 2^32. This crosses the typical tilted
 destination height. Longer futures remain open.
+
+[[theory/spine_potential/L15000_depth_count_threshold_one_half/_index|L15000_depth_count_threshold_one_half/]]: If a slope above 16/7 fails, the odd starts of h bits with a long
+core above the floor tau have upper exponent at least 1 - tau. So an
+exponent below 1 - tau at one tau, below 1/2 at the half floor, gives
+L527. L13529 asks for 21/64 there. The gain comes from the explicit
+first-visit count of L13795. No uniform predecessor count with a
+logarithmic clock gives more by this argument. The exponent proved at
+the half floor is 0.96446, so L527 stays open.
 
 [[theory/spine_potential/L1540_strict_pole_green_classification/_index|L1540_strict_pole_green_classification/]]: An explicit strict pole potential has finite physical mass exactly when Collatz holds and its value at one is finite.
 

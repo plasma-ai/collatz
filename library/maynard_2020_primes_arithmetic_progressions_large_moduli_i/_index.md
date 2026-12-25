@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-11-25T12:56:43Z
+updated: 2026-12-24T20:54:21Z
 ---
 
 # Maynard (2020): Primes in arithmetic progressions to large moduli I: Fixed residue classes
@@ -68,7 +68,9 @@ pp. 9-10) were read clause by clause on the printed pages. The proof of
 Theorem 1.1 (Sections 7-20, pp. 12-101) was read for structure only, except
 the proof of Lemma 10.2, read in the TeX source for its definition of the
 coefficients alpha_d and beta_d; Part III cites that lemma as
-[May1, Lemma 9.2].
+[May1, Lemma 9.2]. The statement of the classical
+Bombieri–Vinogradov theorem in (1.2) on p. 2 was also checked
+against the preprint.
 
 **Results.** Labels and pages are those of v2.
 
@@ -114,5 +116,10 @@ Artin row for L568's every-rung target by
 [[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73 (vi)]]
 whatever the supply, so such an input could matter there only for the
 bounded-index route the market names, which owes its own three bridges; and
-it adds nothing to the Hasse lead, whose density is already unconditional. No
-claim or lead cites the source.
+it adds nothing to the Hasse lead, whose density is already unconditional.
+
+The [[../wiki/theory/models_computation/tao_power_rate/L15039_uniform_lengths_of_wooley_products/_index|uniform length theorem]]
+uses (1.2). Each offset selects its own reduced class, so the
+supremum over classes must lie inside the sum over moduli.
+The moduli there are at most the cube root of the counting
+variable. Theorem 1.1 is not needed for that application.

@@ -4,8 +4,9 @@ title: "Kourovka Notebook (2026): unsolved problems in group theory, 21st issue"
 desc: |
   Khukhro and Mazurov (eds.), *Unsolved Problems in Group Theory. The Kourovka
   Notebook*, No. 21, 2026, read as arXiv:1401.0300v47 and read at the same
-  entries in v48 to v50. Kohl's entries read: 17.57 to 17.61, 18.47
-  (open), 18.48 (marked solved), 21.73, 21.74 (partitions and finite
+  entries in v48 to v50, with 17.57 and 19.45 in v52.
+  Kohl's entries read: 17.57 to 17.61, 18.47
+  (open), 18.48 (marked solved), 19.45, 21.73, 21.74 (partitions and finite
   cycles in CT(Z), open) and 21.75 (marked solved); the corpus consumes
   21.74 with the definitions of class transpositions (17.57) and rcwa
   permutations (17.59). Claims checked; front matter read for the citation.
@@ -13,12 +14,16 @@ tags: []
 sources: []
 license: reserved
 created: 2026-10-07T00:43:40Z
-updated: 2026-12-04T00:30:29Z
+updated: 2026-12-24T22:55:17Z
 ---
 
 # Kourovka Notebook (2026): unsolved problems in group theory, 21st issue
 
 [[_index|..]]
+
+[[kourovka_2026_notebook_unsolved_problems_group_theory/problem_19_45|problem_19_45]]: Kohl asks if the first 43 points in one orbit and the absence
+of a nontrivial invariant union at the least common multiple
+force transitivity on the nonnegative integers.
 
 [[kourovka_2026_notebook_unsolved_problems_group_theory/problem_21_74|problem_21_74]]: Kohl's problem 21.74 (21st issue, 2026, open and unchanged in v47 to
 v50): is it algorithmically
@@ -61,6 +66,13 @@ solved problems. The arXiv record (https://arxiv.org/abs/1401.0300v47, read
 reserved, so the term is `reserved`; the second page prints the editors'
 copyright notice. The card's folder is named for the notebook, the work every
 consumer cites, rather than for its editors, whom the citation names.
+
+The [v52 edition](https://arxiv.org/abs/1401.0300v52) dated 14 December
+2026 gives the definition of a class transposition in
+[17.57](https://arxiv.org/pdf/1401.0300v52#page=118) and Kohl’s
+[19.45](https://arxiv.org/pdf/1401.0300v52#page=149).
+These two entries were read for the transitivity question. No
+copy of this edition is held.
 
 ## Digest and reading status
 
@@ -117,6 +129,13 @@ card on finite orders]], whose
 [[iskra_2026_finite_orders_products_two_class_transpositions_divide_840/theorem_7_1|Theorem
 7.1]] shows that every finite order of such a product divides 840. In v50 both
 entries stand on page 130.
+
+**19th issue (2018), page 149 in v52.**
+[[kourovka_2026_notebook_unsolved_problems_group_theory/problem_19_45|19.45]]
+asks for transitivity on the nonnegative integers from two tests on
+three class transpositions. The first checks for invariant unions at
+the least common multiple of their moduli. The second checks whether
+one orbit contains 0 through 42.
 
 **21st issue (2026), pages 187–188.** 21.73 asks whether the conjugacy
 problem in CT(Z) is algorithmically decidable. 21.74, carded on

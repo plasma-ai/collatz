@@ -1,12 +1,14 @@
 ---
 name: theory/spine_potential/L13530_no_long_core_above_half_floor
 desc: |
-  Open: no odd y has a core of >= 16 b(y) odd terms (16 G <= 7 j) all staying
-  above half the bit length of y. By L13529 this yields L13523 slope 16/7 and
-  L527 (exponent < 21/64 on h-bit counts already suffices). Proved exponent is
-  0.96446, beating the 0.96664 barrier of separate chunk fourth moments; one
-  free-parity block cannot pass ~0.95, while independent parities predict no
-  large y. None exists below 2^40.
+  It is open whether an odd y has a core of at least 16 b(y)
+  odd terms with 16 G <= 7 j all above half the bit length of y.
+  Nonexistence would give slope 16/7 and L527 by L13529. By L15000
+  an exponent below 1/2 in the count by bit length suffices for
+  L527 and every slope strictly above 16/7. The proved upper
+  exponent is 0.96446, below the 0.96664 limit of separate
+  fourth moments. One free block gives a limit near 0.95.
+  Independent parities predict no large y. None occurs below 2^40.
 tags: []
 sources: []
 id: L13530
@@ -23,7 +25,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-12-01T15:03:21Z
-updated: 2026-12-09T05:59:14Z
+updated: 2026-12-24T11:12:54Z
 ---
 
 # theory/spine_potential/L13530_no_long_core_above_half_floor
@@ -59,7 +61,7 @@ the upper limit of `log2(1 + D(h)) / h`. The claim says `D(h) = 0`.
 |---|---|---|
 | Proved, with no hypothesis | at most `0.96446`; at most `0.97518` by an elementary argument | theorems: L13537; clause (d) of L13533 for `0.9654`; clause (b) of L13532 for `0.96928`; and clauses (c) and (b) of L13531 for `0.9739` and `0.97518`; only the last has an effective constant |
 | The least that separate fourth moments of chunks can give | `(1 + 2E)/3 = 0.96663...`, with `E = 0.94995...` | the ceiling of the calculation of L13532, in outline on its card; the first row is below it |
-| Enough for the slope `16/7` and L527 | any value below `21/64 = 0.328125` | a threshold: clause (b) of L13529 |
+| Enough for every slope above `16/7` and L527 | any value below `1/2` | a threshold: clause (b) of L15000; that of clause (b) of L13529 is `21/64 = 0.328125` |
 | The least that one block of free parities can give | about `1 - eta = 0.9499...` | the ceiling of the method of one window |
 | The model of independent parities | no such y at large size: a cost of about `1.062... h` bits against the h bits of the start | a heuristic |
 
@@ -97,10 +99,14 @@ the upper limit of `log2(1 + D(h)) / h`. The claim says `D(h) = 0`.
   pieces do together.
   [[research/g1_tower/mixed_mass_past_bit_length/_index|A bound for the whole sum over the interval at three bit lengths would give `0.94685...`]].
 - **The row of the threshold.** If a slope above `16/7` fails, `D(h)` is at
-  least `2^((21/64 - o(1)) h)` along a sequence of h. The exponent
-  `21/32` is that of the predecessor count of
-  [[theory/models_computation/moving_scale_hubs/L5432_boxed_floor_mod243/_index|L5432]],
-  and the factor `1/2` is the floor.
+  least `2^((1/2 - o(1)) h)` along a sequence of h, by
+  [[theory/spine_potential/L15000_depth_count_threshold_one_half/_index|L15000, clause (b) (tier 0)]].
+  The predecessor count that it uses, of
+  [[theory/models_computation/tao_power_rate/L13795_explicit_first_visit_bound/_index|L13795 (tier 0)]],
+  has the exponent 1, and the factor `1/2` is the floor. The `21/64`
+  of clause (b) of L13529 comes in the same way from the exponent
+  `21/32` of the predecessor count of
+  [[theory/models_computation/moving_scale_hubs/L5432_boxed_floor_mod243/_index|L5432]].
 - **The row of one block.** The method of one window charges one block: the
   word of parities of one term of the orbit, which is free because
   the terms of one bit length realise every word equally often. A word
@@ -155,10 +161,14 @@ has the table and says which rows the corpus has recomputed.
 shows that no single target, and no single orbit met at any of its
 terms, receives more than a power-saving number of the starts that are
 still above the floor. So many such starts cannot be produced by
-copying one orbit. The research page records the other direction:
-counts of arrivals, even with a prescribed stretch after the arrival,
-stay far above `2^(21 h/64)`, so a bound for `D(h)` has to use the
-score of the core and not the arrival.
+copying one orbit. The research page records the other direction: the
+arrivals at one target above the floor, even with a short word
+prescribed after the arrival, reach `2^((1/2 - o(1)) h)` in number.
+So counting them gives no exponent below `1/2`, and a bound for `D(h)`
+has to use the score of the core. With a prescribed stretch of
+`h/100` letters the same argument gives a lower exponent of
+`0.34926...`. It leaves open whether the count reaches exponent
+`1/2` in that case.
 
 ## Current standing
 
@@ -176,7 +186,7 @@ exclude more.
 
 Either bound the surplus of odd terms over gaps on a stretch that
 stays above half the bits of its head, or bring the exponent of
-`D(h)` below `21/64`. For the second, the first row of the table
+`D(h)` below `1/2`. For the second, the first row of the table
 cannot be pushed below about `0.95` by charging one block; how far
 the letters beyond the bit length can take it is not known. A search
 for a y of the claim is a search for an orbit with at least 16 odd

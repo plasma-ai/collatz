@@ -46,7 +46,7 @@ status: proved
 tier: 0
 depends_on: [L6]
 created: 2026-07-23T17:40:00Z
-updated: 2026-10-07T20:18:18Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # theory/g0_cycles/L86_rung_word_octave_law
@@ -108,14 +108,22 @@ at adjacent grid points is made — k delta > 1 does occur, first at
 rung k = 29 (k delta = 1.04653689..., certified), so the element
 multiset is grid-CLOSE but not provably grid-ORDERED.
 
-**Observed, not claimed (open).** On the full 35-rung sweep
-k <= 10^5, x_min = x_0 EXACTLY at every rung: the word's base
-rotation is the orbit minimum, even at k = 29 where k delta > 1
-makes the crude bound u_i - u_0 >= 1/k - delta inconclusive.
-Empirically the perturbations E_i - (i/k) delta hug 0 rather than
-the worst-case +-delta; a proof would need finer control of E_i
-than part (i) provides. Proving it would upgrade (ii) to
-x_min = x_0 and sharpen the (iv) bounds by one factor of 2^delta.
+**The base rotation is the minimum (not a clause of L86).**
+x_min = x_0 at every rung, by either of two unreviewed tier-0 claims:
+[[theory/models_computation/L12780_balanced_word_height_stability/_index|L12780
+gives the least element of the balanced word's cycle exactly, for
+D > 0]], as the balanced word's carry over D, which by S1 is x_0; and
+[[theory/g0_cycles/L15011_closing_word_strip_from_balanced_minimum/_index|L15011
+gives the same for both signs of 2^A - 3^K, on every cell where that
+number is at least 1]], as (3.2) of its proof page, and it is at least
+1 at every rung by (iii). Part (i) alone does not show it: at k = 29,
+where k delta > 1, the crude bound u_i - u_0 >= 1/k - delta is
+inconclusive. Empirically the perturbations E_i - (i/k) delta hug 0
+rather than the worst-case +-delta; that is an observation, not a
+claim. With x_min = x_0, the octave ratio of (ii) lies in
+[2^{1 - 1/k - delta}, 2^{1 - 1/k + delta}], and the lower bound of
+(iv) on x_min improves by one factor of 2^delta, to that of (iii) on
+x_0. The evidence finds the equality at all 35 rungs k <= 10^5.
 
 **How to verify.** Run `evidence/main.py` (~0.15 s --quick, ~5.5 s
 full). It re-derives the ladder from a certified log2(3) enclosure,
@@ -128,7 +136,7 @@ stride-500 sample at k = 15601, and certifies inequalities
 (ii)-(iv) as strict rational comparisons on the safe side of
 certified enclosures — 2^{+-delta} and tau are exact rationals, so
 only log2(3), ln 2, and 2^{-1/k} need enclosures. The k = 29
-non-claim guard and the x_min = x_0 observation are checked
+non-claim guard and the equality x_min = x_0 are checked
 explicitly.
 
 **Standing.** Proved. The registry statement and the source proof agree;
@@ -137,11 +145,11 @@ load-bearing citation is the L6 realization — the ladder-rung vocabulary
 is shared with L46 but no novel L46 theorem (records = rungs, threshold
 propagation, the conditional certificate) enters, so the sweep
 description "every ladder rung k <= 10^5" is self-contained here. The
-open sharpening is the x_min = x_0 observation above; nothing downstream
-in this cluster consumes it. Author-recorded (tier 0): no independent
-verification record (paths, date, scope, verdict) is retained under
-`evidence/verify/`; the standing rests on the proof and evidence named
-here.
+equality x_min = x_0 above is outside the statement, and the proof does
+not use the two claims that give it. Author-recorded (tier 0): no
+independent verification record (paths, date, scope, verdict) is retained
+under `evidence/verify/`; the standing rests on the proof and evidence
+named here.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim in the rung-and-counting stratum: the octave law pinning rung-word
@@ -159,14 +167,5 @@ floor test it supports]].
   `evidence/verify/`.
 - [x] The k = 29 non-claim guarded explicitly: the element multiset is
   grid-close but not provably grid-ordered.
-- [ ] The x_min = x_0 sharpening: observed exactly at every swept rung
-  but not claimed; a proof needs finer control of E_i than part (i)
-  provides, and would upgrade (ii) to x_min = x_0 and sharpen the (iv)
-  bounds by one factor of 2^delta.
-
-**Next:**
-
-1. Control the perturbations E_i - (i/k) delta directly (empirically
-   they hug 0 rather than the worst-case +-delta) to prove
-   x_min = x_0 — the card's one named sharpening; nothing downstream
-   consumes it, so it ranks as polish, not path.
+- [x] The x_min = x_0 sharpening of (ii) and (iv): given by L12780 and
+  by L15011 (each tier 0), as stated above; it is not a clause of L86.

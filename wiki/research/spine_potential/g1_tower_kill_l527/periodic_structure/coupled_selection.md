@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T07:41:49Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/periodic_structure/coupled_selection
@@ -23,10 +23,12 @@ The repunit construction is sufficient for that target; its converse is
 unknown. No implication from the Collatz conjecture to this family or to
 the repunit selection statement is established here. The held implication
 is complete repunit selection implies L10771, which through the unit-toll
-consumer L8489 refutes the sufficient generalized supplier L3789. It
-does not refute L527 or L3797. The equations with multiplier $3^d$ and
-constant toll one are not ordinary Collatz words of length $d$: composing
-ordinary edges also composes their additive terms.
+consumer L8489 refutes the sufficient generalized supplier L3789.
+L10771 would also refute the pointwise-slack suppliers L8833 and L8843,
+by [[theory/g1_tower/pointwise_slack/L15005_unit_toll_cycles_against_slack_suppliers/_index|L15005]]
+(tier 0). It does not refute L527 or L3797. The equations with multiplier
+$3^d$ and constant toll one are not ordinary Collatz words of length $d$:
+composing ordinary edges also composes their additive terms.
 
 ## Exact hardest form and sketch
 

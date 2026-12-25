@@ -39,7 +39,7 @@ status: proved
 tier: 0
 depends_on: [L118, L13528]
 created: 2026-12-01T18:08:51Z
-updated: 2026-12-04T02:15:00Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # theory/spine_potential/L13531_two_parity_windows_half_floor
@@ -253,6 +253,8 @@ Claude Fable 5.2, which wrote none of that text.
 - **What it left open.** Whether the number of starts with a long
   core above the half floor has an exponent below `21/64`; see
   [[theory/spine_potential/L13530_no_long_core_above_half_floor/_index|L13530]].
+  By
+  [[theory/spine_potential/L15000_depth_count_threshold_one_half/_index|L15000 (tier 0), an exponent below `1/2` is enough for L527]].
 
 **What it says.** A start of h bits has h free parities: its first h
 letters are any word, and each word comes once. Beyond h the letters
@@ -356,9 +358,9 @@ statement of clauses (a), (c) or (d), and these neighbours.
 **What must not be concluded.**
 
 - **Nothing about L527.** The count `N(H)` is an upper bound for the
-  count of L13529, and the exponent that L13529 asks for is `21/64`.
-  The distance is from `0.9739` here, `0.9654` by L13533 and
-  `0.96446` by L13537, to `0.328`.
+  count of L13529. The exponent that L13529 asks for is `21/64`, and by
+  L15000 one below `1/2` is enough. The distance is from `0.9739`
+  here, `0.9654` by L13533 and `0.96446` by L13537, to `1/2`.
 - **Nothing at any explicit size in (c) and (d).**
 - **The second window is not a large gain.** What is new is that a
   proved count uses letters beyond the bit length at all.

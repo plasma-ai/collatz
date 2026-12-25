@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-10T20:15:39Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # Routes tried on the linear floor and on the three kills, and where each stopped
@@ -192,7 +192,8 @@ and
 [[theory/g2_divergence/L13524_finite_horizon_criterion/_index|L13524 (tier 0) say what a count at a horizon would give: that every positive orbit reaches 1. Clauses (a) and (b) of L13524 are conditional on a preprint that its statement names]].
 [[theory/spine_potential/L13523_power_saving_run_slope_reduction/_index|L13523 (tier 0) reduces a slope between odd steps and runs, which gives L527, to a power saving for one count of starts]],
 and
-[[theory/spine_potential/L13529_core_above_floor_slope/_index|L13529 (tier 0) to an exponent below `21/64` for the starts of h bits with a long core above the half floor, on two claims that its statement names]].
+[[theory/spine_potential/L13529_core_above_floor_slope/_index|L13529 (tier 0) to an exponent below `21/64` for the starts of h bits with a long core above the half floor, on two claims that its statement names]];
+[[theory/spine_potential/L15000_depth_count_threshold_one_half/_index|L15000 (tier 0) asks only for an exponent below `1/2` for the same starts, on the predecessor count of L13795 (tier 0)]].
 [[theory/spine_potential/L13537_guarded_count_horizon_171/_index|L13537 (tier 0) has the exponent `48223/50000` for the count of the starts that stay above the half floor for `16 H` odd terms]].
 [[research/g1_tower/power_saving_count_l13523/_index|The page on the power saving]],
 [[research/g1_tower/starts_above_floor_l13528/_index|the page on the starts above a floor]]
@@ -750,6 +751,11 @@ proves the uniform finite-`b` Base-2 tilted lower bound
 `Floor_2^(tilt)(2/5) = 0.556732...` (not claimed as an exact
 infinite-`b` limit) with unique sub-`1/2` depth root
 `a_tilt* = 0.432500...`.
+[[theory/g1_tower/L15009_clearance_rate_quadratic_residence/_index|L15009 (tier 0)]]
+proves an exponent below `1/2` for a divergent `H1` orbit with
+`limsup G_r/b_(r+1) < 1.2141918...`, where `b_r` is the depth at the
+r-th pd anchor and `G_r` the number of steps from the even exit of its
+run to the next pd anchor; `H1` alone gives only the bound `3/2`.
 [[research/g2_divergence/band_residence/_index|The folder on residence in bands holds the remaining reports]].
 Route 25 has what is proved under the same hypothesis for bands of
 width eight.

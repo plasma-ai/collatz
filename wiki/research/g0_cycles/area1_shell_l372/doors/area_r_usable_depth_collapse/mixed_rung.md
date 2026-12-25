@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T02:24:28Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-24T11:34:59Z
 ---
 
 # Theorem M21-X: the mixed 2+1 rung (bar item 6)
@@ -256,8 +256,8 @@ two defect terms coalesce before the Wronskian was applied.
 
 ## 3. The two normalization frames
 
-The normalization rule is elementary and is proved here rather than
-consumed from L576 (open).  In a monomial of (4), replacing
+Here is a direct proof of the normalization rule used in the
+staircase argument for L576. In a monomial of (4), replacing
 \((a,b)\) by \((a+tp,b-tq)\) does not change its residue modulo \(D\),
 because \(2^p3^{-q}\equiv1\).  A common \(2^\lambda3^\mu\) is a unit
 and may then be removed.

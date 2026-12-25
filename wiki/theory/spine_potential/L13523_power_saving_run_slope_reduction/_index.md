@@ -38,7 +38,7 @@ status: proved
 tier: 0
 depends_on: [L118, L13522]
 created: 2026-12-01T07:38:08Z
-updated: 2026-12-07T09:15:13Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # theory/spine_potential/L13523_power_saving_run_slope_reduction
@@ -475,6 +475,7 @@ the corpus's route at `21/32` would all remain.
   the starts with a core of at least 16 odd terms per bit that stays
   above half the bit length of the start. There an exponent below
   `21/64` is asked for in place of any saving, and
+  [[theory/spine_potential/L15000_depth_count_threshold_one_half/_index|L15000 (tier 0) asks only for one below `1/2`]].
   [[theory/spine_potential/L13531_two_parity_windows_half_floor/_index|L13531 proves the exponent `0.9739`]],
   [[theory/spine_potential/L13532_block_energy_half_floor/_index|L13532 the exponent `0.96928`]],
   [[theory/spine_potential/L13533_joint_projection_half_floor/_index|L13533 the exponent `0.9654`]],

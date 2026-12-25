@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T02:40:55Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # A strict saving for the exponent of L13495 under H1
@@ -586,6 +586,20 @@ windows, is not limited by this.
   known is `2/5`, where clause (a) gives `s* - eta(2/5)` and `L13633` gives
   `5711/10000`. By clause (d) the four-piece separate-moment count cannot
   pass below `0.56913423...` at `a = 2/5`.
+- **A larger depth fraction from a bound at the pd anchors.** On a
+  divergent orbit with H1, let `b_r` be the depth at the r-th pd anchor
+  (a pd time that starts a run of odd values) and `G_r` the number of
+  steps from the even exit of its run to the next pd anchor. Let a be in
+  `[2/5, p)`. If `limsup G_r/b_(r+1) <= (1 - a)/a`, then rows of the orbit
+  with `B_i = o(N_i)` satisfy the depth condition at a, by
+  [[theory/g1_tower/L13690_subexp_h1_tower_growth_and_residence_sandwich/_proof|the depth step in the proof of L13690 (c2), which is written for a general fraction]].
+  That step does not use `L13653`, on which other parts of `L13690` are
+  conditional, and it needs no height hypothesis. Under the same bound
+  on `G_r/b_(r+1)`,
+  [[theory/g1_tower/L15009_clearance_rate_quadratic_residence/_index|L15009 (c) (tier 0)]]
+  proves the bound `g(a)` for the residence exponent of `R_n(X)`, by a
+  different proof that uses no Subspace theorem. H1 alone gives only
+  `limsup G_r/b_(r+1) <= 3/2`, which is `a = 2/5`.
 - **Under the height hypothesis, spectral joint projection saturates the
   Base-2 tilted floor on arbitrary sublinear runs and slashes the
   sub-`1/2` depth threshold to `0.4328`.**

@@ -1,18 +1,15 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526/doors/new_arithmetic
 desc: |
-  Open door (rank 2, research): the area's barrier theorems
-  prove whole method families can never exclude a nontrivial
-  cycle -- what remains must consume Delta > 0; the named next
-  stratum is the two-defect corner/straddle word family above the
-  closed area-1 shell (the collapsed object is three monomials, not a
-  four-term S-unit equation), which L576's open row
-  proposes to close at candidate.
+  Open question on excluding nontrivial cycles by using the
+  positive conductor. L576 and L587 treat the two components
+  at area two. Both proofs are at tier 0. The wider exclusion
+  requires further arithmetic.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-07T22:36:13Z
+updated: 2026-12-24T11:34:59Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/new_arithmetic
@@ -37,20 +34,15 @@ conditions without the closure divisibility (L118), and the MARF
 potential class (L167). A route in must consume Delta -- genuinely
 new arithmetic, not a recombination of fenced families.
 
-**Named next stratum.** Above the closed shells -- the
-locked-block exclusion
-([[theory/g0_cycles/L368_locked_block_exclusion/_index|L368]]) and the
-area-1 shell at every convergent level
-([[theory/g0_cycles/L372_area1_shell/_index|L372]]) -- the next word
-stratum is the two-defect corner/straddle family of L372's clause (ii)
-(the collapsed object is three monomials, five with the unit conductor
-expanded, not a four-term S-unit equation). Its
-two-distinct-unit-defect component carries a repaired
-candidate proof at every convergent level j >= 4 on
-[[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576]]'s
-open row (no tier; one independent audit filed, ungraded), which
-closes it with the Wronskian ladder and no arithmetic beyond it;
-the stratum stays open here until that row holds a verified tier.
+**Exclusions by the shape of the word.** [[theory/g0_cycles/L372_area1_shell/_index|L372]] treats
+one unit change at convergents, alongside the
+[[theory/g0_cycles/L368_locked_block_exclusion/_index|locked-block exclusion of L368]].
+At area two, [[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576]] treats two distinct unit changes
+and [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]] a single change of size two. Both proofs
+use [[theory/g0_cycles/L15014_two_units_of_displacement/_index|L15014]]. This question requires verified tiers for
+these statements. The alternative staircase argument for two
+changes reduces the divisibility test to three monomials,
+five when the unit conductor is expanded.
 The RC-0 discharge map
 ([[theory/g0_cycles/L367_rc0_statement/_index|L367]]) is the standing
 frame any new stratum must discharge into.

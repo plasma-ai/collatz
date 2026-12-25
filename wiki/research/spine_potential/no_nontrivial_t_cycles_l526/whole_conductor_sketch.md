@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T11:37:31Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-24T11:34:59Z
 ---
 
 # The unrestricted whole-conductor gap
@@ -105,8 +105,8 @@ A constant circuit word is a power of one affine map; its fixed point
 is a fixed point of that map, so its minimal cycle has one local
 minimum and lies in the qualified small-\(m\) exclusion.
 
-L717's one-defect result remains tier 0. L576 and L587 remain open
-and are not subtracted. The three-band order theorem restricts
+L717's one-defect result is at tier 0. L576 and L587 are also at tier 0
+and are unused here. The three-band order theorem restricts
 itineraries but excludes no further subset by itself.
 
 Two interface controls matter. The parser's omitted family at fixed

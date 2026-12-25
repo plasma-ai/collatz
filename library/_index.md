@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-12-22T23:13:12Z
+updated: 2026-12-25T03:28:22Z
 ---
 
 # library
@@ -704,6 +704,20 @@ gaps. Context for the gf family's integer series and window transforms
 degree about log |A|, a high-dimensional Balog-Wooley example; open in
 bounded degree. Context for the sum-product route to short sums over <2>
 modulo 2^A - 3^K; not consumed.
+
+[[bobcik_2026_critical_parity_statistics/_index|bobcik_2026_critical_parity_statistics/]]: Bobčík identifies the segment of possible pattern laws at
+weight 3/2 and excludes deviations on all long intervals.
+
+[[bobcik_2026_exact_depth_asymptotics/_index|bobcik_2026_exact_depth_asymptotics/]]: Bobčík gives rates for leaf counts and the law of the odd
+count at a typical root. Long intervals have the expected
+pattern frequencies at every root.
+
+[[bobcik_2026_uniform_exact_depth_limits/_index|bobcik_2026_uniform_exact_depth_limits/]]: A signed estimate for block counts gives a uniform limit
+for the size of each level and the leading correction
+to the binomial law, even at a fixed integer root.
+
+[[bobcik_2026_uniform_growth_of_pruned_trees/_index|bobcik_2026_uniform_growth_of_pruned_trees/]]: Bobčík computes the entropy of a root for stationary ergodic
+gaps and obtains the growth rate 4/3 at every root prime to three.
 
 [[boca_2008_problem_erdos_szusz_turan_diophantine_approximations/_index|boca_2008_problem_erdos_szusz_turan_diophantine_approximations/]]: By its abstract, the measure of the set of alpha in (0,1) with a reduced
 x/y, N <= y <= cN, and |alpha - x/y| < A/y^2 has a limit as N grows, which
@@ -2397,6 +2411,12 @@ residue-class partitions of Kourovka 21.74.
 
 [[freidlin_wentzell_2012_random_perturbations/_index|freidlin_wentzell_2012_random_perturbations/]]: Freidlin and Wentzell: small-noise dynamics, action functionals, and exit problems.
 
+[[freund_2026_delayed_parity/_index|freund_2026_delayed_parity/]]: Freund on reading an orbit at a given date, the parity
+bias and tests by sparse residue classes. Draft notes.
+
+[[freund_2026_ordinary_collatz_trajectories/_index|freund_2026_ordinary_collatz_trajectories/]]: Freund on arrivals, the geometric offset, fixed durations,
+inverse frequencies and word multiplicities. Draft notes.
+
 [[frougny_klouda_2012_padic_rational_base/_index|frougny_klouda_2012_padic_rational_base/]]: Rational-base representations and finite transducers over p-adic fields; a source for checking the orientation and arithmetic of sparse return digits.
 
 [[fruhwirth_2024_birkhoff_sums_that_satisfy_no_temporal/_index|fruhwirth_2024_birkhoff_sums_that_satisfy_no_temporal/]]: For every piecewise smooth zero-mean function with a jump, almost every
@@ -2418,6 +2438,9 @@ for a large prime p, a subgroup G of F_p^*, an interval I mod p with
 with R = (|I|^{1/2} + |G|^{1/2} + |I|^{1/2}|G|^{3/8} p^{-1/8}) p^eps;
 Theorem 2 bounds solutions of x^d = lambda mod p in short intervals by
 p^{1/3 - 1/390 + o(1)}. Statements checked; proofs not read.
+
+[[garcia_labiad_2026_quantitative_limit_laws/_index|garcia_labiad_2026_quantitative_limit_laws/]]: Garcia-Labiad gives the normalized count at individual depths
+in both clocks and a joint law for terminal trits and parities.
 
 [[garcia_tal_1999_dossier/_index|garcia_tal_1999_dossier/]]: The primary source behind the FLOOR import: Garcia-Tal (1999), the
 published collision-free-transversal density theorem for generalized 3n+1
@@ -2898,6 +2921,11 @@ and a lower bound for the average total stopping time. Statements
 checked against the print. One independent reading of the proof of
 Theorem 3.7 is on record; the proof is not otherwise verified here.
 
+[[inselmann_2024_real_collatz/_index|inselmann_2024_real_collatz/]]: A real map halves or multiplies by three halves according
+to the parity of the nearest integer. Inselmann asks for
+the almost sure lower limit and for almost sure uniqueness
+of a path in a balanced ternary graph.
+
 [[iskra_2026_finite_orders_products_two_class_transpositions_divide_840/_index|iskra_2026_finite_orders_products_two_class_transpositions_divide_840/]]: Iskra's unrefereed preprint, read as arXiv:2610.01793v1, which the Kourovka
 Notebook cites as the answer to Kohl's 18.48: a product of two class
 transpositions of finite order has order dividing 840 (Theorem 7.1), 840
@@ -3251,8 +3279,9 @@ possible technique for the rational-approximation shelf.
 
 [[kourovka_2026_notebook_unsolved_problems_group_theory/_index|kourovka_2026_notebook_unsolved_problems_group_theory/]]: Khukhro and Mazurov (eds.), *Unsolved Problems in Group Theory. The Kourovka
 Notebook*, No. 21, 2026, read as arXiv:1401.0300v47 and read at the same
-entries in v48 to v50. Kohl's entries read: 17.57 to 17.61, 18.47
-(open), 18.48 (marked solved), 21.73, 21.74 (partitions and finite
+entries in v48 to v50, with 17.57 and 19.45 in v52.
+Kohl's entries read: 17.57 to 17.61, 18.47
+(open), 18.48 (marked solved), 19.45, 21.73, 21.74 (partitions and finite
 cycles in CT(Z), open) and 21.75 (marked solved); the corpus consumes
 21.74 with the definitions of class transpositions (17.57) and rcwa
 permutations (17.59). Claims checked; front matter read for the citation.
@@ -3376,6 +3405,9 @@ form of Kuperberg's uniform Hardy–Littlewood prime-tuples conjecture
 implies that sum p_n/2^n is irrational, with the author's AI attribution
 and author-run Lean report. Context for the base-2 seed tails of L527's
 hop-cancellation lead and the generating-function line (L172).
+
+[[languasco_zaccagnini_2010_mertens_progressions/_index|languasco_zaccagnini_2010_mertens_progressions/]]: The Mertens sum in a fixed reduced residue class.
+Integer products of odd step ratios use one class per offset.
 
 [[lau_2026_explicit_positive_lower_density/_index|lau_2026_explicit_positive_lower_density/]]: Hexagon preprint (v2) stating that for every N at least floor(N/D_A) odd n <
 N reach 1 within floor(10.46 log n) ordinary steps, D_A = 2^(2^(2^163)), and
@@ -4999,6 +5031,23 @@ arbitrary positive reals. Context for the integer-part recurrences of
 Mahler's 3/2 problem: digit-generating integer-part dynamics in an integer
 base, saying nothing about base 3/2.
 
+[[subbarao_2026_prediction_at_nine_eighths/_index|subbarao_2026_prediction_at_nine_eighths/]]: Two residue tests recognize equal or complementary
+words on a positive 9/8 path. A rule using a fixed
+number of past digits eventually makes a mistake.
+A separate computation gives the minimum starting
+height through depth sixteen.
+
+[[subbarao_2026_same_side_christoffel_words/_index|subbarao_2026_same_side_christoffel_words/]]: Subbarao excludes integer returns with mixed lower or mixed
+upper Christoffel blocks on one side of the critical slope.
+The signed excursion argument treats both signs of the starting
+value. The lower blocks give an elementary denominator estimate.
+A separate calculation concerns repetitions in the 9/8 model.
+
+[[subbarao_2026_two_windows_of_inverse_mass/_index|subbarao_2026_two_windows_of_inverse_mass/]]: Subbarao separates cycle and escape densities by comparing
+two time averages of reciprocal masses on odd sites. He bounds
+the error in the component totals uniformly and gives a
+monotone estimate after merging sites.
+
 [[sun_1990_finite_coverings_groups/_index|sun_1990_finite_coverings_groups/]]: Lower bounds and an extremal characterization for partitions of a group
 into cosets of finite-index subnormal subgroups, through Mycielski's
 function f; in Z, a partition into k residue classes has k >= 1 + f(L),
@@ -5231,6 +5280,11 @@ items. Context for additive questions about the numbers 2^m 3^n (item
 1.19) and for the random-walk models on the stochastic-models shelf.
 
 [[varju_2016_bernoulli_convolutions/_index|varju_2016_bernoulli_convolutions/]]: Varju (2016): survey of recent progress on the regularity of Bernoulli convolutions.
+
+[[vasilyev_2026_real_steps/_index|vasilyev_2026_real_steps/]]: Ordering within a phase, independent choices at equal
+widths and a zero-one law for entry into an invariant
+interval. The arc centered at one half gives the map of
+Inselmann up to a change at endpoints.
 
 [[vdp_shparlinski_1996_glasgow/_index|vdp_shparlinski_1996_glasgow/]]: van der Poorten–Shparlinski (1996): a rational sequence satisfying a
 linear recurrence with polynomial coefficients and of bounded height is

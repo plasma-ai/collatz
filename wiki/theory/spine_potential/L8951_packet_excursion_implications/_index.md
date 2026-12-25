@@ -10,7 +10,7 @@ status: proved
 tier: 0
 depends_on: [L8943, L8945, L13350]
 created: 2026-10-28T00:00:00Z
-updated: 2026-12-04T02:10:50Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # theory/spine_potential/L8951_packet_excursion_implications
@@ -28,6 +28,9 @@ reduces its open PACKET condition to the displayed bound on K.
 and [[theory/spine_potential/L13350_distinct_prefix_carry_bound/_index|L13350 supplies the distinct-integer carry bound]].
 The implications disclose the quantitative strength of the proposed norm.
 They are not a proof that no source-paid transfer can establish it.
+For gamma>=2,
+[[theory/spine_potential/paid_excursion/L15001_clock_free_price_is_the_critical_floor/_index|L15001 (tier 0) shows that EXC(gamma) is the open coefficient price L9002 with exponent gamma-1]],
+at another constant.
 
 ## Roadmap
 

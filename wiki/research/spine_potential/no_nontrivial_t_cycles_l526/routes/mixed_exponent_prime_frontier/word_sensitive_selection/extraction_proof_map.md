@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T02:02:40Z
-updated: 2026-10-21T02:02:40Z
+updated: 2026-12-24T11:34:59Z
 ---
 
 # Proof map for original-conductor extraction
@@ -35,7 +35,7 @@ The domain has positive exponents, \(K<A<2K\),
 \(\Delta=2^A-3^K>0\), \(g=\gcd(\Delta,\rho)\), and
 \(q=\Delta/g\). On an integral survivor \(q=1\).
 Only the qualified exclusions actually listed in the combined sketch
-are subtracted. In particular L576 and L587 remain open.
+are subtracted. This leaves the tier 0 results L576 and L587 unused.
 
 | Link | Standing | Exact use |
 | --- | --- | --- |
@@ -231,7 +231,7 @@ it. No further concrete replacement follows from the tested mechanisms,
 and this map does not claim that every possible method is exhausted.
 
 L526 therefore remains open. L2 and L328 retain their stated tiers;
-L368, L372 and L717 are not promoted; L576 and L587 are not exclusions.
+L368, L372 and L717 retain their tiers. This map does not use L576 or L587.
 The [evidence entry point](evidence/_index.md) checks the exact retained
 controls and explicitly bounded domains. No source proof, independent
 verification or all-word theorem follows from those finite checks.

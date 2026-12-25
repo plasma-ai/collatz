@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-16T20:39:35Z
+updated: 2026-12-24T11:35:06Z
 ---
 
 # research/g0_cycles
@@ -32,8 +32,8 @@ concentration mechanism would reopen it.
 
 [[research/g0_cycles/all_anchor_near_spacing/_index|all_anchor_near_spacing/]]: Exact counterwords to the uniform near-cell spacing supplier, with primitive coefficient normalization and complete source labels.
 
-[[research/g0_cycles/area1_shell_l372/_index|area1_shell_l372/]]: Approaches past L372's proved area-1 shell: area-2 two-defect frontier
-(L576, candidate pending audit); r-free staircase cover (Cond_r) for r
+[[research/g0_cycles/area1_shell_l372/_index|area1_shell_l372/]]: Work beyond the area-one exclusion in L372. The two-place
+exclusion L576 holds at tier 0. Further topics include Cond_r for r
 signed unit seams and usable depth collapse (open residue: depth
 existence at Cond_3-failing levels); BCZ/subspace gcd-upper-bound
 recasting; certificate-prime route (impractical by saturation law); and
@@ -426,15 +426,10 @@ determinant, so a (M92)/(M92+) residue candidate not consuming d = 1
 integrality fails in the member realizing the corner word class. A
 general-d falsifier gate follows.
 
-[[research/g0_cycles/uniform_area2_exclusion_l576/_index|uniform_area2_exclusion_l576/]]: Exploratory material around the uniform area-2 exclusion (open
-claim, candidate proof with one filed audit, ungraded: no two-defect
-word at convergent level j >= 4 has D_j | rho). Leads here ride the
-claim's staircase machinery (exact integer predicates and finite-level
-scans) as generalization candidates, each with its own runnable
-evidence.
-None is currently filed: the area_r staircase-cover lead was promoted
-into L372's area_r_usable_depth_collapse door, which keeps its
-research record whole.
+[[research/g0_cycles/uniform_area2_exclusion_l576/_index|uniform_area2_exclusion_l576/]]: Generalizations of L576. At convergent levels j >= 4 two
+distinct signed unit changes never give divisibility. The
+tier 0 proof uses L15014. The broader staircase argument
+for r changes is recorded under L372's area_r_usable_depth_collapse.
 
 [[research/g0_cycles/uniform_gcd_cycle_exclusion/_index|uniform_gcd_cycle_exclusion/]]: An editable uniform cycle-exclusion sketch using admissible carry operations, signed residuals and full conductor divisibility, with the height-specialization limits retained.
 

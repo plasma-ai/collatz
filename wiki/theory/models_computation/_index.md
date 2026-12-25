@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:12:20Z
-updated: 2026-12-23T07:14:50Z
+updated: 2026-12-24T22:55:24Z
 ---
 
 # theory/models_computation
@@ -758,6 +758,53 @@ targets varying. The three-generator case remains open.
 of Mahler Z-numbers at base 3/2 is O(X^0.485938). A finite test
 gives the same bound for distinct integer parts. Two integer
 certificates control the initial blocks and the final segment.
+
+[[theory/models_computation/L14514_two_generators_in_brin_2v/_index|L14514_two_generators_in_brin_2v/]]: In the periodic group of L14491 the elements ab and bc
+generate a normal subgroup of index two. Their product
+has order 120 on the Cantor square and 12 on the tree.
+A separate finite example on eight leaves locates a
+failure of the common partition argument.
+
+[[theory/models_computation/L14516_finite_partitions_for_restricted_slopes/_index|L14516_finite_partitions_for_restricted_slopes/]]: For class transpositions, a finite partition permuted as sets
+is decidable for slopes in powers of one integer supported
+on the full prime set, or for two primes with a one-sided
+valuation bound certified on a residue graph. The blocks
+may use arbitrary primes and need not be affine pieces.
+
+[[theory/models_computation/L14517_finite_counts_for_eighteen_rational_bases/_index|L14517_finite_counts_for_eighteen_rational_bases/]]: A finite fractional-part test bounds the number of occupied
+floors on translated intervals for eighteen rational bases.
+Mixing sixth and fourth moments at 7/3 gives exponent
+0.73961402. Seven other bases admit a saving of 0.0071
+with a five percent extension of the test. The constants
+are ineffective.
+
+[[theory/models_computation/L14518_disjoint_supports_in_three_class_transpositions/_index|L14518_disjoint_supports_in_three_class_transpositions/]]: For three class transpositions with a disjoint pair of supports,
+some whole residue class in the support has its points in distinct
+orbits. Transitivity on the nonnegative support therefore requires
+pairwise overlap. The result leaves overlapping triples undecided.
+
+[[theory/models_computation/L15007_three_adic_anchor_transfer/_index|L15007_three_adic_anchor_transfer/]]: Undoing a word from a start and from a three-adic anchor
+succeeds at both or at neither while the word divides by three
+at most as often as the forward word multiplies plus the
+valuation of start minus anchor. Past that budget it never
+succeeds at both. This is the shared step of many inverse-word
+cards. It proves no obstruction without an argument at the anchor.
+
+[[theory/models_computation/L15055_limit_interval_for_the_real_map/_index|L15055_limit_interval_for_the_real_map/]]: Almost every start above three quarters enters the
+rotation interval of the real map. The proof needs an
+integer count and does not cover exceptional starts.
+
+[[theory/models_computation/L15056_meeting_time_on_a_real_ray/_index|L15056_meeting_time_on_a_real_ray/]]: For starts in ratio 3^h on an interval of length 2^s,
+the probability of distinct images at s is of order
+min(1,h/sqrt(s)). This uses fresh lower parities.
+
+[[theory/models_computation/L15057_one_path_in_the_ternary_graph/_index|L15057_one_path_in_the_ternary_graph/]]: Inselmann's balanced ternary graph for almost every
+positive real has one path through all rows. Two time
+translations represent the same path.
+
+[[theory/models_computation/L15058_periodic_sets_for_three_transpositions/_index|L15058_periodic_sets_for_three_transpositions/]]: Kohl's 43-point test fails. The first missed integer
+is 56 and the periodic obstruction is unique up to
+complement. The all-moduli question remains open.
 
 [[theory/models_computation/L17_tag_system_equivalence/_index|L17_tag_system_equivalence/]]: L17 (tag system equivalence): De Mol's 2-tag system D (P(a) = bc,
 P(b) = a, P(c) = aaa) run from a^n computes the shortcut map T

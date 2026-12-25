@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T02:06:29Z
-updated: 2026-12-04T06:52:07Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # Statements equivalent to the linear floor, stronger than it or weaker
@@ -254,6 +254,9 @@ because `2^(b(n)) <= 2n`. So no term exceeds the right side, which is
 (PB). Under (PB) every orbit is bounded. Under (LF) at `c_0`,
 `c_0 t - E_t` is bounded for each n, so by (a) no orbit tends to
 infinity; this needs clause (d) of L980 and not L3924.
+[[theory/spine_potential/paid_excursion/L15001_clock_free_price_is_the_critical_floor/_index|L15001 (tier 0) proves (d), from L3924 and without L980, with explicit constants in both directions]].
+It adds a further equivalent form, the open claim
+[[theory/spine_potential/paid_excursion/L9002_clock_free_source_price/_index|L9002, a bound `3^(O_u(m))/2^u <= C (m + 1)^A` at the times u before this quotient first falls below 1]].
 
 **The surplus of even elements on a cycle.** The argument for (b)
 gives a formula. On a cycle with N elements, K of them odd, and

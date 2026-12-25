@@ -20,7 +20,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-12-02T08:13:47Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # theory/g2_divergence/L984_no_odd_density_one_orbit
@@ -63,7 +63,7 @@ where `E_t(n)` is the number of even steps of n before time t and
 `b(n)` is the bit length of n. It gives the explicit form with
 `delta' = c`. The term in the seed is needed: `2^t - 1` makes t odd
 steps before its first even one. It is open, and it is the conclusion
-of two open hypotheses on file.
+of several open hypotheses on file, among them these three.
 
 - [[theory/g2_divergence/L13506_paid_move_game_even_step_floor/_index|L13506 (tier 0), clause (c)]]:
   if the largest state of its game satisfies `M_k <= A^(k+1)`, then
@@ -79,6 +79,12 @@ of two open hypotheses on file.
   `3^K < 2^p` for a cycle of period p with K odd steps. No slope is
   known to be admissible, and a slope asks more than the uniform form:
   it counts runs, not even steps.
+- [[theory/g1_tower/L15003_linear_loss_implies_linear_floor/_index|L15003 (tier 0), clause (a)]]:
+  if the linear-loss hypothesis of
+  [[theory/g1_tower/L1453_pd_exit_mass_uniformity/_index|L1453, which derives L527 from it]],
+  holds at one `eps < 1/alpha` with slope A, where `alpha = log_2 3`,
+  then the uniform form holds with
+  `c = (1 - eps alpha)/(max(A, alpha) - 2 (alpha - 1) eps)`.
 
 [[theory/g2_divergence/L13535_linear_even_floor_equivalent_forms/_index|L13535 (tier 0) proves that the uniform form is equivalent to four other open statements]]:
 a uniform saving in the height of a term, by a fixed factor in the

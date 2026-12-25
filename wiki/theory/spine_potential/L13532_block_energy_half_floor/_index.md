@@ -39,7 +39,7 @@ status: proved
 tier: 0
 depends_on: [L118, L13528, L13531]
 created: 2026-12-01T20:02:03Z
-updated: 2026-12-01T21:55:00Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # theory/spine_potential/L13532_block_energy_half_floor
@@ -182,6 +182,8 @@ text.
 - **What it left open.** Whether the count has an exponent below
   `21/64`, the threshold of
   [[theory/spine_potential/L13529_core_above_floor_slope/_index|L13529]].
+  By
+  [[theory/spine_potential/L15000_depth_count_threshold_one_half/_index|L15000 (tier 0), an exponent below `1/2` is enough for L527]].
 
 **The ceiling of this calculation.** The calculation bounds the words
 of the interval by the separate fourth moments of disjoint chunks.
@@ -221,8 +223,8 @@ its steps, as listed above. The exponent moves from `0.9739` to
   Its moments of a block are the energy of clause (a) here at the
   order 2, and its clause (b) is clause (a) here for every order.
 - [[theory/spine_potential/L13529_core_above_floor_slope/_index|L13529 (tier 0)]]
-  needs an exponent below `21/64 = 0.328125`. This claim is far from
-  it.
+  needs an exponent below `21/64 = 0.328125`, and L15000 one below
+  `1/2`. This claim is far from both.
 - [[research/g1_tower/mixed_mass_past_bit_length/_index|The page on the mixed mass past the bit length]]
   derives that a bound for the full sum over the interval at three
   bit lengths would give `0.94685...`, below the ceiling above: that
@@ -236,7 +238,8 @@ its steps, as listed above. The exponent moves from `0.9739` to
 - **No start is excluded.** The clause bounds a number of starts.
 - **Nothing at any explicit size.**
 - **Nothing about L527.** The count of L13523 that would give L527 is
-  a different count, and the threshold of L13529 is `21/64`.
+  a different count, and the threshold for the count of L13529 is
+  `1/2`, by L15000.
 
 **How to verify.** Read the [proof page](_proof.md), with the proof
 page of L13531 for the lemmas it names. Then run the evidence:

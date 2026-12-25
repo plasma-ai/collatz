@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-09-21T18:14:34Z
-updated: 2026-11-29T08:26:14Z
+updated: 2026-12-24T11:57:56Z
 ---
 
 # Two-defect circuit words: candidate uniform exclusion
@@ -100,7 +100,7 @@ the signed-depth proof of the whole family.
 
 **Name.** "Two-defect" names a different object elsewhere in the corpus.
 [[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576's two-defect
-words]] (open, no tier), the
+words]] (tier 0), the
 [[research/g0_cycles/area1_shell_l372/doors/two_defect_frontier/_index|two-defect
 frontier door]], the
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/area2_shell_battery/_index|area-2
@@ -246,7 +246,7 @@ nothing here promises a tier.
   composite nonvanishing and size window
   `0 < Delta <= |W|/2^{v_2(W)}`. This is a new candidate deduction, not an
   automatic transfer of the one-defect size window or sign cover.
-- L587 is open, no tier, and is not consumed. L618 is context only: its
+- L587 is at tier 0 and is unused here. L618 is context only. Its
   transfer determinant is the same identity family as Lemma 3.
 
 **Scope of the author re-check.** On 2026-10-19, Lemmas 1-4, the composite
@@ -717,8 +717,12 @@ linked above removes the conductor factor from the depth inequality and
 bounds every fixed defect count, with an exclusion through seventeen.
 The exponential dependence on the defect count remains the next hard
 link: the finite reduction for each count does not control a count that
-grows with the orbit. The extension is not a premise of the separate
-two-defect proof. Neither argument has independent verification.
+grows with the orbit. The separate two-defect Wronskian proof
+does not use the extension and awaits independent review. The
+review and passing grade linked above cover the entrance bound,
+the finite reduction and the corollary using Hercher's table
+with the recorded qualifications. The alternative proof of
+the seventeen-defect corollary remains unreviewed.
 
 ## Limits of weaker size estimates
 

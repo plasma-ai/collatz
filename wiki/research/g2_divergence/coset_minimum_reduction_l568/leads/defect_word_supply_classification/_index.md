@@ -14,7 +14,7 @@ sources: []
 research_state: closed
 review_status: unreviewed
 created: 2026-07-29T20:40:00Z
-updated: 2026-10-07T20:49:09Z
+updated: 2026-12-24T11:34:59Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/defect_word_supply_classification
@@ -38,7 +38,7 @@ condition does not rebuild this instrument. Do not re-walk it; sharpen it only i
 stop a rename.
 
 **What the instrument was.** Read the g0 staircase/W2S collapse
-(L576's dossier, a candidate proof of an open claim, collapses every
+(the separate staircase argument for L576 collapses every
 two-defect word of a rung necklace, mod the conductor, to an explicit
 three-monomial integer; its steps send an n-defect word to an
 (n+1)-monomial integer) at the coset object

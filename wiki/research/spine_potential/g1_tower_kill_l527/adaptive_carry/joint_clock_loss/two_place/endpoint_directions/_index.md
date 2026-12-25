@@ -4,7 +4,7 @@ desc: Primitive endpoint transport, full-content convergent covers and the exact
 tags: []
 sources: []
 created: 2026-10-28T11:10:47Z
-updated: 2026-10-28T13:04:48Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/adaptive_carry/joint_clock_loss/two_place/endpoint_directions
@@ -101,6 +101,9 @@ This per-bank arbitrary-length exclusion is an explicit extra target,
 not a hidden uniform cycle-mean estimate or an assertion of cycle-free h.
 The bank-one edge (D,K)=(46,73), with C=2^73-3^46 and
 `C^1000<=2^69423`, remains admitted for h<=46.
+[[theory/g1_tower/pointwise_slack/L15004_commuting_tails_without_subspace_premise/_index|L15004]]
+(tier 0) proves that no one-edge floor cycle with D,K>=2, at any bank,
+has a larger K.
 The retained seven-edge simple cycle through bank one has totals
 (N,S)=(1539,971), minimum D=99 and minimum K=183, and is admitted for
 every h<=99. Neither finite cycle is an unbounded ladder through that bank.

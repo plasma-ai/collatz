@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T21:45:00Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-24T11:34:59Z
 ---
 
 # research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse
@@ -417,8 +417,8 @@ mechanically.
    3 <= j <= 14 — the pose died on the missing size leg, not on gcd.
 6. **Separate mixed rung.** The coefficient-13 and negative shifted
    families (M+)/(M-) receive their own exact size/valuation proof or
-   exact counterexample. L576's size table (L576 open, candidate
-   proof, tier 0) does NOT cover
+   exact counterexample. The size table in the separate
+   staircase argument for L576 does not cover
    them (the positive branch carries an extra log_3 13 and both
    branches shift the seam exponents); its normalization lemma and
    valuation witnesses tolerate the odd coefficient 13. Zero hits

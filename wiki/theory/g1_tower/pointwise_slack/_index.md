@@ -5,12 +5,24 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-28T02:39:59Z
-updated: 2026-10-28T20:02:16Z
+updated: 2026-12-24T11:12:54Z
 ---
 
 # theory/g1_tower/pointwise_slack
 
 [[theory/g1_tower/_index|..]]
+
+[[theory/g1_tower/pointwise_slack/L15004_commuting_tails_without_subspace_premise/_index|L15004_commuting_tails_without_subspace_premise/]]: The commuting-tail exclusion of L8872 holds without its
+Subspace Theorem premise, and already when clocks of at least 74
+recur; 74 is sharp. An infinite commuting tail has a constant
+bank, at most 13, and only 33 exponent pairs can occur on it. It
+gives no bound on noncommuting joins and does not reach L3797.
+
+[[theory/g1_tower/pointwise_slack/L15005_unit_toll_cycles_against_slack_suppliers/_index|L15005_unit_toll_cycles_against_slack_suppliers/]]: Unit-toll cycles of arbitrarily large integer depth for
+every fixed lower bound on the clocks would refute L8833
+and L8843. Thus L10771 contradicts both. A seven-edge cycle
+refutes L8843 at every cutoff k0<=99. None of the three
+open statements follows, and L3797 and L527 remain open.
 
 [[theory/g1_tower/pointwise_slack/L8833_uniform_pointwise_slack/_index|L8833_uniform_pointwise_slack/]]: An open finite-prefix price bound sufficient to exclude the specified infinite paths.
 

@@ -21,7 +21,7 @@ status: proved
 tier: 0
 depends_on: [L577, L1452]
 created: 2026-10-24T21:10:00Z
-updated: 2026-10-24T21:13:46Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # theory/g1_tower/L1453_pd_exit_mass_uniformity
@@ -49,10 +49,21 @@ The first exact counterword parameters are checked by
 shared smooth-sum and endpoint evidence]]; the infinite density statement
 rests on the written proof.
 
+The inequality `Q_i > 0` says that `G_i/d_(i+1) < 3/2`. A large enough
+linear rate would push the residence exponent below 1/2:
+[[theory/g1_tower/L15009_clearance_rate_quadratic_residence/_index|L15009
+(tier 0)]] proves that a divergent H1 orbit with
+`liminf Q_i/d_(i+1) > 0.5716162...` has at most `X^(1/2 - delta)`
+consecutive values at most X, for some `delta > 0` and all large X. No such
+rate is proved here.
+
 ## Roadmap
 
 The stated implication and endpoint claims are closed at author standing.
 The [[research/spine_potential/g1_tower_kill_l527/adaptive_carry/growing_clusters|growing-cluster
 argument]] keeps the actual-chain uniformity estimate open. It has not been
-shown equivalent to, or strictly weaker than, L527. Generic positive S-unit
-uniformity cannot supply it.
+shown equivalent to, or strictly weaker than, L527. It is at least as strong
+as a linear floor for the even steps, which is also open:
+[[theory/g1_tower/L15003_linear_loss_implies_linear_floor/_index|L15003
+(tier 0) derives that floor from the estimate at one epsilon below 1/log2 3]].
+Generic positive S-unit uniformity cannot supply the estimate.

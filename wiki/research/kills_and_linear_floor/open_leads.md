@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-11T21:00:00Z
-updated: 2026-12-11T21:00:00Z
+updated: 2026-12-24T21:53:40Z
 ---
 
 # Open leads at the common wall
@@ -898,6 +898,12 @@ after; the text says this check diagnoses the pole at 1/9 and supports
 no extrapolation. The inequality itself is conjectured, and the text
 states that it has no bound on the remaining range.
 
+[[theory/g2_divergence/L15045_fourier_decay_of_legal_logarithms/_index|L15045, the full logarithmic transform]]
+gives exponent `1/148.93` in the character order. It also evaluates
+the energy in each frequency class modulo 8 before and after
+deleting the constant tails. This leaves the packet inequality
+against B undecided.
+
 **What it must tell apart.** The working text names the translated
 alphabet as the control: pair the octal digits and take the even part of
 each digit of the orbit of 9 as offset, the first offset being zero. The
@@ -1151,7 +1157,11 @@ integers through index `(h+4)n`, that
 (its bound (2); constant bits are the case `h=2`). Hence a positive
 integer following a free ramp has bits of no period 1 through 7 on
 any late interval `[s,40s)`; the lower estimate is negative at
-`h=8`. On staircase grids it proves that no entrywise rescaling keeps
+`h=8`. For period 1, constant bits,
+[[theory/g1_tower/L15006_free_ramp_constant_windows/_index|L15006(4) (tier 0) proves this on shorter windows]],
+the intervals `[s,Rs]` for every fixed `R>2.5698...`; periods 2
+through 7 on late intervals rest on the working text.
+On staircase grids that text proves that no entrywise rescaling keeps
 the mean rank of the separate future terms `T_r` bounded
 (`3 sum_(r<=K) rank T_r >= mK-(m^3-m)/6` on an m-square grid over K
 lags; the matrices `T_r` are defined in the working text and not on
@@ -1232,6 +1242,12 @@ signs and a sign argument fails; and `D_13 < lambda/2` (`D_13` lies in
 `[0.143172, 0.143173]`, and `lambda/2 > 36263/252105`), so the bound
 `D_j >= lambda/2` at each depth separately fails at depth 13. Neither
 (2) nor (8) is proved.
+
+[[theory/models_computation/tao_power_rate/L15049_harmonic_sampling_and_reflection/_index|L15049, centered harmonic sampling]]
+gives an exact increment after extending the cutoff, with bounded
+change to `Q_m`. A continuous comparison density has rapidly
+decaying Fourier coefficients but unbounded centered samples.
+It does not follow the Syracuse recursion.
 
 **What it must tell apart.** The working text names these controls and
 lines. For `3x - 1` the discount becomes `3x/(3x - 1) > 1` and the loss

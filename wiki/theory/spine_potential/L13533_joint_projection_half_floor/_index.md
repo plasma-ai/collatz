@@ -75,7 +75,7 @@ status: proved
 tier: 0
 depends_on: [L118, L13528, L13531]
 created: 2026-12-01T21:51:45Z
-updated: 2026-12-09T05:59:14Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # theory/spine_potential/L13533_joint_projection_half_floor
@@ -317,8 +317,9 @@ The exponent moves from `0.96928` to `0.9654`.
   with clauses (b) and (c) here at the horizon `171/100`, the moments
   of blocks of 8, 14 and 16 letters, and a finer clock.
 - [[theory/spine_potential/L13529_core_above_floor_slope/_index|L13529 (tier 0)]]
-  needs an exponent below `21/64 = 0.328125`. This claim is far from
-  it.
+  needs an exponent below `21/64 = 0.328125`, and
+  [[theory/spine_potential/L15000_depth_count_threshold_one_half/_index|L15000 (tier 0) needs only one below `1/2`]].
+  This claim is far from both.
 - [[research/g1_tower/mixed_mass_past_bit_length/_index|The page on the mixed mass past the bit length]]
   holds clause (e) beside the exact tables, and the two horizons,
   `3.995...` at the tilt `8/5` and `6.528...` at every tilt, past which
@@ -332,7 +333,8 @@ The exponent moves from `0.96928` to `0.9654`.
 - **No start is excluded.** Clause (d) bounds a number of starts.
 - **Nothing at any explicit size.**
 - **Nothing about L527.** The count of L13523 that would give L527 is
-  a different count, and the threshold of L13529 is `21/64`.
+  a different count, and the threshold for the count of L13529 is
+  `1/2`, by L15000.
 - **Not the estimate at three bit lengths.** Clause (e) is at the
   horizons `1.33` and `1.81`. The estimate `M(8/5, 3, 1/100)` of the
   mixed-mass page is at the horizon 3 and on `[0, 2^h)` only, and no

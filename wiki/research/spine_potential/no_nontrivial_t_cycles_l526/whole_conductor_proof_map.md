@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T00:00:00Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-24T11:34:59Z
 ---
 
 # Candidate proofs of unrestricted cycle exclusion
@@ -34,7 +34,7 @@ smaller-origin argument below.
 All new mathematics below is author-recorded work by Plasma AI.
 L2 and L328 retain tier 1, including L328's qualification about Rhin's
 published proof and computation. L368, L372, L717 and L725 retain tier 0.
-L526, L576 and L587 remain open; neither of the last two is an exclusion.
+L526 remains open. L576 and L587 are at tier 0 and are unused here.
 The Hercher premises retain their precise claims-checked and unverified
 proof/computation qualifications from the combined sketch. None of the
 new positive-cone or dual-rounding arguments consumes that period floor.

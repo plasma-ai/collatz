@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-28T19:44:41Z
-updated: 2026-10-28T19:44:41Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # research/spine_potential/pointwise_slack/pivots
@@ -118,9 +118,12 @@ branches are retained without division or logarithms of zero.
 If every local determinant vanishes on a tail, write C_i/R_i=P/Q.
 The [[theory/g1_tower/pointwise_slack/L8872_commuting_tail_obstruction/_index|commuting-tail
 theorem]] gives 2^B(Qm+P)=3^E(Qb+P). A nonzero ordinary Qb+P
-allows only B<=v2(Qb+P)-1; its zero branch has constant banks and
-is excluded under growing clocks by the one-edge theorem L8863,
-conditional on its explicit published premise. Thus eventual
+allows only B<=v2(Qb+P)-1; its zero branch has constant banks.
+L8872 excludes that branch under growing clocks by the one-edge case
+of L8863, conditional on its explicit published premise.
+[[theory/g1_tower/pointwise_slack/L15004_commuting_tails_without_subspace_premise/_index|L15004]]
+(tier 0) excludes it without that premise, by the effective measure
+L328: every edge there has K_i<=73 and bank at most 13. Thus eventual
 commutation is unavailable in the target, but no bound on the
 cost or frequency of noncommuting joins follows. For [40]^4 the
 source valuation is 163 and N=160, consistent with the finite bound.

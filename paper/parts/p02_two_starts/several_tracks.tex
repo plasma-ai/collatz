@@ -20,7 +20,13 @@ The comparison for integral linear forms on common words
 (\cref{tracks_coalescing_rows}) gives this joint limit and underlies
 the polynomial law in \cref{theorem_d_mark_at_related_starts}.
 We use the same comparison to study the first coalescence in a fixed
-family (\cref{tracks_first_pair}). For marks we also need to restart labels
+family (\cref{tracks_first_pair}). For a mark of positive variance
+and a finite list of distinct maps $x\mapsto3^a x+I$, we determine
+how the indices split when the values disagree. A split isolating
+one index is possible in every subfamily of size at least two.
+This gives linear independence of the sections
+(\cref{tracks_last_split,pair_metric_strict,pair_linear_independence}).
+For marks we also need to restart labels
 on a new interval (\cref{tracks_restart_labels}). For two samples
 with common leading digits, \cref{tracks_two_sample_coupling} expresses
 the loss of variance in terms of whether two independent counts meet.
@@ -1388,6 +1394,663 @@ and $\Delta=r^3\sin(3\theta)/\sqrt2$. Hence
 Dividing by $0!1!2!$ gives the stated coefficient. The assertion
 about moments follows by summing the tail against
 $(n+1)^s-n^s$.
+\end{proof}
+
+\subsection{The last two groups of starts}
+\label{sec:affine_sections}
+
+Fix $s\ge2$ distinct maps
+\[
+       \alpha_i(u)=3^{a_i}u+I_i,\qquad
+       a_i\in\Z_{\ge0},\quad I_i\in\Z,\qquad 1\le i\le s.
+\]
+For a mark $f$ call $n\mapsto f(\alpha_i(n))$ an \emph{affine
+section} of $f$. Set $f(x)=0$ at nonpositive arguments. For
+uniform $n\le X$ all $s$ sections agree with probability tending
+to one. If $\Vard(f)>0$, condition on seeing a disagreement.
+With probability tending to one there are exactly two values.
+We determine how the indices divide between them. This will
+also tell us when the sections can satisfy a linear identity.
+
+For $a_i\le a_j$ use the constant from \cref{pair_absolute_gap}
+and set
+\[
+ d_{ij}=d_{ji}=L_{a_j-a_i,I_j-3^{a_j-a_i} I_i},\qquad L_{0,0}=0.
+\]
+For a common fair binary input $u$, write
+\[
+ H_i(m)=a_i+J_m(\alpha_i(u)),\qquad
+ d_{ij}=\lim_{m\to\infty}\E_{\rm fair}|H_i(m)-H_j(m)|.
+\]
+Indeed $x=\alpha_i(u)$ is uniform modulo $2^m$ and
+$\alpha_j(u)=3^{a_j-a_i}x+I_j-3^{a_j-a_i}I_i$.
+This gives symmetry when $a_i=a_j$ and proves the triangle
+inequality. By the same theorem $d_{ij}\ge1$ for $i\ne j$. Right
+composition with another such map preserves the distance. It
+permutes the input residues and adds the same integer to both
+adjusted counts.
+
+A \emph{split} is a partition into two nonempty groups $A,A^c$.
+Take $1\in A$ to count each split once. Say the split is
+\emph{attainable} if, for some finite string of low bits, the
+classes of coalesced starts at the end of the string are exactly
+$A,A^c$. As before, coalescence requires equal sites and equal
+adjusted counts.
+
+Write $\nu$ for the natural law of $f$, which exists by
+\cref{tracks_labels_and_marks,tracks_label_densities}.
+Let $Z,Z'$ be independent with this law. Write $V_A$ for the
+vector equal to $Z$ on $A$ and $Z'$ on $A^c$.
+
+\begin{theorem}[The last split]\label{tracks_last_split}
+There are weights $w_A\ge0$, depending only on the maps, positive
+precisely for the attainable splits, such that
+\[
+ d_{ij}=\sum_{A\text{ separating }i,j}w_A.
+\]
+For $n$ uniform on the positive integers up to $X$ put
+$V(n)=(f(\alpha_i(n)))_{i=1}^s$. For every mark $f$, uniformly
+over real functions $g$ with $|g|\le1$ that vanish on constant
+vectors, we have
+\begin{equation}\label{tracks_split_law}
+ \sqrt{\log_2 X}\,\E\,g(V(n))
+       =2\sqrt{\gamma/\pi}\sum_A w_A\,\E\,g(V_A)+o(1).
+\end{equation}
+The probability of
+three or more distinct values, or of two values giving an
+unattainable split, is $O((\log X)^{-3/2})$. This probability
+bound and the distance formula use only fair bits. The law
+for bounded tests uses the Subspace Theorem through the label law.
+\end{theorem}
+
+\begin{proof}
+\emph{Conditioning on a prefix.}
+For a prefix $0\le r<2^m$, write $u=r+2^m v$. At time $m$ the
+remaining starts are again affine maps,
+\[
+ \beta_i(v)=T^m\alpha_i(r)+3^{H_i(m)}v.
+\]
+Indeed the first $m$ parities only depend on $r$. Use $T$ on all
+integers here, also for negative intercepts. Two maps $\beta_i$
+coincide exactly when the two starts have coalesced by time $m$.
+Write $\Pi_m$ for the partition into classes of identical maps
+and $d_{ij}^{(m)}$ for the distance of $\beta_i,\beta_j$.
+
+Under fair bits, $d_{ij}^{(m)}$ has conditional mean $d_{ij}^{(\ell)}$
+given the first $\ell$ bits, for $0\le\ell\le m$. In fact it is the
+limit as $t\to\infty$ of the conditional mean of
+$|H_i(t)-H_j(t)|$ given the first $m$ bits. There are only
+finitely many prefixes for fixed $m$. Moreover
+\[
+           d_{ij}^{(m)}=O(1+m).
+\]
+The new exponents are at most $m+\max_i a_i$. The intercepts
+and hence the intercept in the pair comparison have size
+$2^{O(1+m)}$. Apply \cref{pair_absolute_gap}.
+
+With at least three classes, some triple has not had a first
+coalescence. By \cref{tracks_first_pair} for triples,
+\[
+        \Pr_{\rm fair}(\#\Pi_m\ge3)=O(m^{-3/2}).
+\]
+On $\Pi_m=\{A,A^c\}$ all distances across this split coincide.
+For any $i\in A,j\in A^c$ put
+\[
+ w_A(m)=\E_{\rm fair}\bigl[
+       \ind_{\{\Pi_m=\{A,A^c\}\}}d_{ij}^{(m)}\bigr].
+\]
+This is nondecreasing. A split already present either persists
+or collapses to one class, in which case the distance is zero.
+Conditional averaging preserves the contribution from all such
+prefixes. New prefixes giving the split add a nonnegative amount.
+Thus $w_A(m)$ increases to a limit $w_A\le d_{ij}$, positive
+exactly when the split is attainable. In the expectation of
+$d_{ij}^{(m)}$ the contribution with at least three classes is
+$O(m^{-1/2})$. This proves the distance formula.
+
+\emph{Returning to integer starts.}
+Fix a finite set $F$ of positive integers containing the
+defects of $f$. At a fixed prefix length
+$m$ we may replace all $f(\alpha_i(n))$ by $f(\beta_i(v))$ at
+a cost of $O_m(1)$ exceptional integers, since the sites through
+time $m$ exceed $\max(F\cup\{0\})$ for large $n$.
+
+On a fixed residue $r$ with two classes, choose representatives
+$i,j$ with exponents $a\le b$, breaking a tie arbitrarily.
+Then $x=\beta_i(v)$ runs through one class modulo $3^a$ to height
+$2^{-m}3^aX+O_m(1)$. The other site is an affine function of $x$
+of the required form. Bounded changes at the ends have no effect
+on the limit. By \cref{pair_law_fixed_shift}, the probability
+of permanent disagreement times $\sqrt{\log_2 X}$ tends to
+$2\sqrt{\gamma/\pi}\,d_{ij}^{(m)}$. Conditional on permanent
+disagreement the two labels have the product limit in total
+variation. A pair that coalesces but has different labels has
+probability $o(1/\sqrt{\log X})$. Since $f$ is a function of
+the label, the contribution from all these two-class residues
+to the left side of \eqref{tracks_split_law} is
+\[
+           2\sqrt{\gamma/\pi}\sum_A w_A(m)\,\E\,g(V_A)+o_m(1),
+\]
+where the error tends to zero for fixed $m$. Each residue
+has limiting weight $2^{-m}$.
+
+A single class contributes zero apart from the bounded exceptions.
+For three or more classes bound $|g|$ by the sum of the indicators
+of unequal labels over all pairs. Coincident remaining maps
+have identical labels and distance zero. For the other pairs
+the same law bounds the limit superior of the absolute
+contribution as $X\to\infty$ by
+\[
+  2\sqrt{\gamma/\pi}\sum_{i<j}
+           \E_{\rm fair}\bigl[\ind_{\{\#\Pi_m\ge3\}}d_{ij}^{(m)}\bigr]
+           =O(m^{-1/2}).
+\]
+Let $m\to\infty$. All bounds are uniform in $g$.
+
+For the probability bound in the last assertion take $m=\lfloor(\log_2 X)/2\rfloor$.
+Outside $O(2^m)$ initial integers all starts exceed
+$2^m\max(F\cup\{1\})$ and no defect can occur through time $m$.
+Each residue has probability at most $2^{1-m}$. Unless
+$\#\Pi_m\ge3$ the values are constant or give an attainable
+split. The triple bound finishes the proof.
+\end{proof}
+
+For $\Vard(f)>0$ the limiting probability of a split $A$,
+conditional on disagreement, is
+\[
+                   \frac{w_A}{\sum_B w_B}.
+\]
+Indeed, for each split the two independent values differ
+with the same positive probability. The sum in the denominator
+is positive since $d_{12}>0$.
+
+\subsection{Linear independence of affine sections}
+\label{sec:independent_sections}
+
+For real $c_1,\ldots,c_s$ of sum zero, the distance formula in
+\cref{tracks_last_split} gives
+\[
+ Q(c)=-\frac12\sum_{i,j}c_i c_j d_{ij}
+           =\sum_A w_A\left(\sum_{i\in A}c_i\right)^2.
+\]
+To prove strict positivity we shall find a split with just one
+index on one side. The construction uses a rational
+input whose only purpose is to specify finitely many low bits.
+
+\begin{theorem}[Isolating one start]\label{pair_metric_strict}
+Every finite family of at least two distinct maps of the stated
+form has an attainable split with a singleton on one side. In particular the metric
+has \emph{strict negative type}, that is, $Q(c)>0$ for every
+nonzero real vector $c$ of sum zero.
+\end{theorem}
+
+\begin{proof}
+\emph{The largest preimage of zero.}
+For rationals with odd denominator use the parity of the reduced
+numerator. For $b\ge1$, among the rationals of reduced denominator $3^b$
+that reach zero under $T$, the largest is
+\[
+                      -r_b=-1+(2/3)^b .
+\]
+Every odd step before the first integer cancels one factor of
+three. A nonzero integer never reaches zero. Thus in reverse we
+start at zero and use $y\mapsto(2y-1)/3$ exactly $b$ times,
+interspersed with doublings. The intermediate values are
+nonpositive, so omitting the doublings can only increase the
+result. The $b$ odd inverses alone give $-r_b$.
+
+For a large integer $D>\max_i a_i$ the numbers
+\[
+ h_i=\frac{I_i+r_{D-a_i}}{3^{a_i}}
+        =\frac{I_i+1}{3^{a_i}}-\frac{(2/3)^D}{2^{a_i}}
+\]
+are distinct. They are distinct affine functions of $(2/3)^D$,
+so only finitely many choices give a tie. Let $h_1$ be least
+after relabeling, and take $x=-h_1$. Its reduced denominator is
+$3^D$. Each $\alpha_i(x)$ has reduced denominator $3^{D-a_i}$.
+The first image is $-r_{D-a_1}$, and each other image is larger
+than the largest preimage of zero of its own denominator.
+
+\emph{Count separation.}
+Use the residue of $x$ modulo $2^m$ as a prefix. For large $m$
+the adjusted count $H_1(m)$ is $D$. Each other path enters
+the nonzero integers after finitely many steps, since a nonzero
+numerator cannot be halved indefinitely. On nonzero integers an
+even step halves the absolute value and an odd step at most
+doubles it. Since the absolute value stays at least one,
+\[
+                   H_i(m)\ge m/2-O(1)\qquad(i>1).
+\]
+The remaining maps have exponents $O(m)$ and intercepts of
+size $2^{O(m)}$. The first estimate of \cref{pair_absolute_gap}
+therefore gives
+\[
+             0\le d_{ij}^{(m)}-|H_i(m)-H_j(m)|\ll\sqrt m .
+\]
+
+Choose $j>1$ with $H_j(m)$ least among the counts other than $H_1(m)$.
+Apply the distance formula to the remaining maps, retaining
+identical copies in one class. The weight of the splits
+separating $1$ from $j$ is $d_{1j}^{(m)}\ge m/2-O(1)$.
+For each $i\ne1,j$, the weight of those also separating $i$
+from $j$ is
+\[
+       \tfrac12\big(d_{1j}^{(m)}+d_{ij}^{(m)}-d_{1i}^{(m)}\big)
+                         =O(\sqrt m).
+\]
+Summing over at most $s-2$ indices excludes weight $O_s(\sqrt m)$,
+leaving positive weight for the split isolating $1$ for large $m$.
+Append bits realizing that split to the original prefix.
+
+For nonzero $c$ of sum zero discard the indices of zero
+coefficient. The remaining family has at least two maps. Its
+singleton split contributes a strictly positive term to $Q(c)$.
+\end{proof}
+
+\begin{corollary}[Identities between affine sections]\label{pair_linear_independence}
+Identify sequences that agree eventually. All relations have
+finitely many fixed indices and coefficients independent of $X$.
+For a mark $f$, the family consisting of $1$ and the sections
+$n\mapsto f(3^a n+I)$ indexed by all $(a,I)\in\Z_{\ge0}\times\Z$
+is linearly independent over the field $\R(n)$ of real rational
+functions if and only if $\Vard(f)>0$. For positive variance
+this holds even when an identity may fail at
+$o(X/\sqrt{\log X})$ integers up to $X$.
+
+More precisely, let $P_1,\ldots,P_s$ be real polynomials, not all
+zero, with $\sum_i P_i=0$. Put $S_A=\sum_{i\in A} P_i$ and
+$\kappa=\Pr(Z\ne Z')$. If $\Vard(f)>0$, then
+\begin{equation}\label{tracks_support}
+ \#\left\{1\le n\le X:\sum_i P_i(n)f(\alpha_i(n))\ne0\right\}
+  \sim 2\sqrt{\gamma/\pi}\,\kappa
+          \left(\sum_{A:S_A\ne0} w_A\right)
+                    \frac{X}{\sqrt{\log_2 X}} .
+\end{equation}
+For real constants $c_i$ with $\sum_i c_i=0$,
+\begin{equation}\label{tracks_section_gram}
+ \lim_{X\to\infty}\frac{\sqrt{\log_2 X}}X
+  \sum_{1\le n\le X}\left(\sum_i c_i f(\alpha_i(n))\right)^2
+   =4\sqrt{\gamma/\pi}\,\Vard(f) Q(c).
+\end{equation}
+\end{corollary}
+
+\begin{proof}
+For a vector with two values $z,z'$ split at $A$, the polynomial
+combination is $S_A(n)(z-z')$ if $z$ is the value on $A$.
+Omit the finitely many roots of the nonzero $S_A$. We may
+therefore apply \eqref{tracks_split_law} to the indicator of two
+values giving a split with $S_A\ne0$. Vectors with three or more
+values contribute a lower order term by \cref{tracks_last_split}.
+Some attainable split has $S_A\ne0$. Indeed take a nonzero
+coefficient vector of a common power of $n$ in the polynomials.
+It has sum zero, so \cref{pair_metric_strict} applies. Since
+$\kappa>0$, this proves \eqref{tracks_support}.
+For \eqref{tracks_section_gram} apply the same law to the square
+of the linear form. On a bounded cube containing the range
+rescale the square to be bounded by one, then extend it by
+zero outside that cube. Now $\E(Z-Z')^2=2\Vard(f)$.
+
+Clear the denominators in a proposed relation and write it as
+\[
+                P_0(n)+\sum_i P_i(n) f(\alpha_i(n))=0 .
+\]
+Suppose $\Vard(f)>0$. There are at least two distinct values $z$
+of $f$ of positive density. For each such value $z$ all the
+sections in the fixed relation equal $z$ on a set of that
+same density. For the identity alone this is immediate.
+Otherwise adjoin the identity if necessary and apply
+\eqref{tracks_split_law} to the indicator that the entries are
+not all equal. Thus even after allowance
+for the exceptional set, the polynomial
+$P_0+z\sum_iP_i$ vanishes infinitely often for each of these
+values. Hence $P_0=0$ and $\sum_iP_i=0$ as polynomials.
+For a single section this already gives $P_1=0$. In all
+other cases \eqref{tracks_support} rules out any nonzero list
+of coefficients.
+
+Conversely, for zero variance take a positive integer $b$ larger
+than all defects of $f$, with $3\nmid b$. By
+\cref{lem_zero_variance_marks},
+$f(3n+b)=f(3n+b+3)=d(f)$ for every positive $n$.
+\end{proof}
+
+For example the indicator of visits to $5$ has positive variance
+by \cref{mark_five_mean}. Every bounded nonconstant real invariant
+has positive variance as well, since it is constant on components
+and each component has positive density by
+\cref{theorem_b_densities}\textup{(2)}.
+In particular a nontrivial linear relation over $\R(n)$ between
+the sections of the indicator of visits to $1$ indexed by
+distinct maps, even with the stated allowance for exceptions,
+exists if and only if every
+positive integer reaches $1$. In that case any two sections
+agree for all sufficiently large $n$.
+
+Independence and \eqref{tracks_support} hold for any nonconstant
+real function with $f(Tx)=f(x)$ for all positive integers,
+even if it is unbounded. Give $f$ the value zero on nonpositive
+arguments. Here $\kappa$ is the probability that two independent
+draws from the natural law of $\arctan f$ differ. In the proof use the mark $\arctan f$ to identify
+equal entries and the values of positive density. On a vector
+with two values $z,z'$ of $f$ the expression is still
+$S_A(n)(z-z')$. Vectors with more values have negligible
+frequency on this scale by \cref{tracks_last_split}. Thus the
+support calculation requires no moment assumption.
+
+For translations the criterion is different. Consider the
+indicator of visits to $3$. Its support is $\{3\cdot2^j:j\ge0\}$
+by \cref{arrival_time_zero_density}. The mark has variance zero.
+Yet any two distinct translates of its support meet only
+finitely often.
+
+\begin{corollary}[Translations and recurrences]\label{tracks_translations}
+For a mark $f$ the following are equivalent.
+\begin{enumerate}
+\item[\textup{(a)}] The mark is eventually constant.
+\item[\textup{(b)}] The constant one and all translates $f(n+I)$,
+$I\in\Z$, satisfy a nontrivial linear relation over $\R(n)$
+with $o(\log X)$ exceptions up to $X$.
+\item[\textup{(c)}] The series $\sum_{n\ge1}f(n)z^n$ is
+\emph{D-finite}, that is, it satisfies a nonzero homogeneous
+linear differential equation with polynomial coefficients.
+\end{enumerate}
+The order $\log X$ in \textup{(b)} is sharp. For the visitors,
+the series $\sum_{n\in V}z^n$ is D-finite if and only if every
+positive integer reaches one.
+\end{corollary}
+
+\begin{proof}
+Eventual constancy gives an identity between consecutive
+terms. It also gives a rational series, which satisfies
+\textup{(c)} by multiplying by the denominator and differentiating
+enough times. A differential equation gives \textup{(b)} by
+comparing coefficients. We may take real coefficients by
+passing to a nonzero real or imaginary part. In the
+coefficient of $z^n$ a term $z^r(d/dz)^j$ contributes
+\[
+                  \prod_{\ell=1}^j(n-r+\ell)\, f(n+j-r)
+\]
+for large $n$. Among terms with the same shift $j-r$, the
+polynomials have distinct degrees.
+
+Suppose \textup{(b)} holds. By \cref{pair_linear_independence}
+the variance is zero. By \cref{lem_zero_variance_marks}, up
+to a finite set the support of $f-d(f)$ on the positive integers
+is a finite union of sets
+\[
+                \{u2^j:j\ge0\},\qquad u\ \text{odd}.
+\]
+Indeed each of the finitely many possible odd parts gives
+a constant mark for large $j$, by the even step. Suppose for
+a contradiction that $b>0$ odd parts occur in this union.
+Each translate of the support has $b\log_2 X+O(1)$ members up to $X$. Two distinct
+translates meet only finitely often. In an equality
+$u2^j-v2^k=I\ne0$ the smaller exponent is at most $\nu_2(I)$,
+leaving only finitely many possibilities.
+
+Clear denominators in the relation and subtract $d(f)$
+from each translate, adjusting the constant term. Off the
+translated supports the remaining polynomial vanishes at
+infinitely many points, so it is identically zero. On any one
+translated support infinitely many points remain outside both
+the other supports and the exceptions. Its coefficient must also vanish.
+This contradicts nontriviality, so $f$ is eventually constant.
+The indicator of visits to $3$ gives sharpness, since it
+vanishes with just $\log_2 X+O(1)$ exceptions.
+Finally the indicator of $V$ has the same value at $n$ and
+$2n$. If it is eventually constant, it is constant everywhere,
+with value one since $1\in V$.
+\end{proof}
+
+\subsection{Allowing inverses of the affine maps}
+\label{sec:affine_group}
+
+The group generated by all the preceding integer maps is
+\[
+        \mathcal G=\{u\longmapsto 3^a u+I:
+                             a\in\Z,\ I\in\Z[1/3]\}
+\]
+under composition. Each map permutes the residues modulo $2^m$
+for every $m$. A positive element of $\Z[1/3]$ enters the
+integers under $T$. Indeed, every odd departure cancels a factor
+of three from the reduced denominator as long as it exceeds one,
+and a positive point cannot be halved indefinitely through even
+numerators. Extend a mark $f$ to such rationals by its value at
+the first integer it reaches. Keep the value zero on nonpositive
+arguments.
+
+\begin{theorem}[A distance on the affine group]\label{tracks_affine_group}
+For any finite list of at least two distinct maps in $\mathcal G$
+the limits
+\[
+            d_{ij}=\lim_{m\to\infty}\E_{\rm fair}|H_i(m)-H_j(m)|
+\]
+exist and define a metric of strict negative type. Here
+$H_i(m)=a_i+J_m(\alpha_i(u))$ as before. The distance formula
+and \eqref{tracks_split_law} of \cref{tracks_last_split} hold,
+with positive weights precisely for attainable splits. There
+is an attainable split with a singleton side. The support and
+second moment formulas of \cref{pair_linear_independence}
+hold with the same hypotheses. The constant one and the
+sections indexed by \emph{all} of $\mathcal G$ are linearly
+independent over $\R(n)$ exactly when $\Vard(f)>0$, even
+allowing $o(X/\sqrt{\log X})$ exceptions through $X$.
+
+On the partitions of $\mathcal G$ into two nonempty sets, use
+the sigma algebra generated by restrictions to finite lists.
+There is a unique measure, invariant under right composition, that
+assigns mass $w_A$ to each prescribed split on a finite list.
+In particular $d_{ij}$ is the measure of the partitions
+separating the two maps. The assertions on distances, splits
+and their measure require only fair bits. The integer label law
+enters through \cref{pair_law_fixed_shift}.
+\end{theorem}
+
+\begin{proof}
+\emph{Clearing the denominators.}
+Reveal fair bits until the first time $S$ when all the remaining
+maps $\beta_i$ in the proof of \cref{tracks_last_split} have
+nonnegative exponents and integral intercepts. To track both
+coefficients, let $q$ be the least nonnegative integer such
+that $3^q\beta_i$ has integer coefficients. On the next bit
+$b$ the new map is either
+\[
+   \frac{\beta_i(b+2v)}2\qquad\text{or}\qquad
+   \frac{3\beta_i(b+2v)+1}2 .
+\]
+The numerator after clearing powers of three is even by the
+choice of branch. Thus $q$ never increases and drops by at least
+one on the odd branch when $q>0$. Each map needs at most a fixed
+number of odd steps. Since the initial map permutes residues,
+\cref{lemma_parity_bijection} gives
+\[
+           \Pr_{\rm fair}(S>m)\ll(1+m)^C2^{-m}
+\]
+for some fixed $C$, by the binomial law and a union bound.
+At $S=l$ the intercepts have size $2^{O(1+l)}$ and the adjusted
+counts are $O(1+l)$. By \cref{pair_absolute_gap}, conditional
+on this prefix every later mean absolute count difference is
+bounded by the distance of the new maps, which is $O(1+l)$.
+For earlier times the same order follows directly from the
+count bound. Thus dominated convergence gives each distance
+as the mean of the distances after clearing denominators.
+
+Symmetry and the triangle inequality follow by taking limits.
+For distinct exponents the distance is at least the absolute
+difference of the exponents by the martingale property of the count
+difference. For equal exponents, write $j=\nu_2(I_i-I_j)$.
+The first $j$ parities agree and at step $j$ they differ,
+so the absolute difference of counts at $j+1$ is one.
+Its expectation is nondecreasing. This proves positivity.
+
+\emph{Passing the split law through the stopping time.}
+On each stopped prefix apply the split theorem to the distinct
+remaining maps and assign duplicate indices to the same group.
+If only one map remains take all weights zero. Average the
+resulting weights over stopped prefixes. Their
+distance formula gives the one asserted here. A split with
+positive weight is attainable. Conversely a split present after
+a finite prefix has positive weight. If the maps are already
+integral this follows from the integer case. Otherwise continue
+to $S$. The conditional mean distance of the two groups at
+$S$ equals their present distance by the preceding argument.
+This distance is positive, so the groups remain distinct on
+some stopped prefix.
+
+For the integer sample take $h=\lfloor(\log_2 X)^{1/4}\rfloor$.
+The probability of $S>h$ is at most twice its fair probability,
+hence $o(1/\sqrt{\log X})$. Discard $O(2^h)$ initial integers
+to avoid visits to defects before time $h$. Conditional on a
+prefix of length $l\le h$ ending at $S$, an unequal pair of
+marks requires unequal labels of the remaining integer starts.
+The site $x$ with smaller exponent runs through a class modulo $3^{O(1+h)}$ with
+upper endpoint of binary logarithm $\log_2 X+O(1+h)$.
+Write the other site as $3^d x+I$. Then $d=O(1+l)$ and
+$\log(2+|I|)=O(1+l)$.
+By \cref{pair_law_fixed_shift,pair_absolute_gap}, the probability
+of unequal labels for distinct maps is
+\[
+              O\bigl((1+l)/\sqrt{\log X}\bigr)
+\]
+uniformly over these prefixes. The starting range may differ
+at the ends by $2^{O(1+h)}$ integers, negligible since each
+prefix has $\gg X2^{-h}$ representatives. After scaling by $\sqrt{\log X}$ a union
+bound over pairs gives a bound $O(1+l)$ on each prefix.
+The fair tail of $S$ makes this bound integrable, and the
+integer sample gives each prefix at most twice its fair mass.
+Dominated convergence therefore applies. For each fixed stopped prefix the ordinary
+split law applies, with $\log_2(X/2^l)\sim\log_2 X$. This
+proves \eqref{tracks_split_law} on the group.
+
+\emph{Strictness.}
+Use the preimage construction of \cref{pair_metric_strict}.
+For each $i$ take $q_i\ge0$ such that $3^{q_i}I_i$ is integral.
+Choose an integer $D>0$ avoiding ties as before and satisfying
+$D>a_i+q_i$ for every $i$. Then the chosen input $x$ has
+reduced denominator $3^D$, and each $\alpha_i(x)$ has
+reduced denominator $3^{D-a_i}$, since the intercept has
+strictly smaller denominator.
+
+For large $m$, each $T^m\alpha_i(x)$ is integral and
+$H_i(m)\ge D$. Let $r$ be the representative of $x$ modulo
+$2^m$ in $[0,2^m)$. With $K=3^D(r-x)/2^m\in\Z$, the new
+intercept is
+\[
+       T^m\alpha_i(r)=T^m\alpha_i(x)+3^{H_i(m)-D}K\in\Z .
+\]
+All remaining maps therefore belong to the integer family.
+The same separation of counts and comparison of split weights
+give a singleton split and strict negative type. With \eqref{tracks_split_law}
+and strictness, the proof of \cref{pair_linear_independence}
+applies. For the support formula it suffices that three or
+more values have probability $o(1/\sqrt{\log X})$, which follows
+from \eqref{tracks_split_law}. The same observation gives the
+extension to unbounded nonconstant real invariants for the
+independence and support assertions.
+
+\emph{One measure for all finite lists.}
+We check consistency of the weights under restriction using
+only fair bits. For a split $A$ separating $i,j$ the weights satisfy
+\[
+ w_A=\lim_{m\to\infty}
+       \E_{\rm fair}\bigl[\ind_{\{\Pi_m=\{A,A^c\}\}}d_{ij}^{(m)}\bigr].
+\]
+Here the conditional mean formula for $d_{ij}^{(m)}$ follows by
+averaging over the finitely many prefixes as before. On $S\le m$
+use the integer limit on each stopped prefix, bounded in mean
+by the distance there. On $S>m$ the contribution is at most
+\[
+              \E_{\rm fair}\bigl[\ind_{\{S>m\}}d_{ij}^{(S)}\bigr].
+\]
+This tends to zero since $d_{ij}^{(S)}=O(1+S)$ and
+$\E_{\rm fair}S<\infty$.
+
+For any pair $i,j$, summing this formula over splits separating
+the pair recovers $d_{ij}$. Thus the expected distance remaining
+on prefixes with at least three classes tends to zero. Now
+restrict to a sublist and fix a split on it separating $i,j$.
+Whenever the full list has two classes the event on the sublist
+is exactly the union of the corresponding full splits. Prefixes
+with more classes make a vanishing contribution. Hence the
+weights of the full splits restricting to the prescribed one
+sum to its weight.
+
+Right composition permutes the low-bit prefixes
+and adds the same constant to all adjusted counts. Thus it
+preserves both the partitions and their conditional distances,
+hence the weights.
+
+Enumerate the group starting with the identity and orient each
+partition by placing the identity on the first side. On partitions
+where the first index separated from the identity is $j$, the
+prescribed finite-list masses are consistent with finite total
+mass at most the distance from the identity to the $j$th map.
+They define a finite measure on binary sequences. Indeed they
+give a finitely additive measure on cylinders, countably
+additive there by compactness, which extends to the generated
+sigma algebra. Sum these measures over $j$. The resulting
+measure is uniquely determined by the masses of nontrivial
+finite splits and therefore invariant under right composition.
+\end{proof}
+
+\begin{corollary}[Linear independence of late parities]
+\label{tracks_parity_span}
+Let $\alpha_1,\ldots,\alpha_s$ be distinct members of
+$\mathcal G$. Write $e_j(x)$ for the parity of $T^j x$.
+There is a date $J$ such that the constant one and all the
+functions
+\[
+           n\longmapsto e_j(\alpha_i(n)),\qquad
+               1\le i\le s,\quad j\ge J ,
+\]
+are linearly independent over $\R(n)$ on the positive integers,
+even allowing a set of exceptions of density zero.
+\end{corollary}
+
+\begin{proof}
+First use constant real coefficients and exact equality.
+Consider two distinct maps $\beta,\beta'$ in the group.
+For all sufficiently large $l$ the functions
+$e_l\circ\beta,e_l\circ\beta'$ are neither identical nor
+complementary. Indeed, in either case $e_l$ is invariant under
+$P=(\beta'\circ\beta^{-1})^2$ on residues modulo $2^{l+1}$.
+Here the square denotes composition. Write $P(x)=a x+b$.
+Then $a\equiv1\bmod4$ and $P$ is not the identity, since the
+slopes are positive. Choose $x\in\{0,1\}$ with $P(x)\ne x$ and
+put $v=\nu_2(P(x)-x)$. Each squaring of $P$ raises this valuation
+by one, since $P^2(x)-x=(1+a)(P(x)-x)$ and the new slope is
+again one modulo four. For $l\ge v$ an iterate therefore sends
+$x$ to $x+2^l\bmod 2^{l+1}$, which reverses $e_l(x)$ by
+\cref{lemma_parity_bijection}. This contradicts invariance.
+
+For each sublist of at least two maps fix a prefix of length
+$m$ giving a singleton split by \cref{tracks_affine_group}.
+Apply the preceding argument to the two distinct remaining
+maps $\beta,\beta'$. Choose $J$ greater than every resulting
+$m+v$. There are only finitely many sublists.
+
+Consider a relation at date $j\ge J$ and discard maps with
+zero coefficient. One map alone gives a nonconstant parity.
+Otherwise restrict to the chosen prefix for the sublist.
+The relation reduces to one between a constant and the two
+parities at date $j-m$. Both
+parities are nonconstant. The isolated map has a nonzero
+coefficient, so the coefficients on the other side cannot sum
+to zero. The two parities must then be identical or complementary,
+which is impossible since $j-m>v$.
+
+Finally $e_j\circ\alpha_i-1/2$ changes sign on translation
+by $2^j$, while all earlier parities stay fixed. Subtract a
+proposed finite relation from its translate at the latest
+date. The resulting relation involves only that date and a
+constant. This proves independence over $\R$.
+
+Clear denominators in a proposed relation over $\R(n)$. Each
+residue class modulo $2^{j+1}$ for the latest date $j$ fixes
+all the parities and contains infinitely many nonexceptional
+inputs. The resulting polynomial therefore vanishes identically
+on each class. Comparing coefficients gives only trivial
+constant relations.
 \end{proof}
 
 \subsection{Two sample points of one mark}

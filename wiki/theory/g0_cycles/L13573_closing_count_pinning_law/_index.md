@@ -46,7 +46,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-05T10:30:06Z
-updated: 2026-12-05T10:34:48Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # theory/g0_cycles/L13573_closing_count_pinning_law
@@ -139,6 +139,13 @@ positive conductor and of $T'$ on cells of negative conductor. The
 product of the ratios round the cycle equals $2^A/3^K$, which bounds
 the least element by $M$, a number that depends on $A/K$ only and is
 0 when $A>2K$. Each cycle gives at most $A$ words, so $H\le AM$.
+[[theory/g0_cycles/L15011_closing_word_strip_from_balanced_minimum/_index|L15011 (tier 0, unreviewed) sharpens both clauses, for both signs]]:
+the least element is an odd integer at most
+$Q=\lfloor\rho_-/D\rfloor\le M$, where $\rho_-$ is the carry of the
+word with letters 1 at the positions $\lfloor jA/K\rfloor$,
+$0\le j<K$. So $H\le A\lceil Q/2\rceil$, and under the hypotheses of
+the second sentence of (b)
+$H\le A\max(0,\lceil Q/2\rceil-\lceil X_0/2\rceil)$.
 
 **(c) and (d): the size of $1+R$.** $M$ is large only when $2^A$
 and $3^K$ are close, and then $D$ is small: the product $DM$ is at

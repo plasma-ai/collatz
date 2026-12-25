@@ -1,4 +1,4 @@
-"""Check the arrival example and finite arithmetic for sparse values and rising blocks.
+"""Check finite estimates on arrivals, inverse levels, block counts cycles and orbits.
 
 Run with python3 -IB elementary_checks.py. All logarithm bounds use exact
 fractions. The separate certificate for the moment operator is outside this
@@ -8,6 +8,7 @@ check.
 from __future__ import annotations
 
 import math
+import re
 from fractions import Fraction
 
 # read each column of lem_irrationality_log3_2 as (10**6 u_i, a_i, b_i, g_i)
@@ -297,7 +298,7 @@ def _exponents() -> None:
 def _rising_words() -> None:
     """Recover the shortest words and the complete table in lem_rising_cycles."""
     ceilings = [0]
-    for i in range(1, 24):
+    for i in range(1, 32):
         m = ceilings[-1]
         while 3**m < 2**i:
             m += 1
@@ -310,37 +311,45 @@ def _rising_words() -> None:
             words.append(''.join(map(str, bits[: h - 1])) + '1')
     assert words == ['111', '11011011011']
 
-    # append a final zero and compute N directly from the earlier odd positions
+    # At the first crossing append a final zero for a rise and a one for a fall.
+    # Compute N directly from the odd positions, including the last bit if odd.
     rows = []
-    for i in range(1, 24):
-        m = ceilings[i - 1]
-        d = 2**i - 3**m
-        n = sum(2**j * 3 ** (m - ceilings[j + 1]) for j in range(i - 1) if bits[j])
-        if 0 < 3 * d <= n:
-            last = (n - 3 * d) // 2**i
-            residues = [(n - 2**i * delta) % d for delta in range(last + 1)]
-            assert residues and 0 not in residues
-            rows.append((i, m, d, n, residues))
+    for sign in (1, -1):
+        crossing = int(sign == -1)
+        counts = [0, *(h - crossing for h in ceilings[1:])]
+        for i in range(1, 32):
+            m = counts[i - 1] + crossing
+            if m != ceilings[i] - 1 + crossing:
+                continue
+            prefix = [*counts[:i], m]
+            odd = [j for j in range(i) if prefix[j] < prefix[j + 1]]
+            numerator = sum(2**j * 3 ** (m - prefix[j + 1]) for j in odd)
+            denominator = abs(2**i - 3**m)
+            for delta in range(i):
+                a, remainder = divmod(numerator - 2**i * delta, denominator)
+                if remainder or a <= 0:
+                    continue
+                site = sign * a
+                for j in range(i):
+                    bit = site % 2
+                    assert bit == prefix[j + 1] - prefix[j]
+                    site = (3**bit * site + bit) // 2
+                assert site == sign * a + delta
+                rows.append((sign, i, a, delta))
     assert rows == [
-        (5, 3, 5, 23, [3]),
-        (8, 5, 13, 319, [7, 11]),
-        (10, 6, 295, 1_085, [200]),
-        (13, 8, 1_631, 13_349, [301, 264]),
-        (15, 9, 13_085, 44_143, [4_888]),
-        (16, 10, 6_487, 148_813, [6_099, 5_433]),
-        (18, 11, 84_997, 479_207, [54_222]),
-        (20, 12, 517_135, 1_568_693, [17_288]),
-        (21, 13, 502_829, 5_230_367, [202_077, 116_241]),
-        (23, 14, 3_605_639, 16_739_677, [2_317_121]),
+        (1, 2, 1, 0),
+        (-1, 1, 1, 0),
+        (-1, 3, 10, 0),
+        (-1, 3, 2, 1),
+        (-1, 11, 14, 4),
     ]
-    count = sum(len(row[-1]) for row in rows)
-    print('shortest words', *words, 'cycle rows', len(rows), 'residues', count)
+    print('shortest words', *words, 'signed crossings', len(rows))
 
-    # start the large-i comparison and bound the ratio by (1 + 1/i)^2
-    assert (24 + 3 * 24**2 // 2) ** 2 < 2 ** (24 - 3)
-    assert 25**4 < 2 * 24**4
-    assert Fraction(4, 9) < Fraction(1, 2)
-    assert Fraction(2, 3) < _log_bounds(Fraction(3))[0]
+    # Start the large-i comparison for both parities of i.
+    for i in (32, 33):
+        assert 12 * i**2 + 3 * i < 2 ** ((i - 2) // 2)
+        assert (i + 2) ** 2 < 2 * i**2
+    assert _log_bounds(Fraction(3))[0] > 1
     assert all((3**m + 1) % 8 != 0 for m in (1, 2)) and 3**2 % 8 == 1
 
 
@@ -355,9 +364,294 @@ def _arrival_times() -> None:
             site = (3 * site + 1) // 2 if site % 2 else site // 2
             steps += 1
         times[start] = steps + times[site]
+    assert max(times[1:33]) == times[27] == 70
+    assert 100**5 < 2**8 * 33**5
+    assert 3**12 > 2**19
     late = sum(time > 110 for time in times)
     assert late == 1_470_550
     print('arrivals after 110 steps', late, 'out of', size)
+
+
+def _moving_ones() -> None:
+    """Check the integer comparisons and all displacements in the remaining cells."""
+    assert 3**848 > 28**10 * 848**133
+    cells = [
+        (odd, period)
+        for odd in range(4, 424)
+        for period in range(odd + 1, 2 * odd)
+        if math.gcd(odd, period) == 1
+        and 3 ** ((odd + 4) // 5) * abs(2**period - 3**odd) <= 14 * max(2**period, 3**odd)
+    ]
+    assert len(cells) == 37
+    assert [(k, n) for k, n in cells if k > 10] == [
+        (11, 17), (11, 18), (12, 19), (13, 20), (13, 21),
+        (14, 23), (15, 23), (17, 27), (19, 30),
+    ]
+    singles = 0
+    doubles = 0
+    hits = []
+    for odd, period in cells:
+        denominator = 2**period - 3**odd
+        for first in range(odd):
+            moves = [{first: shift} for shift in (-2, -1, 1, 2)]
+            singles += len(moves)
+            for second in range(first + 1, odd):
+                moves.extend({first: a, second: b} for a in (-1, 1) for b in (-1, 1))
+                doubles += 4
+            for changes in moves:
+                heights = [i * period // odd + changes.get(i, 0) for i in range(odd)]
+                total = sum(3 ** (odd - 1 - i) * 2 ** (2 + height) for i, height in enumerate(heights))
+                if total % denominator:
+                    continue
+                heights.append(heights[0] + period)
+                gaps = tuple(heights[i + 1] - heights[i] for i in range(odd))
+                start, remainder = divmod(total, denominator * 2 ** (2 + heights[0]))
+                assert remainder == 0
+                hits.append((odd, period, changes, gaps, start))
+    assert (singles, doubles) == (1_332, 6_204)
+    assert hits == [
+        (5, 8, {0: 1, 2: -1}, (0, 1, 2, 2, 3), 14),
+        (5, 8, {1: 2}, (3, 0, 1, 2, 2), 37),
+        (5, 8, {1: -1, 2: 1}, (0, 4, 0, 2, 2), 28),
+        (5, 8, {1: -1, 4: -1}, (0, 3, 1, 1, 3), 20),
+        (5, 8, {2: 1, 4: 1}, (1, 3, 0, 3, 1), 35),
+    ]
+    print('Christoffel displacements', singles + doubles, 'tests, all five hits have zero gaps')
+
+
+def _pruned_levels() -> None:
+    """Check ph_pruning and ph_pruning_visits, including the short cycles."""
+    zeros = {
+        1: (9, {5}),
+        2: (9, {5, 7}),
+        3: (27, {7, 8, 16, 25}),
+        4: (81, {4, 31, 53, 58}),
+        5: (81, {67}),
+    }
+    row = {1: 1, 2: 1}
+    minima = [min(row.values())]
+    for k in range(1, 12):
+        modulus = 3**k
+        previous = row
+        row = {}
+        for z in range(1, 3 * modulus):
+            if z % 3 == 0:
+                continue
+            value = previous[2 * z % modulus]
+            if z % 9 == 5:
+                value -= 1
+            elif z % 3 == 2:
+                value += previous[((2 * z - 1) // 3) % modulus]
+            row[z] = value
+        minima.append(min(row.values()))
+        if k in zeros:
+            period, residues = zeros[k]
+            assert all((value == 0) == (z % period in residues) for z, value in row.items())
+    assert minima == [1, 0, 0, 0, 0, 0, 1, 1, 1, 1, 3, 4]
+
+    roots = (-1, 1, 2, -5, -7, -10)
+    candidates = set()
+    for k in range(1, 10):
+        for word in range(2**k):
+            odd = [i for i in range(k) if word & (1 << i)]
+            numerator = sum(2**i * 3**b for b, i in enumerate(reversed(odd)))
+            z, remainder = divmod(numerator, 2**k - 3 ** len(odd))
+            if remainder == 0 and z % 3:
+                candidates.add(z)
+    assert candidates == set(roots)
+    extra = {(3, -1), (4, -1), (5, 2), (6, 1), (6, -7)}
+    for k in range(1, 8):
+        differences = []
+        for z in roots:
+            level = {z}
+            for _ in range(k):
+                level = {2 * y for y in level} | {(2 * y - 1) // 3 for y in level if y % 3 == 2}
+                level.discard(z)
+            value = 2 * sum(x % 3 != 0 for x in level) - len(level)
+            differences.append(value)
+            assert value >= 0
+            period, residues = zeros.get(k, (1, set()))
+            assert (value == 0) == ((k, z) in extra or z % period in residues)
+        if k == 6:
+            assert differences == [1, 0, 1, 4, 0, 2]
+        if k == 7:
+            assert differences == [1, 1, 2, 2, 3, 3]
+
+
+def _conditional_counts() -> None:
+    """Check the two integer comparisons in ph_exact_counts."""
+    for t, lengths in [(14, (181_043, 181_777)), (15, (393_219, 389_521))]:
+        sizes = [math.comb(t, r) for r in range(t + 1)]
+        positions = math.prod(size**size for size in sizes)
+        residues = 3 ** (t * 2 ** (t - 1))
+        assert (positions.bit_length(), residues.bit_length()) == lengths
+        if t == 14:
+            assert positions < residues
+        else:
+            assert positions > residues
+
+
+def _signed_cylinders() -> None:
+    """Check the eight-trit bounds in ph_bias_signs by the first-step equations."""
+    # on the doubling cycle of units solve 4v(a) = 3v(2a) + rhs(a)
+    def solve(rhs: list[int], order: list[int], factor: int) -> list[int]:
+        total = 0
+        for k, a in enumerate(reversed(order)):
+            total = 3 * total + 4**k * rhs[a]
+        start, rem = divmod(total, factor)
+        assert rem == 0
+        values = [0] * len(rhs)
+        current = start
+        for a in reversed(order):
+            current, rem = divmod(3 * current + rhs[a], 4)
+            assert rem == 0
+            values[a] = current
+        assert current == start
+        return values
+
+    # scale the probability by D and the signed mass by 4D**2
+    mass = [1]
+    signed = [0]
+    denominator = 1
+    for n in range(1, 9):
+        modulus = 3**n
+        period = 2 * 3 ** (n - 1)
+        order = [pow(2, i, modulus) for i in range(period)]
+        factor = 4**period - 3**period
+        denominator *= factor
+        odd = [0] * modulus
+        derivative = [0] * modulus
+        for a in range(2, modulus, 3):
+            child = ((2 * a - 1) // 3) % len(mass)
+            odd[a] = factor * mass[child]
+            derivative[a] = factor**2 * signed[child]
+        mass = solve(odd, order, factor)
+        for a in order:
+            derivative[a] += 3 * denominator * (odd[a] - mass[2 * a % modulus])
+        signed = solve(derivative, order, factor)
+        assert sum(mass) == denominator and sum(signed) == 0
+
+    assert 1_000 * signed[1_564] < -919 * 4 * denominator * mass[1_564]
+    assert 1_000 * signed[3_077] > 1_008 * 4 * denominator * mass[3_077]
+
+
+def _crossing_overlap() -> None:
+    """Check the two subsequences in ph_site_oscillation."""
+    length = 20
+    modulus = 3**4
+    shift = pow(4, -1, modulus)
+    inverse = pow(2**length, -1, modulus)
+    counts = [0] * modulus
+
+    # after j letters, power is 3**k and the partial offset is numerator / 2**j
+    def extend(j: int, power: int, numerator: int) -> None:
+        if j == length:
+            if power >= modulus:
+                counts[numerator * inverse % modulus] += 1
+            return
+        extend(j + 1, power, 2 * numerator)
+        if 3 * power < 2 ** (j + 1):
+            extend(j + 1, 3 * power, 2 * numerator + power)
+
+    extend(0, 1, 0)
+    common = sum(min(counts[z], counts[(z + shift) % modulus]) for z in range(1, modulus, 3))
+    omitted = sum(math.comb(length, i) for i in range(4))
+    assert (common, omitted) == (75_733, 1_351)
+    assert Fraction(common + omitted, 2**length) < Fraction(37, 500)
+
+    lower, _ = _log_bounds(Fraction(4, 3))
+    _, upper = _log_bounds(Fraction(2))
+    assert Fraction(3, 25) * lower - Fraction(7, 256) > Fraction(37, 1_000) * (upper - Fraction(1, 2))
+
+
+def _composition_counts() -> None:
+    """Check the two cutoffs following ph_word_density at mean gap two."""
+    assert math.comb(15, 7) < 3**8
+    assert math.comb(17, 8) > 3**9
+    assert 2 * math.comb(22, 10) < 3**13
+    assert 2 * math.comb(24, 11) > 3**14
+
+
+def _wooley_products() -> None:
+    """Check the examples in wo_section and after wo_irreducible."""
+    for n, sites in [
+        (41, (7, 55, 83, 175, 263, 1975, 2963, 127, 191)),
+        (20, (7, 7, 11, 17, 55, 65, 83)),
+    ]:
+        assert math.prod(Fraction(3 * d + 1, 2 * d) for d in sites) == n
+    for n, k in [(5, 3), (10, 5)]:
+        assert Fraction(11, 7) ** k < n < Fraction(3, 2) ** (k + 1)
+
+
+def _least_rational_path() -> None:
+    """Check the depth-sixteen height after ratio_predictor."""
+    depth = 16
+    modulus = 8**depth
+    residues = [0]
+    for i in range(depth):
+        shift = 8**i * pow(9, -i - 1, modulus)
+        residues += [(h - shift) % modulus for h in residues]
+
+    assert len(set(residues)) == 2**depth
+    start = min(h or modulus for h in residues)
+    assert start == 891_711_488
+
+    height = start
+    for _ in range(depth):
+        bit = -height % 8
+        assert bit in (0, 1)
+        height = (9 * height + bit) // 8
+
+
+def _class_transpositions() -> None:
+    """Check the short orbits and the words in pair_periods."""
+    for n in range(1, 22, 2):
+        for _ in range(14):
+            if n == 1:
+                break
+            n = n // 2 if n % 2 == 0 else (3 * n + 1) // 2
+        assert n == 1
+
+    paths = (
+        (1, 3, 'D6f'),
+        (1, 19, 'DFD5fD4f'),
+        (19, 21, 'D2FD5fD2fDf'),
+        (3, 23, 'DFD5fD3fD4FD5fD3f2d3'),
+        (19, 17, 'D2FDFD5F2d8Fd8Fd10fdfd'),
+        (3, 25, 'D3F2D5fD4fDFD5fD6f2d5Fd5fd'),
+        (3, 15, 'D16FD5fD3fD6fD5f2d8f'),
+        (15, 9, 'DFD5fD6fDfDf'),
+        (1, 5, 'D5F2D5fD14fD2FD5fDfDfD3fD5f2d8Fd5fd'),
+        (17, 7, 'FD4FD5fD5F2d6Fd5fD5F2d12FdFd3FdFd5fd2Fd2Fd5fd5Fd4Fd5fd4Fd5f2'),
+        (7, 11, 'FD5fD3F2d3FD3F2d9Fd5f2D3F2d3Fd4Fd4Fd5f3dFd5fDFD5fD2f2d2'),
+        (
+            11,
+            13,
+            'D2F2d2Fd5fD3F2d7FdFd4F2d3FdFdFd5fd8FdFdFd8Fd2Fd14Fd5f2DF2d2Fd4Fd5f2d6',
+        ),
+        (7, 9143, 'DFD5F2d7F2dFd2Fd4Fd5f2d4Fd5fDFD4F2d4Fd3FdFd5fd7Fd5fD3F2d10f'),
+        (9143, 27, 'D4F2d4FdFd5fd3Fd4Fd5f2d2FD3F2d3Fd3Fd5F2d9Fd4Fd5f2d5fd2'),
+    )
+    reached = {1}
+    for start, end, word in paths:
+        assert start in reached
+        y = start
+        for letter, count in re.findall(r'([DFdf])([0-9]*)', word):
+            for _ in range(int(count or 1)):
+                if letter == 'D':
+                    y *= 2
+                elif letter == 'F':
+                    y = 31 * y - 29
+                elif letter == 'd':
+                    assert y % 2 == 0
+                    y //= 2
+                else:
+                    assert (y + 29) % 31 == 0
+                    y = (y + 29) // 31
+                assert y > 0
+        assert y == end
+        reached.add(y)
+    assert set(range(1, 28, 2)) <= reached
 
 
 def _main() -> None:
@@ -365,12 +659,21 @@ def _main() -> None:
     if not __debug__:
         raise SystemExit('Run with assertions enabled.')
     _arrival_times()
+    _pruned_levels()
+    _conditional_counts()
+    _signed_cylinders()
+    _crossing_overlap()
+    _composition_counts()
+    _wooley_products()
     _sparse_counts()
     _sparse_constants()
     _common_coefficient()
     _tangents()
     _exponents()
     _rising_words()
+    _moving_ones()
+    _least_rational_path()
+    _class_transpositions()
     print('All elementary comparisons hold.')
 
 

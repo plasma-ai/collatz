@@ -1,14 +1,10 @@
 ---
 name: theory/g0_cycles/L576_uniform_area2_exclusion
 desc: |
-  L576 (the uniform area-2 exclusion, open; the repaired dossier is a
-  candidate proof, one audit filed, ungraded): for every convergent
-  level j >= 4, no rotation of the standard necklace with two distinct
-  signed unit defects has D_j | rho — letter-valid or not. The earlier
-  dossier was refuted as stated (Lemma SZ underived); the repair
-  derives the bridge from the same imports with exact integer
-  predicates 49 q_{j+1} / 16 q_{j+1}; grading the filed audit is the
-  open act.
+  Two distinct signed unit changes to a standard convergent word
+  cannot give an integer cycle at level j >= 3. From level four
+  on even the formal divisibility test fails. At level three the
+  four formal exceptions all have zero gaps. Proved, tier 0.
 tags: []
 sources: []
 id: L576
@@ -37,10 +33,11 @@ statement: |
   tail, exactly as L372's area-1 theorem consumes it), and no
   prime of any D_j, no factorization, no quotient bound. [map:
   exact (3x+c)/2^e steps, letters = 2-adic exponents]
-status: open
-depends_on: [L328, L372]
+status: proved
+tier: 0
+depends_on: [L328, L372, L13576, L15014]
 created: 2026-07-29T16:45:00Z
-updated: 2026-12-04T04:00:22Z
+updated: 2026-12-24T11:57:56Z
 ---
 
 # theory/g0_cycles/L576_uniform_area2_exclusion
@@ -67,173 +64,123 @@ exhaustive finite base scan at j = 3, 4, 5.
 
 ***
 
-**Significance.** The first uniform-in-j exclusion past
-[[theory/g0_cycles/L372_area1_shell/_index|L372]]'s area-1 shell — the
-two-defect corner/straddle family was the shell mechanism's named
-true boundary, posed as a genuinely new 4-term S-unit problem, and
-the dossier's answer is that the family needs no new arithmetic
-beyond the ladder itself: the Wronskian ladder supplies a second
-collapse unit (D_{j-2}, with the two-step identity degenerating to a
-pure monomial exactly at a_j = 1), and three staircase
-normalizations of the collapsed 3-monomial integer, sized by L372's
-own (S)/(V) facts and certified by residues mod 2/3/4, close every
-configuration at every level — analytically for j >= 6, by finite
-exact scan at j = 3, 4, 5. Published context (recorded at design
-time): three-term S-unit equations are effectively solvable (Baker);
-four-and-more-term equations have no general effective method — this
-claim closes a structured five-monomial family uniformly over the
-growing conductors D_j by exploiting its Christoffel structure.
+**Two distinct signed unit moves cannot give an integer cycle on
+a convergent word of level $j\ge3$.** From level four on, the
+divisibility test fails even if a gap is zero or negative.
 
-**Twin duty and kill-test posture.** The predicate D | rho is
-c-independent (candidate-scaling-free); the statement is
-sign-uniform, lawful below area 4 exactly as L372's shell theorem is
-(both signs covered, both signs' cycles at the |D| = 1 loophole cells
-j <= 2 outside scope). The 3n-1 twin 17-cycle lives at the
-non-convergent cell (7, 11) and admits zero two-unit-defect
-representations of any convergent necklace (exhaustive check in the
-iteration record); its prefix-height area is 4 under the fixed
-representative and 3 minimized over rotations — the convention is
-flagged on the owning door, and no "area 4 exactly" fence is consumed
-here. L5's fence: the exact divisibility D | rho and the positional
-data (V_r, Btilde_r) are what the certificates consume. L118's
-fence: every certificate couples a residue read to a global size
-bound; neither leg fires alone. No L167 descent object appears.
+## Statement
 
-**Dependency roles.**
-[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328 supplies the
-effective irrationality measure, at its stated strength, on which the EIM
-tail is conditional]]; the tail applies that measure four times.
+Let $p_j/q_j$ be the convergents of $\log_2 3$, starting with
+$1/1$ and $2/1$. The standard words begin with $(1),(2)$ and
+satisfy $s_j=s_{j-1}^{a_j}s_{j-2}$ for the partial quotients
+$a_j$. Put $k=q_j$, $\ell=p_j$ and $D=2^\ell-3^k$.
 
-**How to verify.** Walk
-[[theory/g0_cycles/L576_uniform_area2_exclusion/_proof|_proof]] top to
-bottom (the collapse and W2S are a page of exact identities; the
-witness lemmas are two lines each; Lemma SZ states exact integer
-predicates as the theorem and carries its full term-by-term
-derivation — the audit's highest-risk surface, machine-validated at
-the enumerable levels; Lemma CV's interlocks are three exact integer
-comparisons; the level closure is exact integer checks plus the
-four-application L328 tail). Then run `python3 evidence/main.py`
-(exact arithmetic, minutes, stdlib only): exhaustive closure at
-j = 5..8, the identity and Cond tables (verdict threaded), the tail
-boundary instance, and the finite base scan at j = 3, 4, 5; exit 0 =
-green.
+Choose two different places on any rotation of $s_j$. At each
+place add $+1$ or $-1$ to the preceding gap and subtract the same
+amount from the following gap. Denote the new gaps by $e_t$, put
+$H_0=0$ and $H_t=\sum_{i<t} e_i$ for $0<t\le k$, and set
 
-**Standing.** Open; the dossier standing is **candidate proof, one
-pre-adjudication audit filed, ungraded** (author-recorded; no tier
-while open) — the repaired successor of a dossier refuted as stated
-by its commissioned independent audit (the first cycle, pinned on
-2026-07-29), with the killing arithmetic re-verified at adjudication
-and retained in the proof's correction records. What the audit
-killed and the repair replaces: Lemma SZ's asserted 3.53/3.47/3.36/
-2.47 margins (underived; the dominant H2a requirement is exactly
-c >= 1 + log3(40/3) + (11/60) log3 2 = 3.473433..., witnessed by
-40^300 * 2^55 > 3^1041) and the machine's alpha threshold 15 q_{j+1}
-(log3 15 = 2.46497... < 2.474, unsound). The repaired Lemma SZ
-states rounding-free integer predicates (49 q_{j+1}, 16 q_{j+1}) as
-the theorem, derives every bound from the same declared imports
-((S), (V), theta at |theta| <= 1/12 — no sharper import consumed),
-and proves the cover interlocks exactly (49^2 < 3^11, 49^3 < 3^11,
-49^2 * 16 < 3^12); the binding margin of the whole chain is the
-two-theta T2/X2 line 40^15 * 2^4 < 49^15 (ratio 1.311962...). Every
-audit finding is discharged: the derivation exists on the page, the
-EIM displays are exact, the evidence gains the j = 3, 4, 5
-definition-first scan leg, the 16 q_{j+1} threshold, and the
-Cond-table verdict threaded into the driver's exit code. The audit's
-witness family rides the companion probe as a regression fixture.
-The repaired whole has since had one independent fresh-context audit,
-filed pre-adjudication (refutation-failed; harness and report retained
-at `evidence/verify/`, see the roadmap); grading and any tier motion
-remain the grader's, and no tier is asserted. A second-cycle verifier's
-verdict found the repaired Lemma SZ's "j >= 4" header refuted-as-stated,
-narrow; the header states j >= 6, all that Theorem A2 consumes,
-with j = 3, 4, 5 closed by the finite scans (see the roadmap and
-[_proof.md](_proof.md)). No record of that second-cycle verdict is
-retained under `evidence/verify/`, whose one report is the
-refutation-failed audit above. Highest-risk surfaces for the filed
-audit, recorded by the repairing iteration: splice fidelity of the
-repaired sections against the unchanged
-collapse/normalization/W2S/rotation sections; the general terminal
-X2''/top-pair algebra beyond the
-exhaustively tested a_j = 1 level (j = 6; symbolically re-derived
-and adversarially spot-checked at j = 12, 13 in the iteration
-record); the L328-dependent tail; whole-statement fidelity at j = 3. Since
-the filed audit, the level-coverage branch analysis in [_proof.md](_proof.md)
-has been corrected for a_j = 1 from LHS >= q_{j-3} >= q_13 (false at j = 15,
-where q_12 = 111202 < q_13) to LHS = q_{j-1} - q_{j-2}, which is
-q_14 - q_13 = 10400200 at j = 15 and >= q_{j-3} = q_13 at j = 16; the
-conclusion and the evidence's branch leg are unchanged.
+$$
+     \rho=\sum_{t=0}^{k-1}3^{k-1-t}2^{H_t}.
+$$
+
+For $j\ge4$, $D\nmid\rho$ in $\mathbb Z[1/2]$. For $j=3$ the
+same conclusion holds whenever all gaps are positive.
+
+## Proof
+
+A left rotation by one gap changes $\rho$ to $\rho'$ with
+
+$$
+                 2^{e_0}\rho'=3\rho+D.
+$$
+
+All powers of two and three are invertible modulo $D$. The
+test therefore commutes with rotation even for negative gaps.
+By [[theory/g0_cycles/L13576_christoffel_letter_valid_unit_seam_closure/_index|L13576 (1)]], $s_j$ is a rotation of the list
+of successive differences of $\lfloor t\ell/k\rfloor$. Rotate
+the chosen places along with the gaps. Each move changes a
+single floor by one, with the same sign, including at the cut
+if the changes are extended periodically. Subtracting the
+changed initial height gives exactly the prefixes in $\rho$.
+
+Here $k\ge5$, $k<\ell<2k$ and $\gcd(k,\ell)=1$.
+The odd part of the reduced denominator of $\rho/D$ equals
+one precisely when $D\mid\rho$ in $\mathbb Z[1/2]$. By
+[[theory/g0_cycles/L15014_two_units_of_displacement/_index|L15014 (iii)]], the only possible pair is
+$(k,\ell)=(5,8)$, the third level. Of the five lists there,
+four change two distinct places. In the order of that claim
+their gaps are
+
+$$
+ (0,1,2,2,3),\quad(0,4,0,2,2),\quad
+ (0,3,1,1,3),\quad(1,3,0,3,1).
+$$
+
+Each has a zero gap. This proves the assertion.
+
+## What it says
+
+An integer cycle here is a cycle of exact odd returns. Its
+states are odd and its gaps satisfy $e_t=\nu_2(3x_t+c)>0$
+for $c=\pm1$. Iterating $2^{e_t}x_{t+1}=3x_t+c$ gives
+$Dx_0=c\rho$, so divisibility is necessary for either sign of
+$c$ and of $x_0$. A formal solution with a zero gap does not
+give such a cycle.
+
+## What it does not give
+
+One move of size two is a different case, treated in
+[[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]]. The proof gives no classification for three
+distinct changes when some gaps may be nonpositive.
+
+## What was on file and what is new
+
+[[theory/g0_cycles/L372_area1_shell/_index|L372]] excludes one signed unit change.
+[[theory/g0_cycles/L13576_christoffel_letter_valid_unit_seam_closure/_index|L13576 (2)]] handles up to three when all gaps
+stay positive. [[theory/g0_cycles/L15010_two_seam_shell_at_coprime_cells/_index|L15010]] settles the two-place formal
+test through level eleven and reduces the remaining levels to
+three classes. The tests at the two ends of the sum in L15014
+exclude all three classes.
+
+## Standing
+
+Proved, tier 0. The proof here derives the conclusion from the
+rotation in L13576 (1) and the classification in L15014 (iii).
+It does not use the separate [staircase argument](_proof.md).
+That argument uses the bounds of L372 and the effective
+irrationality measure of [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]]. The filed audit in
+`evidence/verify/` concerns that argument alone. Its verdict
+of refutation-failed remains ungraded. The proof on this page
+is separate from the audited text. The statement, the earlier
+proof, its code and its inputs are unchanged by this deduction.
+
+The staircase text differs from the filed audit at the
+$a_j=1$ branch of the level comparison. At $j=15$ its
+left side is $q_{14}-q_{13}=10\,400\,200$. A lower bound
+through $q_{12}\ge q_{13}$ would fail since
+$111\,202<190\,537$. The corrected argument leaves the
+conclusion and the finite check unchanged.
+
+## How to verify
+
+Take successive differences after each change in the four
+lists of L15014 (iii) with two distinct places. Check the
+rotation identity also at a nonpositive gap. The finite
+classification is reproducible from the
+[[theory/g0_cycles/L15014_two_units_of_displacement/evidence/_index|exact check for L15014]].
 
 ## Roadmap
 
-- [x] Statement of record posed and filed with the candidate-proof
-  dossier and exact-arithmetic evidence at every enumerable level.
-- [x] Second-cycle independent verdict on the repaired Lemma SZ:
-  REFUTED-AS-STATED, narrow — the "j >= 4" header overstated the
-  uniform derivation's scope (proved uniform at j >= 6; j = 6, 7, 8
-  machine-exhaustive; the j = 5 clauses proved by the verifier's own
-  enumeration). Repair: the SZ header restated to
-  j >= 6 (all Theorem A2 consumes), with the j = 4, 5 coverage
-  routed through the finite scans as the dossier already proves.
-- [x] Independent adversarial audit of the dossier returned:
-  refuted-as-stated on the uniform bridge (Lemma SZ underived; the
-  3.47/2.47 margins under-derived by an exact 0.003433) — the
-  finite-level machinery and identities survived.
-- [x] REPAIR (the dossier's successor): the SZ gap closed by
-  derivation from the same declared imports — exact integer
-  predicates 49 q_{j+1} / 16 q_{j+1} stated as the theorem, the
-  term-by-term size derivation on the page, exact cover interlocks,
-  exact tail displays, and the evidence's alpha threshold, Cond
-  verdict, and finite-base legs repaired; the L587 transplants were
-  weighed and not consumed (the bridge re-derives W2S organization
-  from L372 alone, so no new audit exposure is inherited). The
-  repaired whole stands at candidate proof awaiting adversarial
-  audit, with no tier while open.
-- [x] Independent fresh-context adversarial audit of the REPAIRED
-  dossier (the fresh-context verification whose harness and report
-  are retained at `evidence/verify/`):
-  **refutation failed** — the repaired dossier survived a four-leg
-  disjoint attack (finite ground truth, W2S surface, margin splice, tail
-  interlocks; each leg with a planted flipping control), with three
-  non-load-bearing findings disclosed in the report. Keeper
-  harness and report adopted at `evidence/verify/`. Any tier motion
-  remains the grader's, not this page's.
-- [x] The magnitude-2 single-defect component of the metric area-2
-  shell: landed at every magnitude as
-  [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]]
-  (open on the ledger: candidate proof awaiting its own audit; inputs
-  L328 and L372 at their ledger standing; letter-invalid above
-  magnitude 1, so cycle-vacuous there).
-
-*Reported as an unchecked draft, not derived here.* A working text
-draws a corollary from
-[[theory/g0_cycles/L13519_cycle_repeat_separation/_index|L13519 (tier 0), which bounds the longest repeated factor of a cycle word by its largest state]].
-Its hypotheses, as the text states them: `gcd(n, K) = 1`, and `w'` is
-a letter-valid word obtained from a rotation of the balanced word of
-the cell `(n, K)` by D seam moves at distinct seams. Its conclusions:
-the longest repeated factor of `w'` has length at least
-`(n - 4D)/(D + 1) - 2`; the largest state of `w'` is at most twice
-that of the balanced word; and so, with L328, `2^n - 3^K` of either
-sign does not divide `rho(w')` whenever
-`D + 1 <= n / (14.3 log2 n + 16)`. At `D = 2` that would cover the
-letter-valid two-defect words of this claim from the level `(65, 41)`
-on. None of it is checked. The text quotes from memory the count of
-factors of a balanced word, on which the first bound rests. It
-sampled the two bounds on a few words and proved neither. Its
-definitions of the balanced word, of a seam move and of letter
-validity were not compared with those of this claim. No second reader
-has read it.
-
-- [ ] A report, not derived, has the last conclusion of that draft
-  with a proof by a repeated factor and a height bound:
-  [[research/g0_cycles/integer_root_arithmetic/denominator_floor|the page on the denominator floor has the statement, its proof as reconstructed by a second reader, and a comparison of its definitions with those of this claim on four points]].
-  The reconstruction has its own count for the repeated factor, and it
-  replaces the draft's bound on the largest state, which it shows to
-  be false. Among the convergent cells the condition at `D = 2` first
-  holds at `(485, 306)`, the level 7, and not at `(65, 41)`. If the
-  statement stands and the four points are the whole dictionary, it
-  excludes the letter-valid two-defect words at every convergent level
-  `j >= 7`; that page claims neither. It covers no formal word and no
-  level below 7, and no one has read the reconstruction.
+- [x] Exclude the formal words at all levels $j\ge4$.
+- [x] Classify the four exceptions at $j=3$.
+- [x] Restrict Lemma SZ of the staircase argument to $j\ge6$.
+  The separate review of the header $j\ge4$ returned
+  refuted-as-stated. Levels three through five use the finite
+  scans. The retained index records the separate ungraded
+  assessment.
+- [ ] Determine the least odd denominator at each convergent
+  level among the formal words with two distinct changes.
 
 ## Research
 

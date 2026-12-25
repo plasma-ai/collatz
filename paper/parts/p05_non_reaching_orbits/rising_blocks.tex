@@ -1238,201 +1238,175 @@ variation of $\psi$ plus one. Thus the strip variation exceeds
 $\delta(B)$.
 \end{proof}
 
-\subsection{Rising blocks on a cycle}
+\subsection{Rises and falls on a cycle}
 
-On a cycle the length bound for non-repeating segments applies only
-to segments ending before the first return. To study rising blocks on
-a cycle, we start at its minimum and compare the odd counts with their
-ceilings up to the first deficit.
+A \emph{fall} is an interval $[u,v)$ minimal under inclusion
+among those with $s_v-s_u<-1$. Its multiplier is less than $1/3$.
+Subbarao \cite[Theorem~4.1]{subbarao2026cycles} extends the
+argument for positive cycles to negative cycles. In either case
+we start at the least site on the cycle. On a negative cycle
+this is the site of greatest absolute value.
 
-\begin{lemma}[Rising blocks on cycles]\label{lem_rising_cycles}
-For every cycle of $T$ on the positive integers other than the cycle
-$\{1,2\}$, the periodic parity word contains a rising block. Every
-rising block in this word is shorter than one lap.
+\begin{lemma}[Rises and falls on cycles]\label{lem_rising_cycles}
+Every positive integer cycle except $\{1,2\}$ contains a rising
+block. Every negative integer cycle except $\{-1\}$ and
+$\{-10,-5,-7\}$ contains a fall. Every such block is shorter than
+the least period.
 \end{lemma}
 
 \begin{proof}
-Let $C$ be the component containing the cycle and $\ell_C$ the least
-period of the cycle. A lap has negative score change since
-$p_C<\lambda$ by \cref{lemma_odd_frequency}\textup{(2)}. By
-\cref{lem_rising_block_shape}, every nonempty prefix of a rising
-block has positive score change. A full lap therefore cannot be a
-prefix of a rising block, so every rising block has length less
-than $\ell_C$.
+Let $x=\sigma a$ be the least site, with $a>0$ and
+$\sigma\in\{1,-1\}$. The signed score of $[u,v)$ is
+$\sigma(s_v-s_u)$. Write $P$ for the least period. The numerator
+of a lap is positive, so the return equation gives $\sigma s_P<0$.
+Removing a whole lap from the beginning of a longer block
+increases its signed score. This proves the length assertion.
 
-To prove existence, suppose there is no rising block. Then the odd
-count of every block is at most its ceiling. We will show that the
-first prefix from the minimum whose odd count falls short of its
-ceiling must be a full lap. Its parity word then differs in just
-two bits from a word with prescribed floor counts. We will use
-these two bits to rule out an integral return.
+Suppose that no block has signed score greater than one. We
+study the first prefix for which this score becomes negative.
 
 \smallskip
-\noindent\emph{The first deficit.}
-Start at the minimum $x=x_0\ge3$ of the cycle. Since a lap has
-negative score change, there is a least index $1\le i\le\ell_C$
-such that $J_i<\lceil\lambda i\rceil$. All earlier counts attain
-their ceilings. The ceiling increases by at most one per step, so
-the last bit of this prefix is zero and $m=J_i=\lfloor\lambda i\rfloor$.
-
-Dividing the affine recurrence by $3^{s_t}$ and summing gives
+\noindent\emph{The first crossing.}
+Let $i$ be the first positive time with $\sigma s_i<0$. Then
+$i\le P$. Irrationality gives $0<\sigma s_j<1$ for $0<j<i$.
+At time $i$ the count must cross to the other side of $\lambda i$
+in one step. Thus the word $w$ of length $i$ is determined by
 \[
-       x_t=3^{s_t}\left(x+\frac13
-                         \sum_{\substack{0\le j<t\\e_j=1}}3^{-s_j}\right).
+ \begin{array}{c|ccc}
+ \sigma& J_j\ (0<j<i)& m=J_i & e_{i-1}\\ \hline
+  1 & \lceil\lambda j\rceil & \lfloor\lambda i\rfloor &0\\
+ -1 & \lfloor\lambda j\rfloor & \lceil\lambda i\rceil &1
+ \end{array}
 \]
-We have $0\le s_j<1$ for $j<i$ and $s_i<0$. Thus
+whenever the last two entries are consistent.
+Divide the recurrence for $x_t$ by $3^{s_t}$ and sum to obtain
 \[
-          x_t<3x+i\quad(0\le t<i),\qquad
-          0\le d=x_i-x<i/3 .
+ x_t=3^{s_t}(x+A_t),\qquad
+ A_t=\frac13\sum_{\substack{0\le j<t\\ e_j=1}}3^{-s_j}.
 \]
-The lower bound on $d$ follows from the minimality of the starting
-site. For the word $w=w_i(x)$ we have $D(w)=2^i-3^m>0$, so
-\cref{def_cycle_words_and_christoffel_words} gives
+For $0<t\le i$ we have $0\le A_t<t$. In particular
+$|x_t|<3a+3i$ for $0\le t<i$. Put $d=x_i-x$. We have $d\ge0$
+by minimality. For $\sigma=1$ the multiplier at $i$ is below one.
+For $\sigma=-1$ it exceeds one and $x+A_i<0$ since $x_i<0$.
+In either case $d\le A_i$. Hence
 \begin{equation}\label{rising_blocks_cycle_numerator}
-               D(w)x=N(w)-2^i d\ge3D(w).
+       0\le d<i,\qquad |D(w)|a=N(w)-2^i d.
 \end{equation}
-For $i<24$ the table lists every case with $0<3D(w)\le N(w)$.
-The last column gives the residues of $N(w)-2^i d$ modulo $D(w)$
-for the successive values
-\[
- d=0,\ldots,\lfloor(N(w)-3D(w))/2^i\rfloor.
-\]
-None of the residues is zero, so \eqref{rising_blocks_cycle_numerator}
-cannot hold in these cases.
-\[
-\begin{array}{r r r r l}
- i&m&D(w)&N(w)&\text{residues}\\ \hline
- 5&3&5&23&3\\
- 8&5&13&319&7,11\\
- 10&6&295&1085&200\\
- 13&8&1631&13349&301,264\\
- 15&9&13085&44143&4888\\
- 16&10&6487&148813&6099,5433\\
- 18&11&84997&479207&54222\\
- 20&12&517135&1568693&17288\\
- 21&13&502829&5230367&202077,116241\\
- 23&14&3605639&16739677&2317121
-\end{array}
-\]
-For instance, $i=8$ gives $w=11011010$. The numerator is
-\[
- N(w)=81+54+72+48+64=319
-\]
-and the denominator is $D(w)=256-243=13$. The candidates $d=0,1$
-give the values $319$ and $63$, with residues $7$ and $11$ modulo
-$13$.
 
-To reproduce the table, start with $m=c=0$. At each $i=1,\ldots,23$,
-first test whether $0<3(2^i-3^m)\le c$. This tests a final zero with
-$N(w)=c$. If $3^m<2^i$, replace $(m,c)$ by $(m+1,3c+2^{i-1})$.
-Otherwise leave the pair unchanged. In either case the update
-appends the bit that attains the ceiling at $i$ in preparation for
-the next test. The program \texttt{elementary\_checks.py} also
-checks the shortest rising words and reproduces the table by summing
-the numerator directly over odd positions.
+For $1\le i<32$ the complete list of positive integral $a$ is
+\[
+ \begin{array}{r|rrr|l}
+ \sigma&i&a&d&\text{orbit of }x\\ \hline
+  1&2&1&0&1\to2\to1\\
+ -1&1&1&0&-1\to-1\\
+ -1&3&10&0&-10\to-5\to-7\to-10\\
+ -1&3&2&1&-2\to-1\\
+ -1&11&14&4&-14\to-7\to-10\to-5\to-7
+ \end{array}
+\]
+To reproduce the table, take $\lceil\lambda j\rceil$ to be the
+least $h$ with $3^h>2^j$ for $j\ge1$ and subtract one for the floor.
+Starting from $J_0=0$, take differences of the prescribed counts.
+Discard an inconsistent last bit. For each remaining word evaluate
+$N(w)$ by \cref{def_cycle_words_and_christoffel_words} and test
+$d=0,\ldots,i-1$ in \eqref{rising_blocks_cycle_numerator}.
+The calculation in \texttt{elementary\_checks.py} uses integer
+arithmetic throughout. The starts $-2$ and $-14$ enter the cycles
+through $-1$ and $-5$, respectively, and never return.
 
 \smallskip
-\noindent\emph{A large minimum forces a return.}
-The residue test gives $i\ge24$. Let $r=\lceil\log_2(3x+i)\rceil$.
-Among the first $i-1$ bits there are at most $r+1$ distinct blocks of
-length $r$. Indeed, for a block starting at $a$, the odd count in
-its first $t$ steps is
-\[
- J_{a+t}-J_a=\lceil\lambda t+u\rceil,\qquad
- u=\lambda a-\lceil\lambda a\rceil\in(-1,0],\qquad 1\le t\le r.
-\]
-Each of the $r$ counts changes at most once as $u$ increases and
-takes the lower value at its cut point. The list of counts therefore
-takes at most one more value than the number of cut points, and it
-determines the block. Equal blocks would have congruent starting
-sites modulo $2^r$ by \cref{lemma_parity_bijection}. The starting
-sites are distinct since $i\le\ell_C$, and all lie below $2^r$.
-Hence $i-r\le r+1$, which also holds if $r\ge i$.
-Since $3x+i>2^{r-1}$, we obtain
+\noindent\emph{A long prefix forces a return.}
+Suppose $i\ge32$ and put $r=\lfloor(i-2)/2\rfloor$. The first $i-1$
+bits contain $i-r>r+1$ factors of length $r$, counted with their
+positions. There are at most $r+1$ distinct such factors. Indeed, in
+the floor case their partial counts are
+$\lfloor t\lambda+u\rfloor$ for $1\le t\le r$ and $0\le u<1$.
+For ceilings use $\lceil t\lambda+u\rceil$ and $-1<u\le0$.
+Each count changes at most once, with the same convention at all
+jumps.
+
+Two equal factors start at distinct sites congruent modulo $2^r$
+by \cref{lemma_parity_bijection}. The same divisibility for negative
+integers follows by subtracting the two affine formulas. All sites
+have the same sign, so
 \begin{equation}\label{rising_blocks_minimum}
-                x>(2^{(i-3)/2}-i)/3>i^2/2 .
+           12i^2+3i<2^r<3a+3i,\qquad a>4i^2 .
 \end{equation}
-The last inequality follows from $888^2<2^{21}$ at $i=24$.
-Thereafter $i+3i^2/2$ increases by a factor of at most
-$(1+1/i)^2\le(25/24)^2<\sqrt2$.
+The first inequality holds at $32,33$ and persists on increasing
+$i$ by two, since $(1+2/i)^2<2$.
 
-Let $l=\lceil\log_2(i/3)\rceil<i$. The first $l$ counts from $x_i$
-must also attain their ceilings. Suppose instead that the first
-deficit occurs at $t\le l$ with count $k$. Then $3^k\le2^t-1$.
-All earlier counts from $x_i$ attain their ceilings, so the sum
-multiplied by $1/3$ in the affine formula starting there contributes
-at most $t/3$. By minimality of $x$,
+Restart at $x_i$ and put $l=\lceil\log_2 i\rceil$. If a first
+crossing from this new start occurs at $t\le l$, its multiplier $R$
+satisfies $|1-R|\ge2^{-t}$. Its additive term before multiplication
+is $B<t$ by the same calculation as before. Since
+$R(x+d+B)\ge x$ and $\sigma(1-R)>0$, we get
 \[
- x\le x_{i+t}\le (1-2^{-t})(x+d+t/3),
+ a\le\frac{R}{|1-R|}(d+B)<(2i+1)(i+l)<4i^2.
 \]
-and therefore
-\[
- x\le(2^t-1)(d+t/3)
-        <2^l(i+l)/3<4i^2/9 .
-\]
-The last inequality uses $2^l<2i/3$. The resulting upper bound
-contradicts \eqref{rising_blocks_minimum}. Thus the length-$l$ words
-from $x$ and $x_i$ agree. By \cref{lemma_parity_bijection} we have
-$2^l\mid d$. Since $0\le d<i/3\le2^l$, we obtain $d=0$. This return
-must complete the first lap, so $i=\ell_C$.
+Here $2^l<2i$ and $l\le i/2$. This contradicts
+\eqref{rising_blocks_minimum}. Hence the length-$l$ words from
+$x$ and $x_i$ agree. It follows that $2^l\mid d$, so $d=0$ and
+$i=P$.
 
 \smallskip
-\noindent\emph{An exchange of two bits.}
-The affine formula at time $i$ and \eqref{rising_blocks_minimum}
-now give
+\noindent\emph{Exchanging the end bits.}
+From $x_i=x$ we have
 \[
-       0<\lambda i-m\le\log_3(1+i/(3x))
-                      <\frac{2}{3i\ln3}<\frac1i .
+ |m-\lambda i|=\frac{|\ln(1+\sigma A_i/a)|}{\ln3}
+             <\frac{i}{(a-i)\ln3}<\frac1i .
 \]
-For $0<j<i$ we have $0<\lambda j-jm/i<1/i$. Since $jm/i$ is a
-multiple of $1/i$, it follows that
+For $0<j<i$ the distance between $jm/i$ and $\lambda j$ is
+less than $1/i$. A nonintegral multiple of $1/i$ cannot cross an
+integer in this move. At an integral multiple the direction of
+the move decides the rounding. Thus
 \[
- J_j=\lceil\lambda j\rceil=\lfloor jm/i\rfloor+1.
+ J_j=\begin{cases}
+       \lfloor jm/i\rfloor+1 &(\sigma=1),\\
+       \lceil jm/i\rceil-1 &(\sigma=-1).
+     \end{cases}
 \]
-Compare $w$ with the word $v$ whose prefix counts are
-$\lfloor jm/i\rfloor$ for $0\le j\le i$. The counts differ by one
-at every proper nonempty prefix and agree at the two ends. Taking
-successive differences shows that only the first and last bits
-differ. These bits are $0,1$ in $v$ and $1,0$ in $w$.
+Let $v$ have the floor counts for $\sigma=1$ and the ceiling counts
+for $\sigma=-1$, without the shifts. The counts of $w$ and $v$
+agree at $0,i$. For every proper nonempty prefix the count for
+$w$ minus the count for $v$ is $\sigma$. Thus only the first and
+last bits are exchanged.
+After a left rotation by one, the two words have a common prefix
+and endings $01$ and $10$. Their numerators differ by $2^{i-2}$.
+The numerator for the rotation of $w$ is divisible by $D=2^i-3^m$
+because it gives an integral return.
 
-For a word $u$ of length $i$ and odd count $m$, move its first bit
-$e$ to the end to obtain $u'$. Composition of the affine maps gives
-\[
-                   2N(u')=3^e N(u)+eD(w)
-\]
-for the numerators. Since $\gcd(D(w),6)=1$, rotation preserves
-divisibility of the numerator by any divisor of $D(w)$.
-Write $w=1A0$ and $v=0A1$. Rotating both words once gives
-$A01$ and $A10$. The affine maps for $01$ and $10$ are
-$(3y+2)/4$ and $(3y+1)/4$, respectively, so
-\[
-           N(A01)-N(A10)=2^{i-2}.
-\]
-Any common divisor of $D(w),N(w),N(v)$ is odd and divides this
-power of two, so it must be one.
+If $\gcd(i,m)=1$, choose $t$ with $tm\equiv-\sigma\bmod i$.
+Rotating $v$ left by $t$ adds phase $(i-1)/i$ to the floor
+counts or $1/i-1$ to the ceiling counts. This gives exactly $w$.
+Hence $D$ divides both rotated numerators. Yet $D$ is odd and
+$|D|>1$. Indeed $D=1$ would give $3^m\equiv7\bmod8$, and $D=-1$
+would force $m$ even and
+$(3^{m/2}-1)(3^{m/2}+1)=2^i$. The only powers of two differing
+by two are $2,4$, which give $i=3$.
 
-In both cases for $\gcd(i,m)$ we will obtain a common divisor greater
-than one. We already have $D(w)\mid N(w)$ by
-\eqref{rising_blocks_cycle_numerator} with $d=0$.
-
-If $\gcd(i,m)=1$, rotate $v$ by $a$ positions with $am\equiv-1\bmod i$.
-The new prefix counts are $\lfloor(jm+i-1)/i\rfloor$, which agree
-with $J_j$ since $i\nmid jm$ for $0<j<i$. The rotated word is
-therefore the original cycle word, so rotation invariance gives
-$D(w)\mid N(v)$. Moreover, $D(w)>1$ because $2^i=3^m+1$ is
-impossible modulo eight.
-
-If $g=\gcd(i,m)>1$, the word $v$ consists of $g$ copies of a
-word of length $i/g$ and count $m/g$. Composing the affine maps
-shows that $N(v)$ is divisible by
+If $g=\gcd(i,m)>1$, the rotation of $v$ is a $g$th power.
+With $U=2^{i/g}$ and $V=3^{m/g}$, repeated composition shows that
 \[
-  \sum_{a=0}^{g-1}2^{ai/g}3^{(g-1-a)m/g}
-      =\frac{D(w)}{2^{i/g}-3^{m/g}}>1 .
+                   (U^g-V^g)/(U-V)
 \]
-The same sum divides $D(w)$. In either case the common divisor
-greater than one contradicts the calculation with the rotated words.
-Thus the cycle contains a rising block.
+divides its numerator. This odd integer exceeds one and divides
+$D$, so it divides both numerators in this case as well. Neither
+case permits their difference to be a power of two.
 \end{proof}
+
+The argument also gives a local test
+\cite[Corollary~4.2]{subbarao2026cycles}. For $x=\sigma a$ with
+$a\ge15$, put $r_0=\lceil\log_2(4a)\rceil$ and $H=2r_0+2$.
+By time $H+\lceil\log_2 H\rceil$ a site repeats, a site is strictly
+below $x$ in signed order, or a block has signed score greater than
+one. Indeed, if none occurs and the first $H$ bits follow the
+rounding rule without crossing, they contain more than $r_0+1$
+factors of length $r_0$. Their sites have magnitudes below
+$3a+H<4a$ since $A_t\le t/3$ on the positive side and the
+magnitudes stay at most $a$ on the negative side. Here $H<a$ at
+$a=15,17$ and at each later jump of $r_0$. A repeated factor gives
+a contradiction modulo $2^{r_0}$. Thus $i\le H$. The table excludes
+$i<32$ and the restart argument forces $x_i=x$ otherwise.
 
 \begin{remark}[Rising blocks on the three kinds of orbit]
 \label{rem_rising_three_kinds}
@@ -1456,7 +1430,8 @@ steps. Thus $M=0$ on this cycle for every $N$, which explains why
 distinct sites. Every rising block of a visitor starts before the
 first visit to one.
 
-On any other cycle, \cref{lem_rising_cycles} gives a rising block
+On any other positive integer cycle, \cref{lem_rising_cycles}
+gives a rising block
 whose copies one lap apart are disjoint. Allowing for the initial
 path and incomplete laps gives the second bound.
 

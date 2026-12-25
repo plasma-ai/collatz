@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-12-23T07:34:55Z
+updated: 2026-12-24T16:36:51Z
 ---
 
 # theory/g0_cycles
@@ -1201,6 +1201,66 @@ millionth of the sites lie outside each band [X,2.821X] with
 M <= X <= M^1.00002. One exceptional set works for all bands
 on logarithmic windows. Repeated sites require two analytic
 estimates. This gives no upper bound on the peaks.
+
+[[theory/g0_cycles/L14507_rational_cycles_with_a_prescribed_numerator/_index|L14507_rational_cycles_with_a_prescribed_numerator/]]: Under the Hecke zero hypothesis, every positive a prime to six
+is the least site of a primitive cycle of the shortcut 3x+d map
+for at least a constant times log Y times log log log Y shifts
+up to Y in every fixed class compatible with coprimality to 6a.
+
+[[theory/g0_cycles/L14542_crossings_force_long_odd_gaps/_index|L14542_crossings_force_long_odd_gaps/]]: The reduced denominator selects shifts with integral crossing
+offsets. Near odd spread nine each crossing needs three long
+gaps. Many positive rational cycles share one large divisor
+while the residual order is the full period gcd.
+
+[[theory/g0_cycles/L14557_sharp_excess_above_twice_the_least_odd_site/_index|L14557_sharp_excess_above_twice_the_least_odd_site/]]: For a positive rational cycle let g be the gcd of its
+least period and odd count. When g exceeds one, the largest
+odd site exceeds twice the least. At critical weight the
+sharp limiting excess as g grows is one third.
+
+[[theory/g0_cycles/L15008_pair_seed_exponent_gap_floor/_index|L15008_pair_seed_exponent_gap_floor/]]: Take a positive rational odd-return cycle of primitive period
+15 and reduced denominator 186793 or 2428309. Weight two phases
+by powers of two. Their sum loses the prime 186793 only at an
+exponent gap of at least 1550, and this is attained. Their
+difference needs a gap of at least 3109. There is no conclusion
+for ordinary integer cycles.
+
+[[theory/g0_cycles/L15010_two_seam_shell_at_coprime_cells/_index|L15010_two_seam_shell_at_coprime_cells/]]: At coprime cells with 4 <= r <= 430, exactly four formal
+two-seam words close, all at (5, 8). For r >= 406 a size
+bound from L328 and a residue test confine possible closure
+to three classes of total size 6r - 12 per cell. A separate
+count at four convergents extends the test of L576 through
+level 11.
+
+[[theory/g0_cycles/L15011_closing_word_strip_from_balanced_minimum/_index|L15011_closing_word_strip_from_balanced_minimum/]]: For either sign of Delta = 2^A - 3^K, the least element of
+a cycle from a closing word is odd and at most the integer
+Q = floor(rho_minus/D) <= M. Thus H <= A ceil(Q/2). For
+Delta > 0 and A != 2K, if every start through X_0 reaches 1,
+H is at most A times the number of odd integers in (X_0, Q].
+Without a cutoff Q >= 2 on the strip cells through A = 300.
+
+[[theory/g0_cycles/L15013_sums_of_consecutive_gaps/_index|L15013_sums_of_consecutive_gaps/]]: In a primitive cyclic list of positive odd-return gaps, the
+number of sums of h gaps different from the floor of their
+mean controls the reduced denominator. At coprime counts an
+integer return requires at least sqrt(k log_2 3) - O(log k)
+exceptions for the inverse of the period modulo the odd count k.
+The denominator identity also holds for formal lists.
+
+[[theory/g0_cycles/L15014_two_units_of_displacement/_index|L15014_two_units_of_displacement/]]: For all coprime counts 4 <= k < l < 2k, moving one or
+two units among the positions floor(j l/k) gives no integer
+cycle with positive gaps. There are five formal exceptions, all
+with a zero gap at (5,8). A bound for one displacement of any
+magnitude also gives the single-seam result at convergents.
+
+[[theory/g0_cycles/L15015_periods_in_short_intervals/_index|L15015_periods_in_short_intervals/]]: In every interval of length H the number of distinct odd counts,
+or distinct least periods, of positive integer cycles of the shortcut map is
+o(H^(103/153)) using the paper's logarithm estimate. With only
+the finite sum of cycle gaps, the number of distinct ratios of
+period to odd count through odd count H is o(sqrt H).
+
+[[theory/g0_cycles/L15019_mixed_christoffel_words/_index|L15019_mixed_christoffel_words/]]: Mixed lower or mixed upper Christoffel words with slopes
+on one side of log base three of two cannot give an integer
+return. The denominator grows at least as two to half the
+longest length divided by a fixed power of that length.
 
 [[theory/g0_cycles/L167_marf_no_decrease_certificate/_index|L167_marf_no_decrease_certificate/]]: L167 (MARF no-decrease certificate): the MARF potential class
 R(x) = alpha*log2 x + sum_j beta_j nu2(u_j(x)) + gamma_{x mod 2^m}
@@ -2888,23 +2948,15 @@ n+1 < 2^74 < 2^A. The resulting caps are s_1 <= 72,
 s_2 <= 114 when s_1 <= 26, s_2 <= 186 in general, and h <= 138
 for the sparse-comb candidate range. Map: shortcut T.
 
-[[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576_uniform_area2_exclusion/]]: L576 (the uniform area-2 exclusion, open; the repaired dossier is a
-candidate proof, one audit filed, ungraded): for every convergent
-level j >= 4, no rotation of the standard necklace with two distinct
-signed unit defects has D_j | rho — letter-valid or not. The earlier
-dossier was refuted as stated (Lemma SZ underived); the repair
-derives the bridge from the same imports with exact integer
-predicates 49 q_{j+1} / 16 q_{j+1}; grading the filed audit is the
-open act.
+[[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576_uniform_area2_exclusion/]]: Two distinct signed unit changes to a standard convergent word
+cannot give an integer cycle at level j >= 3. From level four
+on even the formal divisibility test fails. At level three the
+four formal exceptions all have zero gaps. Proved, tier 0.
 
-[[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587_single_seam_shell_all_magnitudes/]]: Open claim (candidate proof awaiting adversarial audit): at every
-convergent level satisfying L372's master condition Cond+(j), no
-rotation of the standard necklace with a SINGLE signed defect of ANY
-magnitude below an explicit linear bound has D_j dividing rho.
-Magnitude 1 is L372's area-1 shell theorem, reproved without its
-Regime W; magnitude 2 is the metric area-2 shell's single-seam
-component. Every mu >= 2 word is letter-invalid: formal-shell
-content, no cycle-exclusion consequence.
+[[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587_single_seam_shell_all_magnitudes/]]: At each convergent level satisfying L372's master condition,
+one signed change fails the divisibility test up to an explicit
+magnitude. Of the three remaining levels j >= 3, only level
+three has a formal exception at magnitude two. Proved, tier 0.
 
 [[theory/g0_cycles/L588_corner_window_word_faithfulness/_index|L588_corner_window_word_faithfulness/]]: Open claim (candidate proof; adversarial audits refuted the dossier on scope
 surfaces only, repairs pending): below convergent horizon 137528045312, word

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-11T18:51:31Z
-updated: 2026-12-11T19:11:52Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # Counting tower entrances and testing cycles on a proper window
@@ -73,6 +73,11 @@ depths with fixed gap, and, conditional on the finite-place Subspace
 Theorem, for depths with eventual ratio at least a fixed `r>1`.
 The free ramp `a_j=D+j+eps_j`, `D>=2`, independent `eps_j` in
 `{0,1}`, and the single staircase `a_j=2+floor(sqrt(j))` remain open.
+Two kinds of bits on the free ramp are excluded for positive integers.
+[[theory/g1_tower/L15006_free_ramp_constant_windows/_index|L15006(4) (tier 0) excludes bits with infinitely many long constant windows]]:
+bits constant on the integers of `[s,Rs]` for infinitely many s, for
+any fixed `R>2.5698...`.
+[[theory/g1_tower/L13539_alternating_ramp_exclusion/_index|L13539(e) (tier 0) excludes bits that eventually alternate]].
 The exclusion for arbitrary depths in `{2,3}` is a separate question.
 Excluding all depths at least two would give both it and NPT.
 [[theory/g1_tower/L3432_affine_depth_bank_irrationality/_index|L3432 (tier 0) excludes the affine schedule]].

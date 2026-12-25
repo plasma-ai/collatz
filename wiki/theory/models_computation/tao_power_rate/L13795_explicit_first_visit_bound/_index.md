@@ -22,7 +22,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-12T11:53:36Z
-updated: 2026-12-12T12:05:57Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # theory/models_computation/tao_power_rate/L13795_explicit_first_visit_bound
@@ -115,6 +115,10 @@ external density estimate or formalization.
 **Scope.** The conclusion is compatible with two disjoint
 basins, each of positive density. It gives neither convergence
 of every start nor a lower bound tending to one.
+
+**Consumer.**
+[[theory/spine_potential/L15000_depth_count_threshold_one_half/_index|L15000 (tier 0) uses the count at $e=0$, with the bound on Syracuse steps, for its clause (b)]]:
+an exponent below $1/2$ for one count of odd starts gives L527.
 
 ## How to verify
 

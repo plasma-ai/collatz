@@ -4,7 +4,7 @@ desc: "Original-source coefficient excursion: a primitive predecessor rank, open
 tags: []
 sources: []
 created: 2026-10-28T02:25:59Z
-updated: 2026-10-30T07:04:49Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # research/spine_potential/paid_excursion
@@ -106,6 +106,9 @@ and its unrestricted indicator representation do not supply an upper estimate.
    over all positive originals and aligned live times. Each would give
    Pi_m(H)<=O_m(1)+(1/40)log(H+1). Both remain open; their necessity
    for L529 is unknown. The stronger clock-one L8989 is also open.
+   Each of the three implies the
+   [[theory/spine_potential/paid_excursion/L9002_clock_free_source_price/_index|clock-free price L9002]], by
+   [[theory/spine_potential/paid_excursion/L15002_uniform_prices_imply_clock_free_price/_index|L15002 (tier 0), which removes the clock from a uniform price]].
 6. Either supplier would contradict the survivor lower bound. L6001
    then excludes divergent positive orbits. Cycles remain a separate target.
 
@@ -132,8 +135,8 @@ integer lattice boundary prevents a mass estimate from proving the price.
 The [[research/spine_potential/paid_excursion/primitive_rank/certificates|certificate tests]]
 pay repeated blocks and delimit local valuation and digit repairs.
 The [[research/spine_potential/paid_excursion/primitive_rank/supplier_forms|clock-free source supplier]]
-would instead use the bounded-coefficient census L9001 and L6001, without
-L6000; its universal upper bound is also open.
+would instead use the bounded-coefficient census L9001 and L6001, which
+rests on L6000; its universal upper bound is also open.
 
 The explicit constant-one price with exponent 2/3 in the original
 three-valuation is [[theory/spine_potential/paid_excursion/L8988_original_source_core_price/_index|false with exact positive witnesses]].

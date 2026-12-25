@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-01T15:06:49Z
-updated: 2026-12-04T03:27:45Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # research/g1_tower/starts_above_floor_l13528
@@ -132,7 +132,7 @@ The upper exponent of `D(h)`, that is, the upper limit of
 |---|---|---|
 | Proved, with no hypothesis | at most `0.96446`; at most `0.97518` by an elementary argument | theorems |
 | The least that separate fourth moments of chunks can give | `(1 + 2E)/3 = 0.96663...`, with `E = 0.94995...` | the ceiling of a calculation, which the first row has passed |
-| Enough for the slope `16/7` and L527 | any value below `21/64 = 0.328125` | a threshold |
+| Enough for every slope above `16/7` and L527 | any value below `1/2`; clause (b) of L13529 asks for one below `21/64 = 0.328125` | a threshold |
 | The least that one block of free parities can give | about `0.9499...` | the ceiling of a method |
 | The model of independent parities | no such start at large size | a heuristic |
 
@@ -157,7 +157,8 @@ disjoint pieces of one window, at any even orders: such a calculation
 cannot certify less than `1/(2 - E) = 0.95234...`, with the same E.
 [[research/g1_tower/power_saving_count_l13523/_index|The research page on the count of L13523 has that report, which is not derived there and has had no second reader]].
 The third row is clause (b) of
-L13529. The card of L13530 explains the fourth and the fifth: a count
+[[theory/spine_potential/L15000_depth_count_threshold_one_half/_index|L15000 (tier 0), which puts the predecessor count of L13795 in the place of those of L13529]].
+The card of L13530 explains the fourth and the fifth: a count
 that charges one word of free parities is limited
 by the words on which an orbit does not descend, which are a
 proportion `2^(-0.05004... q)` of all words of length q, a count that
@@ -364,9 +365,14 @@ carries no sign.
 
 ## Closed: arrivals as a source of the estimate
 
-A bound for `D(h)` below `2^(21 h/64)` cannot come from counting the
-starts that arrive somewhere, even with a stretch of the orbit
-prescribed after the arrival.
+A bound for `D(h)` with an exponent below `1/2`, the threshold of
+L15000, cannot come from counting the starts that arrive at one target
+above the floor: by clause (c) of L13528 their number can reach
+`2^((1/2 - o(1)) h)`. The second item below has the same number with a
+short word of the orbit prescribed after the arrival. The first and the
+last item have exponents between `21/64` and `1/2`. They exclude a
+bound below `2^(21 h/64)`, the threshold of clause (b) of L13529, and
+do not close the route against `1/2`.
 
 - **A word of `H/100` parities** *(derived again)*. For every large H
   and every word of `l <= H/100` parities that begins with an odd
@@ -388,7 +394,7 @@ prescribed after the arrival.
   word; and the even tail ends below every earlier value, which
   excludes a repeat. The pigeonhole over w leaves an exponent
   `(19/20) H_2(6/19) - (3/10) log2 3 - 3/100 = 0.34926...` per bit,
-  above `1/3` and above `21/64`.
+  above `1/3` and above `21/64`, and below `1/2`.
 - **A short word** *(read once)*. For a word of at most
   `(1 - zeta) log2 H` parities, one target carrying the word receives
   `2^((1 - tau - o(1)) H)` starts within 3H odd steps, the exponent of
@@ -426,19 +432,23 @@ prescribed after the arrival.
   the lower bound `1/(360 a^13.3)` of
   [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]]. The
   number of these starts has the exponent `(log2 5)/5 = 0.4643...`,
-  above `21/64`. So the tests of L13531 on the first h and q letters,
-  and a real score on a core of `0.8 h` terms, cannot by themselves
-  bring the count below the threshold: nothing is known about these
-  starts after `9h/8` steps. The text also shows that distinct words
+  above `21/64` and below `1/2`. So the tests of L13531 on the first h
+  and q letters, and a real score on a core of `0.8 h` terms, cannot by
+  themselves bring the exponent of the count below `21/64`; that they
+  cannot bring it below `1/2` is not shown. Nothing is known about
+  these starts after `9h/8` steps. The text also shows that distinct words
   end at distinct odd terms, so that the odd terms at which such cores
   end have, in their own bit length, a number with the exponent
-  `(log2 5)/(4 log2 3) = 0.3662...`, also above `21/64`.
+  `(log2 5)/(4 log2 3) = 0.3662...`, also above `21/64` and below
+  `1/2`.
 
-So neither the number of arrivals at a target, nor a stretch of the
-orbit after it of length up to `H/100`, nor the lateness of mergers,
-nor a test on the first `9h/8` letters of the start separates the
-starts with a long core from the others. What a bound must use is the
-score of the core over its whole length.
+So neither the number of arrivals at one target, nor a word of at most
+`(1 - zeta) log2 H` letters after it, nor the lateness of mergers gives
+an exponent below `1/2`. For a stretch of the orbit of length up to
+`H/100` after the arrival, and for a test on the first `9h/8` letters
+of the start, this is shown only with `21/64` in the place of `1/2`.
+What all of these leave out is the score of the core over its whole
+length.
 
 ## A barrier: half the bits, the same last term
 
@@ -779,7 +789,8 @@ itself. Whether the conjecture implies `W(L)` is not settled here.
 [[theory/spine_potential/L13530_no_long_core_above_half_floor/_index|L13530]]:
 that no odd y has a core above its half floor of at least `16 b(y)`
 terms with `16 G <= 7 j`. Short of it, an upper exponent for `D(h)`
-below `21/64`.
+below `1/2`, which gives L527 by clause (b) of L15000; clause (b) of
+L13529 asks for one below `21/64`.
 
 ## What must not be concluded
 

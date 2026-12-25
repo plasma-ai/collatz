@@ -5,9 +5,15 @@ For each deadline of $n$ shortcut steps, we count the starts $x\le X$
 whose orbits have stayed at or above $x$. In
 \cref{theorem_e_long_parity_words}\textup{(2)} we obtain the exponent
 of this count for $0\le n\le(142/95)\log_2X$. Strict survival gives the
-same exponent. The count also bounds the number of starts that never
-descend. Failure to reach one would still allow immediate descent.
-Indeed, if $x$ never reaches one, neither does $2x$, and $T(2x)=x$.
+same exponent. The weak survival count bounds the number of starts
+that never descend. If a positive integer $x$ never reaches one,
+then $2x$ also misses one but descends immediately to $x$.
+
+The same exponent holds if we require that no $T^i x$, $0\le i\le n$,
+lie on the orbit of a smaller positive integer. The smaller start
+may take arbitrarily many steps to reach a common value.
+For the lower bound use \cref{thm_rate_contact} with $u=n$, $v=0$.
+The weak survival count gives the upper bound.
 
 In \cref{theorem_e_long_parity_words}\textup{(3)(b)} we study the
 distribution of the next $\ell$ parities given the number of ones in
@@ -50,7 +56,7 @@ We estimate continuation probabilities up to factors of $2^{o(m)}$.
 \subsection{The number of free letters}
 
 Write $N$ for the word length, $M$ for the number of free letters
-at the start and $N(w)$ for the numerator of a word $w$. In a
+and $N(w)$ for the numerator of a word $w$. In a
 partition into $L$ blocks, $d_i$ is the length of block $i$ and
 $k_i$ its number of ones. In either base we use $Q$ for
 the modulus, $q$ for the width of a cell and $h=\log_2(Q/q)$ for
@@ -838,19 +844,36 @@ cancels the contribution of $q^{1/2}$ from smoothing.
 
 \subsection{One prescribed high residue}
 
+The first two applications below require only a free prefix.
+For first contact we will also prescribe a run of zeros inside
+a word. We therefore allow several intervals of free letters.
+Let
+\[
+ d_{\rm bin}=\tfrac12a_2(\lambda)
+     =\frac{\lambda(1-\lambda)}{\lambda^2+(1-\lambda)^2},
+ \qquad
+ \Phi_*(b)=\frac{(\sqrt{d_{\rm bin}-d_*}-\sqrt{d_{\rm bin}-b})^2}{d_*}
+ \quad(d_*\le b\le 2/5).
+\]
+By \cref{lem_rate_block_laws}, $d_{\rm bin}>3/7$. The loss $\Phi_*(b)$
+vanishes at $d_*$ and grows quadratically in $b-d_*$ near that
+point. This permits a small increase in the deadline when only
+an upper bound is needed.
+
 \begin{proposition}[Upper bound for one high residue]\label{prop_rate_upper}
-Fix $c\ge0$, $x_0\ge1$ and $0\le K\le cm$ as in
-\cref{def_cont_progressions}. Let $N=m+\ell$, $M=m$ or $M=N$,
-and $0<\ell\le d_*M$. Let $\mathbb P$ give the first $M$ letters of
-a word of length $N$ independent bias $\alpha\in[1/2,\lambda]$
-with the remaining letters prescribed. For the index $v$ modulo
-$2^N$ of \cref{lem_cont_index},
+Fix $c\ge0$ and a positive integer $s$. Take $x_0\ge1$ and
+$0\le K\le cm$ as in \cref{def_cont_progressions}. In a word of
+length $N=m+\ell$ with $\ell>0$, let the $M\ge1$ free positions
+form a union of at most $s$ intervals. Prescribe every other letter
+and give the free letters independent bias $\alpha\in[1/2,\lambda]$.
+Let $d_*\le b\le 2/5$ and $\ell\le bM$.
+For the index $v$ modulo $2^N$ of \cref{lem_cont_index},
 \[
  \mathbb P\bigl(\lfloor[v]_{2^N}/2^m\rfloor=z\bigr)
- \le 2^{-\ell+o(m)}
+ \le 2^{-\ell+M\Phi_*(b)+o(m)}
 \]
-uniformly in the progression, the bias, the lengths, the prescribed
-letters and $z\bmod 2^\ell$.
+uniformly in $b$, the progression, the bias, the lengths, the positions
+and values of the prescribed letters and $z\bmod 2^\ell$.
 \end{proposition}
 
 \begin{proof}
@@ -861,9 +884,13 @@ compensate, we increase its weight under a reference law and restore
 the original weight at the end.
 
 \emph{Selecting the blocks.}
-Apply \cref{lem_rate_partition} to the first $M$ letters with small
-$\epsilon>0$ and large $L_0$. For fixed $\epsilon,L_0$, there are
-only polynomially many choices of the partition, the block counts
+Since $M\le m+\ell$ and $\ell/M\le 2/5$, we have $N<2m$.
+Fix small $\epsilon>0$ and large $L_0$. If $M<\epsilon m$,
+probability at most one gives the required bound with error
+$\epsilon m$ in the exponent, since $\ell<M$. Otherwise concatenate
+the free letters in order and apply \cref{lem_rate_partition}
+to them. For fixed $\epsilon,L_0$, there are only polynomially
+many choices of the partition, the block counts
 $k_i$ and the ceilings of the deviations. Summing over the lists
 whose ceilings total at most $\epsilon M+L$ counts each word at
 least once. For each list the restrictions factor over blocks, and
@@ -871,26 +898,39 @@ least once. For each list the restrictions factor over blocks, and
 \[
  \sum_i E_i=O(\epsilon m+L\log_2(m+1)).
 \]
-Temporarily fix the words in the last two blocks. At the end we sum
-over these choices with total weight at most one. Each remaining
-coefficient has order $2^{N-s_i}\ge\max(2^{d_i},3^{k_i})$ because
+Temporarily fix the words in the last two blocks and in any block
+split by a prescribed interval. There are at most $s+1$ fixed
+blocks. At the end we sum over their choices with total weight at
+most one. Number all the blocks from one, including the fixed
+ones. For each remaining block the first letter is at position
+$s_i$ in the original word. The coefficient has order
+$2^{N-s_i}\ge\max(2^{d_i},3^{k_i})$ since
 \[
  N-s_i\ge d_i+2\lfloor M/L\rfloor\ge\theta d_i
 \]
-for large $m$, where $d_i$ is the block length and $\theta=\log_2 3$.
+for large $m$.
 
-Number the blocks from one. Among the remaining blocks, assign those
-with odd indices to group one and those with even indices to group
-two. Set $k_0=0$ and define
+Assign the remaining blocks with odd indices to group one and
+those with even indices to group two. Set $k_0=0$. For a binary
+block take
 \[
  h_i=\min\bigl(d_i,\theta(k_{i-1}+k_i)\bigr).
 \]
-The preceding block lies outside the group, so the increment of
-$J$ in \eqref{stopping_times_rates_forward} includes both counts,
-with just $k_1$ at $i=1$. The same widths work on every sublist.
+The increment of $J$ in \eqref{stopping_times_rates_forward} includes
+both counts, with just $k_1$ at $i=1$. For a ternary block we can
+take the larger width $h_i=\theta k_i$ directly in
+\cref{lem_rate_separation}. Indeed, the next block of the group
+starts at least $d_i+d_{i+1}\ge\theta d_i$ positions later. The
+same spacing holds to the end for the last retained block. These
+bounds hold on every sublist. With $L_1$ from \cref{lem_rate_partition}
+we have $d_i\ge\epsilon m/(2L_1)$ for large $m$. Thus a margin
+$\epsilon d_i$ suffices in \cref{lem_rate_separation}, using
+$\epsilon^2/(2L_1)$ for its first parameter. We impose the
+same total width condition $\sum_i\log_2 H_i\le\ell-\epsilon m$
+in both \cref{lem_rate_separation,prop_rate_group}.
 
 \emph{Changing the bias.}
-Write $p_b(d,k)=b^k(1-b)^{d-k}$ for the weight of one word.
+Write $p_\beta(d,k)=\beta^k(1-\beta)^{d-k}$ for the weight of one word.
 If $\theta k_i>d_i$, use the ternary law with reference bias
 $b_i=\lambda$. Otherwise use the binary law with the choice of
 $b_i\in\{\alpha,1/3\}$ that maximizes $p_{b_i}(d_i,k_i)$. In both
@@ -915,38 +955,80 @@ $p_\alpha(d_i,k_i)\le 2^{-d_i}$ and
 \]
 
 \emph{The comparison on adjacent blocks.}
-For $i\ge2$ we claim
+For a binary block $i\ge2$ with a free predecessor,
 \begin{equation}\label{stopping_times_rates_budget}
- A_{i-1}+A_i+\alpha_i h_i\ge d_*(d_{i-1}+d_i)-1 .
+ A_{i-1}+A_i+\alpha_i h_i\ge b(d_{i-1}+d_i)-1.
 \end{equation}
-If $h_i=d_i$, the inequality follows from $\alpha_i\ge 2d_*$ and
-$|d_i-d_{i-1}|\le1$, since both gains are nonnegative. This case
-determines the range. For a ternary block at bias $\alpha=\lambda$,
-the gain $A_i$ vanishes and $\alpha_i=47/71$. Two adjacent ternary
-blocks of equal length then give exactly $d_*=47/142$ per letter.
-
-If $h_i<d_i$, block $i$ is binary and $\alpha_i\ge4/5$. The
-left side of \eqref{stopping_times_rates_budget} is at least
+If $h_i=d_i$, use
+$\alpha_i\ge4/5\ge2b$ and $|d_i-d_{i-1}|\le1$.
+For $h_i<d_i$ the left side is
+at least
 \[
  (d_{i-1}+d_i)\log_2(4/3)
   +(k_{i-1}+k_i)\bigl(4\theta/5-1\bigr).
 \]
-Here $\log_2(4/3)>d_*$ since $2^{237}>3^{142}$, and
-$4\theta/5>1$ since $3^4>2^5$.
+Here $\log_2(4/3)>2/5\ge b$ and $4\theta/5>1$ since
+$2^8>3^5$ and $3^4>2^5$. We omit pairs meeting a fixed block.
+
+\emph{Changing the base on some ternary blocks.}
+Work in one group. Let $D$ be the total length of its ternary
+blocks, including any with a fixed predecessor. If $D>0$, put
+\[
+     z_i=\frac{\theta k_i}{d_i}-1,\qquad
+     \bar z=\frac1D\sum_i d_i z_i,\qquad a=d_*(1+\bar z),
+\]
+where the sum runs over these blocks. Their contribution to
+$\sum_i\alpha_i h_i$ is $2aD$. If $a\ge b$ this suffices.
+
+Suppose $a<b$. On switching a block to base two at the same
+bias $\lambda$, take $h_i=d_i$. Its contribution becomes $2d_{\rm bin}d_i$.
+By \cref{lem_rate_block_laws} we still have the requisite domination.
+The cost in the support bound is an increase of $z_i d_i$ in $E_i$.
+Choose the smallest $z_i$ first, up to the fraction
+\[
+                       f=\frac{b-a}{d_{\rm bin}-a}
+\]
+of the total length. For the calculation allow part of the last
+block. The mean of $z_i$ on the chosen portion, weighted by length,
+is at most $\bar z$. We remove at most $2afD$ from the original
+contribution $2aD$ and add $2d_{\rm bin} fD$. This gives at least
+\[
+             2D\big((1-f)a+fd_{\rm bin}\big)=2bD .
+\]
+The total increase in support costs is at most $f\bar zD$, where
+\[
+ \begin{aligned}
+ f\bar z&=\frac{(b-a)(a-d_*)}{d_*(d_{\rm bin}-a)}\\
+   &=\frac1{d_*}\left(
+       d_{\rm bin}-d_*+d_{\rm bin}-b-(d_{\rm bin}-a)
+            -\frac{(d_{\rm bin}-d_*)(d_{\rm bin}-b)}{d_{\rm bin}-a}\right)
+     \le \Phi_*(b)
+ \end{aligned}
+\]
+by the arithmetic and geometric mean inequality. Leave a partially
+chosen block in base three. This cannot increase the cost and
+loses at most $O(M/L)$ in the contribution. Thus the increase in
+$\sum_i E_i$ over both groups is at most $M\Phi_*(b)$.
 
 \emph{Combining the groups.}
 Let $A=\sum_i A_i$ over the retained blocks and use the weights
 $W_j=\sum_{i\text{ in group }j}\alpha_i h_i$ of
 \cref{prop_rate_group}. For either $j$, the adjacent pairs ending
-in group $j$ are disjoint and miss only $O(M/L)$ letters including
-the two fixed blocks. Summing \eqref{stopping_times_rates_budget}
-and using nonnegativity gives
+in group $j$ are disjoint and miss only $O_s(M/L)$ letters upon
+omitting pairs meeting a fixed block. Apply
+\eqref{stopping_times_rates_budget} at the original binary endpoints
+of the remaining pairs. At the original ternary endpoints we have
+a bound in total. The pairs ending there have combined length
+at most $2D+L$ since adjacent lengths differ by at most one.
+The estimate uses every retained ternary block in the group,
+even one with a fixed predecessor. Thus
 \[
- A+W_j\ge d_*M-O(M/L+L).
+ A+W_j\ge bM-O_s(M/L+L).
 \]
 With $Q=2^N$ and $q=2^m$ there are $2^\ell$ cells. The counts
-determine the coefficients and the contribution of the prescribed
-suffix. Include all constants in group one. Let $\mu_j$ be the
+and the temporarily fixed words determine all coefficients and
+the contribution of the prescribed letters. Include all constants
+in group one. Let $\mu_j$ be the
 measure on cell indices induced by group $j$ under the reference
 weights. To reach cell $z$, the two indices must sum to $z$ or $z-1$
 modulo $2^\ell$, since the lower bits produce at most one carry.
@@ -955,7 +1037,9 @@ For either sum $z'$, Cauchy--Schwarz gives
  \sum_y\mu_1(y)\mu_2(z'-y)\le\|\mu_1\|_2\|\mu_2\|_2 .
 \]
 
-Multiplication by $2^{-A}$ restores the original weights. Apply
+Multiplication by $2^{-A}$ restores the original weights.
+Omit choices of lists or fixed words giving zero mass. If the
+event is empty the claim is immediate. Otherwise apply
 \cref{prop_rate_group} with $\epsilon'=\epsilon$ and use
 $\sum_i d_i^2=O(m^2/L)$. Bounding the sum over the polynomially
 many lists by their number times the largest summand gives the
@@ -963,16 +1047,16 @@ following upper bound on the log probability, evaluated at a
 maximizing list.
 \[
  \begin{aligned}
- &-A-\tfrac12\sum_{j=1}^2\min(\ell,W_j)\\
+ &M\Phi_*(b)-A-\tfrac12\sum_{j=1}^2\min(\ell,W_j)\\
  &\qquad{}+O\bigl((\epsilon+L_0^{-1/2})m\bigr)
-         +O_{\epsilon,L_0}\bigl(\log_2(m+1)\bigr).
+         +O_{s,\epsilon,L_0}\bigl(\log_2(m+1)\bigr).
  \end{aligned}
 \]
 For each $j$,
 \[
- A+\min(\ell,W_j)=\min(A+\ell,A+W_j)\ge\ell-O(M/L+L),
+ A+\min(\ell,W_j)=\min(A+\ell,A+W_j)\ge\ell-O_s(M/L+L),
 \]
-since $A\ge0$ and $\ell\le d_*M$. This uses the gain $A$ just
+since $A\ge0$ and $\ell\le bM$. This uses the gain $A$ just
 once, half in each norm estimate. Let $m$ tend to infinity first,
 then let $\epsilon$ decrease to zero and $L_0$ tend to infinity.
 \end{proof}
@@ -1012,13 +1096,14 @@ does not establish optimality for the restricted blocks.
 
 One can see why the binary reference bias matters by taking
 $\alpha=1/2$ and two adjacent blocks of zeros. Then $h_i=0$.
-For a reference bias $b<1/2$ the gain per letter is
+For a reference bias $\beta<1/2$ the gain per letter is
 \[
- \frac{A_{i-1}+A_i}{d_{i-1}+d_i}=\log_2(2(1-b)).
+ \frac{A_{i-1}+A_i}{d_{i-1}+d_i}=\log_2(2(1-\beta)).
 \]
 Thus \eqref{stopping_times_rates_budget} requires
-$b\le 1-2^{d_*-1}$ as the lengths tend to infinity. The choice
-$b=1/3$ satisfies this restriction and gives $a_2(b)=4/5$.
+$\beta\le 1-2^{b-1}$ as the lengths tend to infinity. The choice
+$\beta=1/3$ satisfies this restriction for all $b\le2/5$ and
+gives $a_2(\beta)=4/5$.
 \end{remark}
 
 \begin{proposition}[Largest atom of the continuation law]
@@ -1032,7 +1117,8 @@ $1/2\le\alpha\le\lambda$ and $0\le\ell\le d_*m$,
 \end{proposition}
 
 \begin{proof}
-For $\ell>0$ take $M=m$ in \cref{prop_rate_upper} and prescribe $w$.
+For $\ell>0$ take $M=m$ and $b=d_*$ in \cref{prop_rate_upper}
+and prescribe $w$.
 By \cref{lem_cont_index}, a free word has continuation $w$ exactly
 when the index of the concatenation lies in cell zero. This gives
 the upper bound.
@@ -1253,13 +1339,14 @@ as required.
 
 \subsection{Choosing the two groups}\label{stopping_times_rates_groups}
 
-Both applications of \cref{lem_rate_match} use a base of length
+The applications of \cref{lem_rate_match} use a base of length
 $t$ and a first addition of length $s$, with $t,s$ comparable to
 $m$ and $t+s\le3m$. We read the letters forward for survival and
-backward for a prescribed continuation. In either order we divide
+first contact, backward for a prescribed continuation. We divide
 the base and the first addition into $L_0,L_1$ blocks, respectively.
-Within each section the block lengths differ by at most one. The
-original word weights have bias $\alpha\in[1/2,\lambda]$ throughout.
+Within each section the block lengths differ by at most one.
+The original weights have the same bias $\alpha\in[1/2,\lambda]$
+in the base and the first addition.
 
 \emph{Counts and products.}
 In each base block require every prefix count to differ from its
@@ -1402,7 +1489,7 @@ The weight of each such word is at least
 $2^{-NH_2(\alpha)-o(1)}$ since $\alpha\ge1/2$.
 
 For $N>m$ put $\ell=N-m\le d_*N$. Use \cref{prop_rate_upper}
-with $M=N$ at cell zero. Each word in this cell gives exactly
+with $M=N$ and $b=d_*$ at cell zero. Each word in this cell gives exactly
 one index in the progression. Dividing the cell mass bound by
 the minimum word weight gives
 \[
@@ -1943,3 +2030,409 @@ estimate for admissible events holds up to $\ell\le b_0m$ by
 \cref{thm_cont_e3_clause1}. The estimates for longer continuations
 do not give a relative error tending to zero.
 \end{remark}
+
+\subsection{First contact with a smaller start}\label{sec:rate_contact}
+
+For a positive integer $x>1$ let
+\[
+ H(x)=\min\{i\ge0:T^i x=T^j y\text{ for some }1\le y<x,\ j\ge0\}.
+\]
+Number all visits of $x$ to odd integers from zero. Let $B(x)$
+be the first index in this list at which the value lies on the
+orbit of some $1\le y<x$. Set $H(x)=B(x)=\infty$ if there is
+no contact.
+
+At a descent $T^D x<x$, the orbit meets that of $y=T^D x$ at
+time $D$, taking no steps from $y$. Contact can occur earlier
+because the smaller start may take any number of steps.
+
+\begin{samepage}
+\begin{theorem}[Two deadlines for first contact]\label{thm_rate_contact}
+Write $L=\log_2 X$ and for integers $u,v\ge0$ put
+\[
+ N=\max(u,\theta v),\qquad
+ \mathcal C=\{1<x\le X:H(x)>u,\ B(x)>v\}.
+\]
+Uniformly for $0\le N\le a_*L$, as $X\to\infty$,
+\[
+                   \log_2\#\mathcal C=L-\eta N+o(L).
+\]
+For every $\delta>0$ there is $c_\delta>0$ such that, apart from a
+fraction $O_\delta(X^{-c_\delta})$ of $\mathcal C$, the three
+numbers $H(x),\theta B(x),\tdown(x)$ are finite and belong to
+$[N-\delta L,N+\delta L]$.
+\end{theorem}
+\end{samepage}
+
+\begin{proof}
+Use binary logarithms. Upper bounds on log counts apply to
+nonempty sets. Write $D=\tdown(x)$, $H=H(x)$ and $B=B(x)$.
+Once two orbits meet, all subsequent
+visits are shared. If $H<\infty$, the first odd visit at or after
+$H$ follows at most finitely many halvings. Its index is the
+number of odd visits strictly before $H$, so $B=J_H(x)$.
+A descent at $D$ implies $H\le D$ and $\theta J_D(x)<D$ by
+\cref{def_state_offset_correction}. In particular
+\[
+                     \max(H,\theta B)\le D.
+\]
+The upper bound follows from \cref{theorem_e_long_parity_words}%
+\textup{(2)} at $\lfloor N\rfloor$.
+
+For the lower bound we first construct endpoints $T^n x$ for
+which every path from a smaller start takes nearly $n$ steps or
+more. We then choose the least positive integer whose orbit
+reaches each endpoint. No smaller start can share a visit on
+the way to that endpoint.
+
+Put
+\[
+ h=H_2(\lambda)=1-\eta,\qquad
+ \chi=\lambda\log\frac{\lambda}{1-\lambda},\qquad
+ \sigma_i(x)=\theta J_i(x)-i .
+\]
+Here $\chi-\eta=\log(1/(2(1-\lambda)))>0$. A word of length
+$M$ with $k$ ones has weight $2^{-hM+\chi(\theta k-M)}$ at
+bias $\lambda$.
+
+Fix an interval of $2^m$ consecutive positive integers.
+Among the first $n$ parities, prescribe every letter outside
+at most two fixed intervals of total length $M\ge1$. Let $A$
+count the starts that meet this prescription and have exactly
+$k$ ones among the free letters. Put
+\[
+          \ell=n-m,\qquad b_0=\max\{d_*,\ell/M\}.
+\]
+For $b_0\le 2/5$ and $A>0$, uniformly in the interval and the
+prescription,
+\begin{equation}\label{contact_cell_bound}
+ \log A\le hM-\ell-\chi(\theta k-M)+M\Phi_*(b_0)+o(m).
+\end{equation}
+Indeed for $\ell>0$, set $K=0$ and take $x_0$ at the start of
+the interval. Divide the bound for cell zero in
+\cref{prop_rate_upper} by the common weight of the free words
+with $k$ ones. For $\ell\le0$ each word occurs $2^{-\ell}$ times
+by \cref{lemma_parity_bijection} and the free words have total
+mass at most one.
+
+\smallskip
+\noindent\emph{Constructing endpoints.}
+Fix a sufficiently small $\rho>0$ and put
+\[
+ m=\lfloor L\rfloor-1,\quad q=\lfloor\rho m\rfloor,\quad
+ n=\lceil N\rceil+2q,\quad r=16q,\quad W=2^{m-2q}.
+\]
+We claim that at least $2^{E-o_\rho(m)}$ starts in
+$[2^m,2^{m+1})$, where
+\[
+                    E=m-q-\eta(n-q),
+\]
+have their first $q$ letters all one and satisfy
+\begin{equation}\label{contact_reference}
+ \begin{aligned}
+ \sigma_i(x)&=(\theta-1)q+o_\rho(m)        &&(q\le i\le n),\\
+ J_{n+j}(x)-J_n(x)&=j/2+o_\rho(m)    &&(0\le j\le r).
+ \end{aligned}
+\end{equation}
+Give the initial run probability one. Choose the remaining letters
+independently with bias $\lambda$ for the next $n-q$ letters and
+bias $1/2$ for the last $r$. Each word
+meeting \eqref{contact_reference} has weight
+$2^{-h(n-q)-r+o_\rho(m)}$. If $N\le m/2$, then $n+r\le m$ for
+small enough $\rho$. The prefix restrictions have probability
+$1-o(1)$ by \cref{lem_binomial_estimates}\textup{(iii)}, taking
+errors of order $m^{2/3}$. There are $2^{m-n-r}$ starts per word.
+
+For $N>m/2$ we adapt the binary matching step in the proof of
+\cref{prop_rate_barrier}. Put $b=\min(m,\lfloor N\rfloor)$ and
+divide $[2^m,2^{m+1})$ into intervals of length $2^b$.
+This choice keeps
+$n-b\ge 2q$ even for a deadline close to $m$. In each interval
+match the $n+r-b$ high bits of the index. Besides the fixed run
+the base has length $b-q$. The first addition has length
+$s=\lfloor(n-b)/2\rfloor$. The last addition consists of $n-b-s$
+letters of bias $\lambda$ followed by $r$ fair letters.
+Take $K=0$ and $x_0$ the left endpoint of the interval.
+Thus the cell width and the two digit moduli in
+\cref{lem_rate_match} are, respectively,
+\[
+                       2^b,\quad 2^s,\quad 2^{n+r-b-s}.
+\]
+
+The two group weights in \eqref{stopping_times_rates_weights}
+must exceed $s$ and $n+r-b$, respectively. Their main terms are
+\[
+   \tfrac12 a_2(\lambda)(b-q),\qquad
+   \tfrac12 a_2(\lambda)(b-q+s).
+\]
+Indeed the base and first addition have the same bias $\lambda$
+as in the barrier argument and $b,q,s$ are each comparable to $m$
+at fixed $\rho$. Put $w=(n-b)/b\le47/95+O(\rho)+O(1/m)$.
+Dividing the two margins by $b$ gives lower bounds
+\[
+ \frac37-\frac w2-O(\rho),\qquad
+ \frac37(1+w/2)-w-O(\rho)-O(1/m)
+\]
+by \cref{lem_rate_block_laws}. Both stay positive for small
+$\rho$, since even the second has value $53/1330$ at $w=47/95$
+before the errors.
+
+Before sampling each addition, fix the preceding block counts.
+Write the two contributions to the index as $2^bU$ and
+$2^{b+s}U'$. We need the low $s$ bits of $U$ and the low
+$n+r-b-s$ bits of $U'$. Given the lower bits, each such bit is
+the corresponding parity letter or its complement, as in the
+proof of \cref{prop_rate_barrier}. Each value has probability at
+least $1-\lambda>1/4$, including in the fair suffix.
+
+Require prefix errors at most $\varepsilon m$ in the first
+addition and at most $\epsilon' m$ separately in the two parts
+of the last. For fixed positive tolerances the failure probabilities
+are exponentially small by \cref{lem_binomial_estimates}\textup{(iii)}
+and a union bound. Apply \cref{lem_rate_match} with $\varsigma=1/4$
+and $\psi=0$. Choose the parameters in the order of
+\cref{stopping_times_rates_groups}, with $2L_1\varepsilon<\epsilon'$.
+After enlargement at fixed counts the errors in
+\eqref{contact_reference} are $O(\epsilon'm)+o(m)$ and the
+mass in cell zero is at least $2^{-(n+r-b)-O(\xi m)}$. At fixed
+$\rho$ take $\epsilon'$ and then $\xi$ arbitrarily small, taking
+$m$ sufficiently large for each choice. This gives
+\eqref{contact_reference} with mass at least $2^{-(n+r-b)-o_\rho(m)}$.
+Divide by the word weight and sum over $2^{m-b}$ intervals to obtain the claim.
+
+Call these starts reference starts. For $1\le i\le q$ we have
+$\sigma_i(x)=(\theta-1)i>0$. For $q\le i\le n$ positivity follows
+from \eqref{contact_reference} for large $m$. Thus $T^ix>x$ for
+$1\le i\le n$. Put $Y=T^nx$. Each subsequent step reduces the
+current value by at most a factor of two. The logarithmic correction
+in \cref{def_state_offset_correction} through time $n+r$ is
+$O((n+r)2^{r-m})=o(1)$. Hence
+\[
+ \log T^r Y\le m+(\theta-1)q-(1-\theta/2)r+o_\rho(m)
+              <m-2q
+\]
+by $16(1-\theta/2)>1+\theta$.
+
+\smallskip
+\noindent\emph{Excluding short arrivals.}
+Discard a reference if a smaller start can reach $Y$ in at most
+$n-\theta q-1$ steps. Restart such a path at its last value
+$w<x$ and let $t$ be the remaining duration. Thus $Tw\ge x$ and
+$t\le n-\theta q-1$. Write
+\[
+ R_i(u)=2^i3^{-J_i(u)}T^iu-u,\qquad
+ d=n-t,\quad a=J_n(x)-J_t(w).
+\]
+Since $w<x\le Tw$, we have $w\ge(2x-1)/3$. Every departure
+on either path is at least $x/2$. For $z=x,w$ the product
+formula in \cref{def_state_offset_correction} gives
+$R_i(z)=z(2^{\mathcal E_i(z)}-1)=O(m)$ up to arrival,
+since $\mathcal E_i(z)=O(m/x)$.
+Comparing the two expressions for $Y$ gives
+\[
+ \Gamma=3^a 2^{-d}
+      =\frac{w+R_t(w)}{x+R_n(x)}
+       \in[1/2,1+O(m2^{-m})].
+\]
+Hence $d\le\theta a+1$. Since $d\ge\theta q+1$, we have $a\ge q$.
+Take the first $i$ with
+$J_i(x)=a$. Then $q\le i\le n$ and
+\[
+ \Delta=d-i=\sigma_i(x)-\log\Gamma=(\theta-1)q+o_\rho(m)>0 .
+\]
+The integer $P=T^ix-2^\Delta w$ satisfies
+\[
+   2^{-\Delta}P=\Gamma(R_i(x)-R_n(x))+R_t(w)=O(m).
+\]
+Put $C=[-2^i3^{-a}P]_{2^n}$. Since $2^i\mid C$, the first $i$
+letters are unchanged by \cref{lemma_parity_bijection} and
+\[
+     T^i(x+C)=T^ix+3^a C/2^i\equiv 2^\Delta w\pmod{2^{n-i}}.
+\]
+As $n-i=\Delta+t$, the next $\Delta$ letters are zero and the
+final $t$ letters are those of $w$. The word still has
+$a+J_t(w)=J_n(x)$ ones.
+
+For fixed indices and $P$, these new starts lie in the translate
+by $C$ of the same interval of length $2^m$. They are distinct
+as integers even when $n<m$.
+Prescribe the initial $q$ ones and the inserted zeros. The free
+letters form at most two intervals with
+\[
+ M=n-q-\Delta,\qquad k=J_n(x)-q,\qquad
+ \theta k-M=\Delta+o_\rho(m).
+\]
+We have $M\ge (2-\theta)q+o_\rho(m)$. If $n>m$, then $M\gg m$ and
+\[
+ n-m-d_*M=(1-d_*)n-m+d_*(q+\Delta)\le 2q+4
+\]
+for large $m$ since $N\le a_*L$ and $\Delta<q$. Thus
+$b_0-d_*=O(\rho)$ and $M\Phi_*(b_0)=O(\rho^2m)$. There are only
+polynomially many choices of the indices and counts and
+$O(m2^\Delta)$ choices of $P$ for given indices. By
+\eqref{contact_cell_bound} the logarithm of the number discarded
+is at most the largest of the bounds
+\[
+ \begin{aligned}
+  &\Delta+hM-(n-m)-\chi\Delta+O(\rho^2m)+o_\rho(m)\\
+  &\qquad=E-(\chi-\eta)\Delta+O(\rho^2m)+o_\rho(m).
+ \end{aligned}
+\]
+This saves a positive multiple of $m$ for small fixed $\rho$.
+
+\smallskip
+\noindent\emph{Least ancestors.}
+Each endpoint comes from $O(m^2)$ references. Indeed
+$x=2^{-\sigma_n(x)}Y-R_n(x)$, with $O(m)$ choices of the count
+and error $O(m)$. Among the remaining endpoints, discard
+those reachable from a start below $W$. For each discarded
+endpoint choose such a path and let $w'$ be its last value below
+$W$ before arrival. Since $w'<W\le x$, the exclusion of short
+arrivals gives a remaining duration greater than $n-\theta q-1>N$.
+Until arrival every subsequent value is at least $W$, so $w'$ has
+not descended. For fixed $w'$ all candidate endpoints occur before
+the next visit below $W$. This visit comes within $r$ steps of the
+first candidate, leaving at most $r+1$ possible endpoints.
+Use \cref{theorem_e_long_parity_words}%
+\textup{(2)} with size $W$ and deadline $\lfloor(N/L)\log W\rfloor$.
+The log count removed is at most
+\[
+ (1-\eta N/L)(m-2q)+o_\rho(m)
+         \le E-cq+o_\rho(m)
+\]
+for an absolute $c>0$. In fact $E=m-\eta N-(1+\eta)q+O(1)$ and
+$2(1-a_*\eta)>1+\eta$.
+
+For each remaining $Y$ choose the least positive integer $y$
+whose orbit visits it. Then $W\le y\le x<Y$. Use the reference
+arrival if $y=x$ and otherwise any arrival from $y$. Its duration
+$t$ exceeds $n-\theta q-1$. No smaller start than $y$ can reach
+any site through this arrival, since it would then reach $Y$.
+Thus $H(y)>t$. The orbit stays at or above $y$ until arrival,
+so at time $j=\lceil N\rceil+1<t$ from $y$ the logarithmic
+correction gives
+\[
+       \theta B(y)\ge\theta J_j(y)\ge j-O(m/W)>N.
+\]
+Consequently $y\in\mathcal C$. For fixed $y$, the path drops below $W$
+within $r$ steps of the first retained endpoint it visits. Every
+later value then lies on an orbit from below $W$ and cannot be
+a retained endpoint. Thus there are at most $r+1$ endpoints per
+$y$.
+The polynomial losses leave $\log\#\mathcal C\ge E-o_\rho(m)$.
+Let $m$ grow and then let $\rho$ decrease to zero.
+
+\smallskip
+\noindent\emph{Concentration.}
+Fix $\delta>0$ and choose $\rho>0$ sufficiently small compared
+with $\delta$. For $D>N+\delta L$ test only at
+$n=\lfloor N+\rho L\rfloor$. Except for $x\le\sqrt X$,
+the logarithmic correction gives $\sigma_n(x)\ge-o(1)$.
+Cover $[1,X]$ by at most four intervals of length $2^m$.
+Apply \eqref{contact_cell_bound} with $M=n$ and
+$b_0=d_*+O(\rho)$. Summing over counts gives log count
+at most
+\[
+                  L-\eta N-\eta\rho L+O(\rho^2 L)+o_\rho(L).
+\]
+Both this and the omitted range through $\sqrt X$ save a positive
+multiple of $L$ in the exponent. This controls all three upper
+tails, including infinite values.
+
+If $i=H<N-\delta L$ on $\mathcal C$, we must have
+$N=\theta v$ and $\theta J_i(x)=\theta B>N$. With $M=i$,
+\eqref{contact_cell_bound} gives log count at most
+\[
+       L-\eta i-\chi(N-i)+o(L).
+\]
+For $i\le m$ we have $b_0=d_*$. For $i>m$, since $i\le a_*L$,
+we have $b_0-d_*=O(1/m)$, so $i\Phi_*(b_0)=O(1/m)$.
+As $\chi>\eta$, a linear saving
+remains after summing over $i$ and the possible counts.
+
+Finally omit the upper tail and the starts $x\le\sqrt X$. Then
+$0<H\le D=O_\delta(L)$ and the orbit stays at or above $x$
+through $H-1$. Thus
+\[
+            \theta B\ge\theta J_{H-1}(x)\ge H-1-o(1).
+\]
+If $\theta B<N-\delta L$, then $H<N-\delta L/2$ for large $X$.
+The lower tail estimate for $H$ therefore applies at half the
+tolerance. There is no lower tail for $D$. Dividing by
+$\#\mathcal C$ proves the assertion.
+\end{proof}
+
+\subsection{An upper bound beyond the matching range}\label{sec:rate_beyond}
+
+Each extra step subtracts $\eta$ from the main term in the bound
+for the logarithm of the count. Near $d_*$ the loss per letter
+in \cref{prop_rate_upper} is quadratic in $b-d_*$. We can thus
+improve the upper bound for starts that never descend.
+For an estimate at a longer deadline, see \eqref{floor_barrier}
+and the paragraph following it.
+
+\begin{samepage}
+\begin{corollary}[Infinite stopping time]\label{cor_rate_infinite}
+Let $\nu$ be the positive root of
+\begin{equation}\label{rate_infinite_root}
+ d_*(1-d_{\rm bin})\nu^2+\big(1-d_*(1+\eta)\big)\nu-\eta=0.
+\end{equation}
+Uniformly for $z\ge0$,
+\[
+   \#\{z<x\le z+X:\tdown(x)=\infty\}
+      \le X^{1-\nu+o(1)},\qquad
+             0.92491131<1-\nu<0.92491132.
+\]
+\end{corollary}
+\end{samepage}
+
+\begin{proof}
+For $d_*\le b\le 2/5$ put $n=\lfloor m/(1-b)\rfloor$.
+On the progressions of \cref{prop_rate_barrier}, let $A$ count
+the indices $u$ with $\tdown(x_0+3^Ku)>n$. We claim that
+\begin{equation}\label{rate_beyond_count}
+ \log_2\max(1,A)\le
+ \left(1-\frac{\eta-\Phi_*(b)}{1-b}\right)m+o(m)
+\end{equation}
+uniformly for $b$ in this interval and $0\le K\le cm$ at fixed $c$.
+
+Set aside the at most $2^{m/2}$ starts below $2^{m/2}$. The
+coefficient of $m$ on the right is at least $1-5\eta/3>1/2$.
+Every remaining orbit counted stays at or above $2^{m/2}$ through
+$n$. Thus $\theta J_n\ge n-o(1)$ by
+\cref{def_state_offset_correction}, so its word has weight at least
+$2^{-n(1-\eta)-o(1)}$ at bias $\lambda$. In \cref{prop_rate_upper}
+take $M=n$, $\ell=n-m\le bn$ and cell zero. Dividing the mass
+bound by the least word weight and including the omitted starts gives
+\[
+             \log_2\max(1,A)\le m-\eta n+n\Phi_*(b)+o(m),
+\]
+as asserted.
+
+To optimize this estimate, put $D=d_{\rm bin}-d_*$ and
+$u=\sqrt D-\sqrt{d_{\rm bin}-b}$. Completing the square using
+\eqref{rate_infinite_root} gives
+\[
+ \nu(1-b)+\Phi_*(b)-\eta
+   =(\nu+1/d_*)\left(u-\frac{d_*\nu\sqrt D}{1+d_*\nu}\right)^2 .
+\]
+The right side vanishes at
+\[
+                   b=d_{\rm bin}-\frac{D}{(1+d_*\nu)^2}.
+\]
+Indeed, the bounds on $\lambda$ and $\eta$ in the proof of
+\cref{theorem_e_long_parity_words}\textup{(2)} give
+\[
+ 0.435829776<d_{\rm bin}<0.435829777,\qquad
+ 0.050044472<\eta<0.050044473 .
+\]
+At a positive argument the polynomial in \eqref{rate_infinite_root}
+decreases in both $d_{\rm bin}$ and $\eta$. Substituting the lower endpoints
+at $0.07508868$ gives a negative value, and the upper endpoints
+at $0.07508869$ give a positive value. Thus the root lies between
+these arguments and the chosen $b$ lies in $(0.335,0.337)$.
+Finally, take $K=0$, $m=\lceil\log_2 X\rceil$ and
+$x_0=\lfloor z\rfloor+1$. This progression covers the interval.
+Every start that never descends survives the chosen deadline,
+so \eqref{rate_beyond_count} gives the result.
+\end{proof}

@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T05:25:40Z
-updated: 2026-12-04T05:25:40Z
+updated: 2026-12-24T11:12:54Z
 ---
 
 # What the linear floor gives at a named constant
@@ -97,6 +97,7 @@ between 5 and 6 because `(19/6)^3 < 32 < (16/5)^3`. So the least odd
 element is 1, 3 or 5, and the orbits of 3 and 5 reach 1. The working
 text argued in this way. The card of L13553 has the case `c = 1/2`,
 where the bound is 1.
+[[research/consequences_of_joined_claims|The joint deduction gives the same conclusion for `c_0 + 2^(-42) <= c <= 1/2`]]. It uses the computation below `2^40` and establishes the equivalence of the floors in that range.
 
 **What it says.**
 

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T18:20:00Z
-updated: 2026-12-19T06:00:21Z
+updated: 2026-12-24T11:56:11Z
 ---
 
 # theory/g0_cycles/L372_area1_shell/_proof
@@ -244,12 +244,10 @@ single-unit regime argument
 ([[research/g0_cycles/area1_shell_l372/doors/two_defect_frontier/_index|door]]).
 The 92.8/76.0 percent figure for the single-unit mechanism's partial
 coverage of the area-2 strata at j = 7/8 has no runnable derivation and
-is unsupported (see the door); the family is
-attacked whole, at every convergent level j >= 4 and for letter-valid
-words at j = 3, by
-[[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576]]'s
-staircase-normalization dossier, open on the ledger: a candidate
-proof whose one independent audit is filed and ungraded.
+is unsupported (see the door). For every convergent level j >= 4,
+and for positive gaps at j = 3, [[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576]] excludes the whole
+family at tier 0 by the two-position result of [[theory/g0_cycles/L15014_two_units_of_displacement/_index|L15014]].
+The ungraded audit concerns the separate staircase argument.
 
 ## 7. Overshoot theorems
 

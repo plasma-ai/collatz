@@ -612,3 +612,1650 @@ exactly when there are no escaping components. If the supremum
 of the absolute differences for all returns tended to zero, this
 would also exclude additional cycles. The argument does not
 establish that convergence.
+
+\subsection{Two windows of inverse mass}\label{sec:mass_windows}
+
+On an escaping component the increment tends to zero at every
+fixed site. To detect the mass that escapes, Subbarao
+\cite[Theorems~3.1 and~4.1]{subbarao2026mass} compares
+two averages of the increments, keeping the target labels. We
+approximate the two averages on each cycle by the same uniform
+measure. On each escaping component we use uniform measures on
+disjoint segments of one ray.
+
+We again include all positive odd sites. Let $P_Y$ set entries
+above $Y$ to zero and let $Q$ delete the site $1$. For integers
+$n,w\ge1$ define
+\[
+ V(n,w,Y)=P_Y\frac{M_{n+w}-M_n}{w},\qquad
+ B_b(n,w,Y)=Q L_0^b V(n,w,Y)\quad(b\ge0).
+\]
+Here $b$ is an integer. Since $S1=1$, we have $Q L_0^b Q=Q L_0^b$.
+Thus we may also delete $1$ before the extra steps. Write $\mathcal P f$
+for the vector of sums of $f$ over the odd sites in each component.
+The norm $\|\cdot\|_1$ sums absolute values, over sites or over
+components according to the argument.
+
+\begin{theorem}[Averages of successive increments]\label{mass_windows}
+Suppose that as $n\to\infty$,
+\[
+             w\to\infty,\qquad Y\le3^n,\qquad
+             Y(3/2)^{-n-w}\to\infty .
+\]
+On a cyclic component $C$ let $\pi_{C,n,w}$ be uniform on the
+$k_C$ odd sites of the cycle. On an escaping component take the
+uniform measure on $z_{C,j}$ for $n\le j<n+w$. Then
+\begin{equation}\label{mass_window_shape}
+ \left\| V(n,w,Y)-\kappa\sum_C d_C\pi_{C,n,w}\right\|_1\to0.
+\end{equation}
+For two such windows with disjoint date intervals write $B_b,B'_b$
+for the two vectors after the same number $b$ of further steps.
+Uniformly in $b$,
+\[
+ \|B_b\|_1\to\kappa(1-\rho),\qquad
+ \tfrac12\|B_b-B'_b\|_1\to\kappa\delta_e,\qquad
+ \sum_y\min\{B_b(y)^+,B'_b(y)^+\}\to\kappa\delta_c ,
+\]
+where $u^+=\max(u,0)$.
+
+For $Y=3^n$ the component totals satisfy a faster estimate, even
+for $w=1$. For $n\ge12$, $I=\lfloor n/5\rfloor$ and
+$X=\lfloor(4/3)^n\rfloor-1$, put
+\[
+ \epsilon_n=\frac{2^{I+1}-1}{3\lfloor X/2\rfloor}
+                 +\sum_{i>I}\|\psi_i(0)\|_1.
+\]
+For $1\le w\le n$ and every $A>0$,
+\begin{equation}\label{mass_component_rate}
+ \left\|\mathcal P V(n,w,3^n)-\kappa(d_C)_C\right\|_1
+                 \le\epsilon_n\ll_A n^{-A}.
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+For $j\ge n$ the projection $P_Y$ removes $\beta_{j+1}$. By
+\eqref{mass_expansion}, each source $\psi_i(0)(x)$ contributes
+its weight times the vector
+\[
+       \frac1w\sum_{\substack{n\le j<n+w\\j\ge i}}
+                         P_Y\boldsymbol\delta_{S^{j-i}x}.
+\]
+Its norm is at most one. For fixed $i,x$ and large $n$ all $w$
+terms occur and none is cut off, since $Sx+1\le(3/2)(x+1)$.
+By then the orbit is on its cycle or chosen ray. On a cycle, the
+incomplete lap costs at most $2k_C/w$ in the first norm. On a ray,
+the shift of the index interval by $L(x)-i$ costs at most
+$2|L(x)-i|/w$. We can therefore replace the vector by
+$\pi_{C,n,w}$ with error tending to zero for each fixed source.
+Absolute summability in \cref{mass_source} and the component
+identity \eqref{mass_component} give \eqref{mass_window_shape}.
+
+The operator $Q L_0^b$ contracts the first norm. It removes the
+limiting contribution from the component of $1$, preserves each
+other uniform cycle measure and translates both ray segments by
+$b$. They remain disjoint. Hence the two norms give the stated
+limits. The negative parts have vanishing mass, and for nonnegative
+$u,v$ we have $2\min(u,v)=u+v-|u-v|$. This gives the overlap.
+With different shifts the ray segments could overlap as well.
+
+Now group the sites by component. For each source the vector
+above projects to a fraction of a single unit vector. The loss
+is at most one and is zero for $i\le I$, $x\le X$, since
+$(3/2)^{2n}(X+1)\le3^n$. We need only bound the early sources at
+sites $y>X$. Here $X\ge3^I$, since $(4/3)^n/3^{n/5}$ increases
+and exceeds two at $n=12$. The periodic recursion in
+\cref{mass_source} gives
+\[
+           \psi_i(0)(y)=((L_0-W)\beta_i)(y)\qquad(0\le i\le I).
+\]
+At $i=0$ this uses $Wh=h+\beta_1$ on the indicated tail.
+Every parent $x$ of such a site exceeds $X/2$, and
+$|\beta_i(x)|\le2^i/x$. Consequently
+\[
+ \sum_{y>X}|\psi_i(0)(y)|\le
+ \sum_{x>X/2}\frac{2^i}{x(3x+1)}
+ \le\frac{2^i}{3\lfloor X/2\rfloor}.
+\]
+Summing gives \eqref{mass_component_rate}, since $2^{1/5}<4/3$
+and \cref{mass_source} bounds the tail in $i$ to arbitrary order.
+This rate for totals requires no uniform bound on meeting times.
+\end{proof}
+
+For a single window the split can be made by height
+\cite[(3.3)]{subbarao2026mass}. Take $\tau>0$ with $\tau\to0$
+and $w\tau\to\infty$. Then
+\[
+ \sum_y(B_b(y)-\tau)^+\to\kappa\delta_c,\qquad
+ \sum_y\min\{B_b(y)^+,\tau\}\to\kappa\delta_e
+\]
+uniformly in $b$. Both functions of an entry are $1$-Lipschitz.
+In the approximation \eqref{mass_window_shape}, after applying
+$Q L_0^b$, each moving atom is at most $\kappa/w$. Each fixed
+cycle atom contributes its mass in the limit to the first sum.
+The cycle masses are summable.
+
+For fixed $n,w,Y$, the positive mass
+$R(b)=\sum_y B_b(y)^+$ decreases weakly with $b$, since incoming
+values add before we take positive parts. For $n\ge12$,
+$1\le w\le n$ and $Y=3^n$, sum over the sites whose orbits
+miss $1$. They form a union of components preserved by $S$, so
+\eqref{mass_component_rate} gives
+\[
+                  \kappa(1-\rho)\le R(b)+\epsilon_n .
+\]
+For $w\to\infty$, $R(b)\to\kappa(1-\rho)$ uniformly in $b$.
+Thus for any sequence of shifts $b_n$, we have
+$\liminf_{n\to\infty} R(b_n)=0$ if and only if every positive
+integer visits $1$
+\cite[Corollary~5.1]{subbarao2026mass}.
+
+\subsection{How many starts suffice?}\label{sec:mass_cutoff}
+
+Even the single target $y=1$ receives mass from infinitely many
+starts at each date $j\ge1$. For adjacent windows of length
+$\lfloor\sqrt n\rfloor$, restricting the starts to
+$x\le2^{n+n^{2/3}}$ gives a vanishing error in both averages.
+At $X=2^{n+O(\sqrt n)}$ the error in total mass stays bounded
+away from zero.
+
+Put
+\[
+ w=\lfloor\sqrt n\rfloor,\qquad j_a=n+aw\quad(a=0,1,2),
+ \qquad Y=(3/2)^{n+3w}.
+\]
+Write $V_a=V(j_a,w,Y)$ for $a=0,1$. These windows satisfy the
+hypotheses of \cref{mass_windows} for all large $n$. In both
+endpoint sums for $V_a$ keep only odd starts
+$x\le 2^{n+t\sqrt n}$, and denote the resulting vector by
+$V_a(t)$. Include the site $1$.
+
+\begin{theorem}[Cutoff for the starts]\label{mass_cutoff}
+For $a=0,1,2$ put $c_a=3(\theta-1)+(2-\theta)a$, where
+$\theta=\log_2 3$. For $a=0,1$ set
+\[
+ G_a(t)=\frac{\ln2}{2}
+        \int_{c_a}^{c_{a+1}}\Phi\left(\frac{t-u}{\sqrt2}\right)\,du .
+\]
+Uniformly for real $t$,
+\[
+              \left\|\mathcal P V_a(t)-G_a(t)(d_C)_C\right\|_1=o(1).
+\]
+For any real sequence $t_n$,
+\[
+           \|V_a(t_n)-V_a\|_1\to0
+             \quad\Longleftrightarrow\quad t_n\to+\infty.
+\]
+At $t_n=n^{1/6}$ the last norm is $O_A(n^{-A})$
+for every $A>0$.
+\end{theorem}
+
+\begin{proof}
+In the block $2^b\le x<2^{b+1}$ the reciprocal weight of any set
+is at most twice its probability under the uniform law through
+$2^{b+1}$. We use this bound for exceptional sets, retaining only
+odd starts in the sums.
+
+\smallskip
+\noindent\emph{Away from the transition.}
+For $b\to\infty$ and $b^{1/3}\le D\le b$ we have
+\begin{equation}\label{mass_window_walk}
+     |J_s(x)-s/2|\le D/16\qquad(0\le s\le5b/2)
+\end{equation}
+except for weight $O_A(b^{-A})+O(\exp(-cD^2/b))$ with an
+absolute $c>0$. Indeed, apply \cref{fair_walk_coupling} at
+$v=b+1$, $r=b/4$. After the centered count first
+crosses either boundary $\pm D/32$, the probability of ending on
+the same side of that boundary is at least one half by symmetry.
+Thus by \cref{lem_binomial_estimates}\textup{(iii)} the probability
+of a deviation above $D/32$ up to $5b/2$ is at most
+$4\exp(-cD^2/b)$. On the complementary event the walk stays
+above $r$ since $1-5\gamma/2-\theta/32>1/4$. The count error
+in \eqref{fair_walk_coupling_count} is $O(b^{1/4})$.
+Moreover, on \eqref{mass_window_walk},
+\[
+ \log_2 T^s x\ge b-s+\theta J_s(x)>b/3
+                      \qquad(0\le s\le5b/2).
+\]
+Hence the total addition to the logarithm from the odd steps
+up to this time is $O(b2^{-b/3})$.
+
+Fix $R\ge32$. For $n+R\sqrt n\le b<3n$ take $D=b-n$ and
+$s=2n+\lfloor D/2\rfloor$. Under \eqref{mass_window_walk},
+$J_s>j_2$. Thus $H_{j_a}\le s$ and for each of the three dates
+\[
+      S^{j_a}x\ge 2^b3^n2^{-s}\ge(3/2)^n2^{D/2}>Y .
+\]
+If $b\ge3n$ and $S^{j_a}x\le Y$, then $H_{j_a}>b$ for all large
+$n$ since $Y<3^n$. At most $j_2$ of the first $b$ steps are odd.
+By \cref{lemma_parity_bijection}, the reciprocal weight of such
+starts is bounded by
+$2^{j_2}(3/4)^b$, using the moment $\E 2^{-J_b}$ on a full block.
+The sum over $b\ge3n$ is exponentially small.
+
+For $w/2\le b\le n-R\sqrt n$ take $D=\min(b,n-b)$ and
+$s=2b+\lfloor D/2\rfloor$. Now $J_s<n$ and $s-J_s\ge b+D/8$
+on \eqref{mass_window_walk} for all large $n$. Consequently
+\[
+   \frac{T^s x}{(3/2)^{J_s}}
+       \le 2^{b+1-(s-J_s)+o(1)}\le 2^{1-D/8+o(1)} .
+\]
+Each remaining odd departure multiplies the site plus one by
+$3/2$, and each even departure decreases it. It follows that
+$S^{j_a}x+1\le(3/2)^{j_a}$ for all large $n$. For $b<w/2$ the
+direct bound $(3/2)^{j_a}(x+1)\le Y$ suffices. For each such
+start the target is at most $Y$ at all three dates. The endpoints
+belong to the same component, so their contributions to each
+component sum cancel.
+
+Summing the exceptional weights and dividing by $w$ therefore
+costs
+\[
+             O_A(n^{-A})+O(\exp(-c'R^2))
+\]
+for $32\le R\le n^{1/6}$. Indeed, below $b=n/2$ the exponential
+terms are $O(\exp(-cb))$. Above it, sum the Gaussian tail in
+$(b-n)/\sqrt n$. For the upper tail alone we have bounded the
+whole first norm of the discarded contributions, before grouping
+by component.
+
+\smallskip
+\noindent\emph{The transition.}
+Consider any sequence of blocks with $(b-n)/\sqrt n\to z\in\R$.
+For each date $j=j_a$, on odd starts in the block the pair
+\[
+                \left(\frac{H_j-2j}{\sqrt{2n}},\, C(x)\right)
+\]
+has limiting law the product of the standard normal law and
+$(d_C)_C$. Here $C(x)$ denotes the component of $x$. We justify
+this assertion also with probabilities proportional to $1/x$.
+
+First take uniform starts through $2^v$ with $v=b+O(1)$, without
+requiring oddness. For $s=2j+O(\sqrt n)$,
+\cref{fair_walk_coupling} with $r=b/4$ replaces $J_s$ by the fair
+count $A_s$ up to $o(\sqrt n)$ in probability, as in the proof of
+\eqref{mass_window_walk}. On success $x$ and the restart $x'$
+have the same component since their orbits meet. Given the bits,
+$x'$ is uniform through $2^{v_\tau}$ and $v_\tau>b/4-1$.
+The component law under this conditional distribution tends in
+total variation to $(d_C)_C$ by \cref{landing_law}. This uses
+the conditional law before discarding failures. The binomial
+limit in \cref{lem_binomial_estimates}\textup{(ii)} therefore
+holds jointly with the independent limiting component.
+
+For even starts use $J_s(2x)=J_{s-1}(x)$ and $C(2x)=C(x)$.
+Subtraction gives the same limit on odd starts. Subtracting two
+prefix counts gives it on each fixed relative subinterval of the
+block. Step function approximation of $1/u$ on $1\le u\le2$
+therefore gives it under reciprocal weights as well. Finally, on
+odd starts $H_j\ge s$ exactly when $J_s\le j$. Taking
+$s=2j+\lfloor u\sqrt{2n}\rfloor$ proves the asserted joint limit.
+
+With probability tending to one $H_j\le5b/2$, and our height
+bound makes the logarithmic correction $o(1)$. Thus
+\[
+    \log_2 S^j x=\log_2 x+\theta j-H_j+o(1).
+\]
+It follows that the vector of reciprocal weights in the block
+with $S^j x\le Y$, summed by component, tends in first norm to
+\[
+           \frac{\ln2}{2}\,
+           \Phi\left(\frac{c_a-z}{\sqrt2}\right)(d_C)_C .
+\]
+The factor $\tfrac12\ln2$ is the odd reciprocal mass of a block
+in the limit. The convergence in first norm follows by keeping
+finitely many components of arbitrarily large total density.
+
+The estimate holds uniformly for $(b-n)/\sqrt n$ in a compact
+interval by the sequence argument. Subtract the two endpoints,
+divide by $w$ and take Riemann sums up to $t$. A partial block
+costs $O(1/w)$. The two tail bounds make the error uniform in $t$.
+Integrating the difference of the normal distribution functions
+over $z\le t$ gives $G_a(t)$ by changing the order of integration.
+
+Finally $G_a$ is strictly increasing from zero to
+$(2-\theta)(\ln2)/2=\kappa$. The total sum of $V_a$ tends to
+$\kappa$ by \eqref{mass_window_shape}. Hence convergence in first
+norm requires $t_n\to+\infty$. The upper tail proves sufficiency
+and the stated error bound, allowing for a partial final block.
+\end{proof}
+
+\begin{corollary}[Size of the omitted mass]\label{mass_cutoff_rate}
+For $a=0,1$ and $t=t_n\to+\infty$ with $t=O(\sqrt{\ln n})$,
+\[
+ \|V_a(t)-V_a\|_1\sim
+      \frac{\ln2}{\sqrt\pi}\,
+      \frac{\exp(-(t-c_{a+1})^2/4)}{(t-c_{a+1})^2}.
+\]
+For arbitrary $t_n$, the error is $O_A(n^{-A})$ for every $A>0$
+if and only if $t_n/\sqrt{\ln n}\to+\infty$.
+\end{corollary}
+
+\begin{proof}
+Write $E_a(t)$ for the omitted reciprocal weight at date $j_a$
+with target at most $Y$, divided by $w$, for $a=0,1,2$. We show that
+\[
+ E_a(t)\sim\frac{\ln2}{2} F_a(t),\qquad
+ F_a(t)=\int_t^\infty \Phi\left(\frac{c_a-z}{\sqrt2}\right)\,dz
+\]
+in the indicated range. We need relative errors for these tails.
+
+Fix a large constant $K$. In a block with $z=(b-n)/\sqrt n$ and
+$0\le z\le K\sqrt{\ln n}$, put
+\[
+         s=\lfloor b+\theta j_a-\log_2 Y\rfloor
+           =2j_a+(z-c_a)\sqrt n+O(1).
+\]
+Except for weight $O_A(n^{-A})$ for every $A>0$, the event
+$S^{j_a}x\le Y$ for odd starts lies between
+$J_{s+3}\le j_a$ and $J_s\le j_a$. Indeed the correction is
+$o(1)$ by \eqref{mass_window_walk} with $D=b$, and $H_{j_a}\le5b/2$
+there for large $n$ since $J_{\lfloor5b/2\rfloor}>j_a$.
+
+For uniform starts through $u2^b$, $1/2\le u\le2$, the coupling
+bounds either count by a fair binomial count with error
+$O(n^{1/4})$ except with probability $O_A(n^{-A})$. This holds
+also with the time decreased by one. The bounding binomial
+probabilities all equal
+\[
+                (1+o(1))\Phi((c_a-z)/\sqrt2)
+\]
+uniformly. In fact the standardized thresholds differ from
+$(c_a-z)/\sqrt2$ by $O_K(n^{-1/4})$. Apply
+\cref{lem_binomial_estimates}\textup{(ii)} within
+$H\sqrt{\ln n}$ standard deviations for a sufficiently large
+fixed $H=H(K)$. There the relative error tends uniformly to zero,
+and the normal density varies by a factor $1+o(1)$ across a mesh
+interval. The two tails beyond this range are negligible by
+the exponential bounds for the binomial and the normal law.
+The retained probability is at least a fixed inverse power of
+$n$, and the shifts cost a relative $o(1)$ since
+$\varphi(v)/\Phi(v)\ll1+|v|$.
+
+Subtracting even starts and the lower prefix, as in the preceding
+proof, now gives for each fixed relative subinterval
+$[u_1,u_2]\subset[1,2]$ of positive length a count asymptotic to
+\[
+         (u_2-u_1)2^{b-1}\Phi((c_a-z)/\sqrt2).
+\]
+Approximating the reciprocal weight by step functions gives the
+full block mass with relative error $o(1)$. Summing the blocks
+amounts to integrating the decreasing normal tail on a mesh of
+size $1/\sqrt n$. The initial partial block and the corresponding
+integration error cost $O(\Phi((c_a-t)/\sqrt2)/w)$.
+
+To compare the errors, set $v=(t-c_a)/\sqrt2$. Then
+\[
+ F_a(t)=\sqrt2\int_0^\infty u\varphi(v+u)\,du
+       \sim\frac{2}{\sqrt\pi}\,
+             \frac{\exp(-(t-c_a)^2/4)}{(t-c_a)^2},
+\]
+by scaling $u$ by $1/v$. In particular the initial error is
+$O((1+t)F_a(t)/w)$. Given an upper bound on $t/\sqrt{\ln n}$,
+choose $K$ sufficiently large. The upper tail estimate in
+\cref{mass_cutoff} and the normal tail beyond $K\sqrt{\ln n}$
+then cost $o(F_a(t))$. Thus $E_a(t)\sim(\ln2)F_a(t)/2$.
+
+Since $c_{a+1}>c_a$, $E_a(t)=o(E_{a+1}(t))$. The triangle
+inequalities put the norm between $E_{a+1}(t)-E_a(t)$ and
+$E_{a+1}(t)+E_a(t)$. This gives the asymptotic. For the last
+assertion, the upper tail estimate gives sufficiency. Necessity
+follows from \cref{mass_cutoff} and the asymptotic on any
+subsequence with bounded $t_n/\sqrt{\ln n}$.
+\end{proof}
+
+\subsection{Counting sites above a mass threshold}\label{mass_counts}
+
+We now include $1$ among the starts and targets and discard the
+site labels. Throughout this subsection $x,y$ are positive odd
+integers and $t$ denotes a mass threshold. We use the same starts
+and targets at two consecutive dates. For $n\ge1$ and $j=n,n+1$ put
+\[
+ A_{j,n}(y)=\frac1\kappa
+       \sum_{\substack{x\le8^n\\ S^jx=y}}\frac1x,\qquad
+ A^\circ_{j,n}(y)=\frac1\kappa
+       \sum_{\substack{x\le8^n\\ \tau_y(x)=j}}\frac1x .
+\]
+For $t\ge0$ write
+\[
+ K_n(t)=\#\{y\le3^n:A_{n+1,n}(y)>t\}
+         -\#\{y\le3^n:A_{n,n}(y)>t\},
+\]
+and define $K_n^\circ$ using $A^\circ$ in place of $A$.
+For example, at $n=1$ the possible starts are $1,3,5,7$.
+After one return, $1$ and $5$ are at $1$. After two, $3$ has
+joined them. The mass there rises from $6/(5\kappa)$ to
+$23/(15\kappa)$, so this site contributes the indicator of
+$[6/(5\kappa),23/(15\kappa))$ to $K_1$. A decrease contributes
+the negative of an interval indicator.
+
+\begin{theorem}[Two scales for the counts]\label{mass_count_law}
+Let $K(t)$ count the escaping components $C$ with $d_C>t$, for
+$t>0$. Then for each $R>0$,
+\[
+ \int_0^R |K_n(t)-K(t)|\,dt\longrightarrow0,\qquad
+ \int_0^\infty |K_n^\circ(t)-K(t)|\,dt\longrightarrow0 .
+\]
+For every bounded continuous $f$ on $[0,\infty)$,
+\begin{equation}\label{mass_scaled_counts}
+ \lim_{n\to\infty}\int_0^\infty f(t/n)K_n(t)\,dt
+   =\delta_e f(0)+\sum_{C\ {\rm cyclic}}d_C f(d_C/k_C).
+\end{equation}
+Moreover, $\int_0^\infty|K_n(t)|\,dt\to1$.
+\end{theorem}
+
+Thus the jumps of $K$ give the escaping component densities
+with multiplicity. At a positive atom $s$ in \eqref{mass_scaled_counts},
+the mass divided by $s$ counts the odd cycle sites in the components
+with $d_C/k_C=s$. Components with the same ratio contribute to the
+same atom.
+
+\begin{proof}
+Write $I(a)=\ind_{[0,a)}$. The identity
+$\|I(a)-I(b)\|_1=|a-b|$ lets us estimate the error of a count
+by the mass omitted from the sum.
+
+\smallskip
+\noindent\emph{Removing the bound on starts.}
+If $2^b\le x<2^{b+1}$ with $b\ge3n$ and $S^jx=y\le3^n$,
+then $2^{H_j(x)}y>3^j x$, so $H_j(x)>b$. The first
+$H_j(x)$ steps contain exactly $j$ odd departures, so the first
+$b$ contain at most $j\le n+1$. Each residue modulo $2^b$
+occurs once in the interval and $1/x\le2^{-b}$.
+By \cref{lemma_parity_bijection}, the sum of $1/x$ over these
+starts is at most
+\[
+  \Pr\{B\le n+1\}\le 2^{n+1}\E[2^{-B}]
+            =2^{n+1}(3/4)^b,\qquad B\sim\mathrm{Bin}(b,1/2).
+\]
+The sum of these bounds for $b\ge3n$ is $8(27/32)^n$.
+We may therefore use
+$M_j(y)/\kappa$ and $F_j(y)/\kappa$ in the two counts at an
+exponentially small cost in $L^1(0,\infty)$.
+
+\smallskip
+\noindent\emph{Keeping finitely many sources.}
+At $y\le3^n$ the term $\beta_{n+1}$ vanishes. By
+\cref{mass_expansion,mass_source},
+\[
+ M_{n+1}(y)-M_n(y)=
+ \sum_{\substack{i\le n,\ x\\S^{n-i}x=y}}\psi_i(0)(x),
+ \qquad \sum_{i,x}|\psi_i(0)(x)|<\infty .
+\]
+Keep a finite set of sources with omitted absolute mass below
+$\kappa\epsilon$. For all large $n$ their images lie below $3^n$,
+since $Sx+1\le(3/2)(x+1)$. They occupy the sites $z_{C,n+q}$
+for a fixed finite set of pairs $(C,q)$, with $q=L(x)-i$.
+Distinct pairs give distinct sites. At all other $y\le3^n$ the
+sum of the $L^1$ norms of the individual contributions to the
+count with repeats is at most $\epsilon$. We use the full masses
+at the retained sites.
+
+\smallskip
+\noindent\emph{Nonperiodic sites.}
+Here first visits and all visits agree. Each retained nonperiodic
+site lies on an escaping ray once $n$ is large. At $z_{C,n+q}$
+the contribution to either difference tends in $L^1(0,\infty)$ to
+\[
+       I(a_{C,q-1}/\kappa)-I(a_{C,q}/\kappa)
+\]
+by the increasing sets in the proof of \cref{mass_levels}. The norm of
+this limit is $|\nu_{C,q}|/\kappa$. The sum of these norms over the omitted
+pairs is at most $\epsilon$. We can therefore sum the limits and
+then telescope over $q$ in each escaping component. Since
+$a_{C,q}$ tends to $\kappa d_C$ at $-\infty$ and to zero at
+$+\infty$, the sum is $\sum_C I(d_C)=K$ almost everywhere.
+In particular, $\int K=\delta_e$ by \cref{landing_law}\textup{(e)}.
+This gives the first term in \eqref{mass_scaled_counts} by
+dominated convergence.
+
+\smallskip
+\noindent\emph{Periodic sites, counting repeats.}
+Include the whole cycle of each retained periodic site. This adds
+only finitely many pairs, all below the cutoff for large $n$.
+At $z_{C,n+q}$ the two ends of the interval between the normalized
+masses, divided by $n$, both tend to $d_C/k_C>0$. Its signed length
+tends to $\nu_{C,q}/\kappa$ by \cref{mass_levels}. Thus the interval
+leaves every bounded set and contributes in the limit
+\[
+                \frac{\nu_{C,q}}{\kappa} f(d_C/k_C)
+\]
+to \eqref{mass_scaled_counts}. Summing by \eqref{mass_component}
+and letting $\epsilon\to0$ gives the cyclic term.
+On each complete cycle the difference of the two counts is
+nonnegative at every threshold, since $M_{n+1}(Sy)\ge M_n(y)$
+and $S$ permutes the sites. The discarded differences have
+norm at most $\epsilon$. As the nonperiodic contribution tends
+to $K\ge0$ in $L^1$, the negative part of $K_n$ tends to zero in
+$L^1$. Taking $f=1$ proves the assertion about the norm.
+
+\smallskip
+\noindent\emph{Periodic sites, counting first visits.}
+We show that their whole contribution tends to zero in $L^1$.
+In $F_{n+1}(y)-F_n(y)$ a source $(i,x)$ occurs exactly when
+$i+\tau_y(x)=n$ by \eqref{mass_visits}. For each source and date
+there is at most one such $y$. Each source makes only finitely many
+first visits to periodic sites, so the sum of absolute contributions
+there tends to zero by dominated convergence.
+
+At a periodic $y\le3^n$ the two boundary terms reduce to
+\[
+   \beta_{n+1}(y)-\beta_{n+1-k_C}(y)=-\beta_{n+1-k_C}(y),
+\]
+with negative indices interpreted as zero. We have
+\[
+           \sum_{i\ge0}\sum_{y\ {\rm periodic}}|\beta_i(y)|<\infty .
+\]
+Indeed, \cref{cor_periodic_points} bounds the count through $Y$
+by $O(Y^{1-\eta})$ for some $\eta>0$, which handles $i=0$.
+Choose $D>\max(2,1/\eta)$. For $i\ge1$, from $3^{i-1}$ to
+$2^{Di}$ use the estimate $O(i^{-4})$ per dyadic interval in
+the proof of \cref{mass_source}. Above $2^{Di}$ use
+$|\beta_i(y)|\ll 2^i/y$ and the count to obtain $O(2^{(1-D\eta)i})$.
+Each term of the double sum can occur only at $n=i+k_C-1$.
+This proves the required decay.
+\end{proof}
+
+\begin{corollary}[Exact counts and a quadratic criterion]\label{mass_count_tests}
+There is a countable compact set $E\subset[0,\infty)$ containing
+zero such that on each compact subset of $(0,\infty)\setminus E$
+we have $K_n^\circ=K$ for all sufficiently large $n$. Moreover,
+\begin{align*}
+ e_K&=\lim_{n\to\infty}\int_0^1 K_n(t)\,dt=\delta_e,\\
+ m_K&=\lim_{n\to\infty}\frac1n\int_0^\infty tK_n(t)\,dt\\
+    &=\lim_{n\to\infty}\frac1{2n}
+       \sum_{y\le3^n}\bigl(A_{n+1,n}(y)^2-A_{n,n}(y)^2\bigr)
+      =\sum_{C\ {\rm cyclic}}\frac{d_C^2}{k_C}.
+\end{align*}
+In $m_K\le(1-e_K)^2\le1$ the first equality holds exactly when
+there is no extra cycle, the second exactly when no orbit escapes.
+Thus $m_K=1$ if and only if every positive integer visits one.
+\end{corollary}
+
+\begin{proof}
+Use the exceptional set
+\[
+ E=\{0\}\cup\{d(y):y\ {\rm odd}\}
+       \cup\bigcup_{C\ {\rm escaping}}
+          \bigl(\{d_C\}\cup\{a_{C,q}/\kappa:q\in\Z\}\bigr).
+\]
+The last union has no further limit points except possibly zero,
+by \cref{mass_levels} and $\sum_C\sup_q a_{C,q}<\infty$.
+As $y$ grows, $d(y)$ tends uniformly to zero off the chosen rays
+and differs by $o(1)$ from $d_C$ on them by \cref{mass_uniform_first}.
+Thus $E$ is compact. Uniformly in $j$, as $y\to\infty$, the
+same theorem puts $F_j(y)/\kappa$ within $o(1)$ of
+$a_{C,m-j}/\kappa$ on a ray $y=z_{C,m}$ and of zero off the rays.
+For fixed $y$ we have $F_j(y)/\kappa\to d(y)$ as $j\to\infty$.
+Together with the cutoff estimate this puts all entries of both
+first-visit rows within $o(1)$ of $E$.
+On any closed interval of positive length in its complement the
+two integer-valued functions are therefore eventually constant
+in $t$. Convergence in $L^1$ forces agreement. A finite cover
+gives the uniform assertion.
+
+Since $K$ vanishes above one and $\int K=\delta_e$, convergence
+on $(0,1)$ gives $e_K=\delta_e$. For $m_K$, $\sup_y M_j(y)\ll j+1$ by
+\cref{mass_source}. Thus in \eqref{mass_scaled_counts} we may
+use $f(s)=s$ on a fixed interval containing all the scaled masses
+and extend it constantly beyond. Integrating each indicator gives
+the difference of squares. By \cref{theorem_b_densities,landing_law}
+each component has positive density and the densities sum to one.
+Hence
+\[
+  m_K\le\sum_{C\ {\rm cyclic}}d_C^2
+       \le\left(\sum_{C\ {\rm cyclic}}d_C\right)^2=(1-e_K)^2.
+\]
+With two or more cycles the sum of the squares is strictly less
+than the square of the sum. If the only cycle is the one through $1$,
+its odd period is one and both inequalities are equalities. Finally, $e_K=0$ excludes every
+escaping component by positivity.
+\end{proof}
+
+\subsection{Equal endpoints in a sample}\label{sec:endpoint_sample}
+
+Can we recover the escaping component densities in
+\cref{mass_count_law} from observations at one date? Draw $m$
+starts independently and keep only the sizes of the groups with
+equal endpoints. For example, if four
+endpoints are $7,5,7,1$, the sizes are $2,1,1$. Half the sample
+belongs to pairs and half to singletons. For the shortcut map,
+take the date
+$\lceil5\log_2 X\rceil$ and let $m/\sqrt{\log_2 X}$ tend to a
+positive constant. The limiting fraction in pairs detects escape.
+Taken together, the limiting fractions in groups of each fixed
+size determine all escaping component densities with multiplicity.
+
+Use the clocks of \cref{arrival_profile}. Fix relatively prime
+nonnegative integers $a,b$. Charge $a$ for an even departure and
+$b$ for an odd departure. Write $w_h(x)$ for the sum of
+the first $h$ charges, with $w_0(x)=0$.
+At integer date $n\ge0$ the observed state is
+\[
+  (T^h x,n-w_h(x)),\qquad w_h(x)\le n<w_{h+1}(x).
+\]
+Thus a step of cost $l$ occupies $l$ distinct states, with positions
+$0,\ldots,l-1$. We skip steps of cost zero. Every even run ends.
+A run of $h$ odd departures gives $T^h x+1=(3/2)^h(x+1)$, so
+$2^h$ divides $x+1$. Thus both parities occur infinitely often,
+the cumulative charge tends to infinity and the inequalities
+select a unique $h$. For $(a,b)=(1,1)$ the observation
+is just $T^nx$. For $(0,1)$ it is the $n$th iterate of $S$ applied
+to the odd part of $x$. On a cyclic component $C$ one lap has
+total charge $q_C=a(\ell_C-k_C)+bk_C$, since it takes $\ell_C$
+shortcut steps with $k_C$ odd departures.
+
+With $\theta=\log_2 3$ and $\gamma=1-\theta/2$, put
+\[
+ L=\log_2 X,\qquad P=b+a(\theta-1),\qquad Q=2^P,\qquad
+ A=\frac{a+b}{2\gamma},\qquad
+ B=\frac P{2\gamma}\sqrt{\frac L\gamma}.
+\]
+On each draw, choose an integer $x$ in $(X,QX]$ with probability
+proportional to $1/x$. The interval is $(X,2X]$ for the odd clock
+and $(X,3X]$ for the shortcut clock.
+
+List the group sizes in decreasing order, retaining ties and
+appending zeros. Let $R_j$ be the $j$th size divided by $m$ and
+let $U_r$ be the fraction of the sample in groups of size $r$.
+A group of size $r$ contributes $r/m$ to $U_r$. Write
+$\pi_i(t)=e^{-t}t^i/i!$ for $i\ge0$, with $\pi_0(0)=1$.
+
+\begin{theorem}[Group sizes at one date]\label{endpoint_sample}
+Suppose that $X,m\to\infty$ and
+\[
+ \frac{n-AL}{B}\longrightarrow z\in[-\infty,\infty],
+ \qquad \frac mB\longrightarrow c\in[0,\infty).
+\]
+Write $\alpha=\Phi(z)$, where $\Phi$ and $\varphi$ are the standard
+normal distribution function and density. The following limits hold
+in probability.
+\begin{enumerate}
+\item[\textup{(a)}] The sequence $(R_j)_{j\ge1}$ converges in
+supremum norm to the decreasing list containing $q_C$ copies of
+$\alpha d_C/q_C$ for each cyclic component $C$, padded with zeros.
+\item[\textup{(b)}] For each fixed $r\ge1$,
+\begin{equation}\label{endpoint_multiplicities}
+ U_r\ \longrightarrow\
+ (1-\alpha)\ind_{\{r=1\}}+
+ \sum_{E\ {\rm escaping}}d_E
+   \int_{-\infty}^z \varphi(u)\,
+          \pi_{r-1}\bigl(c d_E\varphi(u)\bigr)\,du .
+\end{equation}
+\end{enumerate}
+For fixed $c,z$ with $\alpha c>0$, the limits in \textup{(b)}
+determine the multiset of all escaping component densities, including
+multiplicity. Under the same condition the limit of $U_2$ is positive
+exactly when some orbit escapes.
+For $\alpha>0$ the limit of $R_{a+b+1}$ is positive exactly when
+there is a cycle other than $\{1,2\}$.
+\end{theorem}
+
+At the central date $n=\lfloor AL\rfloor$ the first term in
+\eqref{endpoint_multiplicities} accounts for half the sample,
+all in singletons in the limit. When $c=0$, even the escaping
+components contribute only to singletons, giving
+$U_1\to1-\alpha+\alpha\delta_e$.
+
+\begin{proof}
+\emph{The first visit with reciprocal sampling.}
+Write $p_y(j)$ for the probability that the first visit to a fixed
+site $y$ has cost $j$. This is a subprobability on the integers.
+We first show that with $g(j)=B^{-1}\varphi((j-AL)/B)$,
+\begin{equation}\label{endpoint_sample_visit}
+ \|p_y-d(y)g\|_1+B\|p_y-d(y)g\|_\infty\longrightarrow0 .
+\end{equation}
+Put
+\[
+ F_D(j)=D^{-1}\#\{x\le D:x\in P(y),\ w_{t_y(x)}(x)=j\}.
+\]
+Partial summation gives
+\[
+ p_y(j)\sum_{X<x\le QX}\frac1x
+   =F_{QX}(j)-F_X(j)+\int_X^{QX}F_D(j)\,\frac{dD}{D}.
+\]
+For $3\nmid y$, apply \cref{arrival_profile} for $X\le D\le QX$.
+The factor $\lfloor D\rfloor/D$ converting the uniform probability
+to $F_D(j)$ tends uniformly to one. For negative $j$ the count is
+zero and the Gaussian tail is negligible in both norms.
+The center $A\log_2(D/y)$ differs from $AL$ by $O_y(1)$, and
+the ratio of the two scales tends uniformly to one. Replacing the
+Gaussian by $g$ therefore costs $o(1)$ in the two norms combined,
+by uniform convergence on bounded standardized intervals and the
+Gaussian tail bound. The bounded periodic factor at a given $j$
+has the same value at the two endpoints. Its mean in the integral
+is one, since $\log_2 D$ traverses a full period. The normalizing
+sum tends to $\ln Q$. If $3\mid y$, the only starts visiting $y$ are
+$2^i y$ for $i\ge0$. Their total weight in this interval is
+$O(1/X)$ and $d(y)=0$. This proves \eqref{endpoint_sample_visit}.
+
+\emph{Choosing the targets.}
+Every component has positive density and the densities sum to one
+by \cref{theorem_b_densities,landing_law}. Keep finitely many
+components of total density at least $1-\epsilon$. Choose a site $y$
+of positive charge on each selected cycle. By \cref{odd_component_law}
+we can take a site $z_{E,i}$ on each selected odd ray \eqref{odd_ray}
+so late that the sum of $d_E-d(z_{E,i})$ is at most $\epsilon$.
+Starting at $z_{E,i}$, take the first site $y$ of positive charge
+along its shortcut orbit, possibly $z_{E,i}$ itself. Thus
+$P(z_{E,i})\subseteq P(y)\subseteq E$.
+By \eqref{endpoint_sample_visit},
+the probability of missing all selected targets is at most
+$2\epsilon+o(1)$.
+
+\emph{Before the visit.}
+For each selected target $y$ we have
+\begin{equation}\label{endpoint_cut_decay}
+ \max_{v:\ t_y(v)=K}d(v)\longrightarrow0\qquad(K\to\infty),
+\end{equation}
+where an empty maximum is zero and $K$ counts shortcut steps.
+Take $K$ greater than the length of the cycle through $y$, if any.
+Then $v$ lies off the cycle and every visitor to $v$ first reaches
+$y$ after passing through $v$. Fix $M$. For sufficiently large $K$
+every site up to $v$ on such a path exceeds $M$, since the finite
+first-visit times to $y$ from $1,\ldots,M$ are bounded. By
+\cref{lemma_reciprocal_bound_distinct_sites} the terminal marks satisfy
+\[
+ D_x^{(y)}=D_x^{(v)}D_v^{(y)}
+          =D_v^{(y)}+O(M^{-\beta})\qquad(x\in P(v)).
+\]
+Thus the marks of all starts in $P(v)$ lie in a closed interval
+$I_v$ of length $O(M^{-\beta})$. By \cref{first_visit_series},
+$d(v)\le\mu_y(I_v)$. Since $\mu_y$ is finite and atomless on a
+compact interval, the supremum of these masses tends to zero as
+$M\to\infty$. This proves \eqref{endpoint_cut_decay}.
+
+Fix $K$ larger than every retained cycle length. Discard visitors
+that have yet to reach $y$ and have fewer than $K$ shortcut steps
+left. Their first visit costs between
+$n$ and $n+K\max(a,b)$, so their probability tends to zero by
+\eqref{endpoint_sample_visit}. For any remaining state $(w,i)$
+before $y$, the path from $w$ specifies the site $v$ exactly $K$
+shortcut steps before $y$. The cost of the first visit to $v$ is
+$n-i$ plus the cost from $w$ to $v$. Indeed, a repetition before
+$y$ would preclude a first visit there. There are at most $2^K$
+possible $v$. Applying \eqref{endpoint_sample_visit} to this finite
+set bounds the probability of each such state by
+\[
+ B^{-1}\left(\varphi(0)\max_{v:\ t_y(v)=K}d(v)+o(1)\right).
+\]
+These states lie off the path forward from $y$. Their total mass
+tends to $(1-\alpha)d(y)$ by \eqref{endpoint_sample_visit}.
+
+\emph{From the visit onwards.}
+Every first visit to $y$ of cost $j\le n$ contributes the state
+$n-j$ units along the path from $y$. On a cycle the $q_C$ residue
+classes of $j$ modulo $q_C$ give $q_C$ distinct states. Summing
+\eqref{endpoint_sample_visit} on each residue class up to $n$
+gives a mass tending to $\alpha d_C/q_C$ by a Gaussian Riemann
+sum. The states from an escaping target, on the other hand, are
+distinct for distinct $j$. For $j\le n$ the corresponding
+masses are $p_y(j)$. We do not renormalize after discarding draws.
+
+\emph{Sampling the states.}
+Regard discarded draws as carrying separate labels, distinct from
+all other states. Changing one draw changes every $R_j$ by at most
+$1/m$ and $U_r$ by at most $2r/m$, since only two group sizes
+can change. We may therefore restore the
+discarded draws at the end, with expected errors $O_r(\epsilon)+o(1)$.
+For the retained states of probabilities $p_s$ let $N_s$ count
+their occurrences. Then
+\[
+ \E\sum_s (N_s/m-p_s)^2\le 1/m .
+\]
+Sorting cannot increase the supremum distance. Each discarded
+draw contributes a group of relative size $1/m$. Among the
+retained states only those on cycles have a nonzero limiting
+share when $\alpha>0$. This proves \textup{(a)} on letting
+$\epsilon\downarrow0$, since omitted components have weights
+at most $\epsilon$.
+
+A draw in state $s$ has $\mathrm{Bin}(m-1,p_s)$ companions.
+Consequently its state's contribution to $\E U_r$ is
+\[
+ p_s\,\Pr\{\mathrm{Bin}(m-1,p_s)=r-1\}.
+\]
+The finitely many retained cycle states contribute $o(1)$ in
+total, whether their limiting shares are positive or zero.
+Before the visit the probability of a companion is at most
+$(m-1)p_s$. At fixed $K$ the upper limit of this bound over
+such states for target $y$ is at most
+\[
+ c\varphi(0)\max_{v:\ t_y(v)=K}d(v).
+\]
+This tends to zero as $K\to\infty$ by \eqref{endpoint_cut_decay}.
+These draws therefore contribute only to $U_1$ in the limit.
+
+On the path from an escaping target $y$ the expected counts $m p_y(j)$
+are uniformly bounded. The binomial formula then gives
+\[
+ \Pr\{\mathrm{Bin}(m-1,p_y(j))=r-1\}
+        =\pi_{r-1}(m p_y(j))+o(1)
+\]
+uniformly in $j$.
+By \eqref{endpoint_sample_visit} we may replace $p_y(j)$ outside
+the probability by $d(y)g(j)$ in absolute sum and $m p_y(j)$
+inside it by $c d(y)\varphi((j-AL)/B)$ uniformly. Summing over
+$j\le n$ gives the integral in \eqref{endpoint_multiplicities}
+with $d(y)$ in place of $d_E$. The expression is Lipschitz in
+$d(y)\in[0,1]$ for fixed $c,r$. Taking $K\to\infty$ and then
+$\epsilon\downarrow0$ gives the asserted limit in expectation.
+Exposing the independent draws one at a time gives martingale
+differences bounded in absolute value by $2r/m$. By orthogonality
+the variance of $U_r$ is the sum of their second moments and is
+at most $4r^2/m$. Thus $U_r$ converges in probability to the same
+limit.
+
+\emph{Recovery.}
+Let $u_r$ denote the limit in \eqref{endpoint_multiplicities}.
+For every integer $k\ge1$, use the $k$th falling factorial moment
+of the Poisson law to obtain
+\[
+ \sum_{r\ge k+1}\frac{(r-1)!}{(r-1-k)!}\,u_r
+   = c^k\left(\int_{-\infty}^z\varphi(u)^{k+1}\,du\right)
+         \sum_{E\ {\rm escaping}}d_E^{k+1}.
+\]
+All terms are nonnegative. This identity concerns the limiting
+fractions. When $\alpha c>0$ it gives every moment, starting
+at order zero, of $\sum_E d_E^2\boldsymbol\delta_{d_E}$ on $[0,1]$.
+Polynomial approximation determines this measure. At each positive
+atom $s$, dividing the mass by $s^2$ gives the multiplicity.
+For $\alpha c>0$, the integrand for $u_2$ is strictly positive
+on every escaping component. The cycle through $1$ has total
+charge $a+b$, which proves the assertion about $R_{a+b+1}$.
+\end{proof}
+
+\subsection{How many bits can the observer keep?}\label{sec:terminal_information}
+
+At date $t$ let $y=T^t x$ and write $w_h(y)$ for the first
+$h$ parities starting at $y$. We record
+\[
+        O(y)=\big(w_h(y),T^h y\bmod m(w_h(y))\big).
+\]
+Here $h\ge0$ is fixed before the observation. We may choose
+the positive integer $m(w)$ after reading all $h$ parities.
+The length and the moduli can grow arbitrarily fast with $t$.
+An observation with word $w$ of count $q$ determines $y$
+modulo
+\begin{equation}\label{terminal_cost}
+       M_w=2^h n_w,\qquad
+       n_w=\frac{m(w)}{\gcd(m(w),3^q)},\qquad K(w)=\log_2 M_w.
+\end{equation}
+In fact the word fixes $y$ modulo $2^h$. Changing $y$ by $2^h i$
+preserves the word and changes the endpoint by $3^q i$.
+Thus each nonempty observation class is exactly one residue
+class modulo $M_w$. The number $K(w)$ measures the precision
+of the observation in bits.
+
+We compare two descriptions of the state. Before a first visit
+to a fixed target we use the residue laws $\lambda_M$ below.
+After the visit we use an actual orbit with a random starting
+date. The error tends to zero if $K(W)/\sqrt t$ tends to
+zero in probability for a uniform word $W$. When the precision
+is close to the typical height before a visit, even the
+fluctuation in the number of ones in $W$ can affect the
+limiting error.
+
+Freund \cite[\texttt{local/SAMPLING}, \S2]{freund2026delayed}
+gives a sampling formula on a reciprocal interval of ratio
+three and bounds for a uniform interval. He also obtains
+a joint law of a short terminal word and a residue for
+uniform starts, with a relative error at earlier dates
+\cite[\texttt{local/EARLIER}, \S1 and
+\texttt{local/UNWEIGHTED}, \S2]{freund2026delayed}.
+Here we compute the absolute error in first norm throughout
+the range $t\asymp\log X$ for both samples.
+
+For $M=3^a b$ with $3\nmid b$, let $\lambda_M$ have independent
+coordinates modulo $b$ and $3^a$. The coordinate modulo $b$
+is uniform. The coordinate modulo $3^a$ has the law
+\[
+         \sum_{i=1}^a 3^{i-1}2^{-s_i}\pmod{3^a},
+         \qquad s_i=g_1+\cdots+g_i,
+         \qquad \Pr(g_i=j)=2^{-j}\quad(j\ge1),
+\]
+with independent gaps. These laws agree under reduction to
+divisors. Write $\mathcal U$ for the law of $O$ under $\lambda_M$
+with $M$ any common multiple of all $M_w$. Its word $W$ is uniform.
+To sample the residue given $W=w$, use the uniform law modulo
+the part of $m(w)$ prime to three. Independently, read $w$ from
+the end, continuing with fresh fair bits, and take $s_i$ to
+be the successive positions of ones, starting at position one.
+Use the same sum for the ternary coordinate at the required
+precision. This follows from the affine word formula, since
+the starting ternary digits are independent of the word.
+
+Take $x$ uniform through $X$ or with weights proportional to $1/x$
+on $(X,3X]$. Write $L=\log_2 X$. For $t\asymp L$ define
+\begin{align*}
+ f(u)&=\Phi\left(\frac{\gamma t-L+u}{(\theta/2)\sqrt t}\right),
+ & B&=\frac{\theta}{2\gamma}\sqrt{L/\gamma},
+ & g(j)&=\frac1B\varphi\left(\frac{j-L/\gamma}{B}\right).
+\end{align*}
+Fix one site $u_C$ on each component, on the cycle if
+there is one. The densities $d_C$ are positive and sum to
+one by \cref{theorem_b_densities,landing_law}.
+For reciprocal sampling put $a_C(z)=d_C$.
+Do the same for cyclic components under uniform sampling.
+On escaping components under uniform sampling use
+\begin{equation}\label{terminal_component}
+ a_C(z)=\int f_\theta\left(z+\log_2\frac{u_C r}{D_\infty(u_C)}\right)
+                                      \,d\sigma_C(r),
+\end{equation}
+where $f_\theta$ is the kernel of \cref{arrival_profile} and
+$\sigma_C$ is the measure in \cref{odd_component_law}.
+Thus $a_C$ is continuous of period $\theta$, with mean $d_C$
+and maximum at most $(3\ln3/2)d_C$. The model measure is
+\begin{equation}\label{terminal_model}
+  R=(1-f(0))\mathcal U+
+     \sum_C\sum_{j=0}^t g(j)a_C(j-L)
+                 \boldsymbol\delta_{O(T^{t-j}u_C)} .
+\end{equation}
+
+\begin{theorem}[The error at arbitrary precision]\label{terminal_resolution}
+As $X\to\infty$ with $t\asymp L$, uniformly over $h$ and all
+choices of $m(w)$, in either sample,
+\begin{equation}\label{terminal_exact}
+       \frac12\|\mathcal L(O(T^t x))-R\|_1
+                 =\E f(K(W))-f(0)+o(1).
+\end{equation}
+At bounded $(t-L/\gamma)/B$ the error tends to zero exactly
+when $K(W)/\sqrt t$ tends to zero in probability.
+\end{theorem}
+
+For a constant modulus $m$ and a word of count $q$,
+\[
+ K(w)=h+\log_2 m-\theta\min(q,\nu_3(m)).
+\]
+In particular $K(w)\ge h$ and
+$h+\log_2 m\le(1+\theta)K(w)$. If $h=o(t)$, replacing $q$
+by $h/2$ in the expectation costs at most $\sqrt{h/(2\pi t)}$
+by the normal density bound. For even $t$ take instead
+\[
+      h=t,\qquad m=3^{t/2},\qquad L=(1+\gamma)t.
+\]
+Then $f(0)\to0$ and $f(K(w))=\Phi((t-2q)_+/\sqrt t)$.
+The limiting error is
+\[
+             \frac14+\int_0^\infty\Phi(z)\varphi(z)\,dz
+                  =\frac58 ,
+\]
+whereas substitution of the mean count gives $1/2$.
+
+\begin{proof}
+\emph{The part after a visit.}
+Fix $\epsilon>0$. Keep finitely many components of total
+density at least $1-\epsilon$. In each take as target $u_C$
+on a cycle or $y=T^p u_C$ far enough along an escaping orbit
+that the sum of the visit densities is at least $1-2\epsilon$.
+This is possible by \cref{odd_component_law}, since the chosen
+orbit eventually meets the ray there. We take $3\nmid y$.
+Call $x$ a visitor if it has reached a chosen target by date $t$.
+
+Up to $O(\epsilon)+o(1)$ in first norm, the visitor sublaw
+is the double sum in \eqref{terminal_model}. Indeed use
+\cref{arrival_profile} with both charges one for the uniform
+sample and \eqref{endpoint_sample_visit} for reciprocal weights.
+Replace each Gaussian by $g$ at cost $o(1)$ in first norm,
+since the centers differ by a bounded amount and the scales
+have ratio tending to one. On a cycle sum over each progression
+of dates modulo the period. There the observation is constant.
+The continuous profile can be replaced by its mean, even for
+the truncated sum. Approximate by trigonometric polynomials
+and use the bounded geometric sums at each nonzero frequency,
+since $\theta$ is irrational and the maximum and total variation
+of the Gaussian weights are $O(1/B)$.
+
+On an escaping orbit use $j$ for the visit date minus $p$.
+Indeed a visit at $j+p$ leaves the observation at
+$T^{t-j-p}y=T^{t-j}u_C$. The bounded shift and the change
+at the ends cost $o(1)$.
+Under uniform sampling the profile at this index is
+\[
+             d(y)\Omega_{y,\theta}(j-L+p+\log_2 y).
+\]
+By \eqref{odd_product},
+\[
+       p+\log_2(y/D_\infty(y))
+        =\log_2(u_C/D_\infty(u_C))+\theta J_p(u_C).
+\]
+Thus the profile is \eqref{terminal_component} at $j-L$ with
+$\sigma_C$ replaced by $P_{D_\infty(y)}\mu_y$. By
+\cref{odd_component_law} the cost is at most
+$(3\ln3/2)(d_C-d(y))$ pointwise. This proves the assertion
+after summation. The visitor probability is $f(0)+O(\epsilon)+o(1)$,
+since $\Phi((t-L/\gamma)/B)=f(0)+o(1)$ on bounded standardized
+intervals and in both tails.
+
+\emph{A common approximation at every modulus.}
+Set
+\[
+            r=\lceil t^{1/3}\rceil,\qquad
+            k=\lfloor r/4\rfloor,\qquad H=t^{2/5}.
+\]
+For each $M$ let $\lambda_M^*$ agree with $\lambda_M$ on
+the lowest $k$ trits present and be uniform on the lifts.
+No point has mass greater than $3^k/M$. If $u$ is uniform
+through $2^r M$, then uniformly in $M$
+\begin{equation}\label{terminal_smoothing}
+ \|\lambda_M-\lambda_M^*\|_1+
+ \|\mathcal L(T^r u\bmod M)-\lambda_M^*\|_1\ll t^{-4}.
+\end{equation}
+For the first term apply \cref{eng_digit_lemma}\textup{(a)}
+with $Q=1$ and exponent $20$. Replace the trits above $k$
+in decreasing order at total cost $O(k^{-19})$.
+For the second term, given the first $r$ letters with $l$
+ones, the endpoint is a uniform lift of the offset modulo
+$3^{\min(l,\nu_3(M))}$. Discard $l<k$ at exponentially
+small cost. With $l$ fixed replace the trits above $k$
+in the same order while retaining the duration. By
+\cref{lem_gap_word} the cost on the sublaw at that count
+is $O(k^{-19})$. Sum over at most $r+1$ counts. The retained
+trits have the required law up to the discarded mass, since
+we can continue the reversed word by fresh bits.
+
+Let $S$ consist of those observations with word $w$ that can
+be produced from a positive $y\le M_w2^{-H/2}$. Then
+$\mathcal U(S)=o(1)$ uniformly. Indeed if $n_w\le2^{H/4}$
+then $y\le2^{h-H/4}$, accounting for at most a fraction
+$2^{-H/4}$ of all words. Otherwise there are at most
+$n_w2^{-H/2}+1$ such representatives per word, since the word
+fixes $y$ modulo $2^h$. In the common modulus $M$ each
+observation of that word has $M/M_w$ lifts. Use
+\eqref{terminal_smoothing} once at $M$. Summing over the words gives
+\[
+ \mathcal U(S)\le 2^{-H/4}
+           +3^k(2^{-H/2}+2^{-H/4})+O(t^{-4}).
+\]
+
+\emph{Height before a visit.}
+First take the uniform law through $D$, where $X\le D\le3X$.
+Put $s=t-r$ and use \cref{fair_walk_coupling} with initial
+height $\log_2 D$ and stopping height $t^{1/4}$. Write
+$v_i=\log_2 D-i+\theta A_i$. On
+\[
+            E=\{\min_{0\le i\le s}v_i>H\}
+\]
+we may replace $T^t x$ by $T^r u$ with $u$ uniform through
+$2^{v_s}$ given the prefix. Indeed \eqref{fair_walk_coupling_stage}
+applies for large $t$, and we lose $o(1)$ by using this
+conditional law before imposing success. These paths avoid
+the chosen targets up to negligible mass. Outside probability
+$o(1)$ we have $x\ge D2^{-t^{1/4}}$, so
+\eqref{fair_walk_coupling_count} and the nonnegative offset
+keep the height above $H-O(t^{1/4})$ up to $s$. The last $r$
+steps can lower it by at most $r$.
+
+For $u_0\ge0$, uniformly in $u_0,D$,
+\begin{equation}\label{terminal_height}
+         \Pr(E,\ v_s>u_0)=1-f(u_0)+o(1).
+\end{equation}
+Indeed $v_s-\min_{i\le s}v_i$ is tight by reversing the
+increments of the walk of negative drift. The binomial
+normal approximation gives the formula even with a shift
+$O(H)$ of the last threshold since $r+H=o(\sqrt t)$.
+In particular $E$ accounts for all but $O(\epsilon)+o(1)$
+of the nonvisitors.
+
+\emph{Complete periods.}
+On a prefix in $E$, retain first the words $w$ for which
+$v_s>K(w)+H$. On these words the law of $O(T^r u)$ agrees
+with $\mathcal U$ up to $o(1)$ in first norm, uniformly
+over the prefix. To see why the number of words costs
+nothing, prescribe the first $r$ letters and then $w$.
+The resulting class of $u$ has modulus $2^{r+h}$. Within
+that class the observation repeats after $n_w$ lifts, by
+\eqref{terminal_cost} and the affine formula for $T^r$.
+In a complete interval of length $2^r M$, with the common
+modulus $M$ from above, the mass of the prescribed letters
+is $2^{-r-h}$. Replacing this interval law on the class
+by the actual sublaw costs at most
+\[
+           O(n_w2^{-v_s})=O(2^{-r-h}2^{r-H})
+\]
+in first norm, by discarding an incomplete period and
+allowing for the normalization. Sum over all pairs of words
+and apply \eqref{terminal_smoothing} at $M$ to the complete
+interval. This proves the comparison.
+
+If $v_s<K(w)-H$, the observation belongs to $S$ since
+$T^r u\le 2^{r+v_s}$. The band $|v_s-K(w)|\le H$ contributes
+$o(1)$. Indeed it requires $v_s\ge h-H$. The strip
+$|v_s-h|\le H$ costs $o(1)$ by \eqref{terminal_height}.
+Above it, the word is uniform up to $O(2^{r-H})$ by complete
+periods modulo $2^{r+h}$. Average first over a uniform word
+and use \eqref{terminal_height} at its own threshold.
+
+\emph{The norm.}
+Let $\mathcal U_w$ denote the restriction of $\mathcal U$
+to observations with word $w$, of mass $2^{-h}$.
+Off $S$ the nonvisitor sublaw differs from
+\[
+               \sum_w (1-f(K(w)))\mathcal U_w
+\]
+by $O(\epsilon)+o(1)$ in first norm. Here we averaged over
+prefixes using \eqref{terminal_height}, whose uniform error
+multiplies $2^{-h}$ for each word. This comparison now involves
+only actual orbits. Partial summation over $X\le D\le3X$
+therefore gives it also for reciprocal sampling. The bounded
+shift in $\log_2 D$ changes $f$ by $o(1)$ uniformly.
+
+Subtract the visitors and their model term. The remaining
+difference is, up to $O(\epsilon)+o(1)$, the nonvisitor
+sublaw on $S$ minus
+\[
+                \sum_w (f(K(w))-f(0))\mathcal U_w.
+\]
+The latter is positive, has mass $\E f(K(W))-f(0)$ and gives
+$S$ negligible mass. The former has the same mass up to
+$O(\epsilon)+o(1)$ by subtraction. Letting $\epsilon$
+decrease to zero gives \eqref{terminal_exact}. The final
+criterion follows from strict increase of $\Phi$ and its
+bounded derivative.
+\end{proof}
+
+\subsection{One date under reciprocal weights}\label{sec:terminal_logarithmic}
+
+We can average over the logarithm of the start without
+averaging over dates. Write $\kappa=\gamma\ln2$ and put
+\[
+       A_\beta=\frac1t\sum_{x\le2^{\beta t}}
+                          \frac{\boldsymbol\delta_{O(T^t x)}}x,
+       \qquad l_\beta=\lceil t(1-\beta/\gamma)_+\rceil .
+\]
+In particular the following formula keeps the actual segment
+of each escaping orbit. It requires no limiting frequencies
+on those orbits.
+
+\begin{theorem}[A logarithmic sample at one date]\label{terminal_logarithmic}
+Put
+\[
+  R_\beta=(\beta-\gamma)_+(\ln2)\mathcal U+
+     \frac{\kappa}t\sum_C d_C\sum_{i=l_\beta}^{t-1}
+                         \boldsymbol\delta_{O(T^i u_C)}.
+\]
+As $t\to\infty$, uniformly for $\beta$ in a bounded interval
+of nonnegative numbers and all observations as in
+\eqref{terminal_cost},
+\begin{equation}\label{terminal_log_error}
+    \frac12\|A_\beta-R_\beta\|_1
+       =(\ln2)\E\min\{(\beta-\gamma)_+,K(W)/t\}+o(1).
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+For $L\ge0$ write $\mathcal P_L$ for the observation law
+from reciprocal sampling on $(2^L,3\cdot2^L]$. Then
+\[
+           A_\beta=\frac{\ln2}t\int_0^{\beta t}\mathcal P_L\,dL
+                                 +O_{\ell^1}(1/t).
+\]
+Indeed the normalizing sum is $\ln3+O(2^{-L})$ and each start
+is counted on an interval of length $\theta$, apart from the two
+ends of bounded logarithmic width. Fix $\eta>0$. The interval
+$0\le L\le\eta t$ costs $O(\eta)$ in this integral.
+
+Use the decomposition in the proof of \cref{terminal_resolution}
+on the remaining interval. The set $S$ there does not depend on
+$L$. Thus the positive and negative parts identified at the end
+remain separated after integration up to $O(\epsilon)+o(1)$.
+For the term in $\mathcal U$ and the error, replace $f(u)$
+by $\ind_{\{L<\gamma t+u\}}$. The integrated cost before
+division by $t$ is $O(\sqrt t)$ uniformly in $u$, by integrability
+of the normal tail. Restoring the interval of length $\eta t$
+in these bounded terms gives the first term of $R_\beta$
+and the stated right side.
+
+For the visitors write $g_L(j)$ for the Gaussian in
+\eqref{terminal_model}. For $j\ge0$ one has
+\[
+               \int_0^\infty g_L(j)\,dL=\gamma.
+\]
+Indeed substitute $v=\sqrt L-\gamma j/\sqrt L$.
+For $j>0$ the two terms in $dv$ contribute equally by
+$L\mapsto(\gamma j)^2/L$, and $j=0$ follows directly.
+Cutting the integral at $\beta t$ has the effect of
+restricting $j$ to $\gamma j\le\beta t$ up to total
+error $O(\sqrt t+1)$ over $0\le j\le t$. To see this,
+integrate the sum of $g_L(j)$ with $\gamma j$ on the opposite
+side of $\beta t$ from $L$. For $L\ge1$ the sum is at most
+$C\exp(-c(L-\beta t)^2/L)$ by a Gaussian tail bound, and
+for $0<L<1$ it is $O(1/\sqrt L)$. The same argument at
+$\eta t$ bounds the cost of the omitted initial interval.
+Put $i=t-j$, drop the single term $j=0$ and sum using
+$\sum_C d_C=1$. This gives the second term of $R_\beta$.
+Let $\epsilon,\eta$ decrease to zero.
+\end{proof}
+
+With $m=1$, $h=o(t)$ and $\beta=1+h/t$ we recover
+Freund's law for the future parity word
+\cite[\texttt{pressure/ONECLOCK}, (1)]{freund2026ordinary}.
+If also $t2^{-h}\to0$, the probability obtained by normalizing
+$A_\beta$ has total variation distance tending to $\gamma$
+from the uniform word law. Indeed finitely many components of
+arbitrarily large total density contribute only $O(t)$ words.
+The distance has the same limit whether or not all starts
+reach one. A single signed test does distinguish the cases.
+
+\begin{corollary}[One signed sum]\label{terminal_sign}
+Let $C_1$ be the component of one and put
+\[
+        L_t=\frac1t\sum_{x\le2^t}\frac{(-1)^{T^t x}}x .
+\]
+Then $L_t\to0$ if every positive integer reaches one. In general,
+\begin{align*}
+ \limsup_{t\to\infty} L_t
+    &\le -\kappa\left[
+      (2\log_3 2-1)\delta_e+
+       \sum_{\substack{C\ne C_1\\ C\ \mathrm{cyclic}}}
+                  (2k_C/\ell_C-1)d_C\right]\\
+    &\le -\kappa(2\log_{10/3}2-1)(1-d_{C_1}).
+\end{align*}
+Thus the Collatz conjecture is equivalent to
+$\limsup_{t\to\infty} L_t\ge0$.
+\end{corollary}
+
+\begin{proof}
+Use $\beta=h=m=1$ in \cref{terminal_logarithmic} and test
+the sign. The uniform word has mean zero, and a cycle contributes
+its mean $1-2k_C/\ell_C$. Along an escaping orbit
+\[
+          T^t u_C=\frac{3^{J_t(u_C)}u_C}{2^t}\,
+                     \frac{D_\infty(T^t u_C)}{D_\infty(u_C)}.
+\]
+Since $D_\infty(u_C)>0$, the lower limit of $J_t(u_C)/t$
+is at least $\log_3 2$. Sum the bounds first on any finite
+set of components and then let its density tend to one.
+On any other cycle than $\{1,2\}$ every odd site is at
+least three. The product of the multipliers over the cycle
+is one, so $1\le2^{-\ell_C}(10/3)^{k_C}$.
+Here $\delta_e$ is the sum of the escaping densities, and
+each component has positive density by
+\cref{theorem_b_densities,landing_law}.
+\end{proof}
+
+The second inequality and the test are due to Freund
+\cite[\texttt{pressure/ONECLOCK}, (2)]{freund2026ordinary}.
+By \eqref{word_one_date} the same test can be made on the
+support of the word numerators at length $k+t+1$ with
+$k\ge\epsilon t^2$ for fixed $\epsilon>0$ and all sufficiently
+large $t$.
+
+\subsection{One parity from a uniform start}\label{sec:terminal_bit}
+
+For real $X\ge1$ write
+\[
+           P_t(X)=\Pr_{x\le X}\{T^t x\ {\rm odd}\},
+            \qquad \lambda=\log_3 2 .
+\]
+We take $x$ uniform among the positive integers up to $X$.
+With $t$ at or just before the center of the arrival law, an
+observation of one parity suffices for an equivalent test. The error estimate
+\eqref{terminal_exact} alone does not give the sign. It leaves a
+dependence between the visit date and the parities of each
+escaping orbit.
+
+Freund \cite[\texttt{local/UNWEIGHTED}, (1)--(2)]{freund2026delayed}
+gives the criterion and the window of dates. His quantitative
+bound \cite[\texttt{local/GAP}, \S1]{freund2026delayed}
+uses the jump in the phase kernel. We sharpen that bound
+and determine how to choose several cutoffs.
+
+On an escaping component let $\nu_C$ be the distribution of
+$\log_3 r$ modulo one for $r$ of law $\sigma_C/d_C$. Write
+$\|z\|$ for distance to the nearest integer. Put
+\[
+ D_{C,m}=\iint\|m(u-v)\|\,d\nu_C(u)\,d\nu_C(v),
+ \qquad c_m=\frac{2^{1/m}-1}{3^{1/m}-1}
+              \qquad(m=1,2,\ldots).
+\]
+Each $D_{C,m}$ is positive by \cref{odd_component_law},
+since the preimage of a point under $r\mapsto m\log_3 r\bmod1$
+is countable and $\sigma_C$ has no atoms. The constants $c_m$
+increase from $1/2$ to $\lambda$.
+
+\begin{theorem}[The parity at the arrival scale]\label{terminal_bit}
+Let $X,t\to\infty$ with
+\[
+        \frac{\log_2 X-\gamma t}{(\theta/2)\sqrt t}\to b
+               \qquad(0\le b<\infty),
+        \qquad R=\Phi(-b).
+\]
+Write $\Delta=\sum_{C\ \mathrm{cyclic}} d_C(k_C/\ell_C-1/2)$.
+Then
+\begin{align*}
+ R\left(\Delta+(2c_2-1)\sum_{C\ \mathrm{escaping}}d_C D_{C,1}\right)
+     &\le \liminf (P_t(X)-1/2)\\
+     &\le \limsup (P_t(X)-1/2)
+          \le R(1-d_{C_1})/2 .
+\end{align*}
+Consequently, at $t=\lfloor(\log_2 X)/\gamma\rfloor$ the Collatz
+conjecture is equivalent to $\liminf_{X\to\infty}P_t(X)\le1/2$.
+\end{theorem}
+
+For $m\ge1$ put
+\[
+      P_{t,m}(X)=\frac1m\sum_{a=0}^{m-1}P_t(3^{a/m}X).
+\]
+Thus the logarithms to base three of the cutoffs are
+equally spaced modulo one.
+
+\begin{theorem}[Equally spaced logarithms]\label{terminal_spaced}
+Under the hypotheses of \cref{terminal_bit}, for fixed $m$,
+\[
+ \liminf(P_{t,m}(X)-1/2)\ge
+ R\left(\Delta+(c_m-1/2)\delta_e+
+       2(c_{2m}-c_m)\sum_{C\ \mathrm{escaping}}d_C D_{C,m}\right).
+\]
+For $m=2$ the same bound holds for the mean of $P_t(X)$ and
+$P_{t+1}(2^\gamma X)$.
+
+In \eqref{terminal_phase} allow any density $0\le q\le1$ with
+$\int_0^1 q\ge\lambda$ and any probability measure $\nu_C$
+on the circle. For a convex combination at $m$ fixed multiples
+of $X$, take the infimum of the combined integral divided by
+$R d_C$ over all such pairs $(q,\nu_C)$ common to the cutoffs.
+The maximum of this infimum is $c_m$. Only equal weights and
+equally spaced logarithms modulo one attain it.
+\end{theorem}
+
+In particular, $c_2=(\sqrt2-1)/(\sqrt3-1)>1/2$. Taking
+$X=2^{\gamma t}$ pairs two consecutive observations at their
+own central cutoffs. For a nonstandard cycle,
+$k_C/\ell_C\ge\log_{10/3}2>4/7>c_2$ by the multiplier bound in
+\cref{terminal_sign} and $2^7>(10/3)^4$. Hence this paired excess has lower
+limit at least $(c_2-1/2)(1-d_{C_1})/2$.
+
+\begin{proof}[Proof of \cref{terminal_bit} and \cref{terminal_spaced}]
+Use \cref{terminal_resolution} with $h=1$ and modulus one.
+The uniform word contributes $(1-R)/2+o(1)$. The cycle
+through one contributes $R d_{C_1}/2+o(1)$, which gives
+the upper bound on dropping the parity condition in all
+other components. Each cycle contributes $R d_C k_C/\ell_C$
+in the limit by summation on progressions.
+
+\emph{The phase integral.}
+Fix an escaping component and use the index $i=t-j$, the
+number of steps on the chosen orbit. Set
+\[
+ z_i=\frac{t-i-L+\log_2(u_C/D_\infty(u_C))}{\theta}\pmod1,
+ \qquad B_0(z)=\frac{\ln3}{2}\,3^{\{z\}}.
+\]
+The weights $g(t-i)/R$, $0\le i\le t$, have mass $1+o(1)$
+and maximum and total variation $O(1/\sqrt t)$. Their images
+at $z_i$ tend to uniform measure on the circle by the geometric
+sum bound. Retain only the indices $i$ at which $T^i u_C$ is
+odd. Every subsequential weak limit of the resulting measures
+has the form $q(z)\,dz$ with $0\le q\le1$ and
+\[
+                        \int_0^1 q(z)\,dz\ge\lambda .
+\]
+Indeed $J_l(u_C)\ge\lambda l-O_C(1)$ as in
+\cref{terminal_sign}. The weights are decreasing in $i$ if
+$L\ge\gamma t$. Otherwise their maximum occurs at $o(\sqrt t)$,
+so replacing them up to that point by the maximum costs $o(1)$.
+Summation by parts gives the bound on the mass.
+
+Consequently the component contributes in this limit
+\begin{equation}\label{terminal_phase}
+       R d_C\int\!\int_0^1 q(z)B_0(z+s)\,dz\,d\nu_C(s).
+\end{equation}
+The jump causes no problem since the limiting measure in $z$
+is absolutely continuous. Bounded shifts in the date and in
+$L$ change the weights by $o(1)$ in first norm, so we may use
+the same $q$ and shift the argument of $B_0$ by the change in
+$(t-L)/\theta$. This change is $-a/m$ for the $a$th cutoff
+and $(1-\gamma)/\theta=1/2$ for the consecutive dates.
+It suffices throughout to keep finitely many components and
+then let their total density tend to one.
+
+\emph{Several cutoffs.}
+The equal mixture of $B_0(z-a/m)$ is $K_m(\{mz\})$, where
+\[
+           Q=3^{1/m},\qquad K_m(v)=\frac{\ln Q}{Q-1}Q^v
+                         \qquad(0\le v<1).
+\]
+The least integral against $q$ is obtained on $\{mz\}<\lambda$,
+since this selects the lowest values. Its value is the ratio
+of the integrals of $Q^v$ over $[0,\lambda]$ and $[0,1]$,
+namely $c_m$. As $m$ grows, $Q$ decreases to one, so the
+normalized density proportional to $Q^v$ shifts mass to the
+left and tends to the uniform density. Hence $c_m$ increases
+to $\lambda$.
+
+We can gain from the spread of the correction by comparing
+two shifts $s,s'$. Put $d=\|m(s-s')\|$ and exchange them if
+needed so the kernels become $K_m(v)$ and $K_m(\{v+d\})$
+with $v=\{m(z+s)\}$. Pushing $q(z)\,dz$ forward to $v$
+preserves the bound of one on the density. The mean of the
+two kernels increases on each arc of lengths $1-d,d$, so to
+minimize the integral fill from the left of each arc. With
+$y$ the mass on the second arc the minimum is
+\[
+ F(d)=\min_{\max(0,\lambda+d-1)\le y\le d}
+       \frac{A(Q^{\lambda-y}-1)+B(Q^y-1)}{2(Q-1)},
+ \qquad A=1+Q^d,\quad B=1+Q^{1-d}.
+\]
+We claim $F$ is concave on $[0,1/2]$. Without constraints
+the minimizer is $y_0=(\lambda+\log_Q(A/B))/2$.
+We have $0<y_0'<1$, $y_0(1/2)=\lambda/2$ and $y_0(0)\ge0$,
+since $(1+Q)/2\le2^{1/m}$ by concavity of $x^{1/m}$.
+Thus $y_0>\lambda+d-1$ and $y_0-d$ is decreasing. The
+minimizer is first $d$ and then $y_0$, the first piece
+possibly of zero length. Put $W=Q^\lambda$ and $U=AB$.
+The two expressions for $2(Q-1)F(d)$ are
+\[
+      W+Q-2+(W-Q)Q^{-d},
+      \qquad 2\sqrt{WU}-U+Q-1.
+\]
+The first is concave since $W<Q$. The second is a decreasing
+concave function of $U>W$, and $U$ is convex in $d$. The
+derivatives agree at the switch by stationarity in $y$.
+This proves concavity. Now $F(0)=c_m$ and $F(1/2)=c_{2m}$
+by interlacing two grids. Hence
+\[
+                     F(d)\ge c_m+2(c_{2m}-c_m)d .
+\]
+Integrate over two independent shifts of law $\nu_C$.
+This averages twice against the same $q$. It imposes no
+independence on the odd dates. The choice $m=1$ gives the first
+theorem, and the general bound gives the second.
+
+\emph{Optimality.}
+Take any convex combination $Y$ of $m$
+translates of $B_0$ and allow the shift law to be a point
+mass. Between jumps $\ln Y$ has slope $\ln3$. Under uniform
+measure its distribution therefore has density at most
+$m/\ln3$. If $Y^*$ denotes the increasing quantile function
+of $Y$, then
+\[
+            \ln Y^*(v)-\ln Y^*(u)\ge(v-u)(\ln3)/m
+                       \qquad(0<u<v<1).
+\]
+Thus $Y^*(v)/3^{v/m}$ is nondecreasing. Since $Y^*$ has
+integral one, its integral over $[0,\lambda]$ is at most
+$c_m$. This integral is attained by retaining the lowest
+fraction $\lambda$ of the values of $Y$. Even for atomless
+shift laws the same infimum follows by averaging on shrinking
+arcs, by continuity of translation in first norm.
+
+Equality forces the nondecreasing ratio to be constant
+almost everywhere. The essential range of $\ln Y$ then has
+width $(\ln3)/m$, so each arc between jumps has length at
+most $1/m$. There must be $m$ arcs of length $1/m$. Their
+logarithmic ranges coincide. Thus all jumps of $Y$ are equal,
+and each jump has size $\ln3$ times the weight at its phase.
+This proves uniqueness for the phase integral. It does not
+assert that a minimizing $q$ occurs on an integer orbit.
+\end{proof}
+
+\subsection{Which residues detect a failure?}\label{sec:terminal_sparse}
+
+We give three more tests under the assumptions of
+\cref{terminal_bit}. The first needs just one class modulo
+nine. The other two use lists occupying a vanishing fraction
+of the residue space. For the single class the conjecture is
+equivalent to a probability of at most $(1-R)22/63+o(1)$ along
+some sequence satisfying the hypotheses of \cref{terminal_bit}.
+For each list the equivalent condition is that the probability
+tends to zero along some such sequence.
+
+Write $\delta=1-d_{C_1}$ and $\delta_c=\delta-\delta_e$.
+For an event $A$ on positive integers put
+$p_t(A)=\Pr_{x\le X}\{T^t x\in A\}$. In this subsection $A$
+may vary with $t$. Put $F(r)=(3^r-1)/2$. If membership
+in $A$ is determined by $O(y)$ and $K(W)/\sqrt t\to0$ in
+probability for a uniform word $W$, then
+\cref{terminal_resolution} gives an error of $o(1)$. The
+calculation of \eqref{terminal_phase} applies with $\ind_A$
+in place of the oddness indicator.
+In fact on an escaping orbit any limiting phase density
+$0\le q\le1$ of mass at least $r$ gives a contribution
+at least $R d_C F(r)$. For each shift, fill the lowest
+fraction $r$ of the exponential kernel. In particular this
+applies when the number of hits among the first $l$ sites
+is at least
+\[
+                  rl-o(\sqrt t)\qquad(1\le l\le t)
+\]
+uniformly in $l$, by partial summation with the decreasing
+weights in that proof.
+
+\emph{One class.}
+For $A=\{y:y\equiv8\bmod9\}$ we have
+\begin{equation}\label{terminal_nine}
+ \frac{R\delta}{6}\le
+       \liminf\big(p_t(A)-(1-R)22/63\big)
+       \le\limsup\big(p_t(A)-(1-R)22/63\big)\le R\delta .
+\end{equation}
+Indeed the two independent geometric gaps of $\lambda_9$
+give probability $22/63$. To check this, the residues
+$1,\ldots,6$ of a gap modulo six have masses
+$(32,16,8,4,2,1)/63$. The sum is eight modulo nine
+exactly when $g_1\equiv1\pmod6$ and $g_2$ is odd, or
+$g_1\equiv5\pmod6$ and $g_2$ is even. Thus the probability is
+$(32\cdot2+2\cdot1)/(63\cdot3)=22/63$.
+The cycle through one never hits $A$. Two consecutive odd
+steps give $(9x+5)/4\equiv8\bmod9$. Among $l$ steps at
+least $2J_l-l-1$ such pairs occur, giving $r=2\lambda-1$
+on an escaping orbit. Now $F(2\lambda-1)=1/6$. On every
+nonstandard cycle all odd sites are at least five, since three
+reaches one. Thus $k_C/\ell_C\ge\log_{16/5}2>7/12$, so
+the frequency of consecutive odd steps exceeds $1/6$.
+The upper bound follows by counting every exceptional visit.
+At $b=0$ the baseline in \eqref{terminal_nine} is $11/63$.
+
+\emph{A list of ternary residues.}
+Let $a\to\infty$ with $a=o(\sqrt t)$. Let $p_*$ be the
+positive root of $H_2(p)=p\theta$ and fix
+$p_*\le\beta<\lambda$. This interval is nonempty since
+$H_2(\lambda)<1=\lambda\theta$. Form a list $S_a$ modulo
+$3^a$ as follows. Include $3,\ldots,a$. Also include
+$U(w)\bmod3^a$ for each word $w$ that begins with one, has
+exactly $a$ ones and has a proportion of ones greater than
+$\beta$ in every nonempty suffix. The denominator of $U(w)$
+is a power of two by \cref{def_state_offset_correction}. For
+$A=\{y:y\bmod3^a\in S_a\}$, put
+$r_\beta=(\lambda-\beta)/(1-\beta)$. Then
+\begin{align}
+ \#S_a&\ll_\beta a^{-3/2}2^{aH_2(\beta)/\beta},
+                                                 \label{terminal_list_size}\\
+ R\big(\delta_c+F(r_\beta)\delta_e\big)
+        &\le\liminf p_t(A)\le\limsup p_t(A)\le R\delta .
+                                                 \label{terminal_list}
+\end{align}
+
+In fact the number of words before reduction is of order
+$a^{-3/2}2^{aH_2(\beta)/\beta}$. To see the upper bound,
+reverse the word and use independent bits of bias $\beta$.
+For length $n$ the centered sums must stay positive and
+end at $s=a-\beta n>0$. The probability is
+$O_\beta((1+s)n^{-3/2})$.
+
+For either sign of the centered increments the probability
+of staying nonnegative for $k$ steps starting at $u\ge0$ is
+$O_\beta((1+u)/\sqrt k)$. For $u<\sqrt k$, stop at exit
+from $[0,\sqrt k]$ or at time $k$, whichever comes first.
+The stopped position plus one is nonnegative with mean
+$u+1$ and maximum at most $\sqrt k+2$. Thus exit above has
+the stated bound. The second moment is at most
+$(\sqrt k+2)(u+1)$, so the variance identity for the stopped
+sum bounds the mean stopping time by
+$(\sqrt k+2)(u+1)/(\beta(1-\beta))$. This gives the same
+bound on the probability of lasting $k$ steps. Apply these
+estimates to the first third starting at zero and to the
+last third read backwards from $s$ with negated increments.
+The middle third must supply an exact sum and costs
+$O_\beta(n^{-1/2})$ by the binomial bound.
+
+Each such word has reciprocal probability
+\[
+   \beta^{-a}(1-\beta)^{a-n}
+       =2^{aH_2(\beta)/\beta}(1-\beta)^{s/\beta}.
+\]
+Summing the geometric tail with factor $1+s$ proves
+\eqref{terminal_list_size}. For the matching word count,
+take $n=\lceil(a-1)/\beta\rceil-1$. Among length $n$ words
+with $a-1$ ones at least a fraction $1/n$ stay on or
+above their chord by \cref{lem_ballot_words}\textup{(1)}. Its slope
+exceeds $\beta$. Append a one and reverse. Stirling's
+formula gives the lower bound for the number of words.
+Distinct words may still give the same residue.
+
+Even at $\beta=p_*$ the fraction of listed classes is
+$O(a^{-3/2})$. To see that the mass under
+$\lambda_{3^a}$ tends to zero, retain
+$\lfloor(\log_3 a)/4\rfloor$ low trits and make the others
+uniform. Summing the errors of \cref{eng_digit_lemma}\textup{(a)}
+above this cutoff costs $o(1)$, as in
+\eqref{terminal_smoothing}. The largest probability after smoothing is at
+most $a^{1/4}3^{-a}$.
+
+For $a\ge2$ each listed word ends in two ones since $\beta>1/2$, so
+its residue is eight modulo nine. Neither these residues nor
+$3,\ldots,a$ meet the cycle through one. The entries
+$3,\ldots,a$ eventually include every site on each fixed
+nonstandard cycle. On an escaping orbit each
+strict record of $J_l-\beta l$, starting with value zero,
+raises the maximum by at most $1-\beta$. There are at least
+$r_\beta l-O_C(1)$ records through date $l$. After the
+first $a$ ones, cut at the $a$th last one of each record,
+including that letter. Every nonempty suffix of the piece
+has proportion greater than $\beta$. Its input is immaterial
+modulo $3^a$ at the endpoint. The initial loss is $O_C(a)$,
+so the phase estimate gives \eqref{terminal_list}.
+
+\emph{A list of binary residues.}
+Let $h\to\infty$, $h=o(\sqrt t)$ and take $u_h\to0$ with
+$u_h\sqrt h\to\infty$. For $A=\{y:J_h(y)/h>1/2+u_h\}$,
+a union of classes modulo $2^h$, we have
+\begin{equation}\label{terminal_binary}
+ R\big(\delta_c+(2\lambda-1)\delta_e\big)
+      \le\liminf p_t(A)\le\limsup p_t(A)\le R\delta .
+\end{equation}
+The uniform word has vanishing probability of this event.
+Each fixed extra cycle eventually passes at every site and
+the cycle through one at none. To prove the full factor
+$2\lambda-1$ use the moving average $J_h/h$ on an
+escaping orbit. Its partial sums through $l$ terms differ
+from $J_l$ by at most $2h$. It therefore has normalized
+weighted mean at least $\lambda-o(1)$ under $g(t-i)/R$.
+
+The moving average changes by at most $1/h$ per step.
+In the weighted mean its phase factor $a_C(t-i-L)/d_C$
+may thus be replaced by one at cost $o(1)$. Indeed first
+use a trigonometric polynomial for this continuous
+function. At each nonzero frequency summation by parts
+costs $O_C(1/\sqrt t+1/h)$ with the polynomial fixed.
+Now apply
+\[
+         \ind_A(y)\ge 2J_h(y)/h-1-2u_h
+\]
+and sum over components. This proves \eqref{terminal_binary}.
+
+Freund \cite[\texttt{local/SAMPLING}, \S1 and
+\texttt{local/RECORDS}, \S\S1--2]{freund2026delayed} gives the
+modulo nine criterion and the record test at $\beta=5/8$,
+including a test on the last block of parities. Here the
+interval rearrangement gives \eqref{terminal_nine} and
+\eqref{terminal_list}, and averaging inside the binary
+window gives \eqref{terminal_binary}.

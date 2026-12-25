@@ -11,7 +11,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-10-28T02:25:59Z
-updated: 2026-10-28T04:56:08Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # theory/spine_potential/paid_excursion/L8989_linear_original_source_price
@@ -36,3 +36,8 @@ Open; no proof or verification tier is asserted. Finite witnesses are replayed b
 ## Roadmap
 
 The universal inequality remains open. [[research/spine_potential/paid_excursion/_index|The whole-target sketch]] keeps the missing original-source upper charge separate from these results.
+
+The inequality implies the clock-free price L9002, by
+[[theory/spine_potential/paid_excursion/L15002_uniform_prices_imply_clock_free_price/_index|L15002 (tier 0), which removes the clock factor]],
+with exponent 39 and an explicit constant, or with exponent 19 and an
+ineffective constant.

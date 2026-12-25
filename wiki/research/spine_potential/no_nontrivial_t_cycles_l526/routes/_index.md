@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T14:00:00Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-24T11:56:17Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes
@@ -29,12 +29,10 @@ Transporting collisions introduces a full hierarchy of markers;
 full transport rank does not imply the required support growth.
 Rounding the exact dual carries returns whole-conductor multiples.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/area2_shell_battery/_index|area2_shell_battery/]]: Open route: the five-step exclusion battery as the g3 uniformity
-template -- size bound, 3-adic pin, 2-adic pin, CRT join, head-fold --
-measured hit-free on the two-defect stratum, with the posed lift onto
-the straddle residual the two-defect frontier names. The area-2
-closure itself is owned elsewhere and open; this route
-carries the architecture, never the closure. Lead language throughout.
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/area2_shell_battery/_index|area2_shell_battery/]]: Five tests for divisibility in the two-defect family. The
+remaining question concerns their extension to the straddle
+class. The uniform exclusions in L576 and L587, at tier 0,
+use a different argument.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/area3_staircase_package/_index|area3_staircase_package/]]: Open route: the area-3 stratum's partition dossier plan — the
 single-seam magnitude-3 partition is RETIRED as a cycle obligation
@@ -172,11 +170,10 @@ instrument that breaks on the twin at its first line. The
 statistical half is dead by its own null-census criterion; the
 ledger-statement half stays open. Lead language throughout.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/quotient_t_slice_pipeline/_index|quotient_t_slice_pipeline/]]: Open route: control the moving-target gcd quotient by forcing the
-collapsed representative to quotient zero at staircase-covered levels,
-kill the bounded exceptional t-slices by witness ladders, and close the
-finite Cond3-failing level set by exact scans -- the measured refinement
-of the s-unit ascent map's remainder legs. Lead language throughout.
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/quotient_t_slice_pipeline/_index|quotient_t_slice_pipeline/]]: Control the quotient at levels admitting the staircase
+argument and check the remaining cases by bounds on the
+quotient or by exact enumeration. The finite survey gives
+no uniform treatment of levels where Cond3 fails.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/return_time_census_path/_index|return_time_census_path/]]: Open end-to-end map: the return-time census path to the G0 kill --
 cycles are the descent-threshold equality points of the corner
@@ -187,11 +184,10 @@ computation, rigorously costed in [2^56.15, 2^64.44] class
 operations, never a finite-horizon theorem (the all-odd class
 walls every horizon h <= 72). Lead language throughout.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/s_unit_ascent_path/_index|s_unit_ascent_path/]]: Open end-to-end map: the S-unit ascent to the G0 kill -- from the
-exact cycle equation through the Christoffel kernel and the
-closed defect shells (area 1 held; area 2 candidate, rows
-open with no tier) to a global moving-target gcd upper bound
-composed with a certified finite remainder. Genuinely distinct
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/s_unit_ascent_path/_index|s_unit_ascent_path/]]: The S-unit approach to excluding nontrivial cycles goes from
+the cycle equation through the Christoffel word and the area-one
+and area-two exclusions (tier 0) to a conjectural upper bound
+on a greatest common divisor and a finite remainder. Distinct
 from corner_integrality_path: no m = 92 pinning, no corner
 window, no per-m ladder. Lead language throughout.
 

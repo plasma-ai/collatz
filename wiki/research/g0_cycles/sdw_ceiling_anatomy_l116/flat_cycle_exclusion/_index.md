@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-26T19:44:28Z
-updated: 2026-10-26T19:44:28Z
+updated: 2026-12-24T11:34:59Z
 ---
 
 # research/g0_cycles/sdw_ceiling_anatomy_l116/flat_cycle_exclusion
@@ -300,8 +300,7 @@ The structured exclusions have narrower hypotheses than FCE:
 their powers with the stated loophole cells]];
 [[theory/g0_cycles/L372_area1_shell/_index|L372 handles one height defect at
 convergent levels]];
-[[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576's two-unit-defect
-dossier is open]];
+[[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576 excludes two distinct signed unit changes at tier 0]];
 [[theory/g0_cycles/L717_one_defect_uck_exclusion/_index|L717 handles one
 distinct circuit among repeated circuits]]. The
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/two_defect_circuit_words/integral_cycle_bound|integral-entrance

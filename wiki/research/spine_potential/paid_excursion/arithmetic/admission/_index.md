@@ -4,7 +4,7 @@ desc: "Ordinary-source admission, primitive ancestry, and the fixed-multiplier p
 tags: []
 sources: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T13:08:58Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # research/spine_potential/paid_excursion/arithmetic/admission
@@ -27,7 +27,10 @@ uses L9003 to bound lambda_u by (3/2)^D(x_u), the open L9005 to price
 D(x_u), and L9006 to give lambda_u<=(C Gamma_u)^r at the unchanged
 original. Here r=log(3/2)/log(16/15), which is finite, not less than one.
 L8999, at its L6000/L6001 premises, contradicts that bound on a survivor.
-The alternatives L9002 and L8995/L8996 remain open. All standing here is
+The alternatives L9002 and L8995/L8996 remain open; L8995 and L8996 each
+imply L9002, by
+[[theory/spine_potential/paid_excursion/L15002_uniform_prices_imply_clock_free_price/_index|L15002 (tier 0), which removes the clock from a uniform price]].
+All standing here is
 author-recorded; no whole-target proof or strictly weaker keystone is claimed.
 
 The necessary two-branch instance follows t>0 through A(t)=3t/2 on even

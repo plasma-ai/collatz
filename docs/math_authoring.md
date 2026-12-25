@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:43:30Z
-updated: 2026-12-04T04:14:31Z
+updated: 2026-12-25T04:27:04Z
 ---
 
 # math_authoring
@@ -279,6 +279,9 @@ The rules below are specific to this repository and hold in addition to the
 shared text above; a sentence that differs from the shared text says that it
 governs here.
 
+- **Oxford comma.** In the paper and other prose, put a comma before the final
+  conjunction in a list of three or more items. For example, write “the site,
+  the date, and the number of odd steps.”
 - **Worked names.** The claim index of L24 is
   `theory/spine_potential/L24_windowed_descent_schema`, its proof page is
   `theory/spine_potential/L24_windowed_descent_schema/_proof`, and the explicit

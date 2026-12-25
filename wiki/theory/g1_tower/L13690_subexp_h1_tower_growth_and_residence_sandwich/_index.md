@@ -81,7 +81,7 @@ status: proved
 tier: 0
 depends_on: [L13653, L13677, L13679, L13683, L577, L1453, L13493, L13494, L13495, L13611, L13612, L13622, L13633]
 created: 2026-12-08T06:51:05Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # theory/g1_tower/L13690_subexp_h1_tower_growth_and_residence_sandwich
@@ -108,6 +108,8 @@ dual pd-anchor inversion, delta = eps/(3*lambda_*) closure, and seed=47 control.
 - **Zero-extra-depth-rate sub-exponential height and time ceiling on `H1` (`7.679237... < 7.68`, conditional on `L13653` at the unconditional `a_0 = 2/5` baseline):** Rules out every `H1` tower with $h_{c_r} \ge \exp(r / (\ln r)^\gamma)$ ($\gamma \in [0, 1)$), and inverts to a super-logarithmic pd-anchor count $P(T) \ge (0.130221\dots - o(1))\frac{(\ln T)(\ln\ln T)}{\ln\ln\ln T} > 1/8$.
 - **Sharp all-windows depth rate (`61.196389... < 61.2`) and two-sided `L13633` sandwich:** Cuts the all-windows constant from `210` down to $3\lambda_*$ and pairs the upper ceiling with the effective `L13679`/`L13633` lower bound on $H_r^{\mathrm{orb}} = \max_{0 \le t \le c_r} h_t$, tightening both ends simultaneously at $a_0 = 541/1250 = 0.4328$.
 - **Honest scope on `L527` and `log_depth_case`:** Linear-height log-depth towers ($H_r^{\mathrm{orb}} = \Theta(r)$) still sit strictly inside $[2.0004\log_2 r,\; \exp(5.75\, r\ln\ln r / \ln r)]$ with residence $R_n(X) \approx (\log X)^2 \ll X^{4999/10000}$ and exponentially decaying `L13622(c)` even-step drift; closing `L527` on polynomial-growth towers requires a dimension-free mechanism beyond `L13653`.
+
+**Residence below `1/2` without the height hypothesis:** [[theory/g1_tower/L15009_clearance_rate_quadratic_residence/_index|L15009 (tier 0)]] proves in its clause (d) that a divergent `H1` orbit with $\limsup G_r / d_{r+1}$ below `1.2141918...` has residence exponent below `1/2`, with no height hypothesis and no Subspace theorem (it writes $b_{r+1}$ for $d_{r+1}$). Clause (c2) allows the larger ratio `709/541 = 1.310536...`, but its exponent `4999/10000` needs `L13612`'s height hypothesis when $\sigma > 0$. The depth step and the residence bound of (c2) do not use `L13653`; the upper end of its sandwich does.
 
 ## Dependency roles
 

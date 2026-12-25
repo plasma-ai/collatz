@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T00:00:00Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/periodic_structure/primary_lifts
@@ -211,11 +211,13 @@ an arithmetic endpoint or a cyclic CRT residue pair does not give it.
 divisor; proper-factor cancellation alone leaves its residual unpaid.
 
 Joint solutions to GAP 1 and GAP 2 would give L10771 and the conditional
-consequence for L3789 through L8489. No converse or strict-weakness claim
-is proved. The original all-floor target, even unbounded depth at floor
-one, remains open. A single positive integer seed is constructed only
-after the exact arithmetic filters, and a cycle only after full return.
-Different cycles may have different sources.
+consequences for L3789 through L8489 and for L8833 and L8843 through
+[[theory/g1_tower/pointwise_slack/L15005_unit_toll_cycles_against_slack_suppliers/_index|L15005]]
+(tier 0). No converse or strict-weakness claim is proved. The original
+all-floor target, even unbounded depth at floor one, remains open. A
+single positive integer seed is constructed only after the exact
+arithmetic filters, and a cycle only after full return. Different cycles
+may have different sources.
 
 The [[research/spine_potential/g1_tower_kill_l527/periodic_structure/evidence/_index|evidence entry point]]
 retains the exact identity, denominator, clock, control and distinct-factor

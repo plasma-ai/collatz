@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T21:11:00Z
-updated: 2026-10-07T21:18:48Z
+updated: 2026-12-24T11:34:59Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/area3_staircase_package
@@ -48,10 +48,8 @@ from `wiki/lemmas.md`.
 Area 3 splits into three partitions by defect composition; each has a
 measured tractability shape:
 
-- **Magnitude-3-times-unit — RETIRED as a cycle obligation.** Walling
-  brick: [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]]'s
-  claim row (L587 is open; the letter count used here is elementary and
-  needs none of its open content) — the letters of `s_j` lie in
+- **A single change of size three.** The observation in [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]]
+  needs no divisibility estimate. The letters of `s_j` lie in
   `{1, 2}`, so every single-seam move of magnitude `>= 2` drives a
   letter to `<= 0`: the whole partition
   is letter-invalid, hence cycle-vacuous. Its dossier (posed

@@ -1,18 +1,17 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526/routes/s_unit_ascent_path
 desc: |
-  Open end-to-end map: the S-unit ascent to the G0 kill -- from the
-  exact cycle equation through the Christoffel kernel and the
-  closed defect shells (area 1 held; area 2 candidate, rows
-  open with no tier) to a global moving-target gcd upper bound
-  composed with a certified finite remainder. Genuinely distinct
+  The S-unit approach to excluding nontrivial cycles goes from
+  the cycle equation through the Christoffel word and the area-one
+  and area-two exclusions (tier 0) to a conjectural upper bound
+  on a greatest common divisor and a finite remainder. Distinct
   from corner_integrality_path: no m = 92 pinning, no corner
   window, no per-m ladder. Lead language throughout.
 tags: []
 sources: []
 status: open
 created: 2026-07-29T16:45:00Z
-updated: 2026-10-20T01:20:58Z
+updated: 2026-12-24T11:56:11Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/s_unit_ascent_path
@@ -82,45 +81,26 @@ Bohm-Sontacchi divisibility toward a global moving-target gcd bound.
    complementary low-complexity closures, not a partition of all cycle
    words. The composed held prefix carries tier 0 and warrants nothing
    about the target while the gaps below stand.
-5. **Gap — close the complete metric area-2 shell (owner:
-   [[research/g0_cycles/area1_shell_l372/doors/two_defect_frontier/_index|the
-   two_defect_frontier door]]).** The two halves have swapped states.
-   The single-seam component is landed stronger than posed:
-   [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]]
-   (candidate proof awaiting audit, `depends_on: [L328, L372]` —
-   L328 tier 1, L372 tier 0, read live) closes it at EVERY magnitude
-   mu <= mu_max(j), not just mu = 2, at every convergent level
-   satisfying L372's master condition Cond+(j), with every mu >= 2 word
-   letter-invalid — zero cycle-exclusion content above the unit
-   case, and the shell's true difficulty index shown to be the seam
-   count r (r moved seams give exactly r + 1 collapse monomials),
-   not the metric area. The two-distinct-unit-defect component's
-   dossier ([[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576]])
-   is CANDIDATE-REPAIRED, its filed audit ungraded: after the
-   commissioned audit refuted the old bridge (Lemma SZ underived, margins short
-   by an exact 0.003433), Lemma SZ was re-derived at exact integer
-   predicates (49 q_{j+1} / 16 q_{j+1}) with every constant carrying
-   its integer witness; the repaired cover closes the whole family —
-   per-configuration verdicts on the full residual including all
-   2514 resisting straddles at j = 7 (the straddle instrument turned
-   out to be the mixed X2 = (1,0) shift already in the three-shift
-   cover); the straddle-class census stands on
-   [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/straddle_class_frontier/_index|the
-   lead]]. Both halves of this link hold candidate uniform proofs on
-   open rows with no tier. The link flips to held when the repaired
-   L576 and L587 both hold verified tiers. Verification state: L576's
-   repaired dossier survived one independent fresh-context audit
-   (refutation failed; harness and report at its `evidence/verify/`),
-   filed pre-adjudication and ungraded, and a second-cycle verdict
-   found the repaired Lemma SZ's "j >= 4" header refuted-as-stated,
-   narrow, restated to j >= 6 with j = 4, 5 closed by the finite scans;
-   L587's first-cycle statement-surface refutations are repaired in
-   place, its wrap nu = -1 size estimate is written at candidate (the
-   verifier's 922-row scan is corroboration, not the warrant), and its
-   second and third cycles returned narrow refuted-as-stated verdicts
-   on dossier record surfaces with no counterexample, the
-   keeper-currentness repair still owed.
-   Instrument note (amended): the endpoint-uniformity mechanism
+5. **Verification of the complete area-two exclusion.** The
+   [[research/g0_cycles/area1_shell_l372/doors/two_defect_frontier/_index|two-defect question]]
+   requires verified tiers for both parts. The divisibility
+   statements have proofs at tier 0. [[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576]] excludes
+   two distinct unit changes at $j\ge4$ and treats positive
+   words at $j=3$. [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]] treats a single change
+   throughout the stated range at levels satisfying the master
+   condition of L372. It also classifies changes of magnitude
+   two at the remaining levels. A change of magnitude at least
+   two makes a gap nonpositive.
+
+   Both deductions use the denominator estimates of [[theory/g0_cycles/L15014_two_units_of_displacement/_index|L15014]].
+   The ungraded audit of the staircase argument and the adverse
+   verdict on the two-shift dossier concern different proofs.
+   At level seven [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/straddle_class_frontier/_index|the
+   common-shift census]] leaves 7357 cases, including 2514
+   resisting straddles. They are covered by
+   [[theory/g0_cycles/L576_uniform_area2_exclusion/evidence/_index|the separate three-shift checks of L576]].
+
+   For the staircase argument, the proposed mechanism
    "margins grow with j" is FALSE —
    exhausted at j = 15 (10,590,715 inner-edge rows + 8 terminals,
    factor-4 certificate passing at floor ratio 14 < the 24.99 of
@@ -128,7 +108,7 @@ Bohm-Sontacchi divisibility toward a global moving-target gcd bound.
    inequality itself: the binding comparison is (K1) with decision
    number 1.3119622768538688 (the 197/60 display carries factor-5.26
    slack), L328 enters exactly twice ((S) tail + Cond tail), and a
-   direct audit of that inequality is the theorem route. Audit
+   direct audit of that inequality would test the staircase proof. Audit
    fence: the top-pair 32|D''| branch (e_2 = 3) first attains at ODD
    a_j = 1 levels, which the j = 6 machine layer never exercised —
    any audit range must contain an odd a_j = 1 level; and
@@ -218,10 +198,10 @@ Bohm-Sontacchi divisibility toward a global moving-target gcd bound.
 
 ## Ordered gap list
 
-The posed sub-problem of record is link 5's residue (the audit + the
-magnitude-2 leg). Dependency order: 5 -> 6 -> 7 -> 8 -> 9 -> 10; link 8
-can be attacked in parallel as theory but cannot be consumed before
-link 7 supplies the uniform family and quantifiers.
+Link 5 requires independent grades for both area-two results.
+Links 6 through 10 retain their stated dependencies. One can
+work on the general estimate in link 8 separately. Its use
+requires the uniform family and quantifiers in link 7.
 
 ## Sign-site
 

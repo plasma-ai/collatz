@@ -44,17 +44,17 @@ I(1)--(2) & \cref{sec:automatic_relations} & Independent heads and aligned digit
 \end{center}
 
 \noindent\textbf{Further results.}
-See \cref{misses_dichotomy} for the density criterion and
-\cref{critical_time_plateau,critical_time_atom} for equal binary lengths.
-For single digit changes see \cref{spectrum_one_digit}, and for
-the largest rise see \cref{largest_rise_law,rise_numerical}.
-The criterion in \cref{lifts_parity_criterion} tests a start by its
-late parities. The tests using powers of $4/3$ and one-sided changes in
-inverse masses are in \cref{geometric_progressions_visitors,mass_one_sided},
+See \cref{misses_dichotomy} for the density criterion,
+\cref{critical_time_plateau,critical_time_atom} for equal binary lengths,
+\cref{spectrum_one_digit} for single digit changes and
+\cref{largest_rise_law,rise_numerical} for the largest rise.
+\Cref{lifts_parity_criterion} tests a start by its late parities.
+\Cref{geometric_progressions_visitors,mass_one_sided} give tests
+using powers of $4/3$ and one-sided changes in inverse masses,
 respectively.
 
 \begin{remark}[Scope of the computations]\label{machine_checked_scope}
-The nine programs use Python~3.9 or later with assertions enabled.
+The programs use Python~3.9 or later with assertions enabled.
 Three also require a C++ compiler with $128$-bit integers.
 \end{remark}
 
@@ -71,22 +71,22 @@ Integer arithmetic verifies positivity and the $2^{21}$ inequalities
 in \eqref{sparse_values_integer_test}.
 
 \smallskip
-\noindent\texttt{elementary\_checks.py} counts the late visits in
-\cref{arrival_time_centring} and checks the correction in
-\cref{endpoint_graph}. It uses rational bounds on logarithms for G(1)
-and G(3). The estimate in \cref{lem_irrationality_log3_2} enters both
-the power bound on the entrance error and the two-sided mixture tests.
+\noindent\texttt{elementary\_checks.py} checks the late visits in
+\cref{arrival_time_centring}, the cutoffs in
+\cref{arrival_square_series,arrival_thin_test}, the pruning tables in
+\cref{ph_pruning,ph_pruning_visits}, the correction in
+\cref{endpoint_graph} and the five returns and comparisons in
+\cref{cycles_two_units}. It bounds logarithms in G(1) and G(3)
+by rationals. The estimate in \cref{lem_irrationality_log3_2} enters
+the entrance error bound and the two-sided mixture tests.
 
 \smallskip
 \noindent\texttt{parity.py} checks the central sum, the three block
 maxima and the middle range in \cref{late_explicit_profile}.
 \texttt{survivors.py} checks the two factors and the error bounds
-in \cref{stop_phase_five}. The two programs compile their companion
+in \cref{stop_phase_five}. They compile the accompanying
 files with C++17 and C++20, respectively.
-
-\smallskip
-The procedure in \cref{scope_and_open_problems_strict} verifies the
-orbit table in that example.
+\Cref{scope_and_open_problems_strict} verifies its orbit table.
 
 \clearpage
 \noindent\textbf{First visits and Theorems J--O.}
@@ -171,7 +171,17 @@ the infinite tail and gives the resulting interval for the constant.
 in \cref{rank_equality} for N(1). It enumerates the possible
 numerators and computes the optimal offsets of the last six gaps.
 
-\clearpage
+\smallskip
+\noindent\texttt{avoidance.py} checks the residue set $S$ modulo $R$
+in \cref{ph_avoid_thirteen}. If doubling takes a class out of $S$,
+the odd step must send all three lifts modulo $3R$ back into $S$
+modulo $R$.
+
+\smallskip
+\noindent\texttt{increments.py} checks the allowed moves, potential
+and intervals in \cref{ik_separate}. It also verifies the two
+minima, $32$ and $24$, in the proof of \cref{ik_return}.
+
 \subsection{Formal statements}
 
 For each result listed below, the tables identify the claim in the

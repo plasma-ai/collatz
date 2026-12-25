@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T01:20:58Z
-updated: 2026-10-20T01:20:58Z
+updated: 2026-12-24T11:34:59Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/s_unit_ascent_path/parse_collapse/scope_and_uniformity
@@ -248,8 +248,8 @@ The same checker evaluates the carries of all 306 rotations and finds
 Its letters are positive, so it cannot belong to a single-seam shell with
 magnitude at least 2, all of whose standard-word moves have a nonpositive
 letter. Its area excludes the unit-seam and two-unit-seam classes as well.
-These are membership comparisons; the candidate exclusions L576 and L587
-are not used as proved premises.
+These comparisons concern membership alone. Neither tier 0 exclusion,
+L576 or L587, is needed.
 
 It still has \(m=A-K=179\), exactly as (A) requires. Theorem M says that
 small shells lie in a top \(m\)-band. Neither Theorem M nor (A) says that

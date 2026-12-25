@@ -4,7 +4,7 @@ desc: "Proof of the conditional cycle envelope L9016."
 tags: []
 sources: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T00:00:00Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # theory/spine_potential/paid_excursion/L9016_rank_price_cycle_envelope/_proof
@@ -43,6 +43,9 @@ This is not a restart bound for Pi_M or an unpaid replacement of M.
 Let kappa=41/40 and Z=M+1, Y=X+1. The immediate implications are:
 
 * L9002 with constants C,A gives Y<=C(Z/l)^(A+1).
+  [[theory/spine_potential/paid_excursion/L15001_clock_free_price_is_the_critical_floor/_index|L15001 (tier 0) gives an envelope under L9002 without l]],
+  Y<=(C_1^(A+1)C+1)Z^(A+1), with a fixed constant C_1 from L3924; it is
+  not used here.
 * L8996 gives Y<=(27/8)C(Z/l)^2 p^kappa. To keep alignment, use
   v=4 floor(u/4); then alpha_u<=(27/8)alpha_v and v+1<=p.
 * L8995 gives

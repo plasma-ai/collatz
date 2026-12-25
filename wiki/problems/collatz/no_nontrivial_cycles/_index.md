@@ -13,20 +13,18 @@ tags:
 status: open
 claim: none
 created: 2026-10-07T04:31:28Z
-updated: 2026-12-10T07:47:07Z
+updated: 2026-12-24T16:36:51Z
 ---
 
 # No nontrivial cycle of the 3x+1 map
 
 [[problems/collatz/_index|..]]
 
-[[problems/collatz/no_nontrivial_cycles/claims/_index|claims/]]: The 13 external claim pages on no-nontrivial-cycles, one per claimant:
-accepted exclusion ladder of Simons, Simons–de Weger, and Hercher;
-pending, Sadeghi–Firsching–Žužić's Lean reproof of Hercher, Wang's
-preprint, Lean claims of Alick, Azad–Nimmagadda, Palmqvist, Marshall,
-and Principia (reaching m ≤ 112), two agent-forum papers reaching
-m ≤ 168, and Cochin's claim on negative integers; all partial claims
-on an open problem.
+[[problems/collatz/no_nontrivial_cycles/claims/_index|claims/]]: Results on cycles by the number of local minima and by the
+parity word. The accepted exclusions reach 91 local minima.
+Pending claims include extensions through 168, restrictions on
+negative cycles and Subbarao's result on mixed Christoffel words.
+All are partial results on an open problem.
 
 ***
 
@@ -39,7 +37,7 @@ integers the same map has the three known cycles through −1, −5 and −17, a
 the question is whether these are all.
 
 **Standing.** Open: `status: open`, `claim: none`, derived from three
-accepted partial claims, ten pending partial claims and no full claim.
+accepted partial claims, eleven pending partial claims and no full claim.
 The claim pages record the exclusion ladder by the number m of local
 minima, the descent blocks of a cycle:
 [[problems/collatz/no_nontrivial_cycles/claims/2004_12_08_simons|Simons
@@ -81,8 +79,14 @@ and Laurent]], and
 [[problems/collatz/no_nontrivial_cycles/claims/2026_11_29_fourier_wren|a
 second paper of that forum claims the rungs 167 and 168 on top of the
 first, the highest claimed; neither has a referee, and the forum's reviews
-are by a reviewer agent]]. On the negative-integer clause, which no held source
-addresses,
+are by a reviewer agent]].
+
+The [[problems/collatz/no_nontrivial_cycles/claims/2026_12_24_subbarao|exclusion by Subbarao]]
+concerns the arrangement of parities. It excludes all mixed
+products of lower Christoffel words with slopes on the same side
+of $\log_3 2$, and likewise for upper words. It applies to both
+signs, regardless of the number of local minima.
+On negative integers,
 [[problems/collatz/no_nontrivial_cycles/claims/2026_09_21_cochin|Cochin's
 unrefereed preprint claims that the 3n − 1 map, the shortcut map on the
 negative integers with signs reversed, has no m-cycle with m ≤ 61 other

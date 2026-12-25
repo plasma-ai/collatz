@@ -1111,6 +1111,141 @@ forever, as the starts $1,4$ illustrate. For the uniform upper bound
 without the restriction on $k$, see \cref{neighbours_coalesce}.
 \end{remark}
 
+\subsection{The size of the constant for a typical shift}
+\label{sec:typical_shift}
+
+The constant $L_{0,k}$ is $O(\sqrt{\ln(2+k)})$ for positive $k$.
+This upper bound has the right order for almost all shifts.
+We obtain the leading coefficient by measuring the change in a
+mark under a shift drawn from a growing interval.
+
+\begin{theorem}[A typical shift]\label{pair_typical_shift}
+For each fixed mark $f$, put $V_f=\Vard(f)$. Let $n\to\infty$,
+set $N=2^n$ and choose $1\le K=o(N)$. For $k$
+uniform on $1,\ldots,K$,
+\begin{equation}\label{pair_shift_energy}
+ \frac1N\sum_{x=1}^N(f(x+k)-f(x))^2
+      -\frac{4V_f}{\pi}\arcsin\sqrt{\frac{\log_2 K}n}
+                         \longrightarrow0
+\end{equation}
+in mean square over $k$. Moreover, as $K\to\infty$,
+\begin{equation}\label{pair_shift_law}
+ \frac1K\sum_{k=1}^K
+       \left(\frac{L_{0,k}}{\sqrt{\log_2 K}}
+               -\frac1{\sqrt{\pi\gamma}}\right)^2\longrightarrow0 .
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+\emph{The energy in each range of frequencies.}
+On the cyclic group of order $N$ take the values $f(0),\ldots,f(N-1)$,
+subtract their mean and call the resulting function $A$.
+Use normalized counting measure. For $-N/2\le r<N/2$ let
+$\mu(r)=|\widehat A(r)|^2$ in the orthonormal exponential basis.
+Thus $\mu(0)=0$ and $\sum_r\mu(r)\to V_f$ by \cref{landing_law}.
+We first prove, for $0<u<1$,
+\[
+       \sum_{|r|<2^{un}}\mu(r)\longrightarrow
+           \frac{2V_f}{\pi}\arcsin\sqrt u .
+\]
+Indeed the same limit holds for the squared norm of the projection
+onto functions constant on the $2^{\lfloor un\rfloor}$ consecutive
+dyadic cells, by \cref{thm_arcsine_leading_digits}.
+
+Write $D_i$ for the change in cell average at level $i$ and
+$Q_j$ for projection onto $2^j\le |r|<2^{j+1}$. The constant
+coefficient vanishes. The proof of \cref{cube_cells} with
+the full interval gives
+\[
+             \|Q_jD_i\|_2\ll 2^{-|i-j|/2}\|D_i\|_2.
+\]
+Let $P_v$ be averaging on the $2^{\lfloor vn\rfloor}$ dyadic
+cells and $B_u$ the projection onto $|r|<2^{un}$.
+Choose $0<\delta<\min(u,1-u)$. Then
+\[
+ \|P_{u-\delta}A\|_2-o(1)\le\|B_u A\|_2
+                \le\|P_{u+\delta}A\|_2+o(1).
+\]
+For the upper bound apply $B_u$ to $P_{u+\delta}A$ and to the
+remaining differences. In the latter sum the contributing indices
+satisfy $i-j\ge\delta n-1$, so summing the geometric bound gives
+$o(1)$. For the lower bound apply the same argument to $1-B_u$
+with $P_{u-\delta}$, now using $j-i\ge\delta n-1$, and subtract
+squared norms from $\|A\|_2^2$.
+Let $\delta\downarrow0$. Thus on the scale $(\log_2|r|)/n$,
+the measures converge weakly to the continuous arcsine law of
+total mass $V_f$.
+
+\emph{Averaging over shifts.}
+Take a subsequence on which $(\log_2 K)/n\to v\in[0,1]$.
+Uniformly in $k$, the average over $x$ in \eqref{pair_shift_energy}
+differs by $O_f((K+1)/N)$ from its cyclic counterpart
+\[
+            2\sum_{r\ne0}\mu(r)(1-\cos(2\pi kr/N)).
+\]
+Frequencies with $(\log_2|r|)/n<1-v-\delta$ give $o(1)$
+uniformly. Those within $\delta$ of $1-v$ have arbitrarily
+small limiting mass as $\delta\downarrow0$.
+
+Above $1-v+\delta$ the sum of the cosine terms tends to zero
+in mean square. Indeed, expand the squared modulus of the
+corresponding exponential sum. For frequencies whose logarithmic
+coordinates differ by at least $\eta>0$, the circular distance
+between $r$ and $s$ modulo $N$ is at least
+$\tfrac12\max(|r|,|s|)$ for large $n$. Thus
+\[
+  \left|\frac1K\sum_{k=1}^K e^{2\pi\mathrm i k(r-s)/N}\right|
+     \ll\frac{N}{K\max(|r|,|s|)}=o(1).
+\]
+The other pairs have arbitrarily small limiting product mass
+as $\eta\downarrow0$, since the limiting measure has no atoms.
+Let $\delta\downarrow0$ as well. The nonoscillating terms
+give twice the mass above $1-v$. By symmetry this is
+$(4V_f/\pi)\arcsin\sqrt v$, proving \eqref{pair_shift_energy}.
+
+\emph{The constants for the shifts.}
+Take $f$ to indicate a visit to five, so that $V_f>0$ by
+\cref{mark_five_mean}. For each $K$ put $h=\log_2 K$.
+We need a relative estimate as $h/n\to0$. Although
+\eqref{pair_shift_energy} gives only an absolute error, we may
+choose $n$ with $n/h\to\infty$ so slowly that the
+root mean square error in \eqref{pair_shift_energy} is
+$o(\sqrt{h/n})$. Indeed for each integer $q\ge2$ take
+$n=\lceil qh\rceil$ and choose increasing thresholds in $K$
+beyond which the error is at most $1/q$. Let $q$ increase by
+one at each threshold.
+
+Uniformly for $1\le k\le K$ we have $L_{0,k}=O(\sqrt h)$ by
+\cref{pair_absolute_gap}. Apply \cref{pair_mark_increment}
+with $X=2^n$, $d=0$, $I=k$ and no residue restriction.
+Since $h=o(n)$, the first term of \eqref{pair_shift_energy} is
+\[
+       4V_f L_{0,k}\sqrt{\frac{\gamma}{\pi n}}+o(\sqrt{h/n}),
+\]
+using the expansion of the error function at zero. Divide by
+$\sqrt{h/n}$ and use $\arcsin t\sim t$ at zero to get
+\eqref{pair_shift_law}.
+\end{proof}
+
+\begin{corollary}[Permanent disagreement at a typical shift]
+\label{pair_typical_disagreement}
+Let $K\to\infty$ with $\log K=o(\log X)$. For $k$ uniform on
+$1,\ldots,K$, we have in mean square
+\[
+ \frac{\pi}{2}\sqrt{\frac{\log X}{\log K}}\,
+ \frac1X\#\{1\le x\le X:x,x+k\ \text{never coalesce}\}
+                  \longrightarrow1 .
+\]
+\end{corollary}
+
+\begin{proof}
+Uniformly over the stated range of $k$, the proportion of
+pairs never coalescing is
+asymptotic to $2L_{0,k}\sqrt{\gamma/(\pi\log_2 X)}$
+by \cref{pair_law_fixed_shift,pair_absolute_gap}. Apply
+\eqref{pair_shift_law}.
+\end{proof}
+
 \subsection{One lap of the cycle through one}
 
 A lap of the cycle through $1$ takes two shortcut steps and includes
@@ -1266,3 +1401,514 @@ by the stated time.
 
 By \cref{misses_dichotomy}, $\rho=1$ is equivalent to the Collatz
 conjecture, which remains open.
+
+\subsection{Coalescence and a real map}\label{sec:real_coalescence}
+
+Consider two real numbers $x$ and $3x$. In the following
+analogue of the Collatz map they meet in one step if the
+nearest integer to $x$ is odd and the nearest integer to $3x$
+is even. If the parities are reversed, their ratio becomes
+nine. We shall use the walk of this ratio to count paths
+that have an infinite past.
+
+Write $[x]$ for the nearest integer to $x$, rounding ties down.
+For this subsection and the next two put
+\[
+        F(x)=3^{[x]\bmod2}\frac{x}{2},\qquad
+        J=(3/4,9/4].
+\]
+The odd step multiplies by $3/2$. It has no additive term.
+On $J$ the map subtracts $\log_3 2$ in the coordinate
+$\log_3(4x/3)\bmod1$ \cite[Proposition~2.1]{inselmann2024real}.
+We first show that almost every start above $3/4$ reaches
+this interval. We then prove that the path in $J$ is almost
+surely the only one defined at all integer times in the graph
+of \cite[\S4]{inselmann2024real}.
+
+\begin{theorem}[The limit interval]\label{real_entry}
+For Lebesgue almost every $x>3/4$ the iterates of $F$ enter
+$J$ and their set of subsequential limits is $[3/4,9/4]$.
+For every such $x$ and all $3/4\le a<b\le9/4$,
+\[
+ \lim_{N\to\infty}\frac1N
+     \#\{0\le n<N:a<F^n(x)\le b\}=\log_3(b/a).
+\]
+\end{theorem}
+
+This proves Conjecture~1.4 of \cite{inselmann2024real} and the
+case $c=1/2$ of Conjecture~5.5 of \cite{vasilyev2026steps}.
+The proof compares two bounds on the same integral. If a
+positive measure set of starts never enters, the first point of
+nonentry on almost every dyadic ray $2^\Z y$ gives an upper
+bound. To obtain a lower bound we certify entry for finitely
+many intervals.
+
+We omit rational points throughout the proof. We may also
+omit every multiple by $2^i3^j$, $i,j\in\Z$, of each null
+set that occurs. Use half the initial coordinate, writing
+\[
+ d(y)=\ind_{[1/4,3/4)}(\{y\}),\qquad
+ M(y)=3^{d(y)}y/2,\qquad I=[3/8,9/8).
+\]
+Here $\{y\}$ is the fractional part. Then $M(y)=F(2y)/2$.
+Call $y$ odd or even according as $d(y)$ is one or zero.
+The phase $\log_3 y\bmod1$ rotates by $-\log_3 2$. Among
+points of the same phase, $M$ preserves weak order. Indeed
+the gap in powers of three changes by at most one, with zero
+absorbing. These are the order and phase observations in
+\cite[Lemma~2.2]{vasilyev2026steps}.
+
+Let $H(y)$ indicate that $M^n(y)<9/8$ for some $n\ge0$.
+The interval below $9/8$ is invariant. Indeed, points below
+$3/8$ map below $9/16$ and $I$ maps into itself. For a start
+at or above $3/8$, order keeps its iterates at least as high
+as the moving representative in $I$. Thus $H=1$ means entry
+into $I$ for these starts. We call $H=0$ failure.
+Order and one step give
+\begin{equation}\label{real_entry_order}
+ H(y)\ge H(2y)=(1-d(2y))H(y)+d(2y)H(3y)\ge H(3y).
+\end{equation}
+
+\begin{lemma}[First nonentry on a ray]\label{real_section}
+Suppose the set $\{H=0\}$ has positive measure.
+Choose a dyadic ray with $\log_2 y\bmod1$ uniform.
+Almost surely it has a least point $z$ with $H(z)=0$.
+This point satisfies
+\[
+             d(z/2)=0,\qquad d(z)=1.
+\]
+Its law is invariant under
+\[
+ S(z)=2^w z/3,\qquad
+ w=\min\{j\ge1:d(2^j z/3)=1\}.
+\]
+Moreover its tail is
+\begin{equation}\label{real_section_tail}
+ p(A)=\Pr(z\ge A)=\frac1{\ln2}\int_{A/2}^{A}H(y)\frac{dy}{y}
+       \qquad(A>0).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+As in \cite[Proposition~5.3]{vasilyev2026steps}, the phases
+with some representative on which $H=0$ form a measurable
+forward invariant set of positive measure. Rotation preserves
+measure and is ergodic, so this set has full measure. On
+each such phase $H$ vanishes at every sufficiently high
+representative. Hence
+\[
+             \int_T^{3T}H(y)\frac{dy}{y}\longrightarrow0
+\]
+by dominated convergence in the phase. The probability of a
+dyadic ray on which $H$ is identically one is at most this
+integral divided by $\ln2$, using the representative in
+$[T,2T)$. Since $H$ is one near zero, \eqref{real_entry_order}
+gives a first failure on almost every ray.
+The representative in $[A/2,A)$ has $H=1$ precisely when the
+first failure is at least $A$. This proves
+\eqref{real_section_tail}.
+
+Consider the set and map
+\[
+ E=\{z:H(z/2)=1,\ H(3z/2)=0\},\qquad D(z)=2z/3^{d(z)}.
+\]
+There is exactly one member of $E$ on almost every phase,
+since $z/2$ is the last point with $H=1$ on its phase.
+We have $D(E)\subset E$. For even $z\in E$,
+\eqref{real_entry_order} gives $H(z)=1$ and $H(3z)=0$.
+For odd $z\in E$ it gives $H(z)=0$ and $H(z/3)=1$.
+The map $D$ rotates the phases by $\log_3 2$. Thus almost
+every point on this section has a predecessor there. The
+exceptional points are also negligible for the dyadic choice.
+Indeed on each interval of the form $[3^i,3^{i+1})$ the
+phase has an absolutely continuous inverse, and a choice
+on dyadic rays has an absolutely continuous law by the same
+argument on $[2^j,2^{j+1})$.
+
+The odd part of $E$ is precisely the set of first failures
+on dyadic rays, by \eqref{real_entry_order}. For odd $z$
+the two values $d(z/2),d(3z/2)$ are complementary, as one
+sees by taking $\{z/2\}$ in
+$(1/8,3/8)\cup(5/8,7/8)$. A predecessor under $D$ must be
+either an even $z/2$ or an odd $3z/2$. Thus $d(z/2)=0$.
+
+The map $S$ is first return under $D$ to the odd points.
+The wait is finite almost everywhere since doubling carries
+either decision arc bijectively onto the circle, up to the
+endpoints. The return therefore takes a first failure to a
+first failure, and rotates the dyadic rays by $-\log_2 3$.
+This proves invariance.
+\end{proof}
+
+\subsection{Two bounds for the entering proportion}
+
+For odd points on a dyadic ray the return $S$ preserves weak
+order. A higher start begins the same search for an odd
+point later. For $x>0$ and $m\ge1$ define
+\[
+ j_0=\min\{j\ge0:d(2^{j-1}x)=0,\ d(2^j x)=1\},
+ \qquad S^m(2^{j_0}x)=2^W x/3^m.
+\]
+These indices are finite almost everywhere. If $x$ has
+density $1/(x\ln2)$ on $[A,2A)$ and the first failure $z$
+on its ray is at least $A$, then $z\ge2^{j_0}x$. Under the
+hypothesis of \cref{real_section}, invariance gives for $B>A$
+\begin{equation}\label{real_crossing}
+ p(A)-p(B)\le\Pr\{z\ge A,\ S^m(z)<B\}
+              \le\Pr\{2^W x/3^m<B\}.
+\end{equation}
+
+\begin{lemma}[The waiting time]\label{real_wait}
+Write $L=2\cdot3^m$. For $x$ uniform on any interval of
+length $L$ in the positive reals,
+\[
+      \Pr\{W\le k\}=\Pr\{\operatorname{Bin}(k+2,1/2)\ge m+2\}
+                            \qquad(k\ge0).
+\]
+In the coordinate $u=x/L$ the event has period one and is
+symmetric about every integer and half-integer up to null sets.
+\end{lemma}
+
+\begin{proof}
+Adding $L$ to $x$ preserves the initial tests. At each
+return the shift loses one factor of three and gains a power
+of two. Thus the event is periodic. Reflection follows from
+$d(-y)=d(y)$ away from the cuts, extending the tests to the
+negative axis.
+
+The fractional part of $x/2$ is uniform and independent of
+the integer part modulo $3^m$, also uniform. Starting at
+$x/2$, read the decisions along successive doublings. Wait
+through the first zero and then through the first one. The
+number of trials is $j_0+2$. The two waits are independent
+with probabilities $2^{-s}$ for $s\ge1$, since either arc
+doubles onto the circle. At their end the fractional part
+of $2^{j_0}x$ is uniform on the odd arc. The integer part
+is still independently uniform modulo $3^m$. In fact for
+each fractional history the integer map has odd modulus
+and slope a power of two.
+
+If an odd point has this law with modulus $3^r$, $r\ge1$,
+multiplying by $2/3$ gives a uniform point modulo $3^{r-1}$.
+Twice the fractional part fills an interval of length one.
+The translations by twice the integer part fill a whole
+period modulo $3^r$ before division. Each subsequent doubling
+after an even decision restores uniformity modulo $3^{r-1}$.
+Thus the next wait is independent with the same geometric
+law and leaves the odd law with $r$ reduced by one.
+Consequently $W+2$ is the sum of $m+2$ such waits. Count
+successes in $k+2$ fair trials to obtain the formula.
+\end{proof}
+
+\begin{proof}[Proof of \cref{real_entry}]
+\emph{Upper bound under nonentry.}
+Suppose the hypothesis of \cref{real_section} holds.
+For odd $m\ge21$ take
+\[
+ A=4\cdot3^m,\quad B=9A,\quad k=\lfloor\log_2(3^{m+2})\rfloor,
+ \quad v=2\cdot3^{m+2}/2^k .
+\]
+Under the law in \eqref{real_crossing}, $u=x/(2\cdot3^m)$
+has density $1/(u\ln2)$ on $[2,4)$. The last event there
+requires $W\le k$ for $u<v$ and $W\le k-1$ for $u\ge v$.
+By \cref{real_wait}, on each half-unit with endpoints in
+$\tfrac12\Z$ these two events have Lebesgue measures $P$
+and $Q$, respectively, where
+\[
+ Q=2^{-k-2}\sum_{i=m+2}^{k+1}\binom{k+1}i,\qquad
+ P=Q+2^{-k-3}\binom{k+1}{m+1}.
+\]
+The extra term comes from the last trial.
+
+Set $L_0(l,t)=\ln(1+t/l)$ and
+$C(l,t)=L_0(l,t)+L_0(l+1-t,t)$. For $l=2,3$ the integral
+of the event against $du/u$ on $[l,l+1)$ is at most
+\begin{equation}\label{real_crossing_bound}
+ \begin{cases}
+ C(l,Q),&v\le l,\\
+ C(l,Q)+L_0(l,\min(v-l,P-Q)),&l<v\le l+1/2,\\
+ C(l,P),&v>l+1/2.
+ \end{cases}
+\end{equation}
+Indeed the weight of a reflected pair,
+$1/(l+s)+1/(l+1-s)$, decreases on $[0,1/2]$. Moving mass
+$t$ in each half to the two outside ends gives the bound
+$C(l,t)$. In the middle case the extra event $W=k$ can
+contribute only in the left half, where its portion has
+length at most $\min(v-l,P-Q)$.
+
+For odd $m$ from 21 to 399, sum \eqref{real_crossing_bound}
+over both intervals, replacing each $L_0(l,t)$ by
+\[
+ 10^{-12}\left\lceil10^{12}
+       \left(r-\tfrac12r^2+\tfrac13r^3\right)\right\rceil,
+            \qquad r=t/l.
+\]
+This is an upper bound by integration of
+$1/(1+r)\le1-r+r^2$. The sum is $0.642051436408$.
+The program \texttt{checks/entry.py} verifies this rational
+calculation and the integer count below.
+
+For $m\ge401$ we have $k+2\le1.6m$, using $3^{200}<2^{317}$.
+The required number of successes exceeds the mean by at
+least $0.2m$. Hoeffding's inequality bounds the probability
+in \cref{real_wait} by $e^{-m/20}$. The interval $[2,4)$
+has two periods and $1/u\le1/2$ there, so the remaining
+sum of probabilities with logarithmic weighting is at most
+$2e^{-20}/(1-e^{-1/10})<10^{-7}$. Now $B$ at $m$ is $A$ at
+$m+2$. Since $p(A)\to0$, summing \eqref{real_crossing}
+telescopes. At $A_0=4\cdot3^{21}$ this gives
+\[
+ p(A_0)\le 0.642051436408/0.693+10^{-7}<0.9265,
+\]
+using $\ln2>0.693$ from the first three terms of
+$2\sum_{i\ge0}3^{-2i-1}/(2i+1)$.
+
+\emph{Lower bound by a covering.}
+Divide the positive axis into cells
+$[a/128,(a+1)/128)$, $a\ge0$. A mark certifies that
+$H=1$ throughout a cell apart from rational points.
+Mark cells below $9/8$. On any cell the decision is constant.
+Mark it if all the cells meeting its image under $M$ are
+marked, or if all the cells meeting its triple are marked.
+The second rule uses \eqref{real_entry_order}. The lists of
+indices for halving, multiplication by $3/2$ and tripling are
+\[
+       \{\lfloor a/2\rfloor\},\qquad
+       \lfloor3a/2\rfloor+\{0,1\},\qquad
+       3a+\{0,1,2\}.
+\]
+A mark certifies $H=1$. We may omit marks at any stage.
+
+In \texttt{checks/entry.cpp} byte $i$ stores the eight marks
+starting at cell $8i$. For heights $0\le h<40$ partition
+the bytes $[N,2N)$, $N=16\cdot2^h$, into $D_0=492276$
+pieces. The same array of cuts is used at each height.
+Put
+\[
+ b_0=2^{60},\qquad
+ b_{i+1}=\left\lfloor
+    \frac{1152923127974333795\, b_i}{2^{60}}\right\rfloor
+ \quad(0\le i<D_0-1),\qquad b_{D_0}=2^{61}.
+\]
+The byte boundaries are $\lfloor N b_i/2^{60}\rfloor$.
+The program checks the order of the cuts.
+
+At pass $j$ use piece $-287963 j\bmod D_0$, numbered
+from zero. Compute marks in a larger interval about this
+piece, in order of increasing height. The halving test
+reads the preceding height in this pass. The other tests
+read the preceding pass. Absent marks count as zero.
+Thus induction on the pass and then on the height proves
+every mark valid. The order of pieces serves only to put
+many of the required marks in reach.
+
+Divide the pass indices from zero through $D_0-1$ into
+24 consecutive parts with cuts $\lfloor iD_0/24\rfloor$.
+For a part $[l,r)$ begin with no marks at pass $l$ and
+count only passes $[l+250,r+250)$. Count only the indicated
+piece, restricted to bytes $[8A_0,16A_0)$. Since
+$\gcd(287963,D_0)=1$, these counts cover $[A_0/2,A_0)$ once.
+
+Group the counted bytes within each piece at each height
+into blocks of 128, shortening the last block when necessary.
+For a block beginning at byte $i$ with $n$ unmarked cells
+their total logarithmic measure is at most $n/(8i)$, since
+$y\ge i/16$. The count gives
+\[
+ C_0=\sum_{\rm blocks}n\lceil 2^{58}/i\rceil
+       =115074653311940588 .
+\]
+Consequently \eqref{real_section_tail} gives
+\[
+       p(A_0)\ge1-\frac{1000 C_0}{8\cdot2^{58}\cdot693}
+                          >0.927.
+\]
+This contradicts the upper bound.
+
+Almost every $y>3/8$ therefore reaches $I$, and almost every
+$x>3/4$ reaches $J$ in the original coordinate. On $J$ the
+angle $\log_3 2$ is irrational. Uniform distribution for an
+irrational rotation gives the stated frequencies at every
+point of $J$. Every open subinterval is visited infinitely
+often. This gives the whole closed interval as the set of
+limits and completes the proof.
+\end{proof}
+
+\subsection{A unique path through all rows}
+
+For $x>0$ and $n,v\in\Z$ put
+\[
+             y_{n,v}=(3/2)^n3^{-v}x.
+\]
+In row $n$ retain the vertex $(n,v)$ when $3\nmid[y_{n,v}]$.
+Its successor in row $n+1$ has column $v$ if $[y_{n,v}]$
+is odd and $v+1$ otherwise. This gives the graph of
+\cite[\S4]{inselmann2024real}. In the balanced ternary
+expansion of $(3/2)^nx$ with digits $-1,0,1$, discard the
+digits below position $v$ and divide by $3^v$. The result
+is $[y_{n,v}]$, taking a tail of ones in case of ambiguity.
+Its residue modulo three records the digit at $v$. Since
+each $3^{i-v}$ with $i\ge v$ is odd, the parity of
+$[y_{n,v}]$ is that of the sum of the digits in positions
+$i\ge v$.
+
+Passing to the successor applies $F$ to the value at the
+vertex. The successor is retained. Indeed an even nearest
+integer is halved, and an odd one $2a+1$ gives nearest
+integer $3a+1$ or $3a+2$.
+
+\begin{theorem}[One path through all rows]\label{real_history}
+For Lebesgue almost every $x>0$ there is exactly one
+sequence $(v_n)_{n\in\Z}$ such that $(n,v_n)$ is a retained
+vertex with successor $(n+1,v_{n+1})$ for every $n$.
+For this path $y_{n,v_n}\in J$ for every $n$.
+\end{theorem}
+
+This answers Conjecture~4.3 of \cite{inselmann2024real},
+with the vertices indexed by their rows. An arbitrary indexing
+of the same path would allow all its translates in time.
+Entry by itself
+would allow another path that coincides with this one from
+some row onwards. We bound how many distinct images can
+come from an earlier row.
+
+\begin{lemma}[The meeting time at a power of three]\label{real_pair}
+Let $s,h\ge1$ be integers. For $y$ uniform on any interval
+of length $2^s$ in the positive reals,
+\[
+    \Pr\{F^s(3^h y)\ne F^s(y)\}
+                     \asymp \min\{1,h/\sqrt s\}.
+\]
+The constants are absolute. The bounds hold even conditionally
+on the initial rounding error $y-[y]$, almost surely.
+\end{lemma}
+
+\begin{proof}
+Condition on the error $r=y-[y]$. The nearest integer is
+uniform modulo $2^s$. The first $s$ parities along the orbit
+of $y$ are independent fair bits even with this conditioning.
+Indeed on either parity class increasing $[y]$ by two
+increases $[F(y)]$ by one or three. The new error is $r/2$
+in the even case and the centered residue of $3r/2+1/2$
+modulo one in the odd case. Induct with one fewer bit. This
+is the equal width calculation of
+\cite[Theorem~3.1 and Corollary~3.2]{vasilyev2026steps},
+keeping the initial error.
+
+While the upper point is $K=3^d$ times the lower with $d>0$,
+the two nearest integers differ in parity precisely when
+$n=[Kr]$ is odd, using the current lower error $r$.
+Thus whether $d$ changes is decided before the next fair
+bit. Each change is by a fair sign and zero is absorbing.
+To estimate waits we continue the error process with fresh
+fair bits beyond time $s$. The actual orbit need not have
+this continuation. For example, when $h=1$ and $0<y<1/6$,
+both starts halve forever.
+
+For an integer pair, the waiting time estimate in
+\cref{eng_pair_chain}\textup{(vi)} uses the parity bijection.
+Here both signs in a rounding error must be allowed. In the
+extended process put
+\[
+ t=\max\{v_2(K-1),v_2(K+1)\}=2+v_2(d).
+\]
+For odd $d$ this follows modulo eight. Each doubling of $d$
+increases the maximum by one, by factoring $K^2-1$.
+Write $u=v_2(n)$, with $v_2(0)=\infty$. If $u=0$ the
+next step changes $d$. Otherwise both decisions agree.
+The new value of $n$ is
+\[
+        n/2\quad\text{or}\quad
+        (3n+\epsilon K-\eta)/2,\qquad
+        \epsilon,\eta\in\{-1,1\},
+\]
+according as the common decision is even or odd. Indeed each
+odd step sends its rounding error $e$ to $(3e\pm1)/2$.
+Thus $v_2(\epsilon K-\eta)\in\{1,t\}$.
+
+At $u\ge t$ the chance of reaching $u<t$ in one step is
+at least $1/2$. Use the even decision at equality and the odd
+decision above it. For $2\le u<t$ either decision strictly
+decreases $u$. At $u=1$ the even decision reaches zero.
+Thus the expected time to $u\le1$ is at most $2+t-2=t$
+from any state. Each attempt from there reaches $u=0$ with
+probability at least $1/2$ within one more step. Including
+the step that changes $d$, the expected wait is at most
+$2(t+1)+1$.
+
+At its changes the gap $d$ therefore follows simple symmetric
+random walk from $h$, absorbed at zero. In $s$ steps it can
+make at most $s$ changes. The probability of surviving $s$
+changes is
+\[
+       \Pr\{-h<S_s\le h\}\asymp\min\{1,h/\sqrt s\}
+\]
+by reflection, where $S_s$ is a sum of $s$ independent fair
+signs. The estimate follows from the central binomial bounds
+on the allowed parity within $\sqrt s$ of zero. This proves
+the lower bound.
+
+For the reverse bound suppose $h<D=\lceil\sqrt s\rceil$.
+Stop the walk at $0$ or $D$. The probability of reaching
+$D$ first is $h/D$. The expected number of visits to
+$d\in(0,D)$ before stopping is at most $2h$. Indeed the
+probability of visiting $d$ is at most $\min\{1,h/d\}$
+and after each visit the chance of escaping to zero before
+a return is $1/(2d)$. By the conditional mean wait bound
+and $\sum_{1\le d<D}v_2(d)\le D$, the expected number of original
+steps before stopping is $O(hD)$. Thus the probability of
+distinct values after $s$ steps is at most
+$h/D+O(hD/s)$.
+\end{proof}
+
+\begin{proof}[Proof of \cref{real_history}]
+Each row has exactly one value in $J$. Its nearest integer
+is one or two and its image is the next such value.
+A retained vertex below $J$ has value $1/2<y\le3/4$ and
+has no predecessor. The candidate $2y/3$ rounds to zero,
+and $2y$ rounds to one and cannot step down.
+
+Let $t$ be the value in $J$ in a given row. Enlarge the row
+by allowing the value $3^jt$ at every level $j\ge0$. The
+next representative is $Rt=F(t)$ and the level changes by
+at most one. Give $t$ the invariant probability $dt/(t\ln3)$.
+Let $B(t)$ consist of the indices $j$ for which $3^jt$ has
+a past of every finite length. These are measurable
+conditions, and finite branching gives an infinite past.
+Thus each level in $B(t)$ has a predecessor in $B(R^{-1}t)$
+and its successor belongs to $B(Rt)$.
+
+All levels of $B(t)$ through $N$ occur among the images
+after $s$ steps of levels zero through $N+s$ at $R^{-s}t$.
+There are at most one plus the number of adjacent pairs
+with distinct images. For the pair $j,j+1$ the lower
+point has density $1/(y\ln3)$ on $3^j J$. Cover that
+interval by intervals of length $2^s$ with total length
+at most $3^j|J|+2^s$. Using the maximum density on $3^j J$,
+the upper limit as $j\to\infty$ of the probability of
+distinct images is at most $2/\ln3$ times the uniform
+bound in \cref{real_pair} with $h=1$. Sum over the pairs, divide by
+$N$ and let $N$ and then $s$ tend to infinity. We obtain
+\[
+             \E\,\#(B(t)\cap[0,N])=o(N).
+\]
+
+By \cref{real_entry}, almost surely every level eventually
+reaches zero. If $B(t)$ contains a positive level with
+positive probability, then with probability $\delta>0$
+level one lies in $B(t)$ and maps to zero. Indeed take the
+last step before entry and use invariance under $R$ and
+a countable union over entry times.
+
+Trace the predecessors of zero back through $N$ rows,
+retaining only levels in the corresponding sets $B$.
+The count cannot decrease. Distinct targets have disjoint
+predecessors, and each step retains zero. At each occurrence
+of the event of probability $\delta$ the count increases
+by at least one. This gives at least $1+N\delta$ levels
+in expectation, all at most $N$, a contradiction. Thus
+$B(t)=\{0\}$ almost surely. Take all integer rows at once
+and transfer the conclusion to Lebesgue measure on each
+interval $3^j J$, $j\in\Z$.
+\end{proof}

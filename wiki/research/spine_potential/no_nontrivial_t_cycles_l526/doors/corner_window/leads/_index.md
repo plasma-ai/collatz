@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T00:38:52Z
-updated: 2026-10-07T21:29:46Z
+updated: 2026-12-24T11:12:54Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads
@@ -41,12 +41,12 @@ mod-Delta residue half. Tier 0.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/g_deviation_jump_filtration/_index|g_deviation_jump_filtration/]]: Open lead: an exact full-modulus normal form for corner carries —
 rho(w) = 2^(A-2) sum 2^(d_m) G^m mod Delta, (d_m) the deviation
-from the standard word, G^K = 2, G^A = 3. Jump grading proves the
-J <= 1 strata closure-free; the single-run classification leaves
-one open S-unit row (G^a = 1 + G^b mod Delta); the Archimedean
-corridor and crown collapse leave four crowns; later rungs close
-the ladder base and force at least 91 jumps. Tier 0,
-author-recorded.
+from the standard word, G^K = 2, G^A = 3.
+The strata with J <= 1 do not close. L1093 rules out the
+single-run congruence G^a = 1 + G^b for both signs of Delta.
+The Archimedean corridor and crown collapse leave four crowns.
+Later rungs close the ladder base and force at least 91 jumps.
+Tier 0, author-recorded.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/pushforward_dilation_ladder/_index|pushforward_dilation_ladder/]]: Closed (refuted): the oriented push-forward comparison, and the proof
 that the whole dilation/covariance genre is content-blind. The

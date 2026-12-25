@@ -4,7 +4,7 @@ desc: "Complete dual products, finite confinement controls, and the unresolved o
 tags: []
 sources: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-29T03:17:18Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # research/spine_potential/paid_excursion/paid_ancestry/asymptotic
@@ -86,7 +86,10 @@ The arithmetic replacement has these exact links:
 
 The older clock-free L9002 and calibrated L8995/L8996 prices remain
 alternative sufficient suppliers. None is established or refuted by
-the new calculations.
+the new calculations. L8995, L8996 and the rank price L9005 each imply
+L9002, by
+[[theory/spine_potential/paid_excursion/L15002_uniform_prices_imply_clock_free_price/_index|L15002 (tier 0), which bounds the coefficient by a power of the source under each price]],
+so none of the three is a weaker target than L9002.
 
 The [[research/spine_potential/paid_excursion/paid_ancestry/asymptotic/run_payments|run-payment argument]]
 adds two explicit open inputs. **[GAP RUN]** asks for the uniform

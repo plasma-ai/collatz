@@ -1,17 +1,15 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526/routes/area2_shell_battery
 desc: |
-  Open route: the five-step exclusion battery as the g3 uniformity
-  template -- size bound, 3-adic pin, 2-adic pin, CRT join, head-fold --
-  measured hit-free on the two-defect stratum, with the posed lift onto
-  the straddle residual the two-defect frontier names. The area-2
-  closure itself is owned elsewhere and open; this route
-  carries the architecture, never the closure. Lead language throughout.
+  Five tests for divisibility in the two-defect family. The
+  remaining question concerns their extension to the straddle
+  class. The uniform exclusions in L576 and L587, at tier 0,
+  use a different argument.
 tags: []
 sources: []
 status: open
 created: 2026-07-29T21:11:00Z
-updated: 2026-10-07T21:12:39Z
+updated: 2026-12-24T11:56:11Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/area2_shell_battery
@@ -22,16 +20,12 @@ updated: 2026-10-07T21:12:39Z
 
 **Status: open.**
 
-The exclusion-battery architecture on the two-defect stratum, filed as a
-TEMPLATE route: the uniform-in-level closure of the two-unit-defect part
-of the area-2 stratum is posed as
-[[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576]] (open:
-its earlier dossier was refuted as stated, Lemma SZ underived; the
-repaired dossier is a candidate proof with one audit filed and
-ungraded; the magnitude-2 single-defect component is not covered),
-and this route never re-proposes it, never cites it as closed. What the
-route carries is the battery that measured clean and the lift it poses.
-Tier-0 throughout; tiers read live from `wiki/lemmas.md`.
+This question concerns the extension of a finite family of
+tests to further words. The two distinct unit changes have
+a uniform exclusion in [[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576]]. A single change of size
+two is treated in [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]]. Both are at tier 0 and follow
+from [[theory/g0_cycles/L15014_two_units_of_displacement/_index|L15014]]. The tests below are separate from those
+proofs.
 
 ## The battery
 
@@ -75,17 +69,15 @@ not reach the corner accounting.
 Lift the battery onto the straddle residual the two-defect frontier
 names -- the `r = 2` straddle class
 ([[research/spine_potential/no_nontrivial_t_cycles_l526/leads/straddle_class_frontier/_index|straddle-class
-frontier]]: 7,357 residual configurations at `j = 7`, of which 2,514
-straddles resist the one-shift cover; the repaired L576 bridge's mixed
-`X2` shift closes all 7,357 per configuration as a candidate proof,
-audit ungraded, so this lift is an independent route to a residual
-already claimed) -- battery steps re-derived for
+frontier]] counts 7357 configurations at level seven that
+resist a common shift, including 2514 straddles). The three
+shifts in L576's separate staircase argument cover all 7357.
+Its audit is ungraded. L15014 already excludes the straddle
+class. The question here is how the five tests adapt to the
 straddle geometry (the seam crosses the fold, so the CRT join at step 4
 is the step that changes). First cheap probe: run steps 1-3 verbatim on
 the 2,514 resisting straddles at `j = 7` and tabulate the survivors per
-step -- if the pins already clear a large fraction, the lift's
-remaining cost is known; if not, the straddle class needs new
-arithmetic and says so.
+step. This measures how much the first three tests explain.
 
 ## Lens
 

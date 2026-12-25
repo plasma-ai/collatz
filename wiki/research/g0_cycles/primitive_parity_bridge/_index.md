@@ -4,7 +4,7 @@ desc: "Quadratic reach, signed transport and literal closure obstructions for th
 tags: []
 sources: []
 created: 2026-10-26T00:00:00Z
-updated: 2026-10-26T23:58:51Z
+updated: 2026-12-24T08:49:58Z
 ---
 
 # research/g0_cycles/primitive_parity_bridge
@@ -111,11 +111,12 @@ not keep those data in a finite state set. The required integer-only
 closing lemma remains open.
 
 [[theory/g0_cycles/L2392_dyadic_pair_conductor_obstruction/_index|The long rational diagnostic has an exact conductor obstruction]]
-even for arbitrary dyadic pair coefficients, arbitrary transients and
-repeated maximum reductions. It is not a counterexample to the intended
-ordinary-source statement. A new construction must give a literal-return
-identity or a reanchoring preserving positive integer rows and original
-primitive rank. The
+even for arbitrary dyadic pair coefficients with the seed below the
+current cycle maximum, arbitrary transients and repeated maximum
+reductions. It is not a counterexample to the intended ordinary-source
+statement. A new construction must give a literal-return identity or a
+reanchoring preserving positive integer rows and original primitive
+rank. The
 [[research/g0_cycles/primitive_parity_bridge/selection_limits|selection analysis]]
 records which transport, norm and size constraints apply, without promoting
 their union to an impossibility theorem.

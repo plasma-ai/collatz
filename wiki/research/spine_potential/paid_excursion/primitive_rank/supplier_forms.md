@@ -4,7 +4,7 @@ desc: "Clock-free and clocked source suppliers, exact bit-exhaustion thresholds,
 tags: []
 sources: []
 created: 2026-10-28T07:13:00Z
-updated: 2026-10-28T11:08:13Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # research/spine_potential/paid_excursion/primitive_rank/supplier_forms
@@ -35,9 +35,20 @@ The [[theory/spine_potential/paid_excursion/L9002_clock_free_source_price/_index
 C>=1 and A>=1 such that lambda_u<=C(m+1)^A for every positive
 original m and every time before its first coefficient dip. It would
 give the bound M for each fixed m, so the census and the author-recorded
-L6001 stopping/divergence bridge would imply L529 without L6000.
+L6001 stopping/divergence bridge, which rests on L6000, would imply L529.
 Necessity for L529, and whether this price is strictly stronger, are
 unproved. In particular, no converse is assumed from eventual stopping.
+
+[[theory/spine_potential/paid_excursion/L15001_clock_free_price_is_the_critical_floor/_index|L15001 (tier 0) shows that the restriction to live times costs only a constant]]:
+under the clock-free supplier, lambda_t(n)<=C C_1^A(n+1)^A for every n
+and every t, with a fixed C_1<10^68 from L3924. So the supplier is
+equivalent to the linear even-step floor at the constant 1-log_3 2, and
+to a uniform bound T^t(n)+1<=C'(n+1)^gamma for some gamma. For gamma>=2
+the exponents match as A=gamma-1.
+
+[[theory/spine_potential/paid_excursion/L15002_uniform_prices_imply_clock_free_price/_index|L15002 (tier 0) derives this supplier from four other open prices]]:
+L8989, L8995, L8996 and the rank price L9005 each imply the clock-free
+supplier L9002. It derives none of the four from L9002.
 
 ## Original height and bit exhaustion
 
@@ -106,6 +117,9 @@ therefore gives L9002's conditional bound
 X+1<=C[(M+1)/ell]^(A+1), and L8996's aligned bound
 X+1<=(27/8)C[(M+1)/ell]^2 p^(41/40). Its separate use of L9005
 and native integer unit counting removes the lap coefficient and period.
+Under L9002,
+[[theory/spine_potential/paid_excursion/L15001_clock_free_price_is_the_critical_floor/_index|L15001 (tier 0) gives an envelope without ell]]:
+X+1<=(C_1^(A+1)C+1)(M+1)^(A+1), with its fixed constant C_1.
 These are obligations on the suppliers, not proofs of them or of strictness.
 
 ## Bidirectional lattice census

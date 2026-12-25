@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T23:03:24Z
-updated: 2026-10-20T23:03:24Z
+updated: 2026-12-24T11:34:59Z
 ---
 
 # The exact unit-gap cofactor and its missing height bound
@@ -145,7 +145,7 @@ final all-\(m\) row. Its source proof and computation remain
 unverified here. L328 retains Rhin's source-proof qualification.
 Without the floor, this finite remainder is an additional obligation.
 The fixed-defect integral theorem is not a premise of this comparison;
-L576 and L587 are not exclusions.
+L576 and L587 are unused here.
 
 ## What the cofactor size and Newton data give
 

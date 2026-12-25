@@ -34,7 +34,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-11-29T09:14:54Z
-updated: 2026-12-04T02:11:22Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # theory/g1_tower/L13495_h1_residence_exponent
@@ -209,6 +209,17 @@ what the proof would give under a hypothesis that is not known to hold
 for any orbit, not a result about orbits. Section 7 of the proof page
 derives it.
 
+**A hypothesis on the pd anchors that gives H1_mu.** Let `b_r` be the
+depth at the r-th pd anchor, that is, the r-th pd time that starts a
+maximal run of odd values, and let `G_r` be the number of steps from
+the even exit of that run to the next pd anchor.
+[[theory/g1_tower/L15009_clearance_rate_quadratic_residence/_index|L15009 (tier 0)]]
+proves that H1 with `limsup G_r/b_(r+1) < mu` implies the hypothesis of
+the remark at mu, called H1_mu on the proof page. So a divergent H1
+orbit with `limsup G_r/b_(r+1) < mu*` satisfies the quadratic statement,
+which is clause (d) there. H1 alone gives only
+`limsup G_r/b_(r+1) <= 3/2`.
+
 **Reported: quadratic residence from few shallow weight-1 records.**
 *Report, not derived here.* No second reader has read the argument;
 only its author's text stands behind it.
@@ -296,6 +307,8 @@ theorem is rerun.
   `R_n(X)/sqrt(X) -> 0`. Open. This claim gives the exponent s*, above
   1/2; the remark shows that the same proof gives an exponent below 1/2
   under H1_mu for `mu < mu*`, a hypothesis stronger than H1.
+  [[theory/g1_tower/L15009_clearance_rate_quadratic_residence/_index|L15009 (tier 0) derives H1_mu from H1 and a bound on the gaps between pd anchors]],
+  a bound that, for `mu < mu*`, is not known to follow from H1.
   Reported, not derived here:
   [[research/g2_divergence/band_residence/strict_saving_under_h1|a research page reports that under H1 the exponent s* can be lowered by a positive amount of unknown size]],
   and that the count behind that saving, which bounds four collision

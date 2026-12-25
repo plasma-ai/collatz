@@ -17,7 +17,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-10-28T02:39:59Z
-updated: 2026-10-28T08:51:00Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # theory/g1_tower/pointwise_slack/L8833_uniform_pointwise_slack
@@ -73,5 +73,11 @@ classification is asserted.
 Construct a length-independent estimate retaining the source, every
 internal bank, every joining gcd, and every individual toll floor;
 or refute this finite-prefix supplier with one fixed pair (M,c).
+This supplier and the open
+[[theory/g1_tower/L10771_unbounded_depth_unit_toll_cycles/_index|L10771]]
+are not both true: unit-toll cycles at unbounded depth have unbounded
+mean clock, which breaks every A_h. This is
+[[theory/g1_tower/pointwise_slack/L15005_unit_toll_cycles_against_slack_suppliers/_index|L15005]]
+(tier 0, unreviewed), and it proves neither statement.
 An exclusion of the infinite model would still require its separate
 connection to Collatz orbits before settling a Collatz target.

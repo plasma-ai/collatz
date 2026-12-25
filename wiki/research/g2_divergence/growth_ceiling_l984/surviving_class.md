@@ -5,13 +5,13 @@ desc: |
   The class S of parity words that the held links leave to an orbit of
   upper odd density one: density one, not eventually periodic, with the
   cluster laws of L823 and L824. Its explicit words are ramps of
-  growing runs. The arithmetic ramps and five kinds of other ramps are
+  growing runs. The arithmetic ramps and six kinds of other ramps are
   excluded by claims on file; the ramp perturbed by the Thue-Morse
   sequence is open, and no claim or page decides it.
 tags: []
 sources: []
 created: 2026-12-04T00:05:43Z
-updated: 2026-12-07T09:15:13Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # The surviving class of words that no method on file excludes
@@ -93,7 +93,7 @@ The folder's evidence keeps a finite control: no positive integer
 below `2^2048` has parity word `w_lin`.
 
 **Other ramps.** A ramp whose run lengths are not eventually in
-arithmetic progression is excluded in five cases on file: four by
+arithmetic progression is excluded in six cases on file: five by
 claims of tier 0, and one on a published theorem.
 
 - [[research/spine_potential/g1_tower_kill_l527/adaptive_carry/joint_clock_loss/two_place/endpoint_directions/word_returns/primitive_joint/word_phases/run_series/two_phase|A research page excludes every schedule whose run lengths are eventually `a + D t` and `b + D t` in turn, with single even steps]].
@@ -124,6 +124,9 @@ claims of tier 0, and one on a published theorem.
   of at least `2^(s^2/50)`, whatever the bits before it.
 - [[theory/g1_tower/L3438_long_constant_run_banks/_index|L3438 excludes the ramps with run lengths `4j + 5 + b_j`, bits `b_j` and single even steps, when the bits are constant on infinitely many intervals `[p, p')` with `p'/p >= R`]],
   for a fixed R above a threshold `R_0 = 2.569...`.
+- [[theory/g1_tower/L15006_free_ramp_constant_windows/_index|L15006 (tier 0) excludes, for positive integers, the ramps with run lengths `D + j + b_j`, `D >= 0`, bits `b_j` and single even steps, when the bits have infinitely many long constant windows]]:
+  they are constant on the integers of `[s, R s]` for infinitely many
+  s, for a fixed R above the same threshold `R_0`.
 - [[theory/g1_tower/L3312_plateau_normal_degree_gaps/_index|L3312 excludes one explicit word with single even steps whose run lengths tend to infinity by increments 0 and 1]].
 
 **Surviving words.** One explicit ramp is open on file. Its run

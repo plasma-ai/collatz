@@ -1,4 +1,4 @@
-\section{Joint frequencies of digits and parities}\label{sec:joint_digits}
+\section{Binary digits, parities and odd steps}\label{sec:joint_digits}
 
 For $13=1+4+8$, the binary digits in order of increasing
 significance and the first four parities are
@@ -16,7 +16,11 @@ integer the first digit agrees with the first parity. For a uniformly
 chosen $N$-bit integer, however, the joint frequency of this block in
 the two rows tends in probability to $1/16$. A product rule also holds
 when either row comes from a stationary ergodic source of positive
-entropy.
+entropy. In \cref{ik_section} we fix the start and vary the
+increment at each odd step. We first ask which low binary
+digits can occur among the reachable odd integers. In
+\cref{wo_section} the increment is again one, but the ratios
+of successive values may come from different orbits.
 
 For each $N$ fix $c_N\in\Z_2$ and $m_N\in\Z_2^\times$. Given
 $X_N\in\{0,\ldots,2^N-1\}$, let $A$ be its binary digits in order
@@ -1825,4 +1829,1724 @@ the upper half forces the nonnegative offset to be at least half
 the modulus. Applying Markov's inequality to the moment bound
 therefore gives the result once $2^{j-1}$ is sufficiently large
 compared with $3^L$.
+\end{proof}
+
+\subsection{Choosing the increment at each odd step}
+\label{ik_section}
+
+We have sampled bits of the starting integer. We now fix the
+integer and put the randomness in the map. For positive odd
+integers $x,a$, write
+\[
+   v_a(x)=\nu_2(3x+a),\qquad
+   S_a(x)=\frac{3x+a}{2^{v_a(x)}}.
+\]
+Thus $S_1$ is the usual odd map. At each step choose $a$
+independently with probability $p_a$ and apply $S_a$. The move
+$S_1$ fixes $1$, while $S_3$ starts the following excursion.
+\[
+          1\xrightarrow{\,3\,}3\xrightarrow{\,1\,}5
+            \xrightarrow{\,1\,}1 .
+\]
+Each arrow is labelled by its increment.
+
+\begin{theorem}[Reachability with two increments]\label{ik_reach}
+From each positive odd integer every positive odd integer can be
+reached by a finite sequence of $S_1$ and $S_3$. In particular the
+chain is irreducible whenever $p_1,p_3>0$.
+\end{theorem}
+
+This answers the question for two increments in
+Doumas and Papanicolaou \cite[Remark~2]{doumas2016}.
+The proof of \cref{ik_return} gives a sufficient condition on the
+probabilities for an exponential moment of the first return.
+
+Let $R$ consist of the odd integers reachable from $1$ using
+$S_1,S_3$. We first show that $R$ meets every odd class modulo
+every power of two. A set with this property can have density
+zero. We use a particular choice of predecessor to count integers
+reached from one member of $R$ and obtain positive upper density.
+Finally, if a single target were missing, a comparison of reciprocal
+sums would force $R$ to have density zero.
+
+\subsection{Separating two paths of the same duration}
+
+On $\Z_2$ take one shortcut step at a time. Halve an even input
+and replace an odd input $x$ by $(3x+a)/2$ with $a=1$ or $3$.
+A path of $t$ steps with $k$ odd departures acts on its starting
+class by
+\[
+                z\longmapsto\frac{3^k z+A}{2^t}.
+\]
+Compare paths by the real number $W=A/3^k$. The empty path
+has $W=0$. Prepending a halving replaces $W$ by $2W$.
+Prepending an entire move $S_a$ with divisor $q=2^{v_a(x)}$
+acts on the offset by
+\[
+                        w\longmapsto\frac{a+qw}{3}.
+\]
+
+\begin{lemma}[Distinct affine maps]\label{ik_separate}
+There is a closed and open subset $D_*$ of $\Z_2$ containing $1$
+and a fixed length $B$ with the following property. From each
+$z\in D_*$ a bit chooses between two blocks of $B$ shortcut steps
+ending in $D_*$. The bit and the low $B+10$ bits of $z$ determine
+the steps. For each fixed $z$, the $2^n$ choices of $n$ consecutive
+blocks give distinct affine maps.
+\end{lemma}
+
+\begin{proof}
+\emph{Allowed moves.}
+The odd states $-1,-3$ remain fixed if we always take the
+move with divisor two. Start with all odd residues modulo $1024$
+except these two. For a representative $0<r<1024$ and $a=1,3$,
+use a move only if $q=2^{v_a(r)}\le16$. The divisor is then the
+same on every lift. The possible successor residues are
+\[
+ \mathcal S(r,a)=
+ \left\{\frac{3r+a}{q}+\frac{3\cdot1024}q i\bmod1024:
+                      0\le i<q\right\}.
+\]
+Allow the move if all these residues remain. Delete any residue
+with no allowed move and repeat until the set stops changing.
+Call the result $D$. The finite check \texttt{increments.py}
+gives $505$ classes. The omitted odd residues are
+\[
+                  149,\ 225,\ 339,\ 453,\ 681,\ 1021,\ 1023.
+\]
+In the following two calculations $a$ ranges over the moves
+allowed in $D$.
+
+\emph{A small offset for the continuation.}
+Starting at $V_0=0$, compute
+\[
+ V_{i+1}(r)=\min_a
+   \left\lceil\frac{a+q\max_{s\in\mathcal S(r,a)}V_i(s)}3
+   \right\rceil .
+\]
+The check gives $V_{27}=V_{28}=V$ with $3\le V\le27$.
+Choose a minimizing move, preferring the smaller increment in a tie.
+For this move and every successor $s$ we have
+\[
+ \frac{a+qV(s)}3\le V(r),\qquad
+ \frac q3\le\left(1-\frac1{81}\right)\frac{V(r)}{V(s)}.
+\]
+The second bound follows from $a\ge1$ and $3V(r)\le81$.
+A string of $b$ minimizing moves therefore sends an offset
+$w\ge0$ to one at most
+\[
+                       27+9(80/81)^b w .
+\]
+Indeed its value at zero is at most $V(r)$ and the ratios of
+successive values of $V$ telescope in the bound on the slope.
+
+\emph{Two disjoint intervals.}
+Fix an odd $x\in\Z_2$ with $x\bmod1024\in D$. Apply the offset
+map of each path of $21$ allowed moves from $x$ to $[0,32]$.
+Two of the resulting closed intervals are disjoint.
+To check this for all lifts of $r$ at once, start with
+$I_0(r)=[0,32]$ and set
+\[
+ I_{i+1}(r)=\bigcap_a
+  \left(\frac a3+\frac q3
+    \operatorname{conv}\bigcup_{s\in\mathcal S(r,a)} I_i(s)\right).
+\]
+Here the convex hull of the empty set is empty. If an offset
+belongs to every path interval of length $i+1$ from a given input,
+then after undoing any first move it belongs to every interval
+for the remaining $i$ moves from the actual successor. Induction
+puts the original offset in $I_{i+1}(r)$. Scaling endpoints by
+$3^i$ gives an integer calculation. Just one $I_{20}(r)$ is
+nonempty and all $I_{21}(r)$ are empty. The largest left endpoint
+of the path intervals thus exceeds their smallest right endpoint.
+
+\emph{Blocks.}
+Take
+\[
+ D_*=\{2^j x:0\le j\le3,\ x\in\Z_2,\ x\bmod1024\in D\}.
+\]
+Use the initial $j$ halvings. Take the first disjoint pair of
+paths in lexicographic order and let the bit select one path.
+Continue with minimizing moves until time $B$. If time runs out
+partway through a move, at most three halvings remain until the
+next odd state. The endpoint is therefore in $D_*$. Each candidate
+path takes at most $84$ shortcut steps in addition to the initial
+$j\le3$ halvings. For $B\ge87$ the low $B+10$ bits suffice, since
+each shortcut consumes one bit of precision and each decision
+uses at most ten.
+
+We choose $B$ so that the offset after the selected path lies
+in $[0,32]$ even when further blocks follow. The initial halvings
+and the selected path send $w\ge0$ to a value at most $C(1+w)$
+for an absolute $C$. Put $H=33C$. A final incomplete move sends
+$w$ to at most $1+16w$. There are at least
+$\lfloor(B-87)/4\rfloor$ complete minimizing moves after the
+selected path. Choose $B$ large enough that
+\[
+       27+9(80/81)^{\lfloor(B-87)/4\rfloor}(1+16H)\le32.
+\]
+Working backwards from the empty continuation now bounds the
+offset at each block start by $H$ and the offset after each
+selected path by $32$.
+
+At the first different bit the two offsets lie in disjoint
+intervals after we prepend the selected paths. All preceding
+moves act by the same injective maps. Thus the final values
+of $A/3^k$ differ.
+\end{proof}
+
+\subsection{Reaching each odd binary class}
+
+\begin{lemma}[Access to binary residues]\label{ik_access}
+For every $d\ge1$, the set $R$ meets every odd class modulo $2^d$.
+\end{lemma}
+
+\begin{proof}
+Let $K$ be the closure in $\Z_2$ of the states reachable from $1$
+by shortcut steps with increments $1,3$, including the intermediate
+even states. Each shortcut map is continuous and preserves $K$.
+Suppose for a contradiction that $R$ misses an odd residue modulo
+$2^d$. Then $K$ misses it too, since every reachable odd state
+belongs to $R$.
+
+Use a fresh fair bit at each block in \cref{ik_separate}. Both
+choices preserve the compact set $K\cap D_*$ and are continuous
+on it. Take the arithmetic means of the laws at the first $m$
+block starts, starting at $1$. A subsequence converges weakly by
+compactness. Applying one more block changes the mean by at most
+$2/m$ on functions bounded by one, so the limit is stationary.
+
+Let $X$ have this law. Write $L_h$ for its low $h$ bits and $V_h$
+for the following $d$ bits. Put
+\[
+                      e_h=\Ent(V_h\mid L_h).
+\]
+For each possible $L_h$ the conditional law of $V_h$ omits a value.
+Indeed, apply $h$ ordinary shortcut steps with increment one.
+The low $h$ bits determine all the formulas. Modulo $2^d$ the
+output is a permutation of $V_h$ with odd slope, and the output
+lies in $K$.
+
+After $n$ blocks we have
+\[
+              t=nB,\qquad Y=\frac{3^kX+A}{2^t}.
+\]
+By stationarity $Y$ has the law of $X$. Given $L_{t+10}$, the
+$n$ bits determine distinct pairs $(k,A)$, so
+\begin{equation}\label{ik_entropy_input}
+                       \Ent(k,A\mid L_{t+10})=n.
+\end{equation}
+We estimate the same entropy by reading the digits of $A$.
+
+For $h\ge t+10$ condition on
+\[
+                        L_h,\quad k,\quad A\bmod2^h.
+\]
+The following $d$ bits of $A$ have some conditional law $s$.
+They are conditionally independent of $V_h$, since the block
+choices are independent of $X$ and use no further input digits.
+Let $p$ be the conditional law of $3^kV_h\bmod2^d$. This is a
+permutation of the law of $V_h$ given $L_h$ alone. The data give
+the low $h-t$ bits of $Y$. The following $d$ bits have law
+$p*s$ up to translation, where the convolution is modulo $2^d$.
+By concavity and conditioning (\cref{lem_probability_entropy}),
+\[
+        0\le \E\bigl[\Ent(p*s)-\Ent(p)\bigr]\le e_{h-t}-e_h .
+\]
+Taking $n=1$ shows that $e_h$ decreases weakly in each class
+modulo $B$ from $h=10$ on. Thus the upper bound tends to zero
+uniformly in $n$ as $h-t$ tends to infinity.
+
+If the entropy gain vanishes, strict concavity makes all translates
+of $p$ by elements of the support of $s$ identical. If that support
+meets both parities, an odd difference generates the whole group,
+forcing $p$ to be uniform. Yet $p$ has a zero entry. By compactness,
+for every $\epsilon>0$ the gain has a positive minimum on pairs
+with a zero entry in $p$ and parity entropy of $s$ at least
+$\epsilon$, whenever this set is nonempty. The expected parity
+entropy is at most $\epsilon$ plus the probability of this event,
+which tends to zero for fixed $\epsilon$. We have proved
+\[
+ \Ent\bigl(\text{bit }h\text{ of } A\mid
+             L_{t+10},k,A\bmod2^h\bigr)=o(1)
+                  \qquad(h-t\to\infty),
+\]
+numbering bits from zero. We may replace $L_h$ by $L_{t+10}$
+because the conditional law of $(k,A)$ given the input uses
+only $L_{t+10}$.
+
+The affine recursion gives $0\le A\le3(3^t-2^t)<2^{2t}$ for large
+$t$. The first $t$ bits of $A$ are fixed by $k,L_t$ since $Y\in\Z_2$.
+Recording $k$ costs at most $\log_2(t+1)$ bits. Allow ten more bits
+and sum the last estimate through bit $2t-1$. The chain rule gives
+$\Ent(k,A\mid L_{t+10})=o(t)$, contrary to
+\eqref{ik_entropy_input} since $n=t/B$.
+\end{proof}
+
+\subsection{A predecessor with three branches}
+
+Index the odd state $2z+1$ by $z\ge0$. Choose one predecessor
+by the rule
+\[
+         F(3u)=4u,\qquad F(3u+1)=2u,\qquad F(3u+2)=2u+1 .
+\]
+The state indexed by $F(z)$ reaches that indexed by $z$ in
+one move. The respective increments are $1,3,1$ and the divisors
+are $4,2,2$. In the index coordinate these three branches read
+\[
+           F(z)=\frac{2^g z-b}3,\qquad
+           (g,b)=(2,0),\ (1,2),\ (1,1).
+\]
+An itinerary of $\ell$ branches acts by
+\[
+              z\longmapsto 2^G3^{-\ell}z-U,\qquad
+              G=\sum g,\quad U=N/3^\ell
+\]
+with $N$ a nonnegative integer. Each branch maps its class in
+$\Z_3$ bijectively onto $\Z_3$. Thus the itinerary specifies
+one input class modulo $3^\ell$, given by $2^Gz\equiv N\bmod3^\ell$.
+In particular $G,N$ determine the itinerary. For a desired final
+index $x\ge0$ the itinerary occurs precisely when
+\[
+                U\equiv-x\bmod2^G.
+\]
+Indeed $z=(3^\ell x+N)/2^G$ is then a nonnegative integer in
+the required class, and $F$ preserves nonnegativity.
+
+Choose the branches independently and uniformly, and read them
+in reverse order. The first $j$ letters in this order give the
+decomposition
+\begin{equation}\label{ik_split}
+              U=U_j+2^{G_j}3^{-j}U',
+\end{equation}
+where $U_j,G_j$ refer to those letters and $U'$ to the independent
+remainder. The mean exponent per letter is $\alpha=4/3$. The
+entropy per letter is $\theta=\log_2 3>\alpha$. We use this
+strict inequality to control two digits beyond the congruence
+that specifies the final index.
+
+\begin{lemma}[Two further bits]\label{ik_bits}
+In the joint law of $G$ and $U\bmod2^{G+2}$, replace the bits in
+positions $G,G+1$ by independent fair bits, independent also of
+the retained data. For each $A>0$ the total variation distance
+between the two laws is $O_A(\ell^{-A})$.
+\end{lemma}
+
+\begin{proof}
+Write $U[h]$ for bit $h$ of $U$ in $\Z_2$, starting at zero.
+For a fixed position define
+\[
+       J_h(\ell)=
+        \E\left[\E\left((-1)^{U[h]}\mid G,U\bmod2^h\right)^2\right].
+\]
+First we bound the sum over positions. By \eqref{ik_split} for
+$j=1$, the real mean of $U$ is at most three, since
+$\E(b/3)=1/3$ and $\E(2^g/3)=8/9$. Put $m=\lceil\theta\ell\rceil$.
+Multiplication by $3^\ell$ recovers $N\bmod2^m$ from $U\bmod2^m$.
+The quotient $\lfloor N/2^m\rfloor$ is at most $U$, so its entropy
+is at most four by comparison with the probabilities $2^{-j-1}$
+on $j\ge0$ in \cref{lem_probability_entropy}. Since $G$ costs at
+most $\log_2(\ell+1)$ bits and the itinerary has entropy
+$\theta\ell$, we get
+\[
+             \Ent(U\bmod2^m\mid G)\ge m-5-\log_2(\ell+1).
+\]
+By the chain rule and $(2p-1)^2\le 2(\ln2)(1-H_2(p))$, which
+follows by differentiating twice,
+\begin{equation}\label{ik_budget}
+                    \sum_{h<m}J_h(\ell)\ll\ln(2\ell).
+\end{equation}
+
+\emph{A fixed position.}
+For all fixed $K,R>0$ we claim
+\begin{equation}\label{ik_individual}
+ J_h(\ell)\ll_{K,R} h^{-R}
+        \qquad(h\ge1,\ \alpha\ell\ge h-Kh^{2/3}).
+\end{equation}
+The bound for $R=0$ is immediate. We increase $R$ by $1/2$
+at a time, proving each estimate for every fixed $K$.
+
+Choose $\alpha<c_0<c_1<c_2<c_3<\theta$ and put
+$m=\lfloor h/(2c_2)\rfloor$. Split the reversed word into
+three pieces of lengths $p,m,q=\ell-p-m$. We average over the
+$\asymp h$ integers $p$ satisfying
+\[
+                      c_1 m\le h-\alpha p\le c_2m .
+\]
+Here $p\asymp h$ and
+$\alpha q\ge(c_1-\alpha)m-Kh^{2/3}>0$ for large $h$.
+
+Reveal the first piece and all three exponent totals. Call the
+first two totals $G_p,G'_m$ and write
+\[
+                      t=h-G_p,\qquad u=t-G'_m.
+\]
+Apply \cref{lem_binomial_estimates}\textup{(iii)} to the counts
+of letters with $g=2$ in the first two pieces. We obtain
+\[
+ \Pr\!\left(\max\{|G_p-\alpha p|,|G'_m-\alpha m|\}>h^{2/3}\right)
+     \ll\exp(-c h^{1/3}).
+\]
+Outside this exceptional event,
+\[
+       c_0m\le t\le c_3m,\qquad u\asymp h,\qquad
+       \alpha q\ge u-(K+2)h^{2/3}.
+\]
+Reveal the bits below $t$ in the middle offset and those below
+$u$ in the last offset. In the exceptional case reveal everything.
+
+These data determine the bits below $h$ in $U$. Outside the
+exceptional case, \eqref{ik_split} expresses bit $h$ as the sum
+modulo two of a known carry and the next bit of each remaining
+piece. The factors involving powers of three are odd units.
+The two bits are conditionally independent, so their squared
+biases multiply. Revealing extra data can only increase the
+mean squared conditional bias, by convexity.
+
+With the first two pieces fixed, the mean last factor is
+$J_u(q)\ll h^{-R}$ by induction, with a larger fixed $K$ since
+$u\asymp h$. Drop the restriction on the deviation of $G'_m$
+when bounding the remaining nonnegative factor. Its mean given
+the first piece is $J_t(m)$. Thus apart from the exponential
+error we have bounded $J_h(\ell)$ by a constant times $h^{-R}$
+times the average over $p$ of
+\[
+       \E\left[\ind_{\{c_0m\le h-G_p\le c_3m\}}J_{h-G_p}(m)\right].
+\]
+Use one infinite sequence of letters for all the prefixes.
+The totals $G_p$ increase strictly. Each index in the sum
+\eqref{ik_budget} for length $m$ occurs at most once, so the
+average is $O((\ln h)/h)$. This proves the induction step.
+
+\emph{The two random positions.}
+Except with probability $O(\exp(-c\ell^{1/3}))$ we have
+$|G-\alpha\ell|\le\ell^{2/3}$. For each such total $g_0$ and
+$h=g_0+i$, $i=0,1$, Cauchy--Schwarz gives
+\[
+ \E\!\left[\ind_{\{G=g_0\}}
+   \left|\E\!\left((-1)^{U[h]}\mid G,U\bmod2^h\right)\right|\right]
+   \le\sqrt{J_h(\ell)}.
+\]
+Replace the higher bit first, so the conditioning bits are still
+unchanged at each replacement. The contribution from $G=g_0$ to
+the total variation distance at that step is half the left side.
+Sum over the possible totals and use
+\eqref{ik_individual} with $R$ arbitrarily large.
+\end{proof}
+
+\subsection{Counting the reachable integers}
+
+\begin{lemma}[Many reachable states]\label{ik_positive}
+The set $R$ has positive upper density.
+\end{lemma}
+
+\begin{proof}
+The congruence $U\equiv-x\bmod2^G$ selects the itineraries for
+which $F^\ell(z)=x$ has an integer solution. Each gives a state
+$2z+1$ reachable from $2x+1$. To control the weight $2^G$, we
+bound partial sums of the exponents before replacing digits, as
+in the proof of \cref{ll_extra_digits}.
+
+Fix $\alpha<\beta<\theta$. Call a reversed itinerary
+\emph{guarded} if
+\[
+                 G_i\le\beta i+C\qquad(1\le i\le\ell).
+\]
+Choose $C$ large enough that the guard holds with probability
+at least $1/2$ at every length. This is possible since
+\cref{lem_binomial_estimates}\textup{(iii)} bounds the probability
+of failure by
+\[
+                \sum_{i\ge1}\exp\bigl(-2((\beta-\alpha)i+C)^2/i\bigr),
+\]
+which tends to zero as $C\to\infty$. On a guarded word,
+\[
+ U=\sum_{i=1}^{\ell}\frac{2^{G_{i-1}}b_i}{3^i}
+        \le \frac{2^{C+1}}{3-2^\beta}=M,\qquad G_0=0 .
+\]
+For $x\in\Z_2$ put
+\[
+      P_\ell(x)=
+       \E\left[2^G\ind_{\rm guarded}
+                    \ind_{\{U\equiv-x\bmod2^G\}}\right].
+\]
+
+\emph{The cost of two more bits.}
+For $j=1,2$ and any $c_G\in\Z_2$ depending on the total, the
+change in $P_\ell(x)$ is $O(\ell^{-2})$, uniformly in $x,c_G$,
+if we replace the congruence and weight by
+\[
+    U\equiv -x+2^G c_G\bmod2^{G+j},\qquad 2^{G+j}.
+\]
+To see this, choose $0<\sigma'<\sigma<1$ close enough to one that
+\[
+              \beta\sigma'+2(1-\sigma')<\theta\sigma'.
+\]
+Set $p=\lfloor\sigma\ell\rfloor$, $p'=\lfloor\sigma'\ell\rfloor$.
+First impose the guard only through $p$. Fix the last $\ell-p$
+letters and the first total $G_p$. By \eqref{ik_split},
+\[
+                       3^p U=N_p+2^{G_p}U'.
+\]
+Thus the test prescribes one class for $N_p$ modulo $2^{G+j}$,
+also for $j=0$. At a fixed $G_p$ the integers $N_p$ are distinct
+and in $[0,M3^p]$. Sum over prefixes with this value of $G_p$,
+retaining mass $3^{-p}$ per prefix. Their weighted contribution
+is at most
+\begin{equation}\label{ik_count}
+          2^{G+j}3^{-p}\left(1+\frac{M3^p}{2^{G+j}}\right)
+                    = M+2^{G+j}3^{-p}=O(1).
+\end{equation}
+Indeed $G\le\beta p+C+2(\ell-p)$. The same estimate holds with
+$p'$ in place of $p$.
+
+Now apply \cref{ik_bits} to the last $\ell-p$ letters.
+For each value of the last total and of the bits through the
+two additional positions, the test summed over the first piece
+is $O(\ell)$ by \eqref{ik_count}, since there are $p+1$ possible
+totals $G_p$. Replacing the two bits costs $O(\ell^{-3})$,
+say, in this weighted expectation. It leaves the test for $j=0$
+unchanged. Given the first piece, the two totals and the lower
+bits, each lift of a successful congruence has probability $2^{-j}$
+after replacement. This cancels the factor $2^j$.
+
+Restoring the full guard costs exponentially little. A failure
+at $i>p$ after passing the guard through $p$ requires
+\[
+                         G_i-G_{p'}>\beta(i-p').
+\]
+This event concerns only the last $\ell-p'$ letters. Since
+$i-p'\gg\ell$, the probability of any such event is exponentially
+small. Apply \eqref{ik_count} with $p'$ and sum over the first
+total to obtain the same conclusion for the weighted cost.
+This proves the asserted estimate.
+
+\emph{A positive limit.}
+Appending a letter $(g,b)$ in reversed order adds $g$ to $G$
+and $2^G b/3^{\ell+1}$ to $U$. Keeping the old guard gives
+precisely the preceding test with
+\[
+                      j=g,\qquad c_G=-b/3^{\ell+1}.
+\]
+The extra guard condition at $\ell+1$ again costs exponentially
+little by the estimate with $p'$. Averaging over the letter gives
+\[
+                        \|P_{\ell+1}-P_\ell\|_\infty\ll\ell^{-2}.
+\]
+The functions $P_\ell$ are locally constant. Their uniform
+limit is continuous and has integral at least $1/2$ against
+Haar probability on $\Z_2$, since the integral of $P_\ell$ is
+the probability of the guard. The limit is positive on some
+binary class. Refine that class to exclude zero. By
+\cref{ik_access} there is an integer $x>0$ in the class with
+$2x+1\in R$. Fix this $x$. Then $P_\ell(x)\gg1$ for large $\ell$.
+
+\emph{From weights to integers.}
+Each contributing word gives a distinct positive index at that
+length, with
+\[
+       z=3^\ell 2^{-G}(x+U),\qquad F^\ell(z)=x,\qquad
+       \frac1z\ge\frac{2^G3^{-\ell}}{x+M}.
+\]
+Reversing the moves shows that $2z+1\in R$. The reciprocal
+sum at each large length is therefore bounded below by a
+positive constant. A given $z$ occurs at only boundedly many
+lengths. Indeed, at distance $i$ back from the endpoint its
+index is at least
+\[
+              3^i2^{-G_i}x\ge 2^{-C}(3/2^\beta)^i x,
+\]
+which exceeds $x$ for all sufficiently large $i$. If $z$ occurs
+at two lengths, the longer trajectory already equals $x$ at
+the shorter length because $F$ is deterministic. The difference
+of the lengths is therefore bounded.
+
+Summing through length $L$ gives a reciprocal sum $\gg L$ over
+distinct indices at most $(x+M)3^L$. A set of density zero has
+reciprocal sum $o(\ln X)$ through $X$ by partial summation.
+This proves the lemma.
+\end{proof}
+
+\subsection{A comparison of reciprocal sums}
+
+We compare the weighted sums of absolute differences along the
+two moves with the corresponding sum over neighboring odd
+integers.
+
+\begin{lemma}[Differences at neighboring odd sites]\label{ik_neighbors}
+Let $f$ be bounded on the positive odd integers. Suppose
+\begin{equation}\label{ik_cost}
+ \sum_{x\ {\rm odd}}\frac{|f(x)-f(S_1x)|}{x}
+ +\sum_{x\equiv3\bmod4}\frac{|f(x)-f(S_3x)|}{x}<\infty .
+\end{equation}
+Then
+\[
+               \sum_{x\ {\rm odd}}\frac{|f(x)-f(x+2)|}{x}<\infty .
+\]
+If $f$ takes values in $\{0,1\}$, its support has relative
+density zero or one among the odd integers.
+\end{lemma}
+
+\begin{proof}
+Put $u(n)=f(2n+1)$ for $n\ge0$. For affine expressions $P,Q$
+with positive integer slopes and nonnegative integer constant
+terms, write $P\sim Q$ in this proof if
+\[
+                  \sum_{n\ge0}\frac{|u(P(n))-u(Q(n))|}{n+1}<\infty.
+\]
+This relation is transitive. We can substitute any such progression
+for $n$, since the new and old weights are comparable on the
+progression. We can also check a relation on finitely many classes
+covering the indices.
+
+On the progressions $8n+1,8n+3,4n+3$ apply $S_1,S_3,S_1$,
+respectively. The hypothesis gives
+\[
+      3n\sim4n,\qquad 3n+1\sim4n+1,\qquad 3n+2\sim2n+1.
+\]
+The first and third relations use $F$. For the second,
+$S_3(8n+3)=6n+3$. We also have
+\[
+                         2n+1\sim4n+3,\qquad n\sim4n+2.
+\]
+Indeed $4n+3$ and $8n+7$ have the same $S_3$ image, and
+$2n+1$ and $8n+5$ have the same $S_1$ image.
+
+We claim that $n\sim2n+1$. For odd $n$ this follows from
+$2m+1\sim4m+3$. For $n=3m,4m,3m+2$ the claim follows by
+transitivity from the chains
+\[
+ \begin{gathered}
+    6m+1\sim8m+1\sim12m+2\sim3m\sim4m,\\
+    3m+2\sim4m+3\sim6m+5 .
+ \end{gathered}
+\]
+It remains to check $n=6m+4$. In the following two lines a star
+marks an application of a case already proved. The smaller inputs
+are respectively divisible by three, divisible by four and
+congruent to two modulo three.
+\[
+ \begin{aligned}
+   6m+4 &\sim24m+18\overset{*}{\sim}48m+37\sim36m+28
+                  \overset{*}{\sim}72m+57\sim54m+43,\\
+  12m+9 &\sim48m+38\overset{*}{\sim}96m+77\sim144m+116
+                  \sim108m+87\sim54m+43 .
+ \end{aligned}
+\]
+
+Thus four consecutive indices reduce to three. Entry by entry,
+\[
+             (4n,4n+1,4n+2,4n+3)\sim(3n,3n+1,3n+2,3n+2).
+\]
+For $D(N)=\sum_{j<N}|u(j+1)-u(j)|/(j+1)$ group the differences
+in fours. In each group the new indices give three successive
+differences and one zero. Replacing the three weights by $3/4$
+times the corresponding weights at the new indices costs
+$O((n+1)^{-2})$ since $u$ is bounded. Hence
+\[
+                     D(4N)\le\tfrac34D(3N)+O(1).
+\]
+Monotonicity gives $D(4N)=O(1)$, proving the first assertion.
+
+In particular $4n\sim4n+2\sim n$, and $3n\sim4n$. Thus
+$u(\lfloor4^k t\rfloor)$ converges for almost every $t>0$.
+Indeed, integrate the absolute differences of successive terms
+on a compact interval in $(0,\infty)$. At scale $k$ an index
+$n=\lfloor4^k t\rfloor$ occupies length at most $4^{-k}\ll1/(n+1)$
+and occurs at only boundedly many scales. Passing to the next
+scale costs the difference between $u(n)$ and $u(4n)$ and at most
+three adjacent differences. Their integrated sum over $k$ is finite.
+
+Write $H(t)$ for the limit. Then $H(4t)=H(t)$ almost everywhere.
+The same calculation with $3n\sim n$ gives $H(3t)=H(t)$ almost
+everywhere. The function $s\mapsto H(4^s)$ on the unit circle
+is invariant under translation by $\log_4 3$. Since this number
+is irrational, each nonconstant Fourier coefficient vanishes.
+Thus $H$ is constant almost everywhere. For binary $u$ this
+constant is zero or one. Integrating over $[1,4]$ gives, by
+dominated convergence, $o(4^k)$ exceptions on $[4^k,4^{k+1})$.
+Summing these bounds, including the last partial interval, gives
+the asserted relative density.
+\end{proof}
+
+\begin{proof}[Proof of \cref{ik_reach}]
+Suppose that the complement $S$ of $R$ among the odd positive
+integers contains $y_0$. Every predecessor of a site in $S$ lies
+in $S$. For this proof use the following auxiliary transition
+probabilities $P$, adding the probabilities if the images agree.
+\[
+\begin{array}{c|cc}
+        & S_1&S_3\\ \hline
+    x\equiv1\bmod4 & 1&0\\
+    x\equiv3\bmod4 & 1/3&2/3
+\end{array}
+\]
+For every positive odd $y$,
+\[
+                        \sum_{x\ {\rm odd}}\frac{P(x,y)}x>\frac1y .
+\]
+Indeed, substitute $x=(2^v y-a)/3$ and replace $1/x$ by the
+strictly smaller $3/(2^v y)$. The following table lists all
+contributions with positive weight. For each residue class of
+$y$ modulo three the sum of the weights times $3/2^v$ is one.
+\[
+\begin{array}{c|c|c|c}
+ y\bmod 3 & a & v & \text{weight}\\ \hline
+ 1 & 1 & 2,4,6,\ldots & 1\\
+ 2 & 1 & 1 & 1/3\\
+ 2 & 1 & 3,5,7,\ldots & 1\\
+ 0 & 3 & 2,3,4,\ldots & 2/3
+\end{array}
+\]
+Let $\epsilon>0$ be the surplus at $y_0$. Sum over $y\in S$
+through $N\ge y_0$ and cancel the weights from $S\cap[1,N]$.
+This gives
+\[
+ \epsilon+\sum_{\substack{x\le N\\x\in S}}\frac{P(x,R)}x
+    \le \sum_{\substack{x>N\\x\in S}}\frac{P(x,[1,N])}x .
+\]
+The contribution from $x>KN$ is $O(1/K)$ for $K\ge1$. Indeed,
+on $B<x\le2B$ with $B=2^jKN$, a contributing $3x+a$ must be
+divisible by the smallest power of two greater than $3B/N$.
+There are at most $N/3+1$ such $x$ for each $a$. Sum over $j\ge0$.
+
+With $K=1$ the right side is bounded. Since $R$ is closed under
+both moves, the sum on the left now implies \eqref{ik_cost} for
+$f=\ind_S$. Next fix $K$ so large that the contribution beyond
+$KN$ is at most $\epsilon/2$. There must be at least
+$\epsilon N/2$ members of $S$ in $(N,KN]$. Hence $S$ has
+positive lower density. By \cref{ik_neighbors} its relative
+density among the odds is one, contrary to \cref{ik_positive}.
+
+It remains to return to $1$. For $x>3$ one of $3x+1,3x+3$
+is divisible by four. The corresponding move reaches a site at
+most $(3x+3)/4<x$. From $3$ take $S_1$ twice to reach $1$.
+Each finite path has positive probability when both increments
+have positive probability.
+\end{proof}
+
+\subsection{An exponential moment for the first return}
+
+Let $(X_n)$ be the chain with independent increments of law $p$.
+For an odd target $y$ put $\tau_y^+=\inf\{n\ge1:X_n=y\}$. Write
+$\E_x$ for expectation with $X_0=x$.
+
+\begin{theorem}[Hitting and return times]\label{ik_return}
+Let $\mathcal A=\{1,3\}$ or $\{1,3,5\}$. For $p$ uniform on
+$\mathcal A$, and for all laws on $\mathcal A$ sufficiently close
+to uniform, each odd positive target $y$ admits a $z>1$ such that
+\[
+                  \E_x z^{\tau_y^+}<\infty
+                  \qquad\text{for every positive odd }x .
+\]
+In particular every state has finite mean return time.
+\end{theorem}
+
+\begin{proof}
+The number of divisions by two at one step depends on the low
+bits of $x$. We correct it by the change of a bounded function
+of those bits. Use the following values of $V$ on the odd
+residues $1,3,\ldots,2^b-1$, in that order.
+\[
+\begin{array}{c|cc|l}
+ \mathcal A & b & s & V \\ \hline
+ \{1,3\} & 5 & 10 & (1,3,9,4,6,0,9,11,3,5,14,6,1,3,8,19)\\
+ \{1,3,5\} & 4 & 5 & (3,0,5,1,4,0,3,3)
+\end{array}
+\]
+For a representative $r$, put $w=\min(b,v_a(r))$ and set
+\[
+ D_a(r)=s w-V(r)+
+     \min_{\substack{u\ {\rm odd}\\ 2^wu\equiv3r+a\bmod 2^b}}V(u).
+\]
+For $x\equiv r\bmod2^b$ we have
+\[
+              s v_a(x)+V(S_a x)-V(x)\ge D_a(r).
+\]
+Indeed, for $w<b$ the valuation is exact, and for $w=b$ every
+odd successor residue is allowed. Direct substitution, also
+checked in \texttt{increments.py}, gives
+\[
+  \min_r\sum_{a\in\mathcal A}D_a(r)=
+      \begin{cases}32&(\mathcal A=\{1,3\}),\\
+                    24&(\mathcal A=\{1,3,5\}).\end{cases}
+\]
+Dividing by $s|\mathcal A|$ gives $8/5>\log_2 3$ in both cases.
+
+We prove the result for any positive probabilities with
+\[
+                \min_r\sum_a p_aD_a(r)>s\log_2 3 .
+\]
+This strict inequality persists in a neighborhood of each uniform
+law. Put $H(x)=\log_2 x-V(x)/s$. Then
+\[
+ H(S_a x)-H(x)\le\log_2(3+a/x)-D_a(r)/s .
+\]
+For every residue $r$ the function
+\[
+                   t\longmapsto
+          \sum_a p_a 2^{t(\log_2 3-D_a(r)/s)}
+\]
+has value one and negative derivative at zero. Choose a common
+$\delta>0$ at which all these finitely many functions are less
+than one. Thus $W(x)=C2^{\delta H(x)}$, scaled so that $W\ge1$,
+satisfies
+\[
+                \E_x W(X_1)\le\lambda W(x)\qquad (x\notin K)
+\]
+for some $0<\lambda<1$ and a nonempty finite set $K$. For
+$\tau_K=\inf\{n\ge0:X_n\in K\}$, stop $\lambda^{-n}W(X_n)$ at
+$\tau_K$. Its expectation does not increase, so by monotone
+convergence applied to $\lambda^{-\min(n,\tau_K)}$,
+\[
+                          \E_x\lambda^{-\tau_K}\le W(x).
+\]
+
+From each site of $K$ there is a path of positive length to $y$
+by \cref{ik_reach}. For $x=y$ take a move and then a path back.
+Since $K$ is finite, the probability of a visit at times $1$
+through $m$ is at least some $\eta>0$ throughout $K$, for one
+fixed $m$. After these $m$ steps, wait for the first time $D\ge m$
+with $X_D\in K$. The possible sites at time $m$ form a finite set,
+so the entrance estimate gives $\sup_{x\in K}\E_x\lambda^{-D}<\infty$.
+For some $1<z<1/\lambda$ sufficiently close to one,
+\[
+             \max_{x\in K}\E_x[z^D\ind_{\{\tau_y^+>m\}}]
+                              \le1-\eta/2 .
+\]
+Repeat the trial from $X_D$ after a failure, ignoring visits
+during the waits. By independence of the future choices the
+expected exponential weight of success on trial $j+1$ is at
+most $z^m(1-\eta/2)^j$. The probability of perpetual failure
+is zero. Summing and allowing the initial wait $\tau_K$ proves
+the claim.
+\end{proof}
+
+\subsection{One random step followed by the ordinary map}
+
+Return to a mark $f$ for $T$ as in
+\cref{def_marks_and_predecessor_sets}. We choose the increment
+only at the first step. For odd $x$ let
+\[
+      Q_f(x)=\Var_{a\sim p}\bigl(f(S_a x)\bigr).
+\]
+For instance, if $f$ indicates visits to $1$, let $q(x)$ be the
+probability that $S_a x$ reaches $1$ under ordinary iteration.
+Then $Q_f(x)=q(x)(1-q(x))$. We can estimate the accumulated
+variance in terms of the constants for two starts in
+\cref{pair_absolute_gap}.
+
+\begin{proposition}[Variance after one random increment]\label{ik_energy}
+Let $p$ be any law on the positive odd integers with
+$\sum_a p_a\sqrt{\ln(2+a)}<\infty$. Put
+\[
+      L(p)=\sum_{a<b}p_a p_b L_{0,(b-a)/2},\qquad
+      C_f(p)=4\sqrt{\gamma/\pi}\,\Vard(f)L(p).
+\]
+For $B=\log_2 X$ we have
+\[
+ \frac{2\sqrt B}X\sum_{\substack{x\le X\\ x\ {\rm odd}}}Q_f(x)
+         \longrightarrow C_f(p),\qquad
+ \frac1{\sqrt B}\sum_{\substack{x\le X\\ x\ {\rm odd}}}\frac{Q_f(x)}x
+         \longrightarrow(\ln2)C_f(p).
+\]
+For the visitor indicator and any law giving positive weight to at
+least two increments, the Collatz conjecture is equivalent to
+\[
+                        \sum_{x\ {\rm odd}}\frac{Q_f(x)}x<\infty .
+\]
+This equivalence needs no moment condition.
+\end{proposition}
+
+\begin{proof}
+The variance is the sum over $a<b$ of $p_a p_b$ times the squared
+difference of the two marks. For $x=2k+1$ and $h=(b-a)/2$,
+the two values after a single division by two are
+\[
+                    u=3k+(3+a)/2,\qquad u+h .
+\]
+Suppose first that $\ln(2+b)=o(B)$. We may evaluate $f$ at
+$u,u+h$ in place of their odd parts except on $O_f(B)$ inputs.
+Indeed a discrepancy requires a power of two times a defect.
+Completing the progression of $u$ to all positive integers in
+its class modulo three through $(3X+a)/2$ costs $O((1+a)/X)$
+in total variation.
+
+Apply \cref{pair_law_fixed_shift,pair_mark_increment} with $d=0$,
+$I=h$ and the specified class modulo three, up to $X'=(3X+a)/2$.
+We have $\log_2 X'=B+O(1)$. By \cref{pair_absolute_gap},
+$1\le L_{0,h}\ll\sqrt{\ln(2+h)}$, so the argument
+$L_{0,h}\sqrt{\gamma/\log_2 X'}$ of the error function tends to
+zero. Since $\erf'(0)=2/\sqrt\pi$, the pair estimate gives
+\[
+   \frac{2\sqrt B}{X}\sum_{\substack{x\le X\\ x\ {\rm odd}}}
+            \bigl(f(S_a x)-f(S_b x)\bigr)^2
+       =4\sqrt{\gamma/\pi}\,\Vard(f)L_{0,h}+o(L_{0,h}).
+\]
+The left side is $O_f(\sqrt{\ln(2+b)})$ uniformly for all pairs
+and $X\ge2$. Otherwise take a sequence on which the ratio tends
+to infinity. Boundedness of $f$ forces $\ln(2+b)=o(B)$ along it,
+contradicting the estimate just proved. The moment condition
+therefore permits summation by dominated convergence. This gives
+the first limit. For the second use partial summation and
+\[
+           \int_2^X\frac{dt}{t\sqrt{\log_2 t}}
+                         =2(\ln2)(\sqrt B-1).
+\]
+
+If every start visits $1$, the visitor indicator is constant.
+If any start misses $1$, the indicator has positive variance in
+natural mean by \cref{theorem_b_densities}\textup{(2)}.
+Even one pair of increments with $p_a p_b>0$ then forces divergence
+by the fixed-pair estimate and partial summation.
+\end{proof}
+
+Removing powers of two leaves the indicator $f$ of visits to $1$
+unchanged. With equal probabilities on $\{1,3\}$ we obtain
+\[
+       4Q_f(x)=\bigl(f(3x+1)-f(3x+3)\bigr)^2 .
+\]
+The right side is one if exactly one of $3x+1$ and $3x+3$
+visits $1$, and zero otherwise.
+
+\subsection{Products of odd step ratios}\label{wo_section}
+
+At a positive odd integer $d$ the ratio of the next value to
+the current value is
+\[
+                G(d)=\frac{T(d)}d=\frac{3d+1}{2d}.
+\]
+On a run of odd steps the product of these ratios telescopes.
+Now allow any list of positive odd arguments, with repetitions.
+An integer can occur even if no individual ratio is integral.
+For example,
+\[
+           \prod_{d\in\{7,55,83,175,263,1975,2963,127,191\}}
+                     G(d)=41 .
+\]
+
+Fix a nonnegative integer $D$. Let $W_k$ consist of the
+positive integers representable by exactly $k$ factors $G(d)$
+with $d>D$, where $k\ge1$. For $D=0$ their union is the set
+of Wooley integers. Put
+\[
+                 a=\frac32,\qquad \lambda=a^2=\frac94 .
+\]
+Each $n\in W_k$ exceeds $a^k$, and $3\nmid n$ since every
+numerator is prime to three.
+
+\begin{theorem}[Products of a prescribed length]\label{wo_lengths}
+For each fixed $D$ the following assertions hold as $k\to\infty$.
+\begin{enumerate}
+\item Fix $A>1$. In the interval $(a^k,Aa^k]$ all but $o(a^k)$
+integers prime to three belong to $W_k$.
+\item Fix also a positive integer $q$ prime to three. In the same
+interval all but $o(a^k/k)$ integers of the form $qp$, with $p$
+prime, belong to $W_k$.
+\item For almost every real $x>1$ and every $s>0$, all sufficiently
+large $k$ satisfy
+\[
+       3\nmid n,\quad |n-a^k x|\le k^s
+           \quad\Longrightarrow\quad n\in W_k .
+\]
+\end{enumerate}
+\end{theorem}
+
+\begin{corollary}[Maximum length and density]\label{wo_maximum}
+Fix $D$ and a nonnegative integer $r$. For all but $o(X)$
+positive integers $n\le X$ prime to three, the maximum length
+of a representation is
+\[
+                     K(n)=\lfloor\log_a n\rfloor ,
+\]
+and all lengths from $K(n)-r$ through $K(n)$ occur. For each
+fixed positive $q$ prime to three the same conclusion holds
+for $n=qp$ with all but $o(X/\ln X)$ primes $p\le X$.
+In particular,
+\[
+          \#\{n\le X:n\text{ is a Wooley integer}\}
+                        =\frac23 X+o(X).
+\]
+\end{corollary}
+\begin{proof}
+On $a^l<n<a^{l+1}$ no length exceeds $l$. Apply
+\cref{wo_lengths} with $k=l-j$ for $0\le j\le r$ and
+$A=a^{r+1}$. The endpoints $a^l$ are nonintegral for $l>0$.
+The errors sum geometrically, including the last partial
+interval. For primes use $qp\le qX$ and
+$\sum_{1\le l\le m}a^l/l\ll a^m/m$. Take $D=0$ to obtain the
+count.
+\end{proof}
+
+The exceptional set in \cref{wo_maximum} could be infinite.
+For every sufficiently large $n$ prime to three we can guarantee
+an interval of lengths ending $C_D(\ln\ln n)^6$ below $\log_a n$.
+
+\begin{theorem}[Uniform lengths]\label{wo_uniform}
+For each $D$ there are constants $0<\rho_D<1$ and $C_D>0$ such
+that every sufficiently large positive integer $n$ prime to
+three belongs to $W_k$ for every integer $k$ in
+\[
+       (1-\rho_D)\log_a n\le k
+                   \le \log_a n-C_D(\ln\ln n)^6 .
+\]
+\end{theorem}
+
+The width of this interval tends to infinity. Thus for $D=0$
+every sufficiently large integer prime to three is a Wooley
+integer, and the number of Wooley integers through $X$ is
+$2X/3+O(1)$.
+For a prime $p\ne3$ let $e(p)$ be the least nonnegative integer
+$e$ for which $2^e p$ is a Wooley integer. Taking $D=0$ gives
+\[
+               e(p)=0\qquad\text{for all sufficiently large }p .
+\]
+The other values are finite by applying the theorem to $2^e p$
+with $e$ large. Thus $e(p)$ is bounded, though the proof gives
+no practical bound.
+
+The proof of \cref{wo_lengths} uses the freedom to choose
+the argument of each factor. Two factors reduce almost every
+target prime to three to an odd integer near $4/9$ of its size.
+We choose starting values divisible by every possible endpoint
+of a successful descent. The product of the ratios then
+telescopes to an integer. A single additional factor relates
+the counts at even and odd lengths.
+
+\subsection{Two factors at a time}
+
+\begin{lemma}[Two odd step ratios]\label{wo_descent}
+Suppose that $n,m,b,p$ are positive integers with
+\[
+       4n=9m+b,\qquad m,b\ \text{odd},\qquad
+       p\mid m,\qquad b\mid 3p+2.
+\]
+Then $n/m$ is a product of two odd step ratios.
+\end{lemma}
+\begin{proof}
+Set $l=(3p+2)/b$, $v=ml/p$ and
+\[
+                 w=\frac{p(3v+1)}2=\frac{2nl-1}3.
+\]
+The first formula makes $w$ integral and the second makes it odd.
+Since $v$ is also odd, we have
+\[
+            G(v)G(w)=\frac{w}{pv}\frac{nl}{w}=\frac nm .
+            \qedhere
+\]
+\end{proof}
+
+To ensure $v,w>D$ when $b\le B$, it suffices to take
+$p>(D+1)B$. Indeed $v\ge(3p+2)/B$ and $w\ge2p$.
+
+\begin{lemma}[Available offsets]\label{wo_offsets}
+For each $L>1$ there is a bound $B$ such that all but
+$O_L(Y/(\ln Y)^L)$ of the positive integers $n\le Y$ prime to
+three admit a choice in \cref{wo_descent} with $b\le B$,
+$p>(D+1)B$ and $m\equiv1\bmod 3$.
+
+Conversely, fix a finite set of positive integers $b\ge5$ prime
+to six. All but $o(Y)$ positive integers $m\le Y$ have, for
+each such $b$, a prime divisor $p$ satisfying $b\mid3p+2$.
+We may require these primes to exceed any fixed bound.
+\end{lemma}
+\begin{proof}
+We suppress dependence on $D$ in the estimates. For each
+unit class $r$ modulo $27$, choose a finite set
+$\mathcal B_r$ of distinct odd integers $b\ge5$ with
+\[
+         b\equiv4r-9\pmod{27},\qquad
+         \sum_{b\in\mathcal B_r}\frac1b>2L+4 .
+\]
+The odd representatives form a progression modulo $54$, and
+their reciprocal sum diverges. Take $B$ to be the largest
+chosen offset. For $n>B$ in class $r$ each $b\in\mathcal B_r$
+gives a positive odd $m=(4n-b)/9\equiv1\bmod 3$.
+At a prime $p>(D+1)B$, an exceptional $n$ must therefore avoid
+the classes
+\[
+          4n\equiv b\pmod p,\qquad b\in\mathcal B_r,\quad
+          b\mid 3p+2 .
+\]
+They are distinct. Write $b_p$ for their number and take
+$z=\exp(\sqrt{\ln Y})$. Each $b$ prescribes one reduced class
+of primes modulo $b$. By Mertens' estimate in a fixed
+progression \cite[(1)]{languasco2010},
+\[
+ \mu=\sum_{(D+1)B<p\le z}\frac{b_p}{p}
+    =\sum_{b\in\mathcal B_r}\frac{\ln\ln z}{\varphi(b)}
+                           +O_B(1)
+    \ge (L+2)\ln\ln Y-O_B(1).
+\]
+
+Truncate inclusion-exclusion after the even order
+$J=2\lfloor(\ln\ln Y)^2\rfloor$. This gives an upper bound.
+For a subset $S$ of at most $J$ of these primes the Chinese
+remainder theorem gives
+\[
+        \frac{Y}{27}\prod_{p\in S}\frac{b_p}p
+                   +O\biggl(\prod_{p\in S}b_p\biggr)
+\]
+integers in class $r$ meeting a forbidden class at each $p\in S$.
+The errors sum to $O((1+Bz)^{J+1})=Y^{o(1)}$.
+In the main term the discarded part of the product has absolute
+value, after removing $Y/27$, at most
+\[
+              \sum_{j>J}\frac{\mu^j}{j!}
+                    \ll_B(\ln Y)^{-L-1},
+\]
+since $\mu=O_B(\ln\ln Y)$ and $j!\ge(j/e)^j$.
+The full product is at most $e^{-\mu}$, which proves the
+first assertion.
+
+For a fixed $b$ the eligible primes have divergent reciprocal
+sum by the same estimate. The density of integers avoiding a
+finite set of these primes as divisors is the product of $1-1/p$
+over that set. Taking longer lists makes the product arbitrarily
+small. Intersect the resulting sets of density one over the
+finitely many $b$.
+\end{proof}
+
+\subsection{Integer products close to the lower bound}
+
+\begin{lemma}\label{wo_start}
+For every $\epsilon>0$ there are arbitrarily large even $k$
+for which $W_k$ contains $\gg_{\epsilon,D} a^k$ odd integers
+in $(a^k,(1+\epsilon)a^k]$.
+\end{lemma}
+\begin{proof}
+Fix the offsets in \cref{wo_offsets} with $L=4$. Let $E$
+consist of the positive integers prime to three that admit
+no such descent. Partial summation gives
+$\sum_{y\in E}1/y<\infty$. Take a large integer $H>B$ and put
+\[
+        M=\operatorname{lcm}\{t\le H:t\ge1,\ (t,6)=1\}.
+\]
+Start with each integer $n\in[X/2,X]$ divisible by $M$ and
+prime to six. There are $X/(6M)+O(1)$ of them. At each value
+above $H$ take an available descent. The predecessor $m$ is
+prime to six and smaller than $4/9$ of the current value.
+Stop at a value at most $H$ or at an exception.
+
+If the value after $j$ steps is $y$, then reversing the
+relations $n=\lambda m+b/4$ gives
+\begin{equation}\label{wo_interval}
+         \lambda^j y\le n\le
+             \lambda^j y+\frac B5(\lambda^j-1) .
+\end{equation}
+This interval contains at most $1+B\lambda^j/(5M)$ multiples
+of $M$, regardless of the choices of offsets. Summing over
+$j\ge0$ with $\lambda^j\le X/y$, we bound the number of
+starts that stop above $H$ by
+\[
+   \sum_{\substack{y\in E\\H<y\le X}}
+                 (1+\log_\lambda(X/y))
+      +\frac{B\lambda}{5(\lambda-1)}\,\frac XM
+          \sum_{\substack{y\in E\\ y>H}}\frac1y .
+\]
+Choose $H$ so large that the second term is below $X/(24M)$
+and $3B/(5H)<\epsilon$. Now keep $H$ and $M$ fixed.
+The first sum is $o(X/M)$. After division by $X$ each term
+tends to zero and is bounded by a constant times $1/y$.
+Thus at least $X/(12M)$ starts reach some $t\le H$ for all
+large $X$.
+
+At the last step $t>(4H-B)/9>H/3$. Since $t$ divides $M$,
+the product of the $2j$ ratios is the odd integer $n/t$.
+By \cref{wo_interval},
+\[
+       1<\frac{n/t}{a^{2j}}\le1+\frac B{5t}<1+\epsilon ,
+       \qquad
+       \frac{X}{2(H+B/5)}\le \lambda^j\le \frac{3X}H .
+\]
+For each $X$ there are boundedly many possibilities for $j$
+and at most $H$ choices of $t$. For one pair $(j,t)$ we obtain
+$\gg_H X$ distinct quotients. Taking $k=2j$ proves the lemma.
+\end{proof}
+
+\subsection{Intervals filled by products of one length}
+
+For $x>0$ let $F_{k,R}(x)$ be one if every positive integer
+prime to three in
+\[
+                       [a^kx-R,a^kx+R]
+\]
+belongs to $W_k$, and zero otherwise. We use Lebesgue measure
+on an arbitrary compact interval $I\subset(0,\infty)$.
+Choose $L>3$ in \cref{wo_offsets}, and let $B$ and $E$ denote
+the resulting bound and exceptional set.
+
+\begin{lemma}\label{wo_limits}
+Along each parity $i$ of $k$ the functions $F_{k,R}$ converge
+almost everywhere to a function $F_i$ for every sufficiently
+large fixed $R$. The limits are independent of $R$ and $L$.
+\end{lemma}
+\begin{proof}
+For $x\in I$ and large $k$, suppose that the interval at $k+2$
+of radius $R'$ contains no member of $E$. Every target there
+prime to three has a predecessor $m$ prime to six with
+\[
+             |m-a^kx|\le R'/\lambda+B/9.
+\]
+Thus if the right side is at most $R$, then $F_{k,R}(x)=1$
+implies $F_{k+2,R'}(x)=1$ by \cref{wo_descent}.
+For $1\le R'=o(a^k)$ the set excluded by the exception condition
+has measure $O_{I,L}(R'k^{-L})$. Indeed there are
+$O_{I,L}(a^{k+2}k^{-L})$ possible exceptions, each excluding
+an interval of length $2R'/a^{k+2}$.
+
+For $R\ge\max(B,10)$ take first $R'=R$. Summability gives
+only finitely many changes from one to zero on each parity,
+almost everywhere. Taking $R'=3R/2$ gives the same limit for
+these two radii, since larger radii give smaller indicators.
+Iteration and comparison give the same limit for all larger
+fixed radii. Two choices of $L$ admit a common such radius.
+\end{proof}
+
+From a single odd member of $W_k$ just below $a^k x$ we can
+usually obtain every integer prime to three in the interval of
+radius $R$ about $a^{k+2}x$.
+Fix $R\ge10$ and $U>R$. For all but $o(Y)$ odd integers
+$w\le Y$, we have
+\begin{equation}\label{wo_fill}
+   w\in W_k,\qquad R\le a^k x-w\le U
+       \qquad\Longrightarrow\qquad F_{k+2,R}(x)=1 .
+\end{equation}
+Indeed, each target $n$ prime to three gives
+\[
+              b=4n-9w=4(n-a^{k+2}x)+9(a^k x-w).
+\]
+It is prime to six and lies between $5R$ and $4R+9U$. Apply
+the second assertion of \cref{wo_offsets} to this finite list
+with prime divisors above $(D+1)(4R+9U)$. For each remaining
+$w$ the two extra factors from \cref{wo_descent} give every
+required $n$. The excluded list of $w$ is independent of $k$
+and $x$.
+
+\begin{lemma}\label{wo_dilation}
+Both limits in \cref{wo_limits} are one almost everywhere on
+$(1,\infty)$.
+\end{lemma}
+\begin{proof}
+Fix $d>D$ with $d\equiv7\bmod 12$. Both $d$ and $(3d+1)/2$
+are prime to six. Write
+\[
+                   \theta_d=\frac{G(d)}a=1+\frac1{3d}.
+\]
+We first show that, almost everywhere,
+\begin{equation}\label{wo_compare}
+                     F_{1-i}(\theta_d x)\ge F_i(x).
+\end{equation}
+Take $R$ large enough for \cref{wo_limits}. For $x\in I$ and
+large $k$ choose a multiple $m=du$, with $u$ prime to six, so
+that
+\[
+        R/G(d)\le a^k x-m\le R/G(d)+4d .
+\]
+This is possible since the gaps between integers prime to six
+are at most four. If $F_{k,S}(x)=1$ for a sufficiently large
+fixed $S$, then $m\in W_k$ and
+\[
+          w=G(d)m\in W_{k+1},\qquad
+          R\le a^{k+1}\theta_d x-w\le R+4dG(d).
+\]
+Here $w$ is odd. Apply \cref{wo_fill} at length $k+1$ with
+center $\theta_d x$. There are $o_{I,d,R}(a^k)$ excluded
+values of $w$, each fixing $m$ and hence affecting a set
+of $x$ of length at most $4d/a^k$. Outside a set of measure
+$o(1)$, therefore,
+\[
+                    F_{k+3,R}(\theta_d x)\ge F_{k,S}(x).
+\]
+The positive part of $F_{k,S}(x)-F_{k+3,R}(\theta_d x)$ has
+integral $o(1)$ over $I$. Bounded convergence along
+$k\equiv i\bmod 2$ gives \cref{wo_compare}.
+
+As $d$ tends to infinity, continuity of dilation in local
+$L^1$ gives $F_{1-i}\ge F_i$ almost everywhere for both $i$.
+Call the common limit $F$. Iterating \cref{wo_compare} gives
+$F(sx)\ge F(x)$ almost everywhere for $s$ a positive integer
+power of $\theta_d$. Such powers approximate any given $s>1$
+as $d$ grows. The same continuity gives the inequality for
+each $s>1$. By Fubini's theorem and $y=sx$, almost every pair
+$0<x<y$ satisfies $F(y)\ge F(x)$.
+
+For any $\epsilon>0$ take the odd products $w$ from
+\cref{wo_start} with $\epsilon/2$ in place of $\epsilon$.
+The disjoint intervals
+\[
+                a^{-k}[w+R,w+R+1/2]
+\]
+lie in $(1,1+\epsilon)$ for large $k$ and have total length
+bounded away from zero along the indicated subsequence. By
+\cref{wo_fill} all but $o(a^k)$ of them have $F_{k+2,R}=1$
+throughout. Bounded convergence gives
+$\int_1^{1+\epsilon} F(x)\,dx>0$. The ordered pair inequality
+now forces $F=1$ almost everywhere above $1+\epsilon$.
+Let $\epsilon$ decrease to zero.
+\end{proof}
+
+\subsection{Ordinary counts and prime counts}
+
+\begin{proof}[Proof of \cref{wo_lengths}]
+For \textup{(1)}, cover each missing integer $n$ prime to three
+in $(a^k,Aa^k]$ by the interval of centers
+$a^{-k}[n,n+1/2]$. The intervals are disjoint and lie in
+$[1,A+1]$. For large fixed $R$ the function $F_{k,R}$ vanishes
+on each of them. By \cref{wo_dilation} and bounded convergence
+their total length tends to zero.
+
+For \textup{(2)} one needs control of the exceptional set on
+the scale of primes. Fix a large index $i$ of the same parity
+as $k$, and put
+\[
+      I=[1,A],\qquad Z_i=\{x\in I:F_{i,R}(x)=0\}.
+\]
+If $n=qp$ is missing, $x=qp/a^k$ lies in $Z_i$ or one of
+the intervals of radius $R$ about $a^j x$, for
+$j=i+2,i+4,\ldots,k$, meets $E$. Indeed, in the absence of
+such exceptions, repeated application of the comparison in
+\cref{wo_limits} gives $F_{k,R}(x)\ge F_{i,R}(x)$.
+
+For fixed $i$, $Z_i$ is a finite union of intervals and
+possibly isolated points. By the prime number theorem, the
+number of primes with $qp/a^k\in Z_i$ is
+\[
+                \left(\frac{|Z_i|}{q\ln a}+o(1)\right)
+                         \frac{a^k}k ,
+\]
+where $|Z_i|$ is Lebesgue measure. For each later $j$ there
+are $O_{A,L}(a^j/j^L)$ possible exceptions $y\in E$.
+The condition $|qp a^{j-k}-y|\le R$ restricts $p$ to an
+interval of length $2R a^{k-j}/q$. We give the short estimate
+needed for these intervals, whose number grows with $k$.
+
+Cover the integers in the interval by $H=\lceil 2R a^{k-j}/q\rceil+2$
+consecutive integers ending at $U\ll_{A,R,q}a^k$. We may ignore
+intervals containing no candidate. If $i$ is large, each
+candidate prime exceeds $H$, since $p\ge a^k/q$. It therefore
+divides $\binom UH$. Each contributes $\gg k$ to the logarithm
+of this binomial coefficient, and
+\[
+              \ln\binom UH\le H\ln(eU/H)
+                         \ll_{A,R,q} a^{k-j}(j+1) .
+\]
+Thus after division by $a^k/k$ the contribution of all later
+exceptions is
+\[
+                  \ll_{A,R,q,L}\sum_{j>i}(j+1)j^{-L}.
+\]
+Let $k$ tend to infinity and then $i$ to infinity on each
+parity. The series tail tends to zero, and so does $|Z_i|$ by
+\cref{wo_dilation}. This proves \textup{(2)}.
+
+For \textup{(3)} take a positive integer $s$ and choose $L>s+2$.
+The measure estimate in \cref{wo_limits} shows that for almost
+every $x>1$ all sufficiently late intervals of radii $k^s$
+contain no exception. By \cref{wo_dilation} we may start on
+each parity at a late index with radius $r_k=R\le k^s$ and
+$F_{k,R}(x)=1$. Successive admissible radii are
+\[
+                  r_{k+2}=\min(3r_k/2,(k+2)^s).
+\]
+They attain the polynomial bound and retain it, since
+$(k+2)^s/k^s\to1$. Intersecting the sets of full measure
+over positive integers $s$ gives the assertion for every real
+$s>0$.
+\end{proof}
+
+\subsection{Clearing a denominator}
+
+To prove \cref{wo_uniform} we start the descent at a multiple
+$nj$ of the required integer. Varying $j$ lets us avoid all
+the exceptions in the descent. We must then divide the product
+by $j$. We arrange that some steps supply a fixed integer $K$
+as well as the two ratios in \cref{wo_descent}. The first task
+is to show that a few copies of $K$ suffice for the division.
+
+\begin{lemma}\label{wo_clear}
+There is an integer $K>1$ prime to six with the following
+properties.
+\begin{enumerate}
+\item For some $u\ge2$ we have $K\in W_u\cap W_{u-1}$.
+\item For any positive integers $m,j\le S$ prime to six, $S\ge2$,
+there are nonnegative integers $q,h\ll_D(\ln S)^3$ such that
+$K^q m/j$ is a product of $h$ ratios $G(d)$ with $d>D$ odd.
+Here the empty product is allowed.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+Put $\theta=751/1000$. For every sufficiently large prime $p$
+and every nonzero residue $b$ modulo $p$, we can solve
+\[
+          rs\equiv b\pmod p,\qquad 1\le r,s\le p^\theta
+\]
+with $r,s$ in any two prescribed classes modulo $36$.
+Indeed let $U,V$ be the corresponding progressions in this
+range. Write $e_p(z)=\exp(2\pi i z/p)$.
+The sum of the absolute values of
+$\sum_{r\in U}e_p(hr)$ over $h\bmod p$ is $O(p\ln p)$, since
+the nonzero frequencies give geometric sums bounded by
+$1/(2\|36h/p\|)$, with $\|\cdot\|$ denoting distance to the
+nearest integer. The same holds for $V$. For $(h,l)\ne(0,0)$
+modulo $p$, Weil's bound \cite[(4)]{heathbrown2000} gives
+\[
+     \left|\sum_{z\in\mathbb F_p^\times}
+            e_p(hz+lbz^{-1})\right|\le 2\sqrt p .
+\]
+If just one frequency vanishes the sum is $-1$.
+Expanding both indicators on the pairs $(z,bz^{-1})$ therefore
+gives
+\[
+       \frac{(p-1)|U||V|}{p^2}
+                   +O\bigl(\sqrt p\,(\ln p)^2\bigr)
+\]
+solutions. The main term has order $p^{2\theta-1}$ and
+$2\theta-1>1/2$.
+
+We first allow a finite list of auxiliary factors. We claim
+that for every positive integer $m$ prime to six, both $m$
+and $1/m$ can be written with at most $C(\ln m)^3$ factors,
+counting ratios and auxiliary factors together. For a large
+prime $p$ use the two choices
+\[
+\begin{array}{c|c|c|c}
+ (r,s)\bmod 36 & \text{congruence modulo }p & w
+            & \text{identity}\\ \hline
+ (1,7) & 3rs\equiv-1 & (3rs+1)/(2p) & p=G(rs)\,rs/w\\
+ (1,11)& 2rs\equiv1 & (2rs-1)/(3p) & 1/p=G(pw)\,w/(rs).
+\end{array}
+\]
+In the first row $3rs+1\equiv2\bmod4$ and in the second
+$2rs-1\equiv3\bmod9$. Thus $r,s,w$ are positive integers
+prime to six in both rows. The arguments $rs$ in the first
+and $pw$ in the second exceed $D$ for large $p$, since
+$3rs+1\ge2p$ in the first. In either row,
+\[
+       w\le2p^{2\theta-1}\le p^{51/100},\qquad
+       2\theta^3+(51/100)^3<1 .
+\]
+Fix a threshold for which these constructions work. Take the
+primes from five through that threshold and their reciprocals
+as auxiliary factors. For $m=1$ use no factors. Induct on $m$
+for the two signs together. For a large prime the three
+smaller arguments cost at most
+$C(2\theta^3+(51/100)^3)(\ln p)^3$, leaving room for the
+one new ratio when $C$ is large. For composites concatenate
+the expressions for the prime factors with multiplicity,
+using $\sum_i(\ln p_i)^3\le(\sum_i\ln p_i)^3$.
+
+Let $b_0$ be a common denominator of the auxiliary factors $f$,
+chosen prime to six. For each of the finitely many integers
+$b=b_0,b_0 f$, all but $o(Y)$ integers $t\le Y$ prime to six
+give $bt$ with representations of the two largest possible
+lengths by \cref{wo_maximum} applied up to $bY$. Choose a
+single large $t$ that works for all of them and put $K=b_0t$.
+Fix one representation of each $Kf$. In the expressions for
+$m$ and $1/j$, pair each auxiliary factor with one copy of $K$.
+The number of copies and the resulting length are both
+$O_D((\ln S)^3)$.
+\end{proof}
+
+\subsection{Choosing the starting multiple}
+
+Keep $K,u$ from \cref{wo_clear}. Let $n$ be a large integer
+prime to three and write
+\[
+      L_2=\ln\ln n,\qquad B=\lfloor\ln n\rfloor,\qquad
+      S=\lfloor\exp(A L_2^2)\rfloor ,
+\]
+where $A$ is a sufficiently large constant depending only on
+$D$. For $R=1$ or $K$, call $x$ exceptional for $R$ if it
+is an integer greater than $B$ prime to three and we cannot
+write
+\begin{equation}\label{wo_step}
+      x=R y\,G(v)G(w),\qquad
+      0<4x-9Ry\le B,
+\end{equation}
+with $v,w>D$ odd and $y$ a positive odd integer congruent to
+one modulo three.
+
+\begin{lemma}\label{wo_progression}
+For either $R$, uniformly in $1\le\alpha\le n$ and integer $c$,
+the number of $1\le j\le S$ for which $\lfloor\alpha j\rfloor+c$
+is exceptional for $R$ is
+\[
+                   \ll_D \frac{S}{(\ln n)^{12}}+S^{3/5}.
+\]
+\end{lemma}
+\begin{proof}
+First consider a progression of $T$ integers with positive
+step $d\le2nS$. We show that the number of exceptional terms is
+\begin{equation}\label{wo_progression_bound}
+                   \ll_D \frac{T}{(\ln n)^{12}}+S^{1/10}.
+\end{equation}
+Fix a class $r\bmod 27R$ with $3\nmid r$. Use all odd offsets
+\[
+           5\le b\le B,\qquad b\equiv4r-9R\pmod{27R}.
+\]
+For $x>B$ in this class, $y=(4x-b)/(9R)$ is a positive odd
+integer congruent to one modulo three. Put
+\[
+               P=(\ln n)^3,\qquad z=(\ln n)^Z,
+\]
+with $Z>3$ fixed below. For any prime $P<p\le z$ such that
+$b\mid 3p+2$, an exceptional $x$ avoids $4x\equiv b\bmod p$.
+Indeed, otherwise $p\mid Ry$ and \cref{wo_descent} applies with
+$m=Ry$ and $p>(D+1)B$.
+
+Let $a_p$ count the eligible offsets dividing $3p+2$.
+For $p\nmid d$ these forbid $a_p$ distinct residues of the
+progression index, since $B<p$. We claim that
+\begin{equation}\label{wo_sieve_sum}
+ \mu=\sum_{\substack{P<p\le z\\p\nmid d}}\frac{a_p}p
+     =\bigl(\ln(Z/3)+o(1)\bigr)\sum_b\frac1{\varphi(b)}+o(1).
+\end{equation}
+Removing the prime divisors of $d$ costs
+$O(B\ln n/P)=o(1)$. Each $b$ selects one reduced class of primes
+modulo $b$. For $P\le t\le z$ we have $B\le t^{1/3}$. Thus the
+Bombieri--Vinogradov theorem \cite[(1.2)]{maynard2020} gives
+\[
+        \sum_{P<p\le t} a_p
+          =\bigl(\pi(t)-\pi(P)\bigr)\sum_b\frac1{\varphi(b)}
+                +O\bigl(t/(\ln t)^2\bigr).
+\]
+Partial summation costs $O(1/\ln P)$ in the error term.
+The reciprocal prime sum on $(P,z]$ is
+$\ln\ln z-\ln\ln P+o(1)$, proving \cref{wo_sieve_sum}.
+
+The offsets form a progression of step $54R$. Hence
+\[
+      \frac{L_2}{54R}+O_R(1)=\sum_b\frac1b
+            \le\sum_b\frac1{\varphi(b)}\ll L_2 .
+\]
+For the upper bound sum
+$b/\varphi(b)=\sum_{l\mid b,\,l\ \mathrm{squarefree}}1/\varphi(l)$
+with weight $1/b$ over all $b\le B$. The resulting Euler product
+$\prod_p(1+1/(p(p-1)))$ converges. Choose $\ln(Z/3)>864K$.
+Then $12L_2\le\mu\le c_1 L_2$ for a fixed $c_1$ and large $n$.
+
+Count all terms avoiding these residues, dropping the restriction
+to class $r$. Truncate inclusion-exclusion at even order
+$H=2\lceil c_2 L_2\rceil$. As in \cref{wo_offsets}, the Chinese
+remainder theorem gives the upper bound
+\[
+       T\left(e^{-\mu}+\sum_{h>H}\frac{\mu^h}{h!}\right)
+                         +O\bigl((1+Bz)^{H+1}\bigr).
+\]
+Take $c_2$ large enough in terms of $c_1$ that the tail is
+$O(e^{-12L_2})$, using $h!\ge(h/e)^h$. Then take $A$ large
+enough that the last error is $O(S^{1/10})$. Summing over the
+fixed classes $r$ proves \cref{wo_progression_bound}.
+
+Finally, for $Q=\lfloor\sqrt S\rfloor$ choose $1\le q\le Q$
+and an integer $d$ with $|q\alpha-d|\le1/Q$ by Dirichlet's
+approximation theorem. Thus $1\le d\le2nS$. On each class
+$j=j_0+qv$ the difference $\alpha j-dv$ varies monotonically
+over an interval of length at most $S/(qQ)$. Split the class
+where the floor of this difference changes. In all we get
+$O(q+S/Q)=O(\sqrt S)$ progressions of step $d$ for the values
+$\lfloor\alpha j\rfloor+c$, of total length $S$. Summing
+\cref{wo_progression_bound} proves the lemma.
+\end{proof}
+
+\begin{proof}[Proof of \cref{wo_uniform}]
+Put
+\[
+      T=\log_a n,\qquad g=\log_a K-u>0,\qquad
+      \rho_D=\frac{g+1/2}{2(2+\log_a K)} .
+\]
+For the requested length $k$ take
+\[
+           M=\left\lfloor\frac{T-k}{g+1/2}\right\rfloor .
+\]
+We use $R_i=K$ for $0\le i<M$ and $R_i=1$ thereafter. Giving
+each copy of $K$ length $u$ or $u-1$ will let us vary the
+total length through an interval centered near $k$.
+
+Let $L$ be the first index with
+\[
+           \alpha_i=n a^{-2i}K^{-\min(i,M)}<1 .
+\]
+Since $M(2+\log_a K)\le T/2$ we have $M<L\ll\ln n$ and
+\[
+                0<2L+M\log_a K-T\le2 .
+\]
+For all $i<L$ and all integers $-B\le c\le0$ exclude the
+$j$ counted by \cref{wo_progression} with $\alpha=\alpha_i$
+and $R=R_i$. There are $O_D((\ln n)^2)$ tests. They exclude
+$o(S)$ integers in all, so some $j$ in $[S/2,S]$ prime to
+six survives.
+
+Start at $x_0=nj$ and at step $i$ take $x_{i+1}=y$ from
+\cref{wo_step} with $x=x_i$. To justify every step, put
+$E_i=\alpha_i j-x_i$. We have $E_0=0$ and
+\[
+        E_{i+1}=\frac{4E_i+b_i}{9R_i},\qquad
+        b_i=4x_i-9R_i x_{i+1}\in(0,B]
+\]
+after a successful step. Thus $0\le E_i\le B$ persists.
+For $i<L$ the current $x_i$ is prime to three, is at least
+$S/2-B>B$ and equals $\lfloor\alpha_i j\rfloor+c$ for one
+of the tested shifts. This proves the induction.
+
+The endpoint $m=x_L$ is prime to six and $m\le\alpha_Lj<S$.
+Multiplication of the identities gives
+\[
+                n=K^M\frac mj\prod_{i<L} G(v_i)G(w_i).
+\]
+By \cref{wo_clear} we may use $q$ copies of $K$ to represent
+$K^q m/j$ in $h$ ratios, where $q,h\ll_D L_2^6$. Since
+$T-k\ge C_D L_2^6$, choose $C_D$ large enough that
+\[
+           q\le M/8,\qquad |h-uq|+g+1/2+2\le M/8 .
+\]
+The descent and the representation of $K^q m/j$ contribute
+$2L+h$ ratios. Choosing length $u-1$ for $s$ of the remaining
+$M-q$ copies of $K$ and length $u$ for the rest gives total
+length
+\[
+           k_* -s,\qquad k_*=2L+h+(M-q)u,\qquad
+                               0\le s\le M-q .
+\]
+Now $k_*-k$ differs from $M/2$ by at most $M/8$, since
+\[
+     k_*-k-\frac M2=(2L+M\log_a K-T)
+        +\bigl(T-k-M(g+1/2)\bigr)+h-uq .
+\]
+The width $M-q$ is at least $7M/8$, so $k$ occurs.
+\end{proof}
+
+\subsection{Irreducible Wooley integers}
+
+Let $\mathcal W=\bigcup_{k\ge1}W_k$ for the given cutoff $D$.
+Call $n\in\mathcal W$ \emph{irreducible} if it is not a
+product of two integers in $\mathcal W$. For $D=0$ these
+are the Wooley numbers of Lagarias. Factorization here concerns
+integer factors, whereas \cref{wo_uniform} counts rational
+factors. Put
+\[
+  \mathcal Q=\{q\ge1:3\nmid q,\ q\text{ has no divisor in }\mathcal W\}.
+\]
+By \cref{wo_uniform} this set is finite. It contains $1$.
+
+\begin{corollary}\label{wo_irreducible}
+Take $B\ge3$ such that every integer above $B$ prime to
+three lies in $\mathcal W$. The sets
+\[
+                 \{qp:p>B\text{ prime}\},\qquad q\in\mathcal Q .
+\]
+are pairwise disjoint and consist of irreducibles. Their union
+contains every irreducible greater than $B^3$. In particular
+the count of irreducibles up to $X$ is
+\[
+        \sum_{q\in\mathcal Q}\pi(X/q)+O_D(1)
+              \sim \biggl(\sum_{q\in\mathcal Q}\frac1q\biggr)
+                       \frac{X}{\ln X}.
+\]
+\end{corollary}
+\begin{proof}
+For $p>B$ prime and $3\nmid q$,
+a decomposition of $qp$ has a factor dividing $q$. Conversely,
+a divisor $d$ of $q$ in $\mathcal W$ leaves $p(q/d)>B$ also
+in $\mathcal W$. Since $q\le B$ for $q\in\mathcal Q$, the
+indicated sets are disjoint.
+
+If $n>B^3$ in $\mathcal W$ has no prime divisor above $B$,
+multiply successive prime factors until their product first
+exceeds $B$. It is at most $B^2$, so the two factors thus
+obtained lie in $\mathcal W$. The prime number theorem now
+gives the asymptotic formula.
+\end{proof}
+
+Take $D=0$ for the following examples.
+Lagarias \cite[Example~2.2 of the preprint]{lagarias2006wooley}
+gives $20$ as an irreducible. Indeed,
+\[
+             20=G(7)^2 G(11)G(17)G(55)G(65)G(83).
+\]
+A decomposition would require $5$ or $10$ to be a Wooley
+integer. Neither can use an argument divisible by three, and
+$G(5)=8/5$ supplies too many twos. The factor $G(1)=2$ is
+impossible for $5$ and would reduce $10$ to $5$. Every
+remaining ratio is at most $11/7$. At most three ratios are
+possible for $5$ and at most five for $10$ by the lower
+bound $3/2$, whereas
+\[
+                   (11/7)^3<5,\qquad (11/7)^5<10.
+\]
+
+Take distinct primes $p_1,\ldots,p_l$ above
+five for which both $p_i$ and $5p_i$ are irreducible, as
+\cref{wo_irreducible} permits. Then
+\[
+                         5p_1\cdots p_l
+\]
+has exactly $l$ factorizations into irreducibles up to order.
+One factor must contain the five and exactly one prime $p_i$.
+All the other primes occur separately. Different lengths also
+occur, since $20p_i$ factors both as $20\cdot p_i$ and as
+$2\cdot2\cdot(5p_i)$. Taking products of these identities gives
+a single Wooley integer with every factorization length from
+$2l$ to $3l$.
+
+For a general cutoff $D$, let $F(n)$ count factorizations of
+$n$ into one or more irreducibles in $\mathcal W$, up to order.
+Thus $F(n)=0$ for $n\notin\mathcal W$. Put
+\[
+        \mathcal P=\{p\ne3:p\text{ prime},\ p\notin\mathcal W\},
+        \qquad t(n)=\sum_{p\in\mathcal P}v_p(n).
+\]
+Here $v_p(n)$ is the exponent of $p$ in $n$. The finite set
+$\mathcal P$ determines the typical size of $F(n)$.
+
+\begin{proposition}\label{wo_typical}
+Choose $n$ uniformly among the positive integers up to $X$
+prime to three. As $X\to\infty$,
+\[
+       \frac{F(n)\prod_{p\in\mathcal P}v_p(n)!}
+            {(\ln\ln X)^{t(n)}}\ \longrightarrow\ 1
+                          \quad\text{in probability}.
+\]
+For every fixed positive integer $l$,
+\[
+       \lim_{X\to\infty}\Pr(1\le F(n)\le l)
+                            =\prod_{p\in\mathcal P}(1-1/p).
+\]
+\end{proposition}
+\begin{proof}
+Take $B$ as in \cref{wo_irreducible}. Let $r$
+count the distinct primes above $B$ dividing $n$. Then
+$r/(\ln\ln X)\to1$ in probability. Indeed, for the primes
+through $X^{1/3}$ above $B$, the divisibility indicators have
+means $1/p+O(1/X)$ and pairwise covariances $O(1/X)$ for
+distinct primes. By the reciprocal prime sum the count has
+mean $\ln\ln X+O_B(1)$ and variance $O_B(\ln\ln X)$. At most
+two larger primes divide $n$.
+
+The part of $n$ supported on primes through $B$ is bounded
+outside a set of arbitrarily small probability, by truncating
+each of finitely many exponents. Fix this part and write
+$t=t(n)$. If $t=0$ and $n>1$, only the ordinary prime
+factorization is possible. If $t>0$, pair each occurrence of
+a prime in $\mathcal P$ with a different prime above $B$
+dividing $n$. Each pair is irreducible by \cref{wo_irreducible},
+since $\mathcal P\subseteq\mathcal Q$. Leave all remaining
+prime factors single. For $r\ge t$ this gives
+\[
+                     \frac{r(r-1)\cdots(r-t+1)}
+                          {\prod_{p\in\mathcal P}v_p(n)!}
+\]
+different factorizations.
+
+Every irreducible containing a prime above $B$ consists of
+one such prime times a member of $\mathcal Q$. That cofactor
+has only prime divisors in $\mathcal P$. Hence any other
+factorization uses at most $t-1$ distinct primes above $B$
+with nontrivial cofactors. There are $O((1+r)^{t-1})$ choices,
+since the part supported on primes through $B$ is fixed.
+This proves the first limit after removing the truncation.
+For $t>0$ the count tends to infinity in probability on
+each fixed small part. For $t=0$ it equals one apart from
+$n=1$. The Chinese remainder theorem gives the second limit.
 \end{proof}

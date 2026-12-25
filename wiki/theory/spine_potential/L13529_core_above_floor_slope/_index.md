@@ -6,8 +6,9 @@ desc: |
   length with 16 G <= 7 j, the slope 16/7 of L13523 is admissible and
   L527 holds. If a slope above 16/7 fails, the number of such starts of
   h bits has upper exponent at least max((21/32)(1 - tau),
-  1 - 25 tau/11): 21/64 at the half floor. With no hypothesis the
-  exponent is at most 1 - I tau. The gap between the two is open.
+  1 - 25 tau/11): 21/64 at the half floor; L15000 raises it to 1 - tau.
+  With no hypothesis the exponent is at most 1 - I tau. The gap between
+  the two is open.
 tags: []
 sources: []
 id: L13529
@@ -43,7 +44,7 @@ status: proved
 tier: 0
 depends_on: [L13523, L13528, L5432, L13522]
 created: 2026-12-01T15:01:01Z
-updated: 2026-12-04T02:58:42Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # theory/spine_potential/L13529_core_above_floor_slope
@@ -108,6 +109,9 @@ most `7/16` of a gap per term.
   `d_tau >= max((21/32)(1 - tau), 1 - (25/11) tau)`. So if `d_tau` is
   below that bound for one `tau`, every `a > 16/7` is admissible and
   L527 holds. At the half floor the bound is `21/64`.
+  [[theory/spine_potential/L15000_depth_count_threshold_one_half/_index|L15000 (tier 0) raises the bound to `1 - tau`]],
+  which is `1/2` at the half floor, with the predecessor count of
+  [[theory/models_computation/tao_power_rate/L13795_explicit_first_visit_bound/_index|L13795 (tier 0)]].
 - **(c) What is proved about the count.** If `floor(tau h) >= 195` and
   `16 h <= 2^(floor(tau h))`, then
   `D_tau(h) <= 6300 h^2 2^((1 - I tau) h)`, with
@@ -233,9 +237,10 @@ core above their own floor: at least `2^((21/32)(1 - tau) h)` of them.
   a count with no floor at a horizon of 32 odd terms per bit, and
   shows that a failing slope above `2.2731` gives that count the upper
   exponent 1. Here the count has a floor and a horizon of at
-  least 16 per bit, a failing slope makes it at least `2^(21 h/64)` at
-  the half floor, and an exponent below `21/64` is asked for in place
-  of any saving. The two counts are not comparable: a core of length
+  least 16 per bit, a failing slope makes its exponent at least
+  `21/64` at the half floor, and at least `1/2` by L15000, so an
+  exponent below `1/2` is asked for in place of any saving. The two
+  counts are not comparable: a core of length
   at least 16h need not have a passing prefix of a length near 32h.
 - **Why L5432 can be used here.** The card of L13523 says that L5432
   cannot stand in for L13522 there: that argument discards
@@ -286,8 +291,11 @@ the evidence from the repository root:
 To raise the standing: an independent review of sections 3 to 6 of the
 proof page. To use the claim: prove
 [[theory/spine_potential/L13530_no_long_core_above_half_floor/_index|L13530]],
-or an upper bound for `d_(1/2)` below `21/64`.
+or an upper bound for `d_(1/2)` below `1/2`, which is enough by
+[[theory/spine_potential/L15000_depth_count_threshold_one_half/_index|L15000]];
+clause (b) here asks for one below `21/64`.
 
 Towards
 [[theory/spine_potential/L527_g1_tower_kill/_index|L527]]: the claim
-concludes it from either of those two, and does not use it.
+concludes it from L13530, or from `d_(1/2)` below `21/64`, and does not
+use it.

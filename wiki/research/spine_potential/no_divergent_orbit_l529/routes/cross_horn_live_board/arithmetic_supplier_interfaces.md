@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T11:40:00Z
-updated: 2026-10-21T22:30:42Z
+updated: 2026-12-24T11:34:59Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/routes/cross_horn_live_board/arithmetic_supplier_interfaces
@@ -152,7 +152,8 @@ These are scoped failures of the attempted constructions, not a
 disproof of either cycle-specific supplier. A replacement must exploit
 both hypotheses together or provide a different sufficient operation.
 No new part of \(\Omega\setminus(\mathcal E\cup\mathcal F)\)
-is excluded; L526, L576 and L587 remain open.
+is excluded here. L526 remains open. The tier 0 results L576 and L587
+are unused.
 
 ### Other cycle and inverse consumers
 

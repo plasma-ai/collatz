@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T02:40:55Z
-updated: 2026-12-07T09:24:43Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # Shallow records, formal words and the finite lemma of L13495
@@ -86,6 +86,11 @@ The hypothesis of (b) at weight 1 is weaker than H1 at weight 1, which
 is the hypothesis H1_mu of the card's remark at `mu = 1`: under it only
 finitely many strict records of weight 1 have depth at most 3, so the
 upper Banach mean of `Z^1_4` is 0.
+[[theory/g1_tower/L15009_clearance_rate_quadratic_residence/_index|L15009 (b) (tier 0)]]
+derives H1_mu from H1 and `limsup G_r/b_(r+1) < mu`, where `b_r` is the
+depth at the r-th pd anchor (a pd time that starts a run of odd values)
+and `G_r` is the number of steps from the even exit of its run to the
+next pd anchor.
 
 *Formalized and sharpened in `L13589 (a)`.*
 [[theory/g1_tower/L13589_shallow_record_threshold_and_l13495_s8_bounds/_index|L13589 (a) (tier 0)]]

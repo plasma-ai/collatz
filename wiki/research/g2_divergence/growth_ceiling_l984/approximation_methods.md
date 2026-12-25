@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T00:05:43Z
-updated: 2026-12-04T05:14:11Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # Approximation methods for the growth ceiling, and why they stop
@@ -137,8 +137,8 @@ factor at most `1.0208`. So the mismatch is not absolute for words with
 this q-series structure. The argument needs the exact cancellation of
 the Gaussian coefficients, which an arithmetic progression of run
 lengths supplies. Other constructions reach the ramps with increments
-of period three and the ramps with long constant windows (L3335 and
-L3438 in the table of the research page).
+of period three and the ramps with long constant windows (L3335, and
+L3438 and L15006, in the table of the research page).
 [[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/irregular_sources|On ramps that are not arithmetic the recomputed pairs lose the margin at every order tested]],
 and nothing shows whether other approximants keep it. The route does
 not decide L984, whose words need not have any q-series structure.

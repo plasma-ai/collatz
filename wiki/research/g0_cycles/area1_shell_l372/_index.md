@@ -1,8 +1,8 @@
 ---
 name: research/g0_cycles/area1_shell_l372
 desc: |
-  Approaches past L372's proved area-1 shell: area-2 two-defect frontier
-  (L576, candidate pending audit); r-free staircase cover (Cond_r) for r
+  Work beyond the area-one exclusion in L372. The two-place
+  exclusion L576 holds at tier 0. Further topics include Cond_r for r
   signed unit seams and usable depth collapse (open residue: depth
   existence at Cond_3-failing levels); BCZ/subspace gcd-upper-bound
   recasting; certificate-prime route (impractical by saturation law); and
@@ -11,16 +11,16 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-24T11:35:06Z
 ---
 
 # research/g0_cycles/area1_shell_l372
 
 [[research/g0_cycles/_index|..]]
 
-[[research/g0_cycles/area1_shell_l372/doors/_index|doors/]]: Doors of L372: two-defect corner/straddle frontier past the shell (open;
-two-unit-defect candidate L576 and single-seam candidate L587, both open
-pending audit), r-seam staircase cover with usable depth collapse
+[[research/g0_cycles/area1_shell_l372/doors/_index|doors/]]: Consequences of L372. The two components of area two have
+proofs at tier 0 in L576 and L587. Further questions include
+the r-seam staircase cover with usable depth collapse
 (open), BCZ/subspace gcd-upper-bound road on necklace conductor (open),
 level-uniform certificate route barred by saturation law (dormant), and
 backlog of unexplored shell-ascent approaches on

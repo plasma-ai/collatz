@@ -24,7 +24,7 @@ status: proved
 tier: 0
 depends_on: [L328, L1053]
 created: 2026-10-24T18:20:00Z
-updated: 2026-12-09T08:08:24Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # theory/g0_cycles/L1064_one_carry_mechanical_cycle_exclusion
@@ -57,6 +57,21 @@ in [[theory/g0_cycles/L1063_binary_carry_residual_or_descent/_index|L1063]].
 For example $(2,1,1,2,2)$ has $\Delta=13$, $\rho=373$, and every
 rotation above one. Its three-term certificate has norm 3. The case is
 excluded using one literal admissible word and its entire conductor.
+
+By
+[[theory/models_computation/ordered_phase_cover/L15012_three_jump_words_are_single_lift_words/_index|L15012 (tier 0, author-recorded)]],
+at the cells with $K<A<2K$ two admissible carries per cell are rotations
+of the mechanical word itself: the one at the boundary, and the positive
+interior carry at the prefix $p$ with $pA\equiv-1\pmod K$. Every other
+admissible carry is, up to rotation, a single-lift word. So at these
+cells the exclusion here also follows from any one of
+[[theory/models_computation/ordered_phase_cover/L10997_one_interval_exclusion/_index|L10997]],
+[[theory/models_computation/L9723_three_jump_exclusion/_index|L9723]]
+or
+[[theory/g0_cycles/L1065_intercept_run_cycle_exclusion/_index|L1065]],
+which exclude the single-lift words, together with
+[[theory/models_computation/ordered_phase_cover/L10998_twisted_jump_restrictions/_index|L10998's one-jump clause]],
+which excludes the mechanical word.
 
 The restriction to one carry is essential to the proof's compression
 bound. No assertion is made for arbitrarily many modified prefixes, for

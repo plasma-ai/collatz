@@ -10,7 +10,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-10-28T21:43:06Z
-updated: 2026-10-29T07:41:49Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # theory/g1_tower/L10771_unbounded_depth_unit_toll_cycles
@@ -65,6 +65,18 @@ specializations (L10788). The remaining construction must select changing
 factors with enough actual primary valuation while preserving size, bit
 and bank congruence, then prove the complete partner return. None of
 these restrictions refutes the unrestricted statement above.
+
+A proof of this statement would refute three open suppliers:
+[[theory/g1_tower/L3789_uniform_separated_cycle_loss/_index|the generalized-cycle bound L3789]],
+through [[theory/g1_tower/L8489_unit_toll_cycle_inclusion/_index|the mean-clock bound of L8489]],
+and the pointwise-slack bounds
+[[theory/g1_tower/pointwise_slack/L8833_uniform_pointwise_slack/_index|L8833]] and
+[[theory/g1_tower/pointwise_slack/L8843_source_independent_segments/_index|L8843]],
+by [[theory/g1_tower/pointwise_slack/L15005_unit_toll_cycles_against_slack_suppliers/_index|L15005]]
+(tier 0, unreviewed). It would leave
+[[theory/g1_tower/L3797_pointwise_growing_path_exclusion/_index|L3797]] and
+[[theory/spine_potential/L527_g1_tower_kill/_index|L527]] open: the three
+suppliers are sufficient for those targets, and no converse is established.
 
 No external open problem is known to follow from this exact supplier beyond
 the generalized multiplier-cycle question itself; no independence assertion

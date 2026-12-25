@@ -4,7 +4,7 @@ desc: "Least-start arithmetic, complete numeral and valuation charges, an exact 
 tags: []
 sources: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T13:08:58Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # research/spine_potential/paid_excursion/arithmetic
@@ -89,8 +89,10 @@ or logical strictness relative to L529.
 The exact record bound, least-start identity and conditional consumer are
 held at their stated author premises. GAP 1 remains at arbitrary ordered
 compositions. The alternatives L9002, L8995 and L8996 remain open at their
-uniform all-source bounds; C=1 in L8995 is false. No method-class barrier
-here refutes those quantified statements.
+uniform all-source bounds; C=1 in L8995 is false. L8995 and L8996 each
+imply L9002, by
+[[theory/spine_potential/paid_excursion/L15002_uniform_prices_imply_clock_free_price/_index|L15002 (tier 0), which removes the clock from a uniform price]].
+No method-class barrier here refutes those quantified statements.
 
 The next arithmetic question is how the full ordered carry forces a large
 least positive representative in chains without sufficient repetition.

@@ -2192,3 +2192,326 @@ descent by other comparisons. The thirteen-state proof of
 \cref{rank_duration}, for example, bounds the duration of an
 optimal inverse path at a prescribed depth. This finite calculation
 makes no comparison of ranks across all forward edges.
+
+\subsection{Predicting a visit from the digits}\label{digit_prediction}
+
+In \cref{automatic_relations_sampling} one automaton selects
+the starts at every scale. We now allow the rule to vary with
+the scale and the digit position. First suppose the reader
+knows the low digits and receives a message about the high
+digits. For each number of possible messages we determine
+the least mean squared error in predicting a mark. For example,
+hide the first ten bits of a uniformly chosen binary string of
+length $n$. As $n\to\infty$, learning whether all ten are zero
+gives the same limiting error as seeing the first bit.
+
+\begin{proposition}[A message about the leading digits]\label{digit_message}
+Fix an integer $R\ge1$. For each positive integer $m$, let
+$U,V$ be independent and uniform on $\{0,\ldots,R-1\}$ and
+$\{0,\ldots,m-1\}$, respectively. Write $x=mU+V$. Given $U$,
+draw a message $J$ from a finite set independently of $V$.
+Given $J$, draw $U'$ from the conditional law of $U$ given $J$,
+independently of $(U,V)$.
+
+Let $f$ be any mark, with $f(0)=0$. Uniformly over the rules
+for drawing $J$, as $m\to\infty$,
+\[
+ \inf_h \E\bigl[(f(x)-h(J,V))^2\bigr]
+       =\Vard(f)\Pr\{U\ne U'\}+o(1).
+\]
+The infimum runs over all real functions $h$ of $J,V$.
+For an integer $1\le r\le R$, the least mean squared error
+over all rules with at most $r$ messages is
+\[
+                     (1-r/R)\Vard(f)+o(1).
+\]
+Every partition of the $R$ indices into $r$ nonempty classes
+attains this limit by sending the class of $U$.
+\end{proposition}
+
+\begin{proof}
+Form the $R$ by $m$ matrix of centered values
+\[
+       A_{uv}=f(mu+v)-d(f),
+       \qquad 0\le u<R,\quad 0\le v<m.
+\]
+The mean products of the rows satisfy
+\begin{equation}\label{digit_gram}
+             m^{-1} A A^{\mathsf T}\longrightarrow \Vard(f)I_R .
+\end{equation}
+Let $F$ be the defect set of $f$. By
+\cref{tracks_labels_and_marks,tracks_label_densities}, $f$ is
+a function of the completed label for $F$ and has natural
+mean $d(f)$. The natural means of $f$ and $f^2$ give the
+diagonal limit $\Vard(f)$ on each interval $m[u,u+1)$.
+For $0<u<u'$, apply \cref{prop_label_shift_law} on this
+interval with shift $m(u'-u)$. The two labels are
+asymptotically independent, so the mean of the products of
+corresponding entries tends to zero. For $u=0$ first restrict to
+$v\ge\epsilon m$ with $0<\epsilon<1$, then let $\epsilon$
+decrease to zero. Boundedness controls the omitted terms.
+
+The best prediction is the conditional mean. Given $J,V$, the
+two variables $U,U'$ are independent with the same law. Hence
+the minimum error is
+\[
+     \frac12\E\bigl[(A_{UV}-A_{U'V})^2\bigr] .
+\]
+Since $V$ is independent of $(U,U')$, averaging over $V$ gives
+the first assertion by \eqref{digit_gram}. The $o(1)$ is
+uniform over the message rules because there are only $R^2$
+pairs of rows. If $J$ takes at most $r$ values, then
+\[
+ \Pr\{U=U'\}=\sum_j\Pr\{J=j\}\sum_u\Pr\{U=u\mid J=j\}^2
+       \le\sum_j\max_u\Pr\{J=j,U=u\}\le\frac rR.
+\]
+The sums run over messages of positive probability. For a
+partition into $r$ nonempty classes, $U$ given $J=j$ is uniform
+on class $j$, and each maximum is $1/R$. Thus both
+inequalities are equalities.
+\end{proof}
+
+Fix $k\ge1$ and take $R=2^k$, $m=2^\ell$. Choose a binary
+string of length $k+\ell$ uniformly, allowing leading zeros.
+We see its last $\ell$ bits and may retain one bit about the
+first $k$. As $\ell\to\infty$, the greatest reduction in mean
+squared error relative to the best constant prediction tends to
+\[
+                  2^{1-k}\Vard(f).
+\]
+If $\Vard(f)>0$, the largest fraction of the variance we can
+explain tends to $2^{1-k}$. With several passes the reader
+can carry information between the blocks more than once.
+
+\begin{corollary}[Several passes over the digits]\label{digit_passes}
+Fix a base $b\ge2$ and positive integers $q,p$. For each
+positive integer $X$, choose $x$ uniformly from
+$\{1,\ldots,X\}$. Add leading zeros to the base-$b$ numeral
+of $x$ until it has as many digits as that of $X$.
+A deterministic reader with $q$ states makes $p$ passes over the
+digits, each in a prescribed direction. It carries its state between passes.
+The initial state, directions and transition rules may depend on
+$X$. Each update may depend on the current state, digit, position
+and pass. Let $S$ be the final state.
+
+Let $\mathbf f$ be any fixed finite vector of marks with
+natural law $\mu$. Uniformly over these readers as $X\to\infty$,
+\[
+ \dTV\bigl(\mathcal L(\mathbf f(x),S),
+                 \mu\otimes\mathcal L(S)\bigr)\longrightarrow0 .
+\]
+In particular the best prediction of a visit to $5$ from the
+final state has success probability tending to
+$\max\{d(5),1-d(5)\}<1$.
+\end{corollary}
+
+\begin{proof}
+Fix a mark $f$ and an integer $k\ge1$. When $X$ has $n>k$
+digits, take $R=b^k$ and $m=b^{n-k}$ in \eqref{digit_gram}.
+The leading $k$ digits index the row and the rest index the
+column. Fix a state $s$ and let $H_{uv}$ indicate that the
+reader ends in $s$ on the $n$-digit input $mu+v$.
+
+Record the state after each of the two blocks on each pass.
+The last state is $s$, so there are at most $D=q^{2p-1}$
+records ending in $s$. For a given record the
+initial state and the recorded states fix the state on entry
+to each block. Each block then imposes a condition on
+the row alone or on the column alone. The inputs giving that
+record form a product of a row set and a column set. These
+products are disjoint, so $H$ is a sum of at most $D$
+matrices of rank at most one.
+
+Keep row $u$ of $H$ if $m(u+1)-1\le X$ and set every other
+row to zero. This preserves the rank bound and discards at
+most one partial row of the sample. Let $P$ be the orthogonal
+projection onto the column space of the resulting $H$.
+By \eqref{digit_gram},
+\[
+ \sum_{u,v}(PA)_{uv}^2
+      =\operatorname{tr}(PAA^{\mathsf T})
+      \le m D\bigl(\Vard(f)+o(1)\bigr).
+\]
+In the sum of $A_{uv}H_{uv}$ we may replace $A$ by $PA$.
+Cauchy--Schwarz and $\sum H_{uv}^2\le Rm$ give
+\[
+ \frac1{Rm}\left|\sum_{u,v}A_{uv}H_{uv}\right|
+       \le\sqrt{D/R}\bigl(\sqrt{\Vard(f)}+o(1)\bigr).
+\]
+Since $Rm/b\le X<Rm$, replacing the denominator $Rm$ by $X$
+costs a factor of at most $b$. The partial row and the input
+zero contribute $O_f(b/R)$ after division by $X$. Letting $X$
+tend to infinity and then $k$ tend to infinity gives, for each
+state $s$, uniformly over the readers,
+\[
+  \E\bigl[f(x)\ind_{\{S=s\}}\bigr]-d(f)\Pr\{S=s\}
+           \longrightarrow 0 .
+\]
+For any value $a$ of $\mathbf f$, take $f$ to be the indicator
+of $\mathbf f(x)=a$ on the positive integers and zero
+elsewhere. This is a mark with mean $\mu(\{a\})$. The
+two terms on the left are then the masses that the two laws
+assign to $(a,s)$.
+
+For each $\epsilon>0$, choose a finite set of values of
+$\mathbf f$ of $\mu$-mass at least $1-\epsilon$. The sum of
+the absolute differences over this set and the $q$ states
+tends to zero. By \cref{tracks_label_densities}, the joint
+law assigns mass at most $\epsilon+o(1)$ to the remaining
+pairs, and the product law assigns them at most $\epsilon$.
+This proves the total variation limit.
+
+Now take the indicator of $P(5)$. Under the product law the
+visit is independent of $S$, so a constant answer attains
+the optimum $\max\{d(5),1-d(5)\}$. Total variation bounds
+the change in success probability for every decision based
+on $S$, and \cref{mark_five_mean} gives $0<d(5)<1$.
+\end{proof}
+
+\subsection{Transitivity and periodic sets}\label{sec:pair_orbits}
+
+Kohl encoded the shortcut map by three permutations of the
+integers \cite[Proposition~2.2]{kohl2017}. To describe them,
+write $r(m)$ for $r+m\Z$, taking $0\le r<m$. For disjoint
+classes $r(m),s(n)$ the \emph{class transposition}
+$\tau_{r(m),s(n)}$ interchanges
+\[
+              r+mk\quad\text{and}\quad s+nk
+                    \qquad(k\in\Z)
+\]
+and fixes all remaining integers. It preserves the nonnegative
+integers since both entries are nonnegative exactly when $k\ge0$.
+
+\begin{proposition}[The three transpositions for $T$]
+\label{pair_transpositions}
+Put $P=\tau_{0(2),1(2)}$. The group
+\[
+       G_T=\langle P,\tau_{1(2),2(4)},\tau_{1(4),2(6)}\rangle
+\]
+acts transitively on the nonnegative integers if and only
+if every positive integer reaches $1$. In every base $b\ge2$
+the only automatic subsets of the nonnegative integers invariant
+under $G_T$ are the empty set and the whole set.
+\end{proposition}
+
+\begin{proof}
+Give $2y-2$ and $2y-1$ the common label $y$. The first
+transposition connects the members of each pair. On the
+positive labels the other two transpositions give the edges
+\[
+          y\sim2y,\qquad 2k+1\sim3k+2
+                   \quad(y\ge1,\ k\ge0).
+\]
+Every path on labels lifts to a path on integers by using $P$
+when needed. These are exactly the undirected edges of $T$.
+Two vertices of a functional graph belong to one component
+precisely when their forward orbits meet. Indeed, meeting is
+transitive and holds across each edge. The orbit of $1$ consists
+of $1$ and $2$, which proves Kohl's equivalence.
+
+For an invariant set $A$ let $h(y)=\ind_A(2y-2)$. If $A$
+is automatic, then so is $\{y\ge1:h(y)=1\}$. An automaton
+can read the digits of $y$ least significant first and form $2y-2$
+with a bounded carry, allowing zeros at the high end of the
+output. The edge description gives $h(y)=h(Ty)$. Apply
+\cref{automatic_relations_invariant} with $M=0$.
+\end{proof}
+
+In particular $G_T$ leaves no nontrivial union of residue
+classes invariant, whatever the modulus. Such a union restricts
+to an automatic set on the nonnegative integers and every
+class meets that half-line. Also $0,\ldots,42$ belong to one
+orbit. For instance, on the labels it suffices to iterate $T$
+from the odd integers through $21$, all of which reach $1$
+within $14$ steps.
+
+For a group generated by three class transpositions, let $m$
+be the least common multiple of their six moduli. Kohl asked
+whether transitivity on the nonnegative integers follows if
+$0,\ldots,42$ belong to one orbit and no nontrivial union of
+classes modulo $m$ is invariant
+\cite[Problem~19.45]{khukhro2026}. The next example shows how
+a prime absent from $m$ can separate orbits.
+
+\begin{theorem}[An obstruction at another modulus]
+\label{pair_periods}
+For
+\[
+           G=\langle P,\tau_{0(2),3(4)},\tau_{0(2),3(62)}
+                  \rangle
+\]
+the first nonnegative integer outside the orbit of $0$ is $56$.
+The only nonempty proper periodic subsets of $\Z$ invariant
+under $G$ are
+\[
+              56(58)\cup57(58)
+       \qquad\text{and its complement}.
+\]
+In particular neither has period $m=124$.
+\end{theorem}
+
+\begin{proof}
+Give $2y-2$ and $2y-1$ the common label $y$ for every
+$y\in\Z$. The two transpositions other than $P$ join $y$ to
+\[
+                   D(y)=2y,\qquad F(y)=31y-29.
+\]
+Both maps reduce to multiplication by $2$ modulo $29$.
+Hence divisibility of the label by $29$ is preserved in both
+directions. This gives the indicated set, which contains $56$
+and misses $0$.
+
+For a periodic invariant set $A\subseteq\Z$ put
+$h(y)=\ind_A(2y-2)=\ind_A(2y-1)$. Each period of $A$ is
+a period of $h$. Let $r$ be the least positive period of $h$.
+Neither $2$ nor $31$ divides $r$. In fact, if either prime $p$
+divided $r$, translating the input by $r/p$ would change the
+image under the map of slope $p$ by $r$. Invariance would
+then give the smaller period $r/p$.
+Composing the two maps in the two orders gives
+\[
+            h(62y-29)=h(y)=h(62y-58).
+\]
+As $62$ is invertible modulo $r$, the difference $29$ is a
+period. The order of $2$ modulo $29$ is $28$, since
+$2^{14}\equiv-1$ and $2^4\not\equiv1$. Thus $h$ is constant
+on the nonzero residues. Passing back to integers gives the
+classification.
+
+It remains to reach the odd labels through $27$ from label $1$.
+Then doubling supplies all labels through $28$, hence all
+integers from $0$ through $55$. Read each row below from left
+to right. Lowercase $\mathtt{d},\mathtt{f}$ denote the inverses
+$y/2,(y+29)/31$, used only at integral values, and a number
+after a letter repeats it that many times. The first row goes
+from $1$ to $64$ and then to $(64+29)/31=3$. The other rows
+give the indicated endpoints by the same substitutions.
+
+\begin{center}
+\footnotesize
+\begin{tabular}{@{}rrl@{}}
+From & To & Word \\
+\hline
+1 & 3 & \texttt{D6f} \\
+1 & 19 & \texttt{DFD5fD4f} \\
+19 & 21 & \texttt{D2FD5fD2fDf} \\
+3 & 23 & \texttt{DFD5fD3fD4FD5fD3f2d3} \\
+19 & 17 & \texttt{D2FDFD5F2d8Fd8Fd10fdfd} \\
+3 & 25 & \texttt{D3F2D5fD4fDFD5fD6f2d5Fd5fd} \\
+3 & 15 & \texttt{D16FD5fD3fD6fD5f2d8f} \\
+15 & 9 & \texttt{DFD5fD6fDfDf} \\
+1 & 5 & \texttt{D5F2D5fD14fD2FD5fDfDfD3fD5f2d8Fd5fd} \\
+17 & 7 & \texttt{FD4FD5fD5F2d6Fd5fD5F2d12FdFd3FdFd5fd2Fd2Fd5fd5Fd4Fd5fd4Fd5f2} \\
+7 & 11 & \texttt{FD5fD3F2d3FD3F2d9Fd5f2D3F2d3Fd4Fd4Fd5f3dFd5fDFD5fD2f2d2} \\
+11 & 13 & \texttt{D2F2d2Fd5fD3F2d7FdFd4F2d3FdFdFd5fd8FdFdFd8Fd2Fd14Fd5f2DF2d2Fd4Fd5f2d6} \\
+7 & 9143 & \texttt{DFD5F2d7F2dFd2Fd4Fd5f2d4Fd5fDFD4F2d4Fd3FdFd5fd7Fd5fD3F2d10f} \\
+9143 & 27 & \texttt{D4F2d4FdFd5fd3Fd4Fd5f2d2FD3F2d3Fd3Fd5F2d9Fd4Fd5f2d5fd2} \\
+\end{tabular}
+\end{center}
+\end{proof}
+
+Kohl also proposed requiring the absence of a nontrivial
+invariant union at \emph{every} modulus \cite{kohl2015}.
+The group $G$ fails that requirement. By
+\cref{pair_transpositions}, a positive answer under the stronger
+hypothesis would imply the Collatz conjecture.

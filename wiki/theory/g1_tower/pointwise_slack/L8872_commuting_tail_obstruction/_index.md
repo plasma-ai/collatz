@@ -21,7 +21,7 @@ status: proved
 tier: 0
 depends_on: [L8863]
 created: 2026-10-28T19:44:41Z
-updated: 2026-10-28T20:02:16Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # theory/g1_tower/pointwise_slack/L8872_commuting_tail_obstruction
@@ -35,6 +35,9 @@ updated: 2026-10-28T20:02:16Z
 **Standing.** Author-recorded conditional proof, tier 0. The only
 external premise is the fixed-dimensional premise already explicit in
 L8863. No uniform dimension bound or real envelope is used.
+[[theory/g1_tower/pointwise_slack/L15004_commuting_tails_without_subspace_premise/_index|L15004]]
+(tier 0) proves the same exclusion without that premise, and already
+when K_i>=74 for infinitely many i.
 
 **How to verify.** Read the [source-valuation proof](_proof.md).
 The [[theory/g1_tower/pointwise_slack/evidence/_index|finite commuting

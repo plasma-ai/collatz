@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T19:32:10Z
-updated: 2026-11-25T14:15:46Z
+updated: 2026-12-24T11:56:11Z
 ---
 
 # Nonlinear extraction from the whole conductor ideal
@@ -328,10 +328,11 @@ estimate of the joint signed trace using the positive integer itinerary,
 remains unconstructed. The available exact formulas do not make either
 missing estimate an easier premise by themselves.
 
-The exclusions defining the input domain keep their existing standing:
-L368, L372 and L717 remain tier 0, and the fixed-defect argument remains
-author-recorded under separate scrutiny. L576 and L587 remain open and
-are not exclusions. No new claim ID or verification tier is asserted.
+L368, L372 and L717 retain tier 0. The
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/two_defect_circuit_words/integral_cycle_bound|fixed-defect entrance argument]]
+has a separate review with source qualifications. The exclusions
+in L576 and L587 are at tier 0 and unused here. No new claim ID
+or tier is asserted.
 
 ## What the tests establish
 
@@ -725,10 +726,11 @@ the effective finite remainder remains a separate obligation.
 
 The
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/two_defect_circuit_words/integral_cycle_bound|integral
-entrance theorem]] remains a tested author-recorded input under separate
-scrutiny. Its exponential cost in the exceptional-circuit count has not
-been removed here. No additional source theorem, rank bound, or exception
-is being inserted into the surviving domain.
+entrance theorem]] has an independent review and a passing
+grade for its stated scope, with the qualifications on Hercher's
+table and the computation behind it. The exponential dependence
+on the number of exceptional circuits remains. The surviving
+domain uses no additional source theorem, rank bound or exception.
 
 The remaining implication is precise: construct, on a class of words
 defined without integrality, a nonzero original-gcd certificate with

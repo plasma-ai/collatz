@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-11T00:54:19Z
-updated: 2026-12-11T21:09:04Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # The common wall: the least positive start of a word
@@ -757,7 +757,11 @@ whether it was rerun.
   states is `o(2^(J+n))`, where J counts the odd steps in those runs. Every 86-run prefix of the free ramp
   `a_j=2+j+eps_j` needs `x>2^1594`. The free ramp with arbitrary bits
   and the single word `a_j=2+floor(sqrt(j))` still lack an exclusion
-  for all starting heights. On a nondecreasing schedule all depth
+  for all starting heights.
+  [[theory/g1_tower/L15006_free_ramp_constant_windows/_index|L15006 (tier 0) is a partial result on the free ramp]]:
+  it excludes bits that are constant on the integers of `[s,Rs]` for
+  infinitely many s, for a fixed `R>2.5698...`.
+  On a nondecreasing schedule all depth
   changes can cost zero while the least entrances grow on the plateaus.
   [[research/kills_and_linear_floor/tower_and_cycle_ties|The tower count, the cut calculation and the cost at a change are derived together]].
 - **The count of entry 26.** Is `D_n < binom(floor(n/2) + 6, 6)` for infinitely

@@ -4,7 +4,7 @@ desc: "Correct directions of the polynomial excursion implications, their first-
 tags: []
 sources: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T00:00:00Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # research/spine_potential/late_source_green/excursion_bounds
@@ -23,6 +23,13 @@ EXC(55/2) => PACKET => EXC(180) => L529.
 This is not an equivalence at a specified exponent. In particular proving
 PACKET is not shown to prove EXC(55/2). Quantitative consequences are
 not impossibility theorems about finding a transfer proof.
+
+[[theory/spine_potential/paid_excursion/L15001_clock_free_price_is_the_critical_floor/_index|L15001 (tier 0) identifies these bounds with a price on the coefficient]]:
+for gamma>=2, EXC(gamma) holds if and only if the open claim
+[[theory/spine_potential/paid_excursion/L9002_clock_free_source_price/_index|L9002, a bound lambda_u(m)<=C(m+1)^A before the first coefficient dip]],
+holds with A=gamma-1. So EXC(55/2) and EXC(180) are L9002 with A=53/2
+and A=179. The constants C differ. EXC(gamma) for some gamma is also
+equivalent to the linear even-step floor at the constant 1-log_3 2.
 
 The [[theory/spine_potential/L8952_finite_norm_excursion_consumer/_index|fixed-norm consumers]]
 give EXC(36/5) from either the original late Green norm or SQPACK.

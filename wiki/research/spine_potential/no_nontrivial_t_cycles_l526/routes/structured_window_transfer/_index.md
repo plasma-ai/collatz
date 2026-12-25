@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T00:00:00Z
-updated: 2026-10-21T22:18:09Z
+updated: 2026-12-24T11:34:59Z
 ---
 
 # Structured windows and exact integer closure
@@ -223,8 +223,8 @@ are paid. No universal circular first-return induction is supplied.
 
 The combined target still owes a uniform certificate on
 \(\Omega\setminus(\mathcal E\cup\mathcal F)\). No new class is
-subtracted, and L526/L576/L587 remain open. The universal residual
-supplier is equivalent to residual emptiness under the held exclusions,
+subtracted here. L526 remains open. L576 and L587 have tier 0 proofs.
+The universal residual supplier is equivalent to residual emptiness under the held exclusions,
 so merely restating it as a partition bound provides no logical slack.
 The next construction must use exact integer unit forcing together with
 the cyclic seam, or replace this extraction mechanism. A finite binary

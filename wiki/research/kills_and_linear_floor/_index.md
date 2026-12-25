@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-11T21:49:40Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # research/kills_and_linear_floor
@@ -78,10 +78,10 @@ five groups, with recurring failure modes. Reports and derives nothing.
 even steps, with the implications between them on file. A floor
 above 1 - log_3 2 leaves no divergent orbit and finitely many
 cycles (L13553); at 2/5 a report says that it is the conjecture; at
-1 - log_3 2 a report says that it leaves no divergent orbit; below
-it no kill is known to follow. Then statements equivalent to the
-floor, reported forms, and statements that imply it. Nothing is
-derived here.
+1 - log_3 2 it leaves no divergent orbit (L15001); below it no kill
+is known to follow. Then statements equivalent to the floor,
+reported forms, and statements that imply it. Nothing is derived
+here.
 
 [[research/kills_and_linear_floor/tower_and_cycle_ties|tower_and_cycle_ties]]: A count of tower sums measures the least entrance. A proper window
 detects a nonintegral cycle word, and acyclicity on one sequence of
@@ -208,13 +208,15 @@ for any `c > 0`; the best floor proved is the squared logarithm of
 The scale of constants has one mark, at `c_0`.
 [[theory/g2_divergence/L13553_linear_floor_above_critical_density/_index|L13553 (tier 0): a floor with `c > c_0` leaves no divergent orbit and finitely many cycles, and the same floor for positive rationals fails for every `c > c_0`]].
 With `c = 2/5` a report says that the floor is the whole conjecture.
-At `c = c_0` a report says that the floor still leaves no divergent
-orbit, and that it is then a polynomial bound for every orbit. Below
-`c_0` no implication to a kill is on file; a report says that a floor
-above `1/3` would exclude two classes of words, which are cases of
-L528. For one orbit, by the report at `c_0`, "bounded" is the same as
-a floor at `c_0` with a bounded defect, so the divergence kills are a
-floor at the constant `c_0` with nothing uniform in the start.
+At `c = c_0`
+[[theory/spine_potential/paid_excursion/L15001_clock_free_price_is_the_critical_floor/_index|L15001 (tier 0) proves that the floor still leaves no divergent orbit and is equivalent to a polynomial bound for every orbit]].
+Below `c_0` no implication to a kill is on file; a report says that a
+floor above `1/3` would exclude two classes of words, which are cases
+of L528. For one orbit, by the report on
+[[research/g2_divergence/growth_ceiling_l984/equivalent_forms|the page of equivalent forms]],
+"bounded" is the same as a floor at `c_0` with a bounded defect, so the
+divergence kills are a floor at the constant `c_0` with nothing uniform
+in the start.
 [[theory/g2_divergence/L13535_linear_even_floor_equivalent_forms/_index|L13535]]
 and
 [[theory/g2_divergence/L13565_subset_sum_multiplicity_form_of_linear_floor/_index|L13565 (tier 0)]]

@@ -96,6 +96,19 @@ $3x+c$ but retains its half, so the minimum is unchanged. In
 \cref{entrance_level_mass} we need only a bound tending to zero
 and prove it directly.
 
+Freund's draft \cite{freund2026ordinary} relates the convergence
+of $H_n(4)$ to long delays. His notes on clock moments and
+positive series give two tests for the supremum of the orders
+at which the moments are finite. In \cref{sec:arrival_time} we
+use estimates for strict arrivals to show that the corresponding
+series converge or diverge together at each positive order,
+including the critical order when it is positive and finite.
+We give two tests for the mean arrival time among visitors.
+One uses successive differences of $H_n(4)$, the other a
+prescribed number of odd steps at each square time.
+We also apply the image bound of \cref{thm_sparse_distinct_images}
+to Freund's argument about orbits that meet a smaller start.
+
 For a cycle of the map with $3x+c$, Sultanow \cite[Conjecture~2]{sultanow2026basins}
 asks for the Ces\`aro limit of the sum of $1/x$ over each level
 of the backward tree, restricted to $x\ge c/2$ prime to three.
@@ -178,6 +191,49 @@ therefore gives the joint limit by letting first $X$ and then $K$
 tend to infinity. The tail bound alone gives no estimate of order
 $1/z$ for the mass of each head $z$.
 
+Freund studies observations at a given date, including a
+word of parities just before that date and a residue at the
+date itself. For uniform starts the estimates in
+\cite[\texttt{local/EARLIER}, \S1]{freund2026delayed}
+resolve the contribution of early arrivals even when it
+tends to zero. Our \cref{terminal_resolution} starts the
+clock of the observation at the first letter of the word
+and allows a modulus chosen after reading the word. It
+gives an absolute error and need not give a relative error
+in the early tail. At the central date Freund's parity and
+residue tests \cite[\texttt{local/UNWEIGHTED},
+\texttt{local/SAMPLING} and \texttt{local/RECORDS}]{freund2026delayed}
+apply. We give quantitative bounds for these tests and
+optimize the spacing of cutoffs in \cref{terminal_spaced}.
+For reciprocal weights the same sampling law yields the
+signed criterion of \cite[\texttt{pressure/ONECLOCK}]{freund2026ordinary}
+in \cref{terminal_sign}.
+
+For independent uniform starts and prescribed delays, Freund
+\cite[\texttt{trace/MEET}, (1)]{freund2026delayed}
+gives an asymptotic formula for the distribution of the
+first time the orbits agree. He also gives asymptotics for
+the site entropy at $n\ge c\log_2 X$ for fixed $c>0$ and
+for sums of fixed powers of the site probabilities
+\cite[\texttt{trace/LATE}, (1)--(3)]{freund2026delayed}.
+See \cref{walk_agreement,walk_information}. We estimate
+the information in the observed site and odd count. Given
+the site, the information in the count changes at cycle
+entry. The bound holds at all dates on the same orbit
+(\cref{walk_periodic_information}).
+
+For a translated interval of $2^m$ consecutive integers, Freund
+\cite[\texttt{trace/RECOVERY}, \texttt{trace/STATE}
+and \texttt{trace/INPUT\_BITS}]{freund2026delayed}
+studies the leading $b$ bits of a start's position in
+the interval. His decoding result treats $b/\sqrt m\to a>0$
+with fixed list size and fixed modulus for the count.
+\Cref{ph_input_bits} also allows shorter prefixes, growing
+lists and growing moduli. \Cref{ph_input_matrix} gives
+the order of the approximate rank in part of the range
+where its exponent vanishes. For recovery of the site at
+the first crossing see \cref{ph_site_lists}.
+
 Leen's preprint \cite[Corollary~1.1 and Lemma~7.1]{leen2026brownian}
 also gives the weak limit in \cref{critical_time_law} after a
 change of clock. At $X=(4/3)^m$ the odd count at the first minimum
@@ -246,6 +302,18 @@ but no relative estimate in the tails. We assign fixed coprime
 nonnegative integer costs to the even and odd departures up to the
 first shortcut visit. For even targets under $\Col$, see
 \cref{profile_ordinary}.
+
+Freund gives a criterion for asymptotic uniformity of first
+entry times modulo a changing integer
+\cite[\texttt{trace/TARGET}, \S\S4--7]{freund2026delayed}.
+His proof uses the singularity of the correction law as in
+u/lyapunov\_weaver \cite[\S\S2, 7--8]{lyapunovweaver2026terminal}.
+At one he also computes a limit for a perturbed character
+\cite[\texttt{poles/RESONANCES}, (8)]{freund2026delayed}.
+We estimate the sum of the absolute deviations over all classes
+in \eqref{clock_resonant_error}. For a pair of clocks we
+retain the entry site and estimate the discrepancy on any
+finite quotient in \cref{clock_discrepancy,clock_subset}.
 
 Leen also weights visitors to $1$ by $w(x/X)$
 \cite[Theorem~A.15]{leen2026}. His fixed nonnegative Borel weight
@@ -689,6 +757,33 @@ disagreements of binary marks at fixed affine starts. The indicator
 of visiting $5$ takes different values at $4$ and $5$, although
 the two orbits agree in site and odd count at time three.
 
+\subsection{A real analogue}
+
+For the map $F(x)=3^{[x]\bmod2}x/2$, with nearest integer
+$[x]$ and ties rounded down, Inselmann
+\cite[Theorems~1.2 and~1.3]{inselmann2024real} proved
+finiteness of the lower limit almost everywhere and equality
+to $3/4$ on a comeager set above $3/4$. He asked for this
+equality almost everywhere and for uniqueness of a path in
+a graph built from balanced ternary expansions
+\cite[Conjectures~1.4 and~4.3]{inselmann2024real}.
+
+Halving the coordinate identifies the odd decision with
+membership modulo one in the arc $[1/4,3/4)$, up to endpoints.
+This is the case $c=1/2$ of Vasilyev's Conjecture~5.5
+\cite{vasilyev2026steps}. His order comparison, equal
+widths and alternative for entry
+\cite[Lemma~2.2, Corollary~3.2 and Proposition~5.3]{vasilyev2026steps}
+give the starting point. In \cref{sec:real_coalescence} we
+suppose that the starts above $3/4$ that never enter $(3/4,9/4]$
+form a set of positive measure. On almost every dyadic ray
+we take the least such start. A return map on these points
+gives an upper bound on the proportion of starts in a fixed
+interval that enter, measured logarithmically. A finite covering
+gives a larger lower bound. For uniqueness, we estimate
+the waiting time between changes of the exponent gap
+for two starts in ratio $3^h$.
+
 \subsection{Individual Fourier coefficients of a late parity}
 
 At frequencies $c3^j$ with fixed $c$ prime to six and
@@ -783,6 +878,29 @@ let $n=k+m$ and $b=x+2^k$. Requiring the denominator to divide
 $2^m$ fixes only the actual $k$-letter prefix at $x$, by
 \cref{word_value_prefix}. The two choices of $m$ therefore test
 the same odd count $J_k(x)$ at different thresholds.
+
+Freund \cite[\texttt{iris/MAXWELL} and \texttt{iris/SOLENOID}]{freund2026ordinary}
+obtains the multiplicity laws for a uniform seed in the
+product of the real and ternary spaces of \cite{rstation19}
+and for finite residue tables at a prescribed ternary phase.
+His estimate for small classes gives the range of negative
+moments. In \cref{word_two_laws} we treat the integer labels
+and the residue labels together. For fixed $b$ this gives
+an asymptotic equivalent for the fraction of distinct values.
+
+Freund also derives the joint law of the gaps on either side
+of a uniform occupied residue under multiplication by three.
+We use his two-interval calculation and give a rate for the
+comparison across translations. In his reconstruction from
+rows of the support the suffix has length $4m$ and the
+prefix has length at least $256m^2$. In \cref{word_unordered}
+the suffix may have length $\lceil(1+\delta)m\rceil$ and the
+prefix any length $k\ge\epsilon m^2$ for fixed $\delta,\epsilon>0$.
+The theorem bounds how many whole histograms may be inserted,
+deleted or replaced. For untranslated residues, Freund's
+inversion (\cref{word_binary_rows}) uses the integer numerators
+of all length-$k$ prefixes and the multiplicities modulo two
+in $m+1$ selected, labeled rows. Here $k=\log_2 m+O(1)$ suffices.
 
 \subsection{Marks at related starts}
 
@@ -1033,9 +1151,12 @@ if $x\in[2^M,2^{M+1})$ never descends, its orbit stays above
 $x/2$ and at or above $2^M$.
 
 The matching exponents in Theorem~E(2) concern finite survival
-through $142v/95$. For infinite stopping time we record the
-resulting upper exponent $1-142\eta/95$. A bound on the number of
-starts that never descend need not bound the number that miss $1$.
+through $142v/95$. For infinite stopping time a longer deadline
+gives the upper exponent $1-\nu=0.92491131\ldots$
+(\cref{cor_rate_infinite}). At a sufficiently large constant
+times $v$, \eqref{floor_barrier} gives every exponent above
+$0.9082961851\ldots=s_0$. A start that misses $1$ could still
+descend below its initial value.
 
 Lagarias and Weiss \cite[(1.5) and Conjecture~3]{lagarias1992}
 give the lower bound $\theta$ for the maximum-excursion exponent
@@ -1060,6 +1181,20 @@ sites (\cref{ph_certificate}). The exclusion also follows from
 would allow concatenation up to the $n$th odd move at cost at
 most $n/p_*+D$ from every root. Even with padding, only
 $O(n^{-1/2})$ of the classes admit such a word.
+
+For infinite walks the limiting fraction $p_*$ is attainable.
+Under a density hypothesis for blocks of gaps, Freund
+\cite{freund2026ordinary} constructs such a walk at each ternary
+unit and derives the Hausdorff dimension of the set of walks
+of prescribed limiting frequency at almost every root.
+\Cref{ph_word_density} verifies the density hypothesis independently.
+From the constant profile we obtain these conclusions, prescribe
+terminal digits for finite walks and determine the dimension at
+every root for bounded discrepancy with $0<p<p_*$
+(\cref{ph_rays,ph_ray_dimension}).
+The lower bounds for the deficit in \cref{ph_prefix_deficit}
+use first moments as in Fang and Zeitouni \cite{fang2010}
+and Jaffuel \cite{jaffuel2012}.
 
 Lagarias and Weiss \cite[Conjecture~1]{lagarias1992} predict
 $\Gamma_*$ as the limit superior of the time to one divided by
@@ -1192,6 +1327,39 @@ would be insufficient for this pair of records. None of these
 typical frequency statements determines the parities of a fixed
 positive integer.
 
+Doumas and Papanicolaou \cite[Propositions~2 and 3]{doumas2016}
+choose the increment uniformly from $\{1,3,5,7\}$ at each
+odd step and divide out all powers of two. They prove positive
+recurrence. In Remark~2 they ask about recurrence for three
+increments and irreducibility for two. With increments $1,3$,
+\cref{ik_reach} gives irreducibility for all positive probabilities.
+For $\{1,3\}$ and $\{1,3,5\}$, \cref{ik_return} gives an exponential
+moment for the first return in a neighborhood of the uniform law.
+The proof requires a lower bound on the mean corrected division
+count and does not cover arbitrary positive probabilities.
+
+Lagarias \cite[\S\S1, 2 and 4]{lagarias2006wooley} calls the integer
+elements of the semigroup generated by odd step ratios Wooley
+integers and the irreducibles among them Wooley numbers. He
+gives a decision procedure for membership and asks for the
+growth of the count of distinct Wooley integers. He also
+asks about the least nonnegative exponent $e(p)$ for which
+$2^{e(p)}p$ is a Wooley integer, for primes $p\ne3$.
+Taking reciprocals in the characterization of Applegate and
+Lagarias \cite[Theorem~1.1]{applegate2006}, we find that every
+prime $p\ne3$ belongs to the semigroup generated by the odd
+step ratios and $1/2$. Clearing the factors of $1/2$ gives
+$e(p)<\infty$. Lagarias suggests that these exponents may be
+unbounded. By \cref{wo_uniform} they vanish for all sufficiently
+large primes, and the count of Wooley integers through $X$ is
+$2X/3+O(1)$. In a note added in proof (p.~107 of the
+published article), Lagarias credits Caraiani with proving
+nonuniqueness of factorization into Wooley numbers.
+\Cref{wo_irreducible,wo_typical} count the Wooley numbers and
+describe the typical number of factorizations into them, up to
+order. For each positive integer $l$, the examples between these
+results give a Wooley integer with exactly $l$ such factorizations.
+
 \subsection{The backward tree}
 
 Wirsching asked for a common lower bound $c/y$ on lower predecessor
@@ -1272,6 +1440,35 @@ for a single digit jointly with all lower digits in
 coefficients Leen \cite[Theorem~E]{leen2026tilted} proves decay
 throughout the larger range $0<p<1/\theta$.
 
+Freund \cite{freund2026ordinary} gives the exact criterion
+for the unconditional offset law to have a density in $L^q$
+for $1<q\le2$. In \cref{ph_exact_counts} we extend his argument
+to the law conditional on the number of ones in each block.
+The proof uses \cref{ph_weighted_blocks} for stationary
+sequences and \cref{ph_causal_counts} to handle blocks
+consisting entirely of ones or entirely of zeros.
+For fixed mean gap above $1/p_*$, Freund gives a square
+integrable density for uniform compositions beginning with
+$(1,2)$ or $(2,1)$ at sufficiently large block lengths.
+In \cref{ph_chosen_sets} each label can specify any nonempty
+set of words with a common number of ones. Grouping independent
+words by their multiplicities gives \cref{ph_word_density},
+which allows the words to differ in both probability and
+number of ones.
+
+At $p=1/2$, El Jaouhari \cite{eljaouhari2026} gives the range
+$q<2$. The tail asymptotic of u/lyapunov\_weaver
+\cite[\S1]{lyapunovweaver2026collision} gives weak $L^2$ and
+the order of the collision probability. Freund
+\cite{freund2026collision} identifies the leading constant.
+His later analysis of the two durations
+\cite{freund2026ordinary} gives a constant second term for
+$3^n$ times the collision probability and local limits when
+the mean of the two durations is near $4n/3$ or $2n$
+(\cref{ph_collision_edges}). In \cref{ph_fair_collisions} we
+also estimate in total variation the joint law of the longest
+common prefix and both durations.
+
 Theorem~F(3) prescribes time-dependent marginals at every unit
 target. For the occurrence of prescribed finite valuation words
 on a random inverse path see u/lyapunov\_weaver
@@ -1318,6 +1515,13 @@ to three. His lower bound uses the absolute continuity result in
 Leen's preprint \cite[Theorem~A(a)]{leen2026tilted}. The preprint
 in the release by \texttt{singletaps} \cite[Theorem~1]{singletaps2026trees}
 gives the same rates by a different lower-bound argument.
+Bob\v{c}\'ik \cite[Theorems~1.1 and 5.1]{bobcik2026} proves
+Conjecture~C by computing the entropy of the root digits for
+stationary ergodic gaps of finite mean. We derive his entropy formula and its
+stationary binary counterpart in \cref{ph_record_entropy}.
+The same conditional entropy gives the exponential rate at a
+single, optimally chosen target under prescribed pattern
+frequencies (\cref{ph_pattern_rate}).
 
 Both counts allow earlier visits. To transfer the rate to first
 visits we need only consider a periodic root $y$, since a second
@@ -1354,6 +1558,56 @@ probabilities up to $1/3$. At bias $1/10$ this gives the spectral
 radius in \cref{ph_bergman} via Béhani's norm formula
 \cite[Proposition~4.2]{behani2023}.
 
+At equal weights Garcia-Labiad
+\cite[Theorems~1.1 and~1.2]{garcialabiad2026limits} proves
+almost sure convergence of the normalized full and pruned
+counts in both clocks. At almost every ternary unit root he
+gives a relative estimate for the joint law of the leaf
+residue and the first forward shortcut parities in the full
+tree on logarithmic windows.
+
+In the pruned shortcut tree Bob\v{c}\'ik
+\cite[Theorems~1.1--1.3 and~3.1]{bobcik2026exact} bounds the
+error in the binomial approximation to the odd count at almost
+every unit root. He also proves concentration of pattern
+frequencies on long intervals uniformly over roots prime to three.
+His weighted estimates \cite[Theorems~1.1 and~1.2]{bobcik2026critical}
+identify the segment of possible frequencies at $t=3/2$.
+At $3^{H+1}-1$ we determine the whole-path frequencies for
+each exact odd count (\cref{ph_long_intervals}).
+
+At almost every unit root \cref{ph_level_density,ph_count_shift}
+give an error smaller than every inverse power of the depth for
+the normalized total and identify the first correction to the
+count law. For each $0<\delta<1$, \cref{ph_leaf_record} gives
+a total variation estimate for windows of length up to
+$\lfloor K^{1-\delta}\rfloor$ at adjusted depth $K$.
+
+At $p=1/4$ Bob\v{c}\'ik \cite[Theorems~1.1--1.3]{bobcik2026uniform}
+obtains uniform convergence in the pruned shortcut tree,
+including the extrema in the Extremal Limit Conjecture of
+Applegate and Lagarias. He couples the running counts from the root to partial sums
+of independent trials. Every fixed positive moment of the
+maximum discrepancy is bounded uniformly in root and depth.
+For a prescribed count near the mean he proves that the
+layer is nonempty and couples the running counts to those
+of a uniform word with that total
+\cite[Theorems~B.2 and~C.1]{bobcik2026uniform}.
+His Theorem~B.1 expands the count measure to every fixed
+order about the binomial law. In \S6.6 he computes weighted
+averages of the mean shift over residue classes. His signed
+estimate uses the proof of Conjecture~C$'$ by
+\texttt{singletaps} \cite{singletaps2026prime}. We apply
+it at translated roots in \cref{ph_grid_leaf}. This gives
+the law of a short word and leaf residue at every root
+prime to three, even with a prescribed central count.
+We determine the leading error in total variation for
+block counts observed together with bits on scattered
+intervals. We also separate the bias near the root from
+the correction due to conditioning on the total
+(\cref{ph_scattered,ph_bit_bias}). In ordinary time the corresponding weight
+of a path with $j$ odd moves is $(4/3)^j$.
+
 For the ordinary map $\Col$, Garcia-Labiad
 \cite[Theorem~1.1]{garcialabiad2026full} obtains the exponential
 rate $(3+\sqrt{21})/6$ for first visits to $1$. Cerd\'a Bennassar
@@ -1383,6 +1637,15 @@ reaches every class $a\bmod M$ with $3\nmid a$ when
 $M\le2^{cn}$, where $n$ is the prescribed number of steps.
 For odd $M$ prime to three, prescribe the desired residue
 modulo $M$ and $1\bmod3$, provided $3M\le2^{cn}$.
+
+Monks et al.~\cite[\S6, Propositions~6.2 and 6.5]{monks2013}
+give sufficient conditions for a set of residue classes to meet
+every aperiodic inverse walk. We consider walks in $U_3$ and
+call a walk aperiodic if its parities are not eventually periodic.
+\Cref{ph_avoid} gives a criterion using a finite graph. In one case
+we must also decide whether the least starting values of certain
+finite walks tend to infinity with their length. For odd moduli
+and sets invariant under doubling, the graph alone suffices.
 
 \subsection{The two largest Syracuse classes}
 
@@ -1505,6 +1768,15 @@ we include all returns and take norms over odd sites above $1$.
 Allowing the sites in these norms to vary is essential to the test
 for convergence of every orbit.
 
+Subbarao \cite[Theorems~3.1 and~4.1, \S7.1]{subbarao2026mass}
+observes that averaging over growing windows of odd returns removes
+the dependence on the position within a cycle in the limit. Retaining the target
+labels separates the mass on cycles from the mass on escaping rays.
+We give his argument in \cref{mass_windows}. In
+\cref{mass_cutoff,mass_cutoff_rate} we use the coupling in
+\cref{fair_walk_coupling} to determine how many starting values
+these averages require.
+
 \subsection{Segments without repetitions}
 
 The entropy bound of Lagarias \cite[(2.32)]{lagarias1985} applies
@@ -1534,8 +1806,14 @@ of the segment. The $k^2$-step images of the remaining sites
 lie in the segment and are pairwise distinct.
 
 In Theorem~G(1) the elementary estimate gives the constant ten.
-The estimate with $s>s_0$ uses only the sites after $O_s(k)$ steps,
-with starts in an initial interval.
+The estimate with $s>s_0$ uses the sites and odd counts after
+$O_s(k)$ steps from any translated interval. Freund obtains
+exponent $0.91053$ for visits to translated intervals and
+saving $0.08947$ for the tail of the minimum
+\cite[\texttt{tensor/LAYER}]{freund2026delayed}.
+We use his record argument in \cref{floor_theorem}.
+His calculation specifies the horizon for the multiplier
+test. Our larger saving leaves that horizon unspecified.
 
 For reciprocal sums \cref{prop_sparse_walk} uses Everett's
 parity identity \cite[Theorem~1, (4)]{everett1977} on the signed
@@ -1632,6 +1910,21 @@ calculation using $9<2\cdot8$, see the proof of \cref{cor_ratio_9_8}.
 The one-sided condition on fractional parts suffices for an infinite
 path. We make no claim of necessity.
 
+At $9/8$, Subbarao \cite[\S\S6--10]{subbarao2026prediction}
+gives exact tests for equal and complementary words, a linear
+lower bound on the number of classes up to complementation on an
+infinite path, and the least starting heights through depth sixteen.
+He bounds how long a rule using the last $m$ digits can predict
+without error and asks how the bound changes if errors are allowed
+\cite[\S\S8 and~11]{subbarao2026prediction}.
+For every ratio in \cref{def_rational_paths},
+\cref{ratio_factor_profile} bounds the number of classes from
+below for factors whose length is proportional to the sample
+size. \Cref{ratio_predictor} gives a lower bound on the number of states when the number of
+errors stays bounded. It also gives a lower bound on errors when
+both the state count and the logarithm of the initial height
+grow sublinearly in the sample size.
+
 \subsection{Cycles}
 
 B\"ohm and Sontacchi \cite[Propositions~4--5]{bohm1978} give
@@ -1647,6 +1940,27 @@ rotation, see also the preprint of Fern\'andez and Ib\'a\~nez
 \cite[Theorem~7.3]{fernandez2026}. The argument in Knight's HAL
 preprint \cite[version~1, proof of Theorem~5.4]{knight2026}
 excludes all positive integral high cycles except $\{1,2\}$.
+
+For positive odd $d$, let $T_d$ have odd branch $(3x+d)/2$
+and even branch $x/2$. A cycle is primitive if every site is
+coprime to $d$. Lagarias
+\cite[Theorem~3.4 and Conjecture~P, pp.~44--45]{lagarias1990}
+conjectures that every positive integer $a$ prime to six lies
+on a primitive cycle of $T_d$ for infinitely many positive
+$d$ prime to six. He proves that one such $d$ suffices for
+each fixed $a$. Indeed, if $a$ occurs once, it is the least
+site of a primitive cycle for infinitely many $d$.
+
+Under the hypothesis on finite-order Hecke $L$-functions from
+the preprint \cite{openai2026hecke}, \cref{cyc_prescribed_numerator}
+counts these $d$ in each progression compatible with coprimality
+to $6a$. We use coalescence to construct words with numerator
+$Ap$ for a fixed multiple $A$ of $a$ and a prime $p$.
+Following Hooley \cite{hooley1967}, we group the prime divisors of
+$(p-1)/\operatorname{ord}_p(2)$ by size. We also need a mean
+square estimate for primes in short intervals and arithmetic
+progressions. Only the result on prescribed numerators and the
+prime estimates in its proof depend on the Hecke hypothesis.
 
 The word identity for adjacent parents appears in Borel and Laubie
 \cite[proof of Proposition~1]{borel1993}. The determinant for two
@@ -1667,6 +1981,15 @@ that this divisor divides both positive coefficient sums. When
 $D(a)D(b)>0$, this gives the reduced-denominator bound of Theorem~H
 for either sign and every ordering that uses both blocks. The
 exclusion concerns a complete return.
+
+For arbitrary slopes on one side of $\lambda$, Subbarao
+\cite[Theorems~1.1, 4.1 and~6.1]{subbarao2026cycles} first bounds
+the number of ones in every factor. He extends the rising-block
+argument to negative cycles by starting at the site of greatest
+magnitude. He also bounds the height of a rational return to obtain
+an elementary denominator estimate. In \cref{cycles_longest_tile},
+\cref{lem_irrationality_log3_2} makes the height bound independent
+of the denominator and improves the exponential rate.
 
 The rank rotation and the factor two for valuations in $\{1,2\}$
 appear in the online preprint of u/lyapunov\_weaver, u/cassian\_mahler
@@ -1742,6 +2065,18 @@ the halvings puts $y$ on the chosen side. Odd multiples of three
 above $M$ map to larger sites prime to three. Thus only successive
 doubles of multiples of three in $(M/2,M]$ can be exceptions
 above $M$.
+
+Applying \cref{automatic_relations_invariant} with $M=0$ to the
+pair labels in Kohl's group \cite[Proposition~2.2]{kohl2017}
+rules out every nontrivial automatic invariant subset of the
+nonnegative integers. In Kohl's example in the 2016 update of
+\cite{kohl2015}, the orbit of $0$ misses $88$ and a nontrivial
+invariant union of classes exists modulo the least common
+multiple of the six moduli. In \cref{pair_periods} we keep
+two of the swaps and change the third. The least common
+multiple now misses the obstruction. This answers the
+printed question \cite[Problem~19.45]{khukhro2026} and
+leaves the variant with all moduli in \cite{kohl2015} open.
 
 The online preprint of u/carry\_finch
 \cite[Lemmas~1--2 and Theorems~2--3]{carryfinch2026} gives simultaneous

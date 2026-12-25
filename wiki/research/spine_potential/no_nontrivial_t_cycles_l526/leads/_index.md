@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-24T11:56:17Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads
@@ -350,13 +350,11 @@ formula bound) but delivers NO descent: the ledger absorbs x, and
 the D1-coset lemma shows cell rewrites never shrink the K carry
 cosets. Next: a second exact relation crossing the D1 cosets.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/straddle_class_frontier/_index|straddle_class_frontier/]]: The multi-seam shell frontier is the STRADDLE class: seams on
-opposite sides of the T/H window, where no single unit shift
-serves both defect monomials. The one-shift cover closes 96.1% of
-the r = 2 family at j = 7; the 7357-row residual (2514 straddles)
-is closed per-configuration by the repaired L576 bridge's mixed
-X2 shift, its filed audit ungraded. The shell's difficulty index is
-the seam count r (r + 1 collapse monomials), not the metric area.
+[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/straddle_class_frontier/_index|straddle_class_frontier/]]: At level seven, 2514 of 2772 pairs in the straddle class
+resist the common shift. The separate three-shift argument
+covers all 7357 remaining signed pairs. Its audit is ungraded.
+The count of monomials depends on the number of changed
+places.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/survivor_qsd_diffusive_repose/_index|survivor_qsd_diffusive_repose/]]: Survivor conditioning IS quasi-stationarity: tilt centers log-multiplier
 at zero, conditioned mod-p walk mixes in O(log p) crossings on computed

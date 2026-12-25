@@ -1120,3 +1120,879 @@ $m=7^j$. Both $4^m+3^m$ and $3^{6m}-2^{6m}$ vanish modulo $7^{j+1}$.
 Indeed $4\equiv-3$ and $3^6\equiv2^6$ modulo seven. At each step
 the binomial theorem lifts $x\equiv y\bmod 7^a$ to
 $x^7\equiv y^7\bmod 7^{a+1}$ for $a\ge1$.
+
+\subsection{How many words give a sampled value?}
+\label{sec:word_sample}
+
+For fixed $b\in\Z$ the normal term in \cref{word_value_window}
+is exponentially small, while the error bound is $O(n^{-1/6})$.
+We obtain $\rho_n(b)\sim2/\sqrt{\pi n}$ and the limiting law
+of $K_n/\sqrt n$. The result depends on whether we
+choose a word or a value uniformly. The two densities on the
+positive half-line are
+\[
+         \frac4{\sqrt\pi}x^2 e^{-x^2}
+           \qquad\text{and}\qquad 2x e^{-x^2},
+\]
+respectively. The first is the second weighted by $x$ and
+renormalized. The distinction matters most for negative moments.
+We follow Freund's analysis of small classes of words
+\cite[\texttt{iris/MAXWELL} and \texttt{iris/SOLENOID}]{freund2026ordinary}.
+
+We allow the shift in the numerator to depend on the number
+of ones. Fix $A\ge1$. Take integers $r_q$, $0\le q\le n$,
+satisfying
+\begin{equation}\label{word_compatible}
+       |r_q|\le A3^q,\qquad
+       r_q\equiv r_p\pmod{3^p}\qquad (0\le p\le q).
+\end{equation}
+Give a word $w$ of length $n$ and count $q$ the label
+$N(w)+r_q$. We can use either the integer label or its
+residue modulo $2^n$. For $r_q=3^qb$ with $b\in\Z$ and $|b|\le A$,
+the first convention counts equality of $w(b)$, the second
+equality of their fractional parts. In both conventions
+write $M_z$ for the number of words with label $z$, and
+call a label occupied if $M_z>0$.
+
+\begin{theorem}[The two multiplicity laws]\label{word_two_laws}
+Let $K$ be the multiplicity of the label of a uniform word.
+Uniformly over \eqref{word_compatible} in either convention,
+$K/\sqrt n$ tends in law to the first density above.
+For $0<a<3$ and $1\le s\le\sqrt n$,
+\[
+          \Pr(K<s)\ll_{a,A}(s/\sqrt n)^a .
+\]
+For every real $p>-2$,
+\begin{equation}\label{word_power_sum}
+  2^{-n}n^{(1-p)/2}\sum_{z:M_z>0}M_z^p
+       =\E(K/\sqrt n)^{p-1}
+       \longrightarrow \frac{2\Gamma((p+2)/2)}{\sqrt\pi}.
+\end{equation}
+For $p\le-2$ the limit is infinite. Thus the moments of
+$K/\sqrt n$ converge for orders above $-3$ and diverge at
+and below $-3$. The number of occupied labels is asymptotic
+to $2^{n+1}/\sqrt{\pi n}$. At a uniform occupied label,
+$M_z/\sqrt n$ tends to the second density above. Its moments
+converge for orders above $-2$ and diverge at and below $-2$.
+\end{theorem}
+
+\emph{Tracks for a fixed table.}
+Let $U$ have Haar law on $\Z_2$ and let $\mathcal F_t$
+record its low $t$ bits. Fix a table $(h_d)_{d\in\Z}$ before
+sampling $U$. Put
+\[
+     X_d=3^d U+h_d,\qquad p_d(t)=d+J_t(X_d),
+\]
+where $h_0=0$ and $h_d\in\Z[1/3]$. Suppose for $e\ge d$ that
+\begin{equation}\label{word_intercepts}
+  I_{ed}=h_e-3^{e-d}h_d\in\Z,\qquad
+       |I_{ed}|\le A(1+3^{e-d}).
+\end{equation}
+Each start has Haar law and its first $t$ bits carry the
+same information as $\mathcal F_t$. At time $t$ two tracks
+coalesce if their sites $T^tX_d$
+and their adjusted counts $p_d(t)$ agree.
+Coalescence persists. It is known at time $t$, since at equal
+adjusted counts the contributions from the unread bits cancel.
+Let $C_t(d)$ be the set of indices coalesced with $d$ by $t$.
+Its size lies between one and $t+1$.
+
+\begin{lemma}[Small classes]\label{word_small_classes}
+For every $0<a<3$, uniformly over \eqref{word_intercepts},
+$d\in\Z$ and $1\le s\le\sqrt n$,
+\[
+             \Pr\{\#C_n(d)<s\}\ll_{a,A}(s/\sqrt n)^a .
+\]
+\end{lemma}
+
+\begin{proof}
+We may place $d$ at zero by taking $X_d$ as the new input
+and shifting the indices. The relative intercepts are
+unchanged. Round $s$ up to an integer, using the trivial
+bound if needed. Take a large integer $R$ and put
+$B=R^\eta\ge8$ with $0<\eta<1$. Use the times
+\[
+                 t_j=s^2R^{2j},\qquad 0\le j\le J,
+           \qquad J=\lfloor\log_R(\sqrt n/s)\rfloor.
+\]
+At each $j<J$ choose two integers $d_j^\pm$ uniformly from
+the respective intervals $\pm[B\sqrt{t_j},2B\sqrt{t_j}]$,
+independently of $U$ and all other choices. Let $A_j$ be
+the event that neither has coalesced with zero by $t_{j+1}$.
+Given $U$ with $\#C_n(0)<s$, all the $A_j$ hold with
+conditional probability at least
+\[
+                  \prod_{j\ge0}(1-2/(BR^j))^2>0 .
+\]
+Indeed, avoiding the final class suffices. It remains to
+bound the probability of passing all these tests with the
+indices fixed.
+
+\emph{The cubic bound.}
+At $t=t_j$ put $Y_j(d)=|J_t(X_d)-t/2|/\sqrt t$.
+Suppose the values of $Y_j$ at the three tested indices
+$d_j^-,0,d_j^+$ are at most $B/4$. The adjusted counts
+are in that order with adjacent gaps at most $3B\sqrt t$.
+For the three pairs exclude the event $\Gamma_t>t^4$ on
+any pair, in the notation of \cref{eng_pair_chain}. By
+parts~\textup{(iii)} and~\textup{(v)} the intercepts stay
+integral and $\E\Gamma_t\ll_A1$. Thus these exclusions
+cost $O_A(t^{-4})$ unconditionally.
+
+Divide the two gaps by $\sqrt{(R^2-1)t}$ and denote the
+quotients by $x,y$. Apply the restart in
+\cref{eng_pair_chain}\textup{(ii)} and
+\cref{two_paths_common_bits_order} to the next $(R^2-1)t$
+steps. If both outer tracks coalesce with the center, they
+coalesce with each other. Thus in inclusion--exclusion
+the probability of the intersection is at most the probability
+that the outer tracks coalesce. This gives
+\[
+ \Pr(A_j\mid\mathcal F_t)
+     \le\erf(x)+\erf(y)-\erf(x+y)+o(1)
+     \ll (B/R)^3 .
+\]
+The terms linear in the gaps cancel. We fix $R$ before
+taking $t$ large enough to bound the uniform error by
+$(B/R)^3$. No estimate for that error as $R$ grows is needed.
+
+\emph{Conditioning on earlier tests.}
+For integers $b,r\ge2$ put
+\[
+ V_j=1+Y_j(0)^r+
+   \sum_{j\le i<J}2^{j-i}\bigl(Y_j(d_i^+)^r+Y_j(d_i^-)^r\bigr).
+\]
+The marginal parity bits after time $t$ are fresh for each
+track. Its new deviation is at most its current one divided
+by $R$ plus the absolute value of a normalized binomial
+fluctuation. The latter has bounded moments of each fixed
+order and the weights at most double. The triangle inequality
+gives
+\[
+ \|V_j\|_b\ll_{r,b}1,\qquad
+ \E[V_{j+1}^b\mid\mathcal F_t]^{1/b}
+                \ll_{r,b}1+R^{-r}V_j .
+\]
+If any tested deviation exceeds $B/4$ then $V_j\ge(B/4)^r$.
+Elsewhere use the cubic estimate and conditional H\"older.
+Outside the intercept exclusions we obtain
+\[
+ \E[\ind_{A_j} V_{j+1}\mid\mathcal F_t]
+ \ll_{r,b}\big((B/R)^{3(1-1/b)}+B^{-r}+R^{-r}\big)V_j .
+\]
+Choose $\eta,b$ so that $3(1-\eta)(1-1/b)>a$, then $r$
+with $\eta r>a$, and finally $R$ large enough to make
+the coefficient at most $R^{-a}$.
+
+The earlier tests are known at $t_j$. For
+$L_j=\E[\ind_{\cap_{i<j}A_i} V_j]$, Cauchy--Schwarz on
+the exclusions yields
+\[
+               L_{j+1}\le R^{-a}L_j+O_{a,A}(t_j^{-2}).
+\]
+Enlarge the constant for the bounded initial range of times.
+Since $t_j^{-2}\le R^{-4j}$ and $L_0\ll_a1$, iteration
+gives $L_J\ll_{a,A}R^{-aJ}$. Average over the choices of
+indices and use $R^{-J}\le Rs/\sqrt n$.
+\end{proof}
+
+\begin{proof}[Proof of \cref{word_two_laws}]
+\emph{From a word to its partners.}
+The true parity word $w$ of $U$ through $n$ steps is uniform.
+Let $Q=J_n(U)$. For a deterministic $0\le q\le n$ put
+\[
+                 h_d=3^{d-q}(r_{q-d}-r_q),
+\]
+extending $r_p$ by zero for $p<0$ and by $r_n$ for $p>n$.
+For $e\ge d$ the intercept in \eqref{word_intercepts} is
+$3^{e-q}(r_{q-e}-r_{q-d})$, an integer by
+\eqref{word_compatible} with the required bound.
+
+Now select the table with $q=Q$. If $v$ has count $p=Q-d$,
+then
+\begin{equation}\label{word_matching}
+       2^n\big(v(X_d)-w(U)\big)=N(v)+r_p-N(w)-r_Q .
+\end{equation}
+If the labels agree modulo $2^n$, $v(X_d)\in\Z_2$, so $v$
+is the true word of $X_d$ by \cref{word_value_prefix}
+applied to the starting residue. Thus for residue labels $K$
+counts exactly those $d$ with $p_d(n)=Q$. For integer
+labels it counts those also agreeing in site, precisely
+the indices in $C_n(0)$.
+
+\emph{The cost of selecting the table.}
+The selected starts need not have Haar law. For any events
+$B_q\in\mathcal F_t$ at $t=\lfloor n/2\rfloor$ we have
+\begin{equation}\label{word_table_cost}
+        \Pr(B_Q)\ll (1+D)\sup_q\Pr(B_q)+e^{-2D^2}
+                             \qquad(D\ge1).
+\end{equation}
+For $|q-n/2|\le D\sqrt n$, the largest atom of the remaining
+binomial count is $O(n^{-1/2})$, since the unused parities
+of $U$ are fresh. Sum over these $q$ and use the binomial
+tail for the rest.
+
+If $K<s$, the selected class $C_t(0)$ has size below $s$.
+Apply \cref{word_small_classes} at $t$ with $a<a'<3$ in
+place of $a$. Take $D^2=1+2\ln(\sqrt n/s)$ in
+\eqref{word_table_cost}. The factor $1+D$ is absorbed by
+the difference of exponents. This gives the desired bound
+for $s\le\sqrt t$, and the rest is immediate.
+
+\emph{The probability of a common label.}
+For each fixed table compare $X_d$ with $3^dU$ starting
+at equal initial counts, so the exponent in the pair lemma
+is zero. The denominator of $h_d$ divides $3^{|d|}$
+and $|h_d|\le A(1+3^d)$. By \cref{eng_pair_lemma}, the
+chance of failing to coalesce by $t$ is
+\[
+             O_A\left(\sqrt{(1+|d|)/n}\right).
+\]
+It is $o(1)$ for $|d|=O(\sqrt n)$. By \eqref{word_table_cost}
+with $D$ fixed and then tending to infinity, any fixed
+number of such tracks in the selected table agree by time
+$t$ with their counterparts in the table $h_d=0$, with
+probability tending to one.
+
+Take $l$ indices with $d_i/\sqrt n\to u_i$ and include
+$d_0=u_0=0$. With the translations removed, each pair ends
+either coalesced or with adjusted counts in strict initial
+order, up to probability $o(1)$ by
+\cref{two_paths_common_bits_order}. Thus both the event
+of a common terminal count and the event of full coalescence
+agree up to probability $o(1)$ with coalescence of the extreme
+tracks. The probability tends to
+\[
+                  \erfc\big(\max_i u_i-\min_i u_i\big).
+\]
+No assumption that each class consists of consecutive
+indices is needed.
+
+\emph{Moments.}
+Call a word of count $p=Q-d$ with the same label as $w$ a
+partner at $d$. In either convention a partner at $d$ requires
+one count at distance at least $|d|/2$ from $n/2$.
+For fixed $d$ the partner's label and count recover $w$,
+since $Q=p+d$ and \cref{word_value_prefix} gives uniqueness
+at that count. Thus the two binomial tails bound the probability
+of a partner at $d$ by $4e^{-d^2/(2n)}$.
+
+For an integer $l\ge1$ expand $\E(K/\sqrt n)^l$ as a sum
+over $d_1,\ldots,d_l$ with mesh $1/\sqrt n$. Applying the
+last bound at the largest absolute index gives integrable
+Gaussian domination. The volume of the $l$-tuples whose
+range including zero is at most $r$ is $(l+1)r^l$. Either
+zero is the minimum, or one of the $l$ coordinates is
+the minimum in $[-r,0]$ with the rest in the interval of
+length $r$ above it. The limiting moment is therefore
+\[
+          l(l+1)\int_0^\infty r^{l-1}\erfc(r)\,dr
+                  =\frac{2\Gamma((l+3)/2)}{\sqrt\pi}.
+\]
+These are the moments of the first density, which has finite
+exponential moments. They determine the limit, and higher
+integer moments give convergence at every positive order.
+For $0<v<a<3$ the small class bound shows that the part
+of $\E(K/\sqrt n)^{-v}$ below $K/\sqrt n=\epsilon$ is
+$O_{a,A,v}(\epsilon^{a-v})$. Truncation gives convergence
+for $v<3$ and divergence for $v\ge3$ by the limiting density.
+Finally each occupied label occurs $M_z$ times. Weighting
+by $1/K$ and normalizing gives the second law, and counting
+the same occurrences with weight $K^{p-1}$ gives
+\eqref{word_power_sum}.
+\end{proof}
+
+\emph{The affine maps on two coordinates.}
+Freund \cite[\texttt{iris/MAXWELL}, \S\S1--5]{freund2026ordinary}
+samples a uniform starting point independently of the word.
+We first fix the starting point.
+Apply each letter to both coordinates. In the notation of
+\cite{rstation19} take Lebesgue measure times Haar probability,
+denoted by $\mu$, and put
+\[
+       D=[0,1)\times\Z_3,\qquad
+       M(Y)=\sum_{|w|=n}\ind_{w(D)}(Y).
+\]
+At each fixed $X\in D$ and for $W$ a uniform word,
+$M(W(X))/\sqrt n$ has the first limiting density of
+\cref{word_two_laws}, with moment convergence for all orders
+above $-3$, uniformly in $X$. Each word counted by
+$M(W(X))$ can start at its own point of $D$.
+
+Indeed for each $d\in\Z$ there is a unique $h_d\in\Z[1/3]$
+with $3^d X+h_d\in D$. The ternary coordinate determines
+$h_d$ modulo one and the real coordinate selects the lift.
+For $e\ge d$ the difference $h_e-3^{e-d}h_d$ is integral at
+three, hence an integer, and satisfies \eqref{word_intercepts}
+with $A=1$. Take $W$ from the parities of $U$. The only
+possible preimage under a word $v$ of count $p$ is
+\[
+       3^{Q-p} X+3^{-p}\big(N(W)-N(v)\big),\qquad Q=J_n(U).
+\]
+It belongs to $D$ precisely when the translation equals
+$h_{Q-p}$. By substitution at $U$ and the parity bijection
+this counts exactly the indices coalesced with zero by time $n$.
+Thus the small class and joint coalescence arguments apply directly,
+with a fixed table. A tie at $d$ still requires a binomial
+deviation at zero or $d$ of at least $|d|/2$, giving the
+same domination of moments.
+
+Both letters have product Jacobian $1/2$. Thus with $X$
+uniform in $D$, independent of $W$, the endpoint has density
+$M$ and its compatible words are conditionally uniform.
+For $p>-2$ we obtain
+\[
+ n^{(1-p)/2}\int_{\{M>0\}}M^p\,d\mu
+         \longrightarrow\frac{2\Gamma((p+2)/2)}{\sqrt\pi}.
+\]
+At $p\le-2$ the limit is infinite, by truncation.
+In particular the volume of the support is asymptotic to
+$2/\sqrt{\pi n}$. In natural units the conditional entropy
+of $W$ given the endpoint is
+\[
+      \E\ln M(W(X))=\tfrac12\ln n+
+              1-\ln2-\tfrac12\gamma_{\rm E}+o(1),
+\]
+where $\gamma_{\rm E}$ is Euler's constant. The first
+positive and negative moments control the tails of the
+centered logarithm. The constant is the logarithmic derivative
+at $v=0$ of $2\Gamma((v+3)/2)/\sqrt\pi$, by the duplication
+formula.
+
+\subsection{Gaps between occupied residues}\label{sec:word_gaps}
+
+To compare supports we multiply a residue by three at each
+step, with an integer translation. We derive the gap law
+of Freund \cite[\texttt{iris/SOLENOID}, \S\S7 and~9]{freund2026ordinary}
+and give a rate for comparing supports.
+Fix $A\ge1$ and specify a sequence
+of real numbers $(b_i)_{i\in\Z}$ with
+\[
+        3b_i-b_{i+1}\in\Z,\qquad |b_i|\le A .
+\]
+For words of length $k$ and count $q$ set
+\[
+        L_i(w)=N(w)+3^q b_{i-q}-b_i,\qquad
+        \sigma_i(v)=3v+3b_i-b_{i+1}.
+\]
+At each $i$ these labels are integers. Their shifts satisfy
+\eqref{word_compatible} with $2A$ in place of $A$.
+Every choice of the residues of the shifts at $i=0$ modulo
+$3^q$ is possible, subject to compatibility. Indeed take
+$b_0\in[0,1)$ and for $q>0$ put $b_{-q}=(b_0+c_q)/3^q$
+with $0\le c_q<3^q$ in the chosen class. Continue forward
+by taking fractional parts after tripling.
+
+Write $A_i$ for the support of $L_i$ modulo $2^k$, that
+is, the set of labels that occur. Each $\sigma_i$ acts
+bijectively on this residue space. From $V_0$ uniform
+on $A_0$ define $V_{i+1}=\sigma_i(V_i)$ in both time
+directions. Let $D_-,D_+$ be the distances to the first
+occupied points at nonzero times, that is, the least integers $j\ge1$
+such that $V_{-j}\in A_{-j}$ and $V_j\in A_j$, respectively.
+A return to $V_0$ counts. A missing distance is infinite.
+
+\begin{theorem}[Neighboring gaps]\label{word_neighbor_gaps}
+Write $E(u)=\erfc(u)$. Uniformly over the sequences above,
+for $r,s\ge0$ fixed we have
+\begin{align*}
+ \Pr(D_->r\sqrt k,\ D_+>s\sqrt k)&\longrightarrow G(r,s),\\
+ G(r,s)&=E(r)e^{-s^2}+E(s)e^{-r^2}-E(r+s).
+\end{align*}
+In particular each marginal tail tends to $e^{-r^2}$.
+For any fixed $B$ and $\epsilon>0$ the law of the full
+list of indicators $\ind_{\{V_i\in A_i\}}$ on $|i|\le B\sqrt k$
+differs from the law with all $b_i=0$ by
+$O_{A,B,\epsilon}(k^{-1/9+\epsilon})$ in total variation.
+\end{theorem}
+
+The limit $G(r,s)$ is positive at finite $r,s$. In fact
+$E(r+s)\le e^{-s^2}E(r)$ by translating the Gaussian
+integral. The estimate in total variation compares two
+finite laws. It gives no rate of convergence to $G$.
+
+\begin{proof}
+\emph{Changing the translations.}
+For the comparison, first choose the uniform word $w=w_k(U)$
+of a Haar input $U$. Put $V_0=L_0(w)\bmod 2^k$ and $Q=J_k(U)$.
+This weights each occupied residue by its multiplicity. We
+remove that weight below. Write $M_j$ for the multiplicity
+at $V_j$ for the labels $L_j$.
+For the table selected at $Q$ use
+\[
+             h_d=b_{d-Q}-3^db_{-Q}.
+\]
+It satisfies \eqref{word_intercepts}. Take a candidate
+word $v$ of count $p$ and put $d=Q+j-p$. On lifting
+$V_0$ to $L_0(w)$ and iterating the maps $\sigma_i$
+over $\Z[1/3]$, we have
+\[
+       L_j(v)-V_j=2^k\big(v(X_d)-3^jw(U)\big).
+\]
+Reduction modulo $2^k$ is still defined at negative $j$.
+As in \eqref{word_matching}, the candidate has the required
+residue precisely when it is the true word at $X_d$. Hence
+\begin{equation}\label{word_gap_arms}
+        M_j=\#\{d:I(d)=j\},\qquad I(d)=p_d(k)-Q.
+\end{equation}
+Every track coalesced with $d$ at $t=\lfloor k/2\rfloor$ also
+contributes at $I(d)$. Thus \cref{word_small_classes} and
+\eqref{word_table_cost}, with $d$ in place of zero in the
+class estimate, give
+\[
+             \sup_d\E\left(\frac{\sqrt k}{M_{I(d)}}\right)^a
+                         \ll_{a,A}1\qquad(1<a<3).
+\]
+
+Compare with the table of zeros on the same $U$, denoting
+its quantities by a prime. For $|d|\le C\sqrt{k\ln k}$,
+the comparison at equal counts in the proof of
+\cref{word_two_laws}, now taking $D=C\sqrt{\ln k}$ in
+\eqref{word_table_cost}, gives
+\[
+      \Pr\{I(d)\ne I'(d)\}\ll_{C,A} k^{-1/4}(\ln k)^{3/4}
+\]
+for $C$ sufficiently large. Outside this range a contribution
+to $|j|\le B\sqrt k$ requires either $Q$ or one of the counts
+at $d$ to differ from $k/2$ by at least $|d|/4$. Summing
+the binomial bounds over all $k+1$ fixed tables and
+$|d|\le k+B\sqrt k$ costs $O(k^{-2})$ for large $C$.
+Summing over this window in $j$, with constants depending
+on $A,B,\epsilon$, we get
+\begin{align*}
+   k^{-1/2}\E\sum_j |M_j-M'_j|&\ll k^{-1/4+\epsilon},\\
+   \E\sum_j\big|\ind_{\{M_j>0\}}-\ind_{\{M'_j>0\}}\big|
+                        &\ll k^{-1/6+\epsilon}.
+\end{align*}
+For the first bound charge two for each changed index.
+For the second, a point lost has had all its indices
+changed. Charge $1/M_{I(d)}$ to each, and similarly on
+the other side. Use H\"older with $a$ close to three.
+
+To sample occupied points uniformly, weight by $1/X$
+and normalize, where $X=M_0/\sqrt k$. For $0<z<1$,
+\[
+ \E|1/X-1/X'|\ll_{a,A} z^{a-1}+z^{-2}\E|X-X'|.
+\]
+On $\min(X,X')<z$ bound by the larger inverse and use
+the moment bound. Taking $z=k^{-1/16}$ gives
+$O(k^{-1/8+\epsilon})$ with $a$ close enough to three.
+Both normalizers tend to $2/\sqrt\pi$ by
+\cref{word_two_laws}. Changing the normalized weight therefore
+costs $O(k^{-1/8+\epsilon})$ in first norm. Under either weight,
+H\"older raises the bound for a change of support to the power
+$1-1/a$. Taking $a$ close to three and the initial $\epsilon$
+sufficiently small gives $O(k^{-1/9+\epsilon})$.
+
+\emph{The untranslated support.}
+Set all $b_i=0$. This time start $V_0$ uniformly on the
+whole residue space. The random set $\{j:V_j\in A_j\}$
+is stationary under integer translations. Conditioning this
+law on a hit at time zero gives the uniform occupied residue
+of the theorem. With
+$V_0=-U\bmod 2^k$ it is exactly the image of
+\[
+                     d\longmapsto d+J_k(3^dU).
+\]
+Indeed $-3^jU$ is the numerator of a word of count $p$
+modulo $2^k$ precisely when the true word at $3^{j-p}U$
+has count $p$. Subtract $k/2$ from the image and divide
+by $\sqrt k$. In a bounded interval $I$ the limiting
+expected number of points is $2|I|/\sqrt\pi$ by
+\cref{word_two_laws}.
+
+First restrict $d/\sqrt k$ to a finite list of starts
+rounded to the mesh. Their endpoints converge to those
+of Brownian motions of variance rate $1/4$, independent
+until they meet, then moving together. Use
+\cref{tracks_coalescing_rows} with one input, rows $(1)$,
+$N\sim\gamma k$ and the common power of three absorbed
+into the Haar input. Divide the spatial scale there by two.
+Equalities converge jointly with positions. For each pair
+the upper limit on equality is at most the Brownian meeting
+probability by closedness. Full coalescence attains this limit
+by \cref{eng_pair_lemma}. In a joint subsequential limit,
+each equality indicator therefore equals the indicator of
+Brownian equality almost surely.
+
+Take starts at spacing $u>0$ with a common independent uniform shift
+in $[0,u)$, first on a finite grid, then on the whole line.
+For the limiting motions the expected number of distinct
+endpoints in $I$ is
+\[
+                         |I|\,\frac{1-E(u)}{u}.
+\]
+Count an endpoint if it lies in $I$ and differs from the one
+on its left. Brownian paths preserve order, and the first
+start on the finite grid contributes negligibly as it recedes.
+Integrating over the shift gives the length of $I$ times the
+nonmeeting probability divided by the spacing. As $u$ decreases
+to zero this reaches $2|I|/\sqrt\pi$. At finite $k$ the rounded grid
+samples a subset of the full image. The expected difference
+of the two counts in $I$ bounds the probability that the sample
+misses any point there. First let $k$ tend to infinity, then
+extend the grid to the whole line and finally let $u$ decrease
+to zero. The difference tends to zero in this order. Thus for
+empty intervals in a bounded region we can use this dense
+Brownian limit.
+
+\emph{Empty intervals.}
+For $x_1<x_2<x_3<x_4$ put $E_{ij}=E(x_j-x_i)$. The limiting
+probability that $(x_1,x_2)$ is empty is $E_{12}$. The
+probability that both $(x_1,x_2)$ and $(x_3,x_4)$ are empty
+is
+\[
+                E_{12}E_{34}-E_{13}E_{24}+E_{14}E_{23}.
+\]
+We give the duality argument. Put independent arrows with
+fair signs on the sites $(i,j)$ of the integer lattice with
+$i+j$ even, sending $i$ to $i\pm1$ at time $j+1$. Trace
+a gap $y$ at the next level back to $y-\xi$, where $\xi$
+is the sign at $y$ on the previous level. The sites sent to
+the left of the gap are exactly those to the left of its
+predecessor. Distinct gaps use independent arrows until
+they meet. Thus the sample misses an interval at the final
+level if and only if the sample at the initial level misses
+the interval between the two gaps traced back from its ends.
+
+Use $N$ steps of size $1/(2\sqrt N)$, rounding sites and gaps
+to the appropriate lattices. For any finite samples and sets
+of gaps the two probabilities pass to the Brownian limit
+by convergence separately for the forward and backward systems. Until
+meeting use the invariance principle for independent walks.
+Lattice paths cannot cross without meeting, and independent
+Brownian paths cross immediately after hitting. Continue at
+each collision, since simultaneous first collisions and a
+first collision exactly at the horizon have probability zero.
+No single final position has an atom at a prescribed endpoint.
+In the dense limit, a nonempty interval between the traced
+gaps contains a sample point. Thus both pairs of gaps must
+have coalesced. For one pair use reflection. For two pairs
+replace each distance in the displayed expression by that
+distance divided by $\sqrt t$. Each product solves the heat
+equation for $\frac18\sum_i\partial_i^2$ on the ordered
+region. The value tends to zero at time zero. On a side
+collision only the probability for the other pair remains.
+On a middle collision the expression reduces to the meeting
+probability of the outer pair. Stopping this bounded solution
+at the first collision or just short of the horizon and
+taking the limit proves the formula.
+
+\emph{Conditioning at an occupied point.}
+Take $r,s>0$ and $0<u<\min(r,s)/2$. The limiting probability that $[0,u]$
+contains a point and that $(-r,0)$ and $(u,s)$ are empty is
+\[
+ E(r)E(s-u)-E(r+u)E(s)+E(r+s)\big(E(u)-1\big).
+\]
+Its derivative in $u$ at zero is $2G(r,s)/\sqrt\pi$.
+Counting points in the middle instead of the event of a
+nonempty middle adds at most
+$2u/\sqrt\pi-1+E(u)=O(u^3)$ in the limit. To measure the
+two gaps from the point itself, first suppose there is one middle
+point. Empty intervals out to $-r-u,s+u$ suffice, and
+emptiness out to $-r+u,s-u$ is necessary. The contribution
+of several middle points is $O(u^3)$, since $l\le2(l-1)$
+for $l\ge2$. Moving the endpoints by $u$ gives bounds
+on both sides. This leaves the derivative unchanged since
+the expression vanishes at $u=0$ for all outer endpoints.
+Stationarity on the mesh identifies the expected count of
+points with the prescribed gaps, divided by the expected
+middle count, with the conditional probability at zero.
+Let $u$ decrease to zero to obtain the assertion for positive
+$r,s$. For a single gap the same argument uses one empty
+interval, with probability difference $E(s-u)-E(s)$.
+This gives the boundary values as well.
+\end{proof}
+
+\subsection{Reading the parity counts without the row labels}
+\label{sec:word_histograms}
+
+At length $k+n$ take the occupied residues $L_0(w)\bmod 2^{k+n}$.
+Sort them into rows by their low $k$ bits. The remaining $n$
+bits give a cyclic coordinate in each row. For $m\le n$ the
+\emph{histogram} of a row counts its distinct points in each
+class of the cyclic coordinate modulo $2^m$. The sum of the
+histogram gives the size of the row even when points coincide
+after reduction. Discard the row labels and translate each
+histogram cyclically by an arbitrary amount. Keep the direction
+on each row.
+
+In this question the map is known. The purpose of the
+reconstruction is to express all parity counts by statistics
+of the support, without tracing any orbit of length $m$.
+Freund \cite[\texttt{iris/SOLENOID}, \S10]{freund2026ordinary}
+takes $n=4m$ and a sufficiently large multiple of $m^2$
+for the prefix length. The gap law allows any positive
+multiple, even when $n$ is close to $m$.
+
+\begin{theorem}[Unordered rows]\label{word_unordered}
+Fix $\epsilon,\delta>0$ and $\eta\ge0$. Put
+\[
+ n=\lceil(1+\delta)m\rceil,\qquad k\ge\epsilon m^2,\qquad
+ H_k=\frac{2^{k+1}}{\sqrt{\pi k}} .
+\]
+For all sufficiently large $m$, uniformly for $|b_i|\le A$
+as above, the multiset of histograms gives $J_m(t)$ for
+every $t\bmod 2^m$ by the following procedure. It uses at
+most $1+1/\delta$ different row sizes. It remains valid after
+at most $\eta H_k$ insertions, deletions or replacements of histograms,
+where
+\[
+      2\eta<e^{-C^2},\qquad C=(1+\delta)/\sqrt\epsilon .
+\]
+\end{theorem}
+
+\begin{proof}
+\emph{Contributions at a fixed count.}
+Let $D_p$ consist of the residues of the $N(w)$ modulo $2^n$
+for the words of length $n$ with $p$ ones. These are
+$d_p=\binom np$ distinct residues by \cref{word_value_prefix}.
+Split a word into a prefix $u$ of length $k$ and such a
+suffix $w$. Then
+\[
+      L_0(uw)=3^p L_{-p}(u)+3^p b_{-p}-b_0+2^kN(w).
+\]
+Each integer prefix label at phase $-p$ contributes a translate
+of $D_p$ to one row. Different prefix residues for this count
+give different rows. There are $(1+o(1))H_k$ prefix residues
+and the same asymptotic number of integer labels by
+\cref{word_two_laws}. Thus only $o(H_k)$ rows have several
+integer labels for this count.
+
+For a row of index $V_0$, iterate the inverse maps
+$\sigma_i^{-1}$ to obtain $V_{-p}$. A suffix count $p$
+occurs in that row exactly when $V_{-p}\in A_{-p}$,
+including a possible return to the same residue. At least
+$(e^{-C^2}-o(1))H_k$ rows have just one label at count $p$
+and no other count. Indeed apply \cref{word_neighbor_gaps}
+from phase $-p$, requiring the distances backward and
+forward to exceed $n-p$ and $p$ respectively. For $r+s=c$
+the minimum of $G(r,s)$ is $G(0,c)=e^{-c^2}$. To see this,
+write
+\[
+        F(r)=e^{r^2}E(r)=\frac2{\sqrt\pi}
+             \int_0^\infty e^{-u^2-2ru}\,du .
+\]
+This is positive and decreasing, and
+\[
+       \frac{d}{dr}G(r,c-r)
+             =2e^{-r^2-s^2}\big(sF(r)-rF(s)\big)\ge0
+                       \quad(0\le r\le s=c-r).
+\]
+Use symmetry for the other half. The bound follows by
+continuity along convergent subsequences of the two scaled
+distances, since $n/\sqrt k\le C+o(1)$, after discarding
+the rows with several labels.
+
+\emph{Identifying the frequent histograms.}
+Take $0\le p\le M=\lfloor m/2\rfloor$ and $q=n-p$. In a row
+of size $d_p=d_q$, a contribution at either count already
+fills the row, and every count strictly between the two is
+too large. We claim that only $o(H_k)$ rows of this size
+have neither count, uniformly in $p$.
+
+For fixed $l\ge1$ consider counts in $[p-l,p)$ or $(q,q+l]$,
+intersected with $[0,n]$. Outside $o(H_k)$ rows of the kind
+in question these counts together supply at most one label.
+Two labels at the same count were treated above. Two counts
+on the same side require a gap at most $l$. For two on
+opposite sides, start from the lower count and move toward
+larger counts. The first gap is at most $l$ or belongs to
+$[q-p,q-p+2l]$, since counts in $[p,q]$ are absent. The
+continuous marginal limit in \cref{word_neighbor_gaps}
+excludes all but $o(H_k)$ such rows. Indeed there are at
+most $2l$ initial counts to check and we can pass to any
+subsequence on which $(q-p)/\sqrt k$ converges.
+
+For $1\le u\le p$,
+\[
+          \frac{d_{u-1}}{d_u}=\frac u{n-u+1}
+                         \le\rho=\frac1{1+2\delta}<1.
+\]
+The same bound holds on the other side by symmetry. A
+single label outside $[p,q]$ supplies at most $\rho d_p$
+points. All counts farther than $l$ from this interval
+supply in total at most
+\[
+         2(1+o(1))H_k d_p\,\frac{\rho^{l+1}}{1-\rho}
+\]
+points, counting even overlaps. Divide by $(1-\rho)d_p$
+and let $l$ increase to prove the claim.
+
+At size $d_p$ take the two most frequent histograms up to
+translation. They come from $D_p,D_q$ once we show that
+these give distinct histograms for $p>0$. Indeed edits
+reduce the frequency of each by at most $\eta H_k$ and
+increase any competing frequency by at most that much.
+For $p=0$ we can use the two known singleton sets
+$\{0\},\{3^n-2^n\}$ modulo $2^n$ directly.
+
+\emph{Identifying the count and the translation.}
+For $u=p,q$ let $V_{u,j}$ be the histogram of $D_u+c$
+folded modulo $2^j$, $1\le j\le m$. A binomial coefficient
+is zero outside its range. By \cref{word_value_prefix},
+\begin{equation}\label{word_histogram}
+              V_{u,j}(c-3^u t)=\binom{n-j}{u-J_j(t)} .
+\end{equation}
+The residue fixes the first $j$ letters, leaving only the
+choice of the remaining ones.
+
+Suppose $p>0$. For large $m$ we have $2p<n-2$. Modulo
+eight the histogram for $p$ takes its unique maximum at
+$c$ and its second largest value at offsets
+$2^i3^{p-1}$ from there for $i=0,1,2$. These correspond
+to a single one at position $i$. For $q$ the maximum is
+at $c+3^q$, from the all-ones prefix. A single zero at
+position $i$ has input $-1-(2/3)^i$ modulo eight, so the
+offsets from the maximum are $2^i3^{q-i}$. The valuations
+identify $i$. The odd parts at $i=0,1$ agree modulo four
+for $p$ and differ for $q$. This determines the count.
+
+The maximum now locates $c$ modulo eight in either case.
+For $j=4,\ldots,m$, test the two lifts of $c\bmod 2^{j-1}$.
+For $r=\min(p,j-1)$ read the entry at that lift plus
+\[
+             3^p-2^r3^{p-r}\quad(u=p),\qquad
+             2^r3^q\quad(u=q).
+\]
+The inputs at the true lift are $-1+(2/3)^r$ and $-2^r$,
+respectively, modulo $2^j$. The first prefix has $r$
+ones then zeros, the second $r$ zeros then ones. The wrong
+lift changes only the last letter by \cref{lemma_parity_bijection}.
+The true lift therefore gives the larger reading, since
+\[
+                 \binom{n-j}{p-r}>\binom{n-j}{p-r-1}
+                         \qquad(2(p-r)<n-j+1).
+\]
+This locates each translation.
+
+\emph{Which sizes suffice?}
+Put $a=n-m$, $b=1+\lfloor a/2\rfloor$. Set $p_0=M\bmod b$
+and use $p=p_0,p_0+b,\ldots,M$ in this order.
+After removing translations, \eqref{word_histogram} at $j=m$
+gives, with $J=J_m(t)$, the two readings
+\[
+                   \binom a{p-J},\qquad \binom a{p-(m-J)} .
+\]
+For the smaller of $J,m-J$ the first sampled $p$ reaching
+it exceeds it by at most $b-1$. At this first pair with at least
+one positive reading, each such reading determines its lower index, since
+$\binom ai$ is strictly increasing on $0\le i\le b-1$.
+Either positive reading now gives $J$. There are at most
+$1+M/b\le1+1/\delta$ sizes.
+\end{proof}
+
+\subsection{Parity of the multiplicities}\label{sec:word_binary_rows}
+
+If the row labels are available, a short prefix suffices
+provided we know the multiplicities modulo two. Write
+$M_k(b)$ for the number of length-$k$ words with
+$N(w)\equiv b\pmod{2^k}$, with no translations. The following
+inversion is due to Freund
+\cite[\texttt{iris/SOLENOID}, \S5]{freund2026ordinary}.
+
+\begin{proposition}[Labeled rows]
+\label{word_binary_rows}
+Let $k\ge4$ and $n+1\le2^{k-2}-k+2$. Using the table of
+$2^k$ integer prefix numerators of length $k$, one can
+choose $n+1$ row indices $b\in\langle3\rangle\bmod 2^k$ such that the data
+\[
+        M_{k+n}(b+2^k c)\bmod 2\qquad(0\le c<2^n)
+\]
+on these rows give all $J_j(t)$ for $j\le n$. The indices
+need not be occupied at length $k$.
+One can take $k=\max(5,3+\lceil\log_2 n\rceil)$ for $n\ge1$.
+\end{proposition}
+
+\begin{proof}
+On the group generated by three modulo $2^k$ let $v_k$ be
+the restriction of $M_k\bmod 2$. Write $Sv(b)=v(b/3)$,
+$P=I+S$. The group has order $\ell_k=2^{k-2}$, and multiplication
+by $3^{\ell_k/2}$ interchanges the two lifts of each residue
+from the previous group. Indeed
+$3^{2^s}\equiv1+2^{s+2}\pmod{2^{s+3}}$ for $s\ge1$ by
+squaring. Hence $P^{\ell_k}=0$. For $k\ge5$,
+\[
+      P^{\ell_k/2}v_k=(I+S^{\ell_k/2})v_k
+                         =\text{pullback of } Pv_{k-1}.
+\]
+Adding the two lifts discards the top bit, and the last
+letter sends $N(u)$ to $N(u)$ or $3N(u)+2^{k-1}$.
+Let $r_k$ be the least exponent such that $P^{r_k}v_k=0$.
+At $k=4$, counting the words by their last letter gives
+multiplicities $2,1,0,1$ at $1,3,9,11$, respectively.
+Thus $v_4=(0,1,0,1)$ in this order and $r_4=2$.
+The pullback is injective, so
+$r_k=\ell_k/2+r_{k-1}-1=\ell_k-k+2$ for $k\ge5$.
+It follows that $v_k,Pv_k,\ldots,P^n v_k$ are independent,
+by applying a power of $P$ that leaves only the first
+nonzero term in a proposed relation. Changing $P$ to $S$
+preserves independence by triangularity.
+
+Use the ring $\mathbb F_2[X]/((X+1)^{2^n})$, in which
+$X^{2^n}=1$. Use $D_p$ from the preceding proof. For each representative
+$0\le b<2^k$ of a group element, the identity
+$N(uw)=3^pN(u)+2^kN(w)$ at suffix count $p$ gives
+\[
+ \sum_{c=0}^{2^n-1}M_{k+n}(b+2^kc)X^c
+   =\sum_{p=0}^n
+       \left(\sum_{\substack{|u|=k\\3^pN(u)\equiv b\bmod 2^k}}
+                      X^{(3^pN(u)-b)/2^k}\right)
+       \sum_{z\in D_p}X^z .
+\]
+The matrix in parentheses at $X=1$ has columns $S^p v_k$.
+Select a nonsingular square minor. Its determinant before
+evaluation is a unit since it is one modulo the nilpotent
+ideal $(X+1)$. Thus the selected rows determine the
+polynomials of the $D_p$. Each coefficient already represents
+a zero or one as an integer. The unique $p$ with
+$-3^p t\in D_p$ is $J_n(t)$ by \cref{word_value_prefix}.
+Finally
+\[
+             J_j(t)=\min\{J_{j+1}(t),J_{j+1}(t+2^j)\},
+\]
+since the two inputs agree through $j$ letters and have
+opposite next letters.
+\end{proof}
+
+\emph{A single signed sum.}
+For the untranslated support $A_{k+n+1}$ a linear formula
+is possible once we choose the origin
+\cite[\texttt{iris/SOLENOID}, \S\S6--8]{freund2026ordinary}.
+In this paragraph subscripts on $A$ denote lengths.
+We can read $A_k$ from $A_{k+n+1}$, since
+$b\in A_k$ if and only if $2^{n+1}b\in A_{k+n+1}$.
+Indeed the valuation of a nonzero numerator is the position
+of the first one. Divisibility by $2^{n+1}$ forces $n+1$
+initial zeros, and these can always be prepended.
+Choose $b\in A_k$ with $3^j b\notin A_k$ for
+$1\le|j|\le n+1$ and only one point $z\in A_{k+n+1}$
+over $b$. Such a choice exists for all sufficiently
+large $n$ if $k\ge\epsilon n^2$. Indeed fix $c>1/\sqrt\epsilon$.
+By \cref{word_neighbor_gaps}, a fraction tending to $G(c,c)>0$
+of the occupied residues at length $k$ have both gaps greater
+than $c\sqrt k\ge n+1$. By \cref{word_two_laws}, only $o(H_k)$
+of them have several integer prefix labels.
+
+For $0\le p\le n+1$ the row at $3^p b$ contains
+exactly $3^p z+2^k D_p$, now with suffix length $n+1$.
+Indeed splitting the word forces this suffix count, and the
+row for $p=0$ records every prefix lift at the required
+precision. Thus
+\[
+ R_z(t)=\sum_{p=0}^{n+1}p\,
+            \ind_{A_{k+n+1}}\big(3^p(z-2^kt)\big)=J_{n+1}(t)
+\]
+and
+\[
+        R_z(t+2^n)-R_z(t)=(-1)^{T^nt}.
+\]
+In each summand the two arguments differ by the same half
+period modulo $2^{k+n+1}$. Thus for fixed $z$ the sum
+\begin{equation}\label{word_one_date}
+ \frac1n\sum_{t=1}^{2^n}\frac{(-1)^{T^nt}}{t}
+       =\frac1n\sum_{t=1}^{2^n}
+                  \frac{R_z(t+2^n)-R_z(t)}{t}
+\end{equation}
+is linear in the support indicators. The identity gives no
+bound on cancellation in this sum.

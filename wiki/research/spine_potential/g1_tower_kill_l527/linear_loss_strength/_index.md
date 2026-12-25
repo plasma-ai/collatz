@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-24T21:56:23Z
-updated: 2026-12-04T06:52:07Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/linear_loss_strength
@@ -29,6 +29,19 @@ background, `U => L527` makes U at least as strong as L527. It cannot establish
 U as a strictly weaker sufficient statement. Failure to prove the converse
 does not establish strict strength either. This is an author-recorded
 comparison of the full supplier; it changes no claim's verification tier.
+
+U also implies a linear floor for the even steps, uniform in the start.
+[[theory/g1_tower/L15003_linear_loss_implies_linear_floor/_index|L15003
+(tier 0) derives this floor from U at one epsilon below 1/log2(3), with any
+slope A]]: there are `c>0` and `B'>=0` such that, for every `n>=1` and
+`t>=0`, the first t terms of the orbit of n include at least
+`c*t-B'*(1+b(n))` even ones, where `b(n)` is the bit length. The floor gives
+the explicit form of
+[[theory/g2_divergence/L984_no_odd_density_one_orbit/_index|L984, an absolute
+gap below odd density one]], which is open; so U is at least as strong as that
+statement. By clause (c) of L15003, if U holds at one epsilon with a slope A
+such that `max(A,alpha)<(1-epsilon)*alpha/(alpha-1)`, where `alpha=log2(3)`,
+then no positive orbit tends to infinity.
 
 The supplier is the alternative to the norm/root gap in the
 [[research/spine_potential/g1_tower_kill_l527/adaptive_carry/growing_clusters|growing-cluster

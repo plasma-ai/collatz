@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # research/g2_divergence/growth_ceiling_l984
@@ -186,7 +186,7 @@ with at most L even steps. A second reader judged that each stands.
 [[research/g2_divergence/growth_ceiling_l984/surviving_class|surviving_class]]: The class S of parity words that the held links leave to an orbit of
 upper odd density one: density one, not eventually periodic, with the
 cluster laws of L823 and L824. Its explicit words are ramps of
-growing runs. The arithmetic ramps and five kinds of other ramps are
+growing runs. The arithmetic ramps and six kinds of other ramps are
 excluded by claims on file; the ramp perturbed by the Thue-Morse
 sequence is open, and no claim or page decides it.
 
@@ -329,11 +329,12 @@ surviving class.
 | a tail of runs of lengths `a + D t` and `b + D t` in turn, with single even steps | [[research/spine_potential/g1_tower_kill_l527/adaptive_carry/joint_clock_loss/two_place/endpoint_directions/word_returns/primitive_joint/word_phases/run_series/two_phase\|the page on two-phase schedules]]; [[theory/g1_tower/L13539_alternating_ramp_exclusion/_index\|L13539]] for the run lengths `c j + d + (j mod 2)`, the cases `(a, b, D) = (d, c + d + 1, 2c)` | Theorem 1.1 of Rochev (2011) on two values of a q-series at the place 2, taken as a premise from outside; in L13539 a determinant on a mixed grid, with no outside premise |
 | runs of lengths `4j + 5 + b_j` with single even steps, the bits `b_j` of period at most three; or `001` or `011` on each triple of indices, with `001` on `[3 * 128^j, 192 * 128^j)` for every j; or alternating on a window from run s to run `3.9 s` for infinitely many s, as when the alternating phase is reversed once in every scale `4^m` | [[theory/g1_tower/L13541_periodic_phase_ramp_exclusion/_index\|L13541]] | the determinant of L13539 on the grid `i + hj`, with a larger common power of the variable |
 | runs of lengths `4j + 5 + b_j` with single even steps, the bits `b_j` constant on infinitely many intervals `[p, p')` with `p'/p >= R`, for a fixed `R > 2.569...` | [[theory/g1_tower/L3433_sparse_bit_bank_irrationality/_index\|L3433]], [[theory/g1_tower/L3438_long_constant_run_banks/_index\|L3438]] | a Gaussian construction on a window inside one interval |
+| runs of lengths `D + j + b_j`, with `D >= 0` and single even steps, the bits `b_j` constant on the integers of `[s, R s]` for infinitely many s, for a fixed `R > 2.5698...` | [[theory/g1_tower/L15006_free_ramp_constant_windows/_index\|L15006]] | for positive integers, the construction of L12060 on a ladder cut to the window, with the cost of the prefix paid |
 
 The row of L774 concerns words of odd density two thirds, not density
 one; it is listed because its method is tested at density one on the
 page on approximation methods. The
-last five rows hold words of density one with unboundedly many runs
+last six rows hold words of density one with unboundedly many runs
 per bit-length window: they are the explicit words of the surviving
 class that are excluded.
 
@@ -343,7 +344,7 @@ class that are excluded.
 `S` holds the words of upper odd density one that are not eventually
 periodic and obey the cluster laws of L823 and L824. Its explicit
 words are ramps of growing runs. Every arithmetic ramp is excluded,
-the linear ramp `w_lin` with them, and so are five kinds of ramps
+the linear ramp `w_lin` with them, and so are six kinds of ramps
 that are not arithmetic; each of these has a q-series or a periodic
 structure in its run lengths. One explicit ramp is open, the ramp
 perturbed by the Thue–Morse sequence, and no claim or page decides
@@ -606,7 +607,9 @@ is a bound `K^q lambda^t`, with
 reason that does not see the quantity. The floor with the constant
 `c_0 = 1 - log_3 2` is equivalent to a polynomial bound
 `T^t(n) + 1 <= C (n + 1)^k` and leaves no divergent orbit, by L980
-and L3924; for one start at a time, a floor with the constant `c_0`
+and L3924;
+[[theory/spine_potential/paid_excursion/L15001_clock_free_price_is_the_critical_floor/_index|L15001 (tier 0) proves both, from L3924 and without L980]].
+For one start at a time, a floor with the constant `c_0`
 and a bounded defect is exactly a bounded orbit. On a cycle the
 even elements beyond the share `c_0` number `1/alpha` times the sum
 of `log2(1 + 1/(3x))` over the odd elements, and a bound below for

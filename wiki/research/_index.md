@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-10T07:47:07Z
+updated: 2026-12-24T11:12:54Z
 ---
 
 # research
@@ -22,6 +22,14 @@ updated: 2026-12-10T07:47:07Z
 [[research/basin_section_rigidity/_index|basin_section_rigidity/]]: An exact Boolean-section route to Collatz convergence, with its unresolved regularity supplier, proved consumers, control basins, and guarded-descent repairs.
 
 [[research/cofactor_approximation/_index|cofactor_approximation/]]: A conditional convergence sketch with exact cofactor arithmetic, Haar companion absorption and an open comparison for exceptional ordinary inputs.
+
+[[research/consequences_of_joined_claims|consequences_of_joined_claims]]: For c_0 + 2^(-42) <= c <= 1/2 the linear floor at c
+is equivalent to reaching 1 in logarithmic time from every
+start. L12613 would give L984. A power saving for E_(9/4,32)
+would give the floor at 10/33. The bound on odd-step counts
+and four cycle exclusions lose a hypothesis. The summable
+boundary and a count with a clock are each equivalent to
+the conjecture. These deductions carry no verification tier.
 
 [[research/frontiers|frontiers]]: A mathematical map of the three open Collatz kills, their held
 reductions, approaches, obstructions, and kernel interfaces.

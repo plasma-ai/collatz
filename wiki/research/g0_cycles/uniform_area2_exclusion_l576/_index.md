@@ -1,19 +1,14 @@
 ---
 name: research/g0_cycles/uniform_area2_exclusion_l576
 desc: |
-  Exploratory material around the uniform area-2 exclusion (open
-  claim, candidate proof with one filed audit, ungraded: no two-defect
-  word at convergent level j >= 4 has D_j | rho). Leads here ride the
-  claim's staircase machinery (exact integer predicates and finite-level
-  scans) as generalization candidates, each with its own runnable
-  evidence.
-  None is currently filed: the area_r staircase-cover lead was promoted
-  into L372's area_r_usable_depth_collapse door, which keeps its
-  research record whole.
+  Generalizations of L576. At convergent levels j >= 4 two
+  distinct signed unit changes never give divisibility. The
+  tier 0 proof uses L15014. The broader staircase argument
+  for r changes is recorded under L372's area_r_usable_depth_collapse.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:21:41Z
+updated: 2026-12-24T11:34:59Z
 ---
 
 # research/g0_cycles/uniform_area2_exclusion_l576

@@ -4,7 +4,7 @@ desc: "The conditional maximum consumer, its source quantifiers, and a finite-ce
 tags: []
 sources: []
 created: 2026-10-28T02:25:59Z
-updated: 2026-10-28T02:25:59Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # research/spine_potential/paid_excursion/consumer
@@ -56,6 +56,11 @@ constant. Together with L6001 this proves the stated all-source
 equivalence for the original threshold 1/39 at the qualified premises.
 Strengthening a lower consumer does not prove the required upper input.
 
+[[theory/spine_potential/paid_excursion/L15002_uniform_prices_imply_clock_free_price/_index|L15002 (tier 0) makes this comparison uniform in the source]]:
+a price lambda_v<=C(m+1)^B(v+1)^theta at every aligned live time of every
+positive original, with fixed C>0, B>=0 and 0<=theta<20/19, implies the
+clock-free price L9002.
+
 ## Scope of height and growth comparisons
 
 For the aligned live set, put
@@ -91,3 +96,6 @@ into the other half by increasing C_alpha. Constants are uniform in the
 finite distinct segment. Taking t up to log_3 2 approaches
 h(log_3 2), approximately 0.949955527. This conditional observation
 refines only the lower consumer; no upper estimate is obtained from it.
+[[theory/g2_divergence/L14150_occupation_of_distinct_orbit_segments/_index|L14150 (tier 0) proves the bound at the exponent h(log_3 2) itself]],
+with constant ten for every distinct segment and every X>=1. This exponent
+is below 19/20.

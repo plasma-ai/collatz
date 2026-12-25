@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-02T04:43:09Z
-updated: 2026-12-02T04:43:09Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # theory/spine_potential/L13537_guarded_count_horizon_171/_proof
@@ -239,8 +239,9 @@ for Lemma 2.1. Clause (a) of L13528. Lemma 1.1 of the proof of L13531.
 **Does not give.**
 
 - **Nothing near the exponent that is needed.** L13529 asks for an
-  exponent below $21/64=0.328125$. The gain here over L13533 is
-  $0.00094$.
+  exponent below $21/64=0.328125$, and
+  [[theory/spine_potential/L15000_depth_count_threshold_one_half/_index|L15000 (tier 0) asks only for one below $1/2$]].
+  The gain here over L13533 is $0.00094$.
 - **No effective constant.** The threshold of clause (c) of L13533 is
   not effective.
 - **No bound for one start.** The theorem counts the starts of $H$

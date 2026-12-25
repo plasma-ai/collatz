@@ -1,19 +1,17 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526/leads/straddle_class_frontier
 desc: |
-  The multi-seam shell frontier is the STRADDLE class: seams on
-  opposite sides of the T/H window, where no single unit shift
-  serves both defect monomials. The one-shift cover closes 96.1% of
-  the r = 2 family at j = 7; the 7357-row residual (2514 straddles)
-  is closed per-configuration by the repaired L576 bridge's mixed
-  X2 shift, its filed audit ungraded. The shell's difficulty index is
-  the seam count r (r + 1 collapse monomials), not the metric area.
+  At level seven, 2514 of 2772 pairs in the straddle class
+  resist the common shift. The separate three-shift argument
+  covers all 7357 remaining signed pairs. Its audit is ungraded.
+  The count of monomials depends on the number of changed
+  places.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T19:48:53Z
-updated: 2026-10-07T20:44:01Z
+updated: 2026-12-24T11:57:56Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/straddle_class_frontier
@@ -90,34 +88,29 @@ cross-checked against direct divisibility of the rebuilt word on a bounded sampl
 |---|---|---|---|---|---|---|---|
 | 5 | 41 | [20.6, 32.4] | 264 / **100%** | 1720 / 92.4% | 576 / 99.8% | 720 / **27.5%** | 653 (19.9%) |
 | 6 | 53 | **empty** | 0 | 3444 / 21.8% | 4 / 100% | 2064 / 6.3% | 4628 (84.0%) |
-| 7 | 306 | [63.9, 295.1] | 107184 / **100%** | 66276 / 92.7% | 10428 / 100% | 2772 / **9.3%** | 7357 (3.9%) |
+| 7 | 306 | [63.9, 295.1] | 107184 / **100%** | 66276 / 92.7% | 10428 / 99.9904% | 2772 / **9.3%** | 7357 (3.9%) |
 
-## What to pose instead
+## The straddle class
 
-Not "close the two-defect family" — 96.1% of it at `j = 7` is already closed by a
-cover the tree has. Pose **the straddle class**: the configurations whose two seams
-lie on opposite sides of the T/H window, so that no single unit shift brings both
-defect monomials under the conductor simultaneously. At `j = 7` that is 2 772
-configurations of 186 660, with 2 514 resisting; plus a 7.3% tail of `all_small`.
-The class is explicitly enumerable at every level, it shrinks as a fraction as
-`q_j - q_{j-1}` grows (19.9% at `j=5`, 3.9% at `j=7`), and it is exactly where the
-two-defect wall bites (L372 clause (ii)'s two-defect corner/straddle family:
-the collapsed object is three monomials) — a
-claim-sized, spawn-shaped target with a checkable bar ("close every straddle
-configuration at every level with a non-empty window; state the empty-window
-levels separately").
+[[theory/g0_cycles/L15014_two_units_of_displacement/_index|L15014]] excludes two distinct signed changes of size one
+at the levels in this census. In the straddle class the two
+seams lie on opposite sides of the T/H window. At level seven
+there are 2772 such configurations among 186660. Of these
+258 pass the common-shift test. The 7357 cases left by that
+test consist of the 2514 resisting straddles, 4842 in
+`all_small` and one in `all_large`. The total fraction left
+by the test is 19.9% at level five and 3.9% at level seven.
 
-The instrument turned out to be exactly that: straddles need **two independent
-shifts**, one per defect monomial, and the mixed `X2 = (1,0)` shift already in
-L576's three-shift `T2/X2/H2` tree supplies them. The repaired uniform bridge
-(the door's pose 1 product) closes the whole `r = 2` residual per-configuration
-— `4628/4628` at `j = 6`, `7357/7357` at `j = 7` including all `2514` resisting
-straddles; `j = 5` is a finite-scan level (`Cond2` false; `0/3280` direct
-exhaustive hits) — candidate proof, its one filed independent audit
-(refutation failed) ungraded, status on the
-[[research/g0_cycles/area1_shell_l372/doors/two_defect_frontier/_index|two_defect_frontier
-door]]. The durable content here (the T/H window law, the class census, the
-`r`-ladder) stands unchanged as the frontier's shape record.
+In [[theory/g0_cycles/L576_uniform_area2_exclusion/evidence/_index|the separate three-shift checks of L576]], T2, X2 and H2 cover all 7357.
+The mixed shift X2 covers the 2514 resisting straddles.
+It does not cover the case in `all_large`. Take seams 304
+and 305 with signs $+,-$. The heights 482 and 483 give equal
+defect exponents 482. Put $M=2^{485}-3^{306}$ and
+$N=3^{53}-2^{84}$. In X2 the first term is $-2^{85}3^{305}$,
+whose magnitude exceeds $M$. In T2 the terms are $-2^{85},-3N,N$. Each has
+magnitude below $M/4$, and the sum is two modulo four.
+Thus the extra residue test works where both
+unique-minimum tests fail.
 
 ## Caveats, stated
 

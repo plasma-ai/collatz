@@ -4,7 +4,7 @@ desc: "A positive primitive predecessor rank reduces coefficient control to an o
 tags: []
 sources: []
 created: 2026-10-28T07:13:00Z
-updated: 2026-10-28T11:08:13Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # research/spine_potential/paid_excursion/primitive_rank
@@ -169,10 +169,15 @@ They also retain the exact cofactor-constant witness and the rank price's
 conditional period-free cycle envelope.
 
 The [[research/spine_potential/paid_excursion/primitive_rank/supplier_forms|clock-free supplier]]
-is another sufficient form. Its bounded-coefficient consumer is proved
-without L6000; its all-source upper price remains open. Neither route needs
-an assertion that randomness, equidistribution or any one representation is
-necessary for a proof.
+is another sufficient form. Its bounded-coefficient consumer
+[[theory/spine_potential/paid_excursion/L9001_bounded_coefficient_survivor_exclusion/_index|L9001]]
+is proved without L6000; the step from there to L529 uses L6001, which rests
+on L6000. The supplier's all-source upper price remains open. The rank price
+L9005 implies it, by
+[[theory/spine_potential/paid_excursion/L15002_uniform_prices_imply_clock_free_price/_index|L15002 (tier 0)]],
+which bounds the coefficient, up to a constant factor, by a fixed power of
+the source. Neither route needs an assertion that randomness,
+equidistribution or any one representation is necessary for a proof.
 
 ## Integrality and native controls
 

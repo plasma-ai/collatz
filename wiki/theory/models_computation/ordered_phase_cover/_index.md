@@ -4,7 +4,7 @@ desc: Exact ordered phase covers, weighted lift sets, and full-conductor obstruc
 tags: []
 sources: []
 created: 2026-10-28T23:00:00Z
-updated: 2026-10-29T14:25:53Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # theory/models_computation/ordered_phase_cover
@@ -84,6 +84,14 @@ updated: 2026-10-29T14:25:53Z
 [[theory/models_computation/ordered_phase_cover/L11030_shell_envelope_consumer/_index|L11030_shell_envelope_consumer/]]: An original-anchor per-class shell envelope implies an explicit sixteenth-root bound; the envelope premise remains open.
 
 [[theory/models_computation/ordered_phase_cover/L11031_nonmonotone_shell_certificates/_index|L11031_nonmonotone_shell_certificates/]]: Exact native shell certificates increase between two consecutive upper convergents, refuting monotonic induction.
+
+[[theory/models_computation/ordered_phase_cover/L15012_three_jump_words_are_single_lift_words/_index|L15012_three_jump_words_are_single_lift_words/]]: In each coprime cell with n<E<2n and 2^E>3^n, the positive
+words with three phase jumps (L9723), the single-lift words
+(L10997) and the raised-intercept words (L1065) are the same
+C(E-n,2) necklaces, with explicit parameter maps. All but two
+letter-valid single swaps of the mechanical word (L1064) are
+among them; the two are its rotations. No new exclusion, nothing
+for D<0, nothing for four or more jumps.
 
 ***
 

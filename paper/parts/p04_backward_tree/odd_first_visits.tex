@@ -1000,6 +1000,153 @@ prove \cref{theorem_o_inverse_mass}\textup{(1)}.
 \Cref{mass_first_errors} expresses the scalar errors in terms of
 changes in level mass. \Cref{endpoint_mean} relates the endpoint
 and mean criteria in \cref{mass_uniformity}\textup{(6), (7)} to
-the periodic profiles. These uniform first-visit tests allow
-additional cycles. Counting repeated visits will give a separate
-test for those cycles.
+the periodic profiles.
+
+\subsection{Sets of odd and even counts}\label{sec:odd_occupation}
+
+We may prescribe an arbitrary set of pairs of departure counts.
+For instance, a vertical line prescribes the odd count, and a
+diagonal of slope $-1$ prescribes the duration. We measure a set
+of pairs by the expected number of visits of a random walk.
+For a comparison uniform over odd targets and starting points,
+we shift the starting point by the counts for the least visitor.
+
+Put $Q=\Z_{\ge0}^2$. Let $W_0=(0,0)$ and give $W_j$ independent
+increments $(1,g-1)$ with \mbox{$\Pr(g=k)=2^{-k}$} for $k\ge1$. For
+$A\subseteq Q$ and $u\in Q$ write
+\[
+ U_A(u)=\E\sum_{j\ge0}\ind_A(u+W_j),\qquad
+ M(A)=\sup_{u\in Q}U_A(u).
+\]
+For example, if $A=\{0,\ldots,N-1\}^2$, then $M(A)\le N$
+and $M(A)\ge N/4$. Indeed, from the origin the expected second
+coordinate at step $j$ is $j$. For $0\le j<N/2$ the walk is
+still in the square with probability at least $1/2$.
+
+For $x\in P(y)$ let $n_x=J_{t_y(x)}(x)$ count the odd departures
+before the first visit to $y$. Then $v_y(x)=(n_x,t_y(x)-n_x)$
+records the odd and even counts, respectively. For odd $y$ put
+\[
+ b_y=\min P(y),\qquad s_y=v_y(b_y),\qquad
+ \Phi_y(A,u)=
+ \sum_{\substack{x\in P(y),\ x\ {\rm odd}\\u+v_y(x)\in A}}
+                  \frac{\boldsymbol\delta_{D_x^{(y)}}}{x}.
+\]
+The least visitor $b_y$ is odd, since an even visitor to an odd
+target reaches the same target from half its value.
+
+\begin{theorem}[Occupation and first visits]\label{odd_occupation}
+For $M=M(A)<\infty$ we have, as $M\to\infty$,
+\begin{equation}\label{odd_occupation_shift}
+ \sup_{y\ {\rm odd},\,u\in Q}
+ \bigl\|\Phi_y(A,u)-\kappa U_A(u+s_y)\mu_y\bigr\|_I=o(M).
+\end{equation}
+For every fixed $y\in U$,
+\[
+ \sup_{u\in Q}\Phi_y(A,u)(\R)\asymp_y M(A)
+\]
+for all $A$, with both sides infinite if $M(A)=\infty$. The ratio
+tends to $\kappa d(y)$ as $M$ tends to infinity through finite
+values.
+
+For finite sets $A$ with $M\to\infty$, omitting the shift gives
+\begin{equation}\label{odd_occupation_escape}
+ \frac1M\sup_{y\ {\rm odd},\,u\in Q}
+ \bigl\|\Phi_y(A,u)-\kappa U_A(u)\mu_y\bigr\|_I
+       \longrightarrow\kappa\sup_{C\ {\rm escaping}}d_C .
+\end{equation}
+The limit is zero exactly when no positive orbit escapes.
+\end{theorem}
+
+The squares above satisfy the hypothesis of
+\eqref{odd_occupation_escape} as $N\to\infty$. A nonempty vertical
+line or diagonal of slope $-1$ in $Q$ has $M(A)=1$. The walk
+can start on the line and visits it at most once.
+
+\begin{proof}
+\emph{A bounded change of starting point.}
+For every fixed $b$ we have
+\begin{equation}\label{odd_occupation_near}
+ \sup_{\substack{u,v\in Q\\\|u-v\|_1\le b}}
+                  |U_A(u)-U_A(v)|=o(M).
+\end{equation}
+It suffices to compare $u$ and $u+(i,f)$ for $0\le i,f\le b$,
+by comparing both points with their coordinatewise minimum.
+Take $n>b$ and stop the walks after $n$ and $n-i$ steps,
+respectively. They now agree in the first coordinate. The laws
+of their second coordinates differ in total variation by $o(1)$
+as $n\to\infty$. Indeed, the second coordinate of $W_n$ has
+law $q_n(r+n)$ at $r$, so the required comparison is between
+$q_n(t)$ and $q_{n-i}(t-i-f)$. This is the fixed shift estimate
+in the proof of \cref{odd_duration_law}. Earlier visits cost
+at most $2n$ and the expected future count is bounded by $M$.
+Divide by $M$, let $M$ grow and then let $n$ grow.
+
+\emph{The shift for a variable target.}
+Suppose $M<\infty$. In the convolution for $\eta_{n,y,t}$ in
+the proof of \cref{odd_duration_law}, write $t=n+e$. For
+$0\le i\le n$ we have
+\[
+ \Pr(W_{n-i}=(n-i,e-a+i))=q_{n-i}(t-a).
+\]
+Summing over $n,e\ge0$ with $u+(n,e)\in A$ gives, for every
+interval $J$,
+\begin{equation}\label{odd_occupation_array}
+ \Phi_y(A,u)(J)=
+ \sum_{a\ge i\ge0}B_{\ind_J}(a,i)\,U_A\bigl(u+(i,a-i)\bigr).
+\end{equation}
+Before rearrangement the sum of absolute values is at most
+$M\sum_{a\ge i\ge0}|B_{\ind_J}(a,i)|\ll M$ by
+\cref{first_arrivals_uniform_recurrence}. Taking $J=\R$ gives
+the same bound for the total mass. The coefficients sum to
+$\kappa\mu_y(J)$ by \eqref{first_arrivals_uniform_mass}.
+
+For each $\epsilon>0$ there is an $R$ such that
+\[
+ \sum_{\|(i,a-i)-s_y\|_1>R}|B_{\ind_J}(a,i)|<\epsilon
+ \qquad\text{uniformly in }y\text{ and }J.
+\]
+To see this, apply the difference defining $B_{\ind_J}$ to
+\eqref{first_visit_partition}. A site $z\in\mathcal C_y\cup L_y$
+contributes at shifts $v_y(z)+(h,l-h)$ with $0\le h\le l$. For a cycle
+site $l\le1$ and the absolute contribution is at most $2/z$.
+For a cut site the sum of absolute contributions at length $l$ is
+$O((l+1)^{-2}/z)$ by \cref{strict_bands_variation}, as in the
+proof of \cref{first_arrivals_uniform_recurrence}.
+Thus we can discard $z>B$ or $l>B$ at a cost tending to zero
+in the absolute sum, uniformly by \cref{first_visit_minima}.
+
+For the remaining sites, $b_y\le z\le B$. Any two fixed starts
+have bounded difference of count pairs over all their common
+targets. Once the orbits meet, the common tail contributes
+identical counts, except for the finitely many targets visited
+on the way to the meeting. There are only finitely many pairs
+of starts up to $B$. All retained shifts are therefore within
+a bounded distance of $s_y$ for fixed $B$. Now
+\eqref{odd_occupation_near} permits replacing each retained
+occupation by $U_A(u+s_y)$ at a total cost $o(M)$. The discarded
+terms cost at most $2M$ times their absolute sum. Letting $B$
+grow gives \eqref{odd_occupation_shift}.
+
+\emph{Fixed targets and escape.}
+For fixed $y$, \eqref{odd_occupation_near} removes $s_y$. Taking
+total masses and the supremum over $u$ gives the ratio limit.
+It is positive for $y\in U$ by \cref{first_visit_series}.
+For bounded $M$ and nonempty $A$, take $u\in A$ to include the
+visit from $y$ to itself, of weight $1/y$. For $M=\infty$ use
+increasing finite subsets of $A$ and monotone convergence.
+
+To prove \eqref{odd_occupation_escape}, we can remove the shift
+at cost $o(M)$ on each bounded set of targets. For larger targets
+the change costs at most $\kappa M d(y)$. The upper bound follows
+from \cref{mass_uniformity}. Conversely, fix a finite $A$ and
+$u\in Q$. The allowed durations are bounded, so
+$\Phi_y(A,u)(\R)\to0$ as $y\to\infty$. Indeed, at duration $t$
+there are at most $2^t$ starts, each at least $2^{-t}y$.
+Taking total masses, then the limit superior over odd $y$, and
+then the supremum over $u$ gives the matching lower bound by
+\cref{mass_uniformity}.
+\end{proof}
+
+The uniform first-visit tests allow additional cycles. Counting
+repeated visits will give a separate test for those cycles.

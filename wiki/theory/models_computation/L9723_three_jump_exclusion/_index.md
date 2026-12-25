@@ -10,7 +10,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-29T14:00:00Z
-updated: 2026-10-29T14:11:15Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # L9723: Exclusion of three phase jumps at coprime type
@@ -43,3 +43,11 @@ ordinary source need not have coprime counts or three jumps. The
 [[research/models_computation/native_offset_descent/closed_decoders/class_minima/_index|proper-divisor minimum argument]]
 still lacks a restriction placing every relevant ordinary source in a
 covered class. This theorem is not a universal decoder or a proof of L526.
+
+[[theory/models_computation/ordered_phase_cover/L15012_three_jump_words_are_single_lift_words/_index|L15012 (tier 0, author-recorded) identifies the three-jump words]]:
+up to rotation they are exactly the single-lift words of
+[[theory/models_computation/ordered_phase_cover/L10997_one_interval_exclusion/_index|L10997]]
+and the positive raised-intercept words of
+[[theory/g0_cycles/L1065_intercept_run_cycle_exclusion/_index|L1065]].
+So in each cell with gcd(n,E)=1, n<E<2n and D>0, each of the three
+exclusions implies the other two.

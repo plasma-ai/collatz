@@ -4,7 +4,7 @@ desc: An exact Boolean-section route to Collatz convergence, with its unresolved
 tags: []
 sources: []
 created: 2026-10-26T06:45:18Z
-updated: 2026-12-02T17:47:14Z
+updated: 2026-12-24T10:15:17Z
 ---
 
 # research/basin_section_rigidity
@@ -18,6 +18,8 @@ updated: 2026-12-02T17:47:14Z
 [[research/basin_section_rigidity/guarded_repair|guarded_repair]]: Exact pair and guarded-index descent repairs, a useful inverse block, all four control basins, and the remaining unbounded valuation-crossing problem.
 
 [[research/basin_section_rigidity/harmonic_criterion|harmonic_criterion]]: A one-sided harmonic criterion. Every positive orbit reaches 1 exactly when the sum of 1/n over the starts n that reach 1 while 2n + 1 does not is finite, and exactly when a sum over the pairs j, 6j + 1 with a ternary weight is finite. Proved on L12442 and L13522. The finiteness is open and equivalent to the target, and at the target 13 in place of 1 the same sum diverges.
+
+[[research/basin_section_rigidity/kernel_geometry|kernel_geometry]]: Under the Subspace Theorem the affine sections of any invariant have the same metric of disagreement up to scale. The scale vanishes for the indicator of reaching one exactly when every start reaches one. Fair digits determine the metric. Its values for shifts are unbounded.
 
 [[research/basin_section_rigidity/quotient_failure|quotient_failure]]: Fair pair absorption yields a one-dimensional section quotient for both signs, while exact control errors show that quotient closure is not faithful.
 
@@ -74,11 +76,21 @@ including the identity, and 116 repeat an earlier label. The label counts
 by ternary level are $1,3,9,27$. The first section without elimination by
 this normalization is $b(3n)$.
 
-These are formal affine labels. Distinct labels prove neither distinct
-functions nor functional independence. No completeness theorem identifies
-all semantic positive-index identities with this normalization calculus.
-The [[research/basin_section_rigidity/elimination_limits|finite Boolean
-elimination lemma]] states the narrower consequence that is actually held.
+These are formal affine labels.
+[[theory/models_computation/tao_power_rate/L14559_sections_of_an_invariant_separate_by_coalescence_distance/_index|L14559
+(tier 0, under the finite-place rational Subspace Theorem) shows that
+distinct labels of a nonconstant invariant give distinct functions]], so
+the normalization finds every identity between two section words.
+Under the same theorem, for a nonconstant real invariant,
+[[theory/models_computation/tao_power_rate/L14562_independence_of_affine_sections/_index|L14562]] gives linear independence over $\mathbb R(n)$ for
+all distinct reduced labels, even allowing
+$o(X/\sqrt{\log X})$ exceptions through $X$. This concerns
+linear relations. It does not exclude arbitrary Boolean relations. The
+[[research/basin_section_rigidity/kernel_geometry|page on the geometry of
+the kernel]] gives the size of the set where two sections differ. The
+[[research/basin_section_rigidity/elimination_limits|finite Boolean
+elimination lemma]] states the narrower consequence that is held without
+that theorem.
 
 ## Controls and integrality
 

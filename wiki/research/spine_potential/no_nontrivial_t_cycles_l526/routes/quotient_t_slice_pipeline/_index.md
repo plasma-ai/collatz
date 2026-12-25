@@ -1,16 +1,15 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526/routes/quotient_t_slice_pipeline
 desc: |
-  Open route: control the moving-target gcd quotient by forcing the
-  collapsed representative to quotient zero at staircase-covered levels,
-  kill the bounded exceptional t-slices by witness ladders, and close the
-  finite Cond3-failing level set by exact scans -- the measured refinement
-  of the s-unit ascent map's remainder legs. Lead language throughout.
+  Control the quotient at levels admitting the staircase
+  argument and check the remaining cases by bounds on the
+  quotient or by exact enumeration. The finite survey gives
+  no uniform treatment of levels where Cond3 fails.
 tags: []
 sources: []
 status: open
 created: 2026-07-29T21:11:00Z
-updated: 2026-10-22T02:27:14Z
+updated: 2026-12-24T11:57:56Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/quotient_t_slice_pipeline
@@ -28,44 +27,41 @@ j = 8 area-3 branch.
 
 A researched approach to the remainder legs of
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/s_unit_ascent_path/_index|the
-s-unit ascent map]] (its moving-target gcd and certified-remainder links):
-replace the unbounded "moving t" quotient by a three-way trichotomy whose
-every branch is either measured at 100% or explicitly finite. Tier-0
-throughout; every tier below is read from `wiki/lemmas.md`.
+S-unit ascent map]]. The survey tests a possible integer
+quotient $t$ at a finite set of levels. The uniform conclusion
+is open.
 
 ## Mechanism
 
-For a defect-area-`a` word at convergent level `j`, the `(a+1)`-rung
-staircase normalization applied to the collapsed representative forces
-exactly one of three states:
+At a convergent level $j$, choose $a$ distinct positions and
+change each by a signed unit, with $a=2$ or $3$. The survey
+uses $a+1$ normalizations. It omits other partitions of the
+same total displacement. The following tests can overlap.
 
-1. **Quotient zero.** The collapsed representative satisfies `|C'| < |D|`,
-   so the integer quotient `t'` vanishes and the configuration dies on the
-   collapse identity alone. Measured by exact integer arithmetic (no
-   floats): 100% of area-2 configurations at every level `5 <= j <= 8`
-   (883,120/883,120 at `j = 8`) and 100% of area-3 configurations at
-   `j = 7` land here.
-2. **A bounded exceptional t-slice.** At the levels where the forcing
-   leaves room, the residue of the staircase leaves `|t'| <= 17` at `j = 5`
-   and `|t'| <= 3` at `j = 6` (area 3), with `v_2(t')` and `v_3(t')` known
-   per slice. Each slice is a fixed-coefficient `(2a+3)`-term
-   {2,3}-equation -- killable by the witness ladder, and small enough that
-   Bajpai--Bennett-type effective bounds apply as an independent
-   cross-check on merged subfamilies of at most five terms.
-3. **A Cond3-failing level.** The staircase's cover condition (the Cond2
-   shape one rung up) fails only on a set of levels argued FINITE by the
-   effective-irrationality-measure tail shape (the EIM-tail argument of
-   the L576 dossier, L576 open, transported onto
-   [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]], tier 1, read
-   live). The one failing level in surveyed range, `j = 8` at area 3, is
-   orbit-real (enrichment-invariant, `tmax ~ 2^148`) and closes by exact
-   scan: 3.9e8 tests; the analogous scans at `j = 5, 6` already ran
-   hit-free.
+1. **Quotient zero.** If $0<|C'|<|D|$, divisibility would
+   force $t'=0$ and hence $C'=0$, a contradiction. The finite
+   checks verify this test for every pair at levels five
+   through eight, including all 883,120 at level eight, and
+   for every triple at level seven.
+2. **Bounded quotient.** For the remaining triples at levels
+   five and six the candidate quotients satisfy $|t'|\le17$
+   and $|t'|\le3$, respectively. The checks below exclude each
+   candidate by congruences.
+3. **Failure of Cond3.** The condition is
+   $3^{q_j-3q_{j-1}}\ge(49q_{j+1})^4$. It fails at levels
+   five and six, where the bounded quotient test applies, and
+   at level eight, where the survey checks triples directly.
+   It does not follow from [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] that only finitely
+   many levels fail. For example, a continued fraction with
+   all later partial quotients equal to two has
+   $q_j=2q_{j-1}+q_{j-2}<3q_{j-1}$ throughout that tail.
+   The construction in [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/selector_l328_obstruction|the continued fraction obstruction]]
+   is consistent with the measure bound and the certified
+   initial digits. It does not determine the tail for
+   $\log_2 3$.
 
-What this is NOT: a claim about unbounded area (the middle band stands
-untouched), and NOT a uniform polynomial quotient bound -- that stronger
-hope fails at `j = 8`, which is why the trichotomy carries an explicit
-scan branch.
+The survey supplies no uniform polynomial bound on the quotient
+and treats no displacement totals above three.
 
 ## The rank coordinate
 
@@ -102,11 +98,12 @@ global obligation.
 
 ## Posed sub-problem
 
-Prove the four-rung Cond3/SZ3 cover lemma against the measured tables
-(cover conditions as inequalities in consecutive convergent denominators,
-closed for large `j` by [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]],
-tier 1). The pose's other two items -- witness-kill the `j = 5, 6`
-exceptional slices and run the `j = 8` area-3 scan -- are closed below.
+Prove the four-step estimate when the size conditions hold
+and handle the remaining levels uniformly. The tail argument
+for two changes in the staircase dossier of L576 uses a
+separate branch at $a_j=1$. It does not prove the necessary
+inequality for three changes. The bounded checks at levels
+five and six and the scan at level eight are given below.
 The route's former weakest joint -- the 100% forcing
 resting on one implementation -- is discharged: an independent exact
 enumeration (`evidence/quotient_zero_rederivation/`, built from this
@@ -146,9 +143,9 @@ scans all 8*C(665,3) = 390,339,040 signed configurations --
 (legitimate because all 1,328 signed increments are distinct mod
 |D_8|), 1,760,928 wrap directly -- with ZERO divisibility survivors,
 coverage counters summing to the full census, and 2,003 word-rebuild
-comparisons mismatch-free. All three trichotomy branches are
-closed in surveyed range; the route's remaining open leg is the
-four-rung Cond3/SZ3 cover lemma against the measured tables. The
+comparisons mismatch-free. The survey covers pairs and triples of distinct
+signed unit changes at these levels. Extending this to all levels requires a uniform
+argument, including at levels where Cond3 fails. The
 `j = 8` exceptional-subtorus classification is KILLED as a work
 item: the branch it would classify is closed by the exact census
 above (zero survivors in 390,339,040) and no charted map gap

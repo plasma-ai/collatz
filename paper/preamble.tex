@@ -39,7 +39,9 @@
   \let\refstepcounter\paper@step
   \Hy@theorem@refstepcounter{#2}}
 % Keep the label write on the line that carries the deferred AMS head.
-\AddToHook{cmd/label/before}{\if@inlabel\leavevmode\fi}
+% A list that opens the statement stays with its heading.
+\AddToHook{cmd/label/before}{%
+  \if@inlabel\leavevmode\@beginparpenalty\@M\fi}
 \makeatother
 
 % The main theorems are lettered and stated in the introduction.

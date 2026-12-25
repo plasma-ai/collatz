@@ -11,7 +11,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-10-28T04:56:08Z
-updated: 2026-10-28T04:56:08Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # theory/spine_potential/paid_excursion/L8996_calibrated_linear_source_price
@@ -40,3 +40,8 @@ separate small-source and symbolic-source scans.
 
 The stated uniform arithmetic estimate remains open. The [[research/spine_potential/paid_excursion/_index|whole-target sketch]] keeps the
 unproved bound for one unchanged positive original separate from this result.
+
+The price implies the clock-free price L9002, by
+[[theory/spine_potential/paid_excursion/L15002_uniform_prices_imply_clock_free_price/_index|L15002 (tier 0), which removes the clock factor]],
+with exponent 1579/21 and a constant explicit in C, or with exponent 25
+and an ineffective constant.

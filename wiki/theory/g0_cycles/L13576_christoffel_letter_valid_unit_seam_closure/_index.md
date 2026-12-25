@@ -37,7 +37,7 @@ status: proved
 tier: 0
 depends_on: [L328, L13575]
 created: 2026-12-07T08:02:00Z
-updated: 2026-12-07T08:23:06Z
+updated: 2026-12-24T11:34:59Z
 ---
 
 # theory/g0_cycles/L13576_christoffel_letter_valid_unit_seam_closure
@@ -128,9 +128,9 @@ alone, with zero Wronskians and zero selector conditions.
   [[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576]]
   and
   [[theory/g0_cycles/L372_area1_shell/_index|L372]]
-  include formal words in their statements, so neither open formal
-  statement is closed as stated; formal non-letter-valid words do not
-  correspond to integer cycles of $T$.
+  include formal words. Clause (2) does not settle those cases.
+  [[theory/g0_cycles/L15014_two_units_of_displacement/_index|L15014]] treats the formal words with one or two unit
+  changes. A nonpositive gap cannot occur on an integer cycle.
 - **Nothing for $r\ge4$ at low levels or arbitrary non-unit magnitudes
   at $j\le6$.** At $j\ge8$, the proof of clause (2) already covers
   $r\le6$, and at $j=7$ exact $t/|t-1|$ covers $r\le20$, but the

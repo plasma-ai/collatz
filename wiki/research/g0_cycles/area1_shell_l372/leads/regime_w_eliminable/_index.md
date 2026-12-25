@@ -12,7 +12,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-29T19:48:53Z
-updated: 2026-10-07T20:58:41Z
+updated: 2026-12-24T11:57:56Z
 ---
 
 # research/g0_cycles/area1_shell_l372/leads/regime_w_eliminable
@@ -64,13 +64,19 @@ no `|t|` estimate, and no mod-`3^b` reduction anywhere in section 3.
   Regime W is where the recorded constant audit is delicate
   (`2.46 q_{j+1}`, `49.2 q_{j+1}`, `122 q_{j+1}^2 < 3^b`); the replacement needs
   only (S), (V) and `alpha > 3/2`.
-- The same two-shift cover then extends verbatim to single-seam defects of
-  **every magnitude** up to an explicit linear bound `mu_max(j)`
-  ([[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]],
-  open on the ledger: a candidate proof awaiting audit), because a
-  magnitude-`mu` defect only replaces the conductor `D_{j-1}` by the odd
-  multiple `(2^mu - 1) D_{j-1}`. L372's Regime W is precisely what does *not*
-  extend: with L372's constants it starts failing at `mu >= 6`.
+- The two-shift argument for [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]] treats single changes
+  up to the stated bound on $\mu$. The multiplier of $D_{j-1}$
+  becomes $2^\mu-1$. A lowering uses $E_s-\mu$ in place of
+  $E_s-1$. The test modulo three must take account of the power
+  of three dividing the multiplier. The tier 0 proof via
+  [[theory/g0_cycles/L15014_two_units_of_displacement/_index|L15014]] is separate. The quotient estimate in Regime W need not extend to
+  larger magnitudes. For example, at $j=5$, raising $E_{11}=18$
+  by seven gives
+  \[
+    127\cdot7153\cdot3^{29}+2^{64}
+      >2.46\cdot53\,|D_5|.
+  \]
+  This violates the estimate. It gives no divisibility hit.
 
 ## Evidence
 

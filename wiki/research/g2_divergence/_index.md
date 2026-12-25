@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-19T21:43:09Z
+updated: 2026-12-24T21:23:21Z
 ---
 
 # research/g2_divergence
@@ -209,6 +209,11 @@ with graved census leg, (DECAY) via carry flatness, within-budget walk
 bound) or reformulate the strip face (plus-side cone occupancy); all
 author-recorded, tier 0.
 
+[[research/g2_divergence/observing_escape|observing_escape]]: Forecast the odd count of one neighbor from the other.
+At the first common odd site of two groups of affine starts,
+the order of the counts distinguishes escape from a cyclic tail.
+After a count threshold a short word recovers the actual site.
+
 [[research/g2_divergence/occupation_exponent_l980/_index|occupation_exponent_l980/]]: The occupation exponent of a divergent orbit, the largest eta with
 #{t : x_t <= V} = O(V^(1-eta)): L980 holds the effective bound
 eta* = 1 - H(log_3 2) for every V, and L13632 unconditionally reaches
@@ -233,6 +238,12 @@ density barriers, and the joint involution carrying one negation
 symmetry compatibly across three formalisms. Open on the child
 pages: deeper windows, the (viii)-enriched and value-equality gaps,
 the +1-native level-3 witness and the strict level-2/3 rise.
+
+[[research/g2_divergence/tracking_by_fixed_populations|tracking_by_fixed_populations]]: The mean of finitely many orbits can follow a target with
+vanishing relative error only through eventual meetings.
+For a countable population of starts reaching one, the
+reported construction can follow any escaping target if
+one exists. Absolute summability is the obstruction.
 
 [[research/g2_divergence/z/_index|z/]]: The z family, the G2'-Z lane: the all-scale continued-fraction (CF)
 lock on divergent schedules and the program for splicing its per-face

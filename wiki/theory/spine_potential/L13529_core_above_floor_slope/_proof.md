@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-01T15:01:01Z
-updated: 2026-12-01T18:16:43Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # theory/spine_potential/L13529_core_above_floor_slope/_proof
@@ -370,8 +370,10 @@ change, since the second term is negative there.
 **Does not give.**
 
 - **No bound for $D_\tau$ near the threshold.** Between the exponent
-  proved at the half floor, $0.9739$ by L13531, and the $21/64$ that
+  proved at the half floor, $0.96446$ by L13537, and the $21/64$ that
   clause (b) asks for, nothing is proved.
+  [[theory/spine_potential/L15000_depth_count_threshold_one_half/_index|L15000 (tier 0) asks only for an exponent below $1/2$]],
+  with another predecessor count.
 - **No converse.** A slope above $16/7$ being admissible gives no bound
   for $D_\tau$, and one member of $\mathcal D_{1/2}(h)$ would not make
   a slope fail: it would only void the hypothesis of clause (a).

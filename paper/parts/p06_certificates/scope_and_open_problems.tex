@@ -113,6 +113,17 @@ Replacing values above $5$ by zero preserves this limit and gives a
 bounded variable, so its mean has the same limit. The sample has size
 $\rho X+o(X)$ with $\rho>0$. \Cref{theorem_arrival_profile} bounds
 the sum of the absolute errors over dates without the weight $t_1$.
+By \cref{arrival_mean_criterion,arrival_square_spike}, the
+asymptotic formula for the mean is equivalent to either of
+the bounds
+\begin{align*}
+  \sum_{n=1}^N n\left|\sum_{T^{n+1}x=4}\frac1x
+                   -\sum_{T^nx=4}\frac1x\right| &=o(\ln N),\\
+  \sum_{m=1}^M m
+    \sum_{\substack{1\le x\le2^{m^2}\\
+                    J_{m^2}(x)=\lceil5m^2/8\rceil\\
+                    T^{m^2}x\le2}}\frac1x &=o(\ln M).
+\end{align*}
 \end{question}
 
 \begin{question}[A shrinking interval at a fixed target]
@@ -302,34 +313,6 @@ positive integer has a parity sequence outside $\{110,101\}^{\N}$.
 A positive start with a sequence in this set would escape.
 \end{question}
 
-\begin{question}[Christoffel pairs]\label{q_christoffel_non_neighbours}
-Let $a,b$ be distinct lower Christoffel words with $D(a)D(b)>0$.
-Can a concatenation $w$ containing at least one copy of each word be
-a rotation of the parity word of an integer $x\in\Z$ satisfying
-$T^{|w|}x=x$? The length of $w$ need not be the least period.
-Write $l_a=|a|$, $k_a=|a|_1$ and likewise for $b$. A necessary
-condition is $|l_a k_b-k_a l_b|>1$ by \cref{thm_christoffel_pairs}.
-\end{question}
-
-None of the cycles through $0,1,-1,-5,-17$ gives such a
-concatenation, even over several laps. The slope of the concatenation
-lies strictly between the two block slopes, which rules out constant
-parity words. Both block slopes must lie on the same side of $\lambda$
-as the slope of the concatenation.
-For the cycle through $1$, of slope $1/2$, the larger block slope
-would lie in $(1/2,\lambda)$. Such a block starts with zero and has
-more ones than zeros. It must contain $11$, which cannot occur in
-an alternating word. For the cycle through $-5$, of slope $2/3$,
-the smaller block slope would lie in $(\lambda,2/3)$. The floor
-formula then gives the prefix $010$, which never occurs in the
-repetition of $011$.
-
-The parity word $11110111000$ at $-17$ has slope $7/11>\lambda$
-and contains $00$. Both blocks would have slope above $\lambda>1/2$.
-Within either block, any two successive floor differences sum to
-at least one. Each block also ends in one, so $00$ cannot occur
-even across a cyclic join.
-
 \begin{question}[Asynchronous comparisons]\label{q_asynchronous_comparisons}
 Suppose a binary transducer with independently moving heads accepts
 a relation containing every halted pair. Must this relation contain
@@ -402,7 +385,11 @@ For every $\epsilon>0$, are there arbitrarily large $n$ such that
 
 By \cref{mass_one_sided}, an affirmative answer is equivalent to
 the Collatz conjecture. The same depth must work for all the odd
-targets above one.
+targets above one. By \cref{mass_windows,mass_cutoff}, two
+windows of odd returns give finite sums whose limits determine
+the densities of starts that escape or reach an additional cycle.
+No estimate here forces either density to vanish.
+
 On an escaping component, every visit is a first visit. For each
 fixed odd target $y$ in that component, $M_n(y)\to\kappa d(y)$ by
 \cref{mass_first_visit}, so the difference between successive masses

@@ -4,7 +4,7 @@ desc: "Original-source coefficient prices, positive primitive rank, exact carry 
 tags: []
 sources: []
 created: 2026-10-28T02:25:59Z
-updated: 2026-12-19T13:28:19Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # theory/spine_potential/paid_excursion
@@ -220,6 +220,20 @@ arbitrary corrections at matched residues and valuations.
 positive endpoint approaches its ternary Haar law in
 total variation. Even this entire count fails to supply
 the uniform bound together with the two payments.
+
+[[theory/spine_potential/paid_excursion/L15001_clock_free_price_is_the_critical_floor/_index|L15001_clock_free_price_is_the_critical_floor/]]: The live-time coefficient price L9002 gives the same price at every
+time, at a constant factor C_1^A with 10^67 < C_1 < 10^68 from L3924.
+So L9002 is equivalent to the linear even-step floor at
+c_0 = 1 - log_3 2 and to EXC(gamma) for some gamma; for gamma >= 2,
+EXC(gamma) is L9002 with exponent gamma - 1. Each bounds every orbit.
+All four statements are open; nothing here proves one or bounds the
+number of cycles.
+
+[[theory/spine_potential/paid_excursion/L15002_uniform_prices_imply_clock_free_price/_index|L15002_uniform_prices_imply_clock_free_price/]]: A uniform polynomial coefficient price that also grows with
+the clock implies the clock-free price L9002 when the clock
+exponent is below 20/19 explicitly, or at most 10/9 with
+ineffective constants. So L8989, L8995 and L8996 each imply
+L9002, and so does L9005. None of these prices is proved.
 
 [[theory/spine_potential/paid_excursion/L8983_literal_source_carry_calculus/_index|L8983_literal_source_carry_calculus/]]: Exact literal carry admission, one- and four-step source defects, and a nonbranching carry decoder.
 

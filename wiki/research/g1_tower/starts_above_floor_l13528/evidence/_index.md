@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-01T15:06:49Z
-updated: 2026-12-01T18:16:43Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # research/g1_tower/starts_above_floor_l13528/evidence
@@ -43,7 +43,9 @@ arithmetic; everything else is exact. The run takes a few seconds.
    fall of `3^d k - 1` to `2^(7B/8)` within `B - d - 1` steps whenever
    its word of parities has at most half odd letters; `3^13 < 2^21`.
 4. **A prescribed word.** The exponent `0.34926782...`, above `1/3` and
-   `21/64`, and the integer comparison behind it; the rotation of 200
+   `21/64` (and below `1/2`, the threshold of
+   [[theory/spine_potential/L15000_depth_count_threshold_one_half/_index|L15000]]),
+   and the integer comparison behind it; the rotation of 200
    pseudo-random words; and a literal case at 400 bits, where each of
    the 8 starts that carry the chosen word of 396 parities reaches the
    odd target with 120 odd steps, stays above `2^200` through the

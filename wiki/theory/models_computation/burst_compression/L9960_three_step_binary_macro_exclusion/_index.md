@@ -10,7 +10,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-10-28T20:00:00Z
-updated: 2026-12-09T06:46:49Z
+updated: 2026-12-24T03:30:36Z
 ---
 
 # Three-step binary macro exclusion
@@ -28,6 +28,15 @@ to that supplier is held.
 That leaves the exclusion open and removes only that route.
 
 ## Roadmap
+
+At block boundaries put $M=(x+7)/2$. Direct composition gives
+$8M'=9M-e$ with $e=0$ for $101$ and $e=1$ for $110$.
+[[theory/g2_divergence/L14529_state_ties_with_distinct_digit_sums/_index|L14529 shows that many state sums can agree at prescribed times while their digit sums differ]].
+[[theory/g2_divergence/L14530_sharp_endpoint_moduli/_index|L14530 gives sharp endpoint moduli that force digit agreement at total mass at most sixteen]].
+At that mass,
+[[theory/g2_divergence/L14531_sparse_terminal_divisibility/_index|L14531 bounds the last shift needed for terminal divisibility and, assuming Evertse's estimate, the frequency near the bound]].
+These tests still need a reason for a suitable relation at one
+fixed binary start.
 
 Supply unbounded fully paid forms nonzero at the same positive source,
 or another direct integer exclusion. The exact prefix and content prices

@@ -1,0 +1,44 @@
+{
+  "authors": [
+    "Oleg Vasilyev"
+  ],
+  "category": "math.DS",
+  "date": "2026-12-08",
+  "fetched": "2026-12-24",
+  "html": {
+    "bytes": 392197,
+    "files": 1,
+    "sha256": "2c02c3d5fa5f2f5c76ddcc51cdcd7cebfc8afff1f57c945a343bf970db3cef9a",
+    "skipped": [],
+    "url": "https://arxiv.org/html/2612.13882v1"
+  },
+  "id": "2612.13882",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "pdf": {
+    "bytes": 442607,
+    "previous": [
+      {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "version": null
+      }
+    ],
+    "sha256": "7ee22e5ffc64f349ef008361becef8d175dcd3b5b0aa29daeac94452de34d440",
+    "url": "https://arxiv.org/pdf/2612.13882v1"
+  },
+  "schema": 1,
+  "stamp": null,
+  "tex": {
+    "archive": {
+      "bytes": 15843,
+      "name": "arXiv-2612.13882v1.tar.gz",
+      "sha256": "797d999242043f8ca241eee372efa23fa81c2b7c56390dc9e08455ac1b005fa2"
+    },
+    "bytes": 47964,
+    "files": 2,
+    "sha256": "94b20b047cc92f2ada2952f140604b8f2f6e9d9ca09c9042cf81a0d9db5fad7a",
+    "url": "https://arxiv.org/src/2612.13882v1"
+  },
+  "title": "Real step maps: a Terras theorem and a map whose orbits almost all diverge",
+  "version": 1
+}

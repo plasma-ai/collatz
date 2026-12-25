@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T01:01:14Z
-updated: 2026-11-25T14:15:46Z
+updated: 2026-12-24T11:34:59Z
 ---
 
 # Affine word traces and the cost of an operator-norm bound
@@ -142,7 +142,7 @@ The finite remainder \(A<16384\), hence \(K<16384\), is closed
 only if the qualified Hercher all-period floor in the combined sketch
 is consumed. Its cited source proof and computation remain unverified.
 Without that input the remainder is owed. No fixed-defect, rank, run,
-or height bound is used, and L576/L587 are not exclusions.
+or height bound is used. The argument also leaves L576 and L587 unused.
 
 ## Why even the exact operator norm cannot prove (T)
 

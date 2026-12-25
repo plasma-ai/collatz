@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T21:11:00Z
-updated: 2026-10-22T02:27:14Z
+updated: 2026-12-24T11:34:59Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/one_defect_uck_rung
@@ -65,7 +65,7 @@ an actual cycle. The remaining exact condition is
 `D(C) | r_C + 3^{(m-1)k}(W/Delta)`. Hercher is applied to actual hits.
 L328 is consumed as width control, not as an assumed estimate on the
 conductor ratio; the new argument also consumes the initial 2-adic depth.
-L587 is open and is not consumed. All newly proved links remain tier 0.
+L587 has tier 0 and is unused here. All newly proved links remain tier 0.
 
 **Next family.** The
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/two_defect_circuit_words/_index|two-defect

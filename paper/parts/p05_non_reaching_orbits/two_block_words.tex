@@ -328,6 +328,36 @@ for every $m\ge1$. Since $x$ escapes, this bound together with
                          \fc_s(m)/m\to\infty.
 \]
 
+At $9/8$, Subbarao \cite[Proposition~7.1]{subbarao2026cycles}
+bounds how early a word or its complement can recur.
+He proves the converse to each divisibility test in
+\cite[\S6]{subbarao2026prediction}. Both tests hold for every
+ratio in \cref{def_rational_paths}. Take $0\le i<j$ and $m\ge1$.
+We need only the first $j+m$ steps of \eqref{two_block_words_path}
+with $h_0,\ldots,h_{j+m}$ positive integers. For the length-$m$ words starting
+at $i$ and $j$, which may overlap, we have
+\begin{equation}\label{ratio_exact_tests}
+ \begin{aligned}
+ \text{the two words agree}\quad
+     &\Longleftrightarrow\quad q^m\mid h_j-h_i,\\
+ \text{one complements the other}\quad
+     &\Longleftrightarrow\quad q^m\mid h_j+h_i+1 .
+ \end{aligned}
+\end{equation}
+Indeed, take $V$ to be the difference or shifted sum on
+the right. Write $V'$ for the same expression at $i+1,j+1$. Then
+\[
+ qV'=pV+(p-q)d,\qquad
+ d=s_j-s_i\quad\text{or}\quad s_j+s_i-1,
+\]
+respectively. If $q\mid V$, then $q\mid d$ since $\gcd(p-q,q)=1$.
+As $|d|\le1<q$, we have $d=0$. With $d=0$
+we have $q^m\mid V$ exactly when $q^{m-1}\mid V'$.
+Induction proves both assertions. Since the heights increase
+and $h_j+1\le(h_0+1)r^j$, the length-$m$ words starting at
+$0,\ldots,J$ are distinct up to complementation whenever
+$2(h_0+1)r^J\le q^m$. Only the first $J+m$ digits are needed.
+
 \begin{remark}[The one-sided condition]\label{rem_ratio_one_sided}
 In the preceding carry calculation, a positive $(9/8)$-path
 $(h_n,s_n)$ arises from the integer parts of a $Z_{9/8}$-number
@@ -462,3 +492,241 @@ partial map to study whether Collatz orbits avoid residue classes.
 Their branches are $3h/4$ for $h\equiv0\pmod4$ and $(9h+1)/8$ for
 $h\equiv7\pmod8$.
 \end{remark}
+
+\subsection{Predicting the next digit}
+\label{sec:ratio_predicting}
+
+Keep $p>q\ge2$ fixed and coprime. For a finite path of
+length $n$ we require positive integers $h_0,\ldots,h_n$
+and bits $s_0,\ldots,s_{n-1}$ satisfying
+\eqref{two_block_words_path} for $0\le i<n$.
+Let $P_n(k)$ count the distinct length-$k$
+factors of the $n$ digits, identifying a word with its
+bitwise complement. Write
+\[
+       c=\log_p q,\qquad H=\log_p(h_0+1),\qquad A=1/c .
+\]
+
+\begin{theorem}[Factors of a rational-base path]
+\label{ratio_factor_profile}
+Along any sequence of positive paths of lengths $n\to\infty$,
+with $h_0$ allowed to vary and $k/n\to\alpha\in(0,1)$, we have
+\begin{equation}\label{ratio_complement_count}
+ P_n(k)\ge \min\{n-k+1,cn-H\}-o(n).
+\end{equation}
+Along any subsequence on which two distinct starting positions
+give the same class, we have $P_n(k)\ge cn-H-o(n)$.
+On an infinite positive path the number of classes of length-$k$
+factors divided by $k$ tends to infinity as $k\to\infty$.
+\end{theorem}
+
+\begin{proof}
+We may assume $H\le cn$ and a repeated class. The
+$n-1$ bits $s_i+s_{i+1}\bmod2$ have exactly $P_n(k)$
+distinct factors of length $k-1$. A transition word
+and the initial bit determine the digits, and reversing
+the initial bit complements them all.
+
+Fix $0<\epsilon<\alpha/3$ and put $a=\lfloor\epsilon n\rfloor$.
+Apply \cref{factor_complexity_tiles} to these transitions
+on $[a,n-1)$ with cut size $a$ and test length $k-1$.
+There are $O_\epsilon(1)$ pieces. Counting each distinct
+transition word once, we find that their total length is at most
+$P_n(k)+2a-2$. Use the same cuts on $s_a,\ldots,s_{n-2}$.
+Equal transition pieces give equal or complementary digit
+pieces because all their internal transitions agree.
+
+Put $X_i=2h_i+1$. The update becomes
+$qX_{i+1}=pX_i+(p-q)(2s_i-1)$. For a digit word $W$
+of length $l$ put
+\[
+        C_W=\frac{p-q}{p^l}\sum_{i=0}^{l-1}
+                      (2W_i-1)q^i p^{l-1-i}.
+\]
+Complementing $W$ changes the sign. The numerator is
+prime to $p$ by its last term so $C_W\ne0$.
+The geometric sum gives $|C_W|<1$. For each distinct
+transition piece choose one of the corresponding digit
+pieces $W$ as its representative.
+Telescoping gives
+\[
+  (q/p)^{n-1-a}X_{n-1}
+       = X_a+\sum_t \sigma_t(q/p)^{t-a}C_{W(t)},
+\]
+where $t$ runs over the starts of the pieces,
+$W(t)$ is the representative and $\sigma_t=\pm1$.
+
+Pass to a subsequence fixing the numbers of terms and
+representatives, the representative index of each term and
+its sign. Apply \cref{separation_lemmas_several_primes} with
+the primes dividing $6pq$, $F_0=X_a$ and
+$F_1=(q/p)^{n-1-a}X_{n-1}$. The logarithmic heights are
+$O(n)$ and only these primes divide the denominators.
+Each summand has modulus at most one, exponentially small
+relative to $X_a\ge r^a$. Each representative of length $l$
+contributes at most $l\log_2 p$ once, since $C_W$ has
+denominator $p^l$ and modulus below one. At each prime
+$\ell\mid q$ we have
+$\nu_\ell(F_1)\ge(n-1-a)\nu_\ell(q)$. At every other prime
+$\nu_\ell(F_0)\ge0$. Thus \eqref{separation_lemmas_height} gives
+\[
+ (n-1-a)\log_2 q
+     \le \log_2 X_a+(P_n(k)+2a)\log_2 p+o(n).
+\]
+Since $X_a\le 2(h_0+1)r^a$, this gives
+$P_n(k)\ge cn-H-3a-o(n)$. Every subsequence admits this
+argument. Let $\epsilon$ tend to zero. For an infinite
+path apply \eqref{ratio_complement_count} to $n=Mk$
+for each fixed integer $M>1$, then let $M$ grow.
+\end{proof}
+
+A predictor starts in one of $S$ states. Before reading each bit
+it predicts that bit from its state. It then updates the state
+using the actual bit and the old state. Both functions are fixed
+throughout the word. A memory rule predicts the next bit from
+the last $m$ bits by a fixed function, with a constant prediction
+if $m=0$. For this rule we put $S=2^m$
+and leave the first $m$ bits unscored. In either case let $e$
+count the wrong predictions among the $n$ bits.
+
+\begin{theorem}[Errors in prediction]\label{ratio_predictor}
+Every positive path of length $n$ satisfies
+\begin{equation}\label{ratio_prediction_finite}
+ n+1<\big(A(S+H)+1\big)\frac{A^{e+1}-1}{A-1}.
+\end{equation}
+As $n\to\infty$ the following bounds hold even when the
+predictor and start vary with $n$.
+\begin{align}
+   e=O(1)&\quad\Longrightarrow\quad S+H\ge cn-o(n),
+                    \label{ratio_prediction_states}\\
+   S+H=o(n)&\quad\Longrightarrow\quad
+             \frac{e}{\ln(n/(S+H))}\to\infty .
+                    \label{ratio_prediction_errors}
+\end{align}
+For either predictor, \eqref{ratio_prediction_errors} also holds
+for $w_n(x_0)$ when $x_0,\ldots,x_{n-1}$ are pairwise distinct
+shortcut inputs and $H=\log_2(x_0+1)$.
+\end{theorem}
+
+\begin{proof}
+First adapt Subbarao's bound for a memory rule
+\cite[\S8]{subbarao2026prediction}. Let $[T,U)$ contain
+no errors and put $J=T+S$. If $U>J$, the states at some
+$i<j$ among $T,\ldots,J$ coincide. The next $U-J$ bits at
+those starts agree since both predictions continue to be
+correct.
+For a memory rule put $u=\min(m,U-J)$. Among the $S+1$ starts
+two have the same first $u$ bits, since $2^u\le S$. If $u=m$,
+correct predictions extend the agreement to $U-J$ bits.
+By \eqref{ratio_exact_tests},
+\[
+             q^{U-J}\le h_j-h_i<(h_0+1)r^J .
+\]
+Thus $U<A(T+S+H)$, also for $U\le J$. Split the word at
+its $e$ mistakes, allowing empty correct intervals. Begin
+at $T=0$ and take $U+1$ as the next start, ending at
+$n+1$. Iteration gives \eqref{ratio_prediction_finite}.
+
+At most $ke$ starting positions give length-$k$ factors
+containing an error. At every other position the starting
+state determines the factor. For a memory rule its first
+$\min(m,k)$ bits suffice.
+Thus
+\begin{equation}\label{ratio_mistake_count}
+                       P_n(k)\le S+ke.
+\end{equation}
+In \cref{ratio_factor_profile} use $k=\lfloor\alpha n\rfloor$
+for $0<\alpha<1-c$. With $e$ bounded let $\alpha$ tend
+to zero after taking limits to get \eqref{ratio_prediction_states}.
+
+Fix an integer $B>A$ and a bound $E$ on the number of
+errors. On a segment we inherit the state at its start. For a
+memory rule we can leave the first $m$ local bits unscored.
+If $[t,Bt)$ has at most $E$ errors, apply
+\eqref{ratio_prediction_states} to that segment. Its
+initial height satisfies $\log_p(h_t+1)\le H+(1-c)t$.
+Thus as $t\to\infty$,
+\[
+               S+H\ge (Bc-1)t-o(t).
+\]
+All sufficiently large powers $t$ of $B$ with $Bt\le n$
+and $t\ge2(S+H)/(Bc-1)$ must therefore give more than
+$E$ errors each. The number of disjoint intervals is
+$\log_B(n/(S+H))+O_E(1)$ when $S+H=o(n)$. Letting $E$
+grow proves \eqref{ratio_prediction_errors}.
+
+For the shortcut parities use intervals $[t,2t)$.
+Set $a=\log_2(3/2)<1$ and $b=(1+a)/2$. Since
+$x_t+1\le(3/2)^t(x_0+1)$, the starting height
+$\log_2 x_t$ is at most $bt$ for $t\ge H/(b-a)$.
+Choose $0<\alpha<1$ so small that $b+C(E+1)\alpha<1$,
+with $C$ from the proof of
+\cref{theorem_g_orbits_that_do_not_repeat}\textup{(2)}.
+If $S\le\lfloor\alpha t\rfloor=k$ and there are at
+most $E$ errors in the interval, the ordinary factor
+count is at most $(E+1)k$ by the same argument as in
+\eqref{ratio_mistake_count}.
+On any unbounded sequence of such intervals, the proof of
+\cref{theorem_g_orbits_that_do_not_repeat}\textup{(2)} applied
+with complexity bound $(E+1)k$ gives $1\le b+C(E+1)\alpha$,
+a contradiction. For all sufficiently large powers $t$ of two
+with $2t\le n$ and $t\ge\max\{H/(b-a),S/\alpha\}$, each interval
+therefore contains more than $E$ errors. There are
+$\log_2(n/(S+H))+O_E(1)$ such intervals. Let $E$ grow.
+\end{proof}
+
+Let $L$ denote the left shift and let $C(L)$ be a nonzero
+polynomial with integer coefficients. For $9/8$, Subbarao
+\cite[\S8]{subbarao2026prediction} shows that $C(L)s$ cannot
+be eventually constant on an infinite positive path. For every
+ratio in \cref{def_rational_paths} and any fixed target $d$,
+we have on any such path
+\[
+  \frac{\#\{0\le i<n:(C(L)s)_i\ne d\}}{\ln n}\to\infty .
+\]
+A noninteger target is missed at every position. For $d\in\Z$
+and $m=\deg C$, solving $(C(L)s)_i=d$ for $s_{i+m}$
+gives a rule using the preceding $m$ digits. Choose either bit
+when the solution is not a bit. Each error on the first $n+m$
+digits gives a failure of the equality among the first $n$
+positions, so \eqref{ratio_prediction_errors} applies.
+
+Subbarao's divisibility test and its zero case
+\cite[\S5]{subbarao2026prediction} also extend to every such
+ratio. Suppose $(C(L)s)_i=d$ for $t\le i<t+k$, with all
+shifted digits available. Applying $C(L)$ to
+\eqref{two_block_words_path} gives $q u_{i+1}=p u_i$ for
+$u_i=(C(L)h)_i+d$. Hence
+\[
+                    q^k\mid (C(L)h)_t+d .
+\]
+The dividend can vanish. Starting at $q^n$ gives $n$ zero
+digits. For $C(L)=qL-p$ and $d=0$, both $(C(L)s)_i$ and
+$(C(L)h)_i+d$ vanish for $0\le i<n-1$.
+
+\emph{The least possible start.}
+At $9/8$ a specified word of length $n\ge1$ requires
+\[
+            h_0\equiv-\sum_{i=0}^{n-1}8^i9^{-i-1}s_i
+                                  \pmod{8^n}.
+\]
+Reducing modulo $8^j$ for $1\le j\le n$ gives precisely the
+integrality condition for $h_j$, so the congruence suffices.
+The $2^n$ classes are distinct since each height allows at most
+one digit. Let $m_n$ be the least positive representative among
+them. The first residue condition gives $m_n\ge7$.
+Among shortcut starts that follow $n$ blocks from $\{110,101\}$
+and end at an odd integer, the least is $2m_n-5$ by the block
+calculation in the proof of \cref{prop_two_block_bijection}.
+
+Subbarao \cite[\S7.2]{subbarao2026cycles} gives
+$m_{16}=891711488$ and verifies the minima at every depth from
+one through sixteen in \cite[\S\S9--10]{subbarao2026prediction}.
+One can check $m_{16}$ by taking the least positive residue in
+the display for each word. As Subbarao observes
+\cite[\S11]{subbarao2026prediction}, the minima tend to infinity
+exactly when there is no infinite positive $(9/8)$-path.
+Indeed, every longer path gives a shorter prefix, so the minima
+are nondecreasing. An infinite path bounds them by its start.
+Conversely, bounded minima give one start with arbitrarily long
+prefixes, and all its digits are forced.

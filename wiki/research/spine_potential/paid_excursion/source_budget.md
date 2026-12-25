@@ -4,7 +4,7 @@ desc: "Exact refutation of the two-thirds source price and the remaining calibra
 tags: []
 sources: []
 created: 2026-10-28T02:25:59Z
-updated: 2026-10-28T11:08:13Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # research/spine_potential/paid_excursion/source_budget
@@ -42,7 +42,10 @@ finite-optimum examples and every retained L8988 witness. The comparisons
 are exact fortieth powers, not floating-point estimates. This price
 dominates K_(2/3), so finite passes of that price transfer to it. L8989's
 clock-one source-linear estimate remains open and implies SC_(1/40)
-where it holds. There is no general original-source upper certificate.
+where it holds. L8989, L8995 and L8996 each imply the
+[[theory/spine_potential/paid_excursion/L9002_clock_free_source_price/_index|clock-free price L9002]], by
+[[theory/spine_potential/paid_excursion/L15002_uniform_prices_imply_clock_free_price/_index|L15002 (tier 0), which removes the clock from a uniform price]].
+There is no general original-source upper certificate.
 
 The [[theory/spine_potential/paid_excursion/L9015_calibrated_cofactor_constant_lower_bound/_index|cofactor witness]]
 requires C>28.977338 for S_(1/40): its original is 2^3988*407-1 and

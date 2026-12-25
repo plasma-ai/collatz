@@ -23,10 +23,16 @@ In \cref{theorem_h_cycles} we consider products of two lower Christoffel
 words in which both blocks occur, in any order. Their slopes are Farey
 neighbors on the same side of $\log_3 2$. For each block we sum the
 weights of all its occurrences. The two sums give a lower bound on the
-reduced denominator of the return. A separate argument shows that
+reduced denominator of the return. In \cref{cycles_same_side} we
+give Subbarao's exclusion for two or more distinct slopes on
+one side of $\log_3 2$ and estimate the denominator in terms of
+the longest block. A separate argument shows that
 if the odd sites of a positive integer cycle lie in some $[m,2m]$
 with $m>0$, the cycle is $\{1,2\}$. Another positive integer cycle
 would refute \cref{collatz_conjecture}. Its existence remains open.
+Under the Hecke zero hypothesis in \cref{cyc_sub_prescribed},
+we count the possible denominators of the least point of
+a rational cycle with a prescribed reduced numerator.
 
 \subsection{A return of prescribed length}
 
@@ -553,6 +559,180 @@ point for a return after four steps with this word would have to be
 The exclusion applies to rotations of the entire product. For the
 effect of rotating only one block, see \cref{rem_cycles_sharpness}.
 
+\subsection{Christoffel words with slopes on one side of the critical value}\label{cycles_same_side}
+
+The Farey condition gives a bound in terms of the two parent
+denominators. For exclusion alone we can dispense with that
+condition and allow two or more distinct slopes. Subbarao
+\cite[Theorem~1.1 and Lemma~3.1]{subbarao2026cycles} observed that
+in a factor crossing several lower words only the initial suffix
+can round the count up, and only the final prefix can round it
+down. Upper words reverse the roles.
+
+\begin{theorem}[Subbarao]\label{cycles_mixed_tiles}
+Let $w$ be a concatenation of lower Christoffel words or a
+concatenation of upper Christoffel words. Suppose that at least two
+distinct slopes occur and that all slopes are strictly on the same
+side of $\lambda=\log_3 2$. Then $q(w)\ge5$. No rotation of $w$
+is an integer cycle word for $T$ or $T_{-1}$, even if the word
+covers several laps.
+\end{theorem}
+
+\begin{proof}
+Consider any factor of length $r$ in the periodic repetition of
+$w$. Write $j$ for its number of ones. We claim that
+\begin{equation}\label{cycles_tile_score}
+ \begin{array}{ll}
+ j\le\lceil r\lambda\rceil &\text{if all slopes are below }\lambda,\\
+ j\ge\lfloor r\lambda\rfloor &\text{if all slopes are above }\lambda.
+ \end{array}
+\end{equation}
+Inside a block of slope $p$ the count differs from $rp$ by less
+than one, by taking differences of floors or ceilings. Across a
+join, a suffix of length $u$ of a lower word has $\lceil up\rceil$
+ones and a prefix of length $v$ of the last word has
+$\lfloor vp'\rfloor$ ones, where $p'$ is its slope. All intervening
+blocks contribute exactly length times slope. Only the suffix can
+round up and only the prefix can round down. Upper words interchange
+these roles. This proves \eqref{cycles_tile_score}.
+
+The numerator is positive. Below $\lambda$ the return is positive
+and no rising block occurs. Above $\lambda$ it is negative and no
+fall occurs. By \cref{lem_rising_cycles} an integer return would
+therefore have to lie on the cycle through $1$, $-1$ or $-5$.
+Its slope lies strictly between the extreme block slopes, excluding
+a constant word. An alternating word would require a block of slope
+in $(1/2,\lambda)$. Such a lower word starts with zero and has more
+ones than zeros, so it contains $11$. For the cycle through $-5$ a
+block would have slope in $(\lambda,2/3)$. Its first three floor
+counts are $0,1,1$, forcing $010$, absent from the repetition of
+$110$. Reversing the blocks gives the same forbidden factors for
+upper words. By \cref{lem_cycles_cycle_equation}, the denominator
+is prime to six and unchanged by rotation, and negation transfers
+the exclusion to $T_{-1}$.
+\end{proof}
+
+For example, $001$ and $01011$ have slopes $1/3$ and $3/5$.
+Since $|3\cdot3-5\cdot1|=4$, the slopes are not Farey neighbors.
+Their numerators are $4$ and $58$, respectively. The product
+$00101011$ gives the return
+\[
+                \frac{3^3\cdot4+2^3\cdot58}{2^8-3^4}
+                =\frac{572}{175}.
+\]
+The theorem excludes integral returns for every ordering and
+all positive multiplicities of these two blocks.
+
+\begin{proposition}[Length of the longest block]\label{cycles_longest_tile}
+Under the hypotheses of \cref{cycles_mixed_tiles}, let $L$ be the
+largest block length and $r=\lfloor(L-1)/2\rfloor$. Then
+\[
+                       q(w)\gg 2^r L^{-5.12}.
+\]
+There is also an elementary bound, with an explicit constant,
+\[
+                       q(w)\ge \frac{2^{r/2}}{\sqrt{14}\,L}.
+\]
+\end{proposition}
+
+\begin{proof}
+We use Subbarao's comparison of heights
+\cite[Theorem~6.1]{subbarao2026cycles}. For the first bound we
+estimate every contraction directly by \cref{lem_irrationality_log3_2}.
+Subbarao gives the elementary estimate for lower words by
+isolating a possible weak contraction. We include upper words.
+
+Write $q=q(w)$ and let $Z$ be the largest absolute value at a
+boundary between blocks. On a positive cycle follow the steps
+forward. On a negative cycle follow them backward, retaining the
+prescribed bits. On magnitudes a block $v$ with length $l$ and
+weight $k$ acts in the chosen direction by
+\[
+ z\longmapsto(1-\eta)z+c,\qquad
+ Q=\max(2^l,3^k),\quad
+ \eta=|2^l-3^k|/Q,\quad c=N(v)/Q.
+\]
+Every partial multiplier is less than three by \eqref{cycles_tile_score},
+applied in the forward or reverse direction as appropriate. An
+additive term at a single step is at most $1/2$ forward or $1/3$
+backward. Hence $0\le c\le2L$, and every site has magnitude at most
+$3Z+2L$. For lower words the latter bound improves to $Z+2L$.
+Indeed, a forward prefix uses a floor at a slope below $\lambda$,
+and a reverse prefix uses the inverse of a suffix with a ceiling
+at a slope above $\lambda$. Both multipliers are at most one.
+
+A block entering a maximizing boundary gives
+$Z\le2L/\min\eta$. Since
+\[
+ \eta=1-3^{-|k-\lambda l|}\gg L^{-4.12},
+\]
+all site magnitudes are $O(L^{5.12})$. A longest block has no
+proper nonempty prefix equal to a suffix. Their counts at every
+proper length differ by one because the length and weight are
+coprime. Hence its first $L$ sites are distinct, since a repetition
+would give a shorter period on the entire rational cycle. For
+$L\ge3$ there are $L-r+1>r+1$ factors of length $r$ in this block
+and at most $r+1$ distinct ones, by the rounding argument in
+\cref{lem_rising_cycles}. At the starts of two equal factors the
+sites differ by at least $2^r/q$. Indeed their difference times
+$q$ is an integer divisible by $2^r$, by subtracting the affine
+formulas. All sites have one sign, giving the first bound.
+
+For the elementary bound we refine the intercept estimate. Put
+$B=2L$ for lower words and $B=L/2$ for upper words. Then
+$c\le B$. Indeed, in a complete upper word, the multiplier after
+each additive term is at most one. In forward order it comes from
+a suffix with a floor count below the critical slope. In reverse
+order it is the inverse of the multiplier of a prefix with a
+ceiling count above that slope. Thus $Z\le B/\min\eta$.
+
+Call a block exceptional if $\eta<1/(3qL)$. For such a block
+\[
+ |l\ln2-k\ln3|=-\ln(1-\eta)\le\frac{\eta}{1-\eta}<\frac1{2L}.
+\]
+Two exceptional slopes would have
+$|l_1 k_2-l_2 k_1|\ln3<1$, so there is at most one exceptional
+word. Its slope is extremal, since its distance from $\lambda$ is
+less than $1/(2lL)$ and every other slope differs from it by at
+least $1/(lL)$.
+
+Two exceptional copies cannot be consecutive. Their entry
+magnitudes in the chosen direction differ by at most
+$\max(c,\eta Z)\le B$, since their $\eta$ is minimal. Equal entries
+would give a period of that block length and hence its extreme
+slope for the entire word. Unequal entries differ by at least
+$Q/q$. For forward entries we use divisibility by $2^l$ and for
+backward entries by $3^k$, after clearing $q$. Indeed,
+multiplying the difference of the starting sites by $3^k$ gives
+$2^l$ times the difference of the final sites. But $Q/q>3L$
+since $1/Q\le\eta$.
+
+Of the last two blocks entering a maximizing boundary, at least one
+is therefore nonexceptional. Their composite gives
+\[
+ Z\le(1-1/(3qL))Z+2B,\qquad Z\le6qLB.
+\]
+For lower words the site magnitudes are at most $Z+2L\le12qL^2+2L$.
+For upper words the bound is $3Z+2L\le9qL^2+2L$. Thus the repeated
+factors give $2^r\le14q^2 L^2$.
+For $L\le2$ both conclusions follow from $q\ge1$.
+\end{proof}
+
+For fixed positive odd $d$, only finitely many blocks can occur
+in such a product giving an integer return for $T_d$. Indeed,
+$q(w)\mid d$ by \cref{lem_cycles_cycle_equation}. Since
+$2r\ge L-2$, the elementary bound in \cref{cycles_longest_tile}
+gives
+\[
+             L\le 4\log_2 d+4\log_2 L+2\log_2 14+2.
+\]
+In particular $L\ll\log(2d)$. Substituting this estimate in the
+stronger bound from the same proposition gives
+\[
+             L\le 2\log_2 d+10.24\log_2\log_2(2d)+O(1).
+\]
+Neither estimate bounds the number of times a block may occur.
+
 \subsection{A single Christoffel word}
 
 At the Farey split of a single Christoffel word, the determinant
@@ -642,6 +822,458 @@ matching signs, $\{0,01\}$ with both values $+1$ and $\{1,011\}$ with
 both values $-1$. Each pair consists of Farey neighbors. Reversing
 each word gives the corresponding upper pairs.
 \end{remark}
+
+\subsection{The sums of consecutive gaps}
+
+When the ones lie at positions $\lfloor t\ell/k\rfloor$, a sum
+of $h$ consecutive gaps is a difference of two floors. Such sums
+take at most two values, and the smaller may occur at all but
+one starting position. In an integer cycle, how many of these
+sums must differ from the floor of their mean?
+
+Let $2\le k<\ell<2k$. Write the successive gaps as
+$e_0,\ldots,e_{k-1}$, with sum $\ell$, and repeat them periodically
+in both directions. Put
+\[
+ E_t=\left\lfloor\frac{t\ell}{k}\right\rfloor,\qquad
+ a_t=E_{t+1}-E_t,\qquad p_t=t\ell\bmod k\ \in\{0,\ldots,k-1\}.
+\]
+Choose $k$-periodic integers $d_t$ such that
+\[
+       e_t=a_t+d_{t+1}-d_t,\qquad
+       R=\max_t d_t-\min_t d_t .
+\]
+Thus the ones occupy the positions $E_t+d_t$, up to translation.
+The range $R$ measures the variation of these displacements. For $1\le h<k$ set
+\[
+ b=\left\lfloor\frac{h\ell}{k}\right\rfloor,\qquad
+ \nu=h\ell-kb,\qquad
+ J_h=\#\left\{0\le t<k:\sum_{i=t-h}^{t-1}e_i\ne b\right\}.
+\]
+For instance, if $d_t=0$ for every $t$, then $J_h=\nu$.
+
+\begin{theorem}[Sums of consecutive gaps]\label{cycles_windows}
+Suppose the gaps are positive and their word is primitive.
+Let $q$ be the reduced denominator of the corresponding rational
+return. For every $1\le h<k$ we have
+\begin{equation}\label{cycles_window_bound}
+  J_h\ge1,\qquad
+  \log_2 q>
+       \frac{k\log_2 3}{J_h}-R-\log_2 J_h
+          -13.3\log_2(2k)-3 .
+\end{equation}
+The range also satisfies
+\[
+ R+1\le J_h+
+    \begin{cases}
+       \nu &(\nu>0),\\
+       \gcd(h,k)-1&(\nu=0).
+    \end{cases}
+\]
+In particular, for an integer return with coprime $k,\ell$,
+take $h\ell\equiv1\pmod k$. Then
+\[
+                J_h\ge\sqrt{k\log_2 3}-O(\log k).
+\]
+For integer returns with primitive positive gaps and $R=O(\log k)$
+we have
+$J_h\gg k/\log k$ at every length $1\le h<k$, with no
+coprimality assumption.
+\end{theorem}
+
+We compare odd sites separated by $h$ consecutive gaps.
+The same comparison will apply to formal gap lists, in which
+some entries can be zero or negative. Such a list need not
+describe a parity word. The cyclic equations
+\[
+       2^{e_t}x_{t+1}=3x_t+1,\qquad x_{t+k}=x_t,
+\]
+still have a unique rational solution. Indeed, with
+$D=2^\ell-3^k$ and $U=\max(2^\ell,3^k)$, iteration gives
+\begin{equation}\label{cycles_formal_return}
+      Dx_t=\sum_{i=0}^{k-1}3^{k-1-i}
+              2^{E_{t+i}-E_t+d_{t+i}-d_t}.
+\end{equation}
+Write $q$ for the odd part of the reduced denominator of $x_t$.
+It divides $|D|$ and is independent of $t$, since $3\nmid D$
+and the recurrence preserves the factors prime to six.
+For positive gaps all $x_t$ are odd rationals with odd denominator,
+and $q$ agrees with $q(w)$ for the binary word $w$ of these gaps.
+
+\begin{lemma}[A difference of two returns]\label{cycles_difference}
+Put $\chi_t=1$ if $p_t<\nu$ and $\chi_t=0$ otherwise. Choose a
+power $c$ of two that makes each $B_t$ below an integer. Put
+\[
+  B_t=c\bigl(2^{d_t}-2^{d_{t-h}-\chi_t}\bigr),\qquad
+  v_t=c\bigl(2^{d_t}x_t-2^{d_{t-h}-\chi_t}x_{t-h}\bigr).
+\]
+Mark every $t$ with $B_t\ne0$ on the circle of $k$ positions.
+We may mark additional positions. Let $G$ be the distance from
+one mark to the next, ending at $s$, with $G=k$ for a single
+mark. Put $m=k-G$ and $W=\sum_{t=0}^{k-1}\max(B_t,0)$. Then
+\begin{equation}\label{cycles_cut_sum}
+ Dv_s=3^{G-1}M,\qquad
+ M=\sum_{i=0}^m B_{s+i}\,3^{m-i}2^{E_{s+i}-E_s}.
+\end{equation}
+The odd part $Q$ of the reduced denominator of $v_s$ satisfies
+\begin{equation}\label{cycles_cut_denominator}
+         Q=\frac{|D|}{\gcd(|D|,M)}
+          =\frac{q}{\gcd(q,2^b-3^h)} .
+\end{equation}
+In particular $Q=q$ if $\nu=1$. Whenever $v_s\ne0$ we have
+\begin{equation}\label{cycles_gap_price}
+                 q\ge Q>\frac{3^G|D|}{2WU}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Write $u_t=2^{d_t}x_t$. The equation for $x_t$ becomes
+$2^{a_t}u_{t+1}=3u_t+2^{d_t}$. Since
+\[
+ E_{t-h}=E_t-b-\chi_t,\qquad
+ a_{t-h}=a_t+\chi_t-\chi_{t+1},
+\]
+subtracting the shifted equation with the factor $2^{-\chi_t}$
+and multiplying by $c$ gives
+\[
+              2^{a_t}v_{t+1}=3v_t+B_t .
+\]
+Iterate once around the circle starting at $s$. The last $G-1$
+terms vanish by the choice of marks, giving \eqref{cycles_cut_sum}.
+Since $D$ is prime to six, this proves the first formula for $Q$.
+For the second, iterate the equation for $u_t$ through $h$ steps.
+Modulo the dyadic rationals $\Z[1/2]$ we have
+\[
+       3^h u_{s-h}\equiv 2^{b+\chi_s}u_s,\qquad
+       3^h v_s\equiv c(3^h-2^b)u_s .
+\]
+Adding a dyadic rational preserves the odd part of a denominator,
+as does multiplication by a power of two. Since $3\nmid D$, the
+second identity gives \eqref{cycles_cut_denominator}. Modulo
+$\gcd(q,2^b-3^h)$ we have
+\[
+         2^{kb}\equiv3^{kh}\equiv 2^{h\ell}.
+\]
+At $\nu=1$ this forces the divisor to equal one.
+
+The sum $\sum_t B_t=c\sum_{\chi_t=1}2^{d_{t-h}-1}$ over a period
+is nonnegative. Thus the positive coefficients have total mass
+$W$, and the negative ones have absolute mass at most $W$. Since
+\[
+ 3^{m-i}2^{E_{s+i}-E_s}
+     <2\cdot3^{m-i}2^{i\ell/k}\le 2U/3^G ,
+\]
+bounding the two signs separately gives
+$|D|\le Q|M|<2QWU/3^G$ whenever $v_s\ne0$.
+\end{proof}
+
+\begin{proof}[Proof of \cref{cycles_windows}]
+The sum of the preceding $h$ gaps is $b+\chi_t+d_t-d_{t-h}$.
+Thus the $J_h$ exceptional positions are exactly those with
+$B_t\ne0$. If there were none, subtracting successive sums would
+give $e_t=e_{t-h}$ for every $t$, contrary to primitivity.
+
+For positive gaps, $e_t=\nu_2(3x_t+1)$, so $x_t$ determines
+the next gap and the next state. The $k$ states are distinct by
+primitivity. Since each has valuation zero at two, two of them
+cannot agree up to a power of two. Consequently $v_s\ne0$ for
+every $s$.
+
+Take $c=2^{1-\min_t d_t}$. Then $W\le J_h2^{R+1}$. Mark only
+the exceptional positions and use a largest gap, so that
+$G\ge k/J_h$. By Rhin \cite[Proposition, (7), p.~160]{rhin1987},
+\begin{equation}\label{cycles_rhin_gap}
+ \left|\ell\ln2-k\ln3\right|\ge\ell^{-13.3},\qquad
+ \frac{|D|}{U}=1-\exp(-|\ell\ln2-k\ln3|)
+                  >\frac{1}{2(2k)^{13.3}} .
+\end{equation}
+The second inequality follows from $1-e^{-x}\ge x/(1+x)$ for
+$x\ge0$. Substitution in \eqref{cycles_gap_price} proves
+\eqref{cycles_window_bound}.
+
+Suppose $\nu>0$. Following the indices in steps of $h$ modulo $k$
+gives one or more cycles. In a cycle of $j$ steps,
+\[
+ \sum \chi_t=j\ell h/k-jb=j\nu/k>0
+\]
+by the identity for $E_{t-h}$. Cut each cycle just before every
+$t$ with $\chi_t=1$ or $B_t\ne0$. The values $d_t$ are constant
+on each piece. There are at most $\nu+J_h$ pieces in all. In the
+original time order $d_{t+1}\ge d_t-1$ because $e_t\ge1$ and
+$a_t\le2$. Hence every integer between the minimum and maximum
+occurs, proving $R+1\le J_h+\nu$. If $\nu=0$, the same cuts may
+leave some cycles intact. Each contributes one constant piece,
+and at most $\gcd(h,k)-1$ cycles are intact since $J_h>0$.
+
+At $\nu=1$ and $q=1$ we obtain
+\[
+             k\log_2 3<J_h^2+O(J_h\log k),
+\]
+which gives the square root bound. For $R=O(\log k)$ and $q=1$,
+\eqref{cycles_window_bound} gives the last assertion directly.
+\end{proof}
+
+\subsection{Moving the ones of a Christoffel word}
+
+Suppose now that $4\le k<\ell<2k$ and $\gcd(k,\ell)=1$.
+By \cref{cor_single_christoffel}, the upper Christoffel word has
+ones at $E_0,\ldots,E_{k-1}$. Move the one at $E_t$ to $E_t+d_t$,
+with the positions read cyclically modulo $\ell$. A move across
+zero is allowed. Translating all positions by the same amount
+does not affect the gaps. We keep the original order of the labels,
+even in the formal calculation where some gaps can be nonpositive.
+
+\begin{theorem}[Moving one or two units]\label{cycles_two_units}
+Suppose $1\le\sum_{t=0}^{k-1}|d_t|\le2$. Let $q$ be the odd part
+of the reduced denominator of $x_t$ in \eqref{cycles_formal_return}.
+Then
+\[
+              q>\frac{3^{\lceil k/5\rceil}}{28(2k)^{13.3}} .
+\]
+For positive gaps, $q>1$ in every case. Thus no integer cycle of
+either sign has these gaps. For formal lists, $q=1$ occurs only
+at $(k,\ell)=(5,8)$, exactly as follows. Each row gives all the
+nonzero displacements.
+\[
+\begin{array}{c@{\qquad}c@{\qquad}r}
+ \text{displacements}&(e_0,e_1,e_2,e_3,e_4)&x_0\\ \hline
+ d_1=2           &(3,0,1,2,2)&37\\
+ d_0=1,\ d_2=-1  &(0,1,2,2,3)&14\\
+ d_1=-1,\ d_2=1  &(0,4,0,2,2)&28\\
+ d_1=d_4=-1      &(0,3,1,1,3)&20\\
+ d_2=d_4=1       &(1,3,0,3,1)&35
+\end{array}
+\]
+\end{theorem}
+
+We treat a single displacement of arbitrary magnitude and a pair
+of unit displacements separately. Call a positive displacement a
+raise and a negative one a lowering. In both cases choose $h$ with
+$h\ell\equiv1\pmod k$.
+The phases $p_t$ now run through $0,\ldots,k-1$ once, and
+$p_{t-h}=p_t-1\bmod k$. We write $\beta_{p_t}=B_t$ in
+\cref{cycles_difference}. The factor $2^{-\chi_t}$ is $1/2$
+at phase zero and one elsewhere.
+
+\begin{lemma}[One displacement]\label{cycles_one_shift}
+Suppose just one $d_t$ is nonzero, with value $\delta$ and
+phase $p$. Put $\mu=|\delta|$. Mark the times with phases
+$0,p,p+1\bmod k$ and take a largest gap $G$. Then
+\[
+        q>\frac{3^G|D|}{2(2^{\mu+1}-1)U},
+        \qquad G\ge\lceil k/3\rceil .
+\]
+\end{lemma}
+
+\begin{proof}
+Put $z=2(2^\delta-1)$ and let $\eta$ be one if $p=k-1$ and zero
+otherwise. Before clearing denominators, take $c=2$. The contributions
+to $\beta$ at phases $0,p,p+1\bmod k$ are respectively
+\[
+                   1,\quad z,\quad -2^{-\eta}z .
+\]
+Add the entries at coincident phases. On a raise they are integers.
+On a lowering multiply $c$ and all the entries by $2^{\mu-1+\eta}$.
+The positive mass is at most $1+z$ on a raise and at most
+$2^{\mu-1+\eta}+(2^\mu-1)$ on a lowering. Thus
+$W\le 2^{\mu+1}-1$.
+
+It remains to show $M\ne0$ in \eqref{cycles_cut_sum}.
+Represent the phases $0,p,p+1\bmod k$ by their times in $[s,s+m]$,
+allowing repetitions. The time at phase zero is a multiple of $k$.
+Divide each weight by the weight at phase zero. At offset $i$
+from this time the weight becomes
+\[
+                  V_i=2^{\lfloor i\ell/k\rfloor}3^{-i},
+\]
+also for $i<0$. If $j,r$ are the offsets at $p,p+1\bmod k$,
+vanishing would give
+\begin{equation}\label{cycles_one_equality}
+                   V_j-2^{-\eta}V_r=-1/z.
+\end{equation}
+For $\mu\ge3$ the reduced denominator on the right contains
+$2^\mu-1$, which is seven modulo eight and hence cannot be a
+power of three. This is impossible on the left.
+
+Suppose $\mu=1$ or $2$. The offsets are distinct. The two
+exponents of two are also distinct. Indeed, the floors are
+strictly increasing, and if $\eta=1$ then $r=0$ and no floor
+equals $-1$. Taking valuations at three and two in
+\eqref{cycles_one_equality} gives
+\[
+ \max(j,r)=\mu-1,\qquad
+ \min\left(\left\lfloor\frac{j\ell}{k}\right\rfloor,
+           \left\lfloor\frac{r\ell}{k}\right\rfloor-\eta\right)
+   =\begin{cases}
+       \mu-1&(\delta<0),\\
+       -1&(\delta>0).
+     \end{cases}
+\]
+On a lowering the smaller offset is at most $\mu-2$, so its
+floor is less than $\mu-1$. On a raise we must have $\eta=1$,
+$r=0$ and $j>0$. This forces $\mu=2$ and $j=1$. But
+$V_1-1/2=1/6$ and $-1/z=-1/6$. The bound follows from
+\eqref{cycles_gap_price}.
+\end{proof}
+
+\begin{corollary}[A displacement at a convergent]\label{cycles_single_cf}
+Suppose $\ell/k$ is a continued fraction convergent to $\log_2 3$.
+Let $k_-$ and $k_+$ be the preceding and following denominators.
+For a single displacement of magnitude $\mu\ge1$ we have $q>1$
+whenever
+\[
+          16\cdot 2^\mu k_+
+                  \le 3^{\max\{k/3,(k-k_-)/2\}} .
+\]
+\end{corollary}
+
+\begin{proof}
+The determinant identity for consecutive convergents gives
+$h\equiv\pm k_-\pmod k$. Hence one arc between the times at
+$p$ and $p+1\bmod k$ has length $k-k_-$. The mark at phase zero
+can split it at most once. Also the continued fraction bounds give
+\[
+ |\ell\ln2-k\ln3|>\frac{\ln2}{k+k_+},\qquad
+ \frac{|D|}{U}>\frac{\ln2}{2k_++\ln2}>\frac{1}{4k_+}.
+\]
+Here we used $1-e^{-x}\ge x/(1+x)$ and $\ln2>2/3$.
+Now apply \cref{cycles_one_shift}.
+\end{proof}
+
+\begin{lemma}[Two displaced positions]\label{cycles_two_shifts}
+Suppose exactly two of the $d_t$ are nonzero, each of magnitude
+one. Take $c=4$ and mark the times with $B_t\ne0$. For any gap
+between successive marks, the integer $M$ in
+\eqref{cycles_cut_sum} is nonzero. Consequently
+\[
+                     q>\frac{3^{\lceil k/5\rceil}|D|}{14U}.
+\]
+\end{lemma}
+
+\begin{proof}
+Before either displacement, $\beta_0=2$ and all other coefficients
+vanish. A displacement of $+1$ or $-1$ at phase $p$ adds $4$ or
+$-2$, respectively, to $\beta_p$. Add the opposite amount at phase
+$p+1$, except that for $p=k-1$ we add half the opposite amount at
+phase zero. There are at most five marks. The coefficient sum is
+$2$ if phase $k-1$ is unchanged, $4$ for a raise there and $1$
+for a lowering there. Thus at least one mark remains.
+
+Assume $M=0$. A single term cannot vanish. Put $a=\ell-k$.
+In increasing time order the phase advances by $a$ modulo $k$.
+The exponent of two in the weight increases by one at a step
+without a wrap and by two at a wrap. Let $F$ and $L$ be the
+first and last marked phases on the arc $[s,s+m]$.
+
+\smallskip
+\noindent\emph{The first and last terms.}
+Only $\beta_0$ can be odd, and reaching phase zero requires a
+wrap. Thus every term after the first is divisible by four,
+and every term at offset at least two is divisible by eight.
+Since $|\beta_p|\le7$, reduction modulo eight forces
+\[
+                       \beta_F=\pm4 .
+\]
+The next time must be marked. Its phase $C$ satisfies either
+$C=F+a<k$ with $\beta_C\equiv2\pmod4$, or $C=0$ with $\beta_0$ odd.
+
+At the other end, reduction modulo three forces
+$\beta_L\in\{3,6,-6\}$. Reduction modulo nine then requires
+the preceding time to be marked. With phase $P=L-a\bmod k$
+and exponent increment $e$ on the step into $L$, we obtain
+\begin{equation}\label{cycles_last_test}
+                 \beta_P+2^e\beta_L/3\equiv0\pmod3 .
+\end{equation}
+In particular $3\nmid\beta_P$. With at least three marks we have
+$C\ne L$, and with at least four we also have $C\ne P$.
+
+\smallskip
+\noindent\emph{Case 1. The last phase is nonzero.}
+The two changes must be at consecutive phases $u,u+1$ with
+opposite signs, giving $L=u+1$. If $1\le u\le k-3$, then
+$\beta_0=2$ and the other marks are at $u,u+1,u+2$.
+The phase $u+2$ cannot come first, since there is no larger
+mark and $\beta_0$ is even. Thus $F=u$ and the coefficients at
+the three phases are $4,-6,2$. The first test gives $C=u+2$,
+so $a=2$ and $P=u-1$. This is unmarked unless $u=1$, when
+\eqref{cycles_last_test} fails since $2-4\not\equiv0\pmod3$.
+
+For $u=0$ the lists at $0,1,2$ are $(6,-6,2)$ and $(0,6,-4)$.
+Neither allows the required first two terms. For $u=k-2$ the
+lists at $0,k-2,k-1$ are $(0,-2,6)$ and $(3,4,-6)$. Only the
+second permits $F=k-2$. Then $C=0$, forcing $a=2$, so $P=k-3$
+is unmarked.
+
+\smallskip
+\noindent\emph{Case 2. The last phase is zero and $\beta_0=3$.}
+There is a lowering at $k-1$ and another change at some
+$1\le u\le k-2$. For $u=k-2$ a lowering there leaves no
+coefficient of absolute value four. A raise gives $(3,4,-6)$
+at $0,k-2,k-1$, so $C=k-1$, $a=1$ and $\beta_P=-6$, contrary
+to \eqref{cycles_last_test}.
+
+For $u\le k-3$ we must raise at $u$ to obtain a coefficient
+of absolute value four. The list at $0,u,u+1,k-1$ is
+$(3,4,-4,-2)$. Thus $C=k-1$ and $P=k-a=F+1$. If $F=u+1$,
+then $P=u+2$ is unmarked or coincides with $C$. If $F=u$,
+the four marked offsets $0,1,m-1,m$ have coefficients
+$4,-2,-4,3$. The last two terms cancel because the last step
+wraps. The first two sum to $8\cdot3^{m-1}$, again impossible.
+
+\smallskip
+\noindent\emph{Case 3. The last phase is zero and $\beta_0=6$.}
+There is a raise at zero and a change at $1\le u\le k-2$.
+For $u=1$ the lists at $0,1,2$ are $(6,0,-4)$ and $(6,-6,2)$.
+Neither passes the first test. For $u\ge2$ a raise at $u$ leaves
+no choice for $C$. A lowering gives $(6,-4,-2,2)$ at $0,1,u,u+1$.
+Thus $F=1$ and $C=1+a$. Of the phases $u,u+1$, only $P=u$
+satisfies $\beta_P+8\equiv0\pmod3$. Thus $k-a=u$ and $C=u+1$,
+which gives $a=u=k-a$, contrary to $\gcd(a,k)=1$.
+
+This excludes every possible last coefficient. If there is a
+lowering at phase $k-1$, the positive mass is at most $2+1+4=7$.
+Otherwise all coefficients are even and the positive mass is at
+most $2+4+4=10$. In this case we may halve $c$, since this halves
+$M$ and leaves the marks unchanged. Thus $W\le7$ is available in
+both cases. Use a largest gap in \eqref{cycles_gap_price}.
+\end{proof}
+
+\begin{proof}[Proof of \cref{cycles_two_units}]
+Both \cref{cycles_one_shift,cycles_two_shifts} give
+\[
+                q>\frac{3^{\lceil k/5\rceil}|D|}{14U}.
+\]
+Apply \eqref{cycles_rhin_gap}. For $k\ge424$ the bound exceeds
+one, since
+\[
+             3^{k/5}>28(2k)^{13.3}.
+\]
+At $k=424$, raising both sides to the tenth power gives
+$3^{848}>28^{10}\cdot848^{133}$. For $k\ge424$ the logarithmic
+derivative of the ratio is $(\ln3)/5-13.3/k>0$.
+
+For $4\le k<424$ retain just the coprime pairs with
+$3^{\lceil k/5\rceil}|D|\le14U$. There are 37 pairs. They comprise
+all those with $k\le10$ in the stated range and
+\[
+\begin{gathered}
+ (11,17),\ (11,18),\ (12,19),\ (13,20),\ (13,21),\\
+ (14,23),\ (15,23),\ (17,27),\ (19,30).
+\end{gathered}
+\]
+For each pair run through the $4k$ single displacements by
+$\pm1,\pm2$ and the $4\binom{k}{2}$ signed pairs of unit
+displacements. By \eqref{cycles_formal_return} the test for
+$q=1$ is precisely
+\[
+            D\mid\sum_{t=0}^{k-1}3^{k-1-t}2^{2+E_t+d_t}.
+\]
+The sum is $2^{2+d_0}Dx_0$, so the test also covers a change
+at zero. The $1\,332$ single and $6\,204$ double tests give
+only the five rows displayed in the theorem. Each has a zero
+gap. The program \texttt{elementary\_checks.py} reproduces the
+calculation using integer arithmetic.
+\end{proof}
 
 \subsection{Denominators at the critical weight}
 \label{sec:cycles_critical_weight}
@@ -1370,3 +2002,974 @@ a nonempty run of even sites. Each such run corresponds to one
 exponent $n_i\ge2$, giving the count used by Brox
 \cite[Theorem~1.1]{brox2000}.
 \end{remark}
+
+\subsection{The excess above twice the least odd site}
+\label{sec:odd_spread}
+
+Let $n$ be the least shortcut period of a positive rational cycle.
+Let $k$ count the odd sites in one period, with $m$ the least
+and $M$ the greatest of these sites. In the preceding
+example (\cref{rem_cycles_sharpness}) we have $n=16$, $k=10$ and
+\[
+          M-2m=\frac{298679-2\cdot148813}{6487}
+                 =\frac{1053}{6487}<\frac16 .
+\]
+We ask how close $M$ can be to $2m$ when $n$ and $k$ have a
+common factor greater than one. Put
+\[
+   g=\gcd(n,k),\qquad R=\frac{3^k}{2^n},\qquad \Delta=M-2m.
+\]
+
+\begin{theorem}[Excess at a common period divisor]\label{cyc_width}
+Assume throughout that $g>1$. Then
+\[
+        M-2m>\frac{(g-1)R^2}{3(1+(g-1)R^2)}.
+\]
+At critical weight $k=\lfloor n\lambda\rfloor$ we have $R>1/3$,
+so $M-2m>(g-1)/(3(g+8))$.
+As $n-k\theta\to0$ through positive values,
+\[
+        \Delta\ge\frac{g-1}{3g}-o(1),\qquad\theta=\log_2 3.
+\]
+\end{theorem}
+
+\begin{proof}
+Write $y_i$ for the successive odd sites, with indices modulo $k$.
+Let $e_i$ be the number of steps from $y_i$ to $y_{i+1}$, so
+$2^{e_i}y_{i+1}=3y_i+1$. Put $A=n/g$ and $P=k/g$.
+For each $1\le j<g$ compare sites $jP$ apart. Define
+\[
+ h_i=jA-\sum_{a=0}^{jP-1}e_{i+a},\qquad
+ 1+z_i=\frac{y_{i+jP}}{2^{h_i}y_i}.
+\]
+No $z_i$ vanishes. Both sites are odd rationals and they are
+distinct since $n$ is the least period. Every gap enters $jP$ sums,
+so $\sum_i h_i=0$. The factors $1+z_i$ have product one, hence the
+$z_i$ take both signs. We have
+\[
+         z_{i+1}=\frac{3y_i z_i+2^{-h_i}-1}{3y_i+1}.
+\]
+At the last positive entry of a run one must have $h_i\ge1$.
+Thus $M\ge y_{i+jP}>2y_i\ge2m$ and $z_i\le\Delta/(2y_i)$.
+We may assume $\Delta<1/3$.
+
+At a transition from $z_i<0$ to $z_{i+1}>0$ we have $h_i<0$.
+Since $2^{-h_i}y_{i+jP}-y_i\ge2m-M=-\Delta$,
+$z_{i+1}$ is at least $(1-3\Delta)/(3M+1)$. During a positive
+run each internal step has $h_i\le0$. Indeed, if $h_i\ge1$ then
+\[
+ (3y_i+1)2^{h_i} z_{i+1}
+       =3(y_{i+jP}-2^{h_i}y_i)+1-2^{h_i}\le3\Delta-1<0 .
+\]
+Thus $z_{i+1}\ge f_i z_i$ on each internal step, where
+$f_i=3y_i/(3y_i+1)$. These factors have product $R$ around
+the cycle and each is below one.
+
+Suppose a positive run ends at $b$. For each index $i$ in this
+run the product from its first index to $i-1$ is at least $R$.
+The product from $i$ to $b-1$ omits $f_b$ and is at least $R/f_b$.
+The bounds at the two ends give
+\[
+ \frac{R(1-3\Delta)}{3M+1}\le z_i
+ \le \frac{f_b}{R}\frac{\Delta}{2y_b}
+ \le\frac{3\Delta}{R(6m+2)} .
+\]
+
+Fix $i$ and take the $g$ numbers $2^{-h_i(j)}y_{i+jP}$,
+$0\le j<g$, writing $h_i(j)$ for the shift above and $h_i(0)=0$.
+The ratio of any two, larger over smaller, equals $1+z$ from
+one of the comparisons. Indeed the sums defining the shifts
+add on consecutive arcs, and the shift of a whole lap is zero.
+Order the numbers as $u_1<\cdots<u_g$. The upper bound applies
+to $u_g/u_1-1$, which is at least
+$\sum_{a=1}^{g-1}(u_{a+1}/u_a-1)$ by expansion of the product.
+The lower bound on each summand gives
+\[
+  \frac{3\Delta}{R(6m+2)}
+       \ge (g-1)\frac{R(1-3\Delta)}{3M+1}.
+\]
+Now $3M+1<6m+2$ since $\Delta<1/3$. It follows that
+$3\Delta>(g-1)R^2(1-3\Delta)$, as required. For the last
+assertion use $R\to1$ and $1+(g-1)R^2\le g$.
+\end{proof}
+
+\begin{theorem}[Sharpness and a common divisor]\label{cyc_width_examples}
+For each fixed integer $g>1$ there is a sequence of positive
+rational cycles with primitive parity words, $\gcd(n,k)=g$,
+$n-k\theta\to0$ and
+\[
+               M-2m\longrightarrow\frac{g-1}{3g}.
+\]
+There are also sequences with $g\to\infty$, $n-k\theta\to0$
+and $M-2m\to1/3$. In this case we can obtain, for some $c>0$,
+at least
+\[
+              2^{c\sqrt n/(\ln n)^{3/2}}
+\]
+distinct rotation classes at each of the selected lengths.
+For each such $n$, one integer $C$ with
+$\log_2 C\ge n-O(n/\ln n)$ divides $D(w)$ and $N(w)$ for
+every rotation $w$ of every selected word of length $n$.
+All the words have critical weight and every gap is one or two.
+\end{theorem}
+
+\begin{proof}
+Take upper continued fraction convergents $A/P$ of $\theta$ with
+$P\to\infty$. Thus $0<\delta=A-P\theta<1/P$. Take $g\ge2$
+fixed or growing with $g=o(P)$, and set
+\[
+      n=gA,\qquad k=gP,\qquad L=2^A,\qquad H=3^P,\qquad
+      r=H/L=2^{-\delta}.
+\]
+Then $n-k\theta=g\delta\to0$ and $k=\lfloor n/\theta\rfloor$
+for large $P$.
+
+\emph{Moving one departure per block.}
+Form $w$ from $g$ blocks of length $A$. In each block put
+ones at $\lfloor iA/P\rfloor$ for $0\le i<P$. Exactly one $j$
+in this range satisfies
+$\{jA/P\}=1-1/P$. For large $P$ it lies strictly between $0$
+and $P-1$, since $A/P\to\theta\in(1,2)$. The two gaps at
+this one, in order, are one and two by the floor formula.
+Take a binary sequence $(b_l)$ of least period $g$.
+In block $l$ move the indicated one to the right by $1-b_l$,
+exchanging the two gaps if it moves. The resulting word $w$
+is primitive. Indeed, a period $p$ dividing $n$ must have
+integral weight $pP/A$, so $A\mid p$ and the period of $(b_l)$
+gives $p=n$. By \cref{lem_cycles_cycle_equation} the word gives
+a positive rational cycle.
+
+\emph{The two extreme sites.}
+Let $y_l$ be the odd site at the indicated one, after the move,
+and put $v_l=2^{-b_l}y_l$. The next indicated departure comes
+after $P$ odd steps and $A+b_l-b_{l+1}$ shortcut steps. The
+first odd gap is $1+b_l$. Every intermediate odd departure
+occurs at a fixed distance plus $b_l$ from the indicated one.
+In the affine equation for this segment divide by $2^{A+b_l}$.
+Only the first additive term depends on the bit. It equals
+$(r/3)2^{-b_l}$. Thus for some constant $c_0$,
+\[
+                 v_{l+1}=r v_l+c_0-(r/6)b_l .
+\]
+Since both bits occur, all $v_l$ lie strictly between the
+fixed points of the two affine maps. A zero gives a strict
+increase and a one a strict decrease. Hence a minimum occurs
+at a zero and a maximum at a one.
+
+Take any intermediate odd site $z$, say $h$ odd steps after
+$y_l$, and let $f=\{(j+h)A/P\}$. Then $0\le f\le1-2/P$.
+The elapsed time is $hA/P+b_l-1/P-f$. From the odd-step
+equations on this arc and the remaining arc, respectively,
+\[
+ \log_2(z/v_l)\ge f+1/P-\delta>0,\qquad
+ \log_2(z/v_{l+1})\le f+1/P+\delta<1 .
+\]
+Indeed each odd step adds a positive logarithmic correction
+to $\theta$ minus its gap, and $A/P=\theta+\delta/P$.
+Thus $m=\min v_l$ and $M=2\max v_l$.
+
+For a periodic sequence write $\operatorname{osc}$ for its
+maximum minus its minimum. Let $p$ be the mean bit and take
+a periodic sequence $S_l$ with $S_{l+1}-S_l=b_l-p$.
+Summing the affine recursion backwards gives
+\[
+ M-2m=\frac r3\operatorname{osc}(S_l-B_l),\qquad
+ B_l=(1-r)\sum_{h\ge1}r^{h-1}S_{l-h}.
+\]
+Since $B_{l+1}-B_l=(1-r)(S_l-B_l)$, we have
+$\operatorname{osc} B_l\le g(1-r)\operatorname{osc} S_l$.
+Here $g(1-r)\to0$. For fixed $g$, take one bit equal to one
+and the other $g-1$ bits zero. Then $\operatorname{osc} S_l=1-1/g$,
+so $M-2m\to(g-1)/(3g)$.
+
+\emph{Many words at one length.}
+Take $t=\lceil\ln P\rceil$, $u=t\lfloor P/t^3\rfloor+1$ and
+$g=4tu$. Then $\gcd(t,u)=1$ and $g\sim4P/\ln P$. Use
+\[
+       (b_{4i},b_{4i+1},b_{4i+2},b_{4i+3})
+              =(a_i,1-a_i,d_i,1-d_i),
+\]
+where $a_i=\ind_{\{t\mid i\}}$ and $(d_i)$ is any binary sequence
+of least period $u$. An odd period would take the complementary
+pairs starting at even indices to all pairs starting at odd
+indices. The bits would alternate, forcing every period to be
+even. A period congruent to two modulo four would equate shifts
+of sequences of distinct least periods $t,u$. A period $4h$
+requires $t\mid h$ and $u\mid h$, so the least period is $4tu$.
+We can
+take $S_{2i}=0$ and $S_{2i+1}=b_{2i}-1/2$. Its oscillation is one.
+The bound on $\operatorname{osc} B_l$ now gives $M-2m\to1/3$
+uniformly in all the choices.
+
+At least $2^u-u2^{u/2}$ of the length-$u$ words have least
+period $u$, by excluding proper divisors. The resulting words
+are distinct. Divide the count by at most $n$ for rotations
+and use $u\asymp P/(\ln P)^2$ and $n\asymp P^2/\ln P$.
+
+Finally let $z_l$ be the site at the start of block $l$. Then
+\[
+             L z_{l+1}=H z_l+N_l,
+\]
+where the block numerator $N_l$ is an integer constant plus
+an integer multiple of $b_l$. It is the sum of two integer
+sequences of periods $4t$ and $4u$, by splitting the positions
+in each group of four. A forcing term of period $s\mid g$
+has a unique periodic solution with denominator dividing
+$F_s=L^s-H^s$, by iteration. The solution is also the unique
+$g$-periodic one since $r<1$. Adding the two solutions gives
+\[
+ q(w)\mid B=\operatorname{lcm}(F_{4t},F_{4u}),\qquad
+ B\mid F_g=D(w).
+\]
+Consequently $C=F_g/B$ divides $N(w)$ for every word, also
+after rotation since the reduced denominator is unchanged.
+Now $F_g\ge L^{g-1}$ and $\log_2 B\le4A(t+u)=O(n/\ln n)$.
+\end{proof}
+
+\subsection{A prescribed numerator on a rational cycle}
+\label{cyc_sub_prescribed}
+
+We have studied the denominator of a rational return for a given
+word. We now prescribe the numerator of the reduced fraction.
+For example, $5/7$ has the cycle
+\[
+               \frac57\longmapsto\frac{11}7\longmapsto
+               \frac{20}7\longmapsto\frac{10}7\longmapsto\frac57 .
+\]
+Multiplying through by seven gives a primitive cycle of $T_7$
+with least site five. For each positive integer $a$ prime
+to six, Lagarias \cite[p.~45, Conjecture~P]{lagarias1990}
+asks whether $a/d$ is periodic for infinitely many positive
+$d$ prime to $6a$. Under the Hecke zero hypothesis below, we count such $d$
+in each residue class compatible with $\gcd(d,6a)=1$,
+requiring in addition that $a/d$ be the least point of its cycle.
+
+\smallskip
+\noindent\emph{Hecke zero hypothesis.}
+For the rest of this section we assume the following case of
+the Hecke corollary in the preprint \cite{openai2026hecke}.
+Let $K$ be $\Q$ or the splitting field of $x^\ell-2$ for a
+prime $\ell\ge5$. For each finite-order Hecke character $\xi$
+of $K$ we assume
+\[
+     L(z,\xi)=0,\quad 0<\Re z<1
+           \quad\Longrightarrow\quad \Re z=\tfrac12 .
+\]
+
+\begin{theorem}[Prescribed numerator]\label{cyc_prescribed_numerator}
+Assume the Hecke zero hypothesis. Fix a positive integer $a$ prime
+to six. If $q\ge1$ and $\gcd(b,q,6a)=1$, then for all sufficiently
+large $Y$,
+\[
+ \#\left\{1\le d\le Y:
+   \begin{array}{l}
+     d\equiv b\bmod q,\quad \gcd(d,6a)=1,\\
+     a\text{ is the least site of a cycle of }T_d
+   \end{array}\right\}
+           \gg_{a,q}\log Y\,\log\log\log Y .
+\]
+For each such $d$, the fraction $a/d$ is in lowest terms and is
+the least point on a cycle of $T$.
+If $\gcd(b,q,6a)>1$, no such $d$ exists.
+\end{theorem}
+
+We may also prescribe the first $m$ parities of $a$ under $T_d$.
+Let $v$ be a word of length $m\ge1$ beginning with a one,
+and put $j=|v|_1$. Since $N(v)$ is odd, the two conditions
+\[
+    3^ja+dN(v)\equiv0\pmod{2^m},\qquad
+    d\equiv-3^ja/N(v)\pmod{2^m}
+\]
+are equivalent. The first is necessary since its left side
+equals $2^m T_d^m(a)$ when the word is $v$. Conversely,
+write $v=ew$ with first bit $e$. Reduction modulo two gives
+$a\equiv e\bmod2$. Substituting
+$N(v)=3^{|w|_1}e+2N(w)$ and dividing by two gives
+\[
+    3^{|w|_1}T_d(a)+dN(w)\equiv0\pmod{2^{m-1}} .
+\]
+Repeating this argument gives every bit of $v$.
+
+If the class modulo $2^m$ agrees with $b\bmod q$ modulo
+$\gcd(q,2^m)$, the two conditions on $d$ give one class
+modulo $\operatorname{lcm}(q,2^m)$. Since the new class
+is odd, the theorem gives the same
+lower bound with an implied constant depending on $a,q,m$.
+For example, at $a=5$ the word $1100$ has $j=2$ and
+$N(1100)=5$. Thus $d\equiv-9\equiv7\bmod16$.
+Requiring also $7\mid d$ gives $d\equiv7\bmod112$.
+
+Suppose a word with $k$ ones has numerator $aup$, where
+$u$ is a positive integer and $p$ is prime. Appending zeros
+to reach length $L$ leaves the numerator unchanged. To obtain
+the prescribed return we seek
+\[
+      \frac{aup}{2^L-3^k}=\frac ad,\qquad
+      2^L-3^k=upd,\qquad d\equiv b\pmod q .
+\]
+We choose $u$ to control $\gcd(d,q)$. The next lemma
+supplies primes $p$ in a suitable class. Its condition
+on the order of two modulo $p$ lets us vary $L$ so that
+$p\mid 2^L-3^k$ while preserving the class of $d$.
+
+\begin{lemma}[A prime factor of the word numerator]
+\label{cyc_word_primes}
+Assume the Hecke zero hypothesis. Fix a positive integer $A$ prime
+to six, a positive multiple $J$ of six and a unit class $c_0\bmod J$.
+For sufficiently large $n$ divisible by four, put
+\begin{equation}\label{cyc_num_parameters}
+              X=2^n,\qquad |k-n/2|\le\sqrt n .
+\end{equation}
+For each such integer $k$ there are $\gg_{A,J} X/n^{3/2}$
+distinct primes $p\asymp_{A,J} X$ satisfying
+\[
+  p\equiv c_0\pmod J,\qquad
+  \ell\mid \frac{p-1}{\operatorname{ord}_p(2)}
+                \ \Longrightarrow\ \ell\mid J
+                  \quad\text{for every prime }\ell,
+\]
+for which some word of length $n$ with $k$ ones has numerator $Ap$.
+\end{lemma}
+
+\begin{proof}[Proof of \cref{cyc_prescribed_numerator}]
+If a prime divides $b,q$ and $6a$, it divides every candidate
+$d$. Otherwise, lift $b\bmod q$ to a class modulo
+$\operatorname{lcm}(q,6a)$. At each prime dividing $q$
+take any lift of the given class. At each prime dividing
+$6a$ but not $q$ take the class one modulo the full prime
+power. A lower bound in this class suffices. Keeping the
+notation $b,q$ for the new class and modulus, we now have
+$6a\mid q$ and $\gcd(b,6a)=1$.
+
+\emph{The common factors.}
+Write
+\[
+ q=2^r3^s q_0,\qquad \gcd(q_0,6)=1,\qquad
+ L_0=q\varphi(q),\qquad J=qL_0 .
+\]
+Since $q_0\mid 2^{L_0}-1$, we may divide out just enough of
+each prime factor of $q_0$ to leave the desired common divisor.
+Writing $v_\ell$ for the exponent of $\ell$, put
+\[
+ u=\prod_{\ell\mid q_0,\ \ell\ \mathrm{prime}}
+       \ell^{v_\ell(2^{L_0}-1)-v_\ell(\gcd(b,q_0))},
+                 \qquad H=uL_0 .
+\]
+Then $\varphi(uq)=u\varphi(q)$ divides $H$. For $H\mid k$
+and $L\equiv L_0\bmod H$, both large, the quotient
+$(2^L-3^k)/u$ is integral and lies in the fixed class $z\bmod q$
+given by
+\begin{equation}\label{cyc_num_cancellation}
+ z\equiv
+ \begin{cases}
+    (2^{L_0}-1)/u &\pmod{q_0},\\
+    -1/u          &\pmod{2^r},\\
+    2^{L_0}/u     &\pmod{3^s}.
+ \end{cases}
+\end{equation}
+For the first line reduce the numerator modulo $uq_0$ before
+dividing. In the last two lines $u$ is a unit. Thus
+$\gcd(z,q)=\gcd(b,q)$.
+
+\emph{The prime and the length.}
+There is a unit $c_0\bmod q$ with $bc_0\equiv z\bmod q$.
+This follows at each prime power by canceling the common divisor.
+Lift $c_0$ to a unit modulo $J$ satisfying
+\[
+             v_\ell(c_0-1)\le v_\ell(q)\qquad
+                  (\ell\text{ prime},\ \ell\mid J).
+\]
+At a prime dividing $q$, avoid one modulo the next power.
+At a new prime take minus one, since all new primes exceed three.
+
+Use \cref{cyc_word_primes} with $A=au$ and restrict $k$ to
+multiples of $H$. For each
+prime $p$ supplied by the lemma, write $p-1=\rho f$ where
+$\rho$ contains exactly the prime powers of $p-1$ supported on
+the primes dividing $J$. By the choice of $c_0$, $\rho\mid q$.
+The primes of $H$ are the primes of $J$, so $\gcd(f,H)=1$.
+The order of two modulo $p$ is divisible by $f$. As $\rho\mid H$,
+it follows that
+\[
+                   \operatorname{ord}_p(2^H)=f .
+\]
+The powers of $2^H$ are all the $f$th roots of unity modulo $p$.
+Both $k$ and $L_0$ are multiples of $\rho$, so $3^k2^{-L_0}$
+is one of these roots. Hence a single class of $L$ modulo $Hf$
+satisfies
+\begin{equation}\label{cyc_length_progression}
+           L\equiv L_0\pmod H,\qquad 2^L\equiv3^k\pmod p .
+\end{equation}
+
+For $L\ge n$ in this class and $n$ large, put
+\[
+                      d=\frac{2^L-3^k}{up} .
+\]
+This is a positive integer since $p>u$ and $3^k=o(X)$.
+By \eqref{cyc_num_cancellation},
+$dc_0\equiv dp\equiv z\equiv bc_0\bmod q$, so $d\equiv b\bmod q$
+and $\gcd(d,6a)=1$. Append $L-n$ zeros to the word of numerator
+$aup$. Its rational return is $a/d$, and
+\cref{lem_cycles_cycle_equation} gives a return of $a$ under $T_d$
+after $L$ steps.
+
+\emph{Counting the denominators.}
+Put $R=\lfloor\log_2Y\rfloor$ and restrict to $X\le\sqrt R$.
+For each $n,k,p$ the modulus $Hf$ in
+\eqref{cyc_length_progression} is $O_{a,q}(X)$. Hence there are
+$\gg_{a,q} R/X$ choices with $R/2\le L\le R$, all giving $d\le Y$.
+The word starts with a one since $aup$ is odd. As each step
+decreases its input by at most a factor of two, for $1\le i\le n$,
+\[
+              T_d^i(a)\ge d/2^i\gg_{a,q} 2^{R/2-2n}>a
+\]
+when $Y$ is large enough. The last $L-n$ steps are successive
+halvings ending at $a$. Hence $a$ is the least site of the cycle
+and $L$ is its least period.
+
+Write $c_{a,q}2^n\le p\le C_{a,q}2^n$ for the range in
+\cref{cyc_word_primes}. Choose a multiple $n_0$ of four
+large enough that these intervals are disjoint as $n$
+runs through positive multiples of $n_0$. Since $a$ is
+fixed, $d$ determines the orbit of $a$ under $T_d$, its
+least period $L$ and the number $k$ of odd steps in one
+period. It therefore determines
+\[
+                p=\frac{2^L-3^k}{ud}
+\]
+and hence $n$. For each such $n$ there are $\gg_{a,q}\sqrt n$
+multiples of $H$ in the range for $k$. Counting $k$, $p$ and $L$ in turn gives
+at least a constant times
+\[
+    \sqrt n\cdot\frac{X}{n^{3/2}}\cdot\frac RX=\frac Rn
+\]
+distinct denominators $d$. Summing over the multiples of $n_0$ up to $(\log_2 R)/2$
+gives a lower bound proportional to
+\[
+       R\log\log R\asymp\log Y\,\log\log\log Y .\qedhere
+\]
+\end{proof}
+
+\subsection{Prime candidates from words with a fixed prefix}
+
+To prove \cref{cyc_word_primes}, let $w$ have length $n$,
+weight $k$ and numerator $Am$. In this proof
+$b$ denotes an integer shift. For small $|b|$ we seek
+a word $w'$ of the same length and weight with
+\[
+     p=m+3^kb\ \text{prime},\qquad
+     N(w')=N(w)+A3^kb=Ap .
+\]
+For each $b$ the pair law bounds the proportion of prefixes
+for which the construction fails. This bound alone could
+still allow every pair $(m,b)$ giving a prime to fail.
+We sieve the words with these prefixes to bound the number
+of such failures. A mean square estimate then supplies
+enough primes in the required progressions.
+
+Write $J=M3^{h_0}$ with $3\nmid M$, so $h_0\ge1$. From now on
+the implied constants may depend on $A$ and $J$. We use the
+natural logarithm, write $e(u)=\exp(2\pi i u)$ and put
+\[
+                 r=n/4,\qquad B=\exp(\sqrt n).
+\]
+We shall perturb $N(w)$ by $A3^kb$ for integers $b$ with
+$|b|\ll B$. By \cref{cyc_num_parameters} this perturbation
+is $o(X)$, since $\sqrt3<2$.
+
+\begin{lemma}[Two estimates at fixed weight]\label{cyc_num_word}
+Choose $w$ uniformly among words of length $m$ with $j$ ones.
+For $j/m$ in a compact subinterval of $(0,1)$ there is $c>0$
+depending only on that interval such that
+\[
+  \left|\E e(hN(w)/q)\right|
+       \ll (m+1)\exp\left(-\frac{cm}{\log(2q)}\right)
+       \qquad(\gcd(q,6)=1,\ q>1,\ q\nmid h).
+\]
+If $j/m\to1/2$, then $\E\sqrt{N(w)/2^m}\ll1$.
+\end{lemma}
+
+\begin{proof}
+For the first assertion we use the pair argument in Hong
+\cite[proof of Lemma~5]{hong2026cycles}. Reduce $h/q$ to lowest
+terms and keep the same notation. First take independent bits
+of mean $j/m$. Group them in adjacent pairs starting at zero.
+If there is a last unpaired bit, expose it first. Given
+the pair sums, each mixed pair is equally likely to be
+$01$ or $10$, independently across pairs. Interchanging
+the bits at positions $2i,2i+1$ of a mixed pair changes
+the numerator by $4^i3^{S_i}$ in absolute value, where
+$S_i$ counts ones strictly to the right of the pair.
+Averaging over the order of this pair multiplies the
+modulus of the conditional expectation by
+$|\cos(\pi y_i/q)|$, where $y_i$ is the least absolute
+representative of $h4^i3^{S_i}$ modulo $q$.
+
+Expose pair sums $u_i$ from right to left. We know $y_i$ before
+exposing $u_i$, and
+\[
+                      4y_{i-1}\equiv3^{u_i}y_i\pmod q .
+\]
+If both representatives have absolute value below $q/20$ this
+is an equality in $\Z$. A run of $v$ such small representatives
+therefore requires $4^{v-1}$ to divide the first one exposed in
+the run. They are all nonzero, so every group of
+$\lceil\log_4 q\rceil+2$ consecutive pairs contains one with
+$|y_i|\ge q/20$. Stop at the first such pair in each disjoint
+group. Conditional on the past, it is mixed with probability
+$2(j/m)(1-j/m)$ and then contributes a factor at most
+$\cos(\pi/20)$. The product of the selected factors thus has
+expectation exponentially small in the number of complete groups.
+All other factors are at most one. Conditioning on total count
+$j$ costs at most $m+1$, since $j$ is a mode and is determined
+by the exposed sums and any last bit. This proves the bound,
+also with the original denominator.
+
+For the second assertion use the expansion in
+\cref{word_value_offset}. The contribution to the square root
+from the bit just before the last $i$ bits is at most
+$2^{-(i+1)/2}3^{J_i/2}$, with $J_i$ the number of ones among
+those $i$ bits. Any specified $v$ bits are all one with probability
+at most $(j/m)^v$. Expanding the product of $i$ factors
+$1+(\sqrt3-1)w_u$ gives
+\[
+                 \E 3^{J_i/2}\le (1+(\sqrt3-1)j/m)^i .
+\]
+The resulting geometric series has ratio tending to
+$(1+\sqrt3)/(2\sqrt2)<1$.
+\end{proof}
+
+Choose fixed $0<c<C$ and let $\mathcal M$ consist of the integers
+\[
+ m=N(w)/A\in[cX,CX],\qquad m\equiv c_0\pmod{3^{h_0}},\qquad
+                 |w|=n,\quad |w|_1=k .
+\]
+Each $m$ specifies one word by \cref{lem_word_numerator}. We may
+choose $c,C$ so that
+\begin{equation}\label{cyc_num_mass}
+                     |\mathcal M|\asymp X/\sqrt n .
+\end{equation}
+To see this, put $P=2\cdot3^{h_0-1}$. This is the order of two
+modulo $3^{h_0}$, since $v_3(4^{3^i}-1)=i+1$ by successive cubing.
+Prescribe a single one in the last $P$ bits and put ones in all
+$h_0-1$ positions immediately before them. Modulo $3^{h_0}$ the
+earlier bits contribute zero to $N(w)$. The fixed ones contribute
+a multiple of three independent of the position of the last one.
+Its own contribution runs through all units as the position varies.
+Thus we can fix the suffix to give
+\[
+           N(w)\equiv Ac_0\pmod{3^{h_0}},\qquad N(w)\ge X/2^P .
+\]
+This retains a positive fraction of the words, since the suffix
+has fixed length and $k/n\to1/2$.
+
+For $A>1$ the prefix numerator enters with coefficient $3^{h_0}$,
+a unit modulo $A$. By \cref{cyc_num_word} at modulus $A$ and
+character orthogonality, a proportion $1/A+o(1)$ of the retained
+words have $A\mid N(w)$. For $A=1$ this is automatic. The second
+estimate of the same lemma bounds the fraction of all words with
+$N(w)>CAX$ by $O((CA)^{-1/2})$. Now take $c=1/(A2^P)$, choose
+$C$ large enough and use $\binom nk\asymp X/\sqrt n$ from
+\cref{lem_binomial_estimates}.
+
+\begin{lemma}[Sieve after prescribing a prefix]\label{cyc_num_sieve}
+Let $\mathcal E$ be a set of words of length $r$,
+and put $\delta=|\mathcal E|/2^r$. Fix an integer $b$ with
+$|b|\le C_1 B$ for a fixed constant $C_1>0$. The number of
+$m\in\mathcal M$ whose word begins in $\mathcal E$ and for which
+$m+3^kb$ is prime is
+\[
+       \ll\frac{X}{\sqrt n}
+             \left(\frac{\delta(\log n)^2}n+n^{-4}\right).
+\]
+The estimate is uniform in the choice of $\mathcal E$ and $b$.
+\end{lemma}
+
+\begin{proof}
+Divide a uniform word of length $n$ and weight $k$ into four
+blocks of length $r$. The chance of a first block in $\mathcal E$
+is $O(\delta)$, since on fair bits the largest count probability
+for the remaining $3r$ letters and the probability of total count
+$k$ are both of order $n^{-1/2}$. With probability $1-O(n^{-5})$
+all four counts are within $10\sqrt{n\log n}$ of $r/2$. Apply
+the binomial tail bound of \cref{lem_binomial_estimates} before
+conditioning, losing a factor $O(\sqrt n)$.
+
+Fix the first block and all four counts in this range. The last
+three blocks are independent uniform words with their respective
+counts. Denote their numerators by $N_1,N_2,N_3$. By
+\cref{lem_cycles_concatenation},
+\[
+                 N(w)=A_0+A_1N_1+A_2N_2+A_3N_3 ,
+\]
+with fixed coefficients and with $A_1,A_2,A_3$ products of powers
+of two and three. For the first two of these three blocks, condition
+also on $N_i\le n^{14}2^r$. The loss in probability is $O(n^{-7})$
+by \cref{cyc_num_word}. The resulting laws are independent, and
+the third is unchanged. Each of the first two assigns mass at
+most $n^{C_2}2^{-r}$ to any integer, with some absolute $C_2$.
+Indeed, distinct words give distinct numerators at fixed count,
+and Stirling's formula gives this bound on the reciprocal of the
+number of words at the indicated counts.
+
+Let $F_i(u)=\E e(uN_i)$ for these laws and put
+$Q_0=\exp(c_1 n/\log n)$, with $c_1>0$ sufficiently small.
+For $i=1,2$ the additive large sieve \cite{montgomery1973} gives
+\[
+  \sum_{\substack{q\le Q_0\\ \gcd(q,6)=1}}
+       \ \sum_{h\bmod q}^{*}|F_i(A_i h/q)|^2
+   \ll (n^{14}2^r+Q_0^2)n^{C_2}2^{-r}\ll n^{C_2+15}.
+\]
+The star restricts to reduced residue classes, permuted here
+by $A_i$. The distinct fractions have circular spacing at least
+$Q_0^{-2}$. For $q>1$ the corresponding values of $|F_3|$ are
+at most $n^{-C_2-40}$ by \cref{cyc_num_word} and the choice of
+$c_1$. Character orthogonality and Cauchy--Schwarz now give
+\begin{equation}\label{cyc_num_remainders}
+ \sum_{\substack{d\le Q_0\\ \gcd(d,6)=1}}
+ \left|\Pr\{N(w)+A3^kb\equiv0\bmod d\}-\frac1d\right|\ll n^{-10}.
+\end{equation}
+Indeed each reduced fraction with denominator $q>1$ has total
+weight at most $\sum_{q\mid d,\ d\le Q_0}1/d\ll n$. The shift
+and the fixed prefix contribute only factors of modulus one.
+
+Take $V=2\lceil50\log n\rceil$ and $Z=Q_0^{1/V}$. For a word
+counted in the lemma, $N(w)+A3^kb$ is $A$ times a prime of size
+$\asymp X$. No prime $\ell\le Z$ outside the divisors of $6A$
+can divide it. Bound the probability of avoiding these primes
+by truncating inclusion and exclusion at the even order $V$.
+Each modulus occurs once and is at most $Z^V=Q_0$. Hence
+\eqref{cyc_num_remainders} permits replacing its divisibility
+probability by $1/d$ at total cost $O(n^{-10})$.
+
+Write $S$ for the sum of reciprocals of the primes used.
+For $\gamma=1/(10\log Z)$ we have
+\[
+        S\le e^{1/10}\log\zeta(1+\gamma)
+                \le e^{1/10}\log(1+1/\gamma)\le 2\log n
+\]
+for large $n$. Completing the product costs at most
+$\sum_{i>V}S^i/i!\ll n^{-5}$. The product itself satisfies
+\[
+             \prod_{\substack{\ell\le Z\ \mathrm{prime}\\ \ell\nmid 6A}}
+                            (1-1/\ell)\ll\frac1{\log Z},
+\]
+since the full reciprocal product includes the harmonic sum
+through $Z$. As $1/\log Z\ll(\log n)^2/n$, averaging over the
+first block and restoring the discarded events proves the lemma.
+\end{proof}
+
+\begin{corollary}[Changing the numerator]\label{cyc_num_shift}
+Among pairs $(m,b)$ with $m\in\mathcal M$, $|b|\le C_1B$
+and $p=m+3^kb$ prime, all but $o(XB/n^{3/2})$ give a
+word of length $n$ and weight $k$ with numerator $Ap$.
+\end{corollary}
+
+\begin{proof}
+Let $w$ be the word giving $m$. The starting point
+\[
+                        x=-N(w)/3^k\in\Z_{(2)}
+\]
+has word $w$ and reaches zero at step $n$. Indeed, by
+\cref{word_value_prefix} an integer with this word is congruent
+to $x$ modulo $2^n$. Now \cref{lemma_parity_bijection} gives
+the same word for $x$, and the affine formula gives zero.
+If $x$ and $x-Ab$ coalesce with equal odd counts by time $r$,
+then $x-Ab$ also reaches zero at step $n$ with exactly $k$
+odd steps. Its word has numerator
+\[
+                  -3^k(x-Ab)=N(w)+A3^kb=Ap .
+\]
+
+For fixed $b$, failure to coalesce in this sense depends only
+on the prefix of length $r$, by
+\cref{pair_low_digits,lemma_parity_bijection}. Under fair bits
+this prefix corresponds to a uniform starting residue. We may
+choose representatives in a full block on which both starts
+are positive. For $b\ne0$, \cref{theorem_c_pair_law} at offset
+zero gives failure probability
+\[
+           \delta\ll\sqrt{\frac{\log(2+|Ab|)}r}\ll n^{-1/4}.
+\]
+For $b=0$ there is no failure. Apply \cref{cyc_num_sieve} to the
+set of failing prefixes for each $b$ and sum over $b$.
+The number of exceptional pairs is
+\[
+   \ll_{C_1}\frac{XB}{n^{3/2}}\,
+              \frac{(\log n)^2}{n^{1/4}}
+   =o(XB/n^{3/2}).\qedhere
+\]
+\end{proof}
+
+\subsection{Primes in progressions near the word values}
+
+We seek primes $p$ within $O(3^kB)$ of $m$ in a prescribed
+class modulo $M3^k$. The pointwise error bound from the
+Mellin integral below is too large for an individual
+interval. We integrate the squared error over the centers
+and sum over the classes. For an odd prime $p$, the subgroup generated by two
+modulo $p$ has index
+\[
+                  i_p=\frac{p-1}{\operatorname{ord}_p(2)} .
+\]
+To exclude prime divisors of $i_p$ outside the divisors
+of $J$, as required in \cref{cyc_word_primes}, we also
+count primes that split completely in certain number fields.
+
+Put
+\[
+      Q=M3^k,\qquad \eta=QB/X,\qquad
+      K_\ell=\Q(\zeta_\ell,2^{1/\ell})
+\]
+for an odd prime $\ell\nmid Q$, where $\zeta_\ell$ is a primitive
+$\ell$th root of unity. Thus $\eta\to0$ exponentially. We allow
+$K=\Q$ or $K=K_\ell$ with $\ell\le X$, and write
+$d_K=[K:\Q]$. Let $W$ be a fixed nonnegative smooth function
+supported on $[-1,1]$, bounded by one and not identically zero.
+For $u$ a unit modulo $Q$ define
+\[
+\begin{aligned}
+   H_\eta(z)&=\eta\int_\R W(v)e^{\eta z v}\,dv,\\
+   F_{K,u}(x)&=\frac1{d_K}
+        \sum_{\substack{\mathfrak p,\ j\ge1\\
+                  (\mathrm N\mathfrak p)^j\equiv u\bmod Q}}
+         \log(\mathrm N\mathfrak p)\,
+         W\left(\frac{\log((\mathrm N\mathfrak p)^j/x)}{\eta}\right).
+\end{aligned}
+\]
+Here $\mathfrak p$ runs through prime ideals of $K$ and
+$\mathrm N$ denotes the absolute norm. The normalization gives
+each completely split rational prime the same weight as in
+the rational field.
+
+\begin{lemma}[Mean square in short intervals]\label{cyc_num_square}
+Under the Hecke zero hypothesis in \cref{cyc_sub_prescribed}, for any
+fixed $0<c'<C'$,
+\[
+ \sum_{u\bmod Q}^{*}\int_{c'X}^{C'X}
+   \left|F_{K,u}(x)-\frac{xH_\eta(1)}{d_K\varphi(Q)}\right|^2dx
+                       \ll X^2\eta n^4 ,
+\]
+uniformly in $K$.
+\end{lemma}
+
+\begin{proof}
+\emph{The logarithmic derivative.}
+For $K=K_\ell$ we have
+\[
+              d_K=\ell(\ell-1),\qquad
+              \log|\Delta_K|\ll d_K\log(2\ell),
+\]
+where $\Delta_K$ denotes the discriminant. Indeed $x^\ell-2$
+is Eisenstein at a prime over two in $\Q(\zeta_\ell)$, since
+two is unramified there. Apply the tower formula to the
+cyclotomic discriminant and the relative discriminant, which
+divides the discriminant of $x^\ell-2$.
+
+The intersection $K\cap\Q(\zeta_Q)$ is $\Q$. The degree gives
+the full affine group on $\Z/\ell\Z$ as the Galois group of
+$K_\ell$. Its commutator subgroup consists of the translations,
+so every abelian subfield lies in $\Q(\zeta_\ell)$. This
+cyclotomic field is disjoint from $\Q(\zeta_Q)$.
+Consequently a Dirichlet character $\chi$ modulo $Q$ induces
+by the ideal norm a Hecke character
+$\xi=\chi\circ\mathrm N$ which is principal only for principal
+$\chi$. Indeed each unit class modulo $Q$ contains a prime that
+splits completely in $K$, by Chebotarev's theorem in the
+compositum. Such a prime is an ideal norm. The finite conductor
+of $\xi$ divides $Q\mathcal O_K$, by considering totally positive
+generators congruent to one modulo $Q\mathcal O_K$. All these
+statements include $K=\Q$.
+
+Write $\sigma=1/2+1/\log X$ and omit the local factors above
+primes dividing $Q$. The estimate we need is
+\begin{equation}\label{cyc_num_logder}
+    \frac1{d_K}\left|\frac{L'}{L}(\sigma+iv,\xi)\right|
+          \ll(\log X)\big(\log X+\log(3+|v|)\big).
+\end{equation}
+For the same fields the estimate also holds with the character
+modulus set to one. We keep track of the degree in the proof.
+Use the primitive completed function with any poles removed, as
+in Greni\'e and Molteni \cite[(2.5)--(2.8) and (3.1)]{grenie2019}.
+This entire function has order one. Its zeros in the open strip
+have real part $1/2$ by the Hecke zero hypothesis.
+
+For completeness, nonvanishing on the two boundary lines here
+requires no further hypothesis. Put $F=K(\zeta_Q)$. Away from
+the primes dividing $Q$, the product of the $L$-functions over
+all $\chi$ modulo $Q$ equals $\zeta_F$. Indeed, if
+$\mathrm N\mathfrak p$ has order $f$ modulo $Q$, the values
+$\chi(\mathrm N\mathfrak p)$ run through the $f$th roots of
+unity equally often. This gives exactly the Euler factor in
+the extension of degree $\varphi(Q)$. At one the principal
+character already accounts for the simple pole. For $v\ne0$
+and $\alpha>1$, the inequality $3+4\cos t+\cos 2t\ge0$ in the
+logarithm of the Euler product gives
+\[
+      \zeta_F(\alpha)^3\,|\zeta_F(\alpha+iv)|^4\,
+                         |\zeta_F(\alpha+2iv)|\ge1 .
+\]
+A zero at $1+iv$ would contradict this as $\alpha\downarrow1$.
+The omitted factors are regular and nonzero on $\Re z=1$.
+The functional equation for the completed function with poles
+removed gives nonvanishing on $\Re z=0$.
+
+Write the zeros as $1/2+i\gamma$. In the Hadamard product of
+the completed function with its poles removed, subtract the
+logarithmic derivatives at $2+iv$ and $-1+iv$. The zero sum is
+\[
+                     \sum_\gamma\frac3{9/4+(v-\gamma)^2}.
+\]
+By the functional equation at the left point, the Euler product
+at the right point and the gamma factors, this is
+\[
+         \ll\log|\Delta_K|+d_K\log Q+d_K\log(3+|v|).
+\]
+
+Subtract instead at $2+iv$ and $\sigma+iv$. For each zero the
+absolute value of the difference is bounded by the corresponding
+summand above times $O(\log X)$, since $\sigma-1/2=1/\log X$.
+Removing the completion respects the resulting bound. The local
+factors omitted above a rational prime $p\mid Q$ contribute
+$O(d_K\log p)$ in total, since the sum of residue degrees is at
+most $d_K$. This proves \eqref{cyc_num_logder} and gives the same
+bound throughout $\sigma\le\Re z\le2$ for $|\Im z|\ge2$.
+
+\emph{Averaging over the center.}
+Mellin inversion gives
+\[
+   \sum_{u\bmod Q}^{*}\chi(u)F_{K,u}(x)
+     =-\frac{1}{2\pi i d_K}
+       \int_{\Re z=2}\frac{L'}L(z,\xi)H_\eta(z)x^z\,dz .
+\]
+On moving to $\Re z=\sigma$ only the principal character
+contributes a residue, namely $xH_\eta(1)/d_K$ at one. The
+horizontal integrals vanish by \eqref{cyc_num_logder} and
+\[
+                    |H_\eta(z)|\ll_D
+                    \eta(1+\eta|\Im z|)^{-D}
+\]
+in this strip, by integration by parts.
+
+After division by $x^\sigma$, Plancherel in $\log x$ bounds
+the integral of the squared modulus of the remainder with
+measure $dx/x$ by a constant times
+\[
+   \int_\R \eta^2(1+\eta|v|)^{-6}
+                   n^2\big(n+\log(3+|v|)\big)^2\,dv
+                  \ll\eta n^4 .
+\]
+Here $\log(1/\eta)=O(n)$. Restoring $x^\sigma$ and using $dx$
+on the indicated interval costs $O(X^{1+2\sigma})=O(X^2)$.
+Averaging over the characters gives the lemma by orthogonality.
+\end{proof}
+
+\subsection{The prime divisors of the index of two}
+
+For $m\in\mathcal M$ let $u_m$ be the class modulo $Q$ satisfying
+\[
+                u_m\equiv m\pmod{3^k},\qquad
+                u_m\equiv c_0\pmod M .
+\]
+As $k\ge h_0$ for large $n$, this is a unit class satisfying
+$u_m\equiv c_0\bmod J$. In particular $Q$ and $J$ have exactly
+the same prime divisors. We average the center $x$ of the smooth
+weight over
+\[
+          I_m=[m-3^k/4,m+3^k/4].
+\]
+For fixed $u_m$ the centers $m$ differ by multiples of $3^k$,
+so these intervals are disjoint. In the next proof the range
+defining $\mathcal M$ and the support of $W$ fix the implied
+constants in $p\asymp X$ and $|b|\ll B$.
+
+\begin{proof}[Proof of \cref{cyc_word_primes}]
+\emph{Small prime divisors of the index.}
+By \cref{cyc_num_square} and Cauchy--Schwarz,
+\begin{align*}
+   \sum_{m\in\mathcal M}\frac1{|I_m|}
+                  \int_{I_m}F_{K,u_m}(x)\,dx
+          &=\frac{\mathcal A}{d_K}+O(X\sqrt B\,n^2),\\
+   \mathcal A&=\sum_{m\in\mathcal M}\frac{mH_\eta(1)}{\varphi(Q)}
+                \asymp|\mathcal M|B\asymp XB/\sqrt n .
+\end{align*}
+Indeed the squared error is $O(|\mathcal M|3^{-k} X^2\eta n^4)$.
+For the second line use $H_\eta(1)\asymp\eta$, $\varphi(Q)\asymp Q$
+and \eqref{cyc_num_mass}.
+
+We now exclude prime factors of $i_p$ that do not divide $J$.
+For any prime $\ell\nmid Q$ with $\ell\ne p$,
+\[
+       \ell\mid i_p
+        \quad\Longleftrightarrow\quad
+       p\text{ splits completely in }K_\ell .
+\]
+Indeed both conditions say that $\ell\mid p-1$ and two is an
+$\ell$th power modulo $p$.
+
+From the sum for $K=\Q$ subtract those for $K=K_\ell$ over
+primes $5\le\ell\le n^4$, $\ell\nmid Q$. Each rational prime
+with such a divisor of its index loses at least its full weight,
+since the $d_K$ degree-one prime ideals supply that weight.
+Since the weights are nonnegative, the difference bounds from
+below the combined weight of the remaining primes and the proper
+prime powers. The main terms leave
+at least
+\[
+          \mathcal A\left(1-\sum_{j\ge5}\frac1{j(j-1)}\right)
+                           =\frac34\mathcal A .
+\]
+The total error is $o(\mathcal A)$ since $B=\exp(\sqrt n)$.
+
+Every integer $y$ contributing in the rational field has
+$y\asymp X$ and $y=m+3^kb$, where $|b|\ll B$. Indeed
+$|\log(y/x)|\le\eta$ and $|x-m|\le3^k/4$. In particular any one
+$y$ occurs for $O(B)$ values of $m$. Proper prime powers
+therefore cost $O(B\sqrt X\,n^2)=o(\mathcal A)$, by counting
+their possible bases at each exponent. Each remaining pair
+$(m,p)$ has weight $O(n)$. Thus at least a constant times
+$XB/n^{3/2}$ pairs survive all small prime exclusions.
+
+\emph{Large prime divisors of the index.}
+Following Hooley \cite{hooley1967}, we show that only
+$O(X\log n/n^2)$ primes $p\asymp X$ have a prime divisor
+$\ell>n^4$ of $i_p$. Here we can ignore the residue class of $p$.
+
+For $n^4<\ell\le\sqrt X/n^6$, choose a fixed nonnegative
+smooth function of compact support that is at least one
+throughout the range of $\log(p/X)$. Use this weight in
+the Mellin integral in the proof of \cref{cyc_num_square},
+with $Q=1$ and $\eta=1$. The pole contributes $O(X/d_K)$.
+By \eqref{cyc_num_logder}, the integral on the shifted
+line is $O(\sqrt X\,n^2)$ in absolute value.
+Each completely
+split prime contributes $\gg n$ to the normalized sum, so their
+number for this $\ell$ is
+\[
+        \ll\frac{X}{n\ell(\ell-1)}+\sqrt X\,n .
+\]
+Summing costs $O(X/n^5)$.
+
+For $\sqrt X/n^6<\ell\le\sqrt X\,n^2$ count primes
+$p\equiv1\bmod\ell$. By the Brun--Titchmarsh inequality
+\cite{montgomery1973} there are $O(X/(\ell n))$ per $\ell$.
+The sum of $1/\ell$ over these primes $\ell$ is $O(\log n/n)$.
+Indeed each of $O(\log n)$ dyadic intervals contributes $O(1/n)$
+by the Chebyshev bound.
+
+For $\ell>\sqrt X\,n^2$, the order of two modulo $p$ is
+$O(\sqrt X/n^2)$. All these $p$ divide the product of
+$2^j-1$ for positive $j$ up to this bound. Its logarithm is
+$O(X/n^4)$. This proves the claimed estimate.
+
+Each excluded prime removes $O(B)$ pairs. The large
+divisors therefore remove $O(XB\log n/n^2)$ pairs,
+and \cref{cyc_num_shift} excludes another $o(XB/n^{3/2})$.
+Both losses are $o(XB/n^{3/2})$. For every remaining
+prime $p$, each prime factor of $i_p$ divides $J$. Each $p$
+occurs in $O(B)$ pairs, so the number of distinct primes is
+\[
+                 \gg\frac{XB/n^{3/2}}{B}
+                     =\frac{X}{n^{3/2}}.\qedhere
+\]
+\end{proof}

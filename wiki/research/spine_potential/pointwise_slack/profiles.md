@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-28T08:41:36Z
-updated: 2026-10-28T08:47:00Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # research/spine_potential/pointwise_slack/profiles
@@ -54,7 +54,10 @@ H_D<=t[1+log((1+1/a)N_0/t)].
 For U the same limit gives .97N_0-log P<=0. But its floor makes the
 left side at least .019N_0>0. Thus U excludes every floor cycle at its
 cutoff. The exact loop b=1, D=41,K=65,C=2^65-3^41 refutes cutoffs at
-most 41; it does not settle the existential higher cutoff.
+most 41, and the seven-edge cycle through b=1 in
+[[theory/g1_tower/pointwise_slack/L15005_unit_toll_cycles_against_slack_suppliers/_index|L15005]]
+(tier 0) refutes cutoffs at most 99; neither settles the existential
+higher cutoff.
 
 For AC the carry cannot be discarded. Put R_0=N_0-aE_0>0. The
 [[theory/g1_tower/pointwise_slack/L8842_complete_block_heights/_index|complete residual bound]]
@@ -76,7 +79,12 @@ The coefficient is positive, so AC also bounds cycle mean clock.
 For unit tolls and all D_i>=d, positivity gives N_0/t>ad and
 R_0/t<=log(1+3^(-d)); thus these unprofiled suppliers impose additional
 unit-toll cycle exclusions at sufficiently large d. This is not a claim
-that the suppliers are false at every cutoff.
+that the suppliers are false at every cutoff. For T and U,
+[[theory/g1_tower/pointwise_slack/L15005_unit_toll_cycles_against_slack_suppliers/_index|L15005]]
+proves the resulting incompatibility: neither can hold together with
+the open
+[[theory/g1_tower/L10771_unbounded_depth_unit_toll_cycles/_index|L10771]],
+which asks for unit-toll cycles at unbounded depth.
 
 The exact cycle
 (11,10,5),(3,6,1),(8,8,23),(4,12,1),(3,10,25) through b=1 has banks

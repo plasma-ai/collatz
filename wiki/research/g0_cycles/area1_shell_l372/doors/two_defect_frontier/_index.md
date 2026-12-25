@@ -1,18 +1,16 @@
 ---
 name: research/g0_cycles/area1_shell_l372/doors/two_defect_frontier
 desc: |
-  Open door (bar stated): extend shell exclusion to metric area-2 shell.
-  Two-distinct-unit-defect dossier L576 is CANDIDATE-REPAIRED (Lemma SZ at
-  exact integer predicates), with one ungraded independent repair audit
-  (refutation failed); magnitude-2 single-defect leg LANDED as L587 (open
-  candidate awaiting audit). Frontier: grading that audit; r >= 3
-  re-classified by area_r_usable_depth_collapse; 4-term S-unit premise and
-  92.8/76.0 split repaired as unsupported.
+  Both divisibility exclusions at area two hold at tier 0.
+  L576 treats two distinct places and L587 treats a single
+  place. Their common proof uses L15014. Independent grading
+  of a uniform proof remains open. The staircase arguments
+  and their separate finite checks are recorded here.
 tags: []
 sources: []
 status: open
 created: 2026-07-23T18:20:00Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-24T11:56:11Z
 ---
 
 # research/g0_cycles/area1_shell_l372/doors/two_defect_frontier
@@ -21,34 +19,27 @@ updated: 2026-12-09T05:58:09Z
 
 ***
 
-**Status: open — bar stated below. The two-unit-defect leg's dossier
-(L576) is CANDIDATE-REPAIRED: the repair spec of bar
-item 3 is executed — Lemma SZ re-derived from the same declared
-imports at the exact integer predicates 49 q_{j+1} / 16 q_{j+1}
-(the >= 3.474/2.474 margins met with derivation, every constant
-carrying its integer witness); the L587 transplants were weighed and
-not consumed (no inherited audit exposure); the repaired whole
-stands open on the ledger, a candidate proof with one independent
-fresh-context audit filed (refutation failed) and ungraded; a
-second-cycle verdict refuted the repaired Lemma SZ's "j >= 4" header
-as stated, narrowly, and L576 restates it to j >= 6 with j = 3, 4, 5
-closed by its finite scans. The commissioned audit's refutation of the OLD bridge
-stands as the correction record on the dossier
-(exact witness 40^300 · 2^55 > 3^1041, a 0.003433 deficit; the old
-machine alpha threshold 15 q_{j+1} was additionally unsound,
-log3 15 = 2.46497 < 2.474). Margin note for any audit: the binding
-margin of the repaired chain is (K1), the two-theta T2/X2
-first-monomial line 40^15 · 2^4 < 49^15 (ratio 1.311962, 0.0165 in
-log3) — not the audited H2a line (0.069); an audit of the margins
-must check (K1). The magnitude-2 single-defect leg is landed at
-every magnitude as
-[[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]]
-(open on the ledger: candidate proof awaiting audit, inputs L328 and
-L372 at their ledger standing, cycle-vacuous above magnitude 1). The
-recorded reopen condition — "only if the audit of L576's dossier
-refutes a load-bearing leg" — was MET by the old dossier's
-refutation; the superseded poses reopened where the repair needed
-them, and the repair consumed none of them.**
+**The two mathematical assertions have proofs at tier 0.**
+The question remains open at the verification standard below.
+[[theory/g0_cycles/L15014_two_units_of_displacement/_index|L15014]] proves a common denominator bound for both
+[[theory/g0_cycles/L576_uniform_area2_exclusion/_index|the two distinct changes of L576]] and
+[[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|the size-two change of L587]]. It treats formal
+words, identifies all the exceptions at level three and
+uses no hypothesis on the sign of the conductor.
+
+The staircase arguments have a separate record. The first
+size estimate in Lemma SZ failed because
+$40^{300}2^{55}>3^{1041}$ and $\log_3 15<2.474$. Its repair
+uses the integer thresholds $49q_{j+1}$ and $16q_{j+1}$. In
+checking the margins one must in particular test the first
+monomial with two occurrences of $\theta$, for which
+$40^{15}2^4<49^{15}$. The repaired lemma applies at $j\ge6$.
+A separate review rejected the header $j\ge4$. The lower
+levels use exact scans. The filed audit of the staircase
+proof is ungraded. The adverse verdict on the two-shift
+dossier of L587 concerns the scope of the retained checks and
+the assertion at level 22. Neither review grades the deductions
+from L15014.
 
 **Target.** Extend the area-1 shell theorem to the metric area-2 shell at
 convergent levels. Two +-1 height defects at distinct seams of a
@@ -77,30 +68,23 @@ convention tried (the reconstructions give 94.5/96.7 whole-cyclic;
 notably every convention puts j = 8 ABOVE j = 7, so the recorded
 falling pair is not a rounding of anything).
 
-**Ground state, honestly.**
-[[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576]]'s dossier
-attempts the two-distinct-unit-defect family whole — three staircase
-normalizations (T2/X2/H2) under the normalization lemma, sized by
-L372's own (S)/(V) facts, certified nonzero by residues mod 2/3/4,
-the two-step Wronskian lemma at a_j = 1, exact scans at the
-Cond-failing base levels, and the L328 tail — and its finite-level
-machinery survived independent reconstruction (exhaustive and
-hit-free through j = 8 across both the author and audit
-enumerations), but the original uniform bridge (Lemma SZ) was refuted as
-stated: underived, with margins that did not follow from the declared
-imports (bar item 3 has the exact spec and records the repair). What stands proven of the
-old framing's correction: the balance was never the obstruction at
-the enumerable levels — the choice of normalization was, and the
-search for it is a finite case tree there; whether that case tree
-closes uniformly is exactly the SZ repair. The single-seam component
-has a candidate proof whole at every magnitude,
-[[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]]
-(open on the ledger, awaiting audit; inputs L328 and L372 at their
-ledger standing), whose census also establishes that every
-single-seam word above magnitude 1 is letter-invalid — the r = 1 ray
-of the shell is cycle-vacuous above the unit case, and the shell's
-difficulty index is the seam count r (r moved seams give exactly
-r + 1 collapse monomials), not the metric area.
+**Comparison with the staircase argument.**
+The [[theory/g0_cycles/L576_uniform_area2_exclusion/_proof|staircase argument for L576]]
+uses three normalizations (T2, X2 and H2), the size estimates
+(S) and (V) of L372, residues modulo two, three and four, and
+a two-step Wronskian identity at $a_j=1$. At level three the
+four formal hits all have a zero gap. At levels four through
+eight every formal word is excluded. At levels seven and
+eight the checks cover every configuration by certificates
+and compare a sample against direct divisibility. For a
+single change of size at least two, one affected gap is
+nonpositive at every level.
+
+[[theory/g0_cycles/L15010_two_seam_shell_at_coprime_cells/_index|L15010]] proves the two-place assertion for $4\le j\le11$
+by an exact census and rotation invariance. For $j\ge12$
+it confines possible exceptions to three classes of total
+size $6q_j-12$. The tests modulo eight and nine in L15014 (ii)
+exclude all three.
 
 **The bar (fixed; stated before any attack).** The door
 passes when all four hold mechanically:
@@ -121,23 +105,16 @@ passes when all four hold mechanically:
    2q(q−1) = 4·binom(q,2) — an algebraic identity at every q, so the
    equal totals are neither a coincidence nor a shared convention;
    state both conventions wherever counts are compared.
-3. **Uniform proof, audited.** A proof excluding the family for
-   every j >= 4 (letter-valid at j = 3), importing nothing
-   non-elementary beyond L328 at its ledger statement — the repair
-   spec this bar carried after the commissioned audit (re-derive the
-   H2a/T2-beta/X2'' margins at >= 3.474 and the alpha margin at
-   >= 2.474 from sharper imports, or replace the SZ bridge) is
-   EXECUTED: Lemma SZ re-derived at the exact integer predicates
-   49 q_{j+1} / 16 q_{j+1}, every constant with its integer witness,
-   the whole dossier spliced and its evidence green — candidate
-   proof, open on the ledger, its one filed independent audit
-   (refutation failed) ungraded. The
-   [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]]
-   transplant candidates were weighed and not consumed (the repair
-   re-derives from L372's own facts; no inherited audit exposure).
-   On the single-seam component the uniform proof exists as L587's
-   dossier (candidate, awaiting its own audit). The bar passes only
-   when the filed audit is graded: tier movement is the grader's act.
+3. **An audited uniform proof.** The exclusion must hold for
+   every $j\ge4$ and for positive gaps at $j=3$. The only
+   nonelementary input allowed is the effective bound in L328.
+   L15013 cites Rhin's Proposition (7) directly. For this
+   application the consequence in [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] also suffices.
+   In fact, with $z=|\ell\ln2-k\ln3|$, it gives
+   $z>(\ln2)/(360k^{13.3})>(2k)^{-13.3}$ since $\ln2>1/2$
+   and $2^{13}>720$. Thus $1-e^{-z}\ge z/(1+z)$ gives the
+   same comparison used in L15014. The two deductions are
+   at tier 0. An independent grade remains necessary here.
 4. **No silent scope creep.** Area 3 and the sign wall stay outside
    this door; Theorem M's m-band fence and Theorem S's area-4 sign
    wall stand unchanged — with the twin-area convention flagged: the
@@ -146,29 +123,21 @@ passes when all four hold mechanically:
    "area 4 exactly" is not used as a sharp fence until the
    convention is pinned.
 
-**Program (both poses discharged; grading the filed audit is the
-open act).**
+**Two features of the staircase argument.**
 
-1. **The SZ repair — DISCHARGED, candidate-repaired.** The uniform
-   bridge is closed per the exact spec in bar item 3 (the exact
-   integer predicates, derived; the L587 transplants weighed and not
-   consumed). The door's pass condition rests on grading the filed
-   independent audit alone.
-2. **The straddle class — DISCHARGED by the repaired bridge, the
-   same audit's grading pending.** The instrument the pose named turned out
-   to be the mixed X2 = (1,0) shift already in the three-shift
-   cover: the one-common-shift transport fails on all 7357 residual
-   configurations at j = 7 while the repaired three-shift predicate
-   fires on all of them (kill test (iii), run
-   predicate-vs-predicate). Per-configuration verdicts: 4628/4628
-   at j = 6, 7357/7357 at j = 7 including all 2514 resisting
-   straddles; j = 5 is a finite-scan level (Cond2 false there;
-   0/3280 direct exhaustive hits). Counts here use the absolute
-   seam-pair convention 4·binom(q,2) (bar item 2; the canonical
-   single-seam convention is 2q). The enumerated census and the T/H
-   window law live on
+1. The repaired size lemma gives exact integer predicates.
+   Their audit is separate from the proof via L15014.
+2. At level seven, of the 2772 pairs of signed changes in the
+   straddle class, 2514 resist the common shift. They belong to
+   the 7357 remaining configurations counted in
    [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/straddle_class_frontier/_index|the
-   straddle_class_frontier lead]].
+   straddle-class census]]. In [[theory/g0_cycles/L576_uniform_area2_exclusion/evidence/_index|the separate three-shift checks of L576]],
+   T2, X2 and H2 together cover all 7357. The mixed shift
+   X2 suffices for the 2514 resisting straddles. These counts
+   use the $4\binom q2$ signed pairs. The single-position count
+   is $2q$. At level six the three shifts cover
+   the 4628 remaining cases. At level five the direct scan
+   finds no hits among the 3280 signed pairs.
 
 **Protocol rulings on this door's bar (from recorded failures on this
 ground; they bind every future pose here).**
@@ -223,13 +192,7 @@ ground; they bind every future pose here).**
   fixed-coefficient effective family. Hypothesis mismatch on term
   count and coefficient height, not a size problem.
 
-**Reopen condition for the superseded poses** (the complementary
-valuation pin, the finite-partition tail, the quotient-control
-lemma): only if the audit of L576's dossier refutes a load-bearing
-leg — each was superseded because the staircase cover closes without
-it. **The condition is MET** (the audit refuted Lemma SZ, the
-dossier's load-bearing uniform bridge): the superseded poses stand
-reopened exactly where the SZ repair consumes them, and the executed
-repair consumed none of them; the finite-level
-staircase machinery they were superseded by remains verified ground
-at j <= 8, so a reopened pose targets the uniform tail only.
+**Scope of further work.** The complementary valuation test,
+the finite partition of the tail and the bound on the quotient
+are unnecessary for the deductions from L15014. They bear on
+alternative proofs by the staircase method.

@@ -2,17 +2,15 @@
 name: problems/collatz/no_nontrivial_cycles/claims
 title: Claims on the no-nontrivial-cycles problem
 desc: |
-  The 13 external claim pages on no-nontrivial-cycles, one per claimant:
-  accepted exclusion ladder of Simons, Simons–de Weger, and Hercher;
-  pending, Sadeghi–Firsching–Žužić's Lean reproof of Hercher, Wang's
-  preprint, Lean claims of Alick, Azad–Nimmagadda, Palmqvist, Marshall,
-  and Principia (reaching m ≤ 112), two agent-forum papers reaching
-  m ≤ 168, and Cochin's claim on negative integers; all partial claims
-  on an open problem.
+  Results on cycles by the number of local minima and by the
+  parity word. The accepted exclusions reach 91 local minima.
+  Pending claims include extensions through 168, restrictions on
+  negative cycles and Subbarao's result on mixed Christoffel words.
+  All are partial results on an open problem.
 tags: []
 sources: []
 created: 2026-10-07T05:20:48Z
-updated: 2026-12-10T07:47:07Z
+updated: 2026-12-24T16:36:51Z
 ---
 
 # Claims on the no-nontrivial-cycles problem
@@ -88,6 +86,11 @@ word w has at least 113 exponents >= 2, internalizing Eric Merle's unrefereed
 Logs23 in Lean with zero custom axioms (2 dead legacy sorrys in unused
 KraftMatching.lean). Unrefereed, not locally replayed in Lean (independently
 checked in Python), superseded here by L13762 (m >= 138); partial.
+
+[[problems/collatz/no_nontrivial_cycles/claims/2026_12_24_subbarao|2026_12_24_subbarao]]: Subbarao excludes integral cycles tiled by primitive lower words
+of distinct slopes all on one side of log base three of two,
+with the same conclusion for upper words. The report covers
+both signs and arbitrary numbers of laps. Partial.
 
 ***
 

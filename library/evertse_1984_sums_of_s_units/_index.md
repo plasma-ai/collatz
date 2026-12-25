@@ -10,7 +10,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T15:11:17Z
-updated: 2026-12-04T03:28:21Z
+updated: 2026-12-24T03:32:24Z
 ---
 
 # Evertse (1984): sums of S-units and linear recurrences
@@ -332,3 +332,10 @@ with a constant that depends on the number of blocks.
 keeping the exact primitive cofactors. All six have author standing
 only; each takes the theorem as an external premise at its qualitative
 strength, and the source read status is unchanged.
+
+[[../wiki/theory/g2_divergence/L14531_sparse_terminal_divisibility/_index|L14531 uses Theorem 2, display (14), for the frequency of terminal divisibility]]
+over Q with S = {∞, 2, 3} and T = {∞}. Two widths give at most
+thirty-two terms. Removing vanishing subsums preserves a leading
+term when the widths are sufficiently far apart. The application
+assumes a positive constant at each fixed arity from two through
+thirty-two. The initial shift bound uses no external estimate.

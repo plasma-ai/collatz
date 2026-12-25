@@ -39,7 +39,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-03T06:29:02Z
-updated: 2026-12-09T05:59:14Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # theory/g2_divergence/L13553_linear_floor_above_critical_density
@@ -161,9 +161,10 @@ checked in the evidence.
   [[theory/g2_divergence/L13534_squared_log_even_step_floor/_index|the squared logarithm of L13534 (tier 0)]].
 - **Nothing below $c_0$.** For $c<c_0$ the hypothesis is not known to
   give either half of the divergence question, and this claim does
-  not show that it cannot. At $c=c_0$ it is reported to give both:
-  [[research/g2_divergence/growth_ceiling_l984/equivalent_forms|a report on the page of equivalent forms shows that (LF$_{c_0}$) is equivalent to a bound $T^t(n)+1\le C(n+1)^k$ and leaves no divergent orbit, from L980 and L3924]].
-  That is a report, not a clause of this claim.
+  not show that it cannot. At $c=c_0$ it gives both, by another claim:
+  [[theory/spine_potential/paid_excursion/L15001_clock_free_price_is_the_critical_floor/_index|L15001 (tier 0) proves that (LF$_{c_0}$) is equivalent to a bound $T^t(n)+1\le C(n+1)^k$ and leaves no divergent orbit, from L3924]].
+  [[research/g2_divergence/growth_ceiling_l984/equivalent_forms|A report on the page of equivalent forms has the same, from L980 and L3924]].
+  The case $c=c_0$ is not a clause of this claim.
 - **No value of $C$.** In (a3), $C$ contains the longest time that a
   start below a fixed size takes to enter its cycle, which is finite
   by (a1) and not bounded here.
@@ -235,9 +236,8 @@ The hypothesis of (a) is open, so no instance of (a) is tested.
 - [ ] Review under the verification contract.
 - [ ] A reading by a model of another family.
 - [ ] Whether a floor with a constant below $c_0$ gives one half of
-  the divergence question. At $c=c_0$ a report on the page of
-  equivalent forms gives both halves; a derivation of it as a clause
-  here is the next step.
+  the divergence question. At $c=c_0$ the floor gives both halves, by
+  [[theory/spine_potential/paid_excursion/L15001_clock_free_price_is_the_critical_floor/_index|clauses (b) and (c) of L15001 (tier 0)]].
 - [ ] The case $c=\tfrac25$ as a remark here, beside the case
   $c=\tfrac12$.
   [[research/g2_divergence/growth_ceiling_l984/floor_by_constant|A report on the page of the floor at named constants has it: at $c=\tfrac25$ the bound of (a2) is $1/(32^{1/3}-3)=5.7207...$, the orbits of 3 and 5 reach 1, and so (LF$_{2/5}$) with any $B$ gives the whole conjecture; a second reader judged that it stands]].

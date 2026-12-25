@@ -16,7 +16,7 @@ status: proved
 tier: 0
 depends_on: ["L10996", "L328"]
 created: 2026-10-28T23:00:00Z
-updated: 2026-10-28T23:17:48Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # theory/models_computation/ordered_phase_cover/L10997_one_interval_exclusion
@@ -51,3 +51,12 @@ The [[research/models_computation/ordered_phase_cover/evidence/_index|shared evi
 The stated result is closed at author level. The
 [[research/models_computation/ordered_phase_cover/sketch|complete cycle-exclusion sketch]] distinguishes this result from
 its missing all-source arithmetic consumer.
+
+[[theory/models_computation/ordered_phase_cover/L15012_three_jump_words_are_single_lift_words/_index|L15012 (tier 0, author-recorded) identifies the single-lift words]]:
+up to rotation they are exactly the three-jump words of
+[[theory/models_computation/L9723_three_jump_exclusion/_index|L9723]],
+whose interval form is then f=1 on [r-d,r-d+l) and 0 elsewhere on
+[0,r), and the positive raised-intercept words of
+[[theory/g0_cycles/L1065_intercept_run_cycle_exclusion/_index|L1065]],
+with (p,q)=(d-l,d). So in each cell each of the three exclusions implies
+the other two.

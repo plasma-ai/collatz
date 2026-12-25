@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T02:05:47Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-24T11:57:56Z
 ---
 
 # Denominator floors on window words with a block norm lemma and a seam exclusion
@@ -572,13 +572,11 @@ divides `rho(w')` for none of them. These counts were not rerun.
 ### Comparison with the door on r distinct signed unit seams
 
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/_index|The door of L372 on r distinct signed unit seams]]
-asks, at each convergent level j of `theta`, that no word obtained
-from a rotation of the standard word `s_j` by r signed unit height
-defects at r distinct cyclic seams have its numerator divisible by
-`D_j`. Its first case is `r = 3`. The case `r = 2` is
-[[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576, which is open and has a candidate proof]],
-and the case `r = 1` is in
-[[theory/g0_cycles/L372_area1_shell/_index|L372, the shell of one unit defect]].
+asks for a usable depth for three distinct signed unit moves
+and records the formal exceptions at level three.
+[[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576]] proves nondivisibility for two distinct moves
+from level four on, and for positive gaps at level three.
+[[theory/g0_cycles/L372_area1_shell/_index|L372]] treats one unit change from level three on.
 
 **The objects, as far as they were compared.** The statement of L576
 and the first section of its proof define the words, and the door
@@ -595,16 +593,18 @@ definitions above on four points.
    `D_j` of the door is `Delta`.
 2. *The move.* There a seam move `(s, d)`, with `d = 1` or `d = -1`,
    sends the pair `(e_(s-1), e_s)` to `(e_(s-1) + d, e_s - d)`.
-   The proof of L576 notes that it changes one height only, `E_s` to
-   `E_s + d`. That is the move of `P_s` to `P_s + d` above.
+   In periodic coordinates this moves the selected position
+   $P_s$ to $P_s+d$. At a fixed cut the prefix heights become
+   $E_i+d_i-d_0$, where $d_i$ is the signed change at $i$.
+   A change at the cut subtracts $d_0$ from every interior
+   prefix in addition to any change there.
 3. *The base word.* There it is a rotation of `s_j`, where
    `s_0 = (1)`, `s_1 = (2)` and `s_j = s_(j-1)^(a_j) s_(j-2)`. The
    statement of L372 calls its necklace the balanced necklace at
    `(q_j, p_j)`. Here it is the word with its ones at
-   `floor(i n / K)`. That a coprime cell has one balanced necklace is
-   a classical fact that neither side writes out. A check made for
-   this page found `s_j` to be a rotation of the word above at each
-   level `j <= 8`.
+   `floor(i n / K)`. The rotation for all convergents follows
+   from [[theory/g0_cycles/L13576_christoffel_letter_valid_unit_seam_closure/_index|L13576 (1)]] for $j\ge2$ and directly
+   from the one-letter words at the first two levels.
 4. *Valid letters.* There a word is letter-valid when every letter is
    positive after the moves. Above, that is the condition that
    `P'_i < P'_(i+1)` for every i.
@@ -617,9 +617,10 @@ seams at the level j is a word `w'` as above, at the cell
 
 - The door treats convergent cells. The statement above treats every
   coprime cell and both signs of `Delta`.
-- L372 and L576 include the formal words, in which a letter is not
-  positive, and the door keeps count of them. The statement above
-  treats letter-valid words only.
+- L372 includes formal words from level three on, and L576
+  from level four on. At level three the four exceptions in
+  L576 each have a zero gap. The statement above requires
+  every gap between successive ones to stay positive.
 - The statement above needs `r + 1 <= n / (14.3 log_2 n + 16)`. Among
   the convergent cells it holds from `(485, 306)` on for `r = 1` and
   `r = 2`, and from `(1054, 665)` on for `r = 3`. These are the
@@ -649,9 +650,9 @@ and exact integer verification of all 515 letter-valid configurations at
 letter-valid word with `r in {1, 2, 3}` distinct signed unit seam moves
 at every convergent level `j >= 3` using `L328` alone. Formal
 non-letter-valid words (having a nonpositive letter) remain outside
-`L13576`, so the open formal statements of L372 and L576, the door's own
+`L13576`, so the formal results of L372 and L576, the door's own
 collapse depth, and
-[[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587, on one seam moved by any amount]],
+[[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587, on a single change up to an explicit magnitude]],
 remain separate (though `L13575 (3a)` covers arbitrary-magnitude
 Hamming-`2r` moves for sufficiently large `n`).
 

@@ -6,14 +6,14 @@ desc: |
   even steps, with the implications between them on file. A floor
   above 1 - log_3 2 leaves no divergent orbit and finitely many
   cycles (L13553); at 2/5 a report says that it is the conjecture; at
-  1 - log_3 2 a report says that it leaves no divergent orbit; below
-  it no kill is known to follow. Then statements equivalent to the
-  floor, reported forms, and statements that imply it. Nothing is
-  derived here.
+  1 - log_3 2 it leaves no divergent orbit (L15001); below it no kill
+  is known to follow. Then statements equivalent to the floor,
+  reported forms, and statements that imply it. Nothing is derived
+  here.
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-04T06:09:40Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # The three kills, the linear floor for the even steps and the constant 1 - log_3 2
@@ -109,7 +109,7 @@ What is proved in its direction is far below it.
 | any `c > 0` | every orbit has `limsup O_t/t <= 1 - c`, the explicit form of L984 | noted on the page on the growth ceiling; L984 is open |
 | `c < c_0` | no implication to L526, L527 or L528 is on file | see "Below the constant" |
 | `c > 1/3` | no positive integer has a word in the two classes of L9960 and L9400, which are cases of L528 | reported, see "Below the constant" |
-| `c = c_0` | no positive orbit tends to infinity | reported, see "At the constant" |
+| `c = c_0` | no positive orbit tends to infinity | proved, L15001 (b) and (c), tier 0, see "At the constant" |
 | `c > c_0` | no divergent orbit; at most `1/(3 (2^gamma - 1))` cycles, with `gamma = 1/(1 - c) - alpha`; every start in a cycle within `C (1 + b(n))` steps; and `c <= 1/2` | proved, L13553 (a), tier 0 |
 | `c = 2/5` | every positive orbit reaches 1 and the only cycle is `{1, 2}`: the conjecture, with a linear time | reported, see "At 2/5" |
 | `c = 1/2` | the only cycle is `{1, 2}`, so the conjecture, with a linear time | a remark on the card of L13553 |
@@ -136,7 +136,13 @@ that form for every `c < 2 - alpha`, which a working text had deduced
 from a count of words. *Standing:* a report; a second reader judged
 that the statement stands, for every `B >= 0`.
 
-**At the constant (reported).**
+**At the constant.**
+[[theory/spine_potential/paid_excursion/L15001_clock_free_price_is_the_critical_floor/_index|L15001 (tier 0) proves in its clauses (b) and (c) that (LF_c) at `c = c_0` is equivalent to a polynomial bound for every orbit, and that each of the two leaves every orbit bounded]].
+It rests on L3924 and gives the constants. It has a further equivalent
+form, the open claim
+[[theory/spine_potential/paid_excursion/L9002_clock_free_source_price/_index|L9002, a polynomial bound on `3^(O_u(m))/2^u` at the times u before this quotient first falls below 1]];
+so the floor at `c_0`, the polynomial bound and L9002 are one open
+target.
 [[research/g2_divergence/growth_ceiling_l984/equivalent_forms|The page of equivalent forms has a report on the floor at `c = c_0` exactly]].
 Its statements: on an orbit that tends to infinity, `c_0 t - E_t(n)`
 tends to `+infinity`; and (LF_c) at `c = c_0` is equivalent to a
@@ -150,15 +156,15 @@ and
 *Standing, in that page's terms:* a report; a second reader confirmed
 the statement and its argument by a proof of its own; that page's
 author checked the argument line by line; nothing there has a tier.
-The card of L13553 records the report at `c = c_0`, says that it is
-not a clause of that claim, and has its derivation as a clause on its
-Roadmap.
+The card of L13553 cites L15001 for the case `c = c_0`, which is not a
+clause of L13553.
 
 **The polynomial bound is the excursion bound.** The polynomial bound
 of that report is the statement EXC(gamma), for some gamma, of
 [[research/spine_potential/late_source_green/excursion_bounds|the page on excursion bounds]].
 [[theory/spine_potential/L8951_packet_excursion_implications/_index|L8951 (tier 0) has what the corpus proves about EXC: EXC(gamma) with `gamma <= 55/2` gives a packet bound, and that packet bound gives EXC(180); these are conditional implications, not an equivalence at one exponent]].
-EXC is not proved at any exponent.
+By L15001, for `gamma >= 2`, EXC(gamma) is L9002 with the exponent
+`A = gamma - 1`. EXC is not proved at any exponent.
 
 **Below the constant.** No implication from (LF_c) with `c < c_0` to
 L527 or L528 is on file. The card of L13553 says that for such c the
@@ -314,6 +320,16 @@ checked line by line by that page's author; none has a tier.
   if a real `A >= 0` is admissible in the sense of L13523, then (LF)
   holds with `c = min(1/(1 + A), 1 - 1/alpha)`.
   [[theory/spine_potential/L13523_power_saving_run_slope_reduction/_index|By clause (a) of L13523 (tier 0) an admissible slope `a <= 7/3` gives L527]].
+- **A linear loss on chains of runs.** The hypothesis is that of
+  [[theory/g1_tower/L1453_pd_exit_mass_uniformity/_index|L1453 (tier 0), which derives L527 from it]]:
+  for every `eps > 0`, the constant in the chain inequality of L1452 is
+  at most `A k + B` for a chain of k hops, with A and B that depend
+  only on eps.
+  [[theory/g1_tower/L15003_linear_loss_implies_linear_floor/_index|By clause (a) of L15003 (tier 0) this hypothesis at one `eps < 1/alpha`, with slope A, gives (LF_c)]]
+  with `c = (1 - eps alpha)/(max(A, alpha) - 2 (alpha - 1) eps)`. By
+  its clause (c), when `max(A, alpha) < (1 - eps) alpha/(alpha - 1)`,
+  it gives (LF_c) for some `c > c_0`, which need not be that constant.
+  The hypothesis is not proved for any `eps < 1/alpha` and any slope.
 - **The game bound.**
   [[theory/g2_divergence/L13506_paid_move_game_even_step_floor/_index|L13506 (tier 0)]]:
   a bound `M_k <= A^(k+1)` for the largest state of a game with k paid

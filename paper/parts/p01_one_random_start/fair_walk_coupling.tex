@@ -696,3 +696,487 @@ that the coupling fails is $O_A(r^{-A})$ with a constant independent
 of $v,r$. Enlarging this constant covers the remaining bounded
 range of $r$.
 \end{proof}
+
+\subsection{Site probabilities and agreement of independent starts}
+\label{sec:walk_atoms}
+
+Let $X\ge4$. Take $x$ uniform on the integers in $[1,X]$ and put
+\[
+ v=\log_2 X,\qquad Y_n=T^nx,\qquad Q_n=J_n(x),\qquad
+ \alpha_n=\Phi\left(\frac{n-v/\gamma}{\sigma\sqrt{v/\gamma}}\right).
+\]
+Write $P_n(y)=\Pr(Y_n=y)$ and let $\ell_C$ be the least
+period in a cyclic component $C$. All limits in the rest of
+this section are as $X\to\infty$.
+
+\begin{lemma}[Masses on and off the cycles]\label{walk_atoms}
+Let $a(y)=d_C/\ell_C$ on the cycle of $C$ and $a(y)=0$
+at nonperiodic sites. Uniformly in integers $n\ge0$,
+\[
+ \sum_{y\ \mathrm{periodic}}|P_n(y)-\alpha_n a(y)|=o(1),
+ \qquad
+ \sup_{y\ \mathrm{nonperiodic}}P_n(y)\ll v^{-1/2}.
+\]
+\end{lemma}
+
+\begin{proof}
+For fixed $y$ on a cycle of $C$ we have $3\nmid y$ by
+\cref{label_facts}\textup{(d)}. Here the event $Y_n=y$ occurs precisely
+when $t_y(x)\le n$ and $t_y(x)\equiv n\bmod\ell_C$.
+In \cref{arrival_profile} take both costs equal to one and put
+$v_y=\log_2(X/y)$. The sum of the absolute errors is $o(1)$,
+uniformly over all truncations of the progression. The continuous
+factor $\Omega_{y,\theta}(t-v_y)$ has mean one over a period. Consecutive
+admissible dates advance its argument by $\ell_C$, and
+$\ell_C/\theta$ is irrational. Average over blocks of $m$ terms,
+where $m\to\infty$ and $m=o(\sqrt v)$.
+The convergence of rotation averages is uniform in the
+initial phase, by approximation by trigonometric polynomials.
+The Gaussian has total variation $O(v^{-1/2})$ as a function
+of the date, so freezing it on each block costs $o(1)$
+in total. A last incomplete block costs $o(1)$ too.
+Summing the Gaussian on this progression gives $1/\ell_C$
+times its integral up to $n$, with error $O_y(v^{-1/2})$.
+Replacing $v_y$ by $v$ changes the integral by $o(1)$ uniformly
+in $n$. Since every start in $C$ visits $y$, $d(y)=d_C$. Thus
+\[
+                   \Pr(Y_n=y)=\alpha_n d_C/\ell_C+o(1).
+\]
+By \cref{landing_law}\textup{(e)}, a fixed finite set of
+components carries all but an arbitrarily small mass under
+both component laws for large $X$. Sum the estimate over the
+finitely many periodic sites in those components and bound
+the remaining error by the two omitted masses.
+
+The maximum mass off the cycles is $O(v^{-1/2})$.
+To see this, apply \cref{fair_walk_coupling} with
+$r_0=v^{1/4}$ in place of the cutoff $r$. First take
+$n\le10v$ and $k=\lceil c'(1+11v)^{1/8}\rceil$ with $c'$
+large enough for \eqref{fair_walk_coupling_stage}. For $n<k$
+the number of inverse branches gives the bound
+$2^n/\lfloor X\rfloor\ll2^{k-v}$.
+Otherwise use \eqref{fair_walk_coupling_stage} at $s=n-k$.
+Write $\tau$ for the crossing time and fix a nonperiodic site
+$y$. On $\{\tau>s\}$, conditional on the first $s$ bits, $x'_s$
+is uniform on the integers in $[1,2^{v_s}]$, where $v_s>r_0$.
+At most $2^k$ of these integers reach $y$ in $k$ steps,
+so the conditional probability is $O(2^{k-r_0})$.
+
+On $\{\tau\le s\}$, a given restart $x'=u\le2^{r_0}$ can
+reach $y$ at most once. Thus $T^{n-\tau}u=y$ determines
+$\tau$ if it is possible at all. For $\tau=j$ we have
+$j\ge v-r_0$ and $r_0-1<v-j+\theta A_j\le r_0$, which fixes
+$A_j$. The binomial peak gives $\Pr(\tau=j)\ll v^{-1/2}$.
+Given the stopped bits, $\Pr(x'=u\mid \xi_1,\ldots,\xi_\tau)
+\ll2^{-r_0}$. Summing the product of these bounds over $u$
+gives $O(v^{-1/2})$. Both restart estimates precede restriction
+to agreement, so we add the failure probability only once.
+For $n>10v$ use \eqref{fair_walk_coupling_tail} and the same
+argument on $\{\tau\le9v\}$. Later crossings have exponentially
+small probability by \cref{lem_binomial_estimates}\textup{(iii)}.
+\end{proof}
+
+\begin{corollary}[Independent starts with delays]
+\label{walk_agreement}
+For fixed real $r>1$ put
+\[
+ D_r=\sum_{C\ \mathrm{cyclic}} d_C^r\ell_C^{1-r}.
+\]
+Uniformly in $n\ge0$,
+$\sum_yP_n(y)^r=D_r\alpha_n^r+o(1)$.
+For integer $r\ge2$, prescribe integer delays $h_i\ge0$ and
+draw $r$ independent starts $x_i$ uniformly through $X$.
+Let $\tau$ be the first $t\ge0$ with all $T^{t+h_i}x_i$
+equal, or infinity if none exists. Uniformly in the delays
+and finite integers $t\ge0$,
+\[
+       \Pr(\tau\le t)=D_r\prod_{i=1}^r\alpha_{t+h_i}+o(1),
+       \qquad \Pr(\tau<\infty)=D_r+o(1).
+\]
+\end{corollary}
+
+\begin{proof}
+See Freund
+\cite[\texttt{trace/MEET}, (1)--(2), and \texttt{trace/LATE},
+(3)]{freund2026delayed}.
+By \cref{walk_atoms}, $P_n-\alpha_n a$ tends uniformly to
+zero in $\ell^\infty$ and is bounded in $\ell^1$. Hence it
+tends to zero in $\ell^r$, proving the power sum formula.
+Once the orbits agree they stay together, so independence
+gives $\Pr(\tau\le t)=\sum_y\prod_i P_{t+h_i}(y)$.
+Replace each factor in turn by $\alpha_{t+h_i}a(y)$.
+Each replacement costs $o(1)$ in the sum, since one other
+factor has $\ell^1$ norm at most one and the rest are bounded
+by one. This gives the formula at finite $t$. Let $t\to\infty$
+at fixed $X$ and use uniformity to obtain the second formula.
+\end{proof}
+
+Without delays, conditional on eventual agreement, the
+normalized date $(\tau-v/\gamma)/(\sigma\sqrt{v/\gamma})$
+has limiting distribution function $\Phi^r$. If one can
+instead choose all dates after seeing the starts, a common
+point exists exactly when the components coincide, giving
+limit $\sum_C d_C^r$ including escaping components, by
+\cref{landing_law}\textup{(e)}.
+
+For a pair, eventual agreement has limiting probability
+$D_2\le1/2$. Equality holds exactly when every positive
+integer reaches one. Indeed every period is at least two,
+and the component of one has positive density by
+\cref{theorem_b_densities}\textup{(2)}. Equality
+forces $\sum_C d_C^2=1$ and hence $\rho=1$. Apply
+\cref{misses_dichotomy}.
+
+\subsection{The odd count given the site}
+\label{sec:walk_information}
+
+For a discrete random variable $U$, the information in the
+observed value $U=u$ is $I(U)=-\log_2\Pr(U=u)$. Its mean is
+the entropy in bits (\cref{lem_probability_entropy}). Put
+$I(U\mid W)=I(U,W)-I(W)$. For $Z_n=(Y_n,Q_n)$ we have
+$I(Q_n\mid Y_n)=-\log_2 p_n(x)$, where $p_n(x)$ is the fraction
+of starts at $Y_n$ at time $n$ that have count $Q_n$.
+Let $H$ be the first time the orbit reaches a periodic site,
+with $H=\infty$ on escape. Put
+\[
+         J=\tlab(x),\qquad R=\min(J,H),\qquad
+         g=\tfrac12\log_2 v .
+\]
+
+\begin{theorem}[The first periodic site]\label{walk_periodic_information}
+The random variables
+\begin{equation}\label{walk_periodic_test}
+ \sup_{n\ge0}\big|I(Q_n\mid Y_n)-g\ind_{\{n\ge H\}}\big|,
+ \qquad
+ \sup_{n\ge R}|I(Z_n)-g|
+\end{equation}
+are tight. Both are $o(\log_2 v)$ in every fixed $L^p$,
+$1\le p<\infty$.
+\end{theorem}
+
+The threshold $g/2$ lies halfway between the two values
+$0$ and $g$ in \eqref{walk_periodic_test}. Since $g\to\infty$,
+with probability tending to one the first supremum is less
+than $g/2$. On this event $p_n(x)<v^{-1/4}$ holds exactly
+when $n\ge H$, simultaneously for all $n$. Even if we choose
+$n$ after seeing the orbit, the comparison includes every
+start at $Y_n$ at that date.
+More generally, we can use $v^{-a}$ for any fixed $0<a<1/2$.
+The distance in bits from $a\log_2 v$ to each of $0$ and $g$
+then tends to infinity.
+
+\begin{proof}
+All logarithms in the proof are binary. Write $z=\Lambda(x)$
+and $B=\lfloor v-\log x\rfloor$. Before $J$ the sum of
+reciprocal inputs is bounded by \cref{label_facts}\textup{(c)}.
+Adding the log increments therefore gives
+\begin{equation}\label{walk_early_count}
+       \theta Q_i=i+\log Y_i-v+B+O(1)\qquad(0\le i\le J).
+\end{equation}
+Let $E$ be the event that $z,B$ lie in fixed finite ranges and
+$|J-v/\gamma|\le K\sqrt v$. By \eqref{landing_label_tail},
+the geometric tail of $B$ and
+\cref{theorem_a_typical_orbit}\textup{(3)}, we can make
+$\Pr(E^c)$ arbitrarily small for large $X$. The restricted
+mass of an event $F$ is $\Pr(E\cap F)$. The constants below
+may depend on the ranges and on $K$.
+On a cyclic component
+$|J-H|$ is now bounded. For $J<H$ the wait is fixed by $z$.
+For $H\le J$ the first visit to $z$ must be within one lap.
+
+\smallskip
+\noindent\emph{After $R$.}
+There are $O(\sqrt v)$ possible triples $(R,Y_R,Q_R)$
+on the restricted set. Indeed the site belongs to a fixed
+finite set and \eqref{walk_early_count} bounds the number
+of counts per date and site. Triples with probability below
+$2^{-t}/\sqrt v$ have total mass $O(2^{-t})$ there.
+At the realized date $R$ the mass of the pair is at least
+that of the triple. Along any orbit $I(Z_n)$ never increases,
+since $Z_n$ determines $Z_{n+1}$. This gives the upper bound
+$g+O_{\Pr}(1)$ simultaneously from $R$ onward.
+
+For the lower bound take a deterministic date $n\ge16v$
+after the partition of $[1,X]$ by $Z_n$ has stabilized.
+Such a date exists by finiteness and monotonicity.
+Each pair has restricted mass $O(v^{-1/2})$. On escape,
+$z,Y_n$ fix $J$. Otherwise the lap of length $l$ with $k$
+odd sites gives
+\[
+ Q_n=(1/\theta-k/l)J+nk/l+(\log z-v+B)/\theta+O_z(1).
+\]
+Since $3^k<2^l$, the coefficient of $J$ is positive and the
+pair leaves boundedly many dates. Each date costs
+$O_z(v^{-1/2})$ jointly with the label by
+\cref{arrival_profile} at unit costs, since landing is a first
+visit. For $3\mid z$ use \cref{label_facts}\textup{(d)} instead.
+At most $2^{-t}\sqrt v$ pairs have unrestricted mass above
+$2^t/\sqrt v$. Their combined restricted mass is $O(2^{-t})$.
+Thus $\Pr(E\cap\{I(Z_n)<g-t\})\ll2^{-t}$ at the stabilized
+partition. Since $I(Z_n)$ is nonincreasing, the same bound
+holds for a violation at any earlier time.
+
+For $n\ge H$, \cref{walk_atoms} gives a positive lower bound
+on the mass of each possible site on the restricted set.
+There are only finitely many such sites, each $d_C$ is
+positive by \cref{theorem_b_densities}\textup{(2)} and
+$\alpha_n$ is bounded below since $H\ge v/\gamma-K\sqrt v-O(1)$. For $R\le n<H$
+the same lemma gives $I(Y_n)\ge g-O(1)$. Subtracting the site
+information from the pair information settles both ranges.
+
+\smallskip
+\noindent\emph{Before $R$.}
+Group the restricted starts with $R>0$ by
+$i=R-1$, $u=Y_i$ and $q=Q_i$. Each $u$ is nonperiodic and
+is a parent of one of the finitely many possible $Y_R$.
+By \eqref{walk_early_count} there are boundedly many $q$
+per $i,u$.
+
+Fix a group $G$. For each $0\le n\le i$, take the cells
+$\{Y_n=y\}$ that meet $G$. Each whole cell lies in
+$\{Y_i=u\}$, since $T^{i-n}y=u$. All members of $G$ in the
+cell have count $q-J_{i-n}(y)$ at time $n$. If one of them
+has $I(Q_n\mid Y_n)>t$, the fraction of the cell in $G$
+is less than $2^{-t}$. Among cells with this property take
+the maximal ones under inclusion. They cover all exceptions
+in $G$ and are disjoint because the partitions coarsen with
+time. Hence the exceptional mass in $G$ is at most
+$2^{-t}\Pr(Y_i=u)$. For each nonperiodic $u$,
+$\sum_i\Pr(Y_i=u)\le1$, since an orbit visits $u$ at most
+once. Summing over the boundedly many counts per $i,u$ and
+the finitely many $u$ gives $O(2^{-t})$. This proves tightness.
+
+\smallskip
+\noindent\emph{Removing the restrictions.}
+The triple at $R$ is determined by $(z,J,R,Q_R)$, since
+for $R<J$ we can walk back on the cycle from $z$. Apart
+from $z$ there are $O((1+v)^3)$ possibilities since $J\le16v$.
+To bound the tail of the triple's information above
+$3\log(1+v)+t$, discard $z>2^{t/2}$ by \eqref{landing_label_tail}
+and count the remaining atoms. The tail decreases exponentially
+in $t$. Before $R$ a union bound over $n\le16v$ and at most
+$n+1$ counts at each site bounds the probability of conditional
+information above $t$ by $O(v^2 2^{-t})$. Thus after division
+by $\log v$ both suprema have bounded moments of every fixed
+order. Tightness before division proves the asserted norm limits.
+\end{proof}
+
+\subsection{The two scales of the entropy}
+\label{sec:walk_scales}
+
+For independent fair bits with partial sums $A_i$ put
+\[
+       V_i=v-i+\theta A_i,\qquad
+       g_n=\tfrac12\log_2(1+\min(n,v)).
+\]
+
+\begin{theorem}[The information in a pair]\label{walk_information}
+For each $X$ and each integer $n\ge0$ we can couple $x$ and
+$A_n$ so that
+\begin{equation}\label{walk_sampled_information}
+           I(Z_n)=(V_n)_++g_n+o_{L^p}(\log_2 v)
+\end{equation}
+for every fixed $1\le p<\infty$. The error bound is uniform
+in $n$, and the coupling may depend on $n$. In particular,
+\begin{equation}\label{walk_mean_information}
+ \Ent(Y_n)=\E(V_n)_+ +
+     g_n\bigl(1-\alpha_n+\alpha_n\delta_e\bigr)+o(\log_2 v).
+\end{equation}
+For each $\eta>0$, uniformly for $n\ge(1/\gamma+\eta)v$,
+\[
+ \frac{2 I(Y_n)}{\log_2 v}
+   =\ind_{\{x\ \mathrm{escapes}\}}+o_{L^p}(1).
+\]
+\end{theorem}
+
+Freund \cite[\texttt{trace/LATE}, (1)--(2)]{freund2026delayed}
+gives \eqref{walk_mean_information} for $n\ge cv$ with $c>0$
+fixed. At $n=v/\gamma+O(1)$ the formula reads
+\[
+ \Ent(Y_n)=\frac{\theta\sqrt v}{2\sqrt{2\pi\gamma}}+
+                 \frac{1+\delta_e}{4}\log_2 v+o(\log_2 v)
+\]
+since $\E|A_n-n/2|=\sqrt{n/(2\pi)}+O(1)$ by the binomial
+formula and Stirling's estimate, and $v-\gamma n=O(1)$.
+At any sequence of the late dates in the theorem,
+$\Ent(Y_n)/\log_2 v\to\delta_e/2$. The escaping starts
+form an invariant set. By \cref{theorem_b_densities}\textup{(2)}
+the limit vanishes exactly when no orbit escapes.
+
+\begin{proof}
+All logarithms in the proof are binary. We replace one step
+at a time as in \cref{fair_walk_coupling}. An estimate based
+only on the total variation distance would allow an information
+cost of order $\log X$ on the exceptional set. We bound the
+cost of each replacement using the size of the sampling
+interval at that step.
+
+\smallskip
+\noindent\emph{A comparison law.}
+Fix a large $r_0$ and take $v>2r_0$. Stop the fair walk at the
+first $i$ with $s=V_i\le r_0$ or $h=n-i\le s/4$.
+If $s\le r_0$, draw $u$ with law $\Pr_s$ and return
+$(T^hu,A_i+J_h(u))$. Otherwise draw the remaining $h$ fair
+bits. Let $\omega$ be this suffix and $b$ its number of ones.
+Draw the site uniformly among the positive integers up to
+$2^{V_n}$ congruent to $[U(\omega)]_{3^b}$ modulo $3^b$, with
+$U(\omega)$ as in \eqref{ternary_digits_word}. Return this site
+with count $A_n=A_i+b$. Write $Z^*$ for the resulting pair.
+
+At a node $(i,A_i)$ reached with probability $w$ before or
+at stopping, take the law of the final pair using the fresh
+integer and the actual continuation. At an internal node
+subtract the average of these laws at its two children. At
+a stop above $r_0$ subtract the fair completion law instead.
+At a stop below or at $r_0$ take zero. These differences with
+weights $w$ sum to $\mathcal L(Z_n)-\mathcal L(Z^*)$.
+
+Each unweighted difference has first norm $O_B(s^{-B})$ for
+every $B>0$ and support of size $O(2^s)$. For an internal
+node the even image is uniform and the odd image occupies
+one class modulo three, up to rounding at the ends.
+The fresh interval for the odd child has length
+$\lfloor 3\cdot2^{s-1}\rfloor\ge 2^{\lfloor s/8\rfloor}$.
+Part \textup{(iii)} of \cref{eng_residue_lemma} therefore removes
+this condition in $\lfloor s/8\rfloor\le h-1$ steps. Further
+iteration cannot increase the first norm. The fresh intervals
+contain $O(2^s)$ integers in all. At a stop above
+$r_0$, each $h$-letter word fixes one class modulo $2^h$
+by \cref{lemma_parity_bijection}. Its images have spacing $3^b$
+and the translation by the offset moves at most two points
+of this progression across the ends, since the offset is
+less than $3^b$ by \eqref{ternary_digits_word}. Each of the
+$2^h$ words therefore gives
+$2^{s-h}+O(1)$ choices on either side, at relative cost
+$O(2^{h-s})$.
+
+\smallskip
+\noindent\emph{The cost of the replacements.}
+Match the smaller mass at each atom of the two final laws
+and couple the remaining masses arbitrarily. For positive
+masses $a,b$ at a common atom,
+\[
+          \min(a,b)|\log(a/b)|^p\ll_p|a-b|.
+\]
+At each atom the unmatched mass $|a-b|$ is at most the sum
+of the absolute weighted differences there. Divide that
+mass among the nodes in proportion to those absolute values.
+On either side a node receives a submeasure of the final law
+of mass $e\ll_B w s^{-B}$ supported on $M\ll2^s$ atoms.
+Of this mass, at most $e2^{-t}$ can have information above
+$\log(M/e)+t$ under the final law. Integrating the tail,
+we bound the contribution of this node to the $p$th moment by
+\[
+ C_p e(1+s+\log(1/e))^p
+           \ll_{a,p} w s^{-a}(1+\log(1/w))^p
+\]
+for arbitrary $a>0$, taking $B$ large and omitting zero masses.
+
+The expected number of visits to a unit height interval is
+bounded by \cref{walk_averaging}. Up to date $10v$ there are
+$O(v^2)$ nodes. The same support estimate in each such interval
+gives $\sum w(1+\log(1/w))^p\ll_p(1+\log v)^p$ there.
+At each later date $i$ the positive heights have exponentially
+small total mass on at most $i+1$ nodes, so even the sum of
+$\sqrt w$ decays exponentially. Summing over nodes before
+taking the root, with $a=p+1$, gives
+\begin{equation}\label{walk_replacement_cost}
+       \|I(Z_n)-I(Z^*)\|_p\ll_p r_0^{-1}(1+\log v).
+\end{equation}
+
+\smallskip
+\noindent\emph{The two stops.}
+Let $D$ indicate that the walk stopped above $r_0$. For any
+discrete $U$,
+\[
+  I(U\mid D)-I(U)=I(D\mid U)-I(D).
+\]
+Both terms on the right have bounded $L^p$ norms since $D$
+is binary. For an estimate on an event $F$ we take the
+$L^p$ norm after multiplying by $\ind_F$.
+
+For a stop above $r_0$ the count is $A_n$. Its information
+differs from $\tfrac12\log(1+n)$ by a bounded amount in
+$L^p$. Indeed the binomial peak is $O((1+n)^{-1/2})$.
+Within $2^{t/2}\sqrt{1+n}$ of the mean, atoms rarer than
+$2^{-t}/\sqrt{1+n}$ have total mass $O(2^{-t/2})$. Outside
+this interval use the variance.
+This estimates $I(A_n)$ under the full binomial law. The
+identity above gives the same bound for $I(A_n\mid D)$.
+For $n\le10v$ we have $\tfrac12\log(1+n)=g_n+O(1)$.
+For $n>10v$, $\{D=1\}\subseteq\{V_n>0\}$ has exponentially
+small probability in $n$, so replacing $\tfrac12\log(1+n)$
+by $g_n$ still costs $O_{L^p}(1)$ on this event.
+
+For $D=1$, given the count, the site information is
+$V_n+O_{L^p}(1)$. The upper tail follows by support size.
+For the lower tail condition also on the stopping node.
+Given the stopping node, the count fixes $b$. The information
+in the residue class is $b\theta+O_{L^p}(1)$, with the error
+averaged over $b$. To see this, read the suffix from the right.
+The $d$th ternary digit, counted from the least significant
+end, depends only on the gaps through the $d$th one. Apply
+\cref{eng_digit_lemma}\textup{(a)} with $Q=1$, $j=d$ and
+digit position $d$. Retain the durations $s_d\le h$ without
+renormalizing and add the number of ones in the remaining
+$h-s_d$ independent bits to $d$. These operations do not
+increase the first norm. Thus on $b\ge d$ the cost of replacing
+this digit by an independent uniform digit in the joint law
+with $b$ and the lower digits is $O_B(d^{-B})$.
+For a law $(q_i)$ on three letters,
+\[
+           \sum q_i|\log(3q_i)|^p\ll_p\sum|q_i-1/3|.
+\]
+By the chain rule we sum the information in each digit given
+the count and all lower digits. The $L^p$ errors are
+$O_{B,p}(d^{-B/p})$ and hence summable for $B>p$. Within
+the class the uniform choice adds $s-h+O(1)$ bits, giving
+$s-h+b\theta=V_n$ for the main term.
+Removing the node preserves the bound on
+the lower deviation by convexity of $u(V_n+\log u)_+^p$
+in the site mass $u$, since the count fixes $V_n$.
+
+At a stop with $s\le r_0$, the crossing date $i\ge v-r_0$ fixes
+$A_i$ since $r_0-1<s\le r_0$. Each date has mass $O(v^{-1/2})$.
+The unrestricted crossing has second moment $O(v)$ about
+$(v-r_0)/\gamma$, by stopping the centered walk's square
+martingale. The overshoot is bounded and the tail after
+$10v$ is exponential by the binomial bound. The preceding window argument now
+gives information $g_n+O_{L^p}(1)$ for the date on this event.
+Given the date, the restart determines the pair, so there
+are at most $2^{r_0}$ possible pairs. Conversely, fix the
+pair and the restart. If two dates are possible, the restart
+reaches the same site at two different times. That site is
+periodic, and the times differ by whole laps. For a lap of
+length $l$ with $k$ odd departures, each additional lap
+changes the stopping height by $l-\theta k>0$ in absolute
+value, since the total count is fixed. All stopping heights
+lie in one unit interval, and the finitely many restarts
+reach only finitely many cycles. Thus a pair allows
+$O_{r_0}(1)$ dates. The information in either variable given
+the other therefore has bounded $L^p$ norm for fixed $r_0$.
+By the chain rule the information in the pair differs from
+that in the date by $O_{L^p,r_0}(1)$.
+By negative drift the unused fair bits give
+$(V_n)_+=O_{L^p,r_0}(1)$.
+
+Combine these estimates with \eqref{walk_replacement_cost},
+sampling the fair count conditionally on $Z^*$. Divide by
+$\log v$ and let $v$ and then $r_0$ tend to infinity.
+One coupling works for every $p$. Match the increasing
+quantiles of the two scalar laws of $I(Z_n)$ and
+$(V_n)_++g_n$, then sample $x$ and $A_n$ conditionally.
+This minimizes every $p$th power cost, since exchanging two
+crossed assignments cannot increase a convex distance cost.
+
+By \cref{walk_atoms,landing_law},
+$\Pr(H\le n)=\alpha_n(1-\delta_e)+o(1)$ uniformly.
+Subtract the mean conditional information in
+\cref{walk_periodic_information}. For $n<v/2$ the probability
+just estimated tends to zero, and otherwise $g_n=g+O(1)$.
+This proves \eqref{walk_mean_information}. At late dates
+$(V_n)_+$ has exponentially small moments by the binomial
+tail. The probability of $n<H<\infty$ tends to zero, so
+subtracting the conditional information itself gives the
+last assertion.
+\end{proof}

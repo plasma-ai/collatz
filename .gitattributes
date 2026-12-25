@@ -91,3 +91,6 @@ wiki/research/spine_potential/g1_tower_kill_l527/proportional_gap/evidence/asset
 wiki/research/models_computation/nonlinear_divisibility_reserves/joint_energies/evidence/assets/w_strong.json filter=lfs diff=lfs merge=lfs -text
 wiki/theory/models_computation/L14499_coupled_mahler_count/evidence/assets/cert_32_left_M14_d5_k7_2.zlib filter=lfs diff=lfs merge=lfs -text
 wiki/theory/models_computation/L14499_coupled_mahler_count/evidence/assets/cert_32_right_2adic_M11_d12.zlib filter=lfs diff=lfs merge=lfs -text
+wiki/theory/models_computation/L14517_finite_counts_for_eighteen_rational_bases/evidence/assets/cert_73_right_3adic_M10_d6.zlib filter=lfs diff=lfs merge=lfs -text
+wiki/theory/models_computation/L14517_finite_counts_for_eighteen_rational_bases/evidence/assets/cert_7_3_G6_M8_d2_k3.zlib filter=lfs diff=lfs merge=lfs -text
+wiki/theory/models_computation/L14517_finite_counts_for_eighteen_rational_bases/evidence/assets/cert_8_3_G6_M8_d2_k3_2.zlib filter=lfs diff=lfs merge=lfs -text

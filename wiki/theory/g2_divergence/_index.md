@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-12-23T07:36:08Z
+updated: 2026-12-25T05:29:00Z
 ---
 
 # theory/g2_divergence
@@ -1712,6 +1712,125 @@ unspecified height cutoff or additive constant is needed.
 the critical quadratic cost has a sharp leading coefficient.
 When a component has nonzero total, no single global current
 attains it, even along a subsequence of cutoffs.
+
+[[theory/g2_divergence/L14511_inverse_moments_after_terminal_deletion/_index|L14511_inverse_moments_after_terminal_deletion/]]: Removing sublinearly many terminal values at each sampled depth
+preserves the inverse moment test for an even-step floor. Dense
+samples recover its optimal coefficient up to the critical value.
+Earlier endpoints also give sufficient linear deletion ranges.
+The required moment upper bounds remain open.
+
+[[theory/g2_divergence/L14512_gain_on_unmatched_drops/_index|L14512_gain_on_unmatched_drops/]]: On a positive escape, rises halve the part of x+1 prime to
+three. Even after excluding drops whose sources have short
+rational matches at fixed primes, the remaining drops must
+supply positive logarithmic gain in every sufficiently late
+window of 83 times the starting height. A finite bound
+accounts for both endpoints. No upper bound follows.
+
+[[theory/g2_divergence/L14513_bilateral_hankel_determinants/_index|L14513_bilateral_hankel_determinants/]]: A one-point Tschakaloff value lies outside the base number
+field for lambda below 3.054719 and has a polynomial
+approximation bound there. For rational data the method
+excludes degree at most three below 1.01823. On each
+fixed arithmetic ramp the eventual exponent is 5.3801.
+
+[[theory/g2_divergence/L14515_multipoint_tschakaloff_bounds/_index|L14515_multipoint_tschakaloff_bounds/]]: A polynomial measure of linear independence for Tschakaloff
+values and derivatives at several points. At the binary place
+the exponent 38 applies to two rational points for lambda at
+most log base two of three. It controls fixed arithmetic runs
+with growing gaps and pairs of alternating schedules.
+
+[[theory/g2_divergence/L14520_degree_one_q_series/_index|L14520_degree_one_q_series/]]: Polynomial lower bounds for linear forms in values and
+derivatives of a q-series with degree-one denominator
+factors throughout Rochev's degree-one range. Includes
+the q-exponential, q-logarithm and sums of reciprocals of
+second-order recurrence terms.
+
+[[theory/g2_divergence/L14529_state_ties_with_distinct_digit_sums/_index|L14529_state_ties_with_distinct_digit_sums/]]: For the first n shifts of a small integer orbit, sums of states can
+agree at both ends and at prescribed intermediate times while the
+digit sums differ in exponentially many ways. This also happens with
+unrestricted octal digits. It gives no infinite binary orbit.
+
+[[theory/g2_divergence/L14530_sharp_endpoint_moduli/_index|L14530_sharp_endpoint_moduli/]]: For binary digits and total coefficient mass at most sixteen,
+a forward and a backward integer bound decide exactly which
+powers of eight and nine force zero digit differences. At mass
+seventeen even both full powers can fail.
+
+[[theory/g2_divergence/L14531_sparse_terminal_divisibility/_index|L14531_sparse_terminal_divisibility/]]: At total mass at most sixteen, divisibility by 9^n at the
+last state requires a shift at least n log_(9/8) 8 minus
+a constant. Assuming Evertse's Theorem 2, only o(log X)
+widths up to X work within a fixed distance of that line.
+
+[[theory/g2_divergence/L14534_tracking_by_fixed_populations/_index|L14534_tracking_by_fixed_populations/]]: A finite population tracks a target in relative mean
+exactly when every member merges with it. For each escape,
+if one exists, one fixed countable population of starts
+reaching one can track it with summable powers of the
+relative error for all powers above one. Power one forces
+every member to merge.
+
+[[theory/g2_divergence/L14537_errors_of_means_of_visiting_orbits/_index|L14537_errors_of_means_of_visiting_orbits/]]: A mean of orbits reaching one can approximate an escaping
+orbit with prescribed relative errors at even-to-odd steps.
+For nonnegative null sequences of bounded variation the
+criterion is divergence of their sum.
+
+[[theory/g2_divergence/L14540_polynomial_divisibility_in_escape_windows/_index|L14540_polynomial_divisibility_in_escape_windows/]]: On one positive escape, bound the number of centers near
+large divisibility by fixed primes in polynomial values.
+The bound is linear in upward variation up to a sublinear
+error. It also covers incoming paths in a narrow height band.
+No exclusion of escape follows.
+
+[[theory/g2_divergence/L14541_gain_on_paths_with_few_even_steps/_index|L14541_gain_on_paths_with_few_even_steps/]]: With few even steps and a small starting height, complete
+drops carry large gain even after excluding runs near rational
+matches. A subset of the retained drops lies in one
+interval free of matches at nearly maximal gain per step.
+In the inverse moment test the discarded mass is exponentially
+small. Decay of the retained mass remains open.
+
+[[theory/g2_divergence/L14543_duration_near_the_centered_arc_threshold/_index|L14543_duration_near_the_centered_arc_threshold/]]: For q<p<q^2 a normalized distance to the nearest integer
+exceeds the Thue-Morse threshold by a shrinking power
+margin within logarithmic time. Below the threshold even
+intervals of length N^beta need a squared logarithmic
+count for fixed beta below one. No fixed excess follows.
+
+[[theory/g2_divergence/L14544_maximal_matches_of_two_block_words/_index|L14544_maximal_matches_of_two_block_words/]]: Two different maximal intervals cost both match lengths even
+when they overlap. For the blocks 101 and 110, all early equal
+or complementary pairs come from one signed period. Separate
+endpoint tests alone cannot force such a pair.
+
+[[theory/g2_divergence/L14545_maximal_matches_of_parity_words/_index|L14545_maximal_matches_of_parity_words/]]: On a fixed escape with limiting odd frequency, all early
+repeats of parity words of a given length come from one
+interval and period. Two distinct maximal intervals cost
+both match lengths even when they overlap. No early repeat
+is required.
+
+[[theory/g2_divergence/L14546_schedule_of_first_repetitions/_index|L14546_schedule_of_first_repetitions/]]: The first positions of repeated words at different lengths
+constrain each other. Charging the union of the later copies
+bounds the logarithmic density of early repetitions and
+couples the lower and upper limits of the first positions
+divided by word length.
+
+[[theory/g2_divergence/L15045_fourier_decay_of_legal_logarithms/_index|L15045_fourier_decay_of_legal_logarithms/]]: Pairing binary digits in a base-nine logarithm gives uniform
+Fourier decay in the conductor. A positive weight improves
+the exponent. Class energies distinguish the effect of pruning.
+
+[[theory/g2_divergence/L15072_translated_images_with_two_orders/_index|L15072_translated_images_with_two_orders/]]: A common multiple of the input width in bits gives
+an exponent strictly below 0.906311 for the number
+of images and counts on every translated interval.
+
+[[theory/g2_divergence/L15088_finite_prediction_from_rational_paths/_index|L15088_finite_prediction_from_rational_paths/]]: Exact residue tests give a length bound with any
+finite budget of prediction errors. The rule may
+use finitely many states or a fixed memory window.
+
+[[theory/g2_divergence/L15089_factors_of_rational_paths_up_to_complement/_index|L15089_factors_of_rational_paths_up_to_complement/]]: Counting only one of each complementary pair still
+gives a linear lower bound at any fixed proportion
+of the length of a rational-base path.
+
+[[theory/g2_divergence/L15090_superlogarithmic_prediction_errors/_index|L15090_superlogarithmic_prediction_errors/]]: Every fixed finite-state predictor makes more than
+logarithmically many errors on each escaping orbit
+and on every infinite positive rational-base path.
+
+[[theory/g2_divergence/L15100_first_repetition_at_oscillating_speeds/_index|L15100_first_repetition_at_oscillating_speeds/]]: On any positive shortcut escape the first repeat date
+divided by word length has upper limit above 5.93.
+A bounded interval of length ratios suffices to find
+distinct words even when the starting integer varies.
 
 [[theory/g2_divergence/L393_exact_factorization/_index|L393_exact_factorization/]]: L393 (exact floor factorization): FLOOR <=> kill(DIV) AND
 kill(FD) by the R_p dichotomy; the fake-DIV cell (cofinally

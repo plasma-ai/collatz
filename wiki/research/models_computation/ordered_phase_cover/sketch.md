@@ -4,7 +4,7 @@ desc: Full ordered-phase cycle-exclusion argument, native correlated residue cov
 tags: []
 sources: []
 created: 2026-10-28T23:00:00Z
-updated: 2026-10-29T14:25:53Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # research/models_computation/ordered_phase_cover/sketch
@@ -68,6 +68,10 @@ claimed.
    and [[theory/models_computation/ordered_phase_cover/L11005_period_two_lift_exclusion/_index|L11005]].
    The latter also covers dense patterns with linearly many runs. Their
    infinite tails retain the qualified published Rhin premise.
+   In each coprime cell with r<A<2r and D>0, the single-interval words
+   are, up to rotation, exactly the positive words with three level
+   jumps, by
+   [[theory/models_computation/ordered_phase_cover/L15012_three_jump_words_are_single_lift_words/_index|L15012 (tier 0, author-recorded)]].
 5. **Nonvanishing for useful sign classes: proved.**
    [[theory/models_computation/ordered_phase_cover/L11004_positive_gap_filters/_index|L11004]]
    proves it for positive cumulative filters from the actual ordered

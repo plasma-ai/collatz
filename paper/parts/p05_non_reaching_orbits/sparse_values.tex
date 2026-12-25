@@ -16,7 +16,8 @@ odd departures crosses $\lambda$.
 The parity bijection, the affine formula and a binomial tail give the
 explicit bound, which also applies to the set of all positive periodic
 points. A second argument bounds the number of visits by $O_s(X^s)$
-for every $s>s_0=0.9082961851\ldots$. The implied constant is
+for every $s>s_0=0.9082961851\ldots$, even if we replace
+$[1,X]$ by any interval of length $X$. The implied constant is
 ineffective. The proof combines a twelfth moment estimate verified by
 integer inequalities with the Subspace Theorem at infinity, two and
 three.
@@ -514,6 +515,70 @@ about one cycle. For cycles alone the preprint
 $0.023835$ in \eqref{sparse_joint_gap}, using the verification
 of convergence below $2^{71}$.
 
+\begin{corollary}[Periods in short intervals]\label{cycles_periods_interval}
+Let $\mathcal P$ consist of the distinct pairs $(k_C,\ell_C)$ of
+odd count and least period for positive integer cycles other
+than $\{1,2\}$. As $H\to\infty$, uniformly in intervals $I$
+of length $H$,
+\[
+ \#\{(k,\ell)\in\mathcal P:k\in I\}
+       =o(H^{103/153}),\qquad
+ \#\{(k,\ell)\in\mathcal P:\ell\in I\}
+       =o(H^{103/153}).
+\]
+Counting each ratio once gives
+\[
+       \#\{\ell/k:(k,\ell)\in\mathcal P,\ k\le H\}=o(\sqrt H).
+\]
+\end{corollary}
+
+\begin{proof}
+The positive gaps $\ell-\theta k$ have finite sum by
+\eqref{sparse_joint_gap}. Given $0<\epsilon<1/4$, discard finitely
+many pairs so that the remaining gaps sum to at most $\epsilon$.
+If $s\ge8$ of the remaining pairs have $k\in I$, at least $s/2$
+of them lie in the parallelogram
+\begin{equation}\label{cycles_period_strip}
+      k\in\overline I,\qquad 0\le\ell-\theta k\le 2\epsilon/s .
+\end{equation}
+Its area is $2\epsilon H/s$.
+
+If the selected points are noncollinear, triangulate their convex
+hull using all the selected points as vertices. There are at least
+$s/2-2$ triangles, each of area at least $1/2$ by the integer
+determinant formula. Hence $s\ll\sqrt{\epsilon H}$.
+
+Otherwise let $(d,p)$ be a primitive integer vector along the line,
+with $d>0$. The first coordinates are distinct since the gaps lie
+in an interval of length less than one. The extreme points differ
+by at least $s/2-1$ steps of $(d,p)$, so
+\[
+        d\ll H/s,\qquad |p-\theta d|\ll\epsilon/s^2 .
+\]
+In particular $1\le p\le 2d$. By \cref{lem_irrationality_log3_2}
+with $w=103/25$,
+\[
+    (s/H)^w\ll p^{-w}\ll |d-\lambda p|
+                        \ll\epsilon/s^2 .
+\]
+Thus $s\ll\epsilon^{1/(w+2)}H^{103/153}$. The constants in both
+cases are independent of $I$ and $\epsilon$. Restore the discarded
+pairs, divide by $H^{103/153}$ and let $H\to\infty$, then
+$\epsilon\downarrow0$. This proves the first estimate. The second
+follows since $\ell\in I$ puts $k$ in an interval of length at
+most $(H+1/4)/\theta$.
+
+For the last estimate keep one pair for each remaining ratio with
+$k\le H$. Let $s$
+be the number of these pairs. If $s\ge8$, select at least $s/2$
+points in \eqref{cycles_period_strip} with $I=[0,H]$ and adjoin
+the origin. Any two selected points have different ratios, so
+they form a triangle with the origin. The area argument gives
+$s\ll\sqrt{\epsilon H}$. For $s<8$ the count is bounded. Restoring
+the finitely many discarded ratios and taking the two limits
+proves the result.
+\end{proof}
+
 \begin{remark}[Scope and prior work]\label{rem_sparse_prior_work}
 The two bounds in \eqref{sparse_values_counts} improve on $2^k$ and $X$,
 respectively, for $k\ge47$ and $X>10^{1/\eta}\approx9.6\cdot10^{19}$.
@@ -586,7 +651,8 @@ the orbit and the interval. The online preprints
 odd counts after $\lceil\log_2 m\rceil^2$ steps from translated
 intervals of length $m$, with exponents below $1-\eta$.
 See \cref{sec:related_work}.
-Our bounds concern initial intervals $[1,X]$.
+The explicit bound above concerns $[1,X]$. The estimate in
+\cref{cor_sparse_below_entropy} allows an arbitrary translation.
 
 The monotonicity in \cref{cor_coefficient_stopping}\textup{(b)} follows
 from Rozier's product identity \cite[Lemma~2.5]{rozier2017}, extending
@@ -614,9 +680,9 @@ at $y=2$, $k=1$.
 
 \subsection{A moment for pairs of words}
 
-To improve the exponent we count distinct images after a number of
-steps much larger than the bit length of the input. We compare two
-paths over several short intervals. On each interval the low bits
+To improve the exponent we count distinct images and odd counts
+after a large constant times the logarithm of the interval length.
+We compare two paths over several short intervals. On each interval the low bits
 of the two starting sites determine the parity words by the parity
 bijection. We need to count pairs of starting residues with a given
 difference for which both words have a prescribed odd count.
@@ -994,25 +1060,27 @@ With $f,\varsigma$ as above put
      =0.9082961851\ldots .
 \]
 For every real $s>s_0$ there are positive integers $k,m_0$ such that
+for all integers $m\ge m_0$,
 \[
- I_k(m):=\#\{T^{km}x:x\in\Z,\ 1\le x\le 2^m\}\le 2^{sm}
+ I_k(m):=\max_I\#\{(T^{km}x,J_{km}(x)):x\in I\}\le2^{sm},
 \]
-for all integers $m\ge m_0$. The same bound holds with $k$ replaced
+where $I$ ranges over intervals of $2^m$ consecutive positive
+integers. The same bound holds with $k$ replaced
 by any larger integer. The proof gives no effective choice of $k$
 or $m_0$ in general.
 \end{theorem}
 
 \begin{proof}
-We select one start per image and find a large family whose
-logarithmic heights follow a common function of time. We record
+We select one start per pair and find a large family whose
+logarithmic multipliers follow a common function of time. We record
 $B$ low bits at each of $n$ times when this function is close to
 its infimum over all later times. A separation argument bounds
 the number of ways to complete a partially specified difference,
 as required by \cref{lem_sparse_projections}.
 
-To see how $s_0$ arises, suppose the heights stay at $2^{m+o(m)}$
-over times of order $m$. On each observed interval of $B$ steps
-the logarithm of the multiplier is then $o(m)$, so
+To see how $s_0$ arises, suppose the logarithm of the multiplier
+from the start stays $o(m)$ over times of order $m$. On each
+observed interval of $B$ steps we then have
 $q_i=B/\theta+o(m)$. The contribution per position from the moment
 bound is
 \[
@@ -1048,89 +1116,75 @@ and verifies $\mu-\mu'(\theta-1)>0.27$ and
 $\varsigma-\mu's_0>0.033$.
 
 \medskip
-\noindent\emph{Step 1. A common height profile.}
-For fixed $m$, further iteration cannot increase the number of
-distinct images. Write
+\noindent\emph{Step 1. A common multiplier profile.}
+An endpoint and an odd count determine the same data at
+every later date. Write
 \[
  \alpha_k=\limsup_{m\to\infty}m^{-1}\log_2 I_k(m),
  \qquad \alpha=\lim_{k\to\infty}\alpha_k.
 \]
 Then $1\ge\alpha_k\downarrow\alpha\ge0$. Suppose for a contradiction
-that $\alpha>s_0$. We seek large families of starts with distinct
-images whose logarithmic heights approach a single function of time.
+that $\alpha>s_0$. Write
+\[
+ L_r=3^{J_r(x)}2^{-r},\qquad
+ W_r=\frac{T^rx}{L_r}
+     =x+\sum_{\substack{i<r\\T^i x\ \mathrm{odd}}}\frac1{3L_i}.
+\]
+The last identity follows by dividing the step rule by $L_{i+1}$.
+In particular, at the first $r$ with $L_r\le2^{-\delta m}$,
+\[
+                    0\le T^r x-L_r x\le r/3 .
+\]
+At fixed $r,J_r$ this confines all such sites to an interval
+of length at most $2^{(1-\delta)m}+r/3$, irrespective of
+where the starting interval lies.
 
-Fix a positive integer horizon $D$ and $0<\delta<1$. Choose an integer
-$k'$ with $(1-\delta)\alpha_{k'}\le(1-\delta/2)\alpha$, then an
-integer $k>D+k'$. Set $m'=\lceil(1-\delta)m\rceil$ and
-$\chi=\delta\alpha/16$. On $[0,D]$ the $1$-Lipschitz functions with
-initial value in $[-1,0]$ form a compact set in the uniform norm by
-Arzel\`a--Ascoli. We can therefore cover this set by $N$ balls of
-radius $\delta$. For arbitrarily large $m$ we have
+Fix a positive integer $D$ and $0<\delta<1$. Choose $k'$ with
+$(1-\delta)\alpha_{k'}\le(1-\delta/2)\alpha$ and then
+$k>D+k'$. Set $m'=\lceil(1-\delta)m\rceil+1$ and
+$\chi=\delta\alpha/16$. Cover the $1$-Lipschitz functions on
+$[0,D]$ vanishing at zero by $N$ balls of radius $\delta$
+in uniform norm, using Arzel\`a--Ascoli. For arbitrarily
+large $m$ we have
 \begin{align*}
  \big|m^{-1}\log_2 I_k(m)-\alpha_k\big|&\le\chi,\\
- m^{-1}\log_2 I_{k'}(m')&\le (1-\delta)\alpha_{k'}+\chi,\\
- \max(Dm+1,N)&\le 2^{\chi m}.
+ m^{-1}\log_2 I_{k'}(m')&\le(1-\delta)\alpha_{k'}+\chi,\\
+ \max((Dm+1)^2,N)&\le 2^{\chi m}.
 \end{align*}
-Only the first condition requires a subsequence. The second follows
-from the limsup for $k'$ and $m'/m\to1-\delta$.
+Only the first condition needs a subsequence. The second
+follows from the limsup and $m'/m\to1-\delta$.
 
-Choose one start per image at time $km$. For each $0\le r\le Dm$,
-the number of starts with $T^rx\le2^{m'}$ is at most $I_{k'}(m')$. Indeed,
-$km-r\ge k'm'$ since $m'\le m$. From these sites the next $k'm'$
-steps give at most $I_{k'}(m')$ images, each of which determines
-a single final image. The final images are distinct by construction,
-even if individual paths have repetitions. We discard every start
-that visits such a site during the given time interval. Since
-$\delta\alpha/2=8\chi$, we have removed at most
+Take an interval attaining $I_k(m)$ and one start per
+pair at time $km$. Discard starts that cross the threshold
+$L_r\le2^{-\delta m}$ by time $Dm$. For each first crossing
+date and count, the sites fit in $2^{m'}$ consecutive
+positive integers. Since $km-r\ge k'm'$ for large $m$,
+at most $I_{k'}(m')$ final pairs arise for those data.
+Indeed the count before the crossing is fixed and the pair
+after the next $k'm'$ steps determines the final pair.
+We discard at most
 \[
- (Dm+1)I_{k'}(m')\le2^{(\alpha-6\chi)m}
+              (Dm+1)^2 I_{k'}(m')\le2^{(\alpha-6\chi)m}
 \]
-out of at least $2^{(\alpha-\chi)m}$. For each remaining start
-interpolate $m^{-1}\log_2 T^r x-1$ linearly at the times $r/m$.
-Each function has initial value in $[-\delta,0]$ and is bounded below
-by $-\delta$. The slopes are $-1$ on even steps and lie between
-$\theta-1$ and $\theta-1+2^{-m'}$ on odd steps. Indeed, on an odd
-step the excess over $\theta-1$ is
-\[
- \log_2(1+1/(3T^rx))\le 1/(3T^rx\ln2).
-\]
-For large $m$ these functions belong to the compact set above.
-We retain the largest subfamily covered by a single ball. This leaves
-at least $2^{(\alpha-2\chi)m-1}$ starts.
+of at least $2^{(\alpha-\chi)m}$ starts, using
+$\delta\alpha/2=8\chi$.
 
-Let $D\to\infty$ and $\delta\downarrow0$. For each pair choose
-$k',k,N$ before $m$, with the successive values of $m$ strictly
-increasing. Select one function from each retained family. By
-compactness these functions converge locally uniformly along a
-diagonal subsequence. The other functions have the same limit
-because the diameter of each family in the uniform norm is at most
-$2\delta$. Since $k\to\infty$ and $\alpha_k\to\alpha$, we obtain
-families $\mathcal F_m$ of cardinality $2^{(\alpha+o(1))m}$ and
-a function $F$ such that
+Interpolate $m^{-1}\log_2 L_r$ linearly at times $r/m$.
+The resulting functions start at zero, have slopes $-1$ and
+$\theta-1$ and stay above $-\delta$. Keep the largest
+subfamily in a single ball, of size at least
+$2^{(\alpha-2\chi)m-1}$. Let $D\to\infty$ and
+$\delta\downarrow0$, choosing $k',k,N$ before $m$, with
+successive $m$ strictly increasing. By compactness and a
+diagonal subsequence we obtain families $\mathcal F_m$ of
+size $2^{(\alpha+o(1))m}$ and a common limiting function $F$,
+since the diameters on $[0,D]$ are at most $2\delta$.
+In particular
 \begin{equation}\label{sparse_values_profile}
- \begin{gathered}
- m^{-1}\log_2 T^{\lfloor tm\rfloor}x-1=F(t)+o(1)
-       \qquad(x\in\mathcal F_m),\\
- F(0)=0,\quad F\ge0,\qquad
+ F(0)=0,\qquad F\ge0,\qquad
  -u\le F(t+u)-F(t)\le(\theta-1)u\quad(t,u\ge0).
- \end{gathered}
 \end{equation}
-The convergence is uniform over each family and over bounded time
-intervals. Removing the interpolation changes the normalized height
-by at most $1/m$. In what follows we need only this profile, the
-lower bound $T^rx>2^{m'}$ through time $Dm$ and the family size.
-
-For a member $x$ write $L_r=3^{J_r(x)}2^{-r}$ and $W_r=T^rx/L_r$.
-Dividing by $L_r$ gives a normalized site $W_r$ whose increments
-are small when $L_r$ is large. Indeed, $L_{r+1}=3^{e_r(x)}L_r/2$,
-so the step rule gives
-\[
- W_{r+1}-W_r=\frac{e_r(x)}{3L_r}.
-\]
-On every fixed bounded interval of $r/m$, the correction
-$\mathcal E_r(x)$ in \cref{def_state_offset_correction} is
-$O(r2^{-m'})$. Subtracting $\log_2 x+\mathcal E_r(x)$ from
-$\log_2 T^rx$ and using \eqref{sparse_values_profile} gives
+Uniformly on each bounded interval of $r/m$ and over each family,
 \begin{equation}\label{sparse_values_affine}
  m^{-1}\log_2 L_r=F(r/m)+o(1),\qquad
  W_r=x+\sum_{\substack{l<r\\T^l x\ \mathrm{odd}}}\frac1{3L_l}
@@ -1303,7 +1357,9 @@ Thus we recover an exact equality of sites in the two-path case
 and an exact equality of site differences in the four-path case.
 
 For $i\in\mathcal J$ the first entries give $2^B\mid\xi_i$.
-Together with \eqref{sparse_values_affine} this yields
+The coefficients of the signed sum add to zero. In the expression
+for $W_{r_i}$ in \eqref{sparse_values_affine} we may therefore
+subtract the same left endpoint from each $x$. This gives
 \[
  \Xi_i\in 2^{r_i+B}3^{-a_i}\Z,\qquad
  |\Xi_i|\le 2^{(1+o(1))m}.
@@ -1584,9 +1640,9 @@ then holds for all sufficiently large input lengths.
 \begin{corollary}[An exponent below entropy]\label{cor_sparse_below_entropy}
 Suppose $A'\subseteq A\subseteq\Z_{>0}$, $\#(A\setminus A')\le1$
 and $T$ maps $A'$ injectively into $A$. For every real $s>s_0$,
-uniformly over these sets and real $X\ge1$,
+uniformly over these sets, real $X\ge1$ and $Z\ge0$,
 \[
- \#(A\cap[1,X])\ll_s X^s,\qquad
+ \#(A\cap(Z,Z+X])\ll_s X^s,\qquad
  \sum_{a\in A}a^{-10/11}\ll 1 .
 \]
 In particular the bounds hold for the terms of every non-repeating
@@ -1600,10 +1656,11 @@ Let $k,m_0$ be the multiplier and threshold in
 $m=\max(m_0,\lceil\log_2 X\rceil)$. At most $km$ starts in $A$
 reach $A\setminus A'$ before step $km$. For each first hitting time,
 injectivity along the preceding steps determines the start uniquely
-if it exists. The remaining starts in $A\cap[1,X]$ have distinct
-images after $km$ steps. Hence
+if it exists. Cover the integers in $(Z,Z+X]$ by $2^m$
+consecutive positive integers. The remaining starts in $A$
+in this interval have distinct images after $km$ steps. Hence
 \[
- \#(A\cap[1,X])\le km+I_k(m)\le km+2^{sm}\ll_s X^s .
+ \#(A\cap(Z,Z+X])\le km+I_k(m)\le km+2^{sm}\ll_s X^s .
 \]
 For $t>s>s_0$ we sum over the intervals $[2^jX,2^{j+1}X)$ to obtain
 \[
@@ -1639,6 +1696,1080 @@ rate at which $\alpha_k$ decreases to $\alpha$. Thus in general
 we have neither an effective choice of $k(s),m_0(s)$ nor effective
 implied constants in \cref{cor_sparse_below_entropy}. The argument
 gives no estimate at $s=s_0$ and makes no claim of optimality.
-Counting distinct images does not bound the number of starts per
-image. Both escaping orbits and further cycles remain possible.
+In \cref{cor_sparse_below_entropy} injectivity lets us count
+sites by their images. The proof of \eqref{floor_barrier}
+bounds the number of starts giving the same image and odd
+count when the path contracts little.
 \end{remark}
+
+\subsection{Cycle densities from finite sums}\label{sec:cycle_gap_words}
+
+The cycle $1,2$ has one odd site in two steps. Every other cycle
+would have more than half its sites odd. We recover the density
+of starts that reach one from a sum over decreasing strings of
+exponents. A second family of sums records the fraction of odd
+sites on each cycle.
+
+For $n\ge1$ and an integer $h$, let
+\[
+ \mathcal E_{n,h}=\{e\in\Z^n:h>e_1>e_2>\cdots>e_n=0\},
+ \qquad P(e)=\sum_{i=1}^n3^{i-1}2^{e_i}.
+\]
+The set is empty for $h<n$. For $e\in\mathcal E_{n,h}$ define $a$
+and $x$ by
+\begin{equation}\label{gap_word_residue}
+ 0<a<2\cdot3^n,\qquad a\text{ odd},\qquad
+ 2^ha\equiv P(e)\pmod{3^n},\qquad
+ x=\frac{2^ha-P(e)}{3^n}.
+\end{equation}
+There is one possible $a$ since $2$ is invertible modulo $3^n$ and
+the odd integers in the range represent all classes once.
+
+\begin{theorem}[The central sum]\label{gap_word_central}
+All the integers $x$ in \eqref{gap_word_residue} are positive and
+odd. Write $\rho$ for the density of starts visiting one and
+$\kappa=\tfrac12\ln(4/3)$. Set $R_0=1$ and
+\[
+ R_n=\sum_{\substack{e\in\mathcal E_{n,2n}\\P(e)\equiv4^n\bmod 3^n}}
+                 \frac{3^n}{4^n-P(e)} .
+\]
+Then
+\[
+ \sqrt{\frac{\pi}{n}}R_n\longrightarrow\kappa\rho,\qquad
+   2\sqrt{\pi n}\,(R_n-R_{n-1})\longrightarrow\kappa\rho .
+\]
+The Collatz conjecture is equivalent to either limit being $\kappa$.
+\end{theorem}
+
+For example, at $n=18$ take
+\[
+ e=(32,27,26,25,22,18,16,14,10,9,8,7,6,4,3,2,1,0).
+\]
+Here $P(e)=7\,119\,618\,985=4^{18}-159\cdot3^{18}$, so the string
+contributes $1/159$. The exponents are the times of the odd
+departures from $159$ to one, read in reverse order.
+
+The central sum fixes $h=2n$ and $a=1$. We now vary both and
+require $2^ha$ to exceed $P(e)$ by less than $P(e)/n$.
+For odd $y>0$ put
+\[
+ V_{n,y}(h)=
+ \sum_{\substack{e\in\mathcal E_{n,h},\ a=y\\
+                  n(2^ha-P(e))<P(e)}}\frac1x,
+ \qquad V_n(h)=\sum_y V_{n,y}(h).
+\]
+For a cyclic component $C$ let $\mathcal O_C$ be the set of odd
+sites on its cycle. Write $k_C=\#\mathcal O_C$, let $\ell_C$
+be the period under $T$ and set $\beta_C=\ell_C/k_C=1/p_C$.
+The basin has natural density $d_C$. Write $C_1$ for the component
+of one, so that $d_{C_1}=\rho$ and $\beta_{C_1}=2$.
+
+\begin{theorem}[The distribution of durations]\label{gap_word_durations}
+A nonzero $V_{n,y}(h)$ requires $y$ to be periodic. For every
+bounded continuous function $f$ on $\R$,
+\begin{equation}\label{gap_word_weak}
+ \frac1n\sum_h V_n(h)f(h/n)
+ \ \longrightarrow\
+ \kappa\sum_C d_C\int_0^1 f\bigl(2u+\beta_C(1-u)\bigr)\,du ,
+\end{equation}
+where the sum on the right runs over cyclic components. For a fixed
+$y\in\mathcal O_C$, replacing $V_n(h)$ by $V_{n,y}(h)$ leaves
+only the term for $C$ on the right, divided by $k_C$.
+The same limits hold with $h\le3n$.
+
+At individual durations, put
+\[
+ K(s)=\int_0^1 \frac{e^{-s^2/(4u)}}{\sqrt{4\pi u}}\,du .
+\]
+Uniformly for $h\in\Z$,
+\begin{equation}\label{gap_word_local}
+ \frac{V_n(h)}{\sqrt n}=
+      \kappa\rho\, K\left(\frac{h-2n}{\sqrt n}\right)+o(1).
+\end{equation}
+The same estimate holds for the sum of $1/x$ over all strings
+with $a=1$, without the inequality $n(2^ha-P(e))<P(e)$.
+\end{theorem}
+
+The limit in \eqref{gap_word_weak} puts mass $\kappa\rho$ at $2$.
+Each other cycle contributes mass $\kappa d_C$ uniformly on
+$[\beta_C,2]$. Only the atom contributes on the scale of
+\eqref{gap_word_local}. In particular, with
+$\delta_e,\delta_c$ as in \cref{opening_measurements},
+\[
+ \begin{aligned}
+ \frac1n\sum_{h\le3n}V_n(h)&\longrightarrow
+                        \kappa(1-\delta_e),\\
+ \frac1n\sum_{h\le2n}V_n(h)&\longrightarrow
+                        \kappa(\delta_c+\rho/2).
+ \end{aligned}
+\]
+The first limit follows by taking $f=1$ in \eqref{gap_word_weak}.
+The second requires a separate calculation because the limit
+measure has an atom at $2$.
+
+\begin{lemma}[Reading the exponents]\label{gap_word_reading}
+For fixed $n,h$, formula \eqref{gap_word_residue} is a bijection
+from $\mathcal E_{n,h}$ to the odd positive starts $x$ with
+$H_n(x)=h$ and $S^nx<2\cdot3^n$. The value of $a$ is $S^nx$.
+If $n(2^ha-P(e))<P(e)$, the first $n$ odd departures include
+an entire circuit of a cycle.
+\end{lemma}
+
+\begin{proof}
+Set $e_0=h$ and $g_i=e_{i-1}-e_i$. Starting at $a$, apply
+\[
+                      v\longmapsto(2^{g_i}v-1)/3
+\]
+successively for $i=1,\dots,n$. At step $i$ the congruence reads
+\[
+      2^{e_{i-1}}v\equiv\sum_{j=i}^n3^{j-i}2^{e_j}
+                  \pmod{3^{n-i+1}}.
+\]
+It gives $2^{g_i}v\equiv1\bmod3$. The new value is a positive
+odd integer and obeys the congruence for the next step. Its next
+odd site under $T$ is $v$ after exactly $g_i$ steps. After the last step
+we have $x$ in \eqref{gap_word_residue}. Thus $S^nx=a$ and
+$H_n(x)=h$, where $S$ is the odd return and $H_n$ counts shortcut
+steps through $n$ returns. Conversely, from any positive odd $x$
+with $S^nx<2\cdot3^n$ and $H_n(x)=h$ we recover the string uniquely
+by reading the return times backwards.
+
+The extra inequality in $V_{n,y}$ says precisely that
+\[
+ Q_n(x)=\frac{2^ha}{3^nx}
+        =\prod_{i=0}^{n-1}\left(1+\frac1{3S^ix}\right)>n+1.
+\]
+If the $n$ odd departures are distinct, ordering them by size bounds
+the product by $\prod_{j=1}^n(1+1/j)=n+1$. Thus a contributing path
+has already completed a full circuit, and $a$ is periodic.
+Multiplying around a circuit gives
+\[
+ \beta_C=\frac1{k_C}\sum_{z\in\mathcal O_C}\log_2(3+1/z).
+\]
+In particular $\theta<\beta_C\le2$, with equality on the right
+only for $C_1$.
+\end{proof}
+
+\emph{First visits to one site per cycle.}
+Choose $b_C\in\mathcal O_C$ for each cyclic component. Let
+$U_C(t,m)$ be the sum of $1/x$ over odd positive $x$ first visiting
+$b_C$ at shortcut time $t$ after $m$ odd departures. To approximate
+$U_C(\cdot,m)$ we use the probability mass function
+\[
+ \widetilde q_m(t)=2^{-t-1}\binom tm \quad(t\ge m\ge0),
+ \qquad \widetilde q_m(t)=0\quad\text{otherwise}.
+\]
+In the notation of \cref{odd_duration_law},
+$\widetilde q_m(t)=q_{m+1}(t+1)$ for $m\ge0$. Thus $\widetilde q_m$ is the law
+of the number of fair coin tosses \emph{before} the $(m+1)$st
+head. It assigns mass exactly $1/2$ to $t\le2m$, as we need
+at the cutoff $h=2n$.
+The mean is $2m+1$ and the variance is $2(m+1)$. All norms below
+are on the integer time coordinate.
+
+\begin{lemma}[Errors summed over the cycles]\label{gap_word_errors}
+Write $R_C(t,m)=U_C(t,m)-\kappa d_C \widetilde q_m(t)$. Then
+\[
+ \sum_C\sum_{m=0}^n
+ \left(\frac{\|R_C(\cdot,m)\|_1}{n}
+       +\frac{\|R_C(\cdot,m)\|_\infty}{\sqrt n}\right)
+       \longrightarrow0 .
+\]
+\end{lemma}
+
+\begin{proof}
+For the target $b_C$ let $F_C,B_C$ denote the arrays $F_1,B_1$ of
+\cref{first_arrivals_uniform_recurrence}. Here $F_C$ sums reciprocal
+weights at first visits from both odd and even starts, and $B_C$
+is its signed difference. We need
+\begin{equation}\label{gap_word_total}
+ \sum_C\sum_{t,m}|B_C(t,m)|<\infty,\qquad
+ \sum_{t,m}B_C(t,m)=\kappa d_C .
+\end{equation}
+The second assertion follows from \eqref{first_arrivals_uniform_mass}
+and \cref{first_visit_series}, since the visitors to $b_C$ are
+precisely the starts in $C$.
+
+For the first assertion the proof of
+\cref{first_arrivals_uniform_recurrence}, applied to
+\eqref{first_visit_partition}, gives
+\[
+ \sum_{t,m}|B_C(t,m)|\ll
+             \sum_{z\in\mathcal C_{b_C}\cup L_{b_C}}\frac1z .
+\]
+Here $\mathcal C_{b_C}$ is the cycle and $L_{b_C}$ is the set
+of cuts before entry. Each cycle site contributes at most $2/z$.
+At each cut the sum over the strict prefix is $O(1/z)$ by
+\cref{strict_bands_variation}. The sets for distinct $C$ are
+disjoint.
+
+To sum over $C$, use \cref{cor_periodic_points} for the union of
+all cycles. Both this union and the set of all last nonperiodic
+sites have $O(X^{1-\eta})$ points through $X$, since $Tw\le2w$
+and a point has at most two predecessors. The counting argument of
+\cref{first_visit_minima} now applies to all the cuts together.
+Indeed, for $2^j\le z<2^{j+1}$ put $r=\lfloor\eta j/4\rfloor$.
+If the last nonperiodic site is fewer than $r$ steps away, counting
+its predecessors gives $O(2^{(1-\eta)j+(2-\eta)r})$ choices.
+Otherwise $2^{r/16}T^rz\ge z$. The parity count in that lemma gives
+$O(2^{j-e_s r})$ choices with $e_s>0$. Both bounds are summable
+after multiplication by $2^{-j}$. This proves \eqref{gap_word_total}.
+
+An even start visiting the odd target $b_C$ first takes one halving.
+Its weight is half the weight of its image. Hence
+\[
+ U_C(t,m)=F_C(t,m)-\tfrac12F_C(t-1,m).
+\]
+By \eqref{first_arrivals_uniform_convolution} this says
+\[
+ U_C(t,m)=\sum_{a,i}L_C(a,i)\widetilde q_{m-i}(t-a),
+ \qquad L_C(a,i)=2B_C(a,i)-B_C(a-1,i).
+\]
+In particular the $L_C$ are absolutely summable together and the
+signed sum for each $C$ is $\kappa d_C$.
+
+The time distribution satisfies the uniform estimate
+\begin{equation}\label{gap_word_coin}
+ \sup_{t\in\Z}\left|\sqrt m\, \widetilde q_m(t)
+    -\frac1{\sqrt{4\pi}}\exp\left(-\frac{(t-2m)^2}{4m}\right)\right|
+          \longrightarrow0 .
+\end{equation}
+Stirling's formula gives the estimate on $|t-2m|\le A\sqrt m$ for
+fixed $A$. The ratio
+$\widetilde q_m(t+1)/\widetilde q_m(t)=(t+1)/(2(t+1-m))$ for $t\ge m$
+gives monotonicity on each tail, so we may let $A$ grow.
+In particular $\|\widetilde q_m\|_\infty\ll(m+1)^{-1/2}$. For each fixed
+$a,i\ge0$,
+\[
+ \|\widetilde q_{m-i}(\cdot-a)-\widetilde q_m\|_1=o(1),\qquad
+ \|\widetilde q_{m-i}(\cdot-a)-\widetilde q_m\|_\infty=o(m^{-1/2}).
+\]
+The second estimate follows from \eqref{gap_word_coin}. For the
+first, sum the second over the central interval and use the variance
+bound on the two tails. After summation over $0\le m\le n$ and
+division by $n$ and $\sqrt n$, respectively, both errors tend to
+zero. They are bounded independently of the shifts because each
+nonzero column has mass one and
+$\sum_{j=0}^n(j+1)^{-1/2}\le2\sqrt{n+1}$. Dominated convergence
+against $|L_C(a,i)|$ proves the lemma.
+\end{proof}
+
+\begin{proof}[Proof of \cref{gap_word_durations}]
+If a start first reaches $b_C$ after $m\le n$ odd departures,
+its remaining $r=n-m$ returns take $H_r(b_C)$ steps and end at
+$S^rb_C$. Accordingly put
+\[
+ W_{n,y}(h)=\kappa\sum_C d_C
+              \sum_{\substack{m+r=n,\ m,r\ge0\\S^rb_C=y}}
+                 \widetilde q_m\bigl(h-H_r(b_C)\bigr).
+\]
+We claim that
+\begin{equation}\label{gap_word_approx}
+ \sum_y\left(\frac{\|V_{n,y}-W_{n,y}\|_1}{n}
+       +\frac{\|V_{n,y}-W_{n,y}\|_\infty}{\sqrt n}\right)
+       \longrightarrow0 .
+\end{equation}
+First replace $\kappa d_C \widetilde q_m$ in $W_{n,y}$ by $U_C(\cdot,m)$.
+By \cref{gap_word_errors} this costs $o(1)$ in the displayed sum.
+By \cref{gap_word_reading} every start counted by $V_{n,y}$ occurs
+exactly once in the new array. The path has visited every odd site
+on the cycle.
+To obtain $V_{n,y}$ we must impose $y<2\cdot3^n$ and $Q_n(x)>n+1$.
+
+For fixed $C$, all $y\in\mathcal O_C$ satisfy $y<2\cdot3^n$
+for large $n$. Moreover,
+uniformly in $r\ge0$,
+\[
+ H_r(b_C)=\beta_C r+O_C(1),\qquad
+ \log_2Q_r(b_C)=(\beta_C-\theta)r+O_C(1).
+\]
+The second identity follows by summing over complete circuits.
+Since $Q_n(x)\ge Q_r(b_C)$, only $O_C(\log(n+1))$ values of $r$
+can lose mass. Their total contribution to both normalized errors
+tends to zero by \cref{gap_word_errors} and $\|\widetilde q_m\|_1=1$.
+Outside a fixed finite collection of cycles the entire contribution
+is at most a constant times the sum of the remaining densities,
+plus $o(1)$, by the same lemma and the bound on $\|\widetilde q_m\|_\infty$.
+The densities sum to at most one by
+\cref{theorem_a_typical_orbit}\textup{(2)}. This proves
+\eqref{gap_word_approx}.
+
+For \eqref{gap_word_weak}, fix $C$. Under $\widetilde q_m$ the duration after
+adding $H_r(b_C)$ and dividing by $n$ differs from
+$2m/n+\beta_C r/n$ by a quantity tending to zero in probability
+uniformly over $m+r=n$. This follows from the mean and variance.
+Averaging over $m$ gives the integral by a Riemann sum. A given
+$y\in\mathcal O_C$ selects one residue class of $r$ modulo $k_C$,
+so its share is $1/k_C$. Since $2m+\beta_C r\le2n$, durations
+above $3n$ have vanishing normalized mass. Summation over $C$ is
+justified by the bound $(1+1/n)\kappa d_C$ for the normalized mass
+of each component in $W$.
+
+For \eqref{gap_word_local} the corresponding bound for the
+normalized maximum is $O(d_C)$, again by
+$\|\widetilde q_m\|_\infty\ll(m+1)^{-1/2}$. Fix $C$ and omit $m<\epsilon n$
+at a cost $O(\sqrt\epsilon)$ in the limit. When $\beta_C<2$, the
+centers $2m+\beta_C(n-m)$ are spaced $2-\beta_C$ apart. For each
+$h$ there are $O_C(1+A\sqrt n)$ of them within $A\sqrt n$.
+Their total contribution before division by $\sqrt n$ is
+$O_{C,\epsilon}(1+A)$. For the remaining terms the Gaussian in
+\eqref{gap_word_coin} gives a bound tending to zero after
+normalization as first $n$ and then $A$ tend to infinity.
+
+On $C_1$ we have $H_r(1)=2r$. Thus \eqref{gap_word_coin} gives,
+with $s=(h-2n)/\sqrt n$,
+\[
+ \frac1{\sqrt n}\sum_{\epsilon n\le m\le n} \widetilde q_m(h-2(n-m))
+   =\frac1n\sum_{\epsilon n\le m\le n}
+       \frac{e^{-s^2/(4m/n)}}{\sqrt{4\pi m/n}}+o(1).
+\]
+The Riemann sums converge uniformly in $s$ by uniform continuity
+on compact sets and the Gaussian bound for large $|s|$.
+Letting $\epsilon$ decrease to zero gives $K(s)$.
+With $a=1$ and no product restriction, each odd start with
+$S^nx=1$ and $H_n(x)=h$ occurs once. Decomposing at its first
+visit to one gives the same approximation for $C_1$ by
+\cref{gap_word_errors}.
+
+Finally, the uniform measures in \eqref{gap_word_weak} for
+$C\ne C_1$ assign no mass to the endpoint $2$. For $C_1$ the
+identity
+\[
+              \sum_{t\le2m}\widetilde q_m(t)=\tfrac12
+\]
+holds because a majority of the first $2m+1$ fair tosses are heads
+with probability $1/2$. On $C_1$ the cutoff $h\le2n$ is exactly
+$t\le2m$, since the remaining $n-m$ returns take $2(n-m)$ steps.
+Thus $C_1$
+contributes $(1+1/n)\kappa\rho/2$ to the normalized sum for $W$.
+The other components contribute $\kappa\delta_c$ in the limit,
+and \eqref{gap_word_approx} transfers the result to $V$.
+\end{proof}
+
+\begin{proof}[Proof of \cref{gap_word_central}]
+At $h=2n$ the congruence $P(e)\equiv4^n\bmod 3^n$ selects $a=1$.
+The last assertion of \cref{gap_word_durations} and
+$K(0)=1/\sqrt{\pi}$ give the first limit.
+
+The string for a start counted by $R_{n-1}$ extends by one return
+from one to itself, of duration two. Conversely, any start in $R_n$
+visiting one before time $2n$ already visits one at time $2n-2$.
+Hence $R_n-R_{n-1}=U_{C_1}(2n,n)$. For $t=2n$
+and $t=2n-1$ we have $t-\theta n\ge(\gamma/2)t$ for large $n$.
+By \cref{first_arrivals_uniform_row,first_visit_series} with
+target one and $G=1$,
+\[
+       \sqrt{\pi n}\,F_{C_1}(t,n)\longrightarrow\kappa\rho
+\]
+at both times. The second limit now follows from
+\[
+ U_{C_1}(2n,n)=F_{C_1}(2n,n)-\tfrac12 F_{C_1}(2n-1,n).
+\]
+The equivalence follows from
+\cref{misses_dichotomy}.
+\end{proof}
+
+\subsection{Approximating one orbit by a mean of orbits}\label{sec:mean_orbits}
+
+Fix a positive integer $z$. Write $z_t=T^tz$ and $e_t=z_t\bmod 2$.
+We approximate $z_t$ by the mean of orbits that reach one. Take
+a random variable $X$ of finite mean supported on positive
+integers that reach one. Use the same law at all dates and put
+\[
+              M_t=\E[T^tX],\qquad E_t=M_t/z_t-1 .
+\]
+The means are finite since $Tx+1\le3(x+1)/2$.
+
+\begin{theorem}[Approximation by orbits that reach one]\label{mean_orbit_test}
+The following conditions on $z$ are equivalent.
+\begin{enumerate}
+\item The orbit of $z$ reaches one.
+\item Some finitely supported law of $X$ gives $E_t\to0$.
+\item Some law of $X$ gives $\sum_t|E_t|<\infty$.
+\end{enumerate}
+If $z$ enters another cycle, no law gives $E_t\to0$.
+\end{theorem}
+
+\begin{proof}
+If $z$ reaches one, take $X=z$ almost surely. Then $E_t=0$ for
+every $t$. For the converse implications suppose $E_t\to0$.
+Write $p_i=\Pr(X=x_i)>0$ for the atom weights and $X_{i,t}=T^tx_i$.
+At date $t$ every atom of parity different from $e_t$ uses the
+same other branch. The odd branch exceeds the even one at $y$
+by $y+1/2$. Hence
+\begin{equation}\label{mean_orbit_mismatch}
+ \sum_{i:\,X_{i,t}\not\equiv e_t\bmod 2}
+           p_i\frac{X_{i,t}+1/2}{z_{t+1}}
+   =\left|E_{t+1}-\frac{3^{e_t}z_t}{2z_{t+1}}E_t\right|
+   \le |E_{t+1}|+|E_t|.
+\end{equation}
+
+Fix an atom and $0<q<1$. A disagreement when
+$r_{i,t}=X_{i,t}/z_t\ge q$ costs at least $p_iq/2$ on the left,
+since $z_{t+1}\le2z_t$. This is impossible at late dates.
+On agreement the new ratio lies between $r_{i,t}$ and one.
+Thus $r_{i,t}\ge q$ at any sufficiently late date forces agreement
+forever, hence equality of the two states by
+\cref{lemma_parity_bijection}. Thus for each $i$ either $X_{i,t}=z_t$
+from some date onward, possibly depending on $i$, or $r_{i,t}\to0$.
+
+For a bounded target $r_{i,t}\ge1/\sup_u z_u>0$, which excludes
+the second alternative. For finite support, the limit of
+$\sum_i p_i r_{i,t}$ is the weight of the atoms in the first case.
+The limit is one, so every atom is in that case.
+For arbitrary support with $\sum_t|E_t|<\infty$, updating both
+states on the target branch cannot increase $(r_{i,t}-1)_+$.
+A change of branch increases this excess by at most the corresponding
+cost in \eqref{mean_orbit_mismatch} before weighting. Consequently
+\[
+        \sum_i p_i\sup_t r_{i,t}
+            \le 1+M_0/z_0+2\sum_t|E_t|<\infty .
+\]
+Dominated convergence again gives total weight one to the first
+case. In all three arguments the target therefore reaches one.
+\end{proof}
+
+For an escaping $z$ we can prescribe the errors up to an absolutely
+summable sequence. List in increasing
+order the dates $t_s\ge1$ with $e_{t_s-1}=0$ and $e_{t_s}=1$.
+There are infinitely many. A positive integer cannot halve forever,
+and $h$ consecutive odd steps starting at $y$ require $2^h\mid y+1$, since an
+odd step multiplies $y+1$ by $3/2$.
+
+\begin{proposition}[Prescribing the errors]\label{mean_orbit_errors}
+Suppose $z$ escapes. Let $h_s\ge0$ tend to zero with
+$\sum_{s\ge1}|h_{s+1}-h_s|<\infty$. Put $g_{t_s}=h_s$ and
+$g_t=0$ at all other dates. A law of $X$ satisfying
+\[
+                 \sum_{t\ge0}|E_t-g_t|<\infty
+\]
+exists if and only if $\sum_{s\ge1}h_s=\infty$. In particular,
+one law gives $\sum_t|E_t|^p<\infty$ for every real $p>1$.
+\end{proposition}
+
+\begin{proof}
+If $\sum_s h_s<\infty$, then $\sum_t|E_t-g_t|<\infty$ would
+imply $\sum_t|E_t|<\infty$, which excludes escape by
+\cref{mean_orbit_test}. Once sufficiency is proved, take $h_s=1/s$
+for the last assertion. Both $g$ and the absolutely summable
+difference $E-g$ have summable absolute $p$th powers for every $p>1$.
+
+\begin{samepage}
+Assume $\sum_s h_s=\infty$. First remove the slopes of the target
+orbit by writing
+\[
+        K_t=3^{J_t(z)}2^{-t},\qquad c(t)=z_t/K_t .
+\]
+Then
+\[
+ c(t+1)-c(t)=\frac{e_t}{3K_t},\qquad
+ c(t)=z\prod_{\substack{u<t\\e_u=1}}\left(1+\frac1{3z_u}\right).
+\]
+By \cref{theorem_g_orbits_that_do_not_repeat}\textup{(1)},
+$\sum_t1/z_t<\infty$. Thus $c(t)$ is nondecreasing with a finite limit
+and $\sum_t1/K_t<\infty$. It suffices to approximate
+$c(t)(1+g_t)$ in these units with summable absolute error.\par
+\end{samepage}
+
+\smallskip
+\noindent\emph{The two changes of slope.}
+We first construct a sum of positive terms using just the slopes
+$1/2$ and $3/2$. In units of $K_t$ a term stays constant when its
+slope agrees with the target. At the two steps from $t_s-1$ to
+$t_s+1$, the target slopes are $1/2,3/2$. Changing the first
+triples a term at $t_s$. Changing the second divides a term by
+three at $t_s+1$. The pairs of steps are disjoint.
+
+Discard a finite initial segment of the list of dates and renumber
+the remaining $t_s,h_s$ together. Changing finitely many entries
+of $g$ preserves the summability of $E-g$. Write
+\[
+ c_0=c(t_1),\quad c_s=c(t_{s+1}),\quad
+ \delta_s=c_s-c_{s-1},\quad u_s=c_{s-1}h_s\qquad(s\ge1).
+\]
+We want the sum to increase by about $u_s$ at $t_s$ and to have
+net increase $\delta_s$ over the pair. We prescribe masses $A_s/3$
+to triple and $B_s$ to divide by three, so that
+$2(A_s-B_s)/3=\delta_s$. For the construction below we also
+need consecutive $B_s$ with $s\ge1$ to differ by at most a
+factor of two, and $B_s\ge2\delta_{s+1}$. Set
+\[
+ B_0=0,\quad
+ B_s=\sum_{r\ge1}2^{-|s-r|}(u_r/2+4\delta_r),\qquad
+ A_s=B_s+3\delta_s/2 .
+\]
+Here $\sum_s\delta_s<\infty$ and $u$ has finite total variation as a
+product of two bounded sequences of finite variation. Extending $u$
+by zero to indices below one gives
+\[
+ \sum_{s\in\Z}|u_{s+j}-u_s|\le |j|\sum_{s\in\Z}|u_{s+1}-u_s| .
+\]
+Write $V=\sum_{s\in\Z}|u_{s+1}-u_s|$. The weights $2^{-|j|}$
+sum to three and their first absolute moment is four. Thus
+\[
+ \sum_{s\ge1}|B_s-3u_s/2|\le2V+12\sum_{s\ge1}\delta_s .
+\]
+In particular
+$\sum B_s=\infty$ and $\sum_{s\ge1}|2A_s/3-u_s|<\infty$.
+By taking $t_1$ sufficiently late we can ensure
+$A_s/3+B_s<c_0$ for all $s$, since $u_s$ and $\delta_s$ are then
+uniformly small and $c_0\ge z$.
+
+\smallskip
+\noindent\emph{Allocating the masses.}
+For now, mass means a contribution in units of $K_t$.
+Index the terms by $0\le i<j$. Each follows the target slopes
+except that in these units it triples on the step into $t_s$ for
+$s\le i$ and divides by three on the step out of $t_s$ for
+$s\ge j$. Row $i$ and column $j$ both measure its mass after
+all its increases and before its first decrease. Partition
+$[0,\infty)$ twice into consecutive half-open intervals.
+Use row lengths $R_i$ and column lengths $b_j$ given by
+\[
+ R_0=c_0-A_1/3,\quad R_i=A_i-A_{i+1}/3\ (i\ge1),\qquad
+ b_j=B_j-B_{j-1}/3\ (j\ge1).
+\]
+For $s\ge1$, $B_s/2\le B_{s+1}\le2B_s$ and
+$B_s\ge2\delta_{s+1}$ by the geometric weights. Thus
+\[
+     b_s\ge B_s/3,\qquad
+     R_s\ge B_s/3-\delta_{s+1}/2\ge B_s/12 .
+\]
+The lengths are positive and both series diverge. Column $s$ ends
+before row $s$ begins, since
+\[
+         \sum_{i=0}^{s-1}R_i-\sum_{j=1}^s b_j
+                 =c_{s-1}-A_s/3-B_s>0 .
+\]
+Hence each intersection of positive length $m_{ij}$ has $i<j$.
+
+Give this intersection initial mass $3^{-i}m_{ij}$ and use the
+changes prescribed for $(i,j)$. Let $U_t$ be the sum in units of
+$K_t$. Telescoping gives $U_0=\sum_i 3^{-i}R_i=c_0$.
+At pair $s$ the masses about to triple and to divide by three are
+respectively
+\[
+        \sum_{i\ge s}3^{s-1-i}R_i=A_s/3,\qquad
+        \sum_{j\le s}3^{j-s}b_j=B_s .
+\]
+Indeed the first group has tripled $s-1$ times. Each term in
+column $j\le s$ has completed all its increases and has been
+divided $s-j$ times. Thus $U_{t_s}=c_{s-1}+2A_s/3$ and
+$U_t=c_s$ for $t_s<t<t_{s+1}$. On that interval the remaining
+odd steps form an initial run, possibly empty, so
+\[
+          0\le c_s-c(t)\le\frac1{3K_t}
+                            \sum_{j\ge0}(2/3)^j=\frac1{K_t}.
+\]
+Together with the bound on $2A_s/3-u_s$ this gives
+$\sum_t|U_t-c(t)(1+g_t)|<\infty$.
+
+\smallskip
+\noindent\emph{Realizing the slopes by orbits.}
+Enumerate the terms of $U_t$ as $U_{k,t}$, $k\ge1$, and put
+$w_k=U_{k,0}$. Each fixed term is summable over $t$. To see
+this, put $\ell_s=\log_2(z_{t_s}+1)$. The odd run from $t_s$
+has length at most $\ell_s$. At its end, say at date $r$,
+we have $\log_2(z_r+1)\le\theta \ell_s$, where $\theta=\log_2 3$.
+Thus the next even run lasts at most $\theta \ell_s$ steps and
+$\ell_{s+1}\le\theta \ell_s$. The gap $t_{s+1}-t_s$ is $O(\theta^s)$,
+whereas a fixed term eventually decreases by a factor of three
+per gap.
+
+Any finite parity word of length $n$ can be realized by arbitrarily
+large starts $x$ with $T^nx$ a power of two. A word $w$ with $a$
+odd departures gives the affine rule $(3^a x+b)/2^n$, with
+$b=N(w)$ as in \cref{def_state_offset_correction}.
+If $a>0$ then $3\nmid b$ by the contribution from the last odd
+departure. Since $2$ generates the units modulo $3^a$, we can take
+arbitrarily large $\ell$ with $2^{n+\ell}\equiv b\bmod 3^a$.
+Here the order is $2\cdot3^{a-1}$ by
+$\nu_3(2^{2\cdot3^r}-1)=r+1$, obtained by successive cubing.
+Every start realizing the word satisfies
+$3^a x+b\equiv0\pmod{2^n}$. Since $3^a$ is odd, the congruence
+selects just one residue, so by \cref{lemma_parity_bijection} it
+suffices as well. Thus $x=(2^{n+\ell}-b)/3^a$ realizes the word
+and $T^nx=2^\ell$. For the all-even word take $x=2^{n+\ell}$.
+
+Fix $k$ and choose $n=n_k$ so large that
+$\sum_{t>n}U_{k,t}\le2^{-k}$. Realize its first $n$ slopes by such
+a start $x_k$, taking $\ell\ge2$, and give it weight $p_k=w_k/x_k$.
+For $0\le t\le n$,
+\[
+       \frac{p_k T^t x_k}{K_t}
+          =U_{k,t}+\frac{w_k b'_t}{x_k2^t K_t},
+\]
+where $b'_t$ is $N$ of the length-$t$ prefix.
+We may take $x_k$ so large that $p_k\le2^{-k-1}$, the sum of
+these errors is at most $2^{-k}$ and the contribution at $n$
+is at most $2U_{k,n}$. From then until it reaches one, the orbit
+halves at every step. Its normalized contribution is at most
+$2U_{k,t}$, since the model slopes are at least $1/2$.
+
+Thus the model tail and the actual contribution after the cut
+up to first arrival cost at most $3\cdot2^{-k}$ together. Place
+the remaining probability at one. All orbits that have already
+reached one contribute together at most $2/K_t$. The resulting
+law has initial mean at most $1+\sum_k w_k=1+c_0$
+and satisfies
+\[
+       \sum_{t\ge0}|M_t/K_t-U_t|
+           \le 4\sum_{k\ge1}2^{-k}+\sum_{t\ge0}2/K_t<\infty .
+\]
+Dividing the comparison with $c(t)(1+g_t)$ by $c(t)\ge z$
+proves the assertion.
+\end{proof}
+
+\subsection{The minimum and the largest first visit sums}\label{sec:floor_levels}
+
+We now count starts according to the least site they visit
+and the time they first reach a given target. Write
+\[
+     M(x)=\min_{j\ge0}T^jx,\qquad m_y=\min P(y).
+\]
+Thus $M(x)$ is the least site visited from $x$, whereas $m_y$
+is the least start that visits $y$. For each target put
+\[
+    B(y)=\sup_{X\ge1}\frac{\#(P(y)\cap[1,X])}{X},
+    \qquad
+    F^*(y)=\sup_{n\ge0}\sum_{x:t_y(x)=n}\frac1x .
+\]
+Here $n$ counts steps of $T$ from any positive start and
+the first visit may occur at time zero. Each target has
+its own cutoff $X$ and date $n$ in the two suprema.
+
+\begin{theorem}[Minima and first visits]\label{floor_theorem}
+Fix $0<g<1-s_0$. For all $X,m\ge1$,
+\[
+            \#\{x\le X:M(x)\ge m\}\ll_g X m^{-g} .
+\]
+For every $y\ge1$ and every interval $I$ of $Y$ consecutive
+positive integers,
+\begin{align*}
+     B(y)+F^*(y)&\ll_g m_y^{-g},\\
+     \sum_{y\in I}\big(B(y)+F^*(y)\big)&\ll_g Y^{1-g},&
+     \sum_{y\ge Y}\frac{B(y)+F^*(y)}y&\ll_g Y^{-g}.
+\end{align*}
+\end{theorem}
+
+Freund \cite[\texttt{slopes/FLOOR}, (1)--(2)]{freund2026delayed}
+bounds the tail of the minimum and the sums over predecessors
+with $g=0.08873$. His sums at a fixed date include a correction
+factor and allow repeated visits. In the interval and tail
+bounds he caps their supremum at one on periodic targets.
+For the minimum he obtains $g=0.08947$ in
+\cite[\texttt{tensor/LAYER}, \S2]{freund2026delayed}.
+We use his record argument with \cref{thm_sparse_distinct_images}
+to take $g=0.0917$ and count first visits even on cycles.
+
+For instance, every positive $p<1-s_0$ gives
+$\sup_{X\ge1}X^{-1}\sum_{x\le X} M(x)^p<\infty$.
+Sum over $2^i\le M(x)<2^{i+1}$ with $p<g<1-s_0$.
+The minimum is the same for the ordinary map since the
+extra site $3x+1$ exceeds $x$. The estimate gives no
+exclusion for a fixed minimum.
+
+\begin{proof}
+We shall need two counts. The first takes place in a
+translated interval. The second goes backwards from the
+site at which we cut the path.
+
+\emph{Starts with little contraction.}
+Put
+\[
+ R_i(x)=2^i3^{-J_i(x)},\qquad
+ R_i(x)T^ix=x+\frac13\sum_{\substack{h<i\\T^h x\ {\rm odd}}}R_h(x).
+\]
+The identity follows from the step rule. Choose
+$s_0<u<1-g$ and then $0<e<\min(1/4,1-g-u)$.
+Take $k$ from \cref{thm_sparse_distinct_images} at exponent
+$u$. In any interval $I_L$ of $2^L$ consecutive positive
+integers, $L\ge1$ integral,
+\begin{equation}\label{floor_barrier}
+ \#\{x\in I_L:\log_2 R_i(x)\le eL\ (0\le i\le kL)\}
+                       \ll_g 2^{(1-g)L}.
+\end{equation}
+Indeed for large $L$ there are at most $2^{uL}$ pairs
+$Z_{kL}(x)=(T^{kL}x,J_{kL}(x))$. At a fixed pair the identity confines
+$x$ to an interval of length at most $kL\,2^{eL}/3$. Thus the
+total is at most $2^{uL}(1+kL\,2^{eL}/3)$, as required.
+
+In particular, if $T^i x\ge x$ through $kL$ then
+$R_i(x)\le(1+1/(3x))^i$ there, by multiplying the
+successive step ratios. Thus \eqref{floor_barrier}
+counts all such starts apart from a bounded initial
+interval. The exponent therefore applies even if we
+test for descent only through $kL$. Freund takes $300L$ steps
+at $g=0.08947$ \cite[\texttt{tensor/GAPS}, (1), and
+\texttt{tensor/LAYER}, \S2]{freund2026delayed}.
+Our proof gives no effective choice of $k$.
+
+\emph{Counting at a record.}
+Fix $0<a<\min(e/k,1/16)$ and write
+\[
+                 D_i(x)=\log_2 R_i(x)-ai .
+\]
+Call $t$ a record if $D_t>D_i$ for all $0\le i<t$,
+including the case $t=0$. At a fixed site $z$ put
+\[
+ A_z(t,q)=\{x:T^tx=z,\ J_t(x)=q,\ t\text{ is a record}\},
+ \qquad L_z(t,q)=\frac{\#A_z(t,q)}{2^t3^{-q}}.
+\]
+We claim, uniformly in $z,t,X$,
+\begin{equation}\label{floor_records}
+  \sum_q L_z(t,q)\ll_a1,\qquad
+  \#\left([1,X]\cap\bigcup_{l,q}A_z(l,q)\right)\ll_a X/z .
+\end{equation}
+
+For a nonempty cell let $R=2^t3^{-q}\ge2^{at}$.
+Since $R_i/R<2^{-a(t-i)}$ for $i<t$, its starts satisfy
+\[
+ R(z-C_a)\le x\le Rz,\qquad C_a=\frac{1}{3(2^a-1)}.
+\]
+We first show that for $d(x)=3\ind_{\{x\equiv2\bmod3\}}-1$
+and every $P>0$,
+\begin{equation}\label{floor_signed}
+       R^{-1}\left|\sum_{x\in A_z(t,q)}d(x)\right|
+                      \ll_{a,P}(1+t)^{-P}.
+\end{equation}
+The interval proves this at bounded $t$. For large $t$ set
+$r=\lfloor at/4\rfloor$. Keep the interval of possible
+positive starts, the state $Z_t(x)=(z,q)$ and just the
+tests $D_t>D_i$ for $r\le i<t$. Within the interval the
+new test depends only on the state $Z_r(x)$, since it
+retains the odd count as well as the site. By \eqref{ternary_digits_interval_sum}
+its signed sum is $O_{a,P}(Rt^{-P}+2^r)$.
+
+A start kept in error has $D_i\ge D_t>D_{2r}$ for some
+$i<r$. This requires
+\[
+       J_{2r}-J_i>\frac{1-a}{\theta}(2r-i).
+\]
+The fraction on the right exceeds one half. In each period
+of $2^{2r}$ starts, \cref{lemma_parity_bijection} and the
+binomial tail give proportion $O_a(\exp(-c_a r))$ after
+summing over $i$. The incomplete period costs $O(2^{2r})$
+and $2^{2r}/R\le2^{-at/2}$. This proves \eqref{floor_signed}.
+
+Deleting the first step of a record preserves the record
+condition. For a predecessor step, its even choice has
+relative weight $1/2$. The odd choice has weight $3/2$
+when it exists, precisely at $x\equiv2\bmod3$. Dropping
+the extra test at the start and using \eqref{floor_signed},
+we obtain
+\[
+ L_z(t+1,q)\le\tfrac12\big(L_z(t,q)+L_z(t,q-1)\big)
+                       +O_{a,P}((1+t)^{-P}).
+\]
+Take error zero outside $0\le q\le t+1$. For $P>2$
+the sum of the error bounds is finite, uniformly in $z$.
+Thus $L_z$ is bounded by the convolution of the array
+$2^{-t}\binom tq$ with a positive array of bounded mass,
+including the unit mass at the origin. Each binomial row
+has mass one, and every strip of width one in $t-\theta q$
+has bounded mass by \cref{walk_averaging}\textup{(a)}
+applied to the negative of this walk.
+Both bounds pass to the convolution. The first proves the
+row estimate in \eqref{floor_records}. When $z\ge2C_a$,
+a contributing start through $X$ requires $R\le2X/z$.
+On successive unit strips below $\log_2(2X/z)$ restoring
+the factor $R$ costs at most $(2X/z)2^{-j}$ for $j\ge0$.
+Sum over the strips. For $z<2C_a$ count at most $X$
+distinct starts, even if one start sets many records at $z$.
+
+\emph{Cutting at the first maximum.}
+If $M(x)\ge m$, multiplying the step ratios gives
+\[
+ D_i(x)\le\log_2(x/m)+\frac{i}{3m\ln2}-ai .
+\]
+For $m>1/(3a\ln2)$ the right side tends to $-\infty$.
+Let $t$ be the first time $D_i(x)$ attains its global
+maximum and put $z=T^t x$. Then $t$ is a record. Since
+$D_i(z)=D_{t+i}(x)-D_t(x)$ we have
+\[
+              z\ge m,\qquad D_i(z)\le0\quad(i\ge0).
+\]
+For $Z=2^L$, $L\ge1$, there are $O_g(Z^{1-g})$ possible
+sites in $[Z,2Z)$ by \eqref{floor_barrier}, since
+$ak<e$. Each accounts for $O_g(X/Z)$ starts by
+\eqref{floor_records}. Summing from the interval containing
+$m$ proves the estimate for the minimum. For bounded $m$
+increase the constant.
+
+\emph{Cutting at or before the first visit.}
+Write $z\leadsto y$ if $r=t_y(z)$ is finite and
+$D_i(z)\le0$ for all $0\le i\le r$. Cutting at the first
+maximum up to the first visit to $y$ gives
+\[
+               B(y)+F^*(y)\ll_g\sum_{z\leadsto y}1/z .
+\]
+Indeed the counting bound in \eqref{floor_records} proves
+this for $B(y)$. At a prescribed date $n$ of first visit
+the prefix length at $z$ can only be $t=n-r$. For every
+such prefix $x\gg R_t(x)z$. The sites through the first
+visit are distinct, so the product of the factors
+$3T^ix/(3T^ix+1)$ at odd departures before $t$ is
+bounded below by \cref{lemma_reciprocal_bound_distinct_sites}.
+This product equals $x/(R_t(x)z)$. Thus for $r\le n$ the
+sum of $1/x$ over starts first visiting $y$ at $n$ with
+cut site $z$ is at most
+\[
+               \frac1{D_*z}\sum_q L_z(n-r,q)\ll_a\frac1z
+\]
+by \eqref{floor_records}. We enlarge the count at each $q$
+to the full record cell only after bounding $1/x$ on
+the first visits.
+
+Consider $Z\le z<2Z$ as above. If $r\ge kL$, the same
+set of $O_g(Z^{1-g})$ candidates works for all targets,
+by \eqref{floor_barrier}. For a given $z$ at most
+$O_g(Y^{1-g})$ first visits fall in $I$, by
+\cref{cor_sparse_below_entropy} applied up to the last
+of these visits. Thus this range contributes $O_g(Z^{-g})$
+at one site and $O_g(Z^{-g}Y^{1-g})$ on $I$.
+
+For $r<kL$, fix $r$ and the odd count. Then
+\[
+    R_r(z)\le2^{ar}\le Z^{1/4},\qquad
+    0\le R_r(z)y-z\le\tfrac13\sum_{i<r}2^{ai}\ll_a Z^{1/4}.
+\]
+There are $O_g((1+\log Z)^2)$ such pairs. At a fixed target
+the contribution is $O_g((1+\log Z)^2 Z^{-3/4})=O_g(Z^{-g})$.
+For $y\in I$ the possible $z$ at a fixed pair lie in an
+interval of length $O_g(YZ^{1/4})$, and each $z$ gives only
+one output at date $r$. This costs
+\[
+             O_g\big((1+\log Z)^2\min(1,YZ^{-3/4})\big).
+\]
+For $Z=1$ use \cref{cor_sparse_below_entropy} directly.
+
+At one target sum from the interval containing $m_y$ since
+$z\in P(y)$. On $I$ the short paths cost
+$O_g((1+\log Y)^3)$ by splitting the sum at $Z=Y^{4/3}$.
+This gives the interval estimate. Apply it on successive
+intervals $[2^jY,2^{j+1}Y)$ and divide by $2^jY$ for the
+final assertion.
+\end{proof}
+
+\subsection{Excess probabilities at the arrival scale}\label{sec:floor_parity}
+
+Choose $x$ uniformly among the positive integers through $X$.
+At date $t$ put $p_{r,m}=\Pr\{T^tx\equiv r\bmod m\}$.
+Let $X,t\to\infty$ with
+\[
+ \frac{\log_2 X-\gamma t}{(\theta/2)\sqrt t}\to b
+       \quad(0\le b<\infty),\qquad R=\Phi(-b),\qquad
+ \delta=1-d_{C_1}.
+\]
+Recall that $\delta=\delta_c+\delta_e$ is the sum of the
+densities of the other cyclic components and the escaping
+components. Write $m_C=\min C$.
+
+\begin{theorem}[Four excess probabilities]\label{floor_excess}
+For every $0<g<1-s_0$ the lower limit of each of
+\begin{align*}
+   &p_{1,2}-\tfrac12,\qquad
+     p_{2,3}-(1-R)\tfrac23-R/2,\\
+   &p_{3,4}-(1-R)\tfrac14-R\delta/6,\qquad
+     p_{8,9}-(1-R)\tfrac{22}{63}-R\delta/6
+\end{align*}
+is at least
+\[
+      c_g R\left(\delta_c+\delta_e^{\,1+1/g}
+                  +\sum_{C\ \mathrm{escaping}}m_C^{-2}\right)
+\]
+for a constant $c_g>0$. In addition,
+\begin{equation}\label{floor_trits}
+ \liminf\big(p_{2,3}/2+p_{8,9}\big)
+     \ge (1-R)\left(\frac13+\frac{22}{63}\right)
+                         +R\left(\frac14+\frac{\delta}4\right).
+\end{equation}
+\end{theorem}
+
+At $b=0$ the lower limit of the odd probability is at least
+$1/2+c\delta^{11.91}$ for an absolute $c>0$. Indeed $g=0.0917$
+gives $1+1/g<11.91$, and either $\delta_c$ or $\delta_e$ is
+at least $\delta/2$. Freund
+\cite[\texttt{local/GAP}, (1) and \S2]{freund2026delayed}
+gives the exponent $21$ and, with additional counting
+estimates, $16.30$ and $16.111$. His bound also includes
+$m_C^{-1}$ for each cyclic component other than $C_1$
+and $m_C^{-2}$ for each escaping component.
+We use the same site to count starts and to separate their
+correction phases.
+
+At $b=0$ the coefficient of $\delta$ in \eqref{floor_trits}
+is $1/8$. Adding the separate bounds for $p_{2,3}/2$ and
+$p_{8,9}$ without their excess terms gives $1/12$.
+
+\begin{proof}
+We apply \cref{terminal_resolution} as in the proof of
+\cref{terminal_bit}. The part from fair words has weight
+$1-R$ and gives the respective probabilities
+\[
+                    1/2,\quad 2/3,\quad 1/4,\quad 22/63.
+\]
+For the second use the parity of the first geometric gap.
+For the fourth see \eqref{terminal_nine}. Of the remaining
+weight $R$, the component of one gives the probabilities
+$1/2,1/2,0,0$. Each other cycle gives frequencies exceeding
+\begin{equation}\label{floor_frequencies}
+                    1/2,\quad 1/2,\quad 1/6,\quad 1/6
+\end{equation}
+by absolute positive amounts. Indeed its odd sites are
+at least seven, since three and five reach one. Its odd
+frequency $p$ is at least $\log_{22/7}2>3/5$, by the
+product around the cycle and $(22/7)^3<32$. An odd step
+gives a site congruent to two modulo three. Consecutive
+odd steps start at three modulo four and end at eight
+modulo nine. Their frequency is at least $2p-1$.
+
+\emph{A cost for displacing the phase.}
+On an escaping component $C$ each event gives, after
+subsequence selection, a density $0\le q=q_{r,m}\le1$
+as in \eqref{terminal_phase}. The contribution of $C$ is
+$R d_C$ times the integral of $q(z)B_0(z+s)$ against
+$dz\,d\nu_C(s)$. The integral of $q$ is at least $h$,
+where $h=\lambda$ for the first two events and $h=2\lambda-1$
+for the last two. The same step implications give these
+bounds by partial summation, since the number of odd
+steps through $l$ is at least $\lambda l-O_C(1)$.
+Put $B_0(z)=(\ln3)3^{\{z\}}/2$ and
+\[
+      E(s)=\int_0^1 q(z)B_0(z+s)\,dz-\int_0^h B_0(u)\,du .
+\]
+The subtracted terms are exactly \eqref{floor_frequencies}.
+By subtracting $B_0(h)$ in the integrand we have
+\[
+ E(s)\ge\int_0^1
+  \big(q(u-s)-\ind_{\{u<h\}}\big)\big(B_0(u)-B_0(h)\big)\,du\ge0 .
+\]
+For $0<d\le1/10$ we have $E(s)+E(s+d)\gg d$.
+In the bound for $E(s+d)$ the integrand on $0<u<d$ is
+$\gg1-q(u-s-d)$. In the bound for $E(s)$ the integrand at
+$1+u-d$ is $\gg q(u-s-d)$, since both values of $h$
+lie strictly between $1/10$ and $9/10$. Integrate in $u$.
+
+\emph{Two disjoint groups of starts.}
+At any $z$ prime to three in $C$ take strict arrivals
+as in \eqref{strict_bands_rows}. We use two ranges of the
+offset $U$ at $z$,
+\[
+                         (0,\epsilon/2),\qquad
+                         (\epsilon,1/16).
+\]
+Each gives a set of density $\gg1/z$ for a sufficiently
+small absolute $\epsilon>0$. Indeed \cref{strict_bands_measure}
+gives $B_z((0,u))\gg u$ for $u\le1/4$ and
+$B_z([0,\epsilon])\ll\epsilon(1+\log_2(1/\epsilon))$.
+Now use the limiting measure in \cref{strict_size_law}.
+By \eqref{odd_product} the phase of each start is
+\[
+          \log_3 D_\infty(z)+\log_3(1-U/z)\pmod1 .
+\]
+For any two such starts in different groups the separation
+is between $c/z$ and $1/10$, by the mean value theorem.
+Put $\phi(x)=\log_3D_\infty(x)\pmod1$. For every pair
+from the two groups the values of $E(\phi(x))$ sum to at
+least $c'/z$. Thus throughout one group $E(\phi(x))\ge c'/(2z)$.
+Translation of $B_0$ is continuous in first norm, so $E$
+is continuous. By \cref{odd_component_law},
+\[
+ d_C\int E\,d\nu_C
+   =\lim_{X\to\infty}\frac1X\sum_{\substack{x\le X\\x\in C}}
+                    E(\phi(x))\gg z^{-2}.
+\]
+We may take $z=T m_C$, since the least start in $C$ is
+odd and $T m_C$ is prime to three and at most $2m_C$.
+
+To add these estimates over several sites of one component
+we need disjoint groups. Take $a$ as in the proof of
+\cref{floor_theorem} and put
+\[
+ \mathcal Z=\{z:\ z\text{ escapes},\ 3\nmid z,\
+                            D_i(z)\le0\ (i\ge0)\}.
+\]
+Here $D_i=\log_2 R_i-ai$ as in that proof. On every
+escaping path $R_i(x)\le x/D_*$ by the lower bound on
+the product of the correction factors. Thus $D_i$ has
+a first global maximum. Every strict arrival at
+$z\in\mathcal Z$ attains its first maximum there.
+Indeed for a suffix of length $l\ge1$ before arrival, the
+inverse multiplier is at least the ratio of its initial
+site to $z$, hence greater than $2^{l/16}$.
+The first maximum is unique, so the groups for different
+sites are disjoint as sets of starts. Add the contributions
+in the finite sums over $x$ before taking limits, first
+for finitely many sites and components and then for all
+of them. Hence
+\[
+       \sum_{C\ \mathrm{escaping}}d_C\int E_C\,d\nu_C
+                            \gg\sum_{z\in\mathcal Z}z^{-2},
+\]
+where $E_C$ denotes the cost for $C$.
+
+Conversely, at the first maximum the site satisfies
+$D_i(z)\le0$ for all $i$. In each interval $[Z,2Z)$
+with $Z$ a power of two there are $O_g(Z^{1-g})$ such
+sites by \eqref{floor_barrier}. Those divisible by three
+receive starts only of the form $2^j z$ and thus at most
+$O_g(X^{1-g})$ starts in total through $X$, by summing
+over $j$. By \eqref{floor_records}, for every $Y\ge1$,
+\[
+ \delta_e\ll_g \sum_{z\in\mathcal Z}1/z
+          \ll_g Y\sum_{z\in\mathcal Z}z^{-2}+Y^{-g}.
+\]
+If $\delta_e>0$ take $Y$ a sufficiently large constant
+times $\delta_e^{-1/g}$ to absorb the tail. Then
+$\sum_{z\in\mathcal Z}z^{-2}\gg_g\delta_e^{1+1/g}$.
+Averaging this lower bound on the escaping contribution
+with the one from $z=T m_C$ gives both terms in
+\cref{floor_excess}. These estimates hold on every limiting subsequence, since
+we can take common weak limits along a further subsequence
+on the countably many escaping components.
+
+\emph{Two trit observations at the same date.}
+On an escaping path the sites are prime to three after
+the first odd step. A site congruent to one modulo three always maps to two
+modulo three. Two consecutive sites congruent to two
+modulo three require an odd step from the first, so the
+second is eight modulo nine. At a fixed shift $s$ put
+$Z(u)=q_{1,3}(u-s)$. Since $z_{i-1}=z_i+\lambda$ in the
+proof of \cref{terminal_bit}, the density for the preceding
+date is $Z(u+\lambda)$. Thus almost
+everywhere
+\[
+ Z(u)+Z(u+\lambda)\le1,\qquad
+ q_{8,9}(u-s)\ge1-Z(u)-Z(u+\lambda).
+\]
+Here $q_{8,9}$ is the density for eight modulo nine.
+The inequalities pass to the limit by testing with
+nonnegative continuous functions, since shifting the
+weights by one costs $o(1)$ in first norm. Also
+$\int Z\le1-\lambda$. Since $q_{2,3}(u-s)=1-Z(u)$ almost
+everywhere, the combined integrand is at least
+$B_0(u)(3/2-3Z(u)/2-Z(u+\lambda))$. Changing variables in
+the last term gives the lower bound
+\[
+ \tfrac32-\int_0^1 W(u)Z(u)\,du,\qquad
+ W(u)=\tfrac32 B_0(u)+B_0(u-\lambda)
+  =\begin{cases}
+      3B_0(u)&0\le u<\lambda,\\
+      2B_0(u)&\lambda\le u<1 .
+    \end{cases}
+\]
+Pair $u\in[2\lambda-1,\lambda)$ with $u+1-\lambda$.
+Their weights agree since $3^{1-\lambda}=3/2$.
+The paired points differ by $-\lambda$ modulo one, so
+their values of $Z$ sum to at most one. All remaining
+weights are at most $w=3B_0(2\lambda-1)$. Therefore
+\[
+ \int_0^1 WZ\le w(1-\lambda)+
+        \int_{2\lambda-1}^\lambda(W-w)
+        =3\int_{2\lambda-1}^\lambda B_0=1 .
+\]
+The combined integral is at least $1/2$. Every cycle
+other than that of one gives at least $5p/2-1>1/2$,
+and the cycle through one gives $1/4$. Adding the
+contribution from the fair words gives \eqref{floor_trits}.
+\end{proof}

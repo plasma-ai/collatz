@@ -1052,3 +1052,929 @@ profile would then be constant, a contradiction.
 In the real phase variable the least period is $P$, even when one
 of the step costs is zero. The proof in \cref{conditional_least_period}
 uses the endpoints of the gaps in the support of $\nu_{y,P}$.
+
+\subsection{Reading two clocks modulo a lattice}\label{sec:clock_quotient}
+
+The real argument of the arrival profile has period $P$.
+What happens if we group the integer dates by their residues
+modulo $m$? The Gaussian scale $B_v$ need not settle this
+question. Even with $m=o(B_v)$ the sum of the absolute
+deviations from $1/m$ can stay bounded away from zero.
+For ordinary steps to one this happens along a sequence
+with $m=(\log_2 X)^{1/4}$, conditional on a visit.
+
+Freund gives the uniformity criterion and this example for
+a fixed target. His criterion also covers a fixed finite set
+and a growing interval, in the latter case even if we keep
+the entry site
+\cite[\texttt{trace/TARGET}, \S5, and
+\texttt{trace/QUOTIENT}, (1)--(4)]{freund2026delayed}.
+He gives a local law for two clocks at the growing threshold
+\cite[\texttt{trace/CLOCK}, (1)]{freund2026delayed}.
+We keep both clocks and the exact site in a local law.
+It gives the size of the discrepancy at every modulus and,
+more generally, on every finite quotient of the clock lattice.
+
+Let $x$ be uniform among the positive integers through $X$.
+Write $t$ for the first time $T^t x\in F$, allowing $t=0$
+and putting $t=\infty$ if there is no entry. On entry put
+$Y=T^t x$ and let $j=J_t(x)$ count the odd departures
+before entry. We use two conventions.
+\begin{enumerate}
+\item For a fixed finite set $F$ of positive integers meeting
+$U_3$, put $R=\max F$ and condition on entry. The limiting probability of entry
+is positive exactly when $F$ meets $U_3$, by
+\cref{theorem_b_densities,landing_law}.
+\item For $F=[1,R]\cap\Z$ with $R\to\infty$ through the integers,
+use unconditioned probabilities. Omit starts that never
+enter. Their total probability tends to zero.
+\end{enumerate}
+In both cases let $v=\log_2(X/R)\to\infty$. Put
+\[
+ c=\frac{\theta}{2\gamma^{3/2}},\qquad
+ u=\frac{t-v/\gamma}{\sqrt v},\qquad
+ z=t-\theta j-v,\qquad
+ q(z)=(\ln2)2^z\ind_{\{z\le0\}}.
+\]
+Thus $\varphi_c(u)=c^{-1}\varphi(u/c)$ is the centered normal
+density of scale $c$ and $q$ is the density of $\log_2 U$
+for $U$ uniform on $(0,1)$.
+
+Write $p_y=p_y(X)=\Pr(Y=y)$ under the convention for $F$.
+Their sum $p_{\rm ent}$ is one for fixed $F$ and is the entry
+probability for the growing interval. On $Y=y$ put
+\[
+ B=\log_2(R/y)-\log_2 D_x^{(y)},\qquad z=\log_2(x/X)+B .
+\]
+For fixed $F$ let $\nu_y^F$ be the weak limit of the law of
+$B$ given $Y=y$ if $\lim p_y>0$. If $\lim p_y=0$, take
+any fixed point mass. For the growing interval let $\nu_y^F$
+be the point mass at $\log_2(R/y)$. Write
+$f_y(u,z)=\varphi_c(u)(q*\nu_y^F)(z)$.
+
+\begin{theorem}[The two clocks and the entry site]\label{clock_entry_site}
+For fixed $F$ the conditional limits defining $\nu_y^F$ exist.
+In both cases, with probability zero for impossible triples,
+\begin{equation}\label{clock_site_sum}
+ \sum_{y\in F}\sum_{(n,h)\in\Z^2}
+ \left|\Pr(t=n,j=h,Y=y)-
+     p_y\frac{\theta}{\sqrt v}\,
+         f_y\left(\frac{n-v/\gamma}{\sqrt v},n-\theta h-v\right)
+ \right|\longrightarrow0 .
+\end{equation}
+For the growing interval $f_y(u,z)=\varphi_c(u)q(z-\log_2(R/y))$.
+The error is summed over sites. It gives no uniform conditional
+estimate at sites of small probability.
+\end{theorem}
+
+Let $\Lambda\subseteq\Z^2$ be any lattice of finite index,
+possibly varying with $X$. Write $G=\Z^2/\Lambda$. Set
+\[
+ D_v(n,h)=(n/\sqrt v,n-\theta h),\quad
+ \mathcal L=D_v\Lambda,\qquad
+ \ell_v=\min_{(r,s)\in\Lambda^*\setminus\{0\}}
+         \sqrt{v(r+s/\theta)^2+s^2/\theta^2}.
+\]
+A star denotes the dual for the ordinary dot product, so
+$\ell_v$ is the shortest nonzero length in $\mathcal L^*$.
+For an integrable density $f$ of any finite mass, define its
+discrepancy on a fundamental domain $E$ of $\mathcal L$ by
+\[
+ \mathcal D_{\mathcal L}(f)=
+    \int_E\left|\sum_{\lambda\in\mathcal L} f(w+\lambda)
+                       -\frac{\int_{\R^2}f}{|E|}\right|\,dw .
+\]
+
+\begin{theorem}[Changing the quotient]\label{clock_discrepancy}
+Uniformly in $\Lambda$,
+\[
+ \sum_{y\in F}\sum_{g\in G}
+ \left|\Pr(Y=y,(t,j)\bmod\Lambda=g)-p_y/|G|\right|
+       =\sum_{y\in F}p_y\mathcal D_{\mathcal L}(f_y)+o(1).
+\]
+For the growing interval this equals
+$\mathcal D_{\mathcal L}(\varphi_c\otimes q)+o(1)$.
+If we record only the coset, we have
+\[
+ \sum_{g\in G}
+ \left|\Pr(t<\infty,(t,j)\bmod\Lambda=g)-p_{\rm ent}/|G|\right|
+       =\mathcal D_{\mathcal L}\left(\sum_{y\in F}p_y f_y\right)+o(1).
+\]
+Under either convention each discrepancy tends to zero
+if and only if $\ell_v\to\infty$.
+\end{theorem}
+
+\begin{proof}[Proof of \cref{clock_entry_site}]
+\emph{Restarting above the target.}
+We use Freund's comparison of starting intervals
+\cite[\texttt{trace/CLOCK}, \S1]{freund2026delayed}.
+First stop on entrance into the interval $[1,R]$ itself,
+whether $R$ is fixed or growing. Write $Y_R$ for the site
+of entrance, with a separate value for no entrance. Given
+any test of the triple bounded by one, including a prescribed
+value for no entrance, let $A_{d,e}(W)$ be its mean for
+starts up to $W$ with $(d,e)$ added to the clocks on entrance.
+For $s=\log_2(W/R)$ large and every $D>0$,
+\begin{equation}\label{clock_restart}
+ A_{d,e}(W)=\tfrac12 A_{d+1,e}(W/2)
+        +\tfrac12 A_{d+1,e+1}(3W/2)+O_D(s^{-D}).
+\end{equation}
+Indeed split by parity, at cost $O(2^{-s})$ for immediate
+stops and $O(1/W)$ for rounding. In the odd image remove
+the restriction to $2\bmod3$ by
+\cref{eng_residue_lemma}\textup{(iii)}. After
+$m=\lfloor s/4\rfloor$ further steps the endpoint and
+odd count determine the test with its clock additions,
+except for possible early stops from starts at most
+$2^m R$ in the image. These cost $O(2^{m-s})$.
+
+Let $A_i$ count ones in the first $i$ independent fair bits
+and set $S_i=i-\theta A_i$. Iterate \eqref{clock_restart}
+to the first $i$ with $S_i\ge v-r$, where $r\to\infty$ and $r\le v^{1/4}$.
+The $\ell^1$ error in the joint mass function is
+$O_D(r^{1-D})$ for $D>1$, by the occupation estimate
+\cref{walk_averaging}\textup{(a)} on successive unit strips.
+Truncate first at a finite horizon and use positive drift.
+After this prefix restart from a uniform integer through
+$W=X2^{-S_i}$. The gap $s$ lies in $[r-1,r]$. Given the
+prefix, the site in this experiment has law within $o(1)$
+of the limiting site law $\pi_R$ in $\ell^1$ by \cref{entrance_upper}.
+
+We may choose $r$ so that on entrance the remaining
+time exceeds $\epsilon\sqrt v$ with probability $o(1)$ for
+each $\epsilon>0$. For fixed $R$ take $r$ increasing so
+slowly that all starts through $R2^r$ which enter do so by
+time $v^{1/4}$. This is possible since the largest finite
+time in each fixed interval is finite. For growing $R$ take
+$r=\min(v^{1/4},\sqrt{\log_2 R})$ and $N=\lceil2r/\gamma\rceil$.
+The first $N$ letters after the restart are fair up to error
+$O(2^N/W)=o(1)$ by \cref{lemma_parity_bijection}. With
+probability tending to one their drop $S_N$ exceeds $r+1$,
+by the law of large numbers. For the restarted integer $w$,
+\[
+          T^Nw\le w2^{-S_N}+(3/2)^N\le R/2+o(R)
+\]
+by \cref{def_state_offset_correction}. This also proves
+that the probability of no entrance tends to zero.
+
+The running maximum through time $n$ exceeds $S_n$ by a
+tight amount, by reversal of increments. Taking
+$n=\lfloor v/\gamma+w\sqrt v\rfloor$ in the binomial
+central limit theorem gives $\Pr(i\le n)\to\Phi(w/c)$,
+since $r=o(\sqrt v)$. Thus on each bounded interval in $u$
+the joint law of the date coordinate and the entrance site
+is approximated in $\ell^1$ over sites by the normal
+probability times $\pi_R$ restricted to sites. Here the
+replacement of $i$ by the actual time costs $o(1)$ by the
+remaining time estimate and continuity at the endpoints.
+Apply this estimate at $bX$ with $0<b<1$ fixed. The center
+changes by $O(1)$ and the ratio of scales tends to one.
+Since $\lfloor bX\rfloor/\lfloor X\rfloor\to b$, for each
+bounded interval $I$ we have
+\begin{equation}\label{clock_initial_box}
+ \sum_{y=1}^R\left|\Pr(u\in I,x/X\le b,Y_R=y)
+       -b\,\pi_R(y)\int_I\varphi_c(w)\,dw\right|\to0 .
+\end{equation}
+Here $u$ uses the first entrance time into $[1,R]$.
+
+\emph{The second coordinate.}
+On entry we have $z=\log_2(x/X)+B$. For growing $R$ all
+departures before entry are distinct and above $R$. Thus
+$-\log_2 D_x^{(y)}=o(1)$ uniformly by
+\cref{lemma_reciprocal_bound_distinct_sites}.
+Apart from immediate stops, $y>R/2$. In fact for every
+fixed rectangle $I\times J$,
+\begin{equation}\label{clock_box}
+ \sum_y\left|\Pr(u\in I,z\in J,Y=y)
+             -p_y\int_{I\times J} f_y\right|\to0.
+\end{equation}
+Use \eqref{clock_initial_box} for $\log_2(x/X)$.
+Round the translations $\log_2(R/y)\in[0,1]$ to a fixed
+finite grid, then decrease the mesh. The cost at boundaries
+tends to zero since $q$ is bounded. We may replace $\pi_R$
+on sites by the actual masses by \cref{entrance_upper}.
+
+For fixed $F$, first enter $[1,M]$ with any fixed $M\ge R$.
+On a hit of $F$ the remaining time is bounded in terms of
+$M,F$. The eventual site $y$ and
+$B_M=\log_2(R/y)-\log_2 D_{Y_M}^{(y)}$ are determined by
+$Y_M$. Moreover $|B-B_M|\ll M^{-\beta}$ by
+\cref{lemma_reciprocal_bound_distinct_sites}, since the
+product splits at $Y_M$. Apply \eqref{clock_initial_box} with $M$ in
+place of $R$ and sum over those sites that lead to $F$.
+These
+bounded changes in the clocks leave the normalized first
+coordinate unchanged up to $o(1)$.
+The approximate variables $B_M$ have limiting laws on entry
+at each site of positive limiting mass, by \cref{landing_law}.
+The uniform approximation as $M$ grows gives the asserted
+limits for $B$. For each interval $J$ the function
+$b\mapsto\int_{J-b}q(z)\,dz$ is continuous. Integrating it
+against the limiting law of $B$ at each site gives
+\eqref{clock_box}, after conditioning on entry. Locations
+of limiting mass zero have vanishing total mass.
+
+\emph{From rectangles to atoms.}
+We compare two dates as in Freund
+\cite[\texttt{trace/QUOTIENT}, \S3]{freund2026delayed}.
+Translate the mass array of the triples by $(d,e)\in\Z^2$ in
+the two clock coordinates. Uniformly for $|d|\le\sqrt v$ and
+$|d-\theta e|\le1$, the change in $\ell^1$ is
+\begin{equation}\label{clock_translation}
+       O\left((1+|d|+|e|)/\sqrt v+|d-\theta e|\right)+o(1).
+\end{equation}
+Indeed \eqref{clock_restart} holds with $F$ in place of
+$[1,R]$ by the same proof, initially without conditioning.
+Iterate to $k+d$ and $k$, where $k=\lfloor v/10\rfloor$.
+All gaps are at least $v-2k$, so the accumulated error
+tends to zero. Match $h+e$ ones at the first date with
+$h$ at the second, adding $(d,e)$ to the second pair.
+The binomial weights differ in $\ell^1$ by
+$O((|d|+|e|)/\sqrt v)$. Convolve from the shorter date and
+use the bound on the maximum of a unimodal binomial for
+each unit shift. The matched widths have ratio $2^{\theta e-d}$.
+Thus comparison of the two uniform samples costs
+$O(|d-\theta e|+2^{-v+2k})$. Conditioning for fixed $F$
+costs a bounded factor.
+
+We use centered fundamental parallelograms for $D_v\Z^2$
+of diameter $o(1)$. Indeed its shortest nonzero dual length
+tends to infinity. A bounded length would force bounded
+integers $r,s$ with $r+s/\theta\to0$, contrary to irrationality.
+In the plane, shortest dual length $\ell$ gives primal cells
+of diameter $O(1/\ell)$. Extend a shortest dual vector to a
+basis. Reduce the parallel component of the second vector
+to at most $\ell/2$ in absolute value. Its perpendicular
+component has length at least $\sqrt3\,\ell/2$. Now take
+the inverse transpose.
+
+Spread the mass at each $(u,z)$ uniformly on its cell
+to obtain densities $h_y$. For any real translation of
+length at most $\epsilon<1/2$, the sum over $y$ of the
+$L^1$ changes in $h_y$ is $O(\epsilon)+o(1)$.
+Indeed it is a convex combination of lattice translation
+errors. The fractions of a cell moving to each neighboring
+cell are the same throughout the grid. Each contributing
+increment $D_v(d,e)$ has length at most $\epsilon+o(1)$,
+so \eqref{clock_translation} applies.
+
+Convolve with the uniform density on a square centered at
+zero of diameter $\epsilon$. This costs $O(\epsilon)+o(1)$
+in summed $L^1$. At fixed $\epsilon$ the convolved
+arrays from the atoms and from $p_yf_y$ differ by $o(1)$
+in summed $L^1$, by \eqref{clock_box} applied to each
+translated square, bounded convergence on compact sets and
+tightness. Spreading before convolution changes this by
+$o(1)$ by translation continuity of the square density.
+Convolution itself changes $p_yf_y$ by $o(1)$ as $\epsilon$
+tends to zero, uniformly in the translations. Hence
+$\sum_y\|h_y-p_yf_y\|_1\to0$.
+
+Finally, replacing $f_y$ on each cell by its value at the
+center costs $o(1)$ uniformly. For $\varphi_c\otimes q$
+the oscillation on balls of radius the cell diameter
+tends to zero off $z=0$ and is dominated for large $v$ by
+$C\exp(-c' u^2)2^z\ind_{\{z\le1\}}$. This bound on the
+integrated oscillation passes to all translates and their
+mixtures. The cell area is $\theta/\sqrt v$.
+\end{proof}
+
+\begin{proof}[Proof of \cref{clock_discrepancy}]
+Modulo $\mathcal L$ the grid cells in the preceding proof
+give one cell per coset, each of area $|E|/|G|$.
+Periodization contracts the $L^1$ norm. Thus we may replace
+$h_y$ by $p_y f_y$ in the comparison with uniform density
+$p_y/|E|$, before or after summing over $y$. This proves
+the formulas. For growing $R$ each $f_y$ is a translate
+of $\varphi_c\otimes q$, so the individual discrepancies agree
+and $\sum_y p_y\to1$. When $\ell_v\to\infty$, the cells of $\mathcal L$
+itself have diameter tending to zero. The same integrated
+oscillation estimate, applied on every translate of this
+lattice, gives
+\[
+        |E|\sum_{\lambda\in\mathcal L} f_y(w+\lambda)
+                       =1+o(1)
+\]
+uniformly in $y,w$. This proves sufficiency.
+
+Summing over sites before taking absolute values can only
+decrease the discrepancy. Thus it suffices to prove necessity
+when we discard the site. In both cases
+$\sum_y p_y f_y$ converges in $L^1$ to
+$\varphi_c\otimes(q*\nu)$ for a probability $\nu$. For
+fixed $F$ the mixing weights converge by \cref{landing_law}.
+Moreover $\nu$ is supported on a compact null set.
+Indeed every site of positive limiting mass is prime to
+three by \cref{label_facts}\textup{(d)}. At such a site
+\cref{arrival_support} applies to the marks of all first
+visits, including those selected by the entrance condition.
+The map taking those marks to $B$ is Lipschitz on $[D_*,1]$.
+
+For the growing interval let $\widetilde Y_R$ have law
+$\pi_R$. Conditional on entry, write $\rho_R$ for the law
+of $\log_2(R/\widetilde Y_R)$. The probability of no entry
+tends to zero and $\rho_R$ converges weakly to the law $\nu$
+on $[0,1]$ with density
+\[
+      \gamma^{-1}\Pr(\lambda>z),\qquad
+      \lambda=\left(\inf_{n\ge1}S_n\right)_+ .
+\]
+We give the argument for this density and its transform
+from Freund \cite[\texttt{opposite/RENEWAL}, (1), and
+\texttt{trace/CLOCK}, \S3]{freund2026delayed}.
+Here $S_n$ is the fair walk in the preceding proof.
+By \cref{entrance_walk}, testing the limiting law against
+a smooth function gives the limit as $h\to\infty$ of the
+expected test at the overshoot above $h+\log_2 U$, with
+$U$ independent and uniform on $(0,1)$. Average the same
+expectations over $0<h<H$ and let $H\to\infty$.
+Removing the shift costs $O(\E|\log_2 U|/H)$ for a bounded test. If $M_n$
+is the running maximum including time zero, integration over
+$(M_{n-1},M_n]$ integrates the test over $[0,M_n-M_{n-1}]$.
+Replace $H$ as the upper endpoint of integration by
+$M_{\lfloor H/\gamma\rfloor}$ at mean cost $o(H)$ before
+normalizing, by the strong law and $M_n\le n$. Reversal of the
+increments identifies $M_n-M_{n-1}$ in law with
+$(\min_{1\le l\le n}S_l)_+$. Averaging these expectations proves the
+formula, including $\E\lambda=\gamma$.
+
+Both $1$ and $2-\theta$ have positive probability under
+$\lambda$. Prescribe one even step, or an even and an odd step,
+then require no drop below the resulting level. A long enough
+run of even steps makes the latter event have positive probability,
+since the walk has positive drift. Thus for real $\xi\ne0$,
+$\E \exp(2\pi i\xi\lambda)\ne1$ by irrationality. The characteristic
+function of $\nu$ at $\xi\ne0$ is
+\[
+             \frac{\E\exp(2\pi i\xi\lambda)-1}{2\pi i\xi\gamma},
+\]
+which never vanishes. Since $b\mapsto q(\cdot-b)$ is
+continuous from $[0,1]$ into $L^1$, weak convergence gives
+$\|q*\rho_R-q*\nu\|_1\to0$. We may again replace $\pi_R$
+by the actual site masses by \cref{entrance_upper}.
+
+Now suppose $\ell_v$ stays bounded along a subsequence.
+Choose shortest nonzero dual vectors $w_v$ tending along
+a further subsequence to $(\xi,\eta)$, possibly zero.
+For every fixed positive integer $k$, the vector $kw_v$
+is nonzero and belongs to the dual of $\mathcal L$.
+The corresponding character has modulus one and integral
+zero under uniform probability on the torus. Thus the
+discrepancy bounds the modulus of the corresponding
+Fourier coefficient of the periodized density. By $L^1$
+convergence this modulus tends to
+\[
+ e^{-2\pi^2 c^2 k^2\xi^2}
+ \frac{\ln2}{|\ln2+2\pi i k\eta|}
+ \left|\int \exp(2\pi i k\eta z)\,d\nu(z)\right|.
+\]
+If $\eta=0$ or the interval grows, $k=1$ suffices for a
+positive limit. Otherwise some $k\ge1$ gives a nonzero last
+factor. Indeed the image of the compact null support under
+$z\mapsto\eta z\bmod1$ is null. Its probability measure
+cannot have every nonconstant Fourier coefficient zero.
+The discrepancy therefore stays bounded away
+from zero on this subsequence.
+\end{proof}
+
+\subsection{An arbitrary set below the threshold}\label{sec:clock_subset}
+
+First entering an interval also gives the law for a set
+inside it. The sizes of the subsequent hitting times need
+no bounds. Freund observes that the implication for uniformity
+survives any such continuation
+\cite[\texttt{trace/QUOTIENT}, \S5, and
+\texttt{trace/TARGET}, \S4]{freund2026delayed}.
+
+Let $R\to\infty$, $v=\log_2(X/R)\to\infty$ and take any
+$A=A(X)\subseteq[1,R]\cap\Z$. Use $p_y,f_y$ for the interval.
+From each $y\le R$ whose orbit visits $A$, write $s_y$ for the
+first site visited in $A$ and $d_y,e_y$ for the number of
+steps and odd departures to this site. Omit $y$ if the orbit
+never visits $A$. For $s\in A$ put
+\[
+ p_s^A=\sum_{y:s_y=s}p_y,\qquad
+ F_s(w)=\sum_{y:s_y=s}p_y f_y\big(w-D_v(d_y,e_y)\big).
+\]
+Use $t_A,j_A,Y_A$ for the entry time, odd count and site in
+$A$, again with unconditioned probabilities. Write
+$p_A=\sum_{s\in A}p_s^A$.
+
+\begin{corollary}[First entry in a varying set]\label{clock_subset}
+Uniformly in $A$ and $\Lambda$,
+\begin{align*}
+ &\sum_{s\in A}\sum_{g\in G}
+  \left|\Pr(Y_A=s,(t_A,j_A)\bmod\Lambda=g)-p_s^A/|G|\right|\\
+ &\qquad=\sum_{s\in A}\mathcal D_{\mathcal L}(F_s)+o(1)
+ \ \le\ p_A\mathcal D_{\mathcal L}(\varphi_c\otimes q)+o(1).
+\end{align*}
+The local law \eqref{clock_site_sum} holds for the new
+triples with $F_s$ in place of $p_yf_y$.
+If $\ell_v\to\infty$ and the entry probability stays
+bounded away from zero, the conditional law of the coset
+and site approaches the product of uniform measure on $G$
+and the conditional site law in total variation.
+\end{corollary}
+
+\begin{proof}
+The first visit to $A$ occurs at or after the first entry
+into $[1,R]$. For each $y$ translate both clocks by
+$(d_y,e_y)$ and assign the result to $s_y$, or discard it
+if there is no visit. This operation contracts the $\ell^1$
+error in \cref{clock_entry_site} and translates the densities
+by $D_v(d_y,e_y)$. The same operation on the densities
+spread over grid cells contracts the summed $L^1$ error in
+that proof. Periodize as in \cref{clock_discrepancy} to get
+the equality. The inequality follows by the triangle
+inequality and translation invariance. Conditioning divides
+the error by $p_A$.
+\end{proof}
+
+\subsection{Resonance at the fourth root of the logarithm}\label{sec:clock_resonance}
+
+Return to a fixed finite $F$ meeting $U_3$ or to the full
+growing interval. Fix relatively prime nonnegative integer costs
+$a,b$ and put $N=a(t-j)+bj$. Use $P,\omega$ as in \cref{arrival_profile}
+and set $\alpha=\omega/P$. Let $m=m(X)$ be a positive integer.
+Under either entry convention, by \cref{clock_discrepancy},
+the sum of the absolute deviations of the residue masses
+of $N$ from $p_{\rm ent}/m$ tends to zero exactly when
+\begin{equation}\label{clock_scalar}
+ m=o(\sqrt v),\qquad
+ \frac{\sqrt v}{m}\|km\alpha\|\longrightarrow\infty
+                     \quad\text{for every fixed integer }k\ge1.
+\end{equation}
+Here $\|\cdot\|$ denotes distance to the nearest integer.
+Indeed complete $N$ to unimodular coordinates $(N,K)$
+with $t-\theta j=\omega N-PK$ as in \eqref{profile_lattice}.
+Replacing $t/\sqrt v$ in $D_v$ by $N/\sqrt v$ is a bounded
+linear change with bounded inverse, since
+$N=(Pt-(b-a)(t-\theta j))/\theta$. The scaled lattice for
+$m\Z\times\Z$ now has dual vectors
+\[
+ \left(\sqrt v(l/m+k\alpha),-k/P\right),\qquad l,k\in\Z .
+\]
+Bounded length forces bounded $k$, so minimize over $l$
+at each fixed $k$ to obtain \eqref{clock_scalar}.
+
+In Freund's example take $F=\{1\}$ and count ordinary
+steps to one. Then
+$\alpha=1/(1+\theta)$. Take denominators $m$ of successive
+continued fraction convergents to $\alpha$ and set
+$X=2^{m^4}$. The second expression in \eqref{clock_scalar}
+at $k=1$ is less than one throughout. The discrepancy has
+positive lower limit, by applying the criterion on every
+subsequence. To see why the higher multiples matter,
+take instead $m$ with $m\alpha\bmod1\to1/2$ and set
+$v=m^2/\|2m\alpha\|^2$. The test at $k=1$ tends to
+infinity while the test at $k=2$ equals one.
+Both constructions use the irrationality of $\alpha$.
+
+For a varying subset $A$, the condition $\ell_v\to\infty$
+in \cref{clock_subset} need not be necessary. For example,
+let $m\to\infty$ with $m/\theta$ tending modulo one to an
+irrational number. Take $X=2^{m^4}$, $R=3\cdot2^{m^4-m-2}$
+and $A=\{1,R\}$. Observe shortcut time modulo $m$. Then
+$v=m+\log_2(4/3)$ and $\ell_v\le\sqrt v/m\to0$.
+But the only starts visiting $R$ are $2^i R$, of which
+there are $m+1$ through $X$. Hence up to $o(1)$ in total
+variation the conditional law is that for the single target
+one. There $v=m^4$, $\alpha=1/\theta$ and
+$m\|km/\theta\|\to\infty$ for each fixed $k\ge1$. Thus the
+residues approach uniformity.
+
+Now fix $F=\{y\}$ with $3\nmid y$ and condition on a visit.
+Recall $A=(a+b)/(2\gamma)$ and $B_v=P\sqrt v/(2\gamma^{3/2})$.
+Let $m=o(\sqrt v)$ and fix an integer $k\ge1$. Suppose
+integers $p=p(X)$ coprime to $k$ make
+$\tau=\tau(X)=B_v(\alpha-p/(km))$ bounded. Set $\Psi(s)=\Omega_{y,P}(Ps)$
+and
+\[
+ H_{k,\tau}(s)=\frac1k\sum_{r=0}^{k-1}
+                  \int_\R\varphi(u)\Psi(s+r/k+\tau u)\,du .
+\]
+Then
+\begin{equation}\label{clock_resonant_error}
+ \sum_{c\bmod m}|\Pr(N\equiv c\bmod m)-1/m|
+              =\int_0^1|H_{k,\tau}(s)-1|\,ds+o(1).
+\end{equation}
+The integral uses the current $\tau$. By \cref{arrival_profile},
+replacing the date probabilities by $g_v(N)\Psi(\alpha N-v/P)$
+changes the sum of absolute deviations by $o(1)$, since
+grouping cannot increase the sum of absolute errors.
+In each progression
+$N=c+lm$ split $l$ by its residue modulo $k$. Writing
+$w=(N-Av)/B_v$, the argument of $\Psi$ is
+\[
+        pc/(km)+(\alpha-p/(km))Av-v/P+pl/k+\tau w
+                                                        \pmod1 .
+\]
+For the approximating weights, $m$ times the mass of class
+$c$ equals $H_{k,\tau}$ at the sum of the first three terms
+up to $o(1)$ uniformly in $c$. Indeed the Riemann sums of
+mesh $km/B_v$ converge uniformly for bounded $\tau$ by
+continuity and the Gaussian tail. The terms $pl/k$ permute
+the $k$ shifts. On the circle of length $1/k$ the phases
+$pc/(km)$ form a grid of $m/\gcd(p,m)$ points with equal
+multiplicities. This number tends to infinity since $p/m$
+tends to the irrational number $k\alpha$. Another Riemann
+sum gives \eqref{clock_resonant_error}.
+
+\subsection{How sparse must a set of targets be?}\label{sec:clock_sparse}
+
+The joint local law of the two clocks and the entry site
+holds for the squares and for much denser sets. We allow
+a separate bound on the number of targets in each interval
+$I_a=[2^a,2^{a+1})$.
+
+\begin{theorem}[A sharp threshold for first entry]\label{clock_sparse}
+For each integer $a\ge0$ choose an integer $0\le m_a\le 2^a$.
+Put $\delta_a=m_a/2^a$. The following are equivalent.
+\begin{enumerate}
+\item The sum $\sum_{a\ge0}\sqrt{\delta_a}$ is finite.
+\item For every fixed set $A$ of positive integers with
+$\#(A\cap I_a)\le m_a$, the first site visited in $A$,
+with a separate value for no visit, has a limiting distribution
+in total variation under uniform sampling through $X$.
+\item Every function $G$ with countable range satisfying
+$\#\{x\in I_a:G(x)\ne G(Tx)\}\le m_a$ for all $a$ has a
+limiting distribution in total variation under the same
+sampling.
+\end{enumerate}
+Under the first condition, for every such $A$ meeting $U_3$
+the local law and both discrepancy formulas of
+\cref{clock_entry_site,clock_discrepancy} hold with $F=A$,
+conditional on entry, taking $R=1$ and $v=\log_2 X$.
+With or without the site the discrepancy tends to zero
+if and only if $\ell_v\to\infty$.
+If the sum diverges, one can color the sites of one such
+$A$ red and blue so that the probability of a red first
+visit has lower limit zero and upper limit one.
+\end{theorem}
+
+Thus a bound $O(X/(\ln X)^p)$ on the number of targets
+through $X$ suffices for $p>2$. Full oscillation is possible
+even with $O(X/(\ln X\ln\ln X)^2)$ targets. Take
+$m_a=\lfloor 2^a/(a\ln a)^2\rfloor$ for $a\ge2$ and
+$m_0=m_1=0$. The sum of these allowances through a given
+octave is of the order of the last allowance.
+
+Freund gives the uniformity criterion for both clocks
+modulo a lattice for targets with
+count $O(X\exp(-(\ln X)^\alpha))$, $0<\alpha<1$
+\cite[\texttt{trace/TARGET}, \S6]{freund2026delayed}.
+We prove the threshold by estimating the probability of
+a visit during part of the descent. The square root in
+the sum comes from a tail bound for the fair ternary law.
+
+\begin{proof}[Proof of \cref{clock_sparse}]
+\emph{A tail bound for the fair offset.}
+We use Haar probability $\lambda$ on the ternary integers.
+Let $f$ be the density of the fair offset and $W_n$ its
+average on each class modulo $3^n$. We first deduce the
+bound of u/lyapunov\_weaver
+\cite[\S1]{lyapunovweaver2026collision}
+\begin{equation}\label{clock_weak}
+     \int_E W_n\,d\lambda\ll\sqrt{\lambda(E)}
+     \qquad\text{for every measurable }E .
+\end{equation}
+In the decomposition $f=\sum_{g\ge1} f_g$ by the first gap,
+\[
+ f_g(z)=3\cdot2^{-g} f((2^gz-1)/3)\ind_{\{2^g z\equiv1\bmod3\}},
+\]
+with value zero off the indicated class. The sum of the
+cross terms $\sum_{g\ne h}\int f_g f_h\,d\lambda$ is finite.
+Indeed the conditional averages at precision $n$ are the
+functions $b_{n,g}$ of \cref{ph_fair_mixed}. Apply martingale
+convergence and Fatou's lemma.
+
+Put $U(s)=e^{2s}\lambda\{f>e^s\}$. Let $Z=\ln(3\cdot2^{-g})$
+with probabilities $3\cdot4^{-g}$. Then
+\[
+        U(s)=\E U(s-Z)+b(s),\qquad b\in L^1(\R).
+\]
+In fact the expectation equals
+$e^{2s}\sum_g\lambda\{f_g>e^s\}$. Put $M=\max_g f_g$.
+Compare $\ind_{\{f>e^s\}}$ and $\sum_g\ind_{\{f_g>e^s\}}$
+separately with $\ind_{\{M>e^s\}}$. We obtain
+\[
+ \int_\R |b(s)|\,ds
+ \le\tfrac12\int\left(f^2+\sum_g f_g^2-2M^2\right)d\lambda
+ \le\int\sum_{g\ne h} f_g f_h\,d\lambda .
+\]
+The second inequality uses $\sum_g f_g^2-M^2\le M(f-M)$.
+
+By \cref{ph_strong_tilt}, $f\in L^{3/2}$, so $U(s)\ll e^{s/2}$.
+Also $\E e^{-Z/2}<1$ by strict convexity since $\E e^{-Z}=1$.
+The walk with increments $Z$ visits each unit interval a
+bounded number of times in expectation, uniformly in the
+interval. Indeed, after the first visit the probability
+of returning $l$ steps later is at most
+$e^{1/2}(\E e^{-Z/2})^l$. Iterate the equation for $U$ and
+integrate over $[s-1,s]$. The remainder tends to zero by
+the exponential bound, and the expected sum of the integrals
+of $|b|$ is $O(\|b\|_1)$ by this visit estimate and Fubini.
+Thus $U(s)\ll1$ by monotonicity of $\lambda\{f>e^s\}$.
+Integrating the tail proves \eqref{clock_weak} first for
+$f$ and then for $W_n$, since the average of $\ind_E$ on
+classes lies in $[0,1]$ and has integral $\lambda(E)$.
+
+\emph{Visits during a segment.}
+Let $X_v$ be uniform through $2^v$. For $2\le r_0\le v/2$,
+\begin{equation}\label{clock_segment}
+ \sum_{r=r_0}^{\lfloor v/2\rfloor}\Pr(T^r X_v\in A)
+    \ll r_0^{-2}+\sum_{v/4\le a\le2v}\sqrt{\delta_a}.
+\end{equation}
+Here $r_0$ is integral. Fix $r$ and a count $j$ of ones.
+Write $w=v-r+\theta j$. By \cref{lemma_parity_bijection,lem_gap_word}
+each word of length $r$ gives a progression of stride $3^j$
+in the class of its offset $Y_j$ modulo $3^j$. We may use fair
+words and uniform points of the progression in $(0,2^w]$,
+at total cost $O(2^{r-v})$ over all words. Indeed each word
+has $2^{v-r}+O(1)$ starts and the affine offset lies between
+zero and $3^j$. Discard $j\notin[r/4,3r/4]$ at exponentially
+small cost in $r$.
+
+Take $l=\lfloor r^{1/4}\rfloor$. We may assume $r$ large
+by including bounded times in the first error. Replace the
+trits of the offset above $l$ through $j$ by independent
+uniform trits, in descending order. By
+\cref{eng_digit_lemma}\textup{(a)} with $Q=1$ and exponent
+$32$, and \cref{lem_gap_word}, this costs $O(l^{-31})$
+in the joint law restricted to each count $j$. The gap
+comparison retains the duration. Summing over $j$ costs
+$O(rl^{-31})=O(r^{-27/4})$ at time $r$. The mixture over lifts gives
+uniform points of the progression modulo $3^l$ up to
+$O(2^{r-v})$ in total, since the fine progressions differ
+in size by at most one.
+
+Read the word in reverse. The first $l$ gaps end at
+$s_l\le r^{1/3}$ except at cost $O(r^{-5})$, by the
+binomial tail. Given these gaps the count in the remaining
+$r-s_l$ positions is binomial with bias $1/2$. Since
+$|l-s_l/2|\ll\sqrt r$, the mass at count $j$ and low
+residue $z\bmod3^l$ on the retained event is at most
+\[
+ C r^{-1/2}\exp(-c'(j-r/2)^2/r)\,3^{-l}W_l(z)
+\]
+by \cref{lem_binomial_estimates}, using the tail bound
+outside the central range. Each point of the
+progression has conditional probability at most $2\cdot3^l2^{-w}$.
+For $a\ge v/4$ the sum of $W_l$ over $A\cap I_a$ is
+$O(2^a\sqrt{\delta_a})$. Indeed $3^l\le2^a$, and by
+\eqref{clock_weak} the number of sites in $I_a$ with
+$W_l>t$ is $O(2^a/t^2)$, by counting periods. Integrate
+the minimum of this bound and $m_a$. The total probability
+at $a<v/4$ is exponentially small since
+$T^r X_v\ge 2^{-r}X_v$. No $a>2v$ is needed.
+
+For each $a\le w$ put $k=\lfloor w-a\rfloor$. At fixed
+$r,k$ there is at most one $j$, since $\theta>1$.
+The coefficient of $\sqrt{\delta_a}$ is bounded by a
+constant times
+\[
+ \sum_{k\ge0}2^{-k}\sum_{r\ge1}r^{-1/2}
+       \exp\left(-c''\frac{(v-a-k-\gamma r)^2}{r}\right)\ll1 .
+\]
+For $b=v-a-k>0$ sum the Gaussian on
+$b/(2\gamma)\le r\le 2b/\gamma$. Elsewhere the summand
+decays exponentially in $r$, as it does throughout if
+$b\le0$. This gives \eqref{clock_segment}.
+
+\emph{Tightness of the first site.}
+Assume the series converges. Write $Y(x)$ for the first
+site in $A$, with another symbol for a miss. Put
+$u_v=\lfloor v/8\rfloor$ and let $V(v)$ be the law of
+$Y(T^{u_v}X_v)$. The distance to the law of $Y(X_v)$
+tends to zero. Indeed \eqref{clock_segment} controls all
+but the first $r_0$ steps. For each fixed step $r$, the
+image lies below $2^{v+r}$ and each site has at most $2^r$
+preimages. Use $\delta_a\to0$ and then let $r_0$ grow.
+
+Take $k=\lfloor\eta v\rfloor$ for a sufficiently small
+absolute $\eta>0$. On the first $k$ fair letters let $j$
+be the count and $w=v-k+\theta j$. Uniformly in the word,
+the law of $T^{k+u_w}X_v$ given the word differs from
+that of $T^{u_w}X_w$ by $O(v^{-3})$ in total variation.
+Indeed, up to a rounding error $O(2^{k-v})$ the state at
+$k$ is uniform on one class modulo $3^j$ through $2^w$.
+Apply \cref{eng_residue_lemma} with exponent three, choosing
+$\eta<1/16$ so that $\theta k\le\epsilon_*u_w$ for large $v$.
+The fair word approximation itself costs $O(2^{k-v})$.
+The times $u_v,k+u_w$ both lie in $[v/16,v/2]$, so
+\eqref{clock_segment} gives
+\[
+ \left\| V(v)-\E V(w)\right\|_1
+       \ll v^{-2}+\sum_{v/4\le a\le2v}\sqrt{\delta_a}.
+\]
+
+Iterate until the height is at most $H$. Discard steps
+with $w>(1-\eta\gamma/2)v$ at exponentially small cost
+in $v$ by the binomial bound. The remaining heights
+decrease geometrically, so each $a$ occurs in a bounded
+number of error sums. At a terminal height the law is
+supported on the finitely many labels of starts at most
+$2^{2H}$, since a step at most doubles the input. Thus
+the probability outside these labels at any $v>H$ is
+\[
+                O\left(H^{-2}+\sum_{a\ge H/4}\sqrt{\delta_a}\right).
+\]
+This proves tightness. Replacing $A$ by $A\cap[1,M]$ changes
+the observation only if the first visited site exceeds $M$.
+The finite label laws converge by \cref{landing_law}. Taking
+$M\to\infty$ gives convergence in total variation for $A$.
+
+For any $G$ in the statement adjoin $\heads_0$ to its set
+of defects. The square root sum is still finite by
+\cref{label_facts}\textup{(e)}. Every orbit meets this union
+by part~\textup{(b)} of the same lemma and the first site
+determines $G$. Conversely the first site itself is a label
+with defects in $A$.
+
+\emph{Passing the clock laws to the limit.}
+Suppose $A$ meets $U_3$, so the limiting entry probability
+is positive. Fix $F=A\cap[1,M]$ meeting $U_3$. Apply
+\cref{clock_entry_site,clock_discrepancy} with $R=\max F$.
+To express the local law with $R=1$, add $\log_2 R$ to $v$
+and subtract it from $z$ and $B$. For fixed $M$ this shifts
+the standardized date by $O_M(v^{-1/2})$ and rescales it by
+a factor tending to one. The cell area changes by the same
+factor. The integrated oscillation estimate used for
+\eqref{clock_site_sum} applies to these shifted and rescaled
+normal densities with a common integrable bound.
+
+Compare the laws for two truncations at levels at least
+$M$, allowing the full set as well. Conditional on entry
+they have a common submeasure, the law restricted to paths
+whose first visit to $A$ lies in $[1,M]$, divided by the
+probability of entering $A$. Thus their distance in total
+variation is at most
+\[
+          \Pr(Y>M\mid\text{entry into }A),
+\]
+where $Y$ is the first site in $A$. This bound tends to
+zero as $X$ and then $M$ tend to infinity. It applies to
+the triples and also to the joint measures of the site and
+$B$. In the latter case, testing by bounded continuous
+functions passes the bound to the limits for the finite
+truncations. These limits are therefore Cauchy in total
+variation and their limit is the joint weak limit for $A$.
+
+Convolution with $q$ and multiplication by $\varphi_c$
+take the variation norm bound to a bound in summed $L^1$.
+Sampling on the grid with the cell area preserves this
+estimate up to $o(1)$ by the integrated oscillation bound
+uniform in all translates. The total grid mass of each
+$f_y$ with this area factor is $1+o(1)$ uniformly. Thus
+we may pass from limiting to current site probabilities.
+This proves the local formula and the corresponding
+approximation on the cells. Periodizing gives both
+discrepancies and the sufficient condition.
+
+By \cref{label_facts}\textup{(d)}, each site of positive
+limiting mass is prime to three. As in the proof of
+\cref{clock_discrepancy}, \cref{arrival_support} puts the
+law of $B$ at each such site on a null set. Their countable
+union still has null image under every nonzero dilation
+modulo one. This gives necessity by the same Fourier argument.
+
+\emph{Enough short rises.}
+Suppose the sum diverges. Retain only sufficiently large
+$a$ with $\sqrt{\delta_a}\ge a^{-2}$. This costs a finite
+sum since $\sum_{a\ge1}a^{-2}<\infty$. Put
+\[
+ k_a=K+\lceil\log_2(1/\sqrt{\delta_a})\rceil,\quad
+ u_a=a-k_a,\quad H_a=\lceil100\log_2 a\rceil
+\]
+with $K$ a large absolute integer. In $I_a$ take the sites
+reached from some $x\le2^{u_a+1}$ within $H_a$ steps.
+Their number is at most $C2^{a-2k_a}\le m_a$ for suitable $K$.
+
+Indeed the offset by that time is at most $(3/2)^{H_a}=o(2^a)$,
+so reaching $I_a$ requires $L_i=3^{J_i(x)}2^{-i}\ge2^{k_a-2}$
+at some $i\le H_a$. Each parity word occurs with its fair
+probability since $H_a\le u_a+1$. Under fair bits $L_i$ is
+a positive martingale. The probability of ever reaching
+$D\ge1$ is at most $1/D$, with overshoot factor at most $3/2$.
+Afterwards the chance to be at or above $D$ after $l$ more
+steps is at most
+\[
+          \sqrt{3/2}\left(\frac{1+\sqrt3}{2\sqrt2}\right)^l
+\]
+by the square root moment. Thus the expected number of such
+times is $O(1/D)$. Counting pairs $(x,i)$ proves the bound.
+
+Take $\eta$ as in the tightness proof and fix
+$0<\lambda<\gamma\eta/4$. For large real $b$ consider
+\[
+              (1-2\lambda)b\le a<(1-\lambda)b .
+\]
+Let $M_b$ be the sum of the retained $\sqrt{\delta_a}$ in
+this block. Keep only the smallest $k_a$ at each $u_a$ and
+then the heaviest class of $u_a$ modulo ten, using weights
+$2^{-k_a}$. The first choice costs at most a factor two by
+geometric summation. Hence the surviving weights sum to
+at least a constant times $M_b$.
+
+On fair bits track $V_i=b+\log_2 L_i$. Test the surviving
+$u_a$ in decreasing order. On first crossing down to $u_a$
+we have $u_a-1<V_i\le u_a$. Test for a rise to $a+1/8$
+before falling below $u_a-5$ and within $H_a$ further steps.
+Stop the test as soon as the answer is known. It must finish
+before the next downcrossing, since the levels are separated
+by ten and one step drops at most one.
+
+Given the past, success has probability $\gg 2^{-k_a}$.
+Indeed, tilt the fresh bits to probability $3/4$ of one.
+The likelihood ratio up to each step is the product of
+the fresh multipliers. Its reciprocal is a martingale under
+the tilt. Thus the probability of falling below the lower
+barrier is at most $2^{-4}$. The tilted drift of the
+logarithm is $3\theta/4-1>1/6$. Since
+$k_a\le K+2\log_2 a+1$, the chance of failing to reach
+the upper level within $H_a$ steps, ignoring the lower
+barrier, tends to zero. At success the likelihood ratio
+is at most $2^{k_a+2}$. Thus the fair probability of
+success is at least $2^{-k_a-2}$ times the tilted
+probability, which stays bounded away from zero.
+
+Under fair bits the downcrossings all occur almost surely.
+By $s=\lfloor\eta b\rfloor$ all tests have finished except
+with probability $O(\exp(-c b))$ by the binomial tail,
+since $V_s$ is then below every $u_a-6$ with that exception.
+Successive conditioning gives probability at least
+\[
+               c_1\min(M_b,1)-O(\exp(-c b))
+\]
+of some success by time $s$. Take an actual start
+$2^{b-1/16}<x\le2^b$ with those parities. Up to that time
+$V_i-1/16\le\log_2 T^i x\le V_i+o(1)$ uniformly, by the
+affine formula and $i\le\eta b$. At the downcrossing the
+site is at most $2^{u_a+1}$. At success it belongs to
+$I_a$, since the upward increment $\theta-1$ is less than
+$3/4$. Hence the orbit has visited one of the chosen sites.
+
+\emph{From blocks to colors.}
+Take the successive $b$ in a geometric progression of ratio
+$(1-\lambda)/(1-2\lambda)$, partitioning all large $a$.
+The sum of $\min(M_b,1)$ diverges. Pass to a residue class
+of the progression indices for which the sum still diverges
+and successive $b$ have ratio at least four.
+
+Fix a lower cutoff $Y$. Begin arbitrarily far along the
+progression with $2^{b/2}>Y$. At a given block let $G$ be the
+indicator of avoiding all earlier selected sites before
+entering $[1,Y]$. Use the entire path if there is no entry.
+Let $G'$ impose the additional requirement of avoiding this
+block. Both labels have natural means, by \cref{entrance_upper}.
+They have defects only below $2^{b/2}$ and $2^{(1-\lambda)b+1}$,
+respectively. Suppose the successive means decrease to $d>0$.
+
+On the slice $(2^{b-1/16},2^b]$, conditioning on any
+prescribed parity word of length $s$ gives the natural
+mean of $G$ up to $o(1)$, uniformly in the word as
+$b\to\infty$. Indeed,
+at each of the two endpoints $2^v$ of this slice the word
+gives a progression through $2^w$ with $w=v-s+\theta j$.
+Apply the residue comparison from the tightness proof with
+this same $s$ and $u_w$, decreasing $\eta$ if needed.
+Until the orbit reaches $[1,2^{b/2}]$, $G$ is constant
+along it. Since $T^i x\ge2^{-i}x$, reaching this interval
+during the comparison has exponentially small probability
+both conditional on the word and for the uniform restart.
+On the full restart interval
+\cref{entrance_upper} now applies at a height gap at least
+$b/4$. Subtracting the counts through the two endpoints
+costs a bounded factor.
+
+Every success on the slice precedes entry into $[1,Y]$.
+The word probabilities differ in total variation from fair
+weights by $O(2^{s-b})$, and on every successful word the
+conditional mean of $G-G'$ is at least $d/2$ for large $b$.
+The slice has probability bounded below. Hence the natural
+mean of $G-G'$ is at least
+\[
+            c_2d\min(M_b,1)-O(b^{-25/206}).
+\]
+Indeed \cref{entrance_upper,entrance_powers} bound the
+difference from the mean through $2^b$ by the error shown
+since the height gap is at least $\lambda b-1$. The drops
+in the successive means telescope to at most one. Their
+lower bounds have divergent sum since the errors are
+summable on the geometric progression.
+
+For any $Y$ we can therefore choose a finite group of
+blocks above $Y$ with limiting probability of a visit before
+$[1,Y]$ as close to one as desired. Color successive such
+groups alternately red and blue. At stage $n$ take $Y$ above
+all earlier sites and choose a group and an increasing
+integer cutoff with probability of such a visit above
+$1-2^{-n}$ at that cutoff. Protect the finitely many
+successful path segments by placing all subsequent groups
+above the largest site in them. On each protected segment
+the first visit to the union then has the chosen color.
+Thus the probability of a red first visit has lower limit
+zero and upper limit one. The first site has no limiting
+law, and the indicator of a red first visit has defects
+only in $A$.
+\end{proof}

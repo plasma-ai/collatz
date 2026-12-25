@@ -11,7 +11,7 @@ statement: |
 status: open
 depends_on: [L9003]
 created: 2026-10-28T07:13:00Z
-updated: 2026-10-28T11:08:13Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # theory/spine_potential/paid_excursion/L9005_primitive_rank_height_price
@@ -48,6 +48,10 @@ X+1<=(9/8)^45 C^39 (M+1)^40 for every positive cycle, by
 [[theory/spine_potential/paid_excursion/L9016_rank_price_cycle_envelope/_index|the conditional finite-lap implication]].
 This adds no hypothesis to the open statement and proves no converse
 or strictness relative to L529.
+
+The rank price implies the clock-free price L9002, by
+[[theory/spine_potential/paid_excursion/L15002_uniform_prices_imply_clock_free_price/_index|L15002 (tier 0), which bounds the coefficient by a power of the source]],
+with exponent ln(3/2)/ln(16/15), which lies between 6.28 and 6.29.
 
 
 ## Verification

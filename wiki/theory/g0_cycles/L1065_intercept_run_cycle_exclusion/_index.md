@@ -23,7 +23,7 @@ status: proved
 tier: 0
 depends_on: [L328, L1053]
 created: 2026-10-24T20:30:00Z
-updated: 2026-12-09T08:08:24Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # theory/g0_cycles/L1065_intercept_run_cycle_exclusion
@@ -58,6 +58,15 @@ prefixes. More general staircases can have many terms or larger
 coefficients. Neither that case nor noncoprime totals is settled here.
 The [staircase appendix](_proof.md#the-staircase-interface) explains the
 precise rotation invariant and the remaining dimension and height costs.
+For three terms the appendix assumes amplitude one. By
+[[theory/models_computation/ordered_phase_cover/L15012_three_jump_words_are_single_lift_words/_index|L15012 (tier 0, author-recorded)]]
+that assumption is not needed in a coprime cell with $K<A<2K$ and
+$\Delta>0$: every positive word whose normalized word polynomial has
+exactly three nonzero terms is a rotation of a raised-intercept word.
+These are also the words excluded by
+[[theory/models_computation/L9723_three_jump_exclusion/_index|L9723]]
+and
+[[theory/models_computation/ordered_phase_cover/L10997_one_interval_exclusion/_index|L10997]].
 The [[research/g0_cycles/uniform_gcd_cycle_exclusion/_index|full-target
 sketch]] retains arbitrary-word coverage as an open link; L526 is open.
 

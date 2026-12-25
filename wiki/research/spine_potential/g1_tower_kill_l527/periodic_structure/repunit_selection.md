@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T06:23:12Z
+updated: 2026-12-24T10:51:36Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/periodic_structure/repunit_selection
@@ -61,6 +61,9 @@ $M_u=3^{du-k}$, and $F_v=2vH-sH_0+s_2$. The held and open links are:
    every fixed $h$ would prove
    [[theory/g1_tower/L10771_unbounded_depth_unit_toll_cycles/_index|L10771]],
    hence refute the sufficient supplier L3789 by its unit-toll consumer.
+   They would also refute the pointwise-slack suppliers L8833 and L8843, by
+   [[theory/g1_tower/pointwise_slack/L15005_unit_toll_cycles_against_slack_suppliers/_index|L15005]]
+   (tier 0).
    They would not refute L527 or L3797 or construct one fixed-source orbit.
 
 The sufficient subclass's relation to all possible cycles is unknown.

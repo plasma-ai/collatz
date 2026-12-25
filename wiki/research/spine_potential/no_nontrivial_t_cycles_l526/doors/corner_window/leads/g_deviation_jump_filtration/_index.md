@@ -3,18 +3,18 @@ name: research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/l
 desc: |
   Open lead: an exact full-modulus normal form for corner carries —
   rho(w) = 2^(A-2) sum 2^(d_m) G^m mod Delta, (d_m) the deviation
-  from the standard word, G^K = 2, G^A = 3. Jump grading proves the
-  J <= 1 strata closure-free; the single-run classification leaves
-  one open S-unit row (G^a = 1 + G^b mod Delta); the Archimedean
-  corridor and crown collapse leave four crowns; later rungs close
-  the ladder base and force at least 91 jumps. Tier 0,
-  author-recorded.
+  from the standard word, G^K = 2, G^A = 3.
+  The strata with J <= 1 do not close. L1093 rules out the
+  single-run congruence G^a = 1 + G^b for both signs of Delta.
+  The Archimedean corridor and crown collapse leave four crowns.
+  Later rungs close the ladder base and force at least 91 jumps.
+  Tier 0, author-recorded.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T21:30:42Z
-updated: 2026-10-18T10:04:43Z
+updated: 2026-12-24T11:12:54Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/g_deviation_jump_filtration
@@ -167,7 +167,47 @@ fraction. This rung is structural, not a cost reduction.
 | `[0,K)` | 0 | `1-2 = 1` | impossible (`N > 2`) |
 | `[0,b)`, `b<K` | 1 | `G^b = 0` | impossible |
 | `[a,K)`, `a>0` | 1 | `G^a = 3` | **no admissible word exists** |
-| `[a,b)`, `0<a<b<K` | 2 | `G^a = 1 + G^b` | admissible iff `b <= alpha`; **open** |
+| `[a,b)`, `0<a<b<K` | 2 | `G^a = 1 + G^b` | admissible iff `b <= alpha`, excluded for either sign by L1093 |
+
+**The last row for either sign.** Put `S = [K-b,K-a)` and
+`b_i = 1 - 1_S(Ai mod K)`. Then `b_0 = 1` and the prefixes
+`floor(iA/K) + b_0 - b_i` start at zero. They increase strictly
+through the final value A. A decrease of the indicator
+requires a phase at least `K-b >= K-alpha`, where the base
+letter is 2. The interval is nonempty and proper. Thus
+[[theory/g0_cycles/L1093_one_arc_coprime_shell/_index|L1093 (tier 0, using Rhin's published bound)]]
+excludes closure for either sign. Its
+[[theory/g0_cycles/L1093_one_arc_coprime_shell/_proof|proof]]
+gives the change of phase under rotation. With `xi = G^(-1)`,
+the normalized expression for this interval is
+
+    1 + 2 (xi^(K-b) - xi^(K-a)) = 1 + G^b - G^a,
+
+since `G^K = 2`. Therefore the congruence in the table fails.
+
+**The positive case.**
+When `Delta > 0`, the same exclusion also follows from
+[[theory/g0_cycles/L1065_intercept_run_cycle_exclusion/_index|L1065 (tier 0, with Rhin's published logarithm bound)]].
+Let `1 <= a < b <= alpha`, and let `e` be L1065's word with
+`(p,q) = (a,b)`: its prefix sums are
+`floor(jA/K) + 1_[K-b,K-a)(jA mod K)` for `0 <= j < K`. It is positive
+because `b <= alpha`. The proof of L1065 shows that `Delta` divides the
+numerator of `e` iff `1 - G^a + G^b = 0 (mod Delta)`; its evaluation
+point has `K`-th power 2 and `A`-th power 3, so it is `G`, since
+`gcd(A,K) = 1`. L1065 proves that `Delta` does not divide this numerator,
+so the congruence `G^a = 1 + G^b` fails.
+
+The word `e` is also the two-level word with `U = [a,b)`, up to rotation.
+Indeed `m(s)` lies in `[a,b)` iff `(sA+t) mod K` lies in `[K-b,K-a)`, and
+reading the cyclic gaps of `q` from the site with `(sA+t) mod K = 0`
+gives exactly the prefix sums above. By
+[[theory/models_computation/ordered_phase_cover/L15012_three_jump_words_are_single_lift_words/_index|L15012 (tier 0, author-recorded)]]
+these words are, up to rotation, exactly the positive words with three
+phase jumps, which
+[[theory/models_computation/L9723_three_jump_exclusion/_index|L9723]]
+also excludes, and exactly the single-lift words, which
+[[theory/models_computation/ordered_phase_cover/L10997_one_interval_exclusion/_index|L10997]]
+also excludes.
 
 ## Rung 7 — the general superlevel-run criterion (candidate proof)
 
@@ -229,7 +269,7 @@ and the **deviation mass** `M(w) = sum_m 2^(d_m) = sum_s 2^(delta_s)`.
   `evidence/q_enclosure.py`);
   and the **entire two-level layer is corner-window closure-free** (levels
   `{c, c+1}` with `c >= -1` by rung 6 + (C3) give `M >= K/2 ~ 1.03e20`,
-  margin `1.7e19`) — in particular rung 6's open row `G^a = 1 + G^b` is moot
+  margin `1.7e19`) — in particular rung 6's last row `G^a = 1 + G^b` is moot
   for the corner demand: any word it certifies has `x = rho/Delta` outside
   the window. The corridor is inhabited by admissible words (explicit
   piecewise witness at mass `6.03`; its own window membership is a factor-2
