@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-24T11:35:06Z
+updated: 2026-12-26T00:08:42Z
 ---
 
 # research/g0_cycles
@@ -85,6 +85,10 @@ verification obligations. The bounded-start threshold supplement is
 author-recorded; the repaired L620 phase law remains provisional.
 
 [[research/g0_cycles/coupled_height_excursions/_index|coupled_height_excursions/]]: A coupled selector with exact height-strip transport, boundary-pair order gaps, macro exclusions and forcing controls; ordinary unit-source occupancy remains open.
+
+[[research/g0_cycles/critical_product_denominators|critical_product_denominators]]: A proposed logarithmic gain in L14456(1) for primitive critical
+products of neighboring Christoffel words, using signed relations
+among several rotations.
 
 [[research/g0_cycles/cycle_completion_separation/_index|cycle_completion_separation/]]: A report. Fix the outer part of a cycle word of the shortcut map and
 the step counts of a missing middle part that starts high above the
