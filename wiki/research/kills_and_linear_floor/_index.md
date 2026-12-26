@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-24T10:51:36Z
+updated: 2026-12-26T02:20:32Z
 ---
 
 # research/kills_and_linear_floor
@@ -73,6 +73,11 @@ determinants, Hankel/Dubickas, Matveev/Pade headroom, 57/40 transport,
 universal circuit dominance, L8138, all-moduli UAC/LP/sinks/Dirichlet,
 and ceilings), dead-end kill-gates, and stopping points. Forty routes in
 five groups, with recurring failure modes. Reports and derives nothing.
+
+[[research/kills_and_linear_floor/single_ray_counts|single_ray_counts]]: A proposed consequence of the paper's local estimates for lead 5.
+A fixed cycle forces order K/(10^h sqrt(log K)) starts in every
+class at each of a band of odd counts. The upper estimate fixes
+the cycle and leaves the maximum over exits open.
 
 [[research/kills_and_linear_floor/targets|targets]]: The open kills L526, L527, L528 and the uniform linear floor for the
 even steps, with the implications between them on file. A floor

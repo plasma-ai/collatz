@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-11T21:00:00Z
-updated: 2026-12-24T21:53:40Z
+updated: 2026-12-26T02:20:28Z
 ---
 
 # Open leads at the common wall
@@ -979,6 +979,12 @@ late row, and if there is a second cycle then
 `M_t^* >= K^(1/4-o(1))` on every sufficiently late row, with the exit
 any fixed phase of that cycle. A bound below `K^(1/5)` on an unbounded
 set of rows therefore excludes a second cycle.
+
+[[research/kills_and_linear_floor/single_ray_counts|Simultaneous counts at a fixed cycle site]]
+proposes a stronger implication from the paper's local estimates.
+A second cycle would give $M_t^* \gg K/(10^h\sqrt{\log_2 K})$ on every
+sufficiently late row. The matching upper estimate there fixes the
+cycle and leaves the maximum over exits open.
 
 **Standing.** *Reported* from one working text; not yet examined by a
 second reader. Two objects appear and their figures must be kept
