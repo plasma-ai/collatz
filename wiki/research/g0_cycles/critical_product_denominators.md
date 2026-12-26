@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-26T00:08:17Z
-updated: 2026-12-26T00:08:17Z
+updated: 2026-12-26T07:26:55Z
 ---
 
 # research/g0_cycles/critical_product_denominators
@@ -26,7 +26,7 @@ proposes the following improvement. Its key step replaces a
 difference of two cuts by a signed relation among several cuts.
 The relation bounds the rank of a matrix of prefix counts. The
 resulting recurrence would require fewer Fourier frequencies than
-the period of the counts permits.
+the least period of the coloring permits.
 
 Put $\lambda=\log_3 2$. A lower Christoffel word of reduced slope
 $j/m\in[0,1]$ has $\lfloor tj/m\rfloor$ ones in its first $t$ positions. The
@@ -42,7 +42,7 @@ $$
  N=\sum_{i:w_i=1}2^i3^{\sum_{j>i}w_j},\qquad D=2^n-3^k,\qquad q=D/\gcd(N,D).
 $$
 The proposed bound holds for all sufficiently large $n$, with an absolute
-implied constant.
+implied constant. The estimates below allow $2^{-19}$ for this constant.
 $$
  \boxed{\displaystyle\log_2 q\gg\sqrt n\,\frac{(\ln n)^{3/2}}{\ln\ln n}.}
 $$
@@ -96,7 +96,7 @@ The slope condition on every suffix made of full blocks gives
 $0<A_i\le J2^n$. Two distinct starts agreeing on full blocks of total length
 $L$ therefore give
 $$
- G2^L\le J2^n,\qquad \log_2 q\ge L-O(\ln n). \tag{1}
+ G2^L\le J2^n,\qquad \log_2 q\ge L-\log_2(2nJ). \tag{1}
 $$
 Indeed the common contributions cancel and $G$ is odd.
 
@@ -109,7 +109,7 @@ that spacing. The coefficient of $V(u)$ at this cut is positive, divisible by
 $G2^{L-\ell_u}$ and at most $R2^{n-\ell_u}$, since each complete suffix has
 slope below $\lambda$. This works also for $R=1$. Hence
 $$
- \log_2 q\ge n/\min(J,K)-O(\ln n).
+ \log_2 q\ge n/R-\log_2(2nR).
 $$
 
 ### Parameters for a contradiction
@@ -122,7 +122,7 @@ $$
 $$
 Take $h=\lceil T/\ell_a\rceil\le1+2TJ/n$ and $B=\lfloor n^{1/10}\rfloor$.
 Then $h<B$ and $16B<J$. The argument will use $h$ initial blocks of type $a$
-to control the next $B$.
+to control all prefixes through $p=B$.
 
 ## A bound on the rank of the prefix data
 
@@ -130,54 +130,81 @@ Call $i$ good if $b_{i,t}\le8t\rho$ at all three lengths $t=h,B,16B$. The
 average of $b_{i,t}$ over $i$ is $t\rho$, so at least $5J/8$ starts are good.
 On these rows consider the indicator columns
 $$
- P_{p,j}(i)=\one_{\{b_{i,p}=j\}},\qquad
+ P_{p,j}(i)=\mathbf{1}_{\{b_{i,p}=j\}},\qquad
  0\le p<h,\quad 0\le j\le \lfloor8h\rho\rfloor.
 $$
 Their number $M$ satisfies
 $$
- M\le h+8h^2\rho\ll 1+T^2/n=1+c^2 f^2. \tag{2}
+ M\le h+8h^2\rho\le 1+82c^2 f^2. \tag{2}
 $$
-Indeed $h^2\rho\le2\rho+8T^2 JK/n^2$. Together with $J<T$, $JK<n$ and
-$\rho\le T^2/n$ this gives $M\le1+82c^2 f^2$.
+Indeed $h\le 1+2TJ/n\le 1+2c^2f^2$ and
+$h^2\rho\le 2\rho+8T^2JK/n^2\le10c^2 f^2$.
 
 ### Extending the span of the columns
 
 Every column $P_{p,j}$ with $0\le p\le B$ and arbitrary $j\ge0$ lies in the
 rational span of the initial $M$ columns on the good rows.
 
-Choose a basis of integral vectors for the rational left nullspace with each
-$\ell^1$ norm at most $(M+1)!$. To do this fix a nonsingular maximal minor of
-size $m$ and express each remaining row in the span of its rows. Clearing the
-determinant gives at most $m+1$ entries, each bounded by $m!$ by expansion.
+Put $H=(M+1)!$. To obtain a basis of the rational left nullspace, fix a
+nonsingular maximal minor of size $s$ and express each remaining row in the
+span of its rows. Clearing the determinant gives an integral relation $v$
+with at most $s+1$ entries, each bounded in absolute value by $s!$ by
+expansion. Thus $\|v\|_1\le H$. Each relation has its own nonzero entry
+outside the chosen rows, so these relations are independent and span.
 
-For each such relation $v$, the first $h$ terms cancel in $\sum_i v_i A_i$,
-since both exponents are fixed by $(p,j)$. Thus $G2^{h\ell_a}$ divides this
-sum. Its absolute value is at most $(M+1)!\,J2^n$. But $G>2^{n-T/2}/(2n)$ and
-$h\ell_a\ge T$. Since $\ln((M+1)!)=o(T)$, the sum vanishes exactly.
+For each such $v$, the first $h$ terms cancel in $Z=\sum_i v_i A_i$,
+since both exponents are fixed by $(p,j)$. Every remaining term contains
+$2^{h\ell_a}$, and $G$ is odd. Using $G>2^{n-T/2}/(2n)$ and $h\ell_a\ge T$,
+$$
+ G2^{h\ell_a}\mid Z,\qquad
+ \frac{|Z|}{G2^{h\ell_a}}\le 2nJH\,2^{-T/2}=o(1).
+$$
+Here (2) gives $\ln H=O((\ln n)^3/\ln\ln n)=o(T)$. Thus $Z=0$ exactly.
+
+### Separating the exponents
+
+Write $E=p\ell_a+j\ell_b$ and $W=pk_a+jk_b$ for the length and weight
+of a prefix ending just before an $a$ block. For every such prefix,
+$$
+ 0\le\lambda E-W=px+jy\le Jx+Ky=\delta<1.
+$$
+Thus $W=\lfloor\lambda E\rfloor$. If $\Delta E=0$, the integer
+$\Delta W$ is zero as well. The matrix with columns $(\ell_a,k_a)$
+and $(\ell_b,k_b)$ has determinant $\pm1$, so the pairs $(p,j)$ agree.
+
+Let $U=2+\lceil\log_2 H\rceil$. On good rows, $p<16B$ implies
+$j\le128B\rho$. For two such prefixes, $Jx,Ky<1$ give
+$$
+ |\lambda\Delta E-\Delta W|
+ \le16Bx+128B\rho y\le144B/J
+ \le144cf n^{-2/5}=o(n^{-1/3}).
+$$
+Suppose $0<|\Delta E|\le U$. Then $|\Delta W|\le U+1$. If $\Delta W=0$,
+the left side is at least $\lambda$. Otherwise apply
+[Matveev's bound (Theorem 3.1)](https://nyjm.albany.edu/j/2020/26-32v.pdf#page=4)
+to $\Delta E\ln2-\Delta W\ln3$. The bases $2,3$ are multiplicatively
+independent, the field degree is one, and the heights are fixed. Dividing
+by $\ln3$ gives a lower bound $\gg(2+U)^{-C}$ with $C$ absolute. Since
+$\ln(2+U)=O(\ln\ln n)$, this too contradicts the displayed estimate.
+Distinct pairs in this range are therefore separated in $E$ by more than $U$.
 
 ### Recovering the coefficients
 
-On good rows all exponents $E=p\ell_a+j\ell_b$ through $p=B$ are at most
-$9B\ell_a$, since $\rho\ell_b\le\ell_a$. Terms at $p\ge16B$ have
-$E\ge16B\ell_a$. For $p<16B$ we have $j\le128B\rho$. Two distinct pairs in
-this range are separated in $E$ by more than
-$U=2+\lceil\log_2((M+1)!)\rceil$. Otherwise put
-$\Delta W=\Delta p\,k_a+\Delta j\,k_b$. Then
-$$
- |\lambda\Delta E-\Delta W|\le16Bx+128B\rho y\le144B/J<n^{-1/3}.
-$$
-If $\Delta E=0$, unimodularity forces identical pairs. Otherwise
-[Matveev's bound (Theorem 3.1)](https://nyjm.albany.edu/j/2020/26-32v.pdf#page=4)
-gives a lower bound $\gg(2+U)^{-C}$ for the same quantity with $C$ absolute,
-impossible since $|\Delta W|\le U+1$ and $U$ is polylogarithmic. If
-$\Delta W=0$, the lower bound is immediate.
+On good rows, $p\le B$ gives $E\le9B\ell_a$ since $j\le8B\rho$ and
+$\rho\ell_b\le\ell_a$. The order of exponents across rows can differ from
+the order of prefix indices. Group equal pairs and process **every**
+$E\le9B\ell_a$ in increasing order, including those with $p>B$.
 
-Group equal pairs. Process every $E\le9B\ell_a$ in increasing order,
-including terms with $p>B$. Divide by $2^E$ and reduce modulo $2^U$. Later
-terms vanish, including the tail at $p\ge16B$ since $7B\ell_a>U$. The power
-of three is odd. The remaining coefficient $\sum_i v_iP_{p,j}(i)$ is smaller
-than $2^U$ in absolute value and hence zero. Repeating proves the claim by
-orthogonality.
+Once the smaller coefficients vanish, divide $Z=0$ by $2^E$ and reduce
+modulo $2^U$. Larger exponents with $p<16B$ disappear by separation,
+even just beyond the cutoff. For $p\ge16B$ the distance is at least
+$7B\ell_a>U$. What remains is
+$$
+ 3^{k-k_a-W}\sum_i v_i P_{p,j}(i)\equiv0\pmod{2^U}.
+$$
+The power of three is odd and the sum has absolute value at most $H<2^U$.
+It is therefore zero. Induction gives this for every target column and
+every basis relation $v$, proving the span assertion by orthogonality.
 
 ## From a short recurrence to periodic colors
 
@@ -191,106 +218,207 @@ apply the claim to $\sum_j z^j P_{t,j}$. A cyclic interval of $2M+2$ starts
 contains at least $M+1$ good ones by averaging. Wrapping around multiplies a
 row by $z^K$, which preserves the rank bound.
 
-Choose a nontrivial dependence among these rows and trim only leading and
-trailing zeros. It gives a recurrence of order $1\le d\le2M+1$ on a segment
-of $B+d+1$ consecutive monomials starting at a good $i_0$. Normalize by
-$z^{-C_{i_0}}$ and reindex from zero. Nonzero endpoints extend it to a
-two-sided sequence $F_t(z)$ over $\mathbb Q(z)$.
+For large $n$, $2M+2<J$. Choose a nontrivial dependence among the good
+rows in this interval. Start at the first nonzero coefficient, at $i_0$,
+end at the last, and fill unused positions between them with zeros.
+After dividing by $z^{C_{i_0}}$ we have
+$$
+ \sum_{s=0}^d a_s(z)F_{t+s}(z)=0\quad(0\le t\le B),\qquad
+ F_j(z)=z^{C_{i_0+j}-C_{i_0}}\quad(0\le j\le B+d).
+$$
+Here $1\le d\le2M+1$ since a single row cannot vanish. The two nonzero
+endpoints $a_0,a_d$ determine a unique extension to all $t\in\mathbb Z$
+over $\mathbb Q(z)$, agreeing on all $B+d+1$ prescribed terms.
 
 ### Why the extension stays monomial
 
-For independent $z,w$ the identities
+Let $A(z)$ be the invertible companion matrix. For independent $z,w$,
+the sequences
 $$
- F_t(z)F_t(w)=F_t(zw),\qquad F_t(z)F_t(1/z)=1
+ F_t(z)F_t(w)-F_t(zw),\qquad F_t(z)F_t(1/z)-1
 $$
-hold on the segment. Each difference satisfies a reversible recurrence of
-order at most $d^2+d$ by tensoring companion matrices and taking direct sums.
-Since $B>d^2+d$, both identities hold everywhere. Thus $F_t=z^{e_t}$ with
-$e_t\in\mathbb Z$. Indeed a nonzero rational function satisfying the first
-identity has no root or pole away from zero and infinity, by varying the
-second argument. The second identity excludes zero, and the first forces the
-constant multiplier to be one.
+vanish on the prescribed segment. They are scalar outputs of the matrices
+$$
+ (A(z)\otimes A(w))\oplus A(zw),\qquad
+ (A(z)\otimes A(1/z))\oplus [1],
+$$
+respectively. The substitutions into $\mathbb Q(z,w)$ are field embeddings,
+so both matrices are invertible. By Cayley–Hamilton the two differences
+satisfy recurrences with nonzero constant terms of orders at most $d^2+d$
+and $d^2+1$. Since $d=O(f^2)$ and $f^4=o(B)$, the consecutive zeros
+propagate in both directions.
 
-Over an algebraic closure of $\mathbb Q(z)$, $F_t$ and its reciprocal are
-exponential polynomials by Jordan form. Let $m$ annihilate the torsion of the
-finitely generated group of their nonzero characteristic roots. On $t=r+mu$
-the bases belong to a free abelian group. The resulting expressions form a
-Laurent polynomial ring over the polynomial ring in $u$. Evaluation as
-sequences is faithful by independence of polynomial multiples of distinct
-exponentials, seen by applying shifts minus the other bases repeatedly. Their
-product is one, so each is a scalar times a single Laurent monomial. Hence
-$F_{r+mu}=a_r b_r^u$. Comparing $u=0,1$ shows
+Fix $t$ and write $R(z)=F_t(z)$. The second identity excludes zero.
+For each nonzero algebraic $a$, $R(zw)$ has neither zero nor pole at $z=a$
+because $aw$ is transcendental. By $R(zw)=R(z)R(w)$ the same holds for
+$R(z)$. Hence $R(z)$ is a scalar times $z^{e_t}$ for some integer $e_t$,
+and the first identity forces the scalar to be one.
+
+### Affine exponents on residue classes
+
+The reciprocal $F_t(1/z)$ is recurrent by substituting $1/z$ in the
+recurrence. Over $L=\overline{\mathbb Q(z)}$, Jordan form writes both
+sequences as sums of terms $p(t)\gamma^t$ with $\gamma\ne0$. Let $m$
+annihilate the torsion of the group generated by both sets of bases.
+The subgroup of $m$th powers is finitely generated and free abelian.
+
+On $t=r+mu$, write $\gamma^t=\gamma^r(\gamma^m)^u$. For free generators
+$\eta_1,\ldots,\eta_s$ of that subgroup, both expressions now come from
+$L[u][X_1^{\pm1},\ldots,X_s^{\pm1}]$ by setting $X_i=\eta_i^u$.
+This evaluation into sequences is injective. Distinct Laurent monomials
+give distinct bases. To isolate one base in a relation, apply the shift
+minus each other base more times than the degree of its polynomial.
+This kills the other terms while preserving a nonzero leading coefficient
+on the chosen one.
+
+The two ring elements therefore multiply to one. Comparing the extreme
+powers of each variable shows that a unit is a single Laurent monomial
+times a unit of $L[u]$, hence times a scalar. Thus $F_{r+mu}=a_r b_r^u$.
+Comparing $u=0,1$ gives
 $$
- e_t=\alpha_r+\beta_r t\quad(t\equiv r\bmod m),\qquad m\alpha_r,m\beta_r\in\mathbb Z .
+ e_t=\alpha_r+\beta_r t\quad(t\equiv r\bmod m),\qquad
+ \beta_r=(e_{r+m}-e_r)/m,\qquad \alpha_r=e_r-r\beta_r.
 $$
 
 ### The number of frequencies
 
-Color $t$ by $(\alpha_r,\beta_r)$, with least period $P$. For each $\beta$
-expand the periodic function $\one_{\{\beta_r=\beta\}}z^{\alpha_r}$ in $P$th
-roots of unity. In $F_t$ distinct pairs $(\beta,\zeta)$ give distinct bases
-$z^\beta\zeta$, using one fixed $m$th root of $z$. Each base with nonzero
-coefficient is a root of the recurrence polynomial, by independence of
-distinct exponentials. At most $d$ occur. Distinct $z^\alpha$ are independent
-over algebraic numbers, so the union $S$ of Fourier supports of all color
-indicators has $|S|\le d$.
+Color $t$ by the pair $(\alpha_r,\beta_r)$, with least period $P$.
+Write $I_{\alpha,\beta}$ for its color indicators and choose one $v$
+with $v^m=z$. Since $m\alpha,m\beta$ are integers, Fourier inversion gives
+$$
+ F_t=\sum_{\beta,\,\zeta^P=1} H_{\beta,\zeta}(v^{m\beta}\zeta)^t,\qquad
+ H_{\beta,\zeta}=\sum_\alpha
+  \widehat I_{\alpha,\beta}(\zeta)v^{m\alpha}.
+$$
+The indicator coefficients are algebraic numbers and $v$ is transcendental.
+Thus $H_{\beta,\zeta}$ is nonzero whenever any summand is nonzero. Distinct
+pairs $(\beta,\zeta)$ give distinct bases. Applying the recurrence and using
+independence of exponentials shows that each active base is a root of the
+degree-$d$ recurrence polynomial. For the union $S$ of the Fourier supports
+of all color indicators this yields
+$$
+ |S|\le\#\{(\beta,\zeta):H_{\beta,\zeta}\ne0\}\le d. \tag{3}
+$$
 
 ## The cost of a long period
 
-Suppose $P\le B^{1/3}$. In the original segment the first $B$ gaps sum to at
-most $8B\rho$. If adjacent slopes $\beta_r$ differ, gaps along one
-progression modulo $P$ form an arithmetic progression with nonzero integer
-step. Its nonnegative terms sum to $\gg(B/P)^2>8B\rho$ for large $n$,
-impossible. If all slopes agree, the gaps repeat with period $P$ on the
-segment. Starts $i_0$ and $i_0+P$ agree on at least $B-P$ full gaps. This
-contradicts (1) since $(B-P)\ell_a\gg T$ with ratio tending to infinity and
-$P<J$. Thus $P>B^{1/3}$.
+Suppose $P\le B^{1/3}$. We have $P\beta_r=e_{r+P}-e_r\in\mathbb Z$.
+If adjacent slopes differ, the gaps $e_{t+1}-e_t$ on one progression
+modulo $P$ have nonzero integer step. At least $\lfloor B/P\rfloor$ of
+these gaps occur among the first $B$ gaps of the original segment.
+Even for negative step, these distinct nonnegative integers sum to at least
+$\binom{\lfloor B/P\rfloor}{2}\gg B^{4/3}$. This exceeds the total
+$8B\rho$ allowed at the good start $i_0$ since $\rho\le f^2=o(B^{1/3})$.
+
+If all slopes agree, the gaps repeat after $P$ on the segment. Since
+$P<J$, the starts $i_0$ and $i_0+P$ are distinct. They agree on at least
+$B-P$ full gaps, contradicting (1) since
+$(B-P)\ell_a/T\ge(B-P)/(2c^2f^2)\to\infty$. Hence $P>B^{1/3}$.
 
 ### Counting frequencies of a finite coloring
 
-Regard each color as a standard basis vector and take the discrete Fourier
-transform on $\mathbb Z/P\mathbb Z$ coordinate by coordinate. The orders in
-$S$ have least common multiple $P$. Since the indicators are rational, $S$ is
-invariant under multiplication by units modulo $P$. Write $r=\omega(P)$. If
-$r<\ln P/(4\ln\ln P)$, some order contains a prime power greater than
-$(\ln P)^4$, giving at least half this many frequencies by conjugation.
+Regard the colors as standard basis vectors. Fourier inversion shows that
+the orders in $S$ have least common multiple $P$. Since each indicator
+is rational, Galois conjugation gives all $\varphi(d')$ frequencies of
+each supported order $d'$.
 
-Otherwise select the largest $\lceil r/2\rceil$ distinct primes of $P$. Each
-has $p-1\ge V=c_0r\ln r$ by the prime number theorem. An order containing
-$s\ge2$ selected primes contributes at least $V^s\ge sV^2/2$ frequencies. If
-at least $r/4$ selected primes occur in such orders, then $|S|\gg rV^2$.
+Write $X=\ln P$ and $r=\omega(P)$. If $r<X/(4\ln X)$, some prime power
+dividing $P$ exceeds $X^4$, since otherwise $P\le X^{4r}$. A supported
+order containing that prime power gives more than $X^4/2$ frequencies.
+
+Otherwise select the largest $\lceil r/2\rceil$ distinct primes of $P$.
+Each has index at least $r/2$ among all primes, so the prime number theorem
+gives $p-1\ge V=r\ln r/4$ for large $r$. An order containing $s\ge2$
+selected primes contributes at least $V^s\ge sV^2/2$ frequencies. If such
+orders cover at least $r/4$ selected primes, summing over distinct orders
+gives $|S|\ge rV^2/8$.
+
+### Isolated primes
 
 Otherwise at least $r/4$ selected primes are isolated, meaning no supported
-order contains one alongside another selected prime. In prime-power
-coordinates let $y$ collect every coordinate outside the isolated set,
-including the unselected primes. At fixed $y$ the indicator vector is a
-constant plus a sum of functions of individual isolated coordinates. At most
-one can vary, since four standard basis vectors forming a parallelogram must
-have equal opposite multisets. Let $\delta_p$ be the fraction of $y$ for
-which coordinate $p$ varies. Minimality of $P$ gives $\delta_p>0$, and
-$\sum_p\delta_p\le1$.
+order contains one alongside another selected prime. Write $I$ for this
+set. By the Chinese remainder theorem use coordinates
+$(x,y)\in(\prod_{p\in I}X_p)\times Y$, where $X_p$ is the full $p$-primary
+component and $Y$ collects all other components.
 
-For each such prime, choose a nonzero partial frequency there with a
-nonvanishing scalar coefficient function of $y$. Its support fraction is at
-most $\delta_p$, so Cauchy–Schwarz and Parseval give at least $1/\delta_p$
-frequencies in $y$. By the Chinese remainder theorem, units acting on the
-$p$-coordinate alone fix every other coordinate. Conjugation therefore
-multiplies this number by at least $p-1$. These sets are disjoint between
-isolated primes. Hence $|S|\ge V\sum_p1/\delta_p\ge V(r/4)^2$. In all cases
+No Fourier term involves two isolated coordinates. Thus for fixed $y$ the
+indicator vector is a constant plus a sum of functions of individual $x_p$.
+If two could vary, choose two values of each giving four standard basis
+vectors with $v_{00}+v_{11}=v_{01}+v_{10}$ and $v_{00}$ different from both
+vectors on the right. The coordinate of $v_{00}$ rules this out. Hence the
+fractions $\delta_p$ of $y$ for which $x_p$ varies sum to at most one.
+Each fraction is positive by minimality of $P$.
+
+For each $p\in I$, Fourier inversion in $x$ and the single-coordinate
+decomposition give a color indicator $I_a$ and a nontrivial character
+$\chi$ on $X_p$ such that
 $$
- 2M+1\ge d\ge |S|\gg\frac{(\ln P)^3}{(\ln\ln P)^2}\gg f^2.
+ H_p(y)=\mathbb E_x I_a(x,y)\overline{\chi(x_p)}\not\equiv0.
 $$
-This contradicts (2) for sufficiently small fixed $c$, proving the proposed
-bound.
+It vanishes unless $x_p$ can affect the color at $y$. With normalized
+Fourier coefficients on $Y$, Cauchy–Schwarz and Parseval give
+$$
+ |\widehat H_p(\psi)|^2\le\delta_p\,\mathbb E_y|H_p|^2,\qquad
+ \sum_{\psi}|\widehat H_p(\psi)|^2=\mathbb E_y|H_p|^2>0.
+$$
+Thus at least $1/\delta_p$ characters $\psi$ occur. Each gives a full
+coefficient of $I_a$ with character $\chi$ at $p$, trivial characters at
+the other isolated primes, and $\psi$ on $Y$. Units acting on $X_p$ alone
+fix $\psi$ and conjugate $\chi$ to at least $p-1$ distinct characters,
+since its order is a positive power of $p$. These sets are disjoint across
+isolated primes. Consequently
+$$
+ |S|\ge V\sum_{p\in I}1/\delta_p\ge V|I|^2\ge Vr^2/16.
+$$
+
+### Closing the bound uniformly
+
+When $r\ge X/(4\ln X)$, both $rV^2/8$ and $Vr^2/16$ are at least
+$r^3\ln r/64$ for large $r$. Since $\ln r\ge(\ln X)/2$ in this case,
+we obtain $|S|\ge 2^{-13}X^3/(\ln X)^2$. The case of fewer primes gives
+the same bound from $X^4/2$.
+
+Now $P>B^{1/3}$ gives $X\ge(\ln n)/32$ eventually. The function
+$X^3/(\ln X)^2$ is eventually increasing, so no upper bound on $P$ or
+on the torsion exponent $m$ is needed. Together with (2) and (3) this gives
+$$
+ 2^{-28}f^2\le |S|\le d\le 2M+1\le 3+164c^2f^2.
+$$
+Fix $c=2^{-18}$. Since $164c^2<2^{-28}$ and $f^2\to\infty$, this is
+impossible for all sufficiently large $n$. Thus $\log_2 q\ge T/2$
+with the stated absolute constant, uniformly in the blocks and the word.
+This argument gives no numerical threshold for $n$.
+
+## A limit of the coloring argument
+
+The order of the Fourier bound is sharp for arbitrary finite colorings.
+For an integer $h\ge2$, take the first $h$ primes $p_0,\ldots,p_{h-1}$
+exceeding $h$ and put $P=h\prod_j p_j$. In Chinese remainder coordinates
+$y=t\bmod h$, $x_j=t\bmod p_j$, use the binary color
+$A(t)=\mathbf{1}_{\{x_y=0\}}$.
+
+Each nontrivial character of $x_j$ has partial coefficient
+$\mathbf{1}_{\{y=j\}}/p_j$, so all $h$ frequencies in $y$ occur with it.
+No term involves two $x_j$ coordinates. The supported orders therefore
+have least common multiple $P$, and the union of the two indicator
+supports satisfies
+$$
+ h\sum_j(p_j-1)\le |S|\le h\sum_j(p_j-1)+h.
+$$
+By the prime number theorem, $\sum_j(p_j-1)\asymp h^2\ln h$ and
+$\ln P\asymp h\ln h$. Thus $|S|\asymp(\ln P)^3/(\ln\ln P)^2$.
+This example concerns the coloring estimate alone. It gives no upper
+bound for denominators of critical products.
 
 ## Standing
 
-This reports the argument of the linked draft at revision
+The proposed bound and its proof strategy come from the linked draft at revision
 [147c7d7](https://github.com/rbajaj5/critical-collatz-products/commit/147c7d7731da29330d42c405ed49625aab2a4ad4).
 The source is an AI-assisted draft by rbajaj5 with OpenAI Codex.
 The Codex reader preparing this report (GPT-6) read the full
 statement and proof and participated in the drafting, so the
-reading is not independent. This is a report of that argument.
+reading is not independent. The explicit constant and the example showing
+sharpness for general colorings are additional deductions in this report.
 No verification record is filed and the report has no tier.
 The argument uses no computational premise.
 
