@@ -27,7 +27,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-23T07:20:02Z
-updated: 2026-12-23T07:20:02Z
+updated: 2026-12-26T05:14:24Z
 ---
 
 # theory/models_computation/tao_power_rate/L14497_zero_classes_for_cycle_divisors
@@ -145,3 +145,7 @@ $2^n$.
 ## Roadmap
 
 The construction leaves the endpoint $\alpha_0$ undecided.
+
+The [[research/models_computation/tao_power_rate/exact_cycle_denominators|research note on exact denominators]]
+proposes a count of classes with full gcd exactly $M$ and
+a distribution for the extra cancellation in this family.
