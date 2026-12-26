@@ -5,7 +5,7 @@ desc: Conditional power density through joint mixing; positive weighted phases a
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-24T04:47:00Z
+updated: 2026-12-26T05:14:24Z
 ---
 
 # A power rate in the density frame
@@ -24,6 +24,11 @@ the next displacement through its length and odd count.
 [[research/models_computation/tao_power_rate/conditional_entropy|conditional_entropy]]: Exact-size digit entropy gives a positive equivalent mixing interface; coherent posterior packets and tilted composition fibers isolate the remaining actual-law estimate.
 
 [[research/models_computation/tao_power_rate/evidence/_index|evidence/]]: Exact binomial and cyclic identities, complex phase compositions and finite integer passage diagnostics; no asymptotic certificate.
+
+[[research/models_computation/tao_power_rate/exact_cycle_denominators|exact_cycle_denominators]]: In the two-period family of L14497, exponentially many
+classes attain the largest allowed reduced denominator.
+After the forced factors are removed, one free block gives
+the distribution of the remaining cancellation.
 
 [[research/models_computation/tao_power_rate/first_missing_binary_extension|first_missing_binary_extension]]: A report on recognizing positive integers in a tree of
 binary inputs. Two nearby depths at which the first
