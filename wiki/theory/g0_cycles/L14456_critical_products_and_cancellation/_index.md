@@ -39,7 +39,7 @@ status: proved
 tier: 0
 depends_on: [L14154]
 created: 2026-12-23T05:53:30Z
-updated: 2026-12-23T05:53:30Z
+updated: 2026-12-26T00:08:42Z
 ---
 
 # theory/g0_cycles/L14456_critical_products_and_cancellation
@@ -146,3 +146,9 @@ The primitive upper and lower bounds leave a gap in logarithmic
 factors. The primitive examples have $\gcd(n,k)>1$. At the critical
 weight each of these products has $q\ge5$ by the bound for
 mixed products, so none yields an integer cycle.
+
+The [[research/g0_cycles/critical_product_denominators|report on signed relations among cuts]]
+proposes $\log_2 q\gg\sqrt n(\ln n)^{3/2}/\ln\ln n$ for the
+primitive products of part (1). It derives a short recurrence
+from a small denominator and counts the Fourier frequencies
+required by the resulting periodic coloring.
