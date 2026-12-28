@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-27T03:55:43Z
+updated: 2026-12-28T06:12:29Z
 ---
 
 # research/models_computation
@@ -278,6 +278,8 @@ mirror), carrying the affine prefix identity and explaining
 exceptional-point asymmetry; plus walled attack surface at the
 exceptional-class boundary, where a prose clause fell and the repaired
 law reportedly survived full independent attack (no record retained).
+
+[[research/models_computation/nine_row_independence_l11447/_index|nine_row_independence_l11447/]]: Reported nine-row independence for the cutoff-two matrix of L11447 above an explicit large cutoff. Author-recorded, awaiting independent mathematical review, with no Lean verification. L11447 remains open.
 
 [[research/models_computation/non_well_founded_loop_exclusion/_index|non_well_founded_loop_exclusion/]]: Excluding exact mixed-base rewrite loops without a well-founded domain.
 Finite signed max-plus certificates with a uniform dynamic margin,

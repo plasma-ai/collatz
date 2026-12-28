@@ -5,7 +5,7 @@ desc: "Coordinate indices, real factors, sparse minors and tested stopping strat
 tags: []
 sources: []
 created: 2026-10-29T15:45:00Z
-updated: 2026-10-29T16:02:54Z
+updated: 2026-12-28T06:12:29Z
 ---
 
 # Native lattice flags and the cofinal span price
@@ -56,6 +56,8 @@ rule out pure-three indices, a universal real factor at most two,
 short-cyclotomic support for the truncated coordinate index, total
 positivity, and the specified tight balance estimate. The full native
 prime-support proposal L11447 has a different matrix and remains open.
+A [[research/models_computation/nine_row_independence_l11447/_index|reported nine-row restriction]]
+on that matrix is author-recorded and does not settle the proposal.
 
 ## Repairs and their exact scope
 

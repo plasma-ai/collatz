@@ -5,7 +5,7 @@ desc: "Collective divided minors, jet obstructions and the unresolved same-ancho
 tags: []
 sources: []
 created: 2026-10-29T14:33:47Z
-updated: 2026-10-29T14:33:47Z
+updated: 2026-12-28T06:12:29Z
 ---
 
 # Wide native matrices and complete arithmetic prices
@@ -104,9 +104,14 @@ samples at $n=7,8,9,10$. This is finite evidence. The missing algebraic
 input can be stated without height language: for
 $a_h=q^{\binom h2+C_h}$, whose consecutive ratios are
 $q^{h+\epsilon_h}$, does a short recurrence across the full strict
-rectangular window force $q^d=1$ for some $d\le2n$? No proof is
-retained. Even such a support theorem would not control prime
-multiplicities in the complete divided scalar.
+rectangular window force $q^d=1$ for some $d\le2n$? The
+[[research/models_computation/nine_row_independence_l11447/_index|reported nine-row argument]]
+claims a partial restriction at a large cutoff: above that cutoff,
+every nine selected rows are independent when the order of $8/9$
+exceeds $2n$. That report is author-recorded, awaits independent
+mathematical review, and does not prove L11447. Even a full support
+theorem would not control prime multiplicities in the complete
+divided scalar.
 
 The cutoff-three extension is false by
 [[theory/models_computation/burst_compression/L11442_cutoff_three_prime_obstruction/_index|the prime-13
