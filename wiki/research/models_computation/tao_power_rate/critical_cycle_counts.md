@@ -598,6 +598,95 @@ covariance. Apply the multivariate central limit theorem.
 Thus the mean spin overlap converges to zero even though
 both trees have nontrivial splitting probabilities.
 
+**Conditional information between the ends.** Under the law
+$\mathsf P$ of the labelled switches given $f=1$, split the
+string into consecutive blocks $A,B,C$, whose lengths $t$ all
+satisfy $t/(\ln m\,\ln\ln m)\to\infty$. Write
+$d_T=\log_2(T/\varphi(T))$. In bits,
+for every permutation $(U,V,W)$ of $(A,B,C)$,
+$$
+ I(U;W)=o(1),\qquad I(U;W\mid V=v)=d_T+o(1)
+$$
+uniformly in $v$. In particular $I(A;C\mid B)=d_T+o(1)$.
+The two end labels are equivalently the residues of $x$
+modulo $2^{v_2(h_{|A|})+1}$ and $3^{v_3(h_{s-|C|+1})+1}$
+by the splitting depths above. Analytic changes of coordinate
+$y\mapsto uy+g(y)$ on $\mathbb Z_p$ with $u$ a unit and $g$
+a restricted power series of Gauss norm at most $1/p$ only
+permute these labels. For the disk terminology see Escassut,
+*Survey on the Kakutani problem in p-adic analysis I*, §1.
+The calculation is direct. Factoring differences of powers
+gives $|g(y)-g(z)|_p\le p^{-1}|y-z|_p$, so the map preserves
+distances and acts bijectively on each finite residue ring.
+
+For any proper selection $J$ of blocks comprising $n_J$ bits,
+put $r_J(z)=2^{n_J}\mathsf P(J=z)$. Leave one omitted block
+free, apply the local sieve and average over any other
+omitted bits. Bayes' rule gives $r_J=1+o(1)$ uniformly.
+Thus every $v$ occurs eventually and the pair likelihood
+ratio $r_{UW}/(r_U r_W)$ is $1+o(1)$. Each accepted triple
+has mass $2^{-s}/\mu$, so on the support
+$$
+ \frac{\mathsf P(u,w\mid v)}
+      {\mathsf P(u\mid v)\mathsf P(w\mid v)}
+ =\frac{r_V(v)}{\mu\,r_{UV}(u,v)r_{VW}(v,w)}
+ =\frac{1+o(1)}{\mu}.
+$$
+Averaging the base-two logarithms proves both claims, since
+$-\log_2\mu=d_T+o(1)$. This works even at a single rare $v$.
+
+In terms of total and dual total correlation (Austin,
+*Multi-variate correlation and mixtures of product measures*,
+§4.1), $H(J)=n_J+o(1)$ for proper selections while
+$H(A,B,C)=s+\log_2\mu$. Thus
+$$
+ \begin{aligned}
+ \operatorname{TC}&=\sum_J H(J)-H(A,B,C)=d_T+o(1),\\
+ \operatorname{DTC}&=H(A,B,C)-\sum_J H(J\mid J^c)=2d_T+o(1),
+ \end{aligned}
+$$
+where the sums run over single blocks and $J^c$ denotes
+the other two. In particular
+$$
+ \operatorname{DTC}-\operatorname{TC}=I(A;C\mid B)-I(A;C).
+$$
+
+The gap is bounded away from zero for either sign. Eventually
+$16\mid b$. If $\ell$ is odd, take $p=17$ since $3^8\equiv-1$
+and $2^8\equiv1\pmod{17}$. If $\ell$ is even then $m$ is odd
+by coprimality. Take $p=5$ since $X\equiv\pm1$ and
+$Y\equiv\pm2\pmod5$. In both cases $X,Y$ differ modulo $p$
+but their $b$th powers agree. Hence $p\mid P_b=T$ and
+$d_T\ge\log_2(p/(p-1))\ge\log_2(17/16)$.
+
+**One residue per block suffices.** Write (8) as
+$Z=z_0+S_A+S_B+S_C$ with $S_J$ the integer contribution
+of the switches in block $J$. For the prime just found put
+$Y_J=S_J\bmod p$. Then
+$$
+ I(Y_A;Y_C)=o(1),\qquad
+ I(Y_A;Y_C\mid Y_B)=\log_2(p/(p-1))+o(1).
+$$
+Indeed each pair is asymptotically uniform by the proper
+marginal bound and Fourier inversion on each fair block.
+Freeze $B,C$. Just one value of $Y_A$ makes $p\mid Z$.
+For any other value, impose it and sieve the primes of $T$
+other than $p$. Each monomial testing $d\mid Z$ now specifies
+one class modulo $pd$ by the Chinese remainder theorem.
+Since $pd\mid T$ and $p\le17$, the relative Fourier bound,
+truncation and large-prime error above still apply. The fair
+probability of this value together with $f=1$ is therefore
+$$
+ (1+o(1))\frac1p\prod_{\substack{r\mid T,\ r\ {\rm prime}\\r\ne p}}
+ (1-1/r)=(1+o(1))\frac{\varphi(T)}{T(p-1)}.
+$$
+Dividing by the local acceptance probability gives
+$(1+o(1))/(p-1)$. The forbidden value depends only on
+$Y_B,Y_C$, so averaging over the other details of $B,C$
+preserves this estimate. Thus revealing $Y_C$ in addition
+to $Y_B$ reduces the entropy of $Y_A$ from $\log_2 p+o(1)$
+to $\log_2(p-1)+o(1)$.
+
 **Recovering both trees from Walsh levels.** Return to the
 fair cube before imposing $f=1$. Put one of the adjustment
 entries built from the baseline at index zero and take
